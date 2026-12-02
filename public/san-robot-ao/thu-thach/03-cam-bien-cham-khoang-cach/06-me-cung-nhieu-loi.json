@@ -1,0 +1,897 @@
+{
+  "tieuDe": "Mê cung nhiều lối",
+  "tieuDeEn": "Maze with many routes",
+  "san": "me-cung-nhieu-loi",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "hienTiaDo": true,
+  "soDo": [
+    "khoangCach"
+  ],
+  "viTriBatDau": {
+    "x": -120.0,
+    "y": -120.0,
+    "goc": 0
+  },
+  "vung": {
+    "loiRa": {
+      "ten": "lối ra (ô G7)",
+      "tenEn": "exit (cell G7)",
+      "x": 120.0,
+      "y": 120.0,
+      "rong": 32,
+      "dai": 32,
+      "mau": "xanh"
+    },
+    "lech_0_2": {
+      "ten": "ô A3 (ngoài đường ngắn nhất)",
+      "tenEn": "cell A3 (off the shortest route)",
+      "x": -120.0,
+      "y": -40.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_0_3": {
+      "ten": "ô A4 (ngoài đường ngắn nhất)",
+      "tenEn": "cell A4 (off the shortest route)",
+      "x": -120.0,
+      "y": 0.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_0_6": {
+      "ten": "ô A7 (ngoài đường ngắn nhất)",
+      "tenEn": "cell A7 (off the shortest route)",
+      "x": -120.0,
+      "y": 120.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_1_0": {
+      "ten": "ô B1 (ngoài đường ngắn nhất)",
+      "tenEn": "cell B1 (off the shortest route)",
+      "x": -80.0,
+      "y": -120.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_1_2": {
+      "ten": "ô B3 (ngoài đường ngắn nhất)",
+      "tenEn": "cell B3 (off the shortest route)",
+      "x": -80.0,
+      "y": -40.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_1_6": {
+      "ten": "ô B7 (ngoài đường ngắn nhất)",
+      "tenEn": "cell B7 (off the shortest route)",
+      "x": -80.0,
+      "y": 120.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_2_0": {
+      "ten": "ô C1 (ngoài đường ngắn nhất)",
+      "tenEn": "cell C1 (off the shortest route)",
+      "x": -40.0,
+      "y": -120.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_2_4": {
+      "ten": "ô C5 (ngoài đường ngắn nhất)",
+      "tenEn": "cell C5 (off the shortest route)",
+      "x": -40.0,
+      "y": 40.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_3_0": {
+      "ten": "ô D1 (ngoài đường ngắn nhất)",
+      "tenEn": "cell D1 (off the shortest route)",
+      "x": 0.0,
+      "y": -120.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_3_1": {
+      "ten": "ô D2 (ngoài đường ngắn nhất)",
+      "tenEn": "cell D2 (off the shortest route)",
+      "x": 0.0,
+      "y": -80.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_3_2": {
+      "ten": "ô D3 (ngoài đường ngắn nhất)",
+      "tenEn": "cell D3 (off the shortest route)",
+      "x": 0.0,
+      "y": -40.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_3_3": {
+      "ten": "ô D4 (ngoài đường ngắn nhất)",
+      "tenEn": "cell D4 (off the shortest route)",
+      "x": 0.0,
+      "y": 0.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_3_4": {
+      "ten": "ô D5 (ngoài đường ngắn nhất)",
+      "tenEn": "cell D5 (off the shortest route)",
+      "x": 0.0,
+      "y": 40.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_3_5": {
+      "ten": "ô D6 (ngoài đường ngắn nhất)",
+      "tenEn": "cell D6 (off the shortest route)",
+      "x": 0.0,
+      "y": 80.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_4_0": {
+      "ten": "ô E1 (ngoài đường ngắn nhất)",
+      "tenEn": "cell E1 (off the shortest route)",
+      "x": 40.0,
+      "y": -120.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_4_1": {
+      "ten": "ô E2 (ngoài đường ngắn nhất)",
+      "tenEn": "cell E2 (off the shortest route)",
+      "x": 40.0,
+      "y": -80.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_4_2": {
+      "ten": "ô E3 (ngoài đường ngắn nhất)",
+      "tenEn": "cell E3 (off the shortest route)",
+      "x": 40.0,
+      "y": -40.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_4_3": {
+      "ten": "ô E4 (ngoài đường ngắn nhất)",
+      "tenEn": "cell E4 (off the shortest route)",
+      "x": 40.0,
+      "y": 0.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_4_4": {
+      "ten": "ô E5 (ngoài đường ngắn nhất)",
+      "tenEn": "cell E5 (off the shortest route)",
+      "x": 40.0,
+      "y": 40.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_4_5": {
+      "ten": "ô E6 (ngoài đường ngắn nhất)",
+      "tenEn": "cell E6 (off the shortest route)",
+      "x": 40.0,
+      "y": 80.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_5_0": {
+      "ten": "ô F1 (ngoài đường ngắn nhất)",
+      "tenEn": "cell F1 (off the shortest route)",
+      "x": 80.0,
+      "y": -120.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_5_1": {
+      "ten": "ô F2 (ngoài đường ngắn nhất)",
+      "tenEn": "cell F2 (off the shortest route)",
+      "x": 80.0,
+      "y": -80.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_5_2": {
+      "ten": "ô F3 (ngoài đường ngắn nhất)",
+      "tenEn": "cell F3 (off the shortest route)",
+      "x": 80.0,
+      "y": -40.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_5_3": {
+      "ten": "ô F4 (ngoài đường ngắn nhất)",
+      "tenEn": "cell F4 (off the shortest route)",
+      "x": 80.0,
+      "y": 0.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_5_4": {
+      "ten": "ô F5 (ngoài đường ngắn nhất)",
+      "tenEn": "cell F5 (off the shortest route)",
+      "x": 80.0,
+      "y": 40.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_5_5": {
+      "ten": "ô F6 (ngoài đường ngắn nhất)",
+      "tenEn": "cell F6 (off the shortest route)",
+      "x": 80.0,
+      "y": 80.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_6_0": {
+      "ten": "ô G1 (ngoài đường ngắn nhất)",
+      "tenEn": "cell G1 (off the shortest route)",
+      "x": 120.0,
+      "y": -120.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_6_1": {
+      "ten": "ô G2 (ngoài đường ngắn nhất)",
+      "tenEn": "cell G2 (off the shortest route)",
+      "x": 120.0,
+      "y": -80.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_6_2": {
+      "ten": "ô G3 (ngoài đường ngắn nhất)",
+      "tenEn": "cell G3 (off the shortest route)",
+      "x": 120.0,
+      "y": -40.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_6_3": {
+      "ten": "ô G4 (ngoài đường ngắn nhất)",
+      "tenEn": "cell G4 (off the shortest route)",
+      "x": 120.0,
+      "y": 0.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_6_4": {
+      "ten": "ô G5 (ngoài đường ngắn nhất)",
+      "tenEn": "cell G5 (off the shortest route)",
+      "x": 120.0,
+      "y": 40.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    },
+    "lech_6_5": {
+      "ten": "ô G6 (ngoài đường ngắn nhất)",
+      "tenEn": "cell G6 (off the shortest route)",
+      "x": 120.0,
+      "y": 80.0,
+      "rong": 28,
+      "dai": 28,
+      "an": true
+    }
+  },
+  "ketThucKhiVao": "loiRa",
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -40.0,
+        -100.0,
+        5.0
+      ],
+      "size": [
+        123.0,
+        3,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -80.0,
+        -60.0,
+        5.0
+      ],
+      "size": [
+        43.0,
+        3,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        0.0,
+        -60.0,
+        5.0
+      ],
+      "size": [
+        43.0,
+        3,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        80.0,
+        -60.0,
+        5.0
+      ],
+      "size": [
+        43.0,
+        3,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -80.0,
+        -20.0,
+        5.0
+      ],
+      "size": [
+        43.0,
+        3,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        0.0,
+        -20.0,
+        5.0
+      ],
+      "size": [
+        43.0,
+        3,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        80.0,
+        -20.0,
+        5.0
+      ],
+      "size": [
+        43.0,
+        3,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -120.0,
+        20.0,
+        5.0
+      ],
+      "size": [
+        43.0,
+        3,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -40.0,
+        20.0,
+        5.0
+      ],
+      "size": [
+        43.0,
+        3,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        60.0,
+        20.0,
+        5.0
+      ],
+      "size": [
+        83.0,
+        3,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -60.0,
+        60.0,
+        5.0
+      ],
+      "size": [
+        83.0,
+        3,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        60.0,
+        60.0,
+        5.0
+      ],
+      "size": [
+        83.0,
+        3,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -100.0,
+        100.0,
+        5.0
+      ],
+      "size": [
+        83.0,
+        3,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        80.0,
+        100.0,
+        5.0
+      ],
+      "size": [
+        43.0,
+        3,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -100.0,
+        0.0,
+        5.0
+      ],
+      "size": [
+        3,
+        43.0,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -60.0,
+        -120.0,
+        5.0
+      ],
+      "size": [
+        3,
+        43.0,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -60.0,
+        -40.0,
+        5.0
+      ],
+      "size": [
+        3,
+        43.0,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -60.0,
+        40.0,
+        5.0
+      ],
+      "size": [
+        3,
+        43.0,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -20.0,
+        -20.0,
+        5.0
+      ],
+      "size": [
+        3,
+        83.0,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -20.0,
+        80.0,
+        5.0
+      ],
+      "size": [
+        3,
+        43.0,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        20.0,
+        -80.0,
+        5.0
+      ],
+      "size": [
+        3,
+        43.0,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        20.0,
+        60.0,
+        5.0
+      ],
+      "size": [
+        3,
+        83.0,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        60.0,
+        -80.0,
+        5.0
+      ],
+      "size": [
+        3,
+        43.0,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        100.0,
+        -80.0,
+        5.0
+      ],
+      "size": [
+        3,
+        43.0,
+        10
+      ],
+      "color": "#7A8A9A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    }
+  ],
+  "deBai": "Sân là một mê cung **7 × 7 ô**, mỗi ô rộng 40 cm. Robot ở ô **A1** (góc dưới bên trái), **lối ra** (ô xanh) ở ô **G7** (góc trên bên phải).\n\nMê cung này **không chỉ có một lối**: có vòng lặp, nhiều đường khác nhau tới đích và nhiều **ngõ cụt**. Có đường ngắn, có đường vòng rất xa.\n\nHãy cho robot tới lối ra. Bạn có hai cách: **để robot tự dò đường** bằng cảm biến siêu âm, hoặc **tự tìm đường trên bản đồ** rồi lập trình từng đoạn đi và chỗ rẽ. Robot chạm vào ô lối ra là xong.\n\n**Thử thách ba sao:** đi đúng **đường ngắn nhất**, không bước vào ô nào ngoài đường đó.",
+  "nguyenLi": "Có hai cách giải, ứng với hai kiểu tư duy khác nhau.\n\n**1. Dò đường (không cần bản đồ).** Quy tắc **bàn tay phải**: ở mỗi ô thử rẽ phải trước, không được thì đi thẳng, rồi rẽ trái, cuối cùng quay đầu. Robot luôn có tường bên phải, nên đi dọc theo một bức tường liền. Vì ô lối ra nằm ở góc, cạnh tường bao ngoài, cách này **chắc chắn tới đích**, nhưng đi theo mọi ngõ cụt nên **rất lâu** (ở mê cung này khoảng 40 ô, gấp hơn hai lần đường ngắn nhất 16 ô).\n\n**2. Lập kế hoạch trên bản đồ.** Nhìn toàn bộ sân, chọn ra đường ngắn nhất rồi viết thành các lệnh \"đi N cm\", \"quay 90 độ\". Đây là **tìm đường đi ngắn nhất**, ý tưởng đứng sau bản đồ chỉ đường trên điện thoại: khi biết toàn cục thì chọn được lộ trình tốt, khi không biết chỉ còn cách thử. Máy tính làm việc này bằng thuật toán duyệt theo lớp (BFS): tô số 0 ở ô xuất phát, các ô kề là 1, tiếp theo là 2, cho tới khi số chạm ô đích.\n\nNói với học sinh: bàn tay phải giống đi trong nhà gương, chỉ cần không rời tay khỏi tường. Còn tìm đường ngắn nhất giống nhìn bản đồ từ trên cao rồi dùng bút tô lối đi.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "loiRa",
+      "moTa": "Robot tới lối ra"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Robot tới được lối ra"
+    },
+    {
+      "moTa": "Không chạm tường",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Đi đúng đường ngắn nhất (16 ô), không vào ô nào ngoài đường đó",
+      "dieuKien": [
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_0_2"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_0_3"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_0_6"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_1_0"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_1_2"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_1_6"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_2_0"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_2_4"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_3_0"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_3_1"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_3_2"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_3_3"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_3_4"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_3_5"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_4_0"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_4_1"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_4_2"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_4_3"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_4_4"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_4_5"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_5_0"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_5_1"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_5_2"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_5_3"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_5_4"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_5_5"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_6_0"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_6_1"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_6_2"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_6_3"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_6_4"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lech_6_5"
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Thử dùng ngón tay đi từ A1 tới G7 trên màn hình. Có mấy đường khác nhau? Đường nào ngắn nhất? Nhớ rằng bạn có thể đi hết các ngõ cụt rồi quay lại, nhưng như vậy mất thời gian.",
+    {
+      "noiDung": "Cách dò đường: lặp mãi { **quay phải 90 độ**; **lặp cho đến khi** ⟨khoảng cách (cm) đo bởi cảm biến siêu âm > 25⟩ { **quay trái 90 độ** }; **đi tới 40 cm** }. Ô rộng 40 cm nên tường trước mặt cách chừng 10 cm, còn lối trống thì cảm biến đo được từ 30 cm trở lên.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Cách lập kế hoạch: viết ra danh sách \"đi … cm\" và \"quay … độ\". Mỗi ô là 40 cm, đi thẳng qua 2 ô thì **đi tới 80 cm**. Xe xuất phát hướng lên. Đường ngắn nhất đi qua các ô: A1 → A2 → B2 → C2 → C3 → C4 → B4 → B5 → A5 → A6 → B6 → C6 → C7 → D7 → E7 → F7 → G7.",
+      "moSauLanThu": 3
+    },
+    {
+      "noiDung": "Lời giải đường ngắn nhất: đi tới 40 cm, quay phải 90 độ, đi tới 80 cm, quay trái 90 độ, đi tới 80 cm, quay trái 90 độ, đi tới 40 cm, quay phải 90 độ, đi tới 40 cm, quay trái 90 độ, đi tới 40 cm, quay phải 90 độ, đi tới 40 cm, quay phải 90 độ, đi tới 80 cm, quay trái 90 độ, đi tới 40 cm, quay phải 90 độ, đi tới 160 cm.",
+      "moSauLanThu": 5
+    }
+  ],
+  "thoiGianToiDa": 600
+}

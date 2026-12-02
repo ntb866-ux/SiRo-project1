@@ -51,6 +51,11 @@ const CA = {
     { ten: 'bàn tay phải dạng nếu/không thì', sao: 2, bienThe: [0], ma: [['lapMai', [['phai', 90], ['neu', ['<', ['kc'], 30], [['trai', 90], ['neu', ['<', ['kc'], 30], [['trai', 90], ['neu', ['<', ['kc'], 30], [['trai', 90]], []]], []]], []], ['di', 50]]]] },
     { ten: 'chỉ đi thẳng khi trống, không rẽ phải trước', sao: 0, bienThe: [1], ma: [['lapMai', [['lapDen', ['>', ['kc'], 30], [['trai', 90]]], ['di', 50]]]] },
   ],
+  [C + '06-me-cung-nhieu-loi']: [
+    { ten: 'đường ngắn nhất theo bản đồ', sao: 3, ma: [['di', 40], ['phai', 90], ['di', 80], ['trai', 90], ['di', 80], ['trai', 90], ['di', 40], ['phai', 90], ['di', 40], ['trai', 90], ['di', 40], ['phai', 90], ['di', 40], ['phai', 90], ['di', 80], ['trai', 90], ['di', 40], ['phai', 90], ['di', 160]] },
+    { ten: 'bàn tay phải (đi cả ngõ cụt)', sao: 2, ma: [['lapMai', [['phai', 90], ['lapDen', ['>', ['kc'], 25], [['trai', 90]]], ['di', 40]]]] },
+    { ten: 'đi thẳng 1 ô rồi dừng', sao: 0, ma: [['di', 40]] },
+  ],
 };
 
 function so(v) {
@@ -124,7 +129,7 @@ function xml(ds) {
         }, [xml(ca.ma), bt]);
         await page.waitForTimeout(800);
         await page.evaluate(() => SRA.chay());
-        await page.waitForFunction(() => SRA.ketQuaCuoi, null, { timeout: 300000, polling: 500 });
+        await page.waitForFunction(() => SRA.ketQuaCuoi, null, { timeout: 900000, polling: 500 });
         const kq = await page.evaluate(() => {
           const k = SRA.ketQuaCuoi;
           const vt = SRA.world.viTriRobot();
