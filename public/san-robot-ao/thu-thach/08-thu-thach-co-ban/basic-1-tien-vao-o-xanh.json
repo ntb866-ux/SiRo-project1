@@ -1,0 +1,69 @@
+{
+  "tieuDe": "Tiến vào ô xanh",
+  "tieuDeEn": "Drive into the green square",
+  "san": "gears-basic-1",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "vung": {
+    "dich": {
+      "ten": "ô xanh",
+      "tenEn": "green square",
+      "x": 0,
+      "y": 25,
+      "rong": 25,
+      "dai": 25,
+      "mau": "xanh"
+    }
+  },
+  "deBai": "Robot đứng ở **giữa sân**, mặt hướng lên trên. Hãy lập trình cho robot **tiến vào ô xanh** phía trước và **dừng lại bên trong ô**.\n\nMỗi ô của lưới rộng 25 cm. Sân nhỏ (100 × 100 cm): đi quá đà là đâm vào tường.",
+  "nguyenLi": "Hai bánh quay cùng chiều, cùng tốc độ thì robot đi thẳng. Mỗi vòng quay, bánh xe lăn được một đoạn bằng chu vi bánh (π × đường kính), nên quãng đường = số vòng × chu vi. Khối \"đi tới … cm\" tự tính số vòng bánh cần quay rồi dừng đúng chỗ.\n\nNói với học sinh: robot đứng giữa một ô, ô xanh là ô kế tiếp. Từ giữa ô này sang giữa ô kia đúng bằng một cạnh ô, tức 25 cm.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Robot dừng trong ô xanh"
+    },
+    {
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 8
+        }
+      ],
+      "moTa": "Không chạm tường và tới ô xanh trong tối đa 8 giây"
+    },
+    {
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 1
+        }
+      ],
+      "moTa": "Chỉ dùng 1 khối lệnh"
+    }
+  ],
+  "goiY": [
+    "Robot đang đứng giữa một ô của lưới. Ô xanh là ô ngay phía trước. Từ tâm ô này tới tâm ô kia là bao nhiêu cm?",
+    {
+      "noiDung": "Trong nhóm khối Chuyển động có khối **đi tới … cm**. Một khối này đủ để robot đi thẳng rồi tự dừng.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Mỗi ô rộng 25 cm, nên dùng một khối \"đi tới **25** cm\". Robot dừng trong khoảng 12,5 cm tới 37,5 cm là vẫn ở trong ô.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 20
+}
