@@ -110,7 +110,8 @@
       "moTaEn": "Basic challenges rebuilt from GEARS: drive into the green square, pause in every box, mazes, dungeons, loops, conditions and functions.",
       "moKhoaTuanTu": false,
       "bai": [
-        "08-thu-thach-co-ban/basic-1-tien-vao-o-xanh"
+        "08-thu-thach-co-ban/basic-1-tien-vao-o-xanh",
+        "08-thu-thach-co-ban/maze-1-ghe-hai-o-xanh"
       ]
     }
   ]

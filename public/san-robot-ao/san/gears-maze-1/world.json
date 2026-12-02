@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Mê cung 2 × 2",
+  "moTaSan": "Sân phẳng 100 cm × 100 cm, chia lưới 2 × 2 ô, mỗi ô 50 cm. Cột A–B từ trái sang phải, hàng 1–2 từ dưới lên. Gốc tọa độ (0, 0) ở tâm sân. Phóng to gấp đôi map Maze 1 của GEARS cho vừa xe mBot.",
+  "options": {
+    "imageURL": "san-robot-ao/san/gears-maze-1/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#1A1A1A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "tieuDe": "Mê cung 1: ghé hai ô xanh",
+  "tieuDeEn": "Maze 1: visit two green cells",
+  "san": "gears-maze-1",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -25.0,
+    "y": -25.0,
+    "goc": 0
+  },
+  "vung": {
+    "o1": {
+      "ten": "ô xanh A2",
+      "tenEn": "green cell A2",
+      "x": -25.0,
+      "y": 25.0,
+      "rong": 44,
+      "dai": 44,
+      "mau": "xanh"
+    },
+    "o2": {
+      "ten": "ô xanh B1",
+      "tenEn": "green cell B1",
+      "x": 25.0,
+      "y": -25.0,
+      "rong": 44,
+      "dai": 44,
+      "mau": "xanh"
+    }
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -25.0,
+        0,
+        6
+      ],
+      "size": [
+        50,
+        2,
+        12
+      ],
+      "color": "#000000",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    }
+  ],
+  "deBai": "Robot xuất phát ở ô **A1** (ô cam), mặt hướng lên trên. Hãy cho robot vào **cả hai ô xanh** (A2 và B1). Vào mỗi ô xanh, robot phải **dừng lại 1 giây** rồi mới đi tiếp. Ô nào trước cũng được.\n\nCẩn thận: giữa ô A1 và ô A2 có **bức tường đen**, robot không đi thẳng lên được. Mỗi ô rộng 50 cm.",
+  "nguyenLi": "Robot không nhìn thấy tường, nó chỉ làm đúng chuỗi lệnh: đi bao nhiêu cm, quay bao nhiêu độ, nghỉ bao lâu. Muốn tới ô bị tường chắn thì phải **đi vòng**: vẽ đường đi trên giấy trước, chia thành các đoạn thẳng nối bằng chỗ rẽ, rồi đổi mỗi đoạn thành một lệnh \"đi\" và mỗi chỗ rẽ thành một lệnh \"quay\". Khối \"nghỉ 1 giây\" giữ hai bánh đứng yên, giống như người giao hàng dừng lại trao hàng rồi mới đi tiếp.\n\nNói với học sinh: tường chắn thì đi vòng qua ô bên cạnh, mỗi ô là 50 cm, mỗi chỗ rẽ là 90 độ.",
+  "mucTieu": [
+    {
+      "loai": "dungLaiTrongCacVung",
+      "vung": [
+        "o1",
+        "o2"
+      ],
+      "giay": 1,
+      "theoThuTu": false
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Dừng 1 giây trong cả hai ô xanh"
+    },
+    {
+      "moTa": "Không chạm tường, tối đa 35 giây",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 35
+        }
+      ]
+    },
+    {
+      "moTa": "Chỉ dùng 8 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 8
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Ô B1 nằm ngay bên phải ô xuất phát, không có tường chắn. Ghé ô B1 trước thì dễ hơn.",
+    {
+      "noiDung": "Từ B1 đi lên ô B2 (không có tường), rồi rẽ sang trái là tới A2. Mỗi đoạn dài đúng 1 ô = 50 cm.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 8 khối: **quay phải 90 độ**, **đi tới 50 cm**, **nghỉ 1 giây**, **quay trái 90 độ**, **đi tới 50 cm**, **quay trái 90 độ**, **đi tới 50 cm**, **nghỉ 1 giây**.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}
