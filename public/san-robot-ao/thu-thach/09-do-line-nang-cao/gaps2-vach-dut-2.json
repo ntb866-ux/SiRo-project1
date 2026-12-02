@@ -1,0 +1,170 @@
+{
+  "tieuDe": "Vạch đứt 2: vượt khoảng trống dài",
+  "tieuDeEn": "Gaps 2: crossing long gaps",
+  "san": "gears-gaps2",
+  "robot": "do-line",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 16,
+    "y": -85,
+    "goc": 0
+  },
+  "vung": {
+    "m1": {
+      "ten": "mảnh vạch 1",
+      "tenEn": "line piece 1",
+      "x": -6,
+      "y": -48.9,
+      "rong": 18,
+      "dai": 18,
+      "an": true
+    },
+    "m2": {
+      "ten": "mảnh vạch 2",
+      "tenEn": "line piece 2",
+      "x": 17.3,
+      "y": -42.3,
+      "rong": 18,
+      "dai": 18,
+      "an": true
+    },
+    "m3": {
+      "ten": "mảnh vạch 3",
+      "tenEn": "line piece 3",
+      "x": 17.3,
+      "y": -15.4,
+      "rong": 18,
+      "dai": 18,
+      "an": true
+    },
+    "m4": {
+      "ten": "mảnh vạch 4",
+      "tenEn": "line piece 4",
+      "x": -9.6,
+      "y": -10.2,
+      "rong": 18,
+      "dai": 18,
+      "an": true
+    },
+    "m5": {
+      "ten": "mảnh vạch 5",
+      "tenEn": "line piece 5",
+      "x": -10.3,
+      "y": 16.9,
+      "rong": 18,
+      "dai": 18,
+      "an": true
+    },
+    "m6": {
+      "ten": "mảnh vạch 6",
+      "tenEn": "line piece 6",
+      "x": 16.3,
+      "y": 21.4,
+      "rong": 18,
+      "dai": 18,
+      "an": true
+    },
+    "m7": {
+      "ten": "mảnh vạch 7",
+      "tenEn": "line piece 7",
+      "x": 16.8,
+      "y": 47.9,
+      "rong": 18,
+      "dai": 18,
+      "an": true
+    },
+    "m8": {
+      "ten": "mảnh vạch 8",
+      "tenEn": "line piece 8",
+      "x": -9.2,
+      "y": 52.4,
+      "rong": 18,
+      "dai": 18,
+      "an": true
+    },
+    "m9": {
+      "ten": "mảnh vạch 9",
+      "tenEn": "line piece 9",
+      "x": -9.2,
+      "y": 78.9,
+      "rong": 18,
+      "dai": 18,
+      "an": true
+    },
+    "dich": {
+      "ten": "ô đích",
+      "tenEn": "finish box",
+      "x": 18.75,
+      "y": 86,
+      "rong": 18,
+      "dai": 12,
+      "an": true
+    }
+  },
+  "soDo": [
+    "doSangTrai",
+    "doSangGiua",
+    "doSangPhai"
+  ],
+  "nguong": 50,
+  "deBai": "Đường đen bị **cắt thành 11 mảnh**. Mỗi mảnh có một **góc vuông** rồi **hết vạch**; mảnh sau nằm cách đó **20 cm**, đúng trên đường kéo dài của đoạn vạch vừa hết. Cả đường có **12 góc vuông** (mảnh đầu tiên có 2 góc).\n\nHãy cho robot đi theo đường, **đi thẳng qua các khoảng trống**, qua đủ 11 mảnh và **dừng trong ô vàng** ở đầu trên sân.\n\nQuan sát: khi xe ra khỏi một góc vuông, xe có thật sự chĩa thẳng theo vạch không? Lệch 10° thì đi hết 20 cm khoảng trống xe trượt sang ngang bao nhiêu?",
+  "nguyenLi": "Bám vạch kiểu bật/tắt (mắt nào thấy đen thì quay về phía đó) giữ được xe **trên vạch** nhưng không giữ được **hướng**: xe luôn lắc qua lắc lại, nhất là ngay sau một góc vuông. Trên khoảng trống không còn vạch để sửa, sai lệch hướng biến thành sai lệch ngang: lệch ngang = quãng đường × tan(góc lệch). Với 20 cm, lệch 10° đã thành 3,5 cm, lệch 15° thành 5,4 cm, trong khi vạch chỉ rộng 2 cm.\n\nCách giải: dùng **con quay (gyro)** làm la bàn. Mọi đoạn vạch trên sân đều chạy theo một trong bốn hướng 0°, 90°, 180°, 270°. Robot nhớ **hướng chuẩn** (biến `huong`) và luôn lái theo gyro cho đúng hướng đó (điều khiển tỉ lệ: lệch càng nhiều lái càng mạnh). Hai mắt bên chỉ dùng để sửa nhẹ: vạch lệch về bên nào thì mắt bên đó tối hơn, robot nhắm lệch về bên đó vài độ cho tâm xe trở lại giữa vạch. Ở khoảng trống hai mắt bên đều trắng nên robot chỉ còn giữ hướng.\n\nGóc vuông: thanh ngang của chữ L chạy qua đúng một mắt bên, mắt đó đọc rất tối (dưới 50). Robot đi thêm 4 cm cho trục bánh tới góc (mắt nằm trước trục bánh 4 cm), quay 90° về bên đó và đổi hướng chuẩn thêm ±90°. Đếm đủ 12 góc là tới đích.\n\nMột điều về tốc độ: mỗi lần đọc cảm biến tốn thời gian. Trong mỗi vòng lặp, đọc mỗi cảm biến **một lần** vào biến rồi mới so sánh; đọc đi đọc lại thì vòng lặp chậm, xe chạy quá thanh ngang 2 cm mà chương trình không kịp thấy.\n\nNói với học sinh: đi qua một quãng đường mất vạch kẻ, người lái xe nhìn la bàn để giữ hướng, không lái theo cảm giác. Robot cũng vậy: hết vạch thì tin gyro.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "m1",
+        "m2",
+        "m3",
+        "m4",
+        "m5",
+        "m6",
+        "m7",
+        "m8",
+        "m9"
+      ],
+      "theoThuTu": true,
+      "moTa": "Robot đi qua lần lượt các mảnh vạch"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Robot dừng trong ô đích"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Qua đủ các mảnh vạch và dừng trong ô đích"
+    },
+    {
+      "moTa": "Dùng con quay (gyro) để giữ hướng qua khoảng trống",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_goc_quay"
+        }
+      ]
+    },
+    {
+      "moTa": "Tới đích trong tối đa 150 giây",
+      "dieuKien": [
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 150
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Thử chương trình bám vạch 3 mắt của bài trước, thêm một nhánh: **cả ba mắt thấy trắng thì đi thẳng**. Xe trượt khỏi đường ở khoảng trống nào, vì sao? Lúc xe vào khoảng trống, góc quay đang là bao nhiêu?",
+    {
+      "noiDung": "Đặt **góc quay về 0** lúc xuất phát, tạo biến **huong** = 0 (hướng chuẩn). Đi thẳng theo gyro: **chạy bánh** (10 − lệch) % / (10 + lệch) %, với lệch = góc quay − huong. Gặp góc vuông (mắt trái hoặc mắt phải < 50): **đi 4 cm**, **quay 90°** về bên đó, đổi huong thêm −90 (trái) hoặc +90 (phải).",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải: **lặp cho đến khi** số góc đã rẽ = 12 { đặt trai = độ sáng trái, phai = độ sáng phải, lech = góc quay − huong; **nếu** trai < 50 **thì** đi 4 cm, quay trái 90°, huong −90, số góc +1; **nếu** phai < 50 **thì** đi 4 cm, quay phải 90°, huong +90, số góc +1; **chạy bánh** (10 − s) % / (10 + s) % với s = lech + 0,2 × (phai − trai) }; **đi 2 cm**; **dừng lại**.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 240
+}
