@@ -92,6 +92,13 @@ Thuật toán bàn tay phải với một cảm biến nhìn trước: ở giữ
 Sao 2: không chạm tường. Sao 3: tối đa 6 khối; lời giải bằng "nếu … không thì" lồng ba tầng vẫn đúng nhưng dài hơn (2 sao), là dịp so sánh hai cách viết.
 Hoạt động không máy: in mê cung ra giấy, học sinh dùng bút chì đi theo quy tắc bàn tay phải trước khi lập trình.
 
+### Bài 6 (mở rộng). Mê cung nhiều lối
+Mê cung 7 × 7 ô, mỗi ô 40 cm (sân 280 cm, sinh bằng `scripts/san/tao-me-cung-nhieu-loi.py`, hạt giống 17481). Khác bài 5: có **vòng lặp**, **8 đường đơn** khác nhau từ A1 tới G7, **10 ngõ cụt**, đường ngắn nhất duy nhất dài 16 ô; không có phòng trống 2 × 2. Chỉ có một mê cung, học sinh nhìn thấy cả bản đồ.
+Hai cách giải đều hợp lệ (mục tiêu chỉ là tới lối ra):
+- **Dò đường bằng bàn tay phải** (kc > 25 cm là trống; ô 40 cm nên tường trước mặt cách khoảng 10 cm): ô lối ra nằm ở góc, cạnh tường bao ngoài nên cách này chắc chắn tới đích. Robot đi 40 ô, mất khoảng 370 giây ở tốc độ mặc định (giới hạn bài là 600 giây; học sinh có thể tăng tốc độ). Được 2 sao nếu không chạm tường.
+- **Lập kế hoạch trên bản đồ**: viết 19 lệnh "đi … cm", "quay … độ" theo đường ngắn nhất, mất khoảng 75 giây, được 3 sao. Sao 3 chấm bằng 32 điều kiện `khongVaoVung` trên các ô ngoài đường ngắn nhất (vùng ẩn 28 × 28 cm giữa ô, nên robot lệch chút khi rẽ không bị phạt).
+So sánh hai cách là dịp nói về thuật toán: dò đường (không biết toàn cục) và tìm đường ngắn nhất (biết bản đồ, ví dụ duyệt theo lớp BFS).
+
 ## Phân hóa
 
 - **Nhóm A:** dùng gợi ý theo bậc (gợi ý 2 mở sau lần chạy thứ nhất, gợi ý 3 có lời giải mở sau lần thứ hai). Cho em kéo robot bằng chuột tới gần tường, đọc bảng số đo, rồi mới lập trình.

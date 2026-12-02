@@ -402,6 +402,25 @@ khi bắt đầu
 
 Quy tắc bàn tay phải: mỗi ô, quay phải trước; còn tường trước mặt thì quay trái cho tới khi trống; đi 50 cm sang ô kế.
 
+### Mê cung nhiều lối
+
+`03-cam-bien-cham-khoang-cach/06-me-cung-nhieu-loi` · sân `me-cung-nhieu-loi` · code mẫu đạt **2 sao** · 7 khối
+
+**Xe: Xe siêu âm mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Một siêu âm trên giá phía mũi. Quay xe để "nhìn" sang phải, sang trái: một cảm biến dùng cho cả ba hướng.
+
+```
+khi bắt đầu
+    lặp mãi
+        quay phải 90 độ
+        lặp đến khi (khoảng cách > 25)
+            quay trái 90 độ
+        đi tới 40 cm
+```
+
+Quy tắc bàn tay phải: mỗi ô, quay phải trước; còn tường trước mặt thì quay trái cho tới khi trống; đi 40 cm sang ô kế. Tới được lối ra (2 sao) nhưng đi cả các ngõ cụt nên chưa phải đường ngắn nhất.
+
 ## Chặng 4 · Cảm biến màu
 
 ### Dừng ở vạch đen
