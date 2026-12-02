@@ -101,6 +101,17 @@
         "06-gyro/01-quay-90-do-tren-san-bang",
         "06-gyro/02-giu-huong-khi-bi-day"
       ]
+    },
+    {
+      "id": "08-thu-thach-co-ban",
+      "ten": "Chặng 6 · Thử thách cơ bản",
+      "tenEn": "Stage 6 · Basic challenges",
+      "moTa": "Các thử thách cơ bản dựng lại từ GEARS: đi tới ô xanh, nghỉ trong từng ô, mê cung, hầm ngục, vòng lặp, điều kiện và chương trình con.",
+      "moTaEn": "Basic challenges rebuilt from GEARS: drive into the green square, pause in every box, mazes, dungeons, loops, conditions and functions.",
+      "moKhoaTuanTu": false,
+      "bai": [
+        "08-thu-thach-co-ban/basic-1-tien-vao-o-xanh"
+      ]
     }
   ]
 }
