@@ -44,6 +44,12 @@ const CA = {
     { ten: 'quên góc cuối, không bút', sao: 1, ma: [['di', 75], ['phai', 90], ['di', 75], ['phai', 90], ['di', 75], ['phai', 90], ['di', 75]] },
     { ten: 'cắt chéo', sao: 0, ma: [['di', 75], ['phai', 135], ['di', 106.07], ['trai', 135], ['di', 75], ['phai', 135], ['di', 106.07]] },
   ],
+  '08-thu-thach-co-ban/basic-1-tien-vao-o-xanh': [
+    { ten: 'đi 25 cm', sao: 3, ma: [['di', 25]] },
+    { ten: 'hai khối 15 + 10 cm', sao: 2, ma: [['di', 15], ['di', 10]] },
+    { ten: 'chưa tới ô', sao: 0, ma: [['di', 8]] },
+    { ten: 'đi quá, tường chặn lại trong ô', sao: 2, ma: [['di', 60]] },
+  ],
   '07-but-ve/01-tam-giac-deu': [
     { ten: 'lặp 3 lần, quay 120°', sao: 3, ma: [['but'], ['lap', 3, [['di', 100], ['phai', 120]]]] },
     { ten: 'không lặp', sao: 2, ma: [['but'], ['di', 100], ['phai', 120], ['di', 100], ['phai', 120], ['di', 100], ['phai', 120]] },
