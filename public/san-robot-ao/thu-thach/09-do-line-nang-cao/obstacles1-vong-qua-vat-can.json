@@ -1,0 +1,147 @@
+{
+  "tieuDe": "Dò line qua vật cản 1",
+  "tieuDeEn": "Line following with obstacles 1",
+  "san": "gears-obstacles1",
+  "robot": "do-line",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -88,
+    "goc": 0
+  },
+  "vung": {
+    "qua1": {
+      "ten": "ngang vật cản 1",
+      "tenEn": "beside obstacle 1",
+      "x": 0,
+      "y": -48,
+      "rong": 100,
+      "dai": 8,
+      "an": true
+    },
+    "giua": {
+      "ten": "đường giữa hai vật cản",
+      "tenEn": "line between the obstacles",
+      "x": 0,
+      "y": 0,
+      "rong": 24,
+      "dai": 30,
+      "an": true
+    },
+    "qua2": {
+      "ten": "ngang vật cản 2",
+      "tenEn": "beside obstacle 2",
+      "x": 0,
+      "y": 48,
+      "rong": 100,
+      "dai": 8,
+      "an": true
+    },
+    "dich": {
+      "ten": "vạch đích",
+      "tenEn": "finish line",
+      "x": 0,
+      "y": 70,
+      "rong": 16,
+      "dai": 12,
+      "an": true
+    }
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        0,
+        -48,
+        10.0
+      ],
+      "size": [
+        20,
+        20,
+        20
+      ],
+      "color": "#CC1ACC",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        48,
+        10.0
+      ],
+      "size": [
+        20,
+        20,
+        20
+      ],
+      "color": "#CC1ACC",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    }
+  ],
+  "soDo": [
+    "doSangTrai",
+    "doSangGiua",
+    "doSangPhai",
+    "khoangCach"
+  ],
+  "nguong": 65,
+  "hienTiaDo": true,
+  "deBai": "Map **Obstacles 1** của bộ thử thách dò line: đường đen chạy dọc sân, có một khúc lượn chữ S, nhưng **hai khối vật cản 20 × 20 cm** (màu tím) chắn ngay trên đường. Khối gắn chặt xuống sân, không đẩy đi được.\n\nRobot phải **rời đường để vòng qua từng khối**, tìm lại đường ở phía bên kia, bám tiếp và **dừng ở vạch đích** (thanh đen ngang trong ô vàng).\n\nCố gắng **không chạm** vào khối và tường. Bạn chỉ được viết **một** đoạn lệnh vòng qua vật cản và dùng nó cho cả hai khối.",
+  "nguyenLi": "Robot kết hợp **hai cảm biến làm hai việc khác nhau**. Mắt hồng ngoại dưới gầm đo ánh sáng phản xạ từ mặt sân: nền trắng phản xạ mạnh, vạch đen hấp thụ gần hết, nên robot biết mình lệch trái hay phải so với đường. Cảm biến siêu âm phía trước phát một xung âm (tần số khoảng 40 kHz, tai người không nghe được) rồi đo thời gian tiếng vọng quay về: khoảng cách = vận tốc âm × thời gian / 2 (âm đi tới vật rồi quay lại, nên chia 2; ở 20 °C âm thanh đi khoảng 343 m/s, tức 1 cm mất khoảng 58 µs cả đi lẫn về).\n\nTrong vòng lặp, câu hỏi \"**có vật cản không?**\" phải đặt **trước** câu hỏi bám vạch: an toàn được ưu tiên. Khi gặp vật cản, robot chạy một đoạn lệnh cố định (**đi vòng theo 3 cạnh hình chữ nhật**) vì lúc đó dưới gầm không có đường để bám. Đoạn lệnh kết thúc bằng việc **tìm lại đường**: chạy ngang tới khi mắt giữa thấy đen, đi thêm 4 cm để trục bánh (tâm quay) nằm trên đường, rồi xoay về hướng cũ tới khi mắt giữa lại thấy vạch.\n\nNgưỡng khoảng cách không được quá lớn: siêu âm cũng \"thấy\" tường cuối sân. Ngưỡng 8 cm đủ để robot kịp quay trước khối, mà tường cuối sân chỉ lọt vào ngưỡng khi robot đã qua vạch đích.\n\nNói với học sinh: robot giống người đi bộ vừa nhìn vạch kẻ dưới chân, vừa nhìn phía trước. Thấy vật chắn đường thì bước vòng sang bên, đi qua rồi bước vào lại vạch kẻ.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "qua1",
+        "giua",
+        "qua2"
+      ],
+      "theoThuTu": true,
+      "moTa": "Robot vòng qua vật cản 1, trở lại đường, rồi vòng qua vật cản 2"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Robot dừng ngay trước vạch đích"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Vượt cả hai vật cản và dừng ở vạch đích"
+    },
+    {
+      "moTa": "Không chạm vật cản và tường",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Tới đích trong tối đa 85 giây",
+      "dieuKien": [
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 85
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Robot cần **hai giác quan**: mắt dò line nhìn xuống để bám đường, và **cảm biến siêu âm** nhìn phía trước để biết có vật cản. Quan sát bảng số đo: khi xe tới gần khối tím, khoảng cách phía trước giảm thế nào?",
+    {
+      "noiDung": "Trong vòng lặp bám vạch, hỏi thêm một câu **trước tiên**: **nếu** khoảng cách phía trước < 8 cm **thì** vòng qua vật cản, **không thì** bám vạch. Vòng qua = đi theo 3 cạnh của một hình chữ nhật bao quanh khối: **quay phải 90°**, đi sang ngang, **quay trái 90°**, đi dọc qua hẳn khối, **quay trái 90°**, rồi **chạy tới khi mắt giữa thấy đen** (đã về lại đường), đi 4 cm, rồi **xoay phải tới khi mắt giữa lại thấy đen** để xe nằm dọc theo đường.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải: **lặp cho đến khi** < trái < 65 **và** phải < 65 > (vạch đích) { **nếu** khoảng cách < 8 **thì** { dừng lại; nghỉ 0,3 giây; quay phải 90°; đi 30 cm; quay trái 90°; đi 53 cm; quay trái 90°; tốc độ 30 %; đi tới mãi; đợi đến khi giữa < 65; đi 4 cm; chạy bánh 20 % / -20 %; đợi đến khi giữa < 65 } **không thì** bám vạch như bài Ngã ba chữ T }; **dừng lại**. Vật cản thứ hai được xử lí bằng đúng đoạn lệnh đó vì nó nằm trong vòng lặp.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 150
+}
