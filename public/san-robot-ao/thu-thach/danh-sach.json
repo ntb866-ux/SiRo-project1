@@ -112,6 +112,17 @@
       "bai": [
         "08-thu-thach-co-ban/basic-1-tien-vao-o-xanh"
       ]
+    },
+    {
+      "id": "09-do-line-nang-cao",
+      "ten": "Chặng 7 · Dò line nâng cao",
+      "tenEn": "Stage 7 · Advanced line following",
+      "moTa": "Các map dò line dựng lại từ GEARS: đường đứt quãng và vật cản nằm trên đường, robot phải kết hợp mắt dò line với cảm biến siêu âm.",
+      "moTaEn": "Line following maps rebuilt from GEARS: gaps in the line and obstacles on the path, the robot combines line sensors with the ultrasonic sensor.",
+      "moKhoaTuanTu": false,
+      "bai": [
+        "09-do-line-nang-cao/obstacles2-vat-can-loi-bi-chan"
+      ]
     }
   ]
 }
