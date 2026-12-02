@@ -1,0 +1,56 @@
+{
+  "bai": "08-thu-thach-co-ban/maze-1-ghe-hai-o-xanh",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối \"đi … cm\" và \"quay … độ\" dùng con quay để tự sửa hướng, nên xe đi thẳng và quay đúng góc.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "nghi",
+      1
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "nghi",
+      1
+    ]
+  ],
+  "giaiThichCode": "Rẽ phải sang ô B1 và nghỉ 1 giây, rồi đi vòng lên ô B2 và rẽ trái vào ô A2 để tránh bức tường, nghỉ thêm 1 giây.",
+  "sao": 3
+}
