@@ -34,7 +34,7 @@
       "ten": "đường sau vật cản 3",
       "tenEn": "line after obstacle 3",
       "x": 0,
-      "y": 118,
+      "y": 112,
       "rong": 16,
       "dai": 16,
       "an": true
@@ -43,7 +43,7 @@
       "ten": "vạch đích",
       "tenEn": "finish line",
       "x": 0,
-      "y": 132,
+      "y": 120,
       "rong": 16,
       "dai": 14,
       "an": true
@@ -109,7 +109,7 @@
         {
           "type": "box",
           "position": [
-            -30,
+            -34,
             -123,
             10.0
           ],
@@ -126,7 +126,7 @@
         {
           "type": "box",
           "position": [
-            -30,
+            -34,
             -2,
             10.0
           ],
@@ -143,7 +143,7 @@
         {
           "type": "box",
           "position": [
-            -30,
+            -34,
             115,
             10.0
           ],
@@ -165,7 +165,7 @@
         {
           "type": "box",
           "position": [
-            30,
+            34,
             -123,
             10.0
           ],
@@ -182,7 +182,7 @@
         {
           "type": "box",
           "position": [
-            -30,
+            -34,
             -2,
             10.0
           ],
@@ -199,7 +199,7 @@
         {
           "type": "box",
           "position": [
-            -30,
+            -34,
             115,
             10.0
           ],
@@ -221,7 +221,7 @@
         {
           "type": "box",
           "position": [
-            -30,
+            -34,
             -123,
             10.0
           ],
@@ -238,7 +238,7 @@
         {
           "type": "box",
           "position": [
-            30,
+            34,
             -2,
             10.0
           ],
@@ -255,7 +255,7 @@
         {
           "type": "box",
           "position": [
-            -30,
+            -34,
             115,
             10.0
           ],
@@ -277,7 +277,7 @@
         {
           "type": "box",
           "position": [
-            30,
+            34,
             -123,
             10.0
           ],
@@ -294,7 +294,7 @@
         {
           "type": "box",
           "position": [
-            30,
+            34,
             -2,
             10.0
           ],
@@ -311,7 +311,7 @@
         {
           "type": "box",
           "position": [
-            -30,
+            -34,
             115,
             10.0
           ],
@@ -333,7 +333,7 @@
         {
           "type": "box",
           "position": [
-            -30,
+            -34,
             -123,
             10.0
           ],
@@ -350,7 +350,7 @@
         {
           "type": "box",
           "position": [
-            -30,
+            -34,
             -2,
             10.0
           ],
@@ -367,7 +367,7 @@
         {
           "type": "box",
           "position": [
-            30,
+            34,
             115,
             10.0
           ],
@@ -389,7 +389,7 @@
         {
           "type": "box",
           "position": [
-            30,
+            34,
             -123,
             10.0
           ],
@@ -406,7 +406,7 @@
         {
           "type": "box",
           "position": [
-            -30,
+            -34,
             -2,
             10.0
           ],
@@ -423,7 +423,7 @@
         {
           "type": "box",
           "position": [
-            30,
+            34,
             115,
             10.0
           ],
@@ -445,7 +445,7 @@
         {
           "type": "box",
           "position": [
-            -30,
+            -34,
             -123,
             10.0
           ],
@@ -462,7 +462,7 @@
         {
           "type": "box",
           "position": [
-            30,
+            34,
             -2,
             10.0
           ],
@@ -479,7 +479,7 @@
         {
           "type": "box",
           "position": [
-            30,
+            34,
             115,
             10.0
           ],
@@ -501,7 +501,7 @@
         {
           "type": "box",
           "position": [
-            30,
+            34,
             -123,
             10.0
           ],
@@ -518,7 +518,7 @@
         {
           "type": "box",
           "position": [
-            30,
+            34,
             -2,
             10.0
           ],
@@ -535,7 +535,7 @@
         {
           "type": "box",
           "position": [
-            30,
+            34,
             115,
             10.0
           ],
@@ -559,8 +559,8 @@
     "khoangCach"
   ],
   "nguong": 65,
-  "deBai": "Đường đen chạy thẳng lên, có một khúc lượn. **Ba vật cản** (khối tím 20 × 20 cm) nằm ngay trên đường. Cạnh mỗi vật cản có thêm một **khối chặn** ở bên trái hoặc bên phải, nên chỉ **một phía** đi vòng được:\n\n- vật cản 1: khối chặn nằm **trước** vật cản, sát chỗ xe dừng;\n- vật cản 2: khối chặn nằm **ngang** vật cản, khe giữa hai khối chỉ 5 cm;\n- vật cản 3: khối chặn nằm **sau** vật cản, chắn chỗ quay về đường.\n\nMỗi lần bấm ▶ Chạy, khối chặn có thể đổi bên. Robot phải **bám vạch**, dùng **cảm biến siêu âm** để phát hiện vật cản và tìm phía còn trống, vòng qua rồi **quay lại đường**, cuối cùng **dừng ở vạch đích** (thanh đen ngang trong ô vàng).",
-  "nguyenLi": "Bài ghép hai cảm biến. **Mắt dò line** (hồng ngoại) đo ánh sáng phản xạ từ mặt sân: nền trắng phản xạ nhiều, vạch đen hấp thụ gần hết. **Cảm biến siêu âm** phát xung âm thanh tần số 40 kHz và đo thời gian tiếng vọng quay về: khoảng cách = vận tốc âm (≈ 343 m/s) × thời gian ÷ 2.\n\nSiêu âm chỉ nhìn **phía trước** trong một hình nón hẹp (khoảng ±20°). Vì vậy muốn biết bên nào bị chặn, robot phải **quay mặt** về phía đó rồi đo. Khối chặn ngang hay sau vật cản không nằm ngay bên cạnh xe, nên robot phải **đi ngang một đoạn rồi nhìn lên** mới thấy nó. Đây là cách robot thật dò đường: mỗi lần đo chỉ trả lời một câu hỏi \"phía trước có gì không, cách bao xa\".\n\nNói với học sinh: siêu âm giống như dơi kêu rồi nghe tiếng vọng. Dơi phải quay đầu về hướng nào thì mới \"nghe\" được hướng đó.",
+  "deBai": "Đường đen chạy thẳng lên, có một khúc lượn. **Ba vật cản** (khối tím 20 × 20 cm) nằm ngay trên đường. Cạnh mỗi vật cản có thêm một **khối chặn** ở bên trái hoặc bên phải, nên chỉ **một phía** đi vòng được:\n\n- vật cản 1: khối chặn nằm **trước** vật cản, sát chỗ xe dừng;\n- vật cản 2: khối chặn nằm **ngang** vật cản, khe giữa hai khối chỉ 9 cm, xe không lọt;\n- vật cản 3: khối chặn nằm **sau** vật cản, chắn chỗ quay về đường.\n\nMỗi lần bấm ▶ Chạy, khối chặn có thể đổi bên. Robot phải **bám vạch**, dùng **cảm biến siêu âm** để phát hiện vật cản và tìm phía còn trống, vòng qua rồi **quay lại đường**, cuối cùng **dừng ở vạch đích** (thanh đen ngang trong ô vàng).",
+  "nguyenLi": "Bài ghép hai cảm biến. **Mắt dò line** (hồng ngoại) đo ánh sáng phản xạ từ mặt sân: nền trắng phản xạ nhiều, vạch đen hấp thụ gần hết. **Cảm biến siêu âm** phát xung âm thanh tần số 40 kHz và đo thời gian tiếng vọng quay về: khoảng cách = vận tốc âm (≈ 343 m/s) × thời gian ÷ 2.\n\nSiêu âm chỉ nhìn **phía trước** trong một hình nón hẹp (khoảng ±20°). Vì vậy muốn biết bên nào bị chặn, robot phải **quay mặt** về phía đó rồi đo. Khối chặn ngang hay sau vật cản không nằm ngay bên cạnh xe, nên robot phải **đi ngang một đoạn rồi nhìn lên** mới thấy nó. Sóng âm gặp mặt vật **nghiêng quá** (tia đi gần như song song với mặt, lệch hơn khoảng 45° so với phương vuông góc) thì phản xạ đi chỗ khác, không quay về cảm biến: cảm biến \"không thấy\" mặt đó. Vì vậy phải nhìn **thẳng vào** mặt khối chặn.\n\nĐây là cách robot thật dò đường: mỗi lần đo chỉ trả lời một câu hỏi \"phía trước có gì không, cách bao xa\".\n\nNói với học sinh: siêu âm giống như dơi kêu rồi nghe tiếng vọng. Dơi phải quay đầu về hướng nào thì mới \"nghe\" được hướng đó.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -601,9 +601,9 @@
     }
   ],
   "goiY": [
-    "Chia bài thành từng phần: **bám vạch cho tới khi** siêu âm đo được vật cản gần (dưới 12 cm), **vòng qua**, rồi lặp lại. Ba vật cản giống nhau nên phần này lặp 3 lần.",
+    "Chia bài thành từng phần: **bám vạch cho tới khi** siêu âm đo được vật cản gần (dưới 12 cm), **vòng qua**, rồi làm lại cho vật cản sau. Vật cản 2 và 3 giống nhau (khối chặn ở ngang hoặc sau vật cản) nên phần của chúng **lặp 2 lần**; vật cản 1 khác (khối chặn ở ngay cạnh xe) nên viết riêng.",
     {
-      "noiDung": "Làm sao biết bên nào trống? **Quay phải 90°** rồi đo: nếu khoảng cách rất nhỏ thì khối chặn ở ngay bên phải (vật cản 1). Nếu không, **đi ngang 25 cm**, **quay trái 90°** cho mặt hướng lên rồi đo lần nữa: còn dưới 50 cm nghĩa là khối chặn nằm phía trước (vật cản 2, 3), phải sang bên trái.",
+      "noiDung": "Làm sao biết bên nào trống? Ở **vật cản 1**, **quay phải 90°** rồi đo: dưới 24 cm là khối chặn ở ngay bên phải. Ở **vật cản 2, 3**: **đi lùi cho tới khi** khoảng cách > 16 cm, **quay phải 90°**, **đi ngang 25 cm**, **quay trái 90°** cho mặt hướng lên rồi đo: dưới 50 cm nghĩa là khối chặn nằm phía trước, phải sang bên trái: quay trái, đặt tốc độ 20 %, **đi tới mãi**, **đợi đến khi** mắt giữa < 65 (xe vừa băng qua vạch), **đi tới 25 cm**, quay phải.",
       "moSauLanThu": 1
     },
     {
@@ -611,7 +611,7 @@
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Vòng qua khi đã đứng đúng phía: **đi tới 60 cm** (qua hẳn vật cản: thân xe rộng gần 20 cm), quay về phía đường, đặt tốc độ 20 %, **đi tới mãi**, **đợi đến khi** mắt giữa < 65, **đi tới 2 cm** cho trục bánh tới vạch, quay lên rồi đặt lại tốc độ 50 %. Sau 3 vật cản: bám vạch **cho đến khi** mắt trái < 65 **và** mắt phải < 65 (vạch đích), **dừng lại**.",
+      "noiDung": "Vòng qua khi đã đứng đúng phía: **đi tới 60 cm** (qua hẳn vật cản), quay về phía đường, đặt tốc độ 20 %, **đi tới mãi**, **đợi đến khi** mắt giữa < 65, **dừng lại**, quay lên rồi đặt lại tốc độ 50 %. Đừng đi thêm: bên kia vạch có thể có khối chặn. Sau 3 vật cản: bám vạch **cho đến khi** mắt trái < 65 **và** mắt phải < 65 (vạch đích), **dừng lại**.",
       "moSauLanThu": 3
     }
   ],

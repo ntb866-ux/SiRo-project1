@@ -45,8 +45,253 @@
       "goc0"
     ],
     [
+      "nghi",
+      0.5
+    ],
+    [
+      "lapDen",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        12
+      ],
+      [
+        [
+          "neu",
+          [
+            "<",
+            [
+              "sang",
+              "TRAI"
+            ],
+            65
+          ],
+          [
+            [
+              "banh",
+              -12,
+              25
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "<",
+                [
+                  "sang",
+                  "PHAI"
+                ],
+                65
+              ],
+              [
+                [
+                  "banh",
+                  25,
+                  -12
+                ]
+              ],
+              [
+                [
+                  "banh",
+                  20,
+                  20
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "toc",
+      15
+    ],
+    [
+      "neu",
+      [
+        ">",
+        [
+          "goc"
+        ],
+        1
+      ],
+      [
+        [
+          "xoay",
+          "TRAI"
+        ],
+        [
+          "cho",
+          [
+            "<",
+            [
+              "goc"
+            ],
+            1
+          ]
+        ],
+        [
+          "dung"
+        ]
+      ]
+    ],
+    [
+      "neu",
+      [
+        "<",
+        [
+          "goc"
+        ],
+        -1
+      ],
+      [
+        [
+          "xoay",
+          "PHAI"
+        ],
+        [
+          "cho",
+          [
+            ">",
+            [
+              "goc"
+            ],
+            -1
+          ]
+        ],
+        [
+          "dung"
+        ]
+      ]
+    ],
+    [
+      "goc0"
+    ],
+    [
+      "toc",
+      50
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "neu",
+      [
+        ">",
+        [
+          "kc"
+        ],
+        24
+      ],
+      [
+        [
+          "di",
+          25
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          60
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "toc",
+          20
+        ],
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "<",
+            [
+              "sang",
+              "GIUA"
+            ],
+            65
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "toc",
+          50
+        ]
+      ],
+      [
+        [
+          "trai",
+          180
+        ],
+        [
+          "di",
+          25
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          60
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "toc",
+          20
+        ],
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "<",
+            [
+              "sang",
+              "GIUA"
+            ],
+            65
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "toc",
+          50
+        ]
+      ]
+    ],
+    [
       "lap",
-      3,
+      2,
       [
         [
           "lapDen",
@@ -178,7 +423,31 @@
           50
         ],
         [
+          "chayLui"
+        ],
+        [
+          "cho",
+          [
+            ">",
+            [
+              "kc"
+            ],
+            16
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
           "phai",
+          90
+        ],
+        [
+          "di",
+          25
+        ],
+        [
+          "trai",
           90
         ],
         [
@@ -188,124 +457,73 @@
             [
               "kc"
             ],
-            20
+            50
           ],
           [
             [
               "di",
-              25
+              60
             ],
             [
               "trai",
               90
             ],
             [
-              "neu",
+              "toc",
+              20
+            ],
+            [
+              "chay"
+            ],
+            [
+              "cho",
               [
-                ">",
+                "<",
                 [
-                  "kc"
+                  "sang",
+                  "GIUA"
                 ],
-                50
-              ],
-              [
-                [
-                  "di",
-                  60
-                ],
-                [
-                  "trai",
-                  90
-                ],
-                [
-                  "toc",
-                  20
-                ],
-                [
-                  "chay"
-                ],
-                [
-                  "cho",
-                  [
-                    "<",
-                    [
-                      "sang",
-                      "GIUA"
-                    ],
-                    65
-                  ]
-                ],
-                [
-                  "di",
-                  2
-                ],
-                [
-                  "phai",
-                  90
-                ],
-                [
-                  "toc",
-                  50
-                ]
-              ],
-              [
-                [
-                  "trai",
-                  90
-                ],
-                [
-                  "di",
-                  50
-                ],
-                [
-                  "phai",
-                  90
-                ],
-                [
-                  "di",
-                  60
-                ],
-                [
-                  "phai",
-                  90
-                ],
-                [
-                  "toc",
-                  20
-                ],
-                [
-                  "chay"
-                ],
-                [
-                  "cho",
-                  [
-                    "<",
-                    [
-                      "sang",
-                      "GIUA"
-                    ],
-                    65
-                  ]
-                ],
-                [
-                  "di",
-                  2
-                ],
-                [
-                  "trai",
-                  90
-                ],
-                [
-                  "toc",
-                  50
-                ]
+                65
               ]
+            ],
+            [
+              "dung"
+            ],
+            [
+              "phai",
+              90
+            ],
+            [
+              "toc",
+              50
             ]
           ],
           [
             [
               "trai",
-              180
+              90
+            ],
+            [
+              "toc",
+              20
+            ],
+            [
+              "chay"
+            ],
+            [
+              "cho",
+              [
+                "<",
+                [
+                  "sang",
+                  "GIUA"
+                ],
+                65
+              ]
+            ],
+            [
+              "toc",
+              50
             ],
             [
               "di",
@@ -342,8 +560,7 @@
               ]
             ],
             [
-              "di",
-              2
+              "dung"
             ],
             [
               "trai",
@@ -430,6 +647,6 @@
       "dung"
     ]
   ],
-  "giaiThichCode": "Vòng lặp ngoài chạy 3 lần, mỗi lần cho một vật cản: bám vạch tới khi siêu âm đo dưới 12 cm thì dừng. Vật cản 2 nằm ngay sau khúc lượn nên lúc dừng mũi xe có thể lệch 10–20°: xe xoay chậm tới khi con quay chỉ về 0 rồi đặt lại góc quay về 0, để các lần quay 90° sau tính từ hướng thẳng. Quay phải đo: dưới 20 cm là khối chặn ở ngay cạnh (vật cản 1) nên quay sang trái. Còn trống thì đi ngang 25 cm, quay mặt lên đo lần nữa: dưới 50 cm là khối chặn nằm ngang hoặc sau vật cản, nên đi ngang 50 cm sang bên trái. Đứng đúng phía rồi, xe đi dọc 60 cm qua vật cản (thân xe rộng, quay ngang ở chỗ chưa qua hẳn vật cản thì quệt vào nó), quay về phía đường, chạy chậm (20 %) tới khi mắt giữa thấy vạch, đi thêm 2 cm (xe còn trôi thêm khoảng 2 cm khi phanh) cho trục bánh tới vạch rồi quay lên. Khối \"đợi đến khi\" đọc cảm biến liên tục; nếu đặt \"đi tới mãi\" trong vòng lặp thì mỗi lần lặp khối này tốn 0,3 giây tăng tốc nên có thể lướt qua vạch. Sau 3 vật cản, bám vạch tới khi hai mắt ngoài cùng thấy đen (vạch đích) thì dừng.",
+  "giaiThichCode": "Mỗi vật cản: bám vạch tới khi siêu âm đo dưới 12 cm thì dừng, xoay chậm tới khi con quay chỉ về 0 rồi đặt lại góc quay về 0 (vật cản 2 nằm ngay sau khúc lượn nên lúc dừng mũi xe có thể lệch 10–20°; thẳng lại thì các lần quay 90° sau mới đúng hướng). Vật cản 1: quay phải đo, dưới 24 cm là khối chặn ở ngay cạnh nên quay sang trái; trống thì đi ngang 25 cm sang phải. Vật cản 2, 3 (vòng lặp 2 lần): lùi tới khi cách vật cản hơn 16 cm (đứng xa ra để lúc quay mặt lên bên cạnh không quệt khối chặn), đi ngang 25 cm sang phải, quay mặt lên đo: dưới 50 cm là khối chặn nằm ngang hoặc sau vật cản, nên quay trái chạy sang bên kia, lấy vạch làm mốc: băng qua vạch thì đi thêm 25 cm (chỗ xe dừng trước vật cản 2 lệch theo khúc lượn, đi đúng 50 cm thì có khi sát tường). Đứng đúng phía rồi, xe đi dọc 60 cm qua hẳn vật cản, quay về phía đường, chạy chậm (20 %) tới khi mắt giữa thấy vạch thì dừng rồi quay lên; không đi thêm vì ở vật cản 3 khối chặn bên kia vạch chỉ cách vạch 19 cm mà mũi xe dài 13,6 cm. Khối \"đợi đến khi\" đọc cảm biến liên tục; nếu đặt \"đi tới mãi\" trong vòng lặp thì mỗi lần lặp khối này tốn 0,3 giây tăng tốc nên có thể lướt qua vạch. Sau 3 vật cản, bám vạch tới khi hai mắt ngoài cùng thấy đen (vạch đích) thì dừng.",
   "sao": 3
 }
