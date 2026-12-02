@@ -59,7 +59,7 @@ function dsMau() {
       }, process.env.SIRO_THU || null);
       await page.waitForTimeout(800);
       await page.evaluate(() => SRA.chay());
-      await page.waitForFunction(() => SRA.ketQuaCuoi, null, { timeout: 400000, polling: 500 });
+      await page.waitForFunction(() => SRA.ketQuaCuoi, null, { timeout: 700000, polling: 500 });
       const kq = await page.evaluate(() => {
         const k = SRA.ketQuaCuoi;
         const vt = SRA.world.viTriRobot();

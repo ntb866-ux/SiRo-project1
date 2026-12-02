@@ -1,0 +1,883 @@
+{
+  "tieuDe": "Vật cản và mép sàn",
+  "tieuDeEn": "Obstacles and the edge of the world",
+  "san": "gears-obstacles3",
+  "robot": "do-line",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -165,
+    "goc": 0
+  },
+  "vung": {
+    "dich": {
+      "ten": "cuối đường",
+      "tenEn": "end of the line",
+      "x": 0,
+      "y": 165,
+      "rong": 30,
+      "dai": 24,
+      "mau": "vang"
+    },
+    "vuc1": {
+      "ten": "khoảng trống cạnh khúc vật cản 1",
+      "tenEn": "the gap beside the obstacle 1 section",
+      "x": -37.5,
+      "y": -130.0,
+      "rong": 45,
+      "dai": 20,
+      "an": true
+    },
+    "vuc2": {
+      "ten": "khoảng trống cạnh khúc vật cản 2",
+      "tenEn": "the gap beside the obstacle 2 section",
+      "x": -37.5,
+      "y": -50.0,
+      "rong": 45,
+      "dai": 20,
+      "an": true
+    },
+    "vuc3": {
+      "ten": "khoảng trống cạnh khúc vật cản 3",
+      "tenEn": "the gap beside the obstacle 3 section",
+      "x": -37.5,
+      "y": 135.0,
+      "rong": 45,
+      "dai": 90,
+      "an": true
+    },
+    "vuc4": {
+      "ten": "khoảng trống sau cuối sân",
+      "tenEn": "the gap past the end of the field",
+      "x": 0,
+      "y": 200,
+      "rong": 120,
+      "dai": 40,
+      "an": true
+    }
+  },
+  "bienThe": [
+    {
+      "ten": "sàn rộng ở bên phải, phải, phải",
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            35,
+            -130.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            35,
+            -50.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            35,
+            135.0,
+            -5
+          ],
+          "size": [
+            100,
+            90,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        }
+      ],
+      "vung": {
+        "vuc1": {
+          "x": -37.5,
+          "y": -130.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc2": {
+          "x": -37.5,
+          "y": -50.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc3": {
+          "x": -37.5,
+          "y": 135.0,
+          "rong": 45,
+          "dai": 90
+        }
+      }
+    },
+    {
+      "ten": "sàn rộng ở bên phải, phải, trái",
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            35,
+            -130.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            35,
+            -50.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            -35,
+            135.0,
+            -5
+          ],
+          "size": [
+            100,
+            90,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        }
+      ],
+      "vung": {
+        "vuc1": {
+          "x": -37.5,
+          "y": -130.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc2": {
+          "x": -37.5,
+          "y": -50.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc3": {
+          "x": 37.5,
+          "y": 135.0,
+          "rong": 45,
+          "dai": 90
+        }
+      }
+    },
+    {
+      "ten": "sàn rộng ở bên phải, trái, phải",
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            35,
+            -130.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            -35,
+            -50.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            35,
+            135.0,
+            -5
+          ],
+          "size": [
+            100,
+            90,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        }
+      ],
+      "vung": {
+        "vuc1": {
+          "x": -37.5,
+          "y": -130.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc2": {
+          "x": 37.5,
+          "y": -50.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc3": {
+          "x": -37.5,
+          "y": 135.0,
+          "rong": 45,
+          "dai": 90
+        }
+      }
+    },
+    {
+      "ten": "sàn rộng ở bên phải, trái, trái",
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            35,
+            -130.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            -35,
+            -50.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            -35,
+            135.0,
+            -5
+          ],
+          "size": [
+            100,
+            90,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        }
+      ],
+      "vung": {
+        "vuc1": {
+          "x": -37.5,
+          "y": -130.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc2": {
+          "x": 37.5,
+          "y": -50.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc3": {
+          "x": 37.5,
+          "y": 135.0,
+          "rong": 45,
+          "dai": 90
+        }
+      }
+    },
+    {
+      "ten": "sàn rộng ở bên trái, phải, phải",
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -35,
+            -130.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            35,
+            -50.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            35,
+            135.0,
+            -5
+          ],
+          "size": [
+            100,
+            90,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        }
+      ],
+      "vung": {
+        "vuc1": {
+          "x": 37.5,
+          "y": -130.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc2": {
+          "x": -37.5,
+          "y": -50.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc3": {
+          "x": -37.5,
+          "y": 135.0,
+          "rong": 45,
+          "dai": 90
+        }
+      }
+    },
+    {
+      "ten": "sàn rộng ở bên trái, phải, trái",
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -35,
+            -130.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            35,
+            -50.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            -35,
+            135.0,
+            -5
+          ],
+          "size": [
+            100,
+            90,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        }
+      ],
+      "vung": {
+        "vuc1": {
+          "x": 37.5,
+          "y": -130.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc2": {
+          "x": -37.5,
+          "y": -50.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc3": {
+          "x": 37.5,
+          "y": 135.0,
+          "rong": 45,
+          "dai": 90
+        }
+      }
+    },
+    {
+      "ten": "sàn rộng ở bên trái, trái, phải",
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -35,
+            -130.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            -35,
+            -50.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            35,
+            135.0,
+            -5
+          ],
+          "size": [
+            100,
+            90,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        }
+      ],
+      "vung": {
+        "vuc1": {
+          "x": 37.5,
+          "y": -130.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc2": {
+          "x": 37.5,
+          "y": -50.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc3": {
+          "x": -37.5,
+          "y": 135.0,
+          "rong": 45,
+          "dai": 90
+        }
+      }
+    },
+    {
+      "ten": "sàn rộng ở bên trái, trái, trái",
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -35,
+            -130.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            -35,
+            -50.0,
+            -5
+          ],
+          "size": [
+            100,
+            20,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        },
+        {
+          "type": "box",
+          "position": [
+            -35,
+            135.0,
+            -5
+          ],
+          "size": [
+            100,
+            90,
+            10
+          ],
+          "color": "#F2F2EE",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": true,
+          "laserDetection": "invisible",
+          "ultrasonicDetection": "invisible"
+        }
+      ],
+      "vung": {
+        "vuc1": {
+          "x": 37.5,
+          "y": -130.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc2": {
+          "x": 37.5,
+          "y": -50.0,
+          "rong": 45,
+          "dai": 20
+        },
+        "vuc3": {
+          "x": 37.5,
+          "y": 135.0,
+          "rong": 45,
+          "dai": 90
+        }
+      }
+    }
+  ],
+  "soDo": [
+    "doSangTrai",
+    "doSangGiua",
+    "doSangPhai"
+  ],
+  "nguong": 65,
+  "hienTiaDo": true,
+  "deBai": "Sân này **không có tường**: mặt sàn ghép từ các tấm, ra ngoài tấm là **khoảng trống**, xe đi ra đó thì rơi.\n\nĐường đen chạy thẳng, có **ba hộp** chắn ngay trên đường. Xe phải dò theo đường, gặp hộp thì **vòng qua** rồi bắt lại đường. Ở chỗ có hộp, sàn **lệch** sang một bên: một bên đường rộng, bên kia chỉ còn **15 cm** sàn. Mỗi lần bấm ▶ Chạy, sàn có thể lệch sang bên khác.\n\nTới **cuối đường** (ô vàng) thì **dừng lại**, đừng chạy tiếp kẻo rơi khỏi sân.",
+  "nguyenLi": "**Siêu âm** đo khoảng cách tới vật phía trước bằng thời gian tiếng vang: khi số đo nhỏ hơn khoảng 15 cm là có vật cản, phải rời đường để vòng qua.\n\n**Mắt dò line** (TCRT5000) chiếu tia hồng ngoại xuống sàn và đo phần ánh sáng dội lại. Vạch đen hút ánh sáng nên số đo nhỏ. Ra khỏi mép sàn thì bên dưới mắt **không có gì** để dội lại, số đo gần 0, còn tối hơn cả vạch đen. Đây là cách robot hút bụi thật nhận ra mép cầu thang (\"cảm biến chống rơi\"). Lúc vòng qua hộp, xe đi ở chỗ không có vạch, nên mắt nào bỗng thấy tối là xe đang ở **mép sàn**: lùi lại và vòng phía bên kia.\n\nCuối đường, vạch hết nhưng sàn vẫn còn: cả ba mắt cùng thấy **sáng** là dấu hiệu dừng.\n\nNói với học sinh: robot \"nhìn\" sàn bằng mắt dưới gầm. Thấy đen là vạch, thấy đen ở chỗ không có vạch là vực, thấy trắng hết là hết đường.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Robot dừng ở cuối đường (ô vàng)"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": "vuc1",
+      "moTa": "Không rơi khỏi sàn ở khúc vật cản 1"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": "vuc2",
+      "moTa": "Không rơi khỏi sàn ở khúc vật cản 2"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": "vuc3",
+      "moTa": "Không rơi khỏi sàn ở khúc vật cản 3"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": "vuc4",
+      "moTa": "Không chạy quá cuối sân"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Vòng qua 3 vật cản, không rơi, dừng ở cuối đường"
+    },
+    {
+      "moTa": "Không chạm vật cản lần nào",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng cả 3 mắt dò line (trái, giữa, phải)",
+      "dieuKien": [
+        {
+          "loai": "dungCamBien",
+          "toiThieu": 3
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Chương trình chính vẫn là bám vạch. Thêm một câu hỏi trong mỗi vòng lặp: **siêu âm có thấy vật cản gần không?** Có thì vòng qua, không thì bám vạch tiếp.",
+    {
+      "noiDung": "Vòng qua hộp theo hình chữ U vuông: quay 90°, đi ngang 25 cm, quay lại hướng cũ, đi thẳng qua hộp, quay về phía đường, chạy tới khi mắt giữa thấy vạch, đi thêm 12 cm (mắt dưới mũi nằm trước trục bánh 12 cm) rồi quay lại hướng cũ. Lúc đi thẳng qua hộp, hãy **đi từng đoạn 2 cm** và sau mỗi đoạn xem mắt dò: mắt nào tối là xe đang ở mép sàn. Đi đoạn dài hơn thì bi tự do ở đầu xe có thể đã ra khỏi sàn trước khi xe kịp thấy.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải: **lặp cho đến khi** cả ba mắt > 65 { **nếu** khoảng cách < 15 **thì** [vòng qua hộp] **không thì** [bám vạch] }; **dừng lại**. Vòng qua hộp: dùng biến **bên** (1 = phải, -1 = trái) và biến **xong**. Lặp đến khi xong = 1: quay về phía **bên** 90°, đi 25 cm, quay ngược 90°; đặt **d** = 0; lặp đến khi d ≥ 60 hoặc có mắt < 65 { đi 2 cm; d tăng 2 }; nếu d ≥ 60 thì xong = 1, không thì lùi d cm, quay về phía đường, đi 25 cm, quay lại hướng cũ, đổi **bên** = -**bên**. Xong thì quay về phía đường, chạy tới khi mắt giữa < 65, đi 12 cm, quay lại hướng cũ. Cả ba mắt cùng sáng thì chưa chắc đã hết đường: quay phải 15° xem lại, rồi quay trái 30° xem lại; vẫn sáng hết mới dừng.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 480
+}

@@ -690,3 +690,104 @@ khi bắt đầu
 
 Lái tỉ lệ: lặp đến khi tường còn dưới 20 cm, mỗi vòng cho bánh trái chạy 40 − 2 × góc %, bánh phải 40 + 2 × góc %. Xe lệch phải (góc dương) thì bánh phải nhanh hơn, xe lái về trái; lệch càng nhiều lái càng mạnh, về đúng hướng thì hai bánh bằng nhau.
 
+## Chặng 6 · Thử thách cơ bản
+
+### Tiến vào ô xanh
+
+`08-thu-thach-co-ban/basic-1-tien-vao-o-xanh` · sân `gears-basic-1` · code mẫu đạt **3 sao** · 1 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" dùng con quay để tự sửa hướng, nên xe đi thẳng vào giữa ô.
+
+```
+khi bắt đầu
+    đi tới 25 cm
+```
+
+Robot đứng giữa một ô, ô xanh là ô ngay phía trước, cách 25 cm: một khối "đi tới 25 cm".
+
+## Chặng 7 · Dò line nâng cao
+
+### Vật cản và mép sàn
+
+`09-do-line-nang-cao/obstacles3-vat-can-va-mep-san` · sân `gears-obstacles3` · code mẫu đạt **3 sao** · 121 khối
+
+**Xe: Xe ba mắt dưới mũi và siêu âm.** siêu âm trên giá mũi; mắt dò line dưới mũi (x = -2 cm); mắt dò line dưới mũi (x = 0 cm); mắt dò line dưới mũi (x = 2 cm); con quay trên nắp.
+
+Ba mắt dò line trên thanh dưới mũi, cách nhau 2 cm (vạch rộng 2 cm luôn nằm dưới ít nhất một mắt), trước trục bánh 12 cm. Mắt dưới mũi đi trước bi tự do (bi ở trước trục 10,5 cm): xe thấy mép sàn trước khi bi rơi ra ngoài. Mắt dưới gầm nằm sau bi nên khi nó thấy mép sàn thì bi đã hẫng, xe chúi mũi xuống. Siêu âm trên giá phía mũi, nhìn thẳng trước, thấy hộp chắn đường từ xa. Con quay giúp khối "đi … cm" và "quay … độ" đi thẳng, quay đúng góc khi vòng qua hộp.
+
+```
+khi bắt đầu
+    đặt bên = 1
+    đặt hết đường = 0
+    lặp đến khi (hết đường = 1)
+        nếu (khoảng cách < 15) thì
+            dừng lại
+            đi lùi 10 cm
+            đặt xong = 0
+            lặp đến khi (xong = 1)
+                nếu (bên = 1) thì
+                    quay phải 90 độ
+                không thì
+                    quay trái 90 độ
+                đi tới 25 cm
+                nếu (bên = 1) thì
+                    quay trái 90 độ
+                không thì
+                    quay phải 90 độ
+                đặt d = 0
+                lặp đến khi ((d > 69) hoặc ((độ sáng trái < 65) hoặc ((độ sáng giữa < 65) hoặc (độ sáng phải < 65))))
+                    đi tới 2 cm
+                    thay đổi d thêm 2
+                nếu (d > 69) thì
+                    đặt xong = 1
+                không thì
+                    đi lùi d cm
+                    nếu (bên = 1) thì
+                        quay trái 90 độ
+                    không thì
+                        quay phải 90 độ
+                    đi tới 25 cm
+                    nếu (bên = 1) thì
+                        quay phải 90 độ
+                    không thì
+                        quay trái 90 độ
+                    đặt bên = (bên * -1)
+            nếu (bên = 1) thì
+                quay trái 90 độ
+            không thì
+                quay phải 90 độ
+            lặp đến khi (độ sáng giữa < 65)
+                chạy bánh trái 20 % bánh phải 20 %
+            đi tới 12 cm
+            nếu (bên = 1) thì
+                quay phải 90 độ
+            không thì
+                quay trái 90 độ
+            dừng lại
+            chờ 0,3 giây
+        không thì
+            nếu (độ sáng trái > 65) và (độ sáng giữa > 65) và (độ sáng phải > 65) thì
+                dừng lại
+                quay phải 15 độ
+                chờ 0,2 giây
+                nếu (độ sáng trái > 65) và (độ sáng giữa > 65) và (độ sáng phải > 65) thì
+                    quay trái 30 độ
+                    chờ 0,2 giây
+                    nếu (độ sáng trái > 65) và (độ sáng giữa > 65) và (độ sáng phải > 65) thì
+                        quay phải 15 độ
+                        đặt hết đường = 1
+            không thì
+                nếu (độ sáng trái < 65) thì
+                    chạy bánh trái -12 % bánh phải 25 %
+                không thì
+                    nếu (độ sáng phải < 65) thì
+                        chạy bánh trái 25 % bánh phải -12 %
+                    không thì
+                        chạy bánh trái 20 % bánh phải 20 %
+    dừng lại
+```
+
+Vòng lặp chính bám vạch bằng ba mắt cho tới khi cả ba mắt cùng thấy sáng (hết đường). Siêu âm đo dưới 15 cm thì vòng qua hộp hình chữ U, thử bên phải trước: đi ngang 25 cm, rồi đi thẳng từng đoạn 2 cm tới 60 cm. Đang đi mà có mắt thấy tối thì đó là mép sàn (chỗ này không có vạch): lùi về, sang bên kia (biến **bên** đổi dấu) rồi thử lại. Qua hộp rồi thì quay về phía đường, chạy tới khi mắt giữa thấy vạch, đi thêm 12 cm cho trục bánh nằm trên vạch và quay lại hướng cũ. Cả ba mắt cùng sáng thì xe ngoái phải 15°, trái 30° tìm vạch; không thấy mới là hết đường và dừng.
+

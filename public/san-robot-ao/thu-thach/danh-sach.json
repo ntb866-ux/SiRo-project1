@@ -112,6 +112,17 @@
       "bai": [
         "08-thu-thach-co-ban/basic-1-tien-vao-o-xanh"
       ]
+    },
+    {
+      "id": "09-do-line-nang-cao",
+      "ten": "Chặng 7 · Dò line nâng cao",
+      "tenEn": "Stage 7 · Advanced line following",
+      "moTa": "Dò line trên những sân khó của GEARS: đường đứt quãng, vật cản chắn đường, mép sàn không có tường.",
+      "moTaEn": "Line following on the hard GEARS fields: broken lines, obstacles on the line, floors with no walls.",
+      "moKhoaTuanTu": false,
+      "bai": [
+        "09-do-line-nang-cao/obstacles3-vat-can-va-mep-san"
+      ]
     }
   ]
 }
