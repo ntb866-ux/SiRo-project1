@@ -690,3 +690,61 @@ khi bắt đầu
 
 Lái tỉ lệ: lặp đến khi tường còn dưới 20 cm, mỗi vòng cho bánh trái chạy 40 − 2 × góc %, bánh phải 40 + 2 × góc %. Xe lệch phải (góc dương) thì bánh phải nhanh hơn, xe lái về trái; lệch càng nhiều lái càng mạnh, về đúng hướng thì hai bánh bằng nhau.
 
+## Chặng 6 · Thử thách cơ bản
+
+### Tiến vào ô xanh
+
+`08-thu-thach-co-ban/basic-1-tien-vao-o-xanh` · sân `gears-basic-1` · code mẫu đạt **3 sao** · 1 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" dùng con quay để tự sửa hướng, nên xe đi thẳng vào giữa ô.
+
+```
+khi bắt đầu
+    đi tới 25 cm
+```
+
+Robot đứng giữa một ô, ô xanh là ô ngay phía trước, cách 25 cm: một khối "đi tới 25 cm".
+
+### Mê cung 1: ghé hai ô xanh
+
+`08-thu-thach-co-ban/maze-1-ghe-hai-o-xanh` · sân `gears-maze-1` · code mẫu đạt **3 sao** · 8 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" và "quay … độ" dùng con quay để tự sửa hướng, nên xe đi thẳng và quay đúng góc.
+
+```
+khi bắt đầu
+    quay phải 90 độ
+    đi tới 50 cm
+    chờ 1 giây
+    quay trái 90 độ
+    đi tới 50 cm
+    quay trái 90 độ
+    đi tới 50 cm
+    chờ 1 giây
+```
+
+Rẽ phải sang ô B1 và nghỉ 1 giây, rồi đi vòng lên ô B2 và rẽ trái vào ô A2 để tránh bức tường, nghỉ thêm 1 giây.
+
+### Đỏ sang trái, xanh sang phải
+
+`08-thu-thach-co-ban/conditions-2-do-trai-xanh-phai` · sân `gears-basic-1` · code mẫu đạt **3 sao** · 5 khối
+
+**Xe: Xe một cảm biến màu dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Một cảm biến màu TCS34725 dưới gầm, giữa hai bánh: xe đứng ở tâm sân là cảm biến nằm ngay trên ô màu, đọc được màu mà không cần nhích xe. Cảm biến có đèn LED trắng và đo riêng ba kênh đỏ, lục, lam nên phân biệt được đỏ với xanh lá (mắt dò line hồng ngoại không làm được). Con quay trên nắp giúp quay đúng 90°.
+
+```
+khi bắt đầu
+    nếu mắt giữa thấy RED thì
+        quay trái 90 độ
+    không thì
+        quay phải 90 độ
+    đi tới 25 cm
+```
+
+Nếu cảm biến thấy đỏ thì quay trái 90°, không thì (ô xanh) quay phải 90°; sau đó đi tới 25 cm vào giữa ô xanh. Bước đi chung cho hai nhánh nên viết một lần sau khối nếu.
+
