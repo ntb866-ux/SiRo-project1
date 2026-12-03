@@ -91,6 +91,17 @@
       ]
     },
     {
+      "id": "09-do-line-nang-cao",
+      "ten": "Chặng 7 · Dò line nâng cao",
+      "tenEn": "Stage 7 · Advanced line following",
+      "moTa": "Các sân dò line của GEARS: vạch đứt, vật cản chắn đường. Robot phải tự xử lí khi mất vạch.",
+      "moTaEn": "GEARS line following maps: broken lines and obstacles in the way. The robot has to cope when it loses the line.",
+      "moKhoaTuanTu": false,
+      "bai": [
+        "09-do-line-nang-cao/gaps1-vach-dut"
+      ]
+    },
+    {
       "id": "06-gyro",
       "ten": "Chặng 5 · Con quay (gyro)",
       "tenEn": "Stage 5 · Gyro",
@@ -111,6 +122,7 @@
       "moKhoaTuanTu": false,
       "bai": [
         "08-thu-thach-co-ban/basic-1-tien-vao-o-xanh",
+        "08-thu-thach-co-ban/sleep-1-dung-chan-bon-o",
         "08-thu-thach-co-ban/maze-1-ghe-hai-o-xanh",
         "08-thu-thach-co-ban/dungeon-1-cau-da-bac-thang"
       ]

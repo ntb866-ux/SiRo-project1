@@ -1,0 +1,132 @@
+{
+  "tieuDe": "Vạch đứt: qua các khoảng hở",
+  "tieuDeEn": "Broken line: cross the gaps",
+  "san": "gears-gaps1",
+  "robot": "do-line",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -85,
+    "goc": 0
+  },
+  "vung": {
+    "kt1": {
+      "ten": "qua 3 khoảng hở 5 cm",
+      "tenEn": "past the three 5 cm gaps",
+      "x": 0,
+      "y": -3,
+      "rong": 24,
+      "dai": 6,
+      "an": true
+    },
+    "kt2": {
+      "ten": "qua khoảng hở 10 cm thứ nhất",
+      "tenEn": "past the first 10 cm gap",
+      "x": 0,
+      "y": 17,
+      "rong": 24,
+      "dai": 6,
+      "an": true
+    },
+    "kt3": {
+      "ten": "qua khoảng hở 10 cm thứ hai",
+      "tenEn": "past the second 10 cm gap",
+      "x": 0,
+      "y": 33,
+      "rong": 24,
+      "dai": 6,
+      "an": true
+    },
+    "dich": {
+      "ten": "vạch đích",
+      "tenEn": "finish line",
+      "x": 0,
+      "y": 81,
+      "rong": 24,
+      "dai": 16,
+      "an": true
+    },
+    "leTrai": {
+      "ten": "lề trái (lạc khỏi đường)",
+      "tenEn": "left margin (off the line)",
+      "x": -32,
+      "y": 0,
+      "rong": 36,
+      "dai": 200,
+      "an": true
+    },
+    "lePhai": {
+      "ten": "lề phải (lạc khỏi đường)",
+      "tenEn": "right margin (off the line)",
+      "x": 32,
+      "y": 0,
+      "rong": 36,
+      "dai": 200,
+      "an": true
+    }
+  },
+  "soDo": [
+    "doSangTrai",
+    "doSangGiua",
+    "doSangPhai"
+  ],
+  "nguong": 65,
+  "deBai": "Đường đen này **bị đứt** nhiều chỗ: ba khoảng hở 5 cm, hai khoảng hở **10 cm**, xen giữa là hai khúc lượn. Robot dò đường ba mắt phải đi hết đường, **qua mọi khoảng hở**, và dừng ở **vạch đích** (thanh ngang trong ô vàng).\n\nThử trước: chạy chương trình bám vạch của bài 6 trên sân này vài lần. Tới khoảng hở, robot làm gì? Vì sao có lượt qua được, có lượt không?",
+  "nguyenLi": "Chương trình bám vạch kiểu \"nếu … không thì nếu …\" chỉ nói robot phải làm gì khi **một mắt thấy đen**. Ở khoảng hở cả ba mắt đều thấy trắng, không nhánh nào đúng, nên robot cứ **giữ lệnh cũ**: lệnh cũ là \"quay trái\" thì robot quay vòng tại chỗ; lệnh cũ là \"đi thẳng\" mà xe đang chéo thì xe trôi khỏi đường. Lượt nào qua được là nhờ may. Cách xử lí: thêm nhánh cuối \"**không thì** (cả ba mắt trắng) **đi thẳng**\". Robot giữ hướng vừa có và lướt qua khoảng hở; khi vạch hiện lại dưới gầm, các nhánh bám vạch tiếp tục làm việc.\n\nĐi thẳng qua được là nhờ **quán tính hướng**: ngay trước khoảng hở robot đang bám một đoạn thẳng, nên hướng xe gần trùng hướng vạch. Lệch 10° thì sau 10 cm xe trôi ngang khoảng 10 × tan 10° ≈ 1,8 cm, vẫn nằm trong tầm hai mắt ngoài (cách mắt giữa 3 cm). Khoảng hở càng dài hoặc hướng lệch càng nhiều thì càng dễ trượt khỏi vạch: đó là lí do bản khó (Gaps 2) có khoảng hở rộng hơn.\n\nMột điều nữa: mỗi lần đọc cảm biến mất một chút thời gian (khoảng 1/40 giây). Nếu điều kiện vòng lặp và từng khối \"nếu\" đều tự đọc lại cảm biến thì mỗi vòng mất gấp đôi thời gian; lệnh quay cũ được giữ lâu hơn, xe lắc mạnh hơn, và lúc tới khoảng hở hướng xe có thể lệch tới 20°: sau 10 cm xe trôi ngang 3,6 cm, ra khỏi tầm mắt. Vì vậy chương trình mẫu **đọc mỗi mắt một lần** mỗi vòng, lưu vào biến \"trái\", \"phải\", rồi mọi phép so sánh dùng biến. Vòng lặp nhanh hơn thì robot phản ứng sớm hơn: đây là ý tưởng **tần số lấy mẫu** của mọi bộ điều khiển.\n\nVạch đích là thanh ngang (dày 4 cm) nên hai mắt ngoài **cùng** thấy đen, điều không bao giờ xảy ra trên đường rộng 2 cm. Robot lặp bám vạch **cho đến khi** gặp dấu hiệu đó thì dừng.\n\nNói với học sinh: giống như đi trên vạch kẻ đường bị mờ: mất vạch thì cứ **đi thẳng theo hướng đang đi**, đừng quay đầu tìm, vài bước sau sẽ gặp lại vạch.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "kt1",
+        "kt2",
+        "kt3"
+      ],
+      "theoThuTu": true,
+      "moTa": "Robot đi theo đường qua mọi khoảng hở"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Robot dừng ngay trước vạch đích"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Qua mọi khoảng hở và dừng ở vạch đích"
+    },
+    {
+      "moTa": "Không lạc khỏi đường (cách vạch quá 14 cm)",
+      "dieuKien": [
+        {
+          "loai": "khongVaoVung",
+          "vung": "leTrai"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "lePhai"
+        }
+      ]
+    },
+    {
+      "moTa": "Tới đích trong tối đa 30 giây",
+      "dieuKien": [
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 30
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Quan sát bảng số đo khi robot tới khoảng hở: cả ba mắt đọc khoảng bao nhiêu? Trong chương trình bám vạch, nhánh nào chạy khi cả ba mắt cùng thấy trắng?",
+    {
+      "noiDung": "Thêm nhánh **không thì** cuối cùng vào khối \"nếu … không thì nếu …\": khi cả ba mắt đều trắng thì **chạy bánh 20 % / 20 %** (đi thẳng). Bọc tất cả trong **lặp cho đến khi** < mắt trái < 65 **và** mắt phải < 65 > (gặp vạch đích), rồi **dừng lại**. Robot vẫn lắc mạnh và đôi khi lạc? Đọc mắt trái, mắt phải **một lần** mỗi vòng vào hai biến rồi so sánh biến: vòng lặp nhanh gấp đôi. Ngưỡng là **65**: mắt nằm ngay mép vạch đọc khoảng 60.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải: **đặt** trái = độ sáng mắt trái, **đặt** phải = độ sáng mắt phải; **lặp cho đến khi** < trái < 65 **và** phải < 65 > { **nếu** trái < 65 **thì** chạy bánh -12 % / 25 % **không thì nếu** phải < 65 **thì** chạy bánh 25 % / -12 % **không thì** chạy bánh 20 % / 20 %; **đặt** lại trái, phải từ hai mắt }; **dừng lại**.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}
