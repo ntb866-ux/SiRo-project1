@@ -1,15 +1,13 @@
 {
   "worldName": "custom",
   "tenSan": "Hầm ngục: cầu đá bậc thang",
-  "moTaSan": "Bảy phiến đá 25 × 25 cm treo trên vực, nối thành cây cầu hình bậc thang: sang phải 2 ô, lên 2 ô, sang phải 2 ô. Không có sàn ở chỗ khác: đi lệch khỏi phiến đá là rơi xuống vực. Chuyển từ map \"Basic: Dungeon 1\" của GEARS. Gốc tọa độ (0, 0) ở phiến đá giữa cầu.",
+  "moTaSan": "Bảy phiến đá 25 × 25 cm treo trên vực, nối thành cây cầu hình bậc thang: sang phải 2 ô, lên 2 ô, sang phải 2 ô. Không có sàn ở chỗ khác: đi lệch khỏi phiến đá là rơi xuống vực. Chuyển từ map \"Basic: Dungeon 1\" của GEARS. Gốc tọa độ (0, 0) ở phiến đá xuất phát (mặt sân).",
   "options": {
-    "imageURL": "",
-    "groundType": "none",
+    "imageURL": "san-robot-ao/san/gears-dungeon-1/o-da.png",
+    "groundType": "box",
     "imageScale": 1,
     "uScale": 1,
     "vScale": 1,
-    "groundLength": 150,
-    "groundWidth": 100,
     "wall": false,
     "groundFriction": 1,
     "groundRestitution": 0,
@@ -19,97 +17,7 @@
       {
         "type": "box",
         "position": [
-          -50,
-          -25,
-          -5
-        ],
-        "rotationMode": "degrees",
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "size": [
           25,
-          25,
-          10
-        ],
-        "color": "#80E680",
-        "imageType": "top",
-        "imageURL": "san-robot-ao/san/gears-dungeon-1/o-da.png",
-        "uScale": 1,
-        "vScale": 1,
-        "physicsOptions": {
-          "friction": 1
-        },
-        "receiveShadows": true,
-        "castShadows": false,
-        "isPickable": true
-      },
-      {
-        "type": "box",
-        "position": [
-          -25,
-          -25,
-          -5
-        ],
-        "rotationMode": "degrees",
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "size": [
-          25,
-          25,
-          10
-        ],
-        "color": "#80E680",
-        "imageType": "top",
-        "imageURL": "san-robot-ao/san/gears-dungeon-1/o-da.png",
-        "uScale": 1,
-        "vScale": 1,
-        "physicsOptions": {
-          "friction": 1
-        },
-        "receiveShadows": true,
-        "castShadows": false,
-        "isPickable": true
-      },
-      {
-        "type": "box",
-        "position": [
-          0,
-          -25,
-          -5
-        ],
-        "rotationMode": "degrees",
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "size": [
-          25,
-          25,
-          10
-        ],
-        "color": "#80E680",
-        "imageType": "top",
-        "imageURL": "san-robot-ao/san/gears-dungeon-1/o-da.png",
-        "uScale": 1,
-        "vScale": 1,
-        "physicsOptions": {
-          "friction": 1
-        },
-        "receiveShadows": true,
-        "castShadows": false,
-        "isPickable": true
-      },
-      {
-        "type": "box",
-        "position": [
-          0,
           0,
           -5
         ],
@@ -139,38 +47,8 @@
       {
         "type": "box",
         "position": [
+          50,
           0,
-          25,
-          -5
-        ],
-        "rotationMode": "degrees",
-        "rotation": [
-          0,
-          0,
-          0
-        ],
-        "size": [
-          25,
-          25,
-          10
-        ],
-        "color": "#80E680",
-        "imageType": "top",
-        "imageURL": "san-robot-ao/san/gears-dungeon-1/o-da.png",
-        "uScale": 1,
-        "vScale": 1,
-        "physicsOptions": {
-          "friction": 1
-        },
-        "receiveShadows": true,
-        "castShadows": false,
-        "isPickable": true
-      },
-      {
-        "type": "box",
-        "position": [
-          25,
-          25,
           -5
         ],
         "rotationMode": "degrees",
@@ -201,6 +79,96 @@
         "position": [
           50,
           25,
+          -5
+        ],
+        "rotationMode": "degrees",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "color": "#80E680",
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-1/o-da.png",
+        "uScale": 1,
+        "vScale": 1,
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false,
+        "isPickable": true
+      },
+      {
+        "type": "box",
+        "position": [
+          50,
+          50,
+          -5
+        ],
+        "rotationMode": "degrees",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "color": "#80E680",
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-1/o-da.png",
+        "uScale": 1,
+        "vScale": 1,
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false,
+        "isPickable": true
+      },
+      {
+        "type": "box",
+        "position": [
+          75,
+          50,
+          -5
+        ],
+        "rotationMode": "degrees",
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "color": "#80E680",
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-1/o-da.png",
+        "uScale": 1,
+        "vScale": 1,
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false,
+        "isPickable": true
+      },
+      {
+        "type": "box",
+        "position": [
+          100,
+          50,
           -5
         ],
         "rotationMode": "degrees",

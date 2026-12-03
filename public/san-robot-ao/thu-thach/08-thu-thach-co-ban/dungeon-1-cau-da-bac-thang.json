@@ -5,16 +5,16 @@
   "robot": "co-ban",
   "cheDo": "co-ban",
   "viTriBatDau": {
-    "x": -50,
-    "y": -25,
+    "x": 0,
+    "y": 0,
     "goc": 0
   },
   "vung": {
     "dich": {
       "ten": "cửa ra (ô xanh)",
       "tenEn": "exit (green tile)",
-      "x": 50,
-      "y": 25,
+      "x": 100,
+      "y": 50,
       "rong": 25,
       "dai": 25,
       "mau": "xanh"
@@ -22,6 +22,13 @@
   },
   "deBai": "Robot đứng trên phiến đá đầu cầu, mặt hướng **lên trên**. Cây cầu gồm các phiến đá vuông, mỗi phiến rộng **25 cm**, treo trên vực sâu. Ngoài các phiến đá **không có sàn**: đi lệch một chút là robot rơi xuống vực.\n\nHãy cho robot đi theo cây cầu: **sang phải 2 phiến**, **lên 2 phiến**, rồi **sang phải 2 phiến**, và **dừng trên phiến đá xanh** ở cửa ra.",
   "nguyenLi": "Robot hai bánh đổi hướng bằng cách **quay tại chỗ**: hai bánh quay ngược chiều nhau nên tâm trục bánh gần như đứng yên, chỉ hướng thay đổi. Vì vậy đường đi gấp khúc được tách thành các đoạn **đi thẳng** và các lần **quay 90°**, và thứ tự lệnh quan trọng như thứ tự bước trong một công thức. Quãng đường mỗi đoạn = số phiến × 25 cm. Sai số nhỏ cộng dồn qua từng đoạn (quay lệch 5° rồi đi 50 cm là lệch ngang 50 × sin 5° ≈ 4,4 cm), nên trên cây cầu hẹp robot phải quay thật đúng góc.\n\nNói với học sinh: giống như chỉ đường cho bạn bịt mắt đi trên cầu khỉ: \"quay phải, bước 2 bước, quay trái, bước 2 bước…\". Nói sai một câu hay đảo thứ tự là bạn rơi xuống nước.",
+  "dayVuc": -15,
+  "khungNhin": {
+    "x": 50,
+    "y": 25,
+    "rong": 150,
+    "dai": 100
+  },
   "mucTieu": [
     {
       "loai": "dungTrongVung",

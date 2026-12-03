@@ -17,7 +17,7 @@ GOC = os.path.join(os.path.dirname(__file__), '..', '..', 'public', 'san-robot-a
 TEN_SAN = 'gears-dungeon-1'
 MA_BAI = '08-thu-thach-co-ban/dungeon-1-cau-da-bac-thang'
 O = 25                                   # cạnh ô đá (cm)
-DX, DY = -50, -25                        # dời map gốc về giữa sân
+DX, DY = 0, 0                            # giữ nguyên tọa độ GEARS (ô xuất phát là mặt sân, ở gốc tọa độ)
 GOC_O = [(0, 0), (25, 0), (50, 0), (50, 25), (50, 50), (75, 50), (100, 50)]   # tọa độ gốc GEARS
 O_DA = [(x + DX, y + DY) for x, y in GOC_O]
 BAT_DAU, DICH = O_DA[0], O_DA[-1]
@@ -64,16 +64,15 @@ def tao_san():
     os.makedirs(thu, exist_ok=True)
     ve_o_da(random.Random(1)).save(os.path.join(thu, 'o-da.png'))
     anh = 'san-robot-ao/san/%s/o-da.png' % TEN_SAN
-    objs = [vat_o(x, y, anh) for x, y in O_DA]
+    objs = [vat_o(x, y, anh) for x, y in O_DA[1:]]      # ô đầu là mặt sân
     world = {
         'worldName': 'custom',
         'tenSan': 'Hầm ngục: cầu đá bậc thang',
         'moTaSan': 'Bảy phiến đá 25 × 25 cm treo trên vực, nối thành cây cầu hình bậc thang: sang phải 2 ô, lên 2 ô, '
                    'sang phải 2 ô. Không có sàn ở chỗ khác: đi lệch khỏi phiến đá là rơi xuống vực. '
-                   'Chuyển từ map "Basic: Dungeon 1" của GEARS. Gốc tọa độ (0, 0) ở phiến đá giữa cầu.',
+                   'Chuyển từ map "Basic: Dungeon 1" của GEARS. Gốc tọa độ (0, 0) ở phiến đá xuất phát (mặt sân).',
         'options': {
-            'imageURL': '', 'groundType': 'none', 'imageScale': 1, 'uScale': 1, 'vScale': 1,
-            'groundLength': 150, 'groundWidth': 100,
+            'imageURL': anh, 'groundType': 'box', 'imageScale': 1, 'uScale': 1, 'vScale': 1,
             'wall': False, 'groundFriction': 1, 'groundRestitution': 0,
             'timer': 'none', 'startPos': 'center', 'objects': objs,
         },
@@ -121,6 +120,8 @@ def tao_bai():
                     'là lệch ngang 50 × sin 5° ≈ 4,4 cm), nên trên cây cầu hẹp robot phải quay thật đúng góc.\n\n'
                     'Nói với học sinh: giống như chỉ đường cho bạn bịt mắt đi trên cầu khỉ: "quay phải, bước 2 bước, '
                     'quay trái, bước 2 bước…". Nói sai một câu hay đảo thứ tự là bạn rơi xuống nước.',
+        'dayVuc': -15,
+        'khungNhin': {'x': 50, 'y': 25, 'rong': 150, 'dai': 100},
         'mucTieu': [{'loai': 'dungTrongVung', 'vung': 'dich'}],
         'sao': [
             {'moTa': 'Đi hết cây cầu, dừng trên phiến đá xanh, không rơi xuống vực'},
