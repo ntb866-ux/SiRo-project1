@@ -1,0 +1,60 @@
+{
+  "bai": "08-thu-thach-co-ban/sleep-1-dung-chan-bon-o",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối \"đi … cm\" và \"quay … độ\" dùng con quay để tự sửa hướng, nên xe đi thẳng và quay đúng góc.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "di",
+      25
+    ],
+    [
+      "nghi",
+      1
+    ],
+    [
+      "di",
+      25
+    ],
+    [
+      "nghi",
+      1
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      25
+    ],
+    [
+      "nghi",
+      1
+    ],
+    [
+      "di",
+      25
+    ],
+    [
+      "nghi",
+      1
+    ]
+  ],
+  "giaiThichCode": "Mỗi lần tới một ô thì đợi 1 giây cho robot đứng yên trong ô rồi mới đi tiếp. Tới ô 2 thì quay phải 90 độ để đi sang ô 3 và ô 4.",
+  "sao": 3
+}

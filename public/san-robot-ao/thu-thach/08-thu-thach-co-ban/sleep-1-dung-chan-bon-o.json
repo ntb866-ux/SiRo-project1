@@ -1,0 +1,49 @@
+{
+  "tieuDe": "Dừng chân ở bốn ô",
+  "tieuDeEn": "Stop at four boxes",
+  "nguonGoc": "Phỏng theo map Basic: Sleep 1 trong bộ Challenges của GEARS (GearsBot, GPL v3).",
+  "san": "gears-sleep-1",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": { "x": 0, "y": 0, "goc": 0 },
+  "vung": {
+    "o1": { "ten": "ô 1", "tenEn": "box 1", "x": 0, "y": 25, "rong": 25, "dai": 25, "mau": "do" },
+    "o2": { "ten": "ô 2", "tenEn": "box 2", "x": 0, "y": 50, "rong": 25, "dai": 25, "mau": "do" },
+    "o3": { "ten": "ô 3", "tenEn": "box 3", "x": 25, "y": 50, "rong": 25, "dai": 25, "mau": "do" },
+    "o4": { "ten": "ô 4", "tenEn": "box 4", "x": 50, "y": 50, "rong": 25, "dai": 25, "mau": "do" }
+  },
+  "deBai": "Robot đưa thư xuất phát ở ô giữa sân, mặt hướng lên trên. Bốn ô đỏ là bốn nhà nhận thư, mỗi ô rộng 25 cm.\n\nHãy cho robot đi **lần lượt qua ô 1, ô 2, ô 3, ô 4** và **dừng hẳn trong mỗi ô ít nhất 1 giây** (để người nhận kịp lấy thư) rồi mới đi tiếp.\n\nÔ đổi **vàng** khi robot vào, đổi **xanh** khi robot đã dừng đủ 1 giây. Khối **đợi … giây** nằm trong nhóm **Điều khiển**.",
+  "nguyenLi": "Khối **đợi 1 giây** không ra lệnh gì cho bánh xe: chương trình chỉ đứng chờ, đồng hồ trong bộ điều khiển đếm đủ 1 giây rồi mới đọc lệnh tiếp theo. Khối **đi … cm** đã phanh bánh lại khi tới nơi, nên trong lúc chờ robot đứng yên: vận tốc bằng 0, vị trí không đổi theo thời gian. Không có khối đợi thì lệnh sau chạy ngay, robot chỉ lướt qua ô.\n\nNói với học sinh: robot làm việc theo từng lệnh, rất nhanh. Muốn nó đứng lại một lúc thì phải ra lệnh \"đứng chờ\", giống như đếm \"một, hai\" trước khi bước tiếp.",
+  "mucTieu": [
+    {
+      "loai": "dungLaiTrongCacVung",
+      "vung": ["o1", "o2", "o3", "o4"],
+      "giay": 1,
+      "theoThuTu": true,
+      "moTa": "Dừng ít nhất 1 giây lần lượt trong ô 1, ô 2, ô 3, ô 4"
+    }
+  ],
+  "sao": [
+    { "moTa": "Dừng đủ 1 giây ở cả bốn ô, đúng thứ tự" },
+    {
+      "moTa": "Không chạm tường, tối đa 30 giây",
+      "dieuKien": [ { "loai": "khongChamTuong" }, { "loai": "thoiGianDuoi", "giay": 30 } ]
+    },
+    {
+      "moTa": "Chỉ dùng 9 khối lệnh",
+      "dieuKien": [ { "loai": "soKhoiToiDa", "khoi": 9 } ]
+    }
+  ],
+  "goiY": [
+    "Đếm ô trên lưới: từ ô xuất phát lên ô 1 là 1 ô (25 cm), ô 1 lên ô 2 thêm 1 ô nữa.",
+    {
+      "noiDung": "Mỗi lần tới một ô, đặt ngay một khối **đợi 1 giây** (nhóm Điều khiển) trước khi đi tiếp. Tới ô 2 thì quay phải 90 độ rồi mới đi sang ô 3.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 9 khối: **đi tới 25 cm**, **đợi 1 giây**, **đi tới 25 cm**, **đợi 1 giây**, **quay phải 90 độ**, **đi tới 25 cm**, **đợi 1 giây**, **đi tới 25 cm**, **đợi 1 giây**.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}
