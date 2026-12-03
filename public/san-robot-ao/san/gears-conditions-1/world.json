@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Sân rẽ theo màu (GEARS Conditions 1)",
+  "moTaSan": "Sân trắng 100 × 100 cm, lưới 25 cm. Ô đích hiện ở phía trước hoặc bên phải chỗ xuất phát; ô xanh dưới xe cho biết đích ở đâu.",
+  "options": {
+    "imageURL": "san-robot-ao/san/gears-conditions-1/nen.png",
+    "groundType": "box",
+    "imageScale": 1,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

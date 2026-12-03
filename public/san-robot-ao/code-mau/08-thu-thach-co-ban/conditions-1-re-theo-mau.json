@@ -1,0 +1,48 @@
+{
+  "bai": "08-thu-thach-co-ban/conditions-1-re-theo-mau",
+  "tenXe": "Xe một cảm biến màu dưới gầm",
+  "giaiThichXe": "Một cảm biến màu TCS34725 dưới gầm, ngay giữa hai bánh, để lúc xuất phát cảm biến nằm đúng giữa ô xanh (nếu có). Cảm biến có đèn LED trắng chiếu xuống sân và đo riêng ba kênh đỏ, lục, lam nên nhận ra màu xanh lá. Con quay trên nắp giúp quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#2e7d32"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "neu",
+      [
+        "mau",
+        "GIUA",
+        "GREEN"
+      ],
+      [
+        [
+          "phai",
+          90
+        ]
+      ]
+    ],
+    [
+      "di",
+      25
+    ]
+  ],
+  "giaiThichCode": "Nếu cảm biến giữa thấy xanh lá (ô đích ở bên phải) thì quay phải 90°; không thấy thì giữ hướng. Sau đó đi tới 25 cm vào giữa ô đích. Hai đường chỉ khác nhau ở cú rẽ nên chỉ cần một khối \"nếu\" không có \"không thì\".",
+  "sao": 3
+}
