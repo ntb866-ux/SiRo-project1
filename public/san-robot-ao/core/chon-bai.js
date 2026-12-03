@@ -1,4 +1,4 @@
-// Sân Robot Ảo – trang chọn bài: đọc thu-thach/danh-sach.json và từng tệp bài,
+// Sân Robot Ảo – trang chọn bài: đọc mục lục (core/danh-sach.js) và từng tệp bài,
 // hiện các chặng, số sao đã đạt và khóa bài nếu chặng yêu cầu làm theo thứ tự.
 // Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
 //
@@ -60,7 +60,7 @@
     let $ds = document.getElementById('danhSach');
     let danhSach;
     try {
-      danhSach = await docJSON('thu-thach/danh-sach.json');
+      danhSach = await SRADanhSach.doc('thu-thach/');
     } catch (e) {
       $ds.innerHTML = '<p class="loi">' + sraT('Không tải được danh sách bài: ', 'Could not load the lesson list: ') + an(e.message) + '</p>';
       return;

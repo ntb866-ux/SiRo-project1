@@ -1,0 +1,8 @@
+{
+  "thuTu": 60,
+  "ten": "Chặng 4 · Cảm biến màu",
+  "tenEn": "Stage 4 · Color sensor",
+  "moTa": "Robot nhìn xuống sân: dừng ở vạch, đếm vạch, nhận màu để rẽ, dò theo đường đen và qua các ngã rẽ.",
+  "moTaEn": "The robot looks down at the field: stop at a line, count lines, recognise colors to turn, follow a black line and get through junctions.",
+  "moKhoaTuanTu": false
+}

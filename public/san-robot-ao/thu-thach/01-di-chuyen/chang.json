@@ -1,0 +1,8 @@
+{
+  "thuTu": 10,
+  "ten": "Chặng 1 · Di chuyển",
+  "tenEn": "Stage 1 · Movement",
+  "moTa": "Làm quen với robot: tiến, lùi, quay và đo quãng đường trên lưới tọa độ.",
+  "moTaEn": "Get to know the robot: forward, backward, turning and measuring distance on a coordinate grid.",
+  "moKhoaTuanTu": false
+}

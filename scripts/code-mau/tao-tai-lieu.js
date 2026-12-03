@@ -67,9 +67,9 @@ function camBien(x) {
   return ds.length ? ds.join('; ') : 'không gắn cảm biến';
 }
 
-const dm = JSON.parse(fs.readFileSync(path.join(GOC, 'thu-thach/danh-sach.json'), 'utf8'));
+const dm = require(path.join(GOC, 'core/danh-sach.js')).docTuODia(path.join(GOC, 'thu-thach'));
 let md = '# Kho code mẫu cho xe lắp mô-đun\n\n' +
-  'Tệp này sinh tự động bằng `node scripts/code-mau/tao-tai-lieu.js` từ các tệp `public/san-robot-ao/code-mau/<mã-bài>.json`. Sửa tệp JSON rồi chạy lại lệnh, đừng sửa tay tệp này.\n\n' +
+  'Tệp này sinh tự động bằng `node scripts/code-mau/tao-tai-lieu.js` từ các tệp `public/san-robot-ao/code-mau/<mã-bài>.json`. Đừng sửa tay tệp này. PR thêm bài cũng đừng commit tệp này: sau khi gộp vào master, GitHub Actions tự chạy lại lệnh và commit (tránh xung đột giữa các PR chạy song song).\n\n' +
   '## Dùng trong lớp\n\n' +
   'Mọi bài chạy bằng xe lắp mô-đun (kiểu mBot); robot cũ của GEARS đã bỏ. Mỗi bài lắp xe theo cách lắp ghi bên dưới. Dưới đề bài có mục **Xe của bài** giải thích vì sao lắp như vậy.\n\n' +
   '- Nút **Mở code mẫu** lắp lại xe đúng như xe của mẫu (cảm biến đúng chỗ, đúng cổng; bỏ chỗ đã sửa trên bảng lắp ráp) rồi nạp chương trình mẫu vào vùng khối (thay chương trình đang có). Kiểm tra: `node scripts/code-mau/kiem-tra-nut-code-mau.js`.\n' +

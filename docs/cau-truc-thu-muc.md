@@ -46,8 +46,9 @@ public/
     │   ├── bong-da/               (G13, dựa trên world_Football.js có sẵn)
     │   └── ban-bong/              (G14, dựa trên world_Paintball.js có sẵn)
     ├── thu-thach/
-    │   ├── danh-sach.json         Mục lục: chặng, thứ tự bài, bài nào mở khóa bài nào
+    │   ├── (danh-sach.json)       Mục lục sinh lúc deploy, không có trong git (core/danh-sach.js)
     │   ├── 01-di-chuyen/
+    │   │   ├── chang.json         Tên, mô tả, "thuTu" của chặng
     │   │   ├── 01-tien-toi-o-dich.json
     │   │   ├── 02-tien-lui-chinh-xac.json
     │   │   └── 03-quay-90-do.json

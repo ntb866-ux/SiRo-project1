@@ -1,12 +1,12 @@
 # Cách thêm một bài thử thách mới
 
-Tài liệu cho người viết bài (giáo viên và các gói G4–G9). Cách chọn tiêu chí, đặt ngưỡng và thiết kế ba sao: xem [huong-dan-dat-tieu-chi.md](huong-dan-dat-tieu-chi.md). Thêm bài **không cần sửa mã JS**: chỉ cần một tệp JSON cho bài và một dòng trong mục lục.
+Tài liệu cho người viết bài (giáo viên và các gói G4–G9). Cách chọn tiêu chí, đặt ngưỡng và thiết kế ba sao: xem [huong-dan-dat-tieu-chi.md](huong-dan-dat-tieu-chi.md). Thêm bài **không cần sửa mã JS** và **không sửa tệp dùng chung nào**: chỉ thêm tệp mới, nên nhiều PR thêm bài chạy song song không xung đột với nhau.
 
 ## 1. Ba bước
 
 1. **Chọn sân** trong `public/san-robot-ao/san/`. Hiện có `luoi-toa-do` (200 × 200 cm, lưới 8 × 8 ô, mỗi ô 25 cm). Cần sân mới thì xem mục 5.
 2. **Viết tệp bài** `public/san-robot-ao/thu-thach/<chặng>/<số>-<tên-bài>.json`, ví dụ `01-di-chuyen/02-lui-ve-cho-cu.json`. Tên viết thường, không dấu, nối bằng gạch ngang.
-3. **Thêm mã bài vào mục lục** `public/san-robot-ao/thu-thach/danh-sach.json`, đúng chặng, đúng thứ tự. Mã bài là đường dẫn bỏ `.json`: `01-di-chuyen/02-lui-ve-cho-cu`.
+3. **Ghi thứ tự bài** bằng trường `"thuTu"` ngay trong tệp bài (số nguyên, bài nhỏ hơn đứng trước). Các bài cũ đánh 10, 20, 30…, nên chen giữa thì chọn số ở giữa (ví dụ 25), thêm cuối thì lấy số lớn nhất + 10. Không có tệp mục lục chung để sửa: trang chọn bài tự dựng mục lục từ các thư mục (mục 6). Mã bài là đường dẫn bỏ `.json`: `01-di-chuyen/02-lui-ve-cho-cu`.
 
 Mở thử: `http://localhost:1337/san-robot-ao/` (chạy `python -m http.server 1337` trong `public/`), hoặc mở thẳng bài: `http://localhost:1337/index.html?baiTap=01-di-chuyen/02-lui-ve-cho-cu`.
 
@@ -25,6 +25,7 @@ Bài mẫu đầy đủ: [`thu-thach/01-di-chuyen/01-tien-toi-o-dich.json`](../p
 | Trường | Bắt buộc | Ý nghĩa |
 |---|---|---|
 | `tieuDe` | có | Tên bài hiện trên trang chọn bài và khung đề. |
+| `thuTu` | có | Vị trí của bài trong chặng (số, nhỏ đứng trước). Xem mục 6. |
 | `tieuDeEn` | không | Tên bài tiếng Anh, hiện khi giao diện không phải tiếng Việt. Vùng (`vung`) có thể thêm `tenEn`, điều kiện có `tenKhoi` có thể thêm `tenKhoiEn`. |
 | `san` | có | Tên thư mục sân trong `san/`. |
 | `robot` | nên có | Tên tệp robot trong `robots/` (không có `.json`), ví dụ `co-ban`. Chưa có tệp đó thì dùng robot mặc định của GEARS. |
@@ -116,23 +117,33 @@ Mỗi sân một thư mục `san/<tên-sân>/`:
 
 Cách nhanh: dựng sân bằng menu Worlds → Custom của GEARS, lưu ra tệp, đổi `imageURL` về ảnh trong repo.
 
-## 6. Mục lục `danh-sach.json`
+## 6. Mục lục: mỗi chặng một thư mục, mỗi bài tự ghi thứ tự
+
+Không có tệp mục lục chung. Mỗi chặng là một thư mục trong `thu-thach/`, có tệp `chang.json`:
 
 ```json
 {
-  "chang": [
-    {
-      "id": "01-di-chuyen",
-      "ten": "Chặng 1 · Di chuyển",
-      "moTa": "Làm quen với robot…",
-      "moKhoaTuanTu": false,
-      "bai": ["01-di-chuyen/01-tien-toi-o-dich", "01-di-chuyen/02-…"]
-    }
-  ]
+  "thuTu": 10,
+  "ten": "Chặng 1 · Di chuyển",
+  "tenEn": "Stage 1 · Movement",
+  "moTa": "Làm quen với robot…",
+  "moTaEn": "Get to know the robot…",
+  "moKhoaTuanTu": false
 }
 ```
 
-`moKhoaTuanTu: true` thì bài sau chỉ mở khi bài trước đạt ít nhất 1 sao. Giáo viên mở hết bằng `san-robot-ao/?moKhoa=1`. Nút "Bài tiếp theo" sau khi đạt đi theo thứ tự trong tệp này.
+- Chặng xếp theo `thuTu` trong `chang.json` (10, 20, 30…). Chặng mới: tạo thư mục và `chang.json`, chọn `thuTu` theo chỗ muốn chen vào.
+- Bài trong chặng xếp theo `thuTu` trong tệp bài. Hai bài trùng `thuTu` thì xếp theo tên tệp, không lỗi, nhưng lệnh kiểm tra (và GitHub Actions trên PR) sẽ cảnh báo.
+- Xem mục lục dựng ra: `node scripts/thu-thach/tao-danh-sach.js`.
+- Trên GitHub Pages, bước deploy chạy `node scripts/thu-thach/tao-danh-sach.js --ghi` để sinh `thu-thach/danh-sach.json` (tệp sinh ra, có trong `.gitignore`). Chạy ở máy bằng `python3 -m http.server` thì trang tự đọc trang liệt kê thư mục của máy chủ, không phải chạy lệnh gì. Mã dựng mục lục: `core/danh-sach.js`.
+
+`moKhoaTuanTu: true` thì bài sau chỉ mở khi bài trước đạt ít nhất 1 sao. Giáo viên mở hết bằng `san-robot-ao/?moKhoa=1`. Nút "Bài tiếp theo" sau khi đạt đi theo thứ tự này.
+
+**Những tệp chung PR thêm bài không được sửa** (để các PR song song không xung đột):
+
+- Mục lục: đã bỏ, dùng `thuTu` như trên.
+- Lời giải kiểm tra: viết vào tệp riêng `scripts/thu-thach/loi-giai/<chặng>/<bài>.js` (`module.exports = [ … ]`), đừng thêm vào bảng `CA` trong `kiem-tra-bai.js`.
+- `docs/code-mau-xe-lap-rap.md`: tệp sinh ra; sau khi gộp vào master, GitHub Actions tự sinh lại. Chạy `node scripts/code-mau/tao-tai-lieu.js` ở máy để xem thử thì được, nhưng đừng commit thay đổi của tệp đó.
 
 ## 7. Tiến độ lưu ở đâu
 

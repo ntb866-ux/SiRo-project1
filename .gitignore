@@ -1,2 +1,5 @@
 tools
 scss/.sass-cache
+# Mục lục bài sinh ra lúc deploy (scripts/thu-thach/tao-danh-sach.js), không sửa tay
+public/san-robot-ao/thu-thach/danh-sach.json
+__pycache__/

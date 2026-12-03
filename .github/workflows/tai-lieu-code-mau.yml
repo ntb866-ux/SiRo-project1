@@ -1,0 +1,39 @@
+name: Sinh tài liệu code mẫu
+
+# docs/code-mau-xe-lap-rap.md là tệp sinh ra. PR thêm bài không sửa nó (sẽ xung đột với nhau);
+# sau khi gộp vào master, bước này chạy lại lệnh sinh và tự commit nếu có thay đổi.
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'public/san-robot-ao/code-mau/**'
+      - 'public/san-robot-ao/thu-thach/**'
+      - 'public/san-robot-ao/core/code-mau.js'
+      - 'scripts/code-mau/tao-tai-lieu.js'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tai-lieu-code-mau
+  cancel-in-progress: false
+
+jobs:
+  sinh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/code-mau/tao-tai-lieu.js
+      - name: Commit nếu tài liệu đổi
+        run: |
+          if git diff --quiet docs/code-mau-xe-lap-rap.md; then echo "Không đổi"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add docs/code-mau-xe-lap-rap.md
+          git commit -m "Sinh lại tài liệu code mẫu"
+          git pull --rebase origin master
+          git push origin HEAD:master

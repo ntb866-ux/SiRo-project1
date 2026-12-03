@@ -1,0 +1,8 @@
+{
+  "thuTu": 30,
+  "ten": "Chặng 2 · Hiệu chỉnh động cơ",
+  "tenEn": "Stage 2 · Motor calibration",
+  "moTa": "Đo chu vi bánh, chỉnh góc quay, so bánh to và bánh nhỏ, bù motor yếu, chạy đúng tốc độ: robot thật không bao giờ hoàn hảo.",
+  "moTaEn": "Measure wheel circumference, tune turn angles, compare big and small wheels, make up for a weak motor, hit an exact speed: real robots are never perfect.",
+  "moKhoaTuanTu": false
+}

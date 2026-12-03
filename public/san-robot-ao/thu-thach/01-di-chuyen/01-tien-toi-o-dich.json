@@ -1,6 +1,7 @@
 {
   "tieuDe": "Tiến tới ô đích",
   "tieuDeEn": "Drive to the target square",
+  "thuTu": 10,
   "san": "luoi-toa-do",
   "robot": "co-ban",
   "cheDo": "co-ban",

@@ -2,6 +2,8 @@
 // Cần: web server phục vụ thư mục public ở cổng 1337 (cd public && python3 -m http.server 1337)
 //       và Playwright.
 // Chạy: node scripts/thu-thach/kiem-tra-bai.js [mã-bài ...]
+const fs = require('fs');
+const path = require('path');
 const { chromium } = require('playwright');
 
 const URL = process.env.SIRO_URL || 'http://localhost:1337/index.html';
@@ -19,6 +21,11 @@ const ROBOT = process.env.SIRO_ROBOT ? '&robot=' + process.env.SIRO_ROBOT : '';
 // ['lapDenKhiGan', cm, [...]] lặp cho đến khi khoảng cách phía trước < cm,
 // ['neuGocDuong', [...nếu], [...nếu không]],
 // ['demBanh', vòng] quay phải bằng cách đếm vòng bánh (move_tank_for 50 %, −50 %).
+//
+// BÀI MỚI: đừng thêm vào bảng CA dưới đây (bảng chung, các PR thêm bài song song sẽ xung đột).
+// Viết lời giải vào tệp riêng scripts/thu-thach/loi-giai/<chặng>/<bài>.js:
+//   module.exports = [ { ten: 'đúng', sao: 3, ma: [['di', 100]] }, … ];
+// Lệnh tự đọc mọi tệp trong thư mục đó.
 const CA = {
   '01-di-chuyen/01-tien-toi-o-dich': [
     { ten: 'đúng', sao: 3, ma: [['di', 100]] },
@@ -117,6 +124,22 @@ const CA = {
     { ten: 'lặp 3 lần', sao: 0, ma: [['lap', 3, [['di', 100], ['phai', 90]]]] },
   ],
 };
+
+// Lời giải để riêng từng bài: loi-giai/<chặng>/<bài>.js
+(function docLoiGiai() {
+  const THU = path.join(__dirname, 'loi-giai');
+  if (!fs.existsSync(THU)) return;
+  for (const chang of fs.readdirSync(THU).sort()) {
+    const thuChang = path.join(THU, chang);
+    if (!fs.statSync(thuChang).isDirectory()) continue;
+    for (const tep of fs.readdirSync(thuChang).sort()) {
+      if (!tep.endsWith('.js')) continue;
+      const ma = chang + '/' + tep.slice(0, -3);
+      if (CA[ma]) throw new Error('Lời giải ' + ma + ' có cả trong bảng CA lẫn loi-giai/');
+      CA[ma] = require(path.join(thuChang, tep));
+    }
+  }
+})();
 
 function so(ten, v) {
   return '<value name="' + ten + '"><shadow type="math_number"><field name="NUM">' + v + '</field></shadow></value>';
