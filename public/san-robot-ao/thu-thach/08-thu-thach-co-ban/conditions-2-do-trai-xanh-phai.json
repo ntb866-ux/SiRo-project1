@@ -1,0 +1,164 @@
+{
+  "tieuDe": "Đỏ sang trái, xanh sang phải",
+  "tieuDeEn": "Red goes left, green goes right",
+  "san": "gears-basic-1",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            0,
+            0.05
+          ],
+          "size": [
+            25,
+            25,
+            0.1
+          ],
+          "color": "#E53935",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -25,
+          "y": 0
+        },
+        "giuaDich": {
+          "x": -25,
+          "y": 0
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            0,
+            0.05
+          ],
+          "size": [
+            25,
+            25,
+            0.1
+          ],
+          "color": "#2E9E44",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 25,
+          "y": 0
+        },
+        "giuaDich": {
+          "x": 25,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "vung": {
+    "dich": {
+      "ten": "ô xanh (đích)",
+      "tenEn": "green square (goal)",
+      "x": -25,
+      "y": 0,
+      "rong": 25,
+      "dai": 25,
+      "mau": "xanh"
+    },
+    "giuaDich": {
+      "ten": "giữa ô xanh",
+      "tenEn": "centre of the green square",
+      "x": -25,
+      "y": 0,
+      "rong": 12,
+      "dai": 12,
+      "an": true
+    }
+  },
+  "soDo": [
+    "mauGiua"
+  ],
+  "deBai": "Robot đứng trên một **ô màu** giữa sân, mặt hướng lên trên. Ô xanh (đích) nằm **sát bên trái hoặc sát bên phải** robot, và đổi chỗ ngẫu nhiên mỗi lần bấm Chạy.\n\nMàu của ô dưới robot cho biết đích ở đâu: ô **đỏ** thì đích ở **bên trái**, ô **xanh lá** thì đích ở **bên phải**. Hãy cho robot **nhìn màu rồi quyết định** rẽ bên nào, đi vào ô xanh và dừng bên trong.\n\nMỗi ô của lưới rộng 25 cm.",
+  "nguyenLi": "Cảm biến màu chiếu ánh sáng trắng xuống sân rồi đo riêng lượng ánh sáng **đỏ, lục, lam** hắt lại. Ô đỏ hấp thụ phần lớn ánh sáng lục và lam, chỉ hắt lại ánh sáng đỏ; ô xanh lá hắt lại chủ yếu ánh sáng lục. So ba phần này, cảm biến biết ô màu gì.\n\nKhối **nếu … thì … không thì** là một **rẽ nhánh**: chương trình chỉ chạy một trong hai nhánh, tùy điều kiện đúng hay sai. Việc giống nhau ở cả hai nhánh (đi tới 25 cm) đặt **sau** khối nếu để chương trình gọn hơn.\n\nNói với học sinh: robot nhìn biển báo dưới chân. Đỏ thì quẹo trái, xanh thì quẹo phải, rồi bước sang ô bên cạnh.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Robot dừng trong ô xanh"
+    },
+    {
+      "loai": "dungKhoi",
+      "khoi": [
+        "sra_do_sang",
+        "sra_mau_thay",
+        "sra_thay_mau"
+      ],
+      "tenKhoi": "cảm biến màu",
+      "moTa": "Dùng cảm biến màu để quyết định"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Tới ô xanh theo đúng màu dưới robot"
+    },
+    {
+      "moTa": "Không chạm tường và dừng ngay giữa ô xanh (lệch tối đa 6 cm)",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        },
+        {
+          "loai": "dungTrongVung",
+          "vung": "giuaDich"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng khối nếu … thì … không thì, tối đa 4 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_if",
+            "controls_ifelse"
+          ],
+          "tenKhoi": "nếu … thì"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 4
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Robot chưa cần di chuyển để biết màu: cảm biến màu nằm dưới gầm, ngay trên ô màu. Chỉ cần hỏi: ô dưới mình có phải màu đỏ không?",
+    {
+      "noiDung": "Dùng khối **nếu < cảm biến thấy màu đỏ > thì … không thì …**. Nhánh \"thì\": quay trái 90 độ. Nhánh \"không thì\": quay phải 90 độ.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải: **nếu** thấy đỏ **thì** quay trái 90 **không thì** quay phải 90; sau khối nếu: **đi tới 25 cm**. Cả hai nhánh đều phải đi 25 cm nên đặt khối đi ra ngoài, chỉ viết một lần.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 20
+}
