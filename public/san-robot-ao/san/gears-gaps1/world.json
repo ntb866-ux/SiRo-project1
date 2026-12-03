@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Vạch đứt (Gaps 1)",
+  "moTaSan": "Sân 100 × 200 cm, theo map Line Following \"Gaps 1\" của GEARS. Đường đen rộng 2 cm có các đoạn đứt: ba khoảng hở 5 cm, hai khoảng hở 10 cm và một khoảng hở 6 cm, xen giữa hai khúc lượn. Vạch đích (thanh ngang) trong ô vàng ở đầu trên.",
+  "options": {
+    "imageURL": "san-robot-ao/san/gears-gaps1/nen.png",
+    "groundType": "box",
+    "imageScale": 1,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}
