@@ -1,0 +1,170 @@
+{
+  "tieuDe": "Hầm ngục: bỏ qua chi tiết thừa",
+  "tieuDeEn": "Dungeon: ignore the distractions",
+  "nguon": "Phỏng theo \"Abstraction: Dungeon 1\" trong bộ Challenges Basic của GEARS (GPL v3).",
+  "san": "gears-abstraction-1",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "vung": {
+    "dich": {
+      "ten": "ô đích (hộp xanh)",
+      "tenEn": "goal tile (green box)",
+      "x": -60,
+      "y": 90,
+      "rong": 30,
+      "dai": 30,
+      "mau": "xanh"
+    },
+    "oNut": {
+      "ten": "ô sàn nứt",
+      "tenEn": "cracked tile",
+      "x": -30,
+      "y": 60,
+      "rong": 30,
+      "dai": 30,
+      "an": true
+    }
+  },
+  "bayRoi": [
+    {
+      "vung": "oNut",
+      "vatThe": 0
+    }
+  ],
+  "dayVuc": -15,
+  "khungNhin": {
+    "x": 0,
+    "y": 60,
+    "rong": 220,
+    "dai": 220
+  },
+  "deBai": "Robot đứng trên một ô sàn trong **hầm ngục treo**. Các ô sàn đá rộng **30 cm**, xung quanh là khoảng tối: đi ra ngoài ô sàn là **rơi**.\n\nHãy đưa robot vào **hộp xanh** và dừng bên trong.\n\nHầm ngục có rất nhiều thứ: người ngoài hành tinh vẫy tay, bí ngô nhảy, quái một mắt đi tuần, cánh cổng sắt, đèn vàng. Đừng để chúng làm bạn rối! Chỉ có hai điều quan trọng: **ô nào có sàn** và **ô nào có vết nứt** (giẫm lên là sập).",
+  "nguyenLi": "Bài này luyện **trừu tượng hóa** (abstraction), một trong bốn trụ cột của tư duy máy tính, cùng với phân rã vấn đề, nhận dạng mẫu và thiết kế thuật toán.\n\nTừ *abstraction* đến từ tiếng Latin *abs-trahere*, nghĩa là \"kéo ra khỏi\": kéo phần cốt lõi ra khỏi đống chi tiết. Tiếng Việt dịch là **trừu tượng** (Hán Việt 抽象: *trừu* là rút ra, *tượng* là hình dạng), cũng là \"rút lấy cái hình chung\".\n\nTrên sân có cả chục vật, nhưng bài toán thật chỉ là một **lưới ô vuông** với ba loại ô: an toàn, nứt, trống. Vẽ lại thành sơ đồ ô (không cần quái vật) thì lời giải hiện ra ngay: đi lên 1 ô, sang trái 2 ô, lên 2 ô. Bản đồ tàu điện ngầm cũng làm đúng như vậy: bỏ hết nhà cửa, đường phố, chỉ giữ các ga và đường nối.\n\nVề vật lí: các ô sàn đứng yên vì có lực nâng (phản lực) cân bằng với trọng lực của robot. Ô nứt bị \"tháo\" khỏi chỗ đỡ nên chỉ còn trọng lực, nó rơi tự do cùng robot.\n\nNói với học sinh: muốn tìm đường, hãy vẽ một bản đồ chỉ có những thứ cần biết, như bản đồ kho báu chỉ có dấu X và các bước đi.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Robot dừng trong hộp xanh"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Robot dừng trong hộp xanh"
+    },
+    {
+      "moTa": "Tới đích trong tối đa 25 giây",
+      "dieuKien": [
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 25
+        }
+      ]
+    },
+    {
+      "moTa": "Chỉ dùng 5 khối lệnh (đường ngắn nhất)",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 5
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Lấy giấy kẻ ô, vẽ lại hầm ngục: mỗi ô sàn là một ô vuông, đánh dấu ô xuất phát, hộp xanh và ô nứt. Bỏ qua quái vật, cổng, đèn: chúng không làm thay đổi đường đi.",
+    {
+      "noiDung": "Từ ô xuất phát, đi thẳng lên thì sau 1 ô là hết sàn. Bên phải có cổng sắt chắn. Vậy phải rẽ **trái**. Ô ngay trên ô bên trái là **ô nứt**, đừng đi lên ở đó.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đường đi: lên 1 ô, sang trái 2 ô, lên 2 ô. Mỗi ô 30 cm.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Lời giải: **đi tới 30 cm**, **quay trái 90 độ**, **đi tới 60 cm**, **quay phải 90 độ**, **đi tới 60 cm**.",
+      "moSauLanThu": 4
+    }
+  ],
+  "thoiGianToiDa": 60,
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -30.0,
+        60.0,
+        -5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "animationMode": "none",
+      "animationKeys": [],
+      "size": [
+        30,
+        30,
+        10
+      ],
+      "modelURL": "",
+      "modelScale": 10,
+      "modelAnimation": "None",
+      "color": "#8A8070",
+      "imageType": "top",
+      "imageURL": "san-robot-ao/san/gears-abstraction-1/o-nut.png",
+      "uScale": 1,
+      "vScale": 1,
+      "physicsOptions": {
+        "friction": 1
+      },
+      "magnetic": false,
+      "laserDetection": null,
+      "ultrasonicDetection": null,
+      "receiveShadows": true,
+      "castShadows": false,
+      "isPickable": true
+    },
+    {
+      "type": "box",
+      "position": [
+        -60.0,
+        90.0,
+        12.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "animationMode": "none",
+      "animationKeys": [],
+      "size": [
+        30,
+        30,
+        25
+      ],
+      "modelURL": "",
+      "modelScale": 10,
+      "modelAnimation": "None",
+      "color": "22c55e70",
+      "imageType": "repeat",
+      "imageURL": "",
+      "uScale": 1,
+      "vScale": 1,
+      "physicsOptions": "false",
+      "magnetic": false,
+      "laserDetection": null,
+      "ultrasonicDetection": null,
+      "receiveShadows": false,
+      "castShadows": false,
+      "isPickable": true
+    }
+  ]
+}
