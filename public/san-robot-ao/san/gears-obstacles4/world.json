@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Dò line vượt vật cản (Obstacles 4)",
+  "moTaSan": "Sân 200 × 200 cm lấy từ bản đồ Line Following \"Obstacles 4\" của GearsBot: đường đen rộng 2 cm gấp khúc qua 5 góc, có một đoạn chéo 45°. Mỗi góc có một khối vật cản; cỡ khối đổi theo từng lượt chạy.",
+  "options": {
+    "imageURL": "san-robot-ao/san/gears-obstacles4/nen.png",
+    "groundType": "box",
+    "imageScale": 1,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}
