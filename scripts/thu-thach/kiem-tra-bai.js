@@ -51,6 +51,12 @@ const CA = {
     { ten: 'quên góc cuối, không bút', sao: 1, ma: [['di', 75], ['phai', 90], ['di', 75], ['phai', 90], ['di', 75], ['phai', 90], ['di', 75]] },
     { ten: 'cắt chéo', sao: 0, ma: [['di', 75], ['phai', 135], ['di', 106.07], ['trai', 135], ['di', 75], ['phai', 135], ['di', 106.07]] },
   ],
+  '08-thu-thach-co-ban/loops-0b-re-trai-ba-lan': [
+    { ten: 'lặp 3 lần { trái 90, đi 50 }', sao: 3, ma: [['lap', 3, [['trai', 90], ['di', 50]]]] },
+    { ten: 'không lặp, 6 khối', sao: 1, ma: [['trai', 90], ['di', 50], ['trai', 90], ['di', 50], ['trai', 90], ['di', 50]] },
+    { ten: 'đi tắt qua vực', sao: 0, ma: [['phai', 180], ['di', 50]] },
+    { ten: 'đi trước quay sau', sao: 0, ma: [['lap', 3, [['di', 50], ['trai', 90]]]] },
+  ],
   '08-thu-thach-co-ban/basic-1-tien-vao-o-xanh': [
     { ten: 'đi 25 cm', sao: 3, ma: [['di', 25]] },
     { ten: 'hai khối 15 + 10 cm', sao: 2, ma: [['di', 15], ['di', 10]] },
