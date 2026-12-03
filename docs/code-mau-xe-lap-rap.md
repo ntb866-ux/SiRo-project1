@@ -690,3 +690,59 @@ khi bắt đầu
 
 Lái tỉ lệ: lặp đến khi tường còn dưới 20 cm, mỗi vòng cho bánh trái chạy 40 − 2 × góc %, bánh phải 40 + 2 × góc %. Xe lệch phải (góc dương) thì bánh phải nhanh hơn, xe lái về trái; lệch càng nhiều lái càng mạnh, về đúng hướng thì hai bánh bằng nhau.
 
+## Chặng 6 · Thử thách cơ bản
+
+### Tiến vào ô xanh
+
+`08-thu-thach-co-ban/basic-1-tien-vao-o-xanh` · sân `gears-basic-1` · code mẫu đạt **3 sao** · 1 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" dùng con quay để tự sửa hướng, nên xe đi thẳng vào giữa ô.
+
+```
+khi bắt đầu
+    đi tới 25 cm
+```
+
+Robot đứng giữa một ô, ô xanh là ô ngay phía trước, cách 25 cm: một khối "đi tới 25 cm".
+
+### Mê cung 1: ghé hai ô xanh
+
+`08-thu-thach-co-ban/maze-1-ghe-hai-o-xanh` · sân `gears-maze-1` · code mẫu đạt **3 sao** · 8 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" và "quay … độ" dùng con quay để tự sửa hướng, nên xe đi thẳng và quay đúng góc.
+
+```
+khi bắt đầu
+    quay phải 90 độ
+    đi tới 50 cm
+    chờ 1 giây
+    quay trái 90 độ
+    đi tới 50 cm
+    quay trái 90 độ
+    đi tới 50 cm
+    chờ 1 giây
+```
+
+Rẽ phải sang ô B1 và nghỉ 1 giây, rồi đi vòng lên ô B2 và rẽ trái vào ô A2 để tránh bức tường, nghỉ thêm 1 giây.
+
+### Nhìn màu rồi chọn đường
+
+`08-thu-thach-co-ban/conditions-1-re-theo-mau` · sân `gears-conditions-1` · code mẫu đạt **3 sao** · 4 khối
+
+**Xe: Xe một cảm biến màu dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Một cảm biến màu TCS34725 dưới gầm, ngay giữa hai bánh, để lúc xuất phát cảm biến nằm đúng giữa ô xanh (nếu có). Cảm biến có đèn LED trắng chiếu xuống sân và đo riêng ba kênh đỏ, lục, lam nên nhận ra màu xanh lá. Con quay trên nắp giúp quay đúng 90°.
+
+```
+khi bắt đầu
+    nếu mắt giữa thấy GREEN thì
+        quay phải 90 độ
+    đi tới 25 cm
+```
+
+Nếu cảm biến giữa thấy xanh lá (ô đích ở bên phải) thì quay phải 90°; không thấy thì giữ hướng. Sau đó đi tới 25 cm vào giữa ô đích. Hai đường chỉ khác nhau ở cú rẽ nên chỉ cần một khối "nếu" không có "không thì".
+
