@@ -1,0 +1,166 @@
+{
+  "worldName": "custom",
+  "tenSan": "Hầm ngục 0 (GEARS)",
+  "moTaSan": "Sáu tấm đá 25 cm × 25 cm treo trên vực dung nham, không có sàn chung và không có tường. Robot đi lệch khỏi tấm đá là rơi. Chuyển từ map \"Basic: Dungeon 0\" của GearsBot.",
+  "options": {
+    "imageURL": "",
+    "groundType": "none",
+    "imageScale": 1,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": false,
+    "groundFriction": 1,
+    "groundRestitution": 0,
+    "timer": "none",
+    "objects": [
+      {
+        "type": "box",
+        "position": [
+          25,
+          -25,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "color": "#7A7064",
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-0/nen.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "castShadows": false,
+        "receiveShadows": true
+      },
+      {
+        "type": "box",
+        "position": [
+          25,
+          0,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "color": "#7A7064",
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-0/nen.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "castShadows": false,
+        "receiveShadows": true
+      },
+      {
+        "type": "box",
+        "position": [
+          25,
+          25,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "color": "#7A7064",
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-0/nen.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "castShadows": false,
+        "receiveShadows": true
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          25,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "color": "#7A7064",
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-0/nen.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "castShadows": false,
+        "receiveShadows": true
+      },
+      {
+        "type": "box",
+        "position": [
+          -25,
+          25,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "color": "#7A7064",
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-0/nen.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "castShadows": false,
+        "receiveShadows": true
+      },
+      {
+        "type": "box",
+        "position": [
+          -25,
+          0,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "color": "#7A7064",
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-0/nen.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "castShadows": false,
+        "receiveShadows": true
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          0,
+          -62
+        ],
+        "size": [
+          300,
+          300,
+          4
+        ],
+        "color": "#5A1006",
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-0/vuc.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "castShadows": false,
+        "receiveShadows": false
+      }
+    ],
+    "startPos": "center"
+  }
+}

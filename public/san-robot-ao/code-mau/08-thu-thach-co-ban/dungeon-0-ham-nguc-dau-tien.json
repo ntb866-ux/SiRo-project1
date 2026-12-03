@@ -1,0 +1,44 @@
+{
+  "bai": "08-thu-thach-co-ban/dungeon-0-ham-nguc-dau-tien",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối \"đi … cm\" và \"quay … độ\" dùng con quay để tự sửa hướng, nên xe đi thẳng giữa tấm đá và quay đúng góc vuông.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#6d4c41"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "di",
+      50
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      25
+    ]
+  ],
+  "giaiThichCode": "Lên 2 tấm (50 cm), quay trái, sang trái 2 tấm (50 cm), quay trái, xuống 1 tấm (25 cm) là tới cửa ra. Robot quay tại tâm tấm đá nên không bị hụt chân.",
+  "sao": 3
+}
