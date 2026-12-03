@@ -690,3 +690,59 @@ khi bắt đầu
 
 Lái tỉ lệ: lặp đến khi tường còn dưới 20 cm, mỗi vòng cho bánh trái chạy 40 − 2 × góc %, bánh phải 40 + 2 × góc %. Xe lệch phải (góc dương) thì bánh phải nhanh hơn, xe lái về trái; lệch càng nhiều lái càng mạnh, về đúng hướng thì hai bánh bằng nhau.
 
+## Chặng 6 · Thử thách cơ bản
+
+### Tiến vào ô xanh
+
+`08-thu-thach-co-ban/basic-1-tien-vao-o-xanh` · sân `gears-basic-1` · code mẫu đạt **3 sao** · 1 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" dùng con quay để tự sửa hướng, nên xe đi thẳng vào giữa ô.
+
+```
+khi bắt đầu
+    đi tới 25 cm
+```
+
+Robot đứng giữa một ô, ô xanh là ô ngay phía trước, cách 25 cm: một khối "đi tới 25 cm".
+
+### Mê cung 1: ghé hai ô xanh
+
+`08-thu-thach-co-ban/maze-1-ghe-hai-o-xanh` · sân `gears-maze-1` · code mẫu đạt **3 sao** · 8 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" và "quay … độ" dùng con quay để tự sửa hướng, nên xe đi thẳng và quay đúng góc.
+
+```
+khi bắt đầu
+    quay phải 90 độ
+    đi tới 50 cm
+    chờ 1 giây
+    quay trái 90 độ
+    đi tới 50 cm
+    quay trái 90 độ
+    đi tới 50 cm
+    chờ 1 giây
+```
+
+Rẽ phải sang ô B1 và nghỉ 1 giây, rồi đi vòng lên ô B2 và rẽ trái vào ô A2 để tránh bức tường, nghỉ thêm 1 giây.
+
+### Lối đi lơ lửng: rẽ trái ba lần
+
+`08-thu-thach-co-ban/loops-0b-re-trai-ba-lan` · sân `gears-loops-0b` · code mẫu đạt **3 sao** · 3 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" và "quay … độ" dùng con quay để tự sửa hướng, nên xe đi thẳng và quay đúng góc.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        quay trái 90 độ
+        đi tới 50 cm
+```
+
+Vòng lặp 3 lần, mỗi lần quay trái 90° rồi đi 50 cm: robot đi vòng chữ C qua sang trái, xuống dưới, sang phải và dừng ở ô đích. 3 khối thay cho 6 khối.
+

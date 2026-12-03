@@ -1,0 +1,144 @@
+{
+  "tieuDe": "Lối đi lơ lửng: rẽ trái ba lần",
+  "tieuDeEn": "Floating path: turn left three times",
+  "san": "gears-loops-0b",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 25,
+    "y": 25,
+    "goc": 0
+  },
+  "vung": {
+    "dich": {
+      "ten": "ô đích",
+      "tenEn": "goal tile",
+      "x": 25,
+      "y": -25,
+      "rong": 25,
+      "dai": 25,
+      "mau": "xanh"
+    },
+    "vucGiua": {
+      "ten": "vực giữa chữ C",
+      "x": 12.5,
+      "y": 0,
+      "rong": 50,
+      "dai": 25,
+      "mau": "tim",
+      "an": true
+    },
+    "vucTren": {
+      "ten": "vực phía trên",
+      "x": 0,
+      "y": 50,
+      "rong": 125,
+      "dai": 25,
+      "mau": "tim",
+      "an": true
+    },
+    "vucDuoi": {
+      "ten": "vực phía dưới",
+      "x": 0,
+      "y": -50,
+      "rong": 125,
+      "dai": 25,
+      "mau": "tim",
+      "an": true
+    },
+    "vucTrai": {
+      "ten": "vực bên trái",
+      "x": -50,
+      "y": 0,
+      "rong": 25,
+      "dai": 75,
+      "mau": "tim",
+      "an": true
+    },
+    "vucPhai": {
+      "ten": "vực bên phải",
+      "x": 50,
+      "y": 0,
+      "rong": 25,
+      "dai": 75,
+      "mau": "tim",
+      "an": true
+    }
+  },
+  "deBai": "Bảy viên gạch nối thành **lối đi hình chữ C** treo giữa vực tối. Robot đứng ở ô **XP** (trên bên phải), mặt nhìn lên trên. Hãy đưa robot theo lối gạch tới **ô đích màu xanh** (dưới bên phải) và **dừng trong đó**.\n\nĐường thẳng xuống ô đích chỉ dài 50 cm nhưng đi qua vực, nên robot phải đi vòng: sang trái, xuống dưới, rồi sang phải. Mỗi đoạn dài **2 ô = 50 cm**.\n\nNhìn kĩ: ba đoạn đường có giống nhau không? Nếu giống, hãy dùng khối **lặp lại … lần** để viết thật ngắn.",
+  "nguyenLi": "Lối đi gồm **ba chu kì giống hệt nhau**, mỗi chu kì là quay trái 90° rồi đi 50 cm. Sau ba lần quay trái, robot đã quay tổng cộng 3 × 90° = 270°, tức là từ hướng lên trên chuyển sang hướng bên phải, đúng hướng của đoạn cuối. Vòng lặp chỉ viết gọn \"làm lại cặp động tác này 3 lần\"; robot vẫn thực hiện đủ 6 động tác.\n\nĐiều quan trọng là **tìm ra phần lặp lại**: phải đặt lệnh quay **trước** lệnh đi thì ba chu kì mới giống nhau, vì lúc xuất phát robot chưa quay mặt về lối đi.\n\nNói với học sinh: giống như đi cầu thang xoắn, mỗi tầng ta làm đúng một việc \"rẽ rồi bước\". Đếm xem có mấy tầng là biết lặp mấy lần.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng trong ô đích xanh"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": "vucGiua",
+      "moTa": "Không đi tắt qua vực giữa chữ C"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": "vucTren",
+      "moTa": "Không rơi xuống vực phía trên"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": "vucDuoi",
+      "moTa": "Không rơi xuống vực phía dưới"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": "vucTrai",
+      "moTa": "Không rơi xuống vực bên trái"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": "vucPhai",
+      "moTa": "Không rơi xuống vực bên phải"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đi hết lối gạch, dừng trong ô đích"
+    },
+    {
+      "moTa": "Dùng khối lặp lại, không chạm tường",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại … lần"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Chỉ dùng 3 khối lệnh (cả khối lặp)",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 3
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Đếm số đoạn thẳng robot phải đi và số lần phải rẽ. Mỗi lần rẽ là rẽ trái hay rẽ phải?",
+    {
+      "noiDung": "Viết thử không dùng vòng lặp trước: quay trái 90 độ, đi tới 50 cm, rồi chép thêm. Bạn sẽ thấy cặp khối nào lặp lại mấy lần.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 3 khối: **lặp lại 3 lần** { **quay trái 90 độ**, **đi tới 50 cm** }. Đặt khối quay trước khối đi, vì lúc xuất phát robot còn nhìn lên trên.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}
