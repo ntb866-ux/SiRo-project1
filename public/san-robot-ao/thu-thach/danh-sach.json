@@ -98,6 +98,7 @@
       "moTaEn": "GEARS line following maps: broken lines and obstacles in the way. The robot has to cope when it loses the line.",
       "moKhoaTuanTu": false,
       "bai": [
+        "09-do-line-nang-cao/gaps1-vach-dut",
         "09-do-line-nang-cao/gaps2-vach-dut-2"
       ]
     },
@@ -122,6 +123,7 @@
       "moKhoaTuanTu": false,
       "bai": [
         "08-thu-thach-co-ban/basic-1-tien-vao-o-xanh",
+        "08-thu-thach-co-ban/sleep-1-dung-chan-bon-o",
         "08-thu-thach-co-ban/maze-1-ghe-hai-o-xanh"
       ]
     }

@@ -1,0 +1,144 @@
+{
+  "bai": "09-do-line-nang-cao/gaps1-vach-dut",
+  "tenXe": "Xe ba mắt dưới gầm",
+  "giaiThichXe": "Ba mắt dò line dưới gầm, cách nhau 3 cm, đặt trước trục bánh 4 cm (giống xe ở các bài ngã rẽ). Mắt giữa thường nằm trên vạch; mắt trái hay phải thấy đen nghĩa là vạch lệch sang bên đó. Ba mắt cùng thấy trắng là đang ở khoảng hở; hai mắt ngoài cùng thấy đen là vạch đích.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "doLine",
+        "x": -3,
+        "z": 4
+      },
+      {
+        "loai": "doLine",
+        "x": 0,
+        "z": 4
+      },
+      {
+        "loai": "doLine",
+        "x": 3,
+        "z": 4
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#00897b"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "datBien",
+      "trái",
+      [
+        "sang",
+        "TRAI"
+      ]
+    ],
+    [
+      "datBien",
+      "phải",
+      [
+        "sang",
+        "PHAI"
+      ]
+    ],
+    [
+      "lapDen",
+      [
+        "va",
+        [
+          "<",
+          [
+            "bien",
+            "trái"
+          ],
+          65
+        ],
+        [
+          "<",
+          [
+            "bien",
+            "phải"
+          ],
+          65
+        ]
+      ],
+      [
+        [
+          "neu",
+          [
+            "<",
+            [
+              "bien",
+              "trái"
+            ],
+            65
+          ],
+          [
+            [
+              "banh",
+              -12,
+              25
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "<",
+                [
+                  "bien",
+                  "phải"
+                ],
+                65
+              ],
+              [
+                [
+                  "banh",
+                  25,
+                  -12
+                ]
+              ],
+              [
+                [
+                  "banh",
+                  20,
+                  20
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "datBien",
+          "trái",
+          [
+            "sang",
+            "TRAI"
+          ]
+        ],
+        [
+          "datBien",
+          "phải",
+          [
+            "sang",
+            "PHAI"
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Vòng lặp bám vạch chạy cho đến khi hai mắt ngoài cùng thấy đen (vạch đích). Mắt trái thấy đen thì quay trái, mắt phải thấy đen thì quay phải, còn lại (mắt giữa trên vạch, HOẶC cả ba mắt trắng ở khoảng hở) thì đi thẳng 20 %. Nhánh \"không thì\" cuối cùng chính là cách xử lí mất vạch: xe giữ hướng đang đi để lướt qua khoảng hở thay vì giữ lệnh quay cũ. Hai biến \"trái\", \"phải\" giữ số đo của hai mắt ngoài: mỗi vòng chỉ đọc cảm biến một lần, vòng lặp nhanh gấp đôi nên xe ít lắc, tới khoảng hở hướng xe vẫn gần trùng hướng vạch. (Mắt giữa không cần đọc: mắt giữa đen hay trắng thì xe cũng đi thẳng.)",
+  "sao": 3
+}
