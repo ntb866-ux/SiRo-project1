@@ -1,0 +1,215 @@
+{
+  "bai": "09-do-line-nang-cao/obstacles1-vong-qua-vat-can",
+  "tenXe": "Xe ba mắt gầm và siêu âm",
+  "giaiThichXe": "Ba mắt dò line dưới gầm (cách nhau 3 cm, trước trục bánh 4 cm) để bám đường, cộng một cảm biến siêu âm gắn trên giá phía trước để thấy vật cản. Con quay giúp các lần quay 90° khi vòng qua vật cản được chính xác.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "doLine",
+        "x": -3,
+        "z": 4
+      },
+      {
+        "loai": "doLine",
+        "x": 0,
+        "z": 4
+      },
+      {
+        "loai": "doLine",
+        "x": 3,
+        "z": 4
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#7b1fa2"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapDen",
+      [
+        "va",
+        [
+          "<",
+          [
+            "sang",
+            "TRAI"
+          ],
+          65
+        ],
+        [
+          "<",
+          [
+            "sang",
+            "PHAI"
+          ],
+          65
+        ]
+      ],
+      [
+        [
+          "neu",
+          [
+            "<",
+            [
+              "kc"
+            ],
+            8
+          ],
+          [
+            [
+              "dung"
+            ],
+            [
+              "nghi",
+              0.3
+            ],
+            [
+              "toc",
+              50
+            ],
+            [
+              "phai",
+              90
+            ],
+            [
+              "di",
+              30
+            ],
+            [
+              "trai",
+              90
+            ],
+            [
+              "di",
+              53
+            ],
+            [
+              "trai",
+              90
+            ],
+            [
+              "toc",
+              30
+            ],
+            [
+              "chay"
+            ],
+            [
+              "cho",
+              [
+                "<",
+                [
+                  "sang",
+                  "GIUA"
+                ],
+                65
+              ]
+            ],
+            [
+              "di",
+              4
+            ],
+            [
+              "banh",
+              20,
+              -20
+            ],
+            [
+              "cho",
+              [
+                "<",
+                [
+                  "sang",
+                  "GIUA"
+                ],
+                65
+              ]
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "<",
+                [
+                  "sang",
+                  "TRAI"
+                ],
+                65
+              ],
+              [
+                [
+                  "banh",
+                  -15,
+                  22
+                ]
+              ],
+              [
+                [
+                  "neu",
+                  [
+                    "<",
+                    [
+                      "sang",
+                      "PHAI"
+                    ],
+                    65
+                  ],
+                  [
+                    [
+                      "banh",
+                      22,
+                      -15
+                    ]
+                  ],
+                  [
+                    [
+                      "neu",
+                      [
+                        "<",
+                        [
+                          "sang",
+                          "GIUA"
+                        ],
+                        65
+                      ],
+                      [
+                        [
+                          "banh",
+                          16,
+                          16
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Một vòng lặp chạy tới vạch đích (hai mắt ngoài cùng thấy đen). Mỗi lượt lặp hỏi siêu âm trước: vật cản gần hơn 8 cm thì xe vòng qua theo 3 cạnh hình chữ nhật (phải 90°, đi 30 cm, trái 90°, đi 53 cm, trái 90°), chạy chậm sang ngang tới khi mắt giữa thấy đen, đi 4 cm cho trục bánh lên đường rồi xoay phải tới khi mắt giữa thấy đen lần nữa (không quay đúng 90° vì xe có thể dừng lệch đường 1–2 cm, khi đó cả ba mắt đều nằm ngoài vạch và xe đứng yên). Không có vật cản thì bám vạch bằng ba mắt như bài Ngã ba chữ T. Vật cản thứ hai dùng lại đúng đoạn lệnh đó.",
+  "sao": 3
+}
