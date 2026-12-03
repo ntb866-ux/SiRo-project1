@@ -648,6 +648,35 @@ khi bắt đầu
 
 Biến "đếm" cho biết đang ở thanh ngang thứ mấy; chuỗi "nếu đếm = …" là bảng lộ trình: 1 thẳng, 2 phải, 3 thẳng, 4 trái, 5 phải. Thanh ngang thứ 6 là vạch đích: vòng lặp kết thúc, xe dừng. Đi thẳng = đi 6 cm (qua khỏi thanh ngang), rẽ = đi 4 cm cho trục bánh vào giữa ngã tư rồi quay 90°.
 
+## Chặng 7 · Dò line nâng cao
+
+### Vạch đứt: qua các khoảng hở
+
+`09-do-line-nang-cao/gaps1-vach-dut` · sân `gears-gaps1` · code mẫu đạt **3 sao** · 24 khối
+
+**Xe: Xe ba mắt dưới gầm.** mắt dò line dưới gầm (x = -3, z = 4 cm); mắt dò line dưới gầm (x = 0, z = 4 cm); mắt dò line dưới gầm (x = 3, z = 4 cm); con quay trên nắp.
+
+Ba mắt dò line dưới gầm, cách nhau 3 cm, đặt trước trục bánh 4 cm (giống xe ở các bài ngã rẽ). Mắt giữa thường nằm trên vạch; mắt trái hay phải thấy đen nghĩa là vạch lệch sang bên đó. Ba mắt cùng thấy trắng là đang ở khoảng hở; hai mắt ngoài cùng thấy đen là vạch đích.
+
+```
+khi bắt đầu
+    đặt trái = độ sáng trái
+    đặt phải = độ sáng phải
+    lặp đến khi (trái < 65) và (phải < 65)
+        nếu (trái < 65) thì
+            chạy bánh trái -12 % bánh phải 25 %
+        không thì
+            nếu (phải < 65) thì
+                chạy bánh trái 25 % bánh phải -12 %
+            không thì
+                chạy bánh trái 20 % bánh phải 20 %
+        đặt trái = độ sáng trái
+        đặt phải = độ sáng phải
+    dừng lại
+```
+
+Vòng lặp bám vạch chạy cho đến khi hai mắt ngoài cùng thấy đen (vạch đích). Mắt trái thấy đen thì quay trái, mắt phải thấy đen thì quay phải, còn lại (mắt giữa trên vạch, HOẶC cả ba mắt trắng ở khoảng hở) thì đi thẳng 20 %. Nhánh "không thì" cuối cùng chính là cách xử lí mất vạch: xe giữ hướng đang đi để lướt qua khoảng hở thay vì giữ lệnh quay cũ. Hai biến "trái", "phải" giữ số đo của hai mắt ngoài: mỗi vòng chỉ đọc cảm biến một lần, vòng lặp nhanh gấp đôi nên xe ít lắc, tới khoảng hở hướng xe vẫn gần trùng hướng vạch. (Mắt giữa không cần đọc: mắt giữa đen hay trắng thì xe cũng đi thẳng.)
+
 ## Chặng 5 · Con quay (gyro)
 
 ### Quay đúng 90° trên sân băng
@@ -706,6 +735,29 @@ khi bắt đầu
 ```
 
 Robot đứng giữa một ô, ô xanh là ô ngay phía trước, cách 25 cm: một khối "đi tới 25 cm".
+
+### Dừng chân ở bốn ô
+
+`08-thu-thach-co-ban/sleep-1-dung-chan-bon-o` · sân `gears-sleep-1` · code mẫu đạt **3 sao** · 9 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" và "quay … độ" dùng con quay để tự sửa hướng, nên xe đi thẳng và quay đúng góc.
+
+```
+khi bắt đầu
+    đi tới 25 cm
+    chờ 1 giây
+    đi tới 25 cm
+    chờ 1 giây
+    quay phải 90 độ
+    đi tới 25 cm
+    chờ 1 giây
+    đi tới 25 cm
+    chờ 1 giây
+```
+
+Mỗi lần tới một ô thì đợi 1 giây cho robot đứng yên trong ô rồi mới đi tiếp. Tới ô 2 thì quay phải 90 độ để đi sang ô 3 và ô 4.
 
 ### Mê cung 1: ghé hai ô xanh
 
