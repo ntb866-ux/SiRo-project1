@@ -119,7 +119,8 @@ const CA = {
   ],
   '02-vong-lap/01-hinh-vuong-vong-lap': [
     { ten: 'lặp 4 lần', sao: 3, ma: [['lap', 4, [['di', 100], ['phai', 90]]]] },
-    { ten: 'có bút, 4 khối', sao: 2, ma: [['but'], ['lap', 4, [['di', 100], ['phai', 90]]]] },
+    // Xe của bài không gắn bút, nên khối "hạ bút" báo lỗi và chương trình dừng ngay: dùng khối thừa khác
+    { ten: 'tách cạnh 50 + 50 cm, 4 khối', sao: 2, ma: [['lap', 4, [['di', 50], ['di', 50], ['phai', 90]]]] },
     { ten: 'không dùng lặp', sao: 0, ma: [['di', 100], ['phai', 90], ['di', 100], ['phai', 90], ['di', 100], ['phai', 90], ['di', 100], ['phai', 90]] },
     { ten: 'lặp 3 lần', sao: 0, ma: [['lap', 3, [['di', 100], ['phai', 90]]]] },
   ],
