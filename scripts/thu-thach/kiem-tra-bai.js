@@ -50,6 +50,13 @@ const CA = {
     { ten: 'chưa tới ô', sao: 0, ma: [['di', 8]] },
     { ten: 'đi quá, tường chặn lại trong ô', sao: 2, ma: [['di', 60]] },
   ],
+  '08-thu-thach-co-ban/dungeon-1-cau-da-bac-thang': [
+    { ten: 'phải, 50, trái, 50, phải, 50', sao: 3, ma: [['phai', 90], ['di', 50], ['trai', 90], ['di', 50], ['phai', 90], ['di', 50]] },
+    { ten: 'đoạn đầu tách 25 + 25 cm (7 khối)', sao: 2, ma: [['phai', 90], ['di', 25], ['di', 25], ['trai', 90], ['di', 50], ['phai', 90], ['di', 50]] },
+    { ten: 'quên quay lần đầu, đi thẳng lên: rơi', sao: 0, ma: [['di', 50], ['phai', 90], ['di', 50]] },
+    { ten: 'đi 75 cm đoạn đầu: rơi khỏi góc cầu', sao: 0, ma: [['phai', 90], ['di', 75], ['trai', 90], ['di', 50], ['phai', 90], ['di', 50]] },
+    { ten: 'thiếu đoạn cuối', sao: 0, ma: [['phai', 90], ['di', 50], ['trai', 90], ['di', 50]] },
+  ],
   '07-but-ve/01-tam-giac-deu': [
     { ten: 'lặp 3 lần, quay 120°', sao: 3, ma: [['but'], ['lap', 3, [['di', 100], ['phai', 120]]]] },
     { ten: 'không lặp', sao: 2, ma: [['but'], ['di', 100], ['phai', 120], ['di', 100], ['phai', 120], ['di', 100], ['phai', 120]] },

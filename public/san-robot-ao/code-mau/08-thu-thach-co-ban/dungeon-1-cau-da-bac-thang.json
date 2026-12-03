@@ -1,0 +1,48 @@
+{
+  "bai": "08-thu-thach-co-ban/dungeon-1-cau-da-bac-thang",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối \"đi … cm\" và \"quay … độ\" dùng con quay để tự sửa hướng, nên xe đi thẳng và quay đúng góc, không trượt khỏi cầu.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      50
+    ]
+  ],
+  "giaiThichCode": "Quay phải để nhìn dọc cầu, đi 2 phiến (50 cm); quay trái để nhìn lên, đi 2 phiến; quay phải lần nữa, đi 2 phiến tới phiến đá xanh. 6 khối, mỗi khối là một bước.",
+  "sao": 3
+}
