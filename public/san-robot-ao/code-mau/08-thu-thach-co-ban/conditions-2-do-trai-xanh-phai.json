@@ -1,0 +1,54 @@
+{
+  "bai": "08-thu-thach-co-ban/conditions-2-do-trai-xanh-phai",
+  "tenXe": "Xe một cảm biến màu dưới gầm",
+  "giaiThichXe": "Một cảm biến màu TCS34725 dưới gầm, giữa hai bánh: xe đứng ở tâm sân là cảm biến nằm ngay trên ô màu, đọc được màu mà không cần nhích xe. Cảm biến có đèn LED trắng và đo riêng ba kênh đỏ, lục, lam nên phân biệt được đỏ với xanh lá (mắt dò line hồng ngoại không làm được). Con quay trên nắp giúp quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#c62828"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "neu",
+      [
+        "mau",
+        "GIUA",
+        "RED"
+      ],
+      [
+        [
+          "trai",
+          90
+        ]
+      ],
+      [
+        [
+          "phai",
+          90
+        ]
+      ]
+    ],
+    [
+      "di",
+      25
+    ]
+  ],
+  "giaiThichCode": "Nếu cảm biến thấy đỏ thì quay trái 90°, không thì (ô xanh) quay phải 90°; sau đó đi tới 25 cm vào giữa ô xanh. Bước đi chung cho hai nhánh nên viết một lần sau khối nếu.",
+  "sao": 3
+}

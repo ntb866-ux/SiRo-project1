@@ -1,6 +1,6 @@
 # Kho code mẫu cho xe lắp mô-đun
 
-Tệp này sinh tự động bằng `node scripts/code-mau/tao-tai-lieu.js` từ các tệp `public/san-robot-ao/code-mau/<mã-bài>.json`. Sửa tệp JSON rồi chạy lại lệnh, đừng sửa tay tệp này.
+Tệp này sinh tự động bằng `node scripts/code-mau/tao-tai-lieu.js` từ các tệp `public/san-robot-ao/code-mau/<mã-bài>.json`. Đừng sửa tay tệp này. PR thêm bài cũng đừng commit tệp này: sau khi gộp vào master, GitHub Actions tự chạy lại lệnh và commit (tránh xung đột giữa các PR chạy song song).
 
 ## Dùng trong lớp
 
@@ -648,6 +648,404 @@ khi bắt đầu
 
 Biến "đếm" cho biết đang ở thanh ngang thứ mấy; chuỗi "nếu đếm = …" là bảng lộ trình: 1 thẳng, 2 phải, 3 thẳng, 4 trái, 5 phải. Thanh ngang thứ 6 là vạch đích: vòng lặp kết thúc, xe dừng. Đi thẳng = đi 6 cm (qua khỏi thanh ngang), rẽ = đi 4 cm cho trục bánh vào giữa ngã tư rồi quay 90°.
 
+## Chặng 7 · Dò line nâng cao
+
+### Vạch đứt: qua các khoảng hở
+
+`09-do-line-nang-cao/gaps1-vach-dut` · sân `gears-gaps1` · code mẫu đạt **3 sao** · 24 khối
+
+**Xe: Xe ba mắt dưới gầm.** mắt dò line dưới gầm (x = -3, z = 4 cm); mắt dò line dưới gầm (x = 0, z = 4 cm); mắt dò line dưới gầm (x = 3, z = 4 cm); con quay trên nắp.
+
+Ba mắt dò line dưới gầm, cách nhau 3 cm, đặt trước trục bánh 4 cm (giống xe ở các bài ngã rẽ). Mắt giữa thường nằm trên vạch; mắt trái hay phải thấy đen nghĩa là vạch lệch sang bên đó. Ba mắt cùng thấy trắng là đang ở khoảng hở; hai mắt ngoài cùng thấy đen là vạch đích.
+
+```
+khi bắt đầu
+    đặt trái = độ sáng trái
+    đặt phải = độ sáng phải
+    lặp đến khi (trái < 65) và (phải < 65)
+        nếu (trái < 65) thì
+            chạy bánh trái -12 % bánh phải 25 %
+        không thì
+            nếu (phải < 65) thì
+                chạy bánh trái 25 % bánh phải -12 %
+            không thì
+                chạy bánh trái 20 % bánh phải 20 %
+        đặt trái = độ sáng trái
+        đặt phải = độ sáng phải
+    dừng lại
+```
+
+Vòng lặp bám vạch chạy cho đến khi hai mắt ngoài cùng thấy đen (vạch đích). Mắt trái thấy đen thì quay trái, mắt phải thấy đen thì quay phải, còn lại (mắt giữa trên vạch, HOẶC cả ba mắt trắng ở khoảng hở) thì đi thẳng 20 %. Nhánh "không thì" cuối cùng chính là cách xử lí mất vạch: xe giữ hướng đang đi để lướt qua khoảng hở thay vì giữ lệnh quay cũ. Hai biến "trái", "phải" giữ số đo của hai mắt ngoài: mỗi vòng chỉ đọc cảm biến một lần, vòng lặp nhanh gấp đôi nên xe ít lắc, tới khoảng hở hướng xe vẫn gần trùng hướng vạch. (Mắt giữa không cần đọc: mắt giữa đen hay trắng thì xe cũng đi thẳng.)
+
+### Vạch đứt 2: vượt khoảng trống dài
+
+`09-do-line-nang-cao/gaps2-vach-dut-2` · sân `gears-gaps2` · code mẫu đạt **3 sao** · 47 khối
+
+**Xe: Xe ba mắt dưới gầm và con quay.** mắt dò line dưới gầm (x = -3, z = 4 cm); mắt dò line dưới gầm (x = 0, z = 4 cm); mắt dò line dưới gầm (x = 3, z = 4 cm); con quay trên nắp.
+
+Ba mắt dò line dưới gầm, cách nhau 3 cm, đặt trước trục bánh 4 cm như các bài dò line trước. Thêm con quay (gyro) trên nóc làm la bàn để giữ hướng khi đi qua khoảng trống không có vạch.
+
+```
+khi bắt đầu
+    đặt lại góc quay
+    đặt huong = 0
+    đặt goc_da_re = 0
+    lặp đến khi (goc_da_re = 12)
+        đặt trai = độ sáng trái
+        đặt phai = độ sáng phải
+        đặt lech = (góc quay - huong)
+        nếu (trai < 50) thì
+            đi tới 4 cm
+            quay trái 90 độ
+            thay đổi huong thêm -90
+            thay đổi goc_da_re thêm 1
+        nếu (phai < 50) thì
+            đi tới 4 cm
+            quay phải 90 độ
+            thay đổi huong thêm 90
+            thay đổi goc_da_re thêm 1
+        chạy bánh trái (10 - (1 * (lech + (0,2 * (phai - trai))))) % bánh phải (10 + (1 * (lech + (0,2 * (phai - trai))))) %
+    đi tới 2 cm
+    dừng lại
+```
+
+Biến huong là hướng chuẩn (bội của 90°). Mỗi vòng lặp đọc ba cảm biến đúng một lần vào biến: độ sáng trái, độ sáng phải và lech = góc quay − huong. Mắt bên nào dưới 50 là đang nằm trên thanh ngang của góc vuông: xe đi 4 cm, quay 90° về bên đó, đổi huong ±90° và đếm góc. Ngoài góc vuông, xe lái tỉ lệ: s = lech + 0,2 × (phai − trai), bánh trái 10 − s, bánh phải 10 + s. Phần gyro giữ đúng hướng chuẩn, phần hai mắt bên kéo xe về giữa vạch; ở khoảng trống hai mắt cùng trắng nên xe chỉ giữ hướng và đi thẳng tới mảnh sau. Rẽ đủ 12 góc thì đi thêm 2 cm vào ô đích và dừng.
+
+### Dò line qua vật cản 1
+
+`09-do-line-nang-cao/obstacles1-vong-qua-vat-can` · sân `gears-obstacles1` · code mẫu đạt **3 sao** · 40 khối
+
+**Xe: Xe ba mắt gầm và siêu âm.** siêu âm trên giá mũi; mắt dò line dưới gầm (x = -3, z = 4 cm); mắt dò line dưới gầm (x = 0, z = 4 cm); mắt dò line dưới gầm (x = 3, z = 4 cm); con quay trên nắp.
+
+Ba mắt dò line dưới gầm (cách nhau 3 cm, trước trục bánh 4 cm) để bám đường, cộng một cảm biến siêu âm gắn trên giá phía trước để thấy vật cản. Con quay giúp các lần quay 90° khi vòng qua vật cản được chính xác.
+
+```
+khi bắt đầu
+    lặp đến khi (độ sáng trái < 65) và (độ sáng phải < 65)
+        nếu (khoảng cách < 8) thì
+            dừng lại
+            chờ 0,3 giây
+            đặt tốc độ 50 %
+            quay phải 90 độ
+            đi tới 30 cm
+            quay trái 90 độ
+            đi tới 53 cm
+            quay trái 90 độ
+            đặt tốc độ 30 %
+            đi tới mãi
+            chờ đến khi (độ sáng giữa < 65)
+            đi tới 4 cm
+            chạy bánh trái 20 % bánh phải -20 %
+            chờ đến khi (độ sáng giữa < 65)
+        không thì
+            nếu (độ sáng trái < 65) thì
+                chạy bánh trái -15 % bánh phải 22 %
+            không thì
+                nếu (độ sáng phải < 65) thì
+                    chạy bánh trái 22 % bánh phải -15 %
+                không thì
+                    nếu (độ sáng giữa < 65) thì
+                        chạy bánh trái 16 % bánh phải 16 %
+    dừng lại
+```
+
+Một vòng lặp chạy tới vạch đích (hai mắt ngoài cùng thấy đen). Mỗi lượt lặp hỏi siêu âm trước: vật cản gần hơn 8 cm thì xe vòng qua theo 3 cạnh hình chữ nhật (phải 90°, đi 30 cm, trái 90°, đi 53 cm, trái 90°), chạy chậm sang ngang tới khi mắt giữa thấy đen, đi 4 cm cho trục bánh lên đường rồi xoay phải tới khi mắt giữa thấy đen lần nữa (không quay đúng 90° vì xe có thể dừng lệch đường 1–2 cm, khi đó cả ba mắt đều nằm ngoài vạch và xe đứng yên). Không có vật cản thì bám vạch bằng ba mắt như bài Ngã ba chữ T. Vật cản thứ hai dùng lại đúng đoạn lệnh đó.
+
+### Vật cản và lối bị chặn
+
+`09-do-line-nang-cao/obstacles2-vat-can-loi-bi-chan` · sân `gears-obstacles2` · code mẫu đạt **3 sao** · 152 khối
+
+**Xe: Xe ba mắt dò line và siêu âm.** siêu âm trên giá mũi; mắt dò line dưới gầm (x = -3, z = 4 cm); mắt dò line dưới gầm (x = 0, z = 4 cm); mắt dò line dưới gầm (x = 3, z = 4 cm); con quay trên nắp.
+
+Ba mắt dò line dưới gầm, cách nhau 3 cm, trước trục bánh 4 cm (như xe ở bài ngã rẽ) để bám vạch. Cảm biến siêu âm gắn ở giá mũi, nhìn thẳng phía trước để phát hiện vật cản và khối chặn. Con quay giúp các lệnh quay 90° chính xác.
+
+```
+khi bắt đầu
+    đặt lại góc quay
+    chờ 0,5 giây
+    lặp đến khi (khoảng cách < 12)
+        nếu (độ sáng trái < 65) thì
+            chạy bánh trái -12 % bánh phải 25 %
+        không thì
+            nếu (độ sáng phải < 65) thì
+                chạy bánh trái 25 % bánh phải -12 %
+            không thì
+                chạy bánh trái 20 % bánh phải 20 %
+    dừng lại
+    đặt tốc độ 15 %
+    nếu (góc quay > 1) thì
+        quay trái mãi
+        chờ đến khi (góc quay < 1)
+        dừng lại
+    nếu (góc quay < -1) thì
+        quay phải mãi
+        chờ đến khi (góc quay > -1)
+        dừng lại
+    đặt lại góc quay
+    đặt tốc độ 50 %
+    quay phải 90 độ
+    nếu (khoảng cách > 24) thì
+        đi tới 25 cm
+        quay trái 90 độ
+        đi tới 60 cm
+        quay trái 90 độ
+        đặt tốc độ 20 %
+        đi tới mãi
+        chờ đến khi (độ sáng giữa < 65)
+        dừng lại
+        quay phải 90 độ
+        đặt tốc độ 50 %
+    không thì
+        quay trái 180 độ
+        đi tới 25 cm
+        quay phải 90 độ
+        đi tới 60 cm
+        quay phải 90 độ
+        đặt tốc độ 20 %
+        đi tới mãi
+        chờ đến khi (độ sáng giữa < 65)
+        dừng lại
+        quay trái 90 độ
+        đặt tốc độ 50 %
+    lặp lại 2 lần
+        lặp đến khi (khoảng cách < 12)
+            nếu (độ sáng trái < 65) thì
+                chạy bánh trái -12 % bánh phải 25 %
+            không thì
+                nếu (độ sáng phải < 65) thì
+                    chạy bánh trái 25 % bánh phải -12 %
+                không thì
+                    chạy bánh trái 20 % bánh phải 20 %
+        dừng lại
+        đặt tốc độ 15 %
+        nếu (góc quay > 1) thì
+            quay trái mãi
+            chờ đến khi (góc quay < 1)
+            dừng lại
+        nếu (góc quay < -1) thì
+            quay phải mãi
+            chờ đến khi (góc quay > -1)
+            dừng lại
+        đặt lại góc quay
+        đặt tốc độ 50 %
+        đi lùi mãi
+        chờ đến khi (khoảng cách > 16)
+        dừng lại
+        quay phải 90 độ
+        đi tới 25 cm
+        quay trái 90 độ
+        nếu (khoảng cách > 50) thì
+            đi tới 60 cm
+            quay trái 90 độ
+            đặt tốc độ 20 %
+            đi tới mãi
+            chờ đến khi (độ sáng giữa < 65)
+            dừng lại
+            quay phải 90 độ
+            đặt tốc độ 50 %
+        không thì
+            quay trái 90 độ
+            đặt tốc độ 20 %
+            đi tới mãi
+            chờ đến khi (độ sáng giữa < 65)
+            đặt tốc độ 50 %
+            đi tới 25 cm
+            quay phải 90 độ
+            đi tới 60 cm
+            quay phải 90 độ
+            đặt tốc độ 20 %
+            đi tới mãi
+            chờ đến khi (độ sáng giữa < 65)
+            dừng lại
+            quay trái 90 độ
+            đặt tốc độ 50 %
+    lặp đến khi (độ sáng trái < 65) và (độ sáng phải < 65)
+        nếu (độ sáng trái < 65) thì
+            chạy bánh trái -12 % bánh phải 25 %
+        không thì
+            nếu (độ sáng phải < 65) thì
+                chạy bánh trái 25 % bánh phải -12 %
+            không thì
+                chạy bánh trái 20 % bánh phải 20 %
+    dừng lại
+```
+
+Mỗi vật cản: bám vạch tới khi siêu âm đo dưới 12 cm thì dừng, xoay chậm tới khi con quay chỉ về 0 rồi đặt lại góc quay về 0 (vật cản 2 nằm ngay sau khúc lượn nên lúc dừng mũi xe có thể lệch 10–20°; thẳng lại thì các lần quay 90° sau mới đúng hướng). Vật cản 1: quay phải đo, dưới 24 cm là khối chặn ở ngay cạnh nên quay sang trái; trống thì đi ngang 25 cm sang phải. Vật cản 2, 3 (vòng lặp 2 lần): lùi tới khi cách vật cản hơn 16 cm (đứng xa ra để lúc quay mặt lên bên cạnh không quệt khối chặn), đi ngang 25 cm sang phải, quay mặt lên đo: dưới 50 cm là khối chặn nằm ngang hoặc sau vật cản, nên quay trái chạy sang bên kia, lấy vạch làm mốc: băng qua vạch thì đi thêm 25 cm (chỗ xe dừng trước vật cản 2 lệch theo khúc lượn, đi đúng 50 cm thì có khi sát tường). Đứng đúng phía rồi, xe đi dọc 60 cm qua hẳn vật cản, quay về phía đường, chạy chậm (20 %) tới khi mắt giữa thấy vạch thì dừng rồi quay lên; không đi thêm vì ở vật cản 3 khối chặn bên kia vạch chỉ cách vạch 19 cm mà mũi xe dài 13,6 cm. Khối "đợi đến khi" đọc cảm biến liên tục; nếu đặt "đi tới mãi" trong vòng lặp thì mỗi lần lặp khối này tốn 0,3 giây tăng tốc nên có thể lướt qua vạch. Sau 3 vật cản, bám vạch tới khi hai mắt ngoài cùng thấy đen (vạch đích) thì dừng.
+
+### Vật cản và mép sàn
+
+`09-do-line-nang-cao/obstacles3-vat-can-va-mep-san` · sân `gears-obstacles3` · code mẫu đạt **3 sao** · 121 khối
+
+**Xe: Xe ba mắt dưới mũi và siêu âm.** siêu âm trên giá mũi; mắt dò line dưới mũi (x = -2 cm); mắt dò line dưới mũi (x = 0 cm); mắt dò line dưới mũi (x = 2 cm); con quay trên nắp.
+
+Ba mắt dò line trên thanh dưới mũi, cách nhau 2 cm (vạch rộng 2 cm luôn nằm dưới ít nhất một mắt), trước trục bánh 12 cm. Mắt dưới mũi đi trước bi tự do (bi ở trước trục 10,5 cm): xe thấy mép sàn trước khi bi rơi ra ngoài. Mắt dưới gầm nằm sau bi nên khi nó thấy mép sàn thì bi đã hẫng, xe chúi mũi xuống. Siêu âm trên giá phía mũi, nhìn thẳng trước, thấy hộp chắn đường từ xa. Con quay giúp khối "đi … cm" và "quay … độ" đi thẳng, quay đúng góc khi vòng qua hộp.
+
+```
+khi bắt đầu
+    đặt bên = 1
+    đặt hết đường = 0
+    lặp đến khi (hết đường = 1)
+        nếu (khoảng cách < 15) thì
+            dừng lại
+            đi lùi 10 cm
+            đặt xong = 0
+            lặp đến khi (xong = 1)
+                nếu (bên = 1) thì
+                    quay phải 90 độ
+                không thì
+                    quay trái 90 độ
+                đi tới 25 cm
+                nếu (bên = 1) thì
+                    quay trái 90 độ
+                không thì
+                    quay phải 90 độ
+                đặt d = 0
+                lặp đến khi ((d > 69) hoặc ((độ sáng trái < 65) hoặc ((độ sáng giữa < 65) hoặc (độ sáng phải < 65))))
+                    đi tới 2 cm
+                    thay đổi d thêm 2
+                nếu (d > 69) thì
+                    đặt xong = 1
+                không thì
+                    đi lùi d cm
+                    nếu (bên = 1) thì
+                        quay trái 90 độ
+                    không thì
+                        quay phải 90 độ
+                    đi tới 25 cm
+                    nếu (bên = 1) thì
+                        quay phải 90 độ
+                    không thì
+                        quay trái 90 độ
+                    đặt bên = (bên * -1)
+            nếu (bên = 1) thì
+                quay trái 90 độ
+            không thì
+                quay phải 90 độ
+            lặp đến khi (độ sáng giữa < 65)
+                chạy bánh trái 20 % bánh phải 20 %
+            đi tới 12 cm
+            nếu (bên = 1) thì
+                quay phải 90 độ
+            không thì
+                quay trái 90 độ
+            dừng lại
+            chờ 0,3 giây
+        không thì
+            nếu (độ sáng trái > 65) và (độ sáng giữa > 65) và (độ sáng phải > 65) thì
+                dừng lại
+                quay phải 15 độ
+                chờ 0,2 giây
+                nếu (độ sáng trái > 65) và (độ sáng giữa > 65) và (độ sáng phải > 65) thì
+                    quay trái 30 độ
+                    chờ 0,2 giây
+                    nếu (độ sáng trái > 65) và (độ sáng giữa > 65) và (độ sáng phải > 65) thì
+                        quay phải 15 độ
+                        đặt hết đường = 1
+            không thì
+                nếu (độ sáng trái < 65) thì
+                    chạy bánh trái -12 % bánh phải 25 %
+                không thì
+                    nếu (độ sáng phải < 65) thì
+                        chạy bánh trái 25 % bánh phải -12 %
+                    không thì
+                        chạy bánh trái 20 % bánh phải 20 %
+    dừng lại
+```
+
+Vòng lặp chính bám vạch bằng ba mắt cho tới khi cả ba mắt cùng thấy sáng (hết đường). Siêu âm đo dưới 15 cm thì vòng qua hộp hình chữ U, thử bên phải trước: đi ngang 25 cm, rồi đi thẳng từng đoạn 2 cm tới 60 cm. Đang đi mà có mắt thấy tối thì đó là mép sàn (chỗ này không có vạch): lùi về, sang bên kia (biến **bên** đổi dấu) rồi thử lại. Qua hộp rồi thì quay về phía đường, chạy tới khi mắt giữa thấy vạch, đi thêm 12 cm cho trục bánh nằm trên vạch và quay lại hướng cũ. Cả ba mắt cùng sáng thì xe ngoái phải 15°, trái 30° tìm vạch; không thấy mới là hết đường và dừng.
+
+### Obstacles 4: dò line vượt vật cản
+
+`09-do-line-nang-cao/obstacles4-vuot-vat-can` · sân `gears-obstacles4` · code mẫu đạt **3 sao** · 136 khối
+
+**Xe: Xe ba mắt dò line và siêu âm mũi.** siêu âm trên giá mũi; mắt dò line dưới gầm (x = -3, z = 4 cm); mắt dò line dưới gầm (x = 0, z = 4 cm); mắt dò line dưới gầm (x = 3, z = 4 cm); con quay trên nắp.
+
+Ba mắt dò line dưới gầm (cách nhau 3 cm, trước trục bánh 4 cm) để bám vạch và nhận ra lúc cắt ngang đường đen; một siêu âm trên giá mũi để thấy vật cản phía trước và đo khoảng cách tới tường; con quay để các lệnh quay 90° chính xác.
+
+```
+khi bắt đầu
+    lặp đến khi (khoảng cách < 8)
+        nếu (độ sáng trái < 65) thì
+            chạy bánh trái -12 % bánh phải 25 %
+        không thì
+            nếu (độ sáng phải < 65) thì
+                chạy bánh trái 25 % bánh phải -12 %
+            không thì
+                chạy bánh trái 20 % bánh phải 20 %
+    quay trái 90 độ
+    đi tới 32 cm
+    quay phải 90 độ
+    chạy bánh trái 20 % bánh phải 20 %
+    chờ đến khi ((độ sáng trái < 65) hoặc ((độ sáng giữa < 65) hoặc (độ sáng phải < 65)))
+    đi tới 4 cm
+    quay trái 90 độ
+    lặp đến khi (khoảng cách < 8)
+        nếu (độ sáng trái < 65) thì
+            chạy bánh trái -12 % bánh phải 25 %
+        không thì
+            nếu (độ sáng phải < 65) thì
+                chạy bánh trái 25 % bánh phải -12 %
+            không thì
+                chạy bánh trái 20 % bánh phải 20 %
+    quay phải 90 độ
+    đi tới 32 cm
+    quay trái 90 độ
+    chạy bánh trái 20 % bánh phải 20 %
+    chờ đến khi ((độ sáng trái < 65) hoặc ((độ sáng giữa < 65) hoặc (độ sáng phải < 65)))
+    đi tới 4 cm
+    quay phải 90 độ
+    lặp đến khi (khoảng cách < 8)
+        nếu (độ sáng trái < 65) thì
+            chạy bánh trái -12 % bánh phải 25 %
+        không thì
+            nếu (độ sáng phải < 65) thì
+                chạy bánh trái 25 % bánh phải -12 %
+            không thì
+                chạy bánh trái 20 % bánh phải 20 %
+    quay trái 90 độ
+    chạy bánh trái -20 % bánh phải -20 %
+    chờ đến khi (khoảng cách > 79)
+    quay phải 90 độ
+    chạy bánh trái 20 % bánh phải 20 %
+    chờ đến khi (khoảng cách < 34)
+    quay phải 180 độ
+    chạy bánh trái 20 % bánh phải 20 %
+    chờ đến khi (khoảng cách < 8)
+    quay trái 90 độ
+    đi tới 32 cm
+    quay phải 90 độ
+    chạy bánh trái 20 % bánh phải 20 %
+    chờ đến khi ((độ sáng trái < 65) hoặc ((độ sáng giữa < 65) hoặc (độ sáng phải < 65)))
+    đi tới 4 cm
+    quay trái 90 độ
+    lặp đến khi (khoảng cách < 8)
+        nếu (độ sáng trái < 65) thì
+            chạy bánh trái -12 % bánh phải 25 %
+        không thì
+            nếu (độ sáng phải < 65) thì
+                chạy bánh trái 25 % bánh phải -12 %
+            không thì
+                chạy bánh trái 20 % bánh phải 20 %
+    quay trái 90 độ
+    đi tới 32 cm
+    quay phải 90 độ
+    chạy bánh trái 20 % bánh phải 20 %
+    chờ đến khi ((độ sáng trái < 65) hoặc ((độ sáng giữa < 65) hoặc (độ sáng phải < 65)))
+    đi tới 4 cm
+    quay trái 90 độ
+    lặp đến khi (khoảng cách < 12)
+        nếu (độ sáng trái < 65) thì
+            chạy bánh trái -12 % bánh phải 25 %
+        không thì
+            nếu (độ sáng phải < 65) thì
+                chạy bánh trái 25 % bánh phải -12 %
+            không thì
+                chạy bánh trái 20 % bánh phải 20 %
+    dừng lại
+```
+
+Chương trình đi qua 5 góc theo thứ tự. Ở mỗi góc: bám vạch cho đến khi siêu âm đọc dưới 8 cm (khối ở ngay trước mũi), rồi vòng qua khối về phía đường đi tiếp: quay 90°, đi 32 cm, quay ngược 90°, chạy tới khi một mắt thấy đen, đi 4 cm, quay 90° để nằm lại dọc đường. Góc C khác các góc còn lại: đoạn chéo sau C dẫn thẳng vào góc khối D, mà siêu âm không nghe được tiếng vọng từ mặt nghiêng 45°. Vì vậy xe không bám đoạn chéo: tới khối C, xe quay mặt về tường trái và chạy lùi tới khi siêu âm đọc trên 79 cm (xe đứng ngay trên khối D), quay mặt lên chạy tới khi cách tường trên 34 cm (chỗ đủ rộng để quay đầu mà mũi xe không quét vào khối D), quay 180° rồi chạy tới khối D: lúc này mặt trên của khối vuông góc với tia đo. Sau góc E, xe bám vạch đi lên tới khi cách tường trên 12 cm thì dừng trong ô đích.
+
 ## Chặng 5 · Con quay (gyro)
 
 ### Quay đúng 90° trên sân băng
@@ -689,4 +1087,196 @@ khi bắt đầu
 ```
 
 Lái tỉ lệ: lặp đến khi tường còn dưới 20 cm, mỗi vòng cho bánh trái chạy 40 − 2 × góc %, bánh phải 40 + 2 × góc %. Xe lệch phải (góc dương) thì bánh phải nhanh hơn, xe lái về trái; lệch càng nhiều lái càng mạnh, về đúng hướng thì hai bánh bằng nhau.
+
+## Chặng 6 · Thử thách cơ bản
+
+### Tiến vào ô xanh
+
+`08-thu-thach-co-ban/basic-1-tien-vao-o-xanh` · sân `gears-basic-1` · code mẫu đạt **3 sao** · 1 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" dùng con quay để tự sửa hướng, nên xe đi thẳng vào giữa ô.
+
+```
+khi bắt đầu
+    đi tới 25 cm
+```
+
+Robot đứng giữa một ô, ô xanh là ô ngay phía trước, cách 25 cm: một khối "đi tới 25 cm".
+
+### Dừng chân ở bốn ô
+
+`08-thu-thach-co-ban/sleep-1-dung-chan-bon-o` · sân `gears-sleep-1` · code mẫu đạt **3 sao** · 9 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" và "quay … độ" dùng con quay để tự sửa hướng, nên xe đi thẳng và quay đúng góc.
+
+```
+khi bắt đầu
+    đi tới 25 cm
+    chờ 1 giây
+    đi tới 25 cm
+    chờ 1 giây
+    quay phải 90 độ
+    đi tới 25 cm
+    chờ 1 giây
+    đi tới 25 cm
+    chờ 1 giây
+```
+
+Mỗi lần tới một ô thì đợi 1 giây cho robot đứng yên trong ô rồi mới đi tiếp. Tới ô 2 thì quay phải 90 độ để đi sang ô 3 và ô 4.
+
+### Mê cung 1: ghé hai ô xanh
+
+`08-thu-thach-co-ban/maze-1-ghe-hai-o-xanh` · sân `gears-maze-1` · code mẫu đạt **3 sao** · 8 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" và "quay … độ" dùng con quay để tự sửa hướng, nên xe đi thẳng và quay đúng góc.
+
+```
+khi bắt đầu
+    quay phải 90 độ
+    đi tới 50 cm
+    chờ 1 giây
+    quay trái 90 độ
+    đi tới 50 cm
+    quay trái 90 độ
+    đi tới 50 cm
+    chờ 1 giây
+```
+
+Rẽ phải sang ô B1 và nghỉ 1 giây, rồi đi vòng lên ô B2 và rẽ trái vào ô A2 để tránh bức tường, nghỉ thêm 1 giây.
+
+### Hầm ngục đầu tiên
+
+`08-thu-thach-co-ban/dungeon-0-ham-nguc-dau-tien` · sân `gears-dungeon-0` · code mẫu đạt **3 sao** · 5 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" và "quay … độ" dùng con quay để tự sửa hướng, nên xe đi thẳng giữa tấm đá và quay đúng góc vuông.
+
+```
+khi bắt đầu
+    đi tới 50 cm
+    quay trái 90 độ
+    đi tới 50 cm
+    quay trái 90 độ
+    đi tới 25 cm
+```
+
+Lên 2 tấm (50 cm), quay trái, sang trái 2 tấm (50 cm), quay trái, xuống 1 tấm (25 cm) là tới cửa ra. Robot quay tại tâm tấm đá nên không bị hụt chân.
+
+### Hầm ngục: cầu đá bậc thang
+
+`08-thu-thach-co-ban/dungeon-1-cau-da-bac-thang` · sân `gears-dungeon-1` · code mẫu đạt **3 sao** · 6 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" và "quay … độ" dùng con quay để tự sửa hướng, nên xe đi thẳng và quay đúng góc, không trượt khỏi cầu.
+
+```
+khi bắt đầu
+    quay phải 90 độ
+    đi tới 50 cm
+    quay trái 90 độ
+    đi tới 50 cm
+    quay phải 90 độ
+    đi tới 50 cm
+```
+
+Quay phải để nhìn dọc cầu, đi 2 phiến (50 cm); quay trái để nhìn lên, đi 2 phiến; quay phải lần nữa, đi 2 phiến tới phiến đá xanh. 6 khối, mỗi khối là một bước.
+
+### Lối đi lơ lửng: rẽ trái ba lần
+
+`08-thu-thach-co-ban/loops-0b-re-trai-ba-lan` · sân `gears-loops-0b` · code mẫu đạt **3 sao** · 3 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" và "quay … độ" dùng con quay để tự sửa hướng, nên xe đi thẳng và quay đúng góc.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        quay trái 90 độ
+        đi tới 50 cm
+```
+
+Vòng lặp 3 lần, mỗi lần quay trái 90° rồi đi 50 cm: robot đi vòng chữ C qua sang trái, xuống dưới, sang phải và dừng ở ô đích. 3 khối thay cho 6 khối.
+
+### Leo bậc thang
+
+`08-thu-thach-co-ban/loops-1-leo-bac-thang` · sân `gears-loops-1` · code mẫu đạt **3 sao** · 5 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho xe nhẹ.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        quay trái 90 độ
+        đi tới 25 cm
+        quay phải 90 độ
+        đi tới 25 cm
+```
+
+Một bậc = quay trái 90°, đi 25 cm, quay phải 90°, đi 25 cm; sau mỗi bậc xe lại nhìn lên trên nên lặp 3 lần là lên đủ 3 bậc. Tổng 5 khối.
+
+### Nhìn màu rồi chọn đường
+
+`08-thu-thach-co-ban/conditions-1-re-theo-mau` · sân `gears-conditions-1` · code mẫu đạt **3 sao** · 4 khối
+
+**Xe: Xe một cảm biến màu dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Một cảm biến màu TCS34725 dưới gầm, ngay giữa hai bánh, để lúc xuất phát cảm biến nằm đúng giữa ô xanh (nếu có). Cảm biến có đèn LED trắng chiếu xuống sân và đo riêng ba kênh đỏ, lục, lam nên nhận ra màu xanh lá. Con quay trên nắp giúp quay đúng 90°.
+
+```
+khi bắt đầu
+    nếu mắt giữa thấy GREEN thì
+        quay phải 90 độ
+    đi tới 25 cm
+```
+
+Nếu cảm biến giữa thấy xanh lá (ô đích ở bên phải) thì quay phải 90°; không thấy thì giữ hướng. Sau đó đi tới 25 cm vào giữa ô đích. Hai đường chỉ khác nhau ở cú rẽ nên chỉ cần một khối "nếu" không có "không thì".
+
+### Đỏ sang trái, xanh sang phải
+
+`08-thu-thach-co-ban/conditions-2-do-trai-xanh-phai` · sân `gears-basic-1` · code mẫu đạt **3 sao** · 5 khối
+
+**Xe: Xe một cảm biến màu dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Một cảm biến màu TCS34725 dưới gầm, giữa hai bánh: xe đứng ở tâm sân là cảm biến nằm ngay trên ô màu, đọc được màu mà không cần nhích xe. Cảm biến có đèn LED trắng và đo riêng ba kênh đỏ, lục, lam nên phân biệt được đỏ với xanh lá (mắt dò line hồng ngoại không làm được). Con quay trên nắp giúp quay đúng 90°.
+
+```
+khi bắt đầu
+    nếu mắt giữa thấy RED thì
+        quay trái 90 độ
+    không thì
+        quay phải 90 độ
+    đi tới 25 cm
+```
+
+Nếu cảm biến thấy đỏ thì quay trái 90°, không thì (ô xanh) quay phải 90°; sau đó đi tới 25 cm vào giữa ô xanh. Bước đi chung cho hai nhánh nên viết một lần sau khối nếu.
+
+### Hầm ngục: bỏ qua chi tiết thừa
+
+`08-thu-thach-co-ban/abstraction-1-ham-nguc-bo-chi-tiet-thua` · sân `gears-abstraction-1` · code mẫu đạt **3 sao** · 5 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay (gyro) trên nắp mạch chủ, tháo hết cảm biến khác cho xe nhẹ. Khối "đi … cm" và "quay … độ" dùng con quay để tự sửa hướng, nên xe đi thẳng giữa các ô sàn hẹp 30 cm và quay đúng 90°.
+
+```
+khi bắt đầu
+    đi tới 30 cm
+    quay trái 90 độ
+    đi tới 60 cm
+    quay phải 90 độ
+    đi tới 60 cm
+```
+
+Vẽ lại hầm ngục thành lưới ô, bỏ qua quái vật, cổng và đèn: lên 1 ô (30 cm), rẽ trái, sang 2 ô (60 cm) để vòng qua ô nứt, rẽ phải, lên 2 ô (60 cm) vào hộp xanh. Năm khối, đường ngắn nhất.
 

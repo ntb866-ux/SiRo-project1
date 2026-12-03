@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Vật cản và lối bị chặn (GEARS Obstacles 2)",
+  "moTaSan": "Sân 100 × 300 cm chuyển từ map Line Following › Obstacles 2 của GEARS: đường đen rộng 2 cm đi thẳng lên, có một khúc lượn; ba vật cản 20 × 20 cm nằm trên đường, mỗi vật cản có một khối chặn ở một bên. Cuối đường là vạch đích trong ô vàng.",
+  "options": {
+    "imageURL": "san-robot-ao/san/gears-obstacles2/nen.png",
+    "groundType": "box",
+    "imageScale": 1,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

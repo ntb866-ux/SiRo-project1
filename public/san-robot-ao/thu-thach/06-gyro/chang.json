@@ -1,0 +1,8 @@
+{
+  "thuTu": 80,
+  "ten": "Chặng 5 · Con quay (gyro)",
+  "tenEn": "Stage 5 · Gyro",
+  "moTa": "Cảm biến con quay đo tốc độ quay, cộng dồn ra góc hướng: quay chính xác trên sân trơn và tự giữ hướng khi bị đẩy lệch.",
+  "moTaEn": "The gyro sensor measures turning speed and adds it up into a heading: turn precisely on a slippery field and hold the heading when pushed off course.",
+  "moKhoaTuanTu": false
+}

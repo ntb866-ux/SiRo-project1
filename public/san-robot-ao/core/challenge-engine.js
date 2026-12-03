@@ -90,6 +90,7 @@ SRA.world = new function() {
       } else if (
         m.id && m.id.indexOf('worldBaseObject') == 0
         && m.physicsImpostor && m.physicsImpostor.mass == 0
+        && m.getBoundingInfo().boundingBox.maximumWorld.y > 0.5   // tấm sàn (mặt trên ở cao độ 0) không phải tường
       ) {
         ds.push(m);
       }
@@ -355,7 +356,9 @@ SRA.datCamera = function(kieu) {
   if (kieu == 'toanSan') {
     babylon.setCameraMode('orthoTop');
     let o = babylon.world.processedOptions || {};
-    let dai = Math.max(o.groundLength || 200, o.groundWidth || 200);
+    // Sân không có nền liền (groundType "none", mặt sàn ghép từ các tấm) ghi kích thước ở "kichThuoc": [rộng, dài]
+    let ks = (SRA.san && SRA.san.kichThuoc) || [];
+    let dai = Math.max(o.groundLength || ks[0] || 200, o.groundWidth || ks[1] || 200);
     babylon.cameraArc.setTarget(BABYLON.Vector3.Zero());
     // Nửa chiều cao nhìn thấy = orthoRadius / 2,5; chừa thêm chỗ cho tường
     let tiLe = babylon.canvas.width / babylon.canvas.height;
@@ -391,7 +394,7 @@ SRA.napBai = async function(id) {
   bai.id = id;
   let san = await SRA.docJSON(SRA.GOC + 'san/' + bai.san + '/world.json');
   let danhSach = null;
-  try { danhSach = await SRA.docJSON(SRA.GOC + 'thu-thach/danh-sach.json'); } catch (e) {}
+  try { danhSach = await SRADanhSach.doc(SRA.GOC + 'thu-thach/'); } catch (e) { console.warn('[Sân Robot Ảo]', e); }
   SRA.bai = bai;
   SRA.san = san;
   SRA.danhSach = danhSach;

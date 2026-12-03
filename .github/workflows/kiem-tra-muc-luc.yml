@@ -1,0 +1,22 @@
+name: Kiểm tra mục lục bài
+
+# Mỗi bài tự ghi "thuTu", mỗi chặng có chang.json. Báo khi thiếu hoặc trùng thứ tự.
+on:
+  pull_request:
+    paths:
+      - 'public/san-robot-ao/thu-thach/**'
+      - 'public/san-robot-ao/core/danh-sach.js'
+      - 'scripts/thu-thach/tao-danh-sach.js'
+
+permissions:
+  contents: read
+
+jobs:
+  muc-luc:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/thu-thach/tao-danh-sach.js --nghiem

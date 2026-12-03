@@ -1,6 +1,7 @@
 {
   "tieuDe": "Vạch đứt: qua các khoảng hở",
   "tieuDeEn": "Broken line: cross the gaps",
+  "thuTu": 10,
   "san": "gears-gaps1",
   "robot": "do-line",
   "cheDo": "co-ban",

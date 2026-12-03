@@ -135,6 +135,7 @@ def tao_bai():
     bai = {
         'tieuDe': 'Vạch đứt: qua các khoảng hở',
         'tieuDeEn': 'Broken line: cross the gaps',
+        'thuTu': 10,  # vị trí trong chặng (không có mục lục chung)
         'san': TEN_SAN, 'robot': 'do-line', 'cheDo': 'co-ban',
         'viTriBatDau': {'x': XUAT_PHAT[0], 'y': XUAT_PHAT[1], 'goc': XUAT_PHAT[2]},
         'vung': vungs,

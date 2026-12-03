@@ -1,6 +1,7 @@
 {
   "tieuDe": "Dừng chân ở bốn ô",
   "tieuDeEn": "Stop at four boxes",
+  "thuTu": 20,
   "nguonGoc": "Phỏng theo map Basic: Sleep 1 trong bộ Challenges của GEARS (GearsBot, GPL v3).",
   "san": "gears-sleep-1",
   "robot": "co-ban",

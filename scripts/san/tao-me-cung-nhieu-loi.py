@@ -189,6 +189,7 @@ duong_ngan = ' → '.join(ten_o(c) for c in ngan)
 bai = {
     'tieuDe': 'Mê cung nhiều lối',
     'tieuDeEn': 'Maze with many routes',
+    'thuTu': 60,  # vị trí trong chặng (không có mục lục chung)
     'san': 'me-cung-nhieu-loi',
     'robot': 'co-ban',
     'cheDo': 'co-ban',

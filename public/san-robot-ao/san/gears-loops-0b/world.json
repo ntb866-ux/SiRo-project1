@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Lối đi lơ lửng (GEARS Loops 0b)",
+  "moTaSan": "Sân phẳng 125 cm × 125 cm, lưới 5 × 5 ô, mỗi ô 25 cm. Bảy ô gạch nối thành lối đi hình chữ C từ ô xuất phát (trên phải) vòng sang trái, xuống dưới rồi sang phải tới ô đích (dưới phải). Ô tối là vực. Gốc tọa độ (0, 0) ở tâm sân.",
+  "options": {
+    "imageURL": "san-robot-ao/san/gears-loops-0b/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

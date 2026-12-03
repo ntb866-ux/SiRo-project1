@@ -1,6 +1,7 @@
 {
   "tieuDe": "Giữ hướng khi bị đẩy lệch",
   "tieuDeEn": "Hold your heading when pushed",
+  "thuTu": 20,
   "san": "luoi-toa-do",
   "robot": "co-ban",
   "cheDo": "co-ban",

@@ -1,0 +1,668 @@
+{
+  "tieuDe": "Obstacles 4: dò line vượt vật cản",
+  "tieuDeEn": "Obstacles 4: line following around obstacles",
+  "thuTu": 60,
+  "san": "gears-obstacles4",
+  "robot": "do-line",
+  "cheDo": "co-ban",
+  "hienTiaDo": true,
+  "viTriBatDau": {
+    "x": 75.0,
+    "y": -88,
+    "goc": 0
+  },
+  "vung": {
+    "k1": {
+      "ten": "đoạn dưới cùng",
+      "tenEn": "bottom stretch",
+      "x": 3,
+      "y": -36.85,
+      "rong": 30,
+      "dai": 24,
+      "an": true
+    },
+    "k2": {
+      "ten": "đoạn dọc bên trái",
+      "tenEn": "left upright",
+      "x": -68.95,
+      "y": 19,
+      "rong": 24,
+      "dai": 30,
+      "an": true
+    },
+    "k3": {
+      "ten": "đoạn chéo",
+      "tenEn": "diagonal",
+      "x": -34,
+      "y": 40,
+      "rong": 34,
+      "dai": 34,
+      "an": true
+    },
+    "k4": {
+      "ten": "đoạn ngang giữa sân",
+      "tenEn": "middle stretch",
+      "x": 32,
+      "y": 15.35,
+      "rong": 30,
+      "dai": 24,
+      "an": true
+    },
+    "dich": {
+      "ten": "ô đích",
+      "tenEn": "finish box",
+      "x": 73.05,
+      "y": 79,
+      "rong": 26,
+      "dai": 20,
+      "mau": "vang"
+    }
+  },
+  "soDo": [
+    "doSangTrai",
+    "doSangGiua",
+    "doSangPhai",
+    "khoangCach"
+  ],
+  "nguong": 65,
+  "bienThe": [
+    {
+      "ten": "khối vừa 20 cm (như bản gốc)",
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            75.0,
+            -36.9,
+            10.0
+          ],
+          "size": [
+            20,
+            20,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -68.9,
+            -36.9,
+            10.0
+          ],
+          "size": [
+            20,
+            20,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -68.9,
+            74.6,
+            10.0
+          ],
+          "size": [
+            20,
+            20,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -9.6,
+            15.3,
+            10.0
+          ],
+          "size": [
+            20,
+            20,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            73.1,
+            15.3,
+            10.0
+          ],
+          "size": [
+            20,
+            20,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        }
+      ]
+    },
+    {
+      "ten": "khối nhỏ",
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            75.0,
+            -36.9,
+            10.0
+          ],
+          "size": [
+            10,
+            12,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -68.9,
+            -36.9,
+            10.0
+          ],
+          "size": [
+            12,
+            10,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -68.9,
+            74.6,
+            10.0
+          ],
+          "size": [
+            10,
+            10,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -9.6,
+            15.3,
+            10.0
+          ],
+          "size": [
+            12,
+            12,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            73.1,
+            15.3,
+            10.0
+          ],
+          "size": [
+            10,
+            14,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        }
+      ]
+    },
+    {
+      "ten": "khối to",
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            75.0,
+            -36.9,
+            10.0
+          ],
+          "size": [
+            36,
+            34,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -68.9,
+            -36.9,
+            10.0
+          ],
+          "size": [
+            30,
+            36,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -68.9,
+            74.6,
+            10.0
+          ],
+          "size": [
+            30,
+            30,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -9.6,
+            15.3,
+            10.0
+          ],
+          "size": [
+            24,
+            28,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            73.1,
+            15.3,
+            10.0
+          ],
+          "size": [
+            34,
+            36,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        }
+      ]
+    },
+    {
+      "ten": "khối dẹt",
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            75.0,
+            -36.9,
+            10.0
+          ],
+          "size": [
+            38,
+            12,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -68.9,
+            -36.9,
+            10.0
+          ],
+          "size": [
+            12,
+            38,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -68.9,
+            74.6,
+            10.0
+          ],
+          "size": [
+            38,
+            12,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -9.6,
+            15.3,
+            10.0
+          ],
+          "size": [
+            14,
+            34,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            73.1,
+            15.3,
+            10.0
+          ],
+          "size": [
+            36,
+            12,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        }
+      ]
+    },
+    {
+      "ten": "khối dài",
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            75.0,
+            -36.9,
+            10.0
+          ],
+          "size": [
+            12,
+            38,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -68.9,
+            -36.9,
+            10.0
+          ],
+          "size": [
+            28,
+            12,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -68.9,
+            74.6,
+            10.0
+          ],
+          "size": [
+            12,
+            30,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -9.6,
+            15.3,
+            10.0
+          ],
+          "size": [
+            26,
+            14,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            73.1,
+            15.3,
+            10.0
+          ],
+          "size": [
+            12,
+            36,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        }
+      ]
+    },
+    {
+      "ten": "khối lẫn lộn",
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            75.0,
+            -36.9,
+            10.0
+          ],
+          "size": [
+            26,
+            16,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -68.9,
+            -36.9,
+            10.0
+          ],
+          "size": [
+            18,
+            30,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -68.9,
+            74.6,
+            10.0
+          ],
+          "size": [
+            24,
+            14,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -9.6,
+            15.3,
+            10.0
+          ],
+          "size": [
+            16,
+            24,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            73.1,
+            15.3,
+            10.0
+          ],
+          "size": [
+            30,
+            22,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": true,
+          "receiveShadows": false
+        }
+      ]
+    }
+  ],
+  "deBai": "Bản đồ **Obstacles 4** của GearsBot: đường đen gấp khúc qua **5 góc**, và **mỗi góc có một khối vật cản** đặt đè lên đường. Robot phải bám vạch, thấy vật cản thì **vòng qua nó** rồi tìm lại đường đen, đi tới **ô đích vàng** ở cuối đường và dừng trong đó.\n\nHai điều làm bài này khó hơn các bài dò line trước:\n\n- **Cỡ khối thay đổi** mỗi lần bấm ▶ Chạy (từ 10 đến 40 cm). Đo sẵn rồi lập trình quãng đường cố định sẽ không chạy được: robot phải dùng **siêu âm** để biết lúc nào tới gần khối.\n- Đường **không đi thẳng qua** khối mà **rẽ ở ngay dưới khối**: sau khối, đường đi tiếp sang trái, sang phải, hoặc chéo 45°. Vòng qua khối xong, robot phải đi về phía đường rẽ thì mới gặp lại vạch.\n\nBật **Hiện tia đo** để xem siêu âm \"nhìn\" thấy gì. Chạy thử đoạn chéo: khi robot lao chéo vào góc khối, tia đo báo gì?",
+  "nguyenLi": "**Siêu âm đo bằng tiếng vọng.** Cảm biến phát một xung âm (40 kHz), âm truyền đi với tốc độ khoảng 343 m/s, gặp vật thì dội lại. Khoảng cách = thời gian từ lúc phát tới lúc nghe tiếng vọng × 343 m/s ÷ 2 (chia 2 vì âm đi tới vật rồi quay về).\n\n**Âm phản xạ như ánh sáng trên gương:** góc phản xạ bằng góc tới. Mặt khối nhẵn và rộng hơn nhiều so với bước sóng (khoảng 8,6 mm), nên gần như toàn bộ âm dội theo hướng phản xạ gương. Gặp mặt vuông góc, âm dội thẳng về cảm biến. Gặp mặt nghiêng quá khoảng 30°, âm dội lệch sang bên và **không quay về** cảm biến: cảm biến \"không thấy\" vật dù vật ở ngay trước mũi. Robot đi theo đoạn chéo 45° lao thẳng vào **góc** của khối D: cả hai mặt khối đều nghiêng 45° so với tia đo, nên siêu âm không nhận được tiếng vọng và robot đâm vào khối. Muốn thấy khối D, robot phải tới gần nó theo hướng **vuông góc** với một mặt khối.\n\n**Vòng qua vật cản** là chuỗi 4 bước: rẽ sang phía đường đi tiếp, đi ngang một đoạn đủ để thân xe ra khỏi khối to nhất, rẽ ngược lại, rồi đi thẳng tới khi một mắt dò line thấy đen. Lúc đó xe đang cắt ngang đường đen: đi thêm 4 cm cho trục bánh nằm trên vạch rồi quay 90° là xe lại nằm dọc đường.\n\nNói với học sinh: siêu âm giống như ta hét vào vách núi để nghe tiếng vang. Đứng đối diện vách thì nghe rõ; đứng xiên góc thì tiếng vang bay đi chỗ khác, ta không nghe thấy gì.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "k1",
+        "k2",
+        "k3",
+        "k4"
+      ],
+      "theoThuTu": true,
+      "moTa": "Đi hết đường đen, vòng qua cả 5 vật cản"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng trong ô đích vàng ở cuối đường"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đi hết đường và dừng trong ô đích"
+    },
+    {
+      "moTa": "Không chạm vật cản và tường",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Tới đích trong tối đa 160 giây",
+      "dieuKien": [
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 160
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Chia đường thành từng đoạn: bám vạch **cho đến khi** siêu âm đọc dưới khoảng 8 cm, rồi vòng qua khối. Nhìn sân từ trên xuống và ghi ra giấy: ở mỗi góc, đường đi tiếp về phía nào so với xe? (góc 1: rẽ trái; góc 2: rẽ phải; góc 3: quay gắt sang phải vào đoạn chéo; góc 4: rẽ trái 45°; góc 5: rẽ trái)",
+    {
+      "noiDung": "Vòng qua một khối: **quay 90°** về phía đường đi tiếp, **đi 32 cm**, **quay 90°** ngược lại, **chạy tới** cho đến khi một trong ba mắt thấy đen (độ sáng < 65), **đi 4 cm**, **quay 90°** lần nữa về phía đường đi tiếp. Khối to nhất rộng 40 cm, nên 32 cm là đủ để thân xe đi ngang qua.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đoạn chéo: siêu âm không thấy góc khối D khi xe đi chéo vào. Cách làm của code mẫu: tới khối C thì **quay trái 90°** (mặt hướng về tường trái), **chạy lùi** cho đến khi siêu âm đọc **trên 79 cm** (lúc đó xe đứng ngay trên khối D). Quay ngay mặt xuống thì mũi xe quét vào khối D, nên trước hết **quay phải 90°** (mặt hướng lên) và **chạy tới** cho đến khi siêu âm đọc **dưới 34 cm** (đủ xa khối D), rồi **quay phải 180°** và **chạy tới** cho đến khi siêu âm đọc **dưới 8 cm**. Giờ khối D ở ngay trước mũi, mặt trên của nó vuông góc với tia đo.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đoạn cuối: sau khối E bám vạch đi lên **cho đến khi** siêu âm đọc dưới 12 cm (tới gần tường trên) rồi **dừng lại**. Xe sẽ đứng trong ô đích vàng.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 300
+}

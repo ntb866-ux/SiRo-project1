@@ -149,7 +149,7 @@ Vì vậy khi thêm một bài cần cảm biến:
 4. **Khai báo vùng** (`vung`): đích, vùng cấm, điểm kiểm tra. Điểm kiểm tra dùng `"an": true` nếu không muốn vẽ ra sân.
 5. **Viết `mucTieu` và `sao`** theo mục 2 và 3 ở trên. `moTa` ngắn, đọc to lên là học sinh hiểu.
 6. **Viết `nguyenLi` và `goiY`**: nguyên lí một đoạn, rồi giải thích đơn giản cho học sinh; gợi ý đi từ nhẹ tới gần đáp án (dùng `moSauLanThu` để khóa gợi ý cuối).
-7. **Thêm vào `danh-sach.json`** đúng chặng, đúng thứ tự.
+7. **Ghi `"thuTu"`** trong tệp bài để xếp đúng chỗ trong chặng (không có tệp mục lục chung, xem [huong-dan-them-bai.md](huong-dan-them-bai.md) mục 6).
 8. **Viết code mẫu** (và xe nếu cần cảm biến) trong `code-mau/`.
 9. **Chạy kiểm tra**: mở bài kiểm tra bằng tay một lời giải đúng (3 sao) và một lời giải sai (không sao, lí do dễ hiểu). Chạy tự động:
    ```bash
@@ -167,7 +167,7 @@ Vì vậy khi thêm một bài cần cảm biến:
 | `quaCacVung` không đạt dù robot đi đúng đường | Vùng kiểm tra quá nhỏ hoặc nằm lệch đường; robot đi hơi khác vẫn không chạm. Nới `rong`, `dai`, hoặc thử `denVung`. |
 | `huongCuoi` cho kết quả ngược | Nhớ góc 90 là **phải**, 270 là **trái**; vị trí robot tính ở điểm giữa hai bánh. |
 | `khongChamTuong` đạt dù robot vừa sượt qua tường | Chỉ tính chạm vào tường bao hoặc vật cố định (`physicsOptions: "fixed"`). Vật thể không cố định đẩy được thì không tính. |
-| Bài hợp lệ ở máy này, lỗi khi học sinh mở | Đổi tên tệp bài làm mất tiến độ cũ; kiểm tra mã bài trong `danh-sach.json` khớp tên tệp. |
+| Bài hợp lệ ở máy này, lỗi khi học sinh mở | Đổi tên tệp bài làm mất tiến độ cũ; mã bài chính là tên tệp, nên đừng đổi tên tệp sau khi học sinh đã dùng. |
 
 ## 8. Cần điều kiện mới?
 

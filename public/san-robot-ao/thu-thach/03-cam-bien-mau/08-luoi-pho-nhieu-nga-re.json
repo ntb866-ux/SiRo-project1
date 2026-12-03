@@ -1,6 +1,7 @@
 {
   "tieuDe": "Lưới phố: lộ trình 5 ngã tư",
   "tieuDeEn": "City grid: a 5-junction route",
+  "thuTu": 80,
   "san": "luoi-pho",
   "robot": "do-line",
   "cheDo": "co-ban",

@@ -1,6 +1,7 @@
 {
   "tieuDe": "Đếm vạch, dừng ở vạch số 4",
   "tieuDeEn": "Count lines, stop at line 4",
+  "thuTu": 20,
   "san": "nhieu-vach",
   "robot": "co-ban",
   "cheDo": "co-ban",

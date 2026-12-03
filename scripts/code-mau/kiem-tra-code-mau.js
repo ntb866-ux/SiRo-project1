@@ -17,7 +17,7 @@ const ANH = process.env.SIRO_ANH;
 
 function dsMau() {
   let ds = [];
-  let dm = JSON.parse(fs.readFileSync(path.join(GOC, 'thu-thach/danh-sach.json'), 'utf8'));
+  let dm = require(path.join(GOC, 'core/danh-sach.js')).docTuODia(path.join(GOC, 'thu-thach'));
   for (const c of dm.chang) for (const id of c.bai) {
     let tep = path.join(GOC, 'code-mau', id + '.json');
     if (fs.existsSync(tep)) ds.push({ id, mau: JSON.parse(fs.readFileSync(tep, 'utf8')) });
@@ -59,7 +59,7 @@ function dsMau() {
       }, process.env.SIRO_THU || null);
       await page.waitForTimeout(800);
       await page.evaluate(() => SRA.chay());
-      await page.waitForFunction(() => SRA.ketQuaCuoi, null, { timeout: 400000, polling: 500 });
+      await page.waitForFunction(() => SRA.ketQuaCuoi, null, { timeout: 700000, polling: 500 });
       const kq = await page.evaluate(() => {
         const k = SRA.ketQuaCuoi;
         const vt = SRA.world.viTriRobot();

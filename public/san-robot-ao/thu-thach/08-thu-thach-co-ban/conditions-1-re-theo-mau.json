@@ -1,0 +1,145 @@
+{
+  "tieuDe": "Nhìn màu rồi chọn đường",
+  "tieuDeEn": "Read the floor color, then pick a way",
+  "thuTu": 70,
+  "san": "gears-conditions-1",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "bienThe": [
+    {
+      "vung": {
+        "dich": {
+          "x": 0,
+          "y": 25
+        },
+        "giuaDich": {
+          "x": 0,
+          "y": 25
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            0,
+            0.05
+          ],
+          "size": [
+            25,
+            25,
+            0.1
+          ],
+          "color": "#2E9E44",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 25,
+          "y": 0
+        },
+        "giuaDich": {
+          "x": 25,
+          "y": 0
+        }
+      }
+    }
+  ],
+  "vung": {
+    "dich": {
+      "ten": "ô đích",
+      "tenEn": "goal square",
+      "x": 0,
+      "y": 25,
+      "rong": 25,
+      "dai": 25,
+      "mau": "vang"
+    },
+    "giuaDich": {
+      "ten": "giữa ô đích",
+      "tenEn": "middle of the goal",
+      "x": 0,
+      "y": 25,
+      "rong": 10,
+      "dai": 10,
+      "an": true
+    }
+  },
+  "soDo": [
+    "mauGiua"
+  ],
+  "deBai": "Đưa robot vào **ô đích màu vàng** rồi dừng lại.\n\nMỗi lần bấm Chạy, ô đích hiện ngẫu nhiên ở **phía trước** hoặc **bên phải** robot, cách 25 cm. Robot không được nhìn trước sân, nhưng có một manh mối: nếu dưới chân robot có **ô xanh lá** thì ô đích ở **bên phải**; không có ô xanh thì ô đích ở **phía trước**.\n\nHãy cho robot **nhìn màu dưới gầm rồi quyết định** đi đường nào. Bài chuyển từ thử thách Condition: Color 1 của GEARS.",
+  "nguyenLi": "Cảm biến màu dưới gầm chiếu ánh sáng trắng xuống sân và đo riêng lượng ánh sáng **đỏ, lục, lam** hắt lại. Ô xanh lá **hấp thụ** phần lớn ánh sáng đỏ và lam, chỉ **phản xạ** mạnh ánh sáng lục, nên kênh lục trội hẳn; nền trắng phản xạ cả ba kênh gần như nhau. Nhờ tỉ lệ ba kênh đó, cảm biến biết dưới gầm là màu gì.\n\nKhối **nếu … thì** biến số đo thành **quyết định**: điều kiện đúng thì làm các khối bên trong, sai thì bỏ qua. Đây là **rẽ nhánh** (conditional), một trong ba cấu trúc cơ bản của mọi chương trình cùng với tuần tự và lặp.\n\nNói với học sinh: robot giống người đứng ở ngã ba nhìn biển báo dưới chân. Thấy biển xanh thì rẽ phải, không thấy thì đi thẳng. Hai đường chỉ khác nhau ở chỗ **có rẽ hay không**, nên chỉ cần một khối \"nếu\".",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Robot dừng trong ô đích"
+    },
+    {
+      "loai": "dungKhoi",
+      "khoi": [
+        "sra_do_sang",
+        "sra_mau_thay",
+        "sra_thay_mau"
+      ],
+      "tenKhoi": "cảm biến màu",
+      "moTa": "Dùng cảm biến màu"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Robot dừng trong ô đích"
+    },
+    {
+      "moTa": "Dừng ngay giữa ô đích (lệch tối đa 5 cm), không chạm tường",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "giuaDich"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng khối \"nếu\", tối đa 4 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_if"
+          ],
+          "tenKhoi": "nếu … thì"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 4
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Bấm Chạy vài lần và xem bảng số đo **màu giữa**: lúc ô đích ở bên phải, cảm biến đọc được màu gì? Lúc ô đích ở phía trước thì sao?",
+    {
+      "noiDung": "Dùng khối **nếu < thấy màu xanh lá > thì**: bên trong đặt khối quay phải 90 độ. Sau khối \"nếu\", robot đi tới bao nhiêu cm thì vào giữa ô đích?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải: **nếu** < cảm biến giữa thấy xanh lá > **thì** { quay phải 90 độ }; rồi **đi tới 25 cm**. Chỉ 4 khối.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 30
+}

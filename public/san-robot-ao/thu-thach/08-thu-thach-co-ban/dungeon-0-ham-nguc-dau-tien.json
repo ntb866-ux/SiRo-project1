@@ -1,0 +1,135 @@
+{
+  "tieuDe": "Hầm ngục đầu tiên",
+  "tieuDeEn": "The first dungeon",
+  "thuTu": 40,
+  "san": "gears-dungeon-0",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 25,
+    "y": -25,
+    "goc": 0
+  },
+  "vung": {
+    "dich": {
+      "ten": "cửa ra (ô xanh)",
+      "tenEn": "exit (green tile)",
+      "x": -25,
+      "y": 0,
+      "rong": 25,
+      "dai": 25,
+      "mau": "xanh"
+    },
+    "vucGiua": {
+      "ten": "vực",
+      "tenEn": "chasm",
+      "x": -12.5,
+      "y": -25,
+      "rong": 50,
+      "dai": 25,
+      "an": true
+    },
+    "vucGiua2": {
+      "ten": "vực",
+      "tenEn": "chasm",
+      "x": 0,
+      "y": 0,
+      "rong": 25,
+      "dai": 25,
+      "an": true
+    },
+    "vucTrai": {
+      "ten": "vực",
+      "tenEn": "chasm",
+      "x": -87.5,
+      "y": 0,
+      "rong": 100,
+      "dai": 275,
+      "an": true
+    },
+    "vucPhai": {
+      "ten": "vực",
+      "tenEn": "chasm",
+      "x": 87.5,
+      "y": 0,
+      "rong": 100,
+      "dai": 275,
+      "an": true
+    },
+    "vucTren": {
+      "ten": "vực",
+      "tenEn": "chasm",
+      "x": 0,
+      "y": 87.5,
+      "rong": 75,
+      "dai": 100,
+      "an": true
+    },
+    "vucDuoi": {
+      "ten": "vực",
+      "tenEn": "chasm",
+      "x": 0,
+      "y": -87.5,
+      "rong": 75,
+      "dai": 100,
+      "an": true
+    }
+  },
+  "deBai": "Robot đứng trên một **tấm đá** trong hầm ngục, mặt hướng lên trên. Các tấm đá rộng **25 cm** treo lơ lửng trên vực dung nham, không có tường chắn: đi lệch là rơi.\n\nHãy đưa robot đi theo các tấm đá tới **cửa ra** (ô xanh) và **dừng trong đó**.",
+  "nguyenLi": "Muốn tới đích an toàn, robot phải đi **đúng quãng đường** và **quay đúng góc**. Quãng đường robot đi bằng số vòng bánh nhân với chu vi bánh, nên khối \"đi tới 50 cm\" thực ra là \"quay bánh đủ số vòng để lăn được 50 cm\". Khi quay tại chỗ, hai bánh lăn ngược chiều quanh điểm giữa trục bánh, nên robot đổi hướng mà không rời tâm tấm đá.\n\nChia đường đi thành từng đoạn thẳng nối với nhau bằng các góc vuông là cách lập trình phổ biến nhất của robot di chuyển: đo đoạn, đo góc, rồi ghép lệnh theo thứ tự.\n\nNói với học sinh: giống chỉ đường cho bạn bịt mắt, \"bước 2 bước, quay trái, bước 2 bước, quay trái, bước 1 bước\". Nói sai một con số là bạn rơi xuống hố.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Robot dừng ở cửa ra"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": [
+        "vucGiua",
+        "vucGiua2",
+        "vucTrai",
+        "vucPhai",
+        "vucTren",
+        "vucDuoi"
+      ],
+      "moTa": "Không rơi xuống vực"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Robot dừng ở cửa ra, không rơi xuống vực"
+    },
+    {
+      "moTa": "Tối đa 25 giây",
+      "dieuKien": [
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 25
+        }
+      ]
+    },
+    {
+      "moTa": "Chỉ dùng 5 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 5
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Lấy ngón tay vẽ đường đi trên màn hình: đi lên mấy tấm, quay hướng nào, rồi đi tiếp mấy tấm? Mỗi tấm 25 cm.",
+    {
+      "noiDung": "Đường đi gồm 3 đoạn thẳng: lên 2 tấm (50 cm), sang trái 2 tấm (50 cm), xuống 1 tấm (25 cm). Giữa hai đoạn là một lần quay trái 90 độ.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải: **đi tới 50 cm**, **quay trái 90 độ**, **đi tới 50 cm**, **quay trái 90 độ**, **đi tới 25 cm**.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60,
+  "nguonGoc": "GearsBot, challenges_basic/dungeon-0.json (Basic: Dungeon 0), GPL v3"
+}

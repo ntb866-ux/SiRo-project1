@@ -1,0 +1,157 @@
+{
+  "worldName": "custom",
+  "tenSan": "Vật cản và mép sàn",
+  "moTaSan": "Dựng lại map Line Following · Obstacles 3 của GEARS. Sàn ghép từ các tấm rộng 100 cm, ngoài tấm là khoảng trống. Đường đen thẳng dài 345 cm, ba hộp 20 cm chắn trên đường. Ở ba khúc sàn lệch, một bên đường chỉ còn 15 cm sàn.",
+  "kichThuoc": [
+    200,
+    370
+  ],
+  "options": {
+    "imageURL": "san-robot-ao/san/gears-obstacles3/thumb.png",
+    "groundType": "none",
+    "imageScale": 1,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": false,
+    "groundFriction": 1,
+    "groundRestitution": 0,
+    "timer": "none",
+    "objects": [
+      {
+        "type": "box",
+        "position": [
+          0,
+          -162.5,
+          -5
+        ],
+        "size": [
+          100,
+          45,
+          10
+        ],
+        "color": "#F2F2EE",
+        "physicsOptions": {
+          "mass": 0,
+          "friction": 1,
+          "restitution": 0
+        },
+        "castShadows": false,
+        "receiveShadows": true,
+        "laserDetection": "invisible",
+        "ultrasonicDetection": "invisible"
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          -90.0,
+          -5
+        ],
+        "size": [
+          100,
+          60,
+          10
+        ],
+        "color": "#F2F2EE",
+        "physicsOptions": {
+          "mass": 0,
+          "friction": 1,
+          "restitution": 0
+        },
+        "castShadows": false,
+        "receiveShadows": true,
+        "laserDetection": "invisible",
+        "ultrasonicDetection": "invisible"
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          25.0,
+          -5
+        ],
+        "size": [
+          100,
+          130,
+          10
+        ],
+        "color": "#F2F2EE",
+        "physicsOptions": {
+          "mass": 0,
+          "friction": 1,
+          "restitution": 0
+        },
+        "castShadows": false,
+        "receiveShadows": true,
+        "laserDetection": "invisible",
+        "ultrasonicDetection": "invisible"
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          -7.5,
+          0.05
+        ],
+        "size": [
+          2,
+          345,
+          0.1
+        ],
+        "color": "#111111",
+        "physicsOptions": false,
+        "castShadows": false,
+        "receiveShadows": true
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          -130,
+          10
+        ],
+        "size": [
+          20,
+          20,
+          20
+        ],
+        "color": "#CC1ACC",
+        "physicsOptions": "fixed",
+        "castShadows": true
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          -30,
+          10
+        ],
+        "size": [
+          20,
+          20,
+          20
+        ],
+        "color": "#CC1ACC",
+        "physicsOptions": "fixed",
+        "castShadows": true
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          80,
+          10
+        ],
+        "size": [
+          20,
+          20,
+          20
+        ],
+        "color": "#CC1ACC",
+        "physicsOptions": "fixed",
+        "castShadows": true
+      }
+    ],
+    "startPos": "center"
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "bai": "09-do-line-nang-cao/gaps2-vach-dut-2",
+  "tenXe": "Xe ba mắt dưới gầm và con quay",
+  "giaiThichXe": "Ba mắt dò line dưới gầm, cách nhau 3 cm, đặt trước trục bánh 4 cm như các bài dò line trước. Thêm con quay (gyro) trên nóc làm la bàn để giữ hướng khi đi qua khoảng trống không có vạch.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "doLine",
+        "x": -3,
+        "z": 4
+      },
+      {
+        "loai": "doLine",
+        "x": 0,
+        "z": 4
+      },
+      {
+        "loai": "doLine",
+        "x": 3,
+        "z": 4
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "goc0"
+    ],
+    [
+      "datBien",
+      "huong",
+      0
+    ],
+    [
+      "datBien",
+      "goc_da_re",
+      0
+    ],
+    [
+      "lapDen",
+      [
+        "=",
+        [
+          "bien",
+          "goc_da_re"
+        ],
+        12
+      ],
+      [
+        [
+          "datBien",
+          "trai",
+          [
+            "sang",
+            "TRAI"
+          ]
+        ],
+        [
+          "datBien",
+          "phai",
+          [
+            "sang",
+            "PHAI"
+          ]
+        ],
+        [
+          "datBien",
+          "lech",
+          [
+            "-",
+            [
+              "goc"
+            ],
+            [
+              "bien",
+              "huong"
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "<",
+            [
+              "bien",
+              "trai"
+            ],
+            50
+          ],
+          [
+            [
+              "di",
+              4.0
+            ],
+            [
+              "trai",
+              90
+            ],
+            [
+              "tangBien",
+              "huong",
+              -90
+            ],
+            [
+              "tangBien",
+              "goc_da_re",
+              1
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "<",
+            [
+              "bien",
+              "phai"
+            ],
+            50
+          ],
+          [
+            [
+              "di",
+              4.0
+            ],
+            [
+              "phai",
+              90
+            ],
+            [
+              "tangBien",
+              "huong",
+              90
+            ],
+            [
+              "tangBien",
+              "goc_da_re",
+              1
+            ]
+          ]
+        ],
+        [
+          "banh",
+          [
+            "-",
+            10,
+            [
+              "*",
+              1.0,
+              [
+                "+",
+                [
+                  "bien",
+                  "lech"
+                ],
+                [
+                  "*",
+                  0.2,
+                  [
+                    "-",
+                    [
+                      "bien",
+                      "phai"
+                    ],
+                    [
+                      "bien",
+                      "trai"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            "+",
+            10,
+            [
+              "*",
+              1.0,
+              [
+                "+",
+                [
+                  "bien",
+                  "lech"
+                ],
+                [
+                  "*",
+                  0.2,
+                  [
+                    "-",
+                    [
+                      "bien",
+                      "phai"
+                    ],
+                    [
+                      "bien",
+                      "trai"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "di",
+      2
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Biến huong là hướng chuẩn (bội của 90°). Mỗi vòng lặp đọc ba cảm biến đúng một lần vào biến: độ sáng trái, độ sáng phải và lech = góc quay − huong. Mắt bên nào dưới 50 là đang nằm trên thanh ngang của góc vuông: xe đi 4 cm, quay 90° về bên đó, đổi huong ±90° và đếm góc. Ngoài góc vuông, xe lái tỉ lệ: s = lech + 0,2 × (phai − trai), bánh trái 10 − s, bánh phải 10 + s. Phần gyro giữ đúng hướng chuẩn, phần hai mắt bên kéo xe về giữa vạch; ở khoảng trống hai mắt cùng trắng nên xe chỉ giữ hướng và đi thẳng tới mảnh sau. Rẽ đủ 12 góc thì đi thêm 2 cm vào ô đích và dừng.",
+  "sao": 3
+}

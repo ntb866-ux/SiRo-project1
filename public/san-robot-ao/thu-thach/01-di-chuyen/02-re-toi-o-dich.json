@@ -1,6 +1,7 @@
 {
   "tieuDe": "Rẽ tới ô đích",
   "tieuDeEn": "Turn to reach the target square",
+  "thuTu": 20,
   "san": "luoi-toa-do",
   "robot": "co-ban",
   "cheDo": "co-ban",
