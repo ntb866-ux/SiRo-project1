@@ -1,6 +1,7 @@
 {
   "tieuDe": "Vật cản và lối bị chặn",
   "tieuDeEn": "Obstacles and blocked path",
+  "thuTu": 40,
   "nguon": "GEARS · Line Following › Obstacles 2",
   "san": "gears-obstacles2",
   "robot": "do-line",

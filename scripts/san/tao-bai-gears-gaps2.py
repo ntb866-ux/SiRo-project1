@@ -111,6 +111,7 @@ def tao_bai():
     bai = {
         'tieuDe': 'Vạch đứt 2: vượt khoảng trống dài',
         'tieuDeEn': 'Gaps 2: crossing long gaps',
+        'thuTu': 20,  # vị trí trong chặng (không có mục lục chung)
         'san': TEN_SAN,
         'robot': 'do-line',
         'cheDo': 'co-ban',

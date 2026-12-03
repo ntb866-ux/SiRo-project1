@@ -1,6 +1,7 @@
 {
   "tieuDe": "Hầm ngục: bỏ qua chi tiết thừa",
   "tieuDeEn": "Dungeon: ignore the distractions",
+  "thuTu": 90,
   "nguon": "Phỏng theo \"Abstraction: Dungeon 1\" trong bộ Challenges Basic của GEARS (GPL v3).",
   "san": "gears-abstraction-1",
   "robot": "co-ban",

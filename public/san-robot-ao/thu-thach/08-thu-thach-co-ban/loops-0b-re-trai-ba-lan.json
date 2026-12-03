@@ -1,6 +1,7 @@
 {
   "tieuDe": "Lối đi lơ lửng: rẽ trái ba lần",
   "tieuDeEn": "Floating path: turn left three times",
+  "thuTu": 60,
   "san": "gears-loops-0b",
   "robot": "co-ban",
   "cheDo": "co-ban",

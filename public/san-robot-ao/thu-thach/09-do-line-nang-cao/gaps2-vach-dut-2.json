@@ -1,6 +1,7 @@
 {
   "tieuDe": "Vạch đứt 2: vượt khoảng trống dài",
   "tieuDeEn": "Gaps 2: crossing long gaps",
+  "thuTu": 20,
   "san": "gears-gaps2",
   "robot": "do-line",
   "cheDo": "co-ban",

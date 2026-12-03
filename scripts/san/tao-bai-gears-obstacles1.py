@@ -176,6 +176,7 @@ def bai():
                  'Nói với học sinh: robot giống người đi bộ vừa nhìn vạch kẻ dưới chân, vừa nhìn phía trước. Thấy vật chắn đường thì bước vòng sang bên, đi qua rồi bước vào lại vạch kẻ.' % KC)
     du_lieu = {
         'tieuDe': 'Dò line qua vật cản 1', 'tieuDeEn': 'Line following with obstacles 1',
+        'thuTu': 30,  # vị trí trong chặng (không có mục lục chung)
         'san': SAN, 'robot': 'do-line', 'cheDo': 'co-ban',
         'viTriBatDau': {'x': XUAT_PHAT[0], 'y': XUAT_PHAT[1], 'goc': 0},
         'vung': vungs, 'vatThe': [hop(x, y) for (x, y) in VAT_CAN],

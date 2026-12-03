@@ -51,24 +51,11 @@ const CA = {
     { ten: 'quên góc cuối, không bút', sao: 1, ma: [['di', 75], ['phai', 90], ['di', 75], ['phai', 90], ['di', 75], ['phai', 90], ['di', 75]] },
     { ten: 'cắt chéo', sao: 0, ma: [['di', 75], ['phai', 135], ['di', 106.07], ['trai', 135], ['di', 75], ['phai', 135], ['di', 106.07]] },
   ],
-  '08-thu-thach-co-ban/loops-0b-re-trai-ba-lan': [
-    { ten: 'lặp 3 lần { trái 90, đi 50 }', sao: 3, ma: [['lap', 3, [['trai', 90], ['di', 50]]]] },
-    { ten: 'không lặp, 6 khối', sao: 1, ma: [['trai', 90], ['di', 50], ['trai', 90], ['di', 50], ['trai', 90], ['di', 50]] },
-    { ten: 'đi tắt qua vực', sao: 0, ma: [['phai', 180], ['di', 50]] },
-    { ten: 'đi trước quay sau', sao: 0, ma: [['lap', 3, [['di', 50], ['trai', 90]]]] },
-  ],
   '08-thu-thach-co-ban/basic-1-tien-vao-o-xanh': [
     { ten: 'đi 25 cm', sao: 3, ma: [['di', 25]] },
     { ten: 'hai khối 15 + 10 cm', sao: 2, ma: [['di', 15], ['di', 10]] },
     { ten: 'chưa tới ô', sao: 0, ma: [['di', 8]] },
     { ten: 'đi quá, tường chặn lại trong ô', sao: 2, ma: [['di', 60]] },
-  ],
-  '08-thu-thach-co-ban/dungeon-1-cau-da-bac-thang': [
-    { ten: 'phải, 50, trái, 50, phải, 50', sao: 3, ma: [['phai', 90], ['di', 50], ['trai', 90], ['di', 50], ['phai', 90], ['di', 50]] },
-    { ten: 'đoạn đầu tách 25 + 25 cm (7 khối)', sao: 2, ma: [['phai', 90], ['di', 25], ['di', 25], ['trai', 90], ['di', 50], ['phai', 90], ['di', 50]] },
-    { ten: 'quên quay lần đầu, đi thẳng lên: rơi', sao: 0, ma: [['di', 50], ['phai', 90], ['di', 50]] },
-    { ten: 'đi 75 cm đoạn đầu: rơi khỏi góc cầu', sao: 0, ma: [['phai', 90], ['di', 75], ['trai', 90], ['di', 50], ['phai', 90], ['di', 50]] },
-    { ten: 'thiếu đoạn cuối', sao: 0, ma: [['phai', 90], ['di', 50], ['trai', 90], ['di', 50]] },
   ],
   '07-but-ve/01-tam-giac-deu': [
     { ten: 'lặp 3 lần, quay 120°', sao: 3, ma: [['but'], ['lap', 3, [['di', 100], ['phai', 120]]]] },

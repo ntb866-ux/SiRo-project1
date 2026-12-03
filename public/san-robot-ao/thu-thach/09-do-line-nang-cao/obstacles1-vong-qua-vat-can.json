@@ -1,6 +1,7 @@
 {
   "tieuDe": "Dò line qua vật cản 1",
   "tieuDeEn": "Line following with obstacles 1",
+  "thuTu": 30,
   "san": "gears-obstacles1",
   "robot": "do-line",
   "cheDo": "co-ban",

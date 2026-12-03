@@ -161,6 +161,7 @@ def bai():
     return {
         'tieuDe': 'Obstacles 4: dò line vượt vật cản',
         'tieuDeEn': 'Obstacles 4: line following around obstacles',
+        'thuTu': 60,  # vị trí trong chặng (không có mục lục chung)
         'san': 'gears-obstacles4',
         'robot': 'do-line',
         'cheDo': 'co-ban',

@@ -104,6 +104,7 @@ def tao_bai():
     bai = {
         'tieuDe': 'Hầm ngục: cầu đá bậc thang',
         'tieuDeEn': 'Dungeon: stepped stone bridge',
+        'thuTu': 50,  # vị trí trong chặng (không có mục lục chung)
         'san': TEN_SAN,
         'robot': 'co-ban',
         'cheDo': 'co-ban',

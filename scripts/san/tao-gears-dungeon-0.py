@@ -141,6 +141,7 @@ def bai():
     return {
         'tieuDe': 'Hầm ngục đầu tiên',
         'tieuDeEn': 'The first dungeon',
+        'thuTu': 40,  # vị trí trong chặng (không có mục lục chung)
         'san': SAN,
         'robot': 'co-ban',
         'cheDo': 'co-ban',

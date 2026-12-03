@@ -75,6 +75,7 @@ GIAY_SAO2 = 35
 bai = {
     'tieuDe': 'Mê cung 1: ghé hai ô xanh',
     'tieuDeEn': 'Maze 1: visit two green cells',
+    'thuTu': 30,  # vị trí trong chặng (không có mục lục chung)
     'san': 'gears-maze-1',
     'robot': 'co-ban',
     'cheDo': 'co-ban',

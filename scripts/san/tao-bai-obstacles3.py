@@ -140,6 +140,7 @@ vung_bai['vuc4'] = vung('khoảng trống sau cuối sân', 'the gap past the en
 bai = {
     'tieuDe': 'Vật cản và mép sàn',
     'tieuDeEn': 'Obstacles and the edge of the world',
+    'thuTu': 50,  # vị trí trong chặng (không có mục lục chung)
     'san': SAN,
     'robot': 'do-line',
     'cheDo': 'co-ban',

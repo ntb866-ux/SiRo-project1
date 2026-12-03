@@ -173,6 +173,7 @@ def tao_bai():
     bai = {
         'tieuDe': 'Vật cản và lối bị chặn',
         'tieuDeEn': 'Obstacles and blocked path',
+        'thuTu': 40,  # vị trí trong chặng (không có mục lục chung)
         'nguon': 'GEARS · Line Following › Obstacles 2',
         'san': SAN,
         'robot': 'do-line',
