@@ -78,7 +78,7 @@ Các loại điều kiện (`loai`) có sẵn, dùng được cả trong `mucTie
 | `dungTrongVung` | `vung` | Lúc kết thúc, tâm robot nằm trong vùng. |
 | `denVung` | `vung` | Tâm robot từng đi vào vùng ít nhất một lần. |
 | `quaCacVung` | `vung` (mảng tên), `theoThuTu` (true/false) | Robot đi qua mọi vùng trong danh sách, đúng thứ tự nếu `theoThuTu`. |
-| `khongVaoVung` | `vung` | Robot không bao giờ đi vào vùng (vùng cấm). |
+| `khongVaoVung` | `vung` (tên, hoặc mảng tên các mảnh của một vùng cấm) | Robot không bao giờ đi vào vùng (vùng cấm). Vùng cấm hình chữ L, bậc thang… thì ghép từ nhiều hình chữ nhật và cho `vung` là mảng tên: chấm và báo như một điều kiện. |
 | `khongChamTuong` | | Robot không chạm tường bao hay vật cản cố định. Robot dội lại rồi chạm tiếp trong 0,3 giây vẫn tính một lần. |
 | `thoiGianDuoi` | `giay` | Thời gian chạy không quá số giây. |
 | `soKhoiToiDa` | `khoi` | Số khối lệnh không quá `khoi`. Không tính khối mũ "When Started" và khối số/phép toán gắn bên trong. Học sinh viết Python thì điều kiện này không đạt. |

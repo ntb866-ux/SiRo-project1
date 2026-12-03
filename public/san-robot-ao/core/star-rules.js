@@ -115,16 +115,19 @@ SRA.luat = {
   },
 
   // Robot không bao giờ đi vào vùng cấm
+  // `vung` là một tên, hoặc mảng tên các mảnh của cùng một vùng cấm (vùng hình chữ L, bậc thang…
+  // ghép từ nhiều hình chữ nhật). Mảng thì đọc tên theo mảnh đầu, chấm như một điều kiện.
   khongVaoVung: {
     moTa: function(dk, bai) {
-      return sraT('Robot không đi vào ', 'Robot stays out of ') + SRA.tenVung({ vung: bai.vung || {} }, dk.vung);
+      return sraT('Robot không đi vào ', 'Robot stays out of ') + SRA.tenVung({ vung: bai.vung || {} }, [].concat(dk.vung)[0]);
     },
     kiemTra: function(dk, ctx) {
-      let dat = !ctx.daVao.has(dk.vung);
+      let ds = [].concat(dk.vung);
+      let dat = !ds.some(v => ctx.daVao.has(v));
       return {
         dat: dat,
-        lyDo: dat ? sraT('Robot tránh được ', 'The robot avoided ') + SRA.tenVung(ctx, dk.vung) + '.'
-                  : sraT('Robot đã đi vào ', 'The robot entered ') + SRA.tenVung(ctx, dk.vung) + '.'
+        lyDo: dat ? sraT('Robot tránh được ', 'The robot avoided ') + SRA.tenVung(ctx, ds[0]) + '.'
+                  : sraT('Robot đã đi vào ', 'The robot entered ') + SRA.tenVung(ctx, ds[0]) + '.'
       };
     }
   },
