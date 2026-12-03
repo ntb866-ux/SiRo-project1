@@ -1206,6 +1206,25 @@ khi bắt đầu
 
 Vòng lặp 3 lần, mỗi lần quay trái 90° rồi đi 50 cm: robot đi vòng chữ C qua sang trái, xuống dưới, sang phải và dừng ở ô đích. 3 khối thay cho 6 khối.
 
+### Leo bậc thang
+
+`08-thu-thach-co-ban/loops-1-leo-bac-thang` · sân `gears-loops-1` · code mẫu đạt **3 sao** · 5 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho xe nhẹ.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        quay trái 90 độ
+        đi tới 25 cm
+        quay phải 90 độ
+        đi tới 25 cm
+```
+
+Một bậc = quay trái 90°, đi 25 cm, quay phải 90°, đi 25 cm; sau mỗi bậc xe lại nhìn lên trên nên lặp 3 lần là lên đủ 3 bậc. Tổng 5 khối.
+
 ### Nhìn màu rồi chọn đường
 
 `08-thu-thach-co-ban/conditions-1-re-theo-mau` · sân `gears-conditions-1` · code mẫu đạt **3 sao** · 4 khối

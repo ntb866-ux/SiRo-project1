@@ -1,0 +1,201 @@
+{
+  "tieuDe": "Leo bậc thang",
+  "tieuDeEn": "Climb the stairs",
+  "thuTu": 65,
+  "nguonGoc": "Chuyển từ thử thách GEARS challenges_basic \"Loops: Repeat 1\" (GPL v3).",
+  "san": "gears-loops-1",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 37.5,
+    "y": -37.5,
+    "goc": 0
+  },
+  "vung": {
+    "xuatPhat": {
+      "ten": "ô xuất phát",
+      "tenEn": "start tile",
+      "x": 37.5,
+      "y": -37.5,
+      "rong": 25,
+      "dai": 25,
+      "mau": "lam",
+      "an": true
+    },
+    "dich": {
+      "ten": "ô đích xanh",
+      "tenEn": "green goal tile",
+      "x": -37.5,
+      "y": 37.5,
+      "rong": 25,
+      "dai": 25,
+      "mau": "xanh"
+    },
+    "vuc1": {
+      "x": 0.0,
+      "y": -62.5,
+      "rong": 160,
+      "dai": 35,
+      "ten": "vực",
+      "tenEn": "the pit",
+      "mau": "do",
+      "an": true
+    },
+    "vuc2": {
+      "x": 0.0,
+      "y": 62.5,
+      "rong": 160,
+      "dai": 35,
+      "ten": "vực",
+      "tenEn": "the pit",
+      "mau": "do",
+      "an": true
+    },
+    "vuc3": {
+      "x": -62.5,
+      "y": 0.0,
+      "rong": 35,
+      "dai": 110,
+      "ten": "vực",
+      "tenEn": "the pit",
+      "mau": "do",
+      "an": true
+    },
+    "vuc4": {
+      "x": 62.5,
+      "y": 0.0,
+      "rong": 35,
+      "dai": 110,
+      "ten": "vực",
+      "tenEn": "the pit",
+      "mau": "do",
+      "an": true
+    },
+    "vuc5": {
+      "x": -25.0,
+      "y": -37.5,
+      "rong": 60,
+      "dai": 35,
+      "ten": "vực",
+      "tenEn": "the pit",
+      "mau": "do",
+      "an": true
+    },
+    "vuc6": {
+      "x": -37.5,
+      "y": -12.5,
+      "rong": 35,
+      "dai": 35,
+      "ten": "vực",
+      "tenEn": "the pit",
+      "mau": "do",
+      "an": true
+    },
+    "vuc7": {
+      "x": 37.5,
+      "y": 12.5,
+      "rong": 35,
+      "dai": 85,
+      "ten": "vực",
+      "tenEn": "the pit",
+      "mau": "do",
+      "an": true
+    },
+    "vuc8": {
+      "x": 12.5,
+      "y": 25.0,
+      "rong": 35,
+      "dai": 60,
+      "ten": "vực",
+      "tenEn": "the pit",
+      "mau": "do",
+      "an": true
+    },
+    "vuc9": {
+      "x": -12.5,
+      "y": 37.5,
+      "rong": 35,
+      "dai": 35,
+      "ten": "vực",
+      "tenEn": "the pit",
+      "mau": "do",
+      "an": true
+    }
+  },
+  "deBai": "Lối đi là **3 bậc thang** bắc qua vực, mỗi bậc gồm một ô sang trái và một ô lên trên (mỗi ô **25 cm**). Robot đứng ở ô xuất phát (dưới phải), mặt nhìn lên trên.\n\nĐưa robot theo bậc thang tới **ô đích xanh** (trên trái) và dừng trong đó, không lọt xuống vực (phần tối).\n\nBa bậc giống hệt nhau. Bạn có viết được chương trình chỉ **5 khối** không?",
+  "nguyenLi": "Mỗi bậc thang là một **chu kì** gồm 4 động tác: quay trái 90°, đi 25 cm, quay phải 90°, đi 25 cm. Sau mỗi chu kì robot dời đi đúng một vectơ (−25 cm; +25 cm) và **quay về đúng hướng ban đầu** (−90° + 90° = 0°), nên chu kì sau bắt đầu y như chu kì trước. Hai điều kiện đó (dời đều, hướng trở lại như cũ) là lí do một vòng lặp lặp lại 3 lần cho ra đúng 3 bậc.\n\nNói với học sinh: leo cầu thang, chân bạn làm đi làm lại cùng một động tác \"bước sang, bước lên\". Robot cũng thế: dạy nó một bậc, rồi bảo \"làm 3 lần\".",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng trong ô đích xanh"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Dừng trong ô đích xanh"
+    },
+    {
+      "moTa": "Đi đúng bậc thang, không lọt xuống vực",
+      "dieuKien": [
+        {
+          "loai": "khongVaoVung",
+          "vung": [
+            "vuc1",
+            "vuc2",
+            "vuc3",
+            "vuc4",
+            "vuc5",
+            "vuc6",
+            "vuc7",
+            "vuc8",
+            "vuc9"
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Đi đúng bậc thang bằng vòng lặp, chỉ dùng 5 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "khongVaoVung",
+          "vung": [
+            "vuc1",
+            "vuc2",
+            "vuc3",
+            "vuc4",
+            "vuc5",
+            "vuc6",
+            "vuc7",
+            "vuc8",
+            "vuc9"
+          ]
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 5
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Bậc thứ nhất cần những động tác nào? Đếm thử: robot đang nhìn lên trên, muốn sang trái một ô thì làm gì trước?",
+    {
+      "noiDung": "Một bậc = **quay trái 90°**, **đi 25 cm**, **quay phải 90°**, **đi 25 cm**. Sau bậc đó robot lại nhìn lên trên, y như lúc xuất phát.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 5 khối: **lặp lại 3 lần** { quay trái 90 độ, đi tới 25 cm, quay phải 90 độ, đi tới 25 cm }.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}
