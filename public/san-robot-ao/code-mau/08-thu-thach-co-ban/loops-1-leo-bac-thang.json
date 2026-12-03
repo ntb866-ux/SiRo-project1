@@ -1,0 +1,46 @@
+{
+  "bai": "08-thu-thach-co-ban/loops-1-leo-bac-thang",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho xe nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#2e7d32"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      3,
+      [
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          25
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          25
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Một bậc = quay trái 90°, đi 25 cm, quay phải 90°, đi 25 cm; sau mỗi bậc xe lại nhìn lên trên nên lặp 3 lần là lên đủ 3 bậc. Tổng 5 khối.",
+  "sao": 3
+}

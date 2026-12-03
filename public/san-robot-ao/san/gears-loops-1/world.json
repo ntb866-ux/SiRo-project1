@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Bậc thang trên vực",
+  "moTaSan": "Sân 150 cm × 150 cm, lưới 6 × 6 ô 25 cm. Lối đi 7 ô xếp thành 3 bậc thang từ ô xuất phát (dưới phải) lên ô đích xanh (trên trái); phần tối là vực. Gốc tọa độ (0, 0) ở tâm sân.",
+  "options": {
+    "imageURL": "san-robot-ao/san/gears-loops-1/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}
