@@ -48,7 +48,7 @@ const CA = {
   ],
   [C + '05-thoat-me-cung-nho']: [
     { ten: 'bàn tay phải, 5 khối', sao: 3, ma: [['lapMai', [['phai', 90], ['lapDen', ['>', ['kc'], 30], [['trai', 90]]], ['di', 50]]]] },
-    { ten: 'bàn tay phải dạng nếu/không thì', sao: 2, bienThe: [0], ma: [['lapMai', [['phai', 90], ['neu', ['<', ['kc'], 30], [['trai', 90], ['neu', ['<', ['kc'], 30], [['trai', 90], ['neu', ['<', ['kc'], 30], [['trai', 90]], []]], []]], []], ['di', 50]]]] },
+    { ten: 'bàn tay phải dạng nếu/không thì (không giới hạn khối)', sao: 3, bienThe: [0], ma: [['lapMai', [['phai', 90], ['neu', ['<', ['kc'], 30], [['trai', 90], ['neu', ['<', ['kc'], 30], [['trai', 90], ['neu', ['<', ['kc'], 30], [['trai', 90]], []]], []]], []], ['di', 50]]]] },
     { ten: 'chỉ đi thẳng khi trống, không rẽ phải trước', sao: 0, bienThe: [1], ma: [['lapMai', [['lapDen', ['>', ['kc'], 30], [['trai', 90]]], ['di', 50]]]] },
   ],
   [C + '06-me-cung-nhieu-loi']: [

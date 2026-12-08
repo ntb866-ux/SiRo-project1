@@ -89,7 +89,7 @@ Ghi chú: men tường "thật" (robot hút bụi, robot giữ khoảng cách v�
 ### Bài 5. Thoát mê cung nhỏ
 Mê cung 4 × 4 ô, mỗi ô 50 cm; robot ở ô dưới trái, lối ra ở ô trên phải; có **hai mê cung** khác nhau. Robot chạm ô lối ra là lượt kết thúc (bài dùng trường `ketThucKhiVao`, nên chương trình "lặp mãi" vẫn được chấm).
 Thuật toán bàn tay phải với một cảm biến nhìn trước: ở giữa mỗi ô, quay phải; chừng nào phía trước bị chắn (kc < 30 cm, vì tường cách giữa ô 25 cm còn ô trống cho số đo trên 60 cm) thì quay trái; thấy trống thì đi tới 50 cm. Ở cả hai mê cung, robot đi 10 ô và quay 19 lần, mất khoảng 85 giây ở tốc độ mặc định (giới hạn của bài là 240 giây).
-Sao 2: không chạm tường. Sao 3: tối đa 6 khối; lời giải bằng "nếu … không thì" lồng ba tầng vẫn đúng nhưng dài hơn (2 sao), là dịp so sánh hai cách viết.
+Sao 2 và sao 3: không chạm tường (bài không giới hạn số khối, tới lối ra sạch sẽ là đủ 3 sao). Lời giải bằng "nếu … không thì" lồng ba tầng cũng đúng nhưng dài hơn, là dịp so sánh hai cách viết.
 Hoạt động không máy: in mê cung ra giấy, học sinh dùng bút chì đi theo quy tắc bàn tay phải trước khi lập trình.
 
 ### Bài 6 (mở rộng). Mê cung nhiều lối

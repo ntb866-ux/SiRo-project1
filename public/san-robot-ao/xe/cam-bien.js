@@ -94,6 +94,7 @@ var SRAXeCamBien = (function() {
 
     // Một lần phát xung: tiếng vọng sớm nhất trong chùm sóng quyết định kết quả
     this.do = function() {
+      self.body.computeWorldMatrix(true);
       let goc = self.body.getAbsolutePosition(), q = self.body.absoluteRotationQuaternion;
       let ray = new BABYLON.Ray(goc, new BABYLON.Vector3(0, 0, 1), o.tamXa);
       let gan = Infinity, huong = new BABYLON.Vector3(0, 0, 0);
@@ -663,6 +664,7 @@ var SRAXeCamBien = (function() {
     this.khoangCach = o.tamXa;
     let lanDo = -1;
     this.do = function() {
+      self.body.computeWorldMatrix(true);
       let goc = self.body.getAbsolutePosition(), q = self.body.absoluteRotationQuaternion;
       let ray = new BABYLON.Ray(goc, new BABYLON.Vector3(0, 0, 1), o.tamXa);
       let gan = Infinity;
@@ -711,6 +713,7 @@ var SRAXeCamBien = (function() {
     this.filterRay = function(mesh) { return khongPhaiXe(mesh) && mesh.laserDetection != 'invisible'; };
     let kq = [], lanDo = -1;
     this.do = function() {
+      self.body.computeWorldMatrix(true);
       let goc = self.body.getAbsolutePosition(), q = self.body.absoluteRotationQuaternion || BABYLON.Quaternion.Identity();
       let ray = new BABYLON.Ray(goc, new BABYLON.Vector3(0, 0, 1), o.tamXa);
       kq = self.rayVectors.map(function(v) {
@@ -781,6 +784,7 @@ var SRAXeCamBien = (function() {
     });
     let rgb = [0, 0, 0];
     this.do = function() {
+      self.body.computeWorldMatrix(true);
       let goc = self.body.getAbsolutePosition(), q = self.body.absoluteRotationQuaternion;
       let ray = new BABYLON.Ray(goc, new BABYLON.Vector3(0, 0, 1), o.tamXa), tong = [0, 0, 0];
       for (let v of tia) {
