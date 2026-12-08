@@ -47,6 +47,10 @@ window.SRA = SRA;
   // Laze: tia giữa tính cả mặt sân, tia mép vùng thu bỏ nếu chạm sân (như Laze.do trong xe/cam-bien.js).
   SRA.doTia = function(cb) {
     let o = cb.options;
+    // Nút cảm biến của xe lắp ráp là TransformNode: Babylon không tự tính lại ma trận thế giới của nó
+    // mỗi khung hình, nên absolutePosition đứng yên ở chỗ cũ khi xe chạy (số đo và tia đo "đứng hình").
+    // Ép tính lại trước khi đo.
+    cb.body.computeWorldMatrix(true);
     let q = cb.body.absoluteRotationQuaternion;
     let lech = new BABYLON.Vector3(0, 0, 0);
     o.rayOrigin.rotateByQuaternionToRef(q, lech);
@@ -153,12 +157,13 @@ window.SRA = SRA;
     let vatLieuSang = null;
 
     const DAI_HIEN = 150;  // tia không trúng gì chỉ vẽ dài chừng này (cm)
+    const SO_TIA_VE = 40;  // lưới vẽ cố định: đủ cho siêu âm xe lắp ráp (37 tia), GEARS (21), laze (7)
 
     function taoMesh() {
       let sc = babylon.scene;
       canh = sc;
       let tiaRong = [];
-      for (let i = 0; i < 21; i++) tiaRong.push([BABYLON.Vector3.Zero(), new BABYLON.Vector3(0, 0, 1)]);
+      for (let i = 0; i < SO_TIA_VE; i++) tiaRong.push([BABYLON.Vector3.Zero(), new BABYLON.Vector3(0, 0, 1)]);
       m.quat = BABYLON.MeshBuilder.CreateLineSystem('sraTiaQuat', { lines: tiaRong, updatable: true }, sc);
       m.quat.color = new BABYLON.Color3(1, 0.85, 0.2);
       m.quat.alpha = 0.45;
@@ -250,7 +255,8 @@ window.SRA = SRA;
         let dai = t.trung ? Math.min(t.dai, DAI_HIEN) : DAI_HIEN;
         return [kq.goc, kq.goc.add(t.huong.scale(dai))];
       });
-      while (duong.length < 21) duong.push([kq.goc, kq.goc]);   // laze chỉ có 7 tia, lưới vẽ cố định 21
+      duong = duong.slice(0, SO_TIA_VE);
+      while (duong.length < SO_TIA_VE) duong.push([kq.goc, kq.goc]);   // lưới vẽ cố định SO_TIA_VE tia
       BABYLON.MeshBuilder.CreateLineSystem(null, { lines: duong, instance: m.quat });
 
       if (kq.ganNhat >= 0) {

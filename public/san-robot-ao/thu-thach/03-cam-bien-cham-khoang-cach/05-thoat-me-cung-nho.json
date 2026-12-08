@@ -370,11 +370,10 @@
       ]
     },
     {
-      "moTa": "Chương trình gọn: tối đa 6 khối lệnh",
+      "moTa": "Không chạm tường (bài này không giới hạn số khối lệnh)",
       "dieuKien": [
         {
-          "loai": "soKhoiToiDa",
-          "khoi": 6
+          "loai": "khongChamTuong"
         }
       ]
     }
