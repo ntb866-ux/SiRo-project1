@@ -209,6 +209,154 @@ var SRAXeVatLi = (function() {
     };
   }
 
+  // ---------- Bánh có con lăn (omni, mecanum) ----------
+  // Con lăn quay tự do quanh trục của nó, nên tại điểm chạm, mặt sân chỉ đẩy được bánh theo phương trục con lăn d
+  // (ma sát Coulomb, |F| ≤ μN). Theo phương vuông góc e (con lăn lăn đi) chỉ còn lực cản lăn rất nhỏ của ổ con lăn.
+  //   d = cosγ·a + chieu·sinγ·(a × u), chiếu lên mặt tiếp xúc; a: trục bánh, u: từ tâm bánh tới điểm chạm,
+  //   γ: góc giữa trục con lăn và trục bánh (mecanum 45°, omni 90°).
+  // Bullet không cho đặt phương ma sát riêng ở từng điểm chạm (Ammo không lộ m_lateralFrictionDir1), còn ma sát
+  // dị hướng của Bullet tính theo hệ trục quay theo bánh, nên chỉ đúng với omni. Vì vậy hình va chạm của bánh để
+  // ma sát 0 (Bullet chỉ lo lực pháp tuyến), còn ma sát con lăn và motor bánh được giải ở đây, trước mỗi bước:
+  //   - Xe coi như một vật rắn (thân + các bánh, khối lượng M, quán tính I quanh trọng tâm chung) cộng thêm mỗi
+  //     bánh một bậc tự do quay quanh trục (quán tính J gồm cả rôto quy về trục bánh).
+  //   - Lặp kiểu Gauss–Seidel (như bộ giải của Bullet): motor kéo tốc độ quay tương đối của bánh về tốc độ đích,
+  //     xung lực tối đa theo đặc tính motor; ma sát kéo vận tốc trượt tại điểm chạm theo d về 0, tối đa μ·N·h, với
+  //     N·h là xung lực pháp tuyến Bullet vừa tính ở bước trước.
+  //   - Cuối cùng chia xung lực cho từng vật thể sao cho cả xe nhận đúng thay đổi vận tốc chung (không để khớp
+  //     bản lề phải kéo bánh theo thân, tránh trễ một bước).
+  function GiaiConLan(world, xe, banLap, kl) {
+    const M3 = H.M;
+    const SO_VONG = 12;
+    let than = xe.than.physicsBody, tamThan = kl.than.tam;
+    let ds = [{ body: than, m: kl.than.m, I: [kl.than.I[0][0], kl.than.I[1][1], kl.than.I[2][2]], tam: tamThan }];
+    xe.banh.forEach((b) => ds.push({ body: b.body, m: b.m, I: b.I, tam: b.moTa.tam, banh: b }));
+    // trọng tâm chung (hệ xe) và tenxơ quán tính quanh nó
+    let Mt = 0, P = [0, 0, 0];
+    ds.forEach((v) => { Mt += v.m; P = V.cong(P, V.nhan(v.tam, v.m)); });
+    P = V.nhan(P, 1 / Mt);
+    let IA = M3.cheo(0, 0, 0);
+    ds.forEach((v) => { IA = M3.cong(IA, M3.cong(M3.cheo(v.I[0], v.I[1], v.I[2]), M3.songSong(v.m, V.tru(v.tam, P)))); });
+    let IAn = nghich3(IA);
+    let conTro = new Map();
+    ds.forEach((v) => conTro.set(Ammo.getPointer(v.body), v));
+    let cuaXe = (ptr) => conTro.has(ptr) || [xe.bi, xe.canGat, xe.servo].some((imp) => imp && Ammo.getPointer(imp.physicsBody) == ptr) ||
+      Object.keys(xe.vatPhu || {}).some((k) => Ammo.getPointer(xe.vatPhu[k].body) == ptr);
+    const nhanM = (A, v) => [A[0][0] * v[0] + A[0][1] * v[1] + A[0][2] * v[2], A[1][0] * v[0] + A[1][1] * v[1] + A[1][2] * v[2], A[2][0] * v[0] + A[2][1] * v[1] + A[2][2] * v[2]];
+    this.diemCham = [];            // để kiểm tra và vẽ: [{ banh, p, n, d, N }]
+
+    this.giai = function(h) {
+      let qT = docQuay(than), qN = Q.lienHop(qT);
+      let IAnW = (v) => Q.quay(qT, nhanM(IAn, Q.quay(qN, v)));            // I⁻¹ của cả xe, trong hệ sân
+      let pT = viTriVat(than), Pw = V.cong(pT, Q.quay(qT, V.tru(P, tamThan)));
+      let wT = docVanTocGoc(than);
+      // trạng thái từng bánh
+      let banh = xe.banh.map(function(b) {
+        let a = Q.quay(qT, b.truc), c = viTriVat(b.body), w = docVanTocGoc(b.body);
+        return { b: b, a: a, c: c, v: docVanToc(b.body), w: w, s: V.cham(V.tru(w, wT), a), dS: 0, Pm: 0 };
+      });
+      // điểm chạm của bánh có con lăn, lấy từ các cặp va chạm Bullet vừa tìm
+      let cham = [];
+      let disp = world.getDispatcher(), soCap = disp.getNumManifolds();
+      for (let k = 0; k < soCap; k++) {
+        let mf = disp.getManifoldByIndexInternal(k);
+        let p0 = Ammo.getPointer(mf.getBody0()), p1 = Ammo.getPointer(mf.getBody1());
+        let v0 = conTro.get(p0), v1 = conTro.get(p1);
+        let vB = v0 && v0.banh && v0.banh.moTa.conLan ? v0 : v1 && v1.banh && v1.banh.moTa.conLan ? v1 : null;
+        if (!vB) continue;
+        let laA = vB === v0, ptrKhac = laA ? p1 : p0;
+        if (cuaXe(ptrKhac)) continue;
+        let khac = Ammo.castObject(laA ? mf.getBody1() : mf.getBody0(), Ammo.btRigidBody);
+        let dong = !khac.isStaticOrKinematicObject();
+        let st = banh[xe.banh.indexOf(vB.banh)], cl = vB.banh.moTa.conLan;
+        for (let j = 0, nc = mf.getNumContacts(); j < nc; j++) {
+          let cp = mf.getContactPoint(j);
+          if (cp.getDistance() > 0.02) continue;
+          let pw = laA ? cp.getPositionWorldOnA() : cp.getPositionWorldOnB(), nB = cp.get_m_normalWorldOnB();
+          let p = [pw.x(), pw.y(), pw.z()], n = laA ? [nB.x(), nB.y(), nB.z()] : [-nB.x(), -nB.y(), -nB.z()];
+          let N = Math.max(0, cp.getAppliedImpulse());
+          let r = V.tru(p, st.c), u = V.tru(r, V.nhan(st.a, V.cham(r, st.a)));
+          if (V.dai(u) < 1e-6) continue;
+          u = V.donVi(u);
+          let g = cl.goc * RAD;
+          let d = V.cong(V.nhan(st.a, Math.cos(g)), V.nhan(V.co(st.a, u), cl.chieu * Math.sin(g)));
+          d = V.tru(d, V.nhan(n, V.cham(d, n)));
+          if (V.dai(d) < 1e-6) continue;
+          d = V.donVi(d);
+          let e = V.donVi(V.co(n, d));
+          let vKhac = [0, 0, 0], tamKhac = null;
+          if (dong) {
+            let o = khac.getWorldTransform().getOrigin(); tamKhac = [o.x(), o.y(), o.z()];
+            let lv = khac.getLinearVelocity(), av = khac.getAngularVelocity();
+            vKhac = V.cong([lv.x(), lv.y(), lv.z()], V.co([av.x(), av.y(), av.z()], V.tru(p, tamKhac)));
+          }
+          // vận tốc thật của điểm trên bánh tại chỗ chạm (so với vật kia)
+          let v0c = V.tru(V.cong(st.v, V.co(st.w, r)), vKhac);
+          let rP = V.tru(p, Pw);
+          let mot = function(huong, mu) {
+            let rx = V.co(rP, huong), tau = V.cham(st.a, V.co(r, huong));
+            return { u: huong, rx: rx, tau: tau, mu: mu, J: 0,
+              K: 1 / (1 / Mt + V.cham(rx, IAnW(rx)) + tau * tau / st.b.J) };
+          };
+          cham.push({ st: st, p: p, n: n, rP: rP, r: r, v0: v0c, N: N, khac: dong ? khac : null, tamKhac: tamKhac,
+            d: mot(d, cl.maSat), e: mot(e, cl.maSatLan) });
+        }
+      }
+      // Gauss–Seidel trên vận tốc thay đổi của cả xe: dV, dW và dS (tốc độ quay tương đối) của từng bánh
+      let dV = [0, 0, 0], dW = [0, 0, 0];
+      let moTor = banh.filter((st) => st.b.motor);
+      // motor đẩy bánh và thân ngược chiều nhau: tốc độ quay tương đối đổi λ/J, cả xe nhận mô-men phản −λ·a
+      for (let vong = 0; vong < SO_VONG; vong++) {
+        for (let st of moTor) {
+          let m = st.b.motor;
+          let lam = st.b.J * (m.wDich - (st.s + st.dS));
+          let cu = st.Pm; st.Pm = Math.max(-m.xungMax, Math.min(m.xungMax, cu + lam)); lam = st.Pm - cu;
+          if (!lam) continue;
+          st.dS += lam / st.b.J;
+          dW = V.cong(dW, IAnW(V.nhan(st.a, -lam)));
+        }
+        for (let c of cham) for (let rb of [c.d, c.e]) {
+          let vc = V.cong(V.cong(c.v0, dV), V.co(dW, c.rP));
+          vc = V.cong(vc, V.nhan(V.co(c.st.a, c.r), c.st.dS));
+          let lam = -V.cham(vc, rb.u) * rb.K;
+          let gh = rb.mu * c.N, cu = rb.J;
+          rb.J = Math.max(-gh, Math.min(gh, cu + lam)); lam = rb.J - cu;
+          if (!lam) continue;
+          dV = V.cong(dV, V.nhan(rb.u, lam / Mt));
+          dW = V.cong(dW, IAnW(V.nhan(rb.rx, lam)));
+          c.st.dS += lam * rb.tau / c.st.b.J;
+        }
+      }
+      // chia thay đổi vận tốc cho từng vật thể: mỗi vật nhận m·(dV + dW × r) và I·dW (cộng phần quay của bánh)
+      ds.forEach(function(v) {
+        let body = v.body, q = docQuay(body), c = viTriVat(body);
+        let lin = V.nhan(V.cong(dV, V.co(dW, V.tru(c, Pw))), v.m);
+        let l = Q.quay(Q.lienHop(q), dW);
+        let ang = Q.quay(q, [v.I[0] * l[0], v.I[1] * l[1], v.I[2] * l[2]]);
+        if (v.banh) { let st = banh[xe.banh.indexOf(v.banh)]; ang = V.cong(ang, V.nhan(st.a, st.b.J * st.dS)); }
+        body.activate();
+        let a1 = bv(lin); body.applyCentralImpulse(a1); Ammo.destroy(a1);
+        let a2 = bv(ang); body.applyTorqueImpulse(a2); Ammo.destroy(a2);
+      });
+      // phản lực lên vật động mà bánh đang đè hoặc đẩy
+      let ghi = [];
+      for (let c of cham) {
+        let J = V.cong(V.nhan(c.d.u, c.d.J), V.nhan(c.e.u, c.e.J));
+        if (c.khac) {
+          let a1 = bv(V.nhan(J, -1)), a2 = bv(V.tru(c.p, c.tamKhac));
+          c.khac.activate(); c.khac.applyImpulse(a1, a2); Ammo.destroy(a1); Ammo.destroy(a2);
+        }
+        ghi.push({ banh: xe.banh.indexOf(c.st.b), p: c.p, n: c.n, d: c.d.u, N: c.N / h, Fd: c.d.J / h, Fe: c.e.J / h });
+      }
+      this.diemCham = ghi;
+    };
+  }
+  function nghich3(A) {
+    let [a, b, c] = A[0], [d, e, f] = A[1], [g, hh, i] = A[2];
+    let C = [[e * i - f * hh, -(b * i - c * hh), b * f - c * e], [-(d * i - f * g), a * i - c * g, -(a * f - c * d)], [d * hh - e * g, -(a * hh - b * g), a * e - b * d]];
+    let det = a * C[0][0] + b * C[1][0] + c * C[2][0];
+    return C.map((h) => h.map((x) => x / det));
+  }
+
   // ---------- Xe ----------
   // banLap, kl: từ SRALinhKien.lapXe / tinhXe.  nut: { than, banh: [mesh], bi, canGat } các nút gốc đã đặt chỗ.
   function Xe(scene, banLap, kl, nut) {
@@ -250,10 +398,18 @@ var SRAXeVatLi = (function() {
       let pA = bv(V.tru(b.tam, kl.than.tam)), pB = bv([0, 0, 0]), aA = bv(b.truc), aB = bv(b.truc);
       let khop = themKhop(new Ammo.btHingeConstraint(thanBody, imp.physicsBody, pA, pB, aA, aB, true));
       [pA, pB, aA, aB].forEach((x) => Ammo.destroy(x));
-      let dc = new DongCo(b.dongCo, khop, 1);
-      self.dongCo.push(dc);
-      self.banh.push({ imp: imp, body: imp.physicsBody, khop: khop, dongCo: dc, truc: b.truc, moTa: b });
+      let ghi = { imp: imp, body: imp.physicsBody, khop: khop, truc: b.truc, moTa: b, J: Ib[0], I: Ib, m: klb.m };
+      // Bánh có con lăn: motor không chạy bằng motor khớp của Bullet mà cùng bộ giải ma sát con lăn bên dưới
+      // (giaiConLan), để lực motor và lực ma sát được giải cùng nhau trong mỗi bước như Bullet vẫn làm với bánh thường.
+      if (b.conLan) {
+        ghi.motor = { wDich: 0, xungMax: 0 };
+        ghi.dongCo = new DongCo(b.dongCo, { enableAngularMotor: function(bat, w, x) { ghi.motor.wDich = w; ghi.motor.xungMax = bat ? x : 0; } }, 1);
+      } else ghi.dongCo = new DongCo(b.dongCo, khop, 1);
+      self.dongCo.push(ghi.dongCo);
+      self.banh.push(ghi);
     });
+    let banhConLan = self.banh.filter((b) => b.moTa.conLan);
+    if (banhConLan.length) self.conLan = new GiaiConLan(world, self, banLap, kl);
 
     // Bi tự do: quả cầu thép lăn tự do, giữ trong vỏ bằng khớp cầu
     if (banLap.bi && nut.bi) {
@@ -461,6 +617,7 @@ var SRAXeVatLi = (function() {
         b.dongCo.buoc(h, V.cham(V.tru(w, wThan), truc));
       }
       for (let f of self.truocBuoc) f(h);
+      if (self.conLan) self.conLan.giai(h);
       world.stepSimulation(h, 0);
       self.thoiGian += h;
       for (let f of self.sauBuoc) f(h);

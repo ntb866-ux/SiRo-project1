@@ -446,7 +446,8 @@ var SRABangLapRap = new function() {
     if (cao == m.cao) {
       if (cao > gh[0] + 1e-6) return { loi: T('Siêu âm ' + L.GIA[m.gia].ten + ' đã ở cao nhất (', 'Ultrasonic ' + L.GIA[m.gia].ten + ' is already at its highest (') + soViet(gh[1]) + ' cm).' };
       let lyDo = m.gia == 'truoc' && self.cauHinh.co ? T('hạ nữa thì đụng cơ cấu công tác ở mũi.', 'any lower and it hits the front tool mechanism.') : m.gia == 'truoc' ? T('hạ nữa thì đụng công tắc chạm.', 'any lower and it hits the touch switch.') : (m.gia == 'sau' ? T('hạ nữa thì quá sát mặt sân.', 'any lower and it is too close to the floor.')
-        : (L.nganBanh(m.gia, m.u, m.goc) ? T('cảm biến đang nằm ngang bánh xe. Dời nó lên phía mũi (z từ ' + soViet(zQuaBanh(m.gia, m.goc)) + ' cm) thì hạ được tới ' + soViet(L.GIA[m.gia].cao[0]) + ' cm.', 'the sensor is level with the wheel. Move it toward the nose (z from ' + soViet(zQuaBanh(m.gia, m.goc)) + ' cm) to lower it down to ' + soViet(L.GIA[m.gia].cao[0]) + ' cm.') : T('hạ nữa thì quá sát mặt sân.', 'any lower and it is too close to the floor.')));
+        : (L.bonBanh(self.cauHinh) ? T('xe 4 bánh: giá bên luôn nằm ngang bánh xe, nên cảm biến phải cao ít nhất ' + soViet(L.GIA[m.gia].caoTrenBanh) + ' cm.', '4-wheel car: the side bracket is always level with a wheel, so the sensor must be at least ' + soViet(L.GIA[m.gia].caoTrenBanh) + ' cm high.')
+        : L.nganBanh(m.gia, m.u, m.goc) ? T('cảm biến đang nằm ngang bánh xe. Dời nó lên phía mũi (z từ ' + soViet(zQuaBanh(m.gia, m.goc)) + ' cm) thì hạ được tới ' + soViet(L.GIA[m.gia].cao[0]) + ' cm.', 'the sensor is level with the wheel. Move it toward the nose (z from ' + soViet(zQuaBanh(m.gia, m.goc)) + ' cm) to lower it down to ' + soViet(L.GIA[m.gia].cao[0]) + ' cm.') : T('hạ nữa thì quá sát mặt sân.', 'any lower and it is too close to the floor.')));
       return { loi: T('Siêu âm ' + L.GIA[m.gia].ten + ' đã ở thấp nhất (', 'Ultrasonic ' + L.GIA[m.gia].ten + ' is already at its lowest (') + soViet(gh[0]) + ' cm): ' + lyDo };
     }
     m.cao = cao;
@@ -530,10 +531,10 @@ var SRABangLapRap = new function() {
 
   // Thân xe chưa gắn cảm biến, nhìn từ trên xuống (tính lại khi đổi màu sơn)
   let hinhNen = null, sonNen = null;
-  function veNen(cha, son) {
-    if (!hinhNen || JSON.stringify(son) != sonNen) {
-      sonNen = JSON.stringify(son);
-      let tran = L.lapXe({ sa: [], duoi: [], tren: [], son: son });
+  function veNen(cha, son, banh) {
+    if (!hinhNen || JSON.stringify([son, banh]) != sonNen) {
+      sonNen = JSON.stringify([son, banh]);
+      let tran = L.lapXe({ sa: [], duoi: [], tren: [], son: son, banh: banh });
       L.tinhXe(tran);
       let ds = [];
       tran.than.forEach(function(ct) { ct.khoi.forEach(function(k) { ds.push(Object.assign(chieu(k), { vl: k.vl })); }); });
@@ -555,10 +556,10 @@ var SRABangLapRap = new function() {
   // thò xuống dưới mặt trên tấm đáy, chi tiết càng thấp (càng gần người nhìn) vẽ càng sau
   let hinhGam = null, khoaGam = null;
   function veNenGam(cha, c) {
-    let khoa = JSON.stringify([c.son, c.duoi]);
+    let khoa = JSON.stringify([c.son, c.duoi, c.banh]);
     if (!hinhGam || khoa != khoaGam) {
       khoaGam = khoa;
-      let tran = L.lapXe({ sa: [], duoi: c.duoi, tren: [], gam: [], son: c.son });
+      let tran = L.lapXe({ sa: [], duoi: c.duoi, tren: [], gam: [], son: c.son, banh: c.banh });
       L.tinhXe(tran);
       let ds = [], yTren = L.TS.yDay + L.TS.dayKhung - 0.05;
       tran.than.forEach(function(ct) {
@@ -566,7 +567,7 @@ var SRABangLapRap = new function() {
         ct.khoi.forEach(function(k) { let h = chieu(k); if (h.thap < yTren) ds.push(Object.assign(h, { vl: k.vl })); });
       });
       tran.banh.forEach(function(b) { b.khoi.forEach(function(k) { if (!k.trong) ds.push(Object.assign(chieu(k, b.tam), { vl: k.vl })); }); });
-      ds.push({ tron: [0, L.TS.zBi, L.TS.dBi / 2], thap: 0, vl: 'thep_ma' });          // viên bi tự do
+      if (tran.bi) ds.push({ tron: [0, L.TS.zBi, L.TS.dBi / 2], thap: 0, vl: 'thep_ma' });          // viên bi tự do
       ds.sort((a, b) => b.thap - a.thap);
       hinhGam = ds;
     }
@@ -736,7 +737,7 @@ var SRABangLapRap = new function() {
       s.setAttribute('aria-label', T('Sơ đồ gầm xe nhìn từ dưới lên, mũi xe ở phía trên, bên trái sơ đồ là bên trái xe', 'Underside diagram seen from below, nose at the top, the left of the diagram is the left of the car'));
       veGam(s, c, opt, banLap);
     } else {
-      veNen(s, c.son);
+      veNen(s, c.son, c.banh);
       svg('text', { x: SD.x1 - 0.3, y: Y(SD.z1) + 1.0, 'class': 'sra-lr-chu-mo', 'text-anchor': 'end' }, s).textContent = T('Mũi xe', 'Nose');
       svg('text', { x: SD.x0 + 0.3, y: Y(SD.z0) - 0.35, 'class': 'sra-lr-chu-mo' }, s).textContent = T('Đuôi xe', 'Tail');
 
@@ -920,7 +921,7 @@ var SRABangLapRap = new function() {
       let gh = L.gioiHanCao(m.gia, m.u, m.goc, self.cauHinh), khoa = 'sa:' + m.gia, ten = T('siêu âm ', 'ultrasonic ') + L.GIA[m.gia].ten;
       $s.append($('<div class="sra-lr-hang-cao"></div>').attr('data-khoa', khoa)
         .append($('<span class="sra-lr-ten-cao"></span>').text(viet(L.GIA[m.gia].ten)))
-        .append($('<button type="button" class="sra-lr-nut-cao">−</button>').attr({ 'data-cao': khoa, 'data-buoc': -0.5, 'aria-label': T('Hạ ' + ten + ' 0,5 cm', 'Lower ' + ten + ' 0.5 cm') }).prop('disabled', m.cao <= gh[0] && !L.nganBanh(m.gia, m.u, m.goc)))      // ngang bánh: vẫn bấm được để xem gợi ý dời lên trước
+        .append($('<button type="button" class="sra-lr-nut-cao">−</button>').attr({ 'data-cao': khoa, 'data-buoc': -0.5, 'aria-label': T('Hạ ' + ten + ' 0,5 cm', 'Lower ' + ten + ' 0.5 cm') }).prop('disabled', m.cao <= gh[0] && !L.nganBanh(m.gia, m.u, m.goc, self.cauHinh)))      // ngang bánh: vẫn bấm được để xem gợi ý dời lên trước
         .append($('<output class="sra-lr-gia-tri-cao"></output>').text(soViet(m.cao) + ' cm').attr('aria-label', ten + ' cao ' + soViet(m.cao) + ' cm'))
         .append($('<button type="button" class="sra-lr-nut-cao">+</button>').attr({ 'data-cao': khoa, 'data-buoc': 0.5, 'aria-label': T('Nâng ' + ten + ' 0,5 cm', 'Raise ' + ten + ' 0.5 cm') }).prop('disabled', m.cao >= gh[1]))
         .append($('<span class="sra-lr-mien-cao"></span>').text(soViet(gh[0]) + '–' + soViet(gh[1]))));
@@ -1129,6 +1130,33 @@ var SRABangLapRap = new function() {
     return false;
   }
 
+  // Kiểu bánh xe: bánh thường (2 bánh + bi tự do) hoặc 4 bánh omni, 4 bánh mecanum (4 motor, cổng A B C D)
+  const KIEU_BANH = [
+    { ma: 'thuong', ten: T('Thường', 'Standard'), moTa: T('Hai bánh cao su (động cơ A trái, B phải) và bi tự do ở mũi. Rẽ bằng cách cho hai bánh quay khác nhau.', 'Two rubber wheels (motor A left, B right) and a ball caster at the nose. Turns by running the wheels at different speeds.') },
+    { ma: 'omni', ten: 'Omni', moTa: T('Bốn bánh omni, mỗi bánh một motor: A sau trái, B sau phải, C trước trái, D trước phải. Con lăn quanh vành nằm theo chiều lăn nên bánh trượt ngang dễ dàng: xe quay tại chỗ rất nhẹ, nhưng bốn bánh cùng hướng nên không đi ngang được.', 'Four omni wheels, one motor each: A rear left, B rear right, C front left, D front right. The rollers let each wheel slide sideways, so the car turns in place easily, but with all four wheels facing the same way it cannot drive sideways.') },
+    { ma: 'mecanum', ten: 'Mecanum', moTa: T('Bốn bánh mecanum (A sau trái, B sau phải, C trước trái, D trước phải), con lăn nghiêng 45°, xếp chữ X. Cả bốn quay tới: đi thẳng. A và D lùi, B và C tới: đi ngang sang phải. Chỉ B và C tới: đi chéo lên bên phải.', 'Four mecanum wheels (A rear left, B rear right, C front left, D front right), rollers at 45°, in an X pattern. All four forward: straight ahead. A and D backward, B and C forward: sideways to the right. Only B and C forward: diagonally forward right.') }
+  ];
+  function veBanh() {
+    let $s = $('<div class="sra-lr-ir sra-lr-banh"></div>');
+    $s.append($('<div class="sra-lr-tieu-de-nho"></div>').text(T('Bánh xe', 'Wheels')));
+    let $h = $('<div class="sra-lr-hang-servo" role="radiogroup"></div>').attr('aria-label', T('Kiểu bánh xe', 'Wheel type'));
+    let hien = self.cauHinh.banh || 'thuong';
+    KIEU_BANH.forEach(function(k) {
+      $h.append($('<button type="button" class="sra-lr-nut-servo" role="radio"></button>').attr('data-banh', k.ma).text(k.ten)
+        .toggleClass('chon', hien == k.ma).attr('aria-checked', hien == k.ma ? 'true' : 'false').attr('title', k.moTa));
+    });
+    $s.append($h);
+    $s.append($('<p class="sra-lr-servo-mo-ta"></p>').text(KIEU_BANH.find((k) => k.ma == hien).moTa));
+    return $s;
+  }
+  function datBanh(ma) {
+    let k = KIEU_BANH.find((x) => x.ma == ma);
+    if (!k) return null;
+    let c = tho(self.cauHinh);
+    c.banh = ma;
+    return { c: L.chuanHoaCauHinh(c), tb: T('Xe dùng bánh ' + k.ten.toLowerCase() + '.', 'The car now uses ' + k.ten.toLowerCase() + ' wheels.') };
+  }
+
   // Chế độ đọc của mắt dò line (chung cho mọi mắt): tương tự (A0) hoặc số (D0)
   const CHE_IR = [
     { ma: 'tuongTu', ten: T('Tương tự (A0)', 'Analog (A0)'), moTa: T('Chương trình đọc mức 0–100: càng sáng càng lớn. Đèn cam trước mỗi mắt càng đậm khi tín hiệu càng mạnh.', 'The program reads 0–100: brighter means higher. The orange light in front of each sensor gets stronger with the signal.') },
@@ -1210,8 +1238,10 @@ var SRABangLapRap = new function() {
       chon = null;
       $p.append($('<div class="sra-lr-tieu-de-tt"></div>').append($('<h3></h3>').text(T('Xe', 'Car'))))
         .append($('<p class="sra-lr-goi-y-tt"></p>').text(T('Bấm một cảm biến trên sơ đồ để xem và chỉnh thông số của nó.', 'Click a sensor on the diagram to see and change its settings.')))
-        .append($('<p class="sra-lr-khoi-luong"></p>').text(T('Xe nặng ' + Math.round(kl.tong) + ' g, ' + Math.round(kl.taiBanh * 100) + ' % trọng lượng đè lên hai bánh chủ động.', 'The car weighs ' + Math.round(kl.tong) + ' g, ' + Math.round(kl.taiBanh * 100) + ' % of it on the two drive wheels.')))
-        .append(veDanhSachCong(banLap), veCoCau(banLap), veSon());
+        .append($('<p class="sra-lr-khoi-luong"></p>').text(kl.taiSau != null
+          ? T('Xe nặng ' + Math.round(kl.tong) + ' g, ' + Math.round(kl.taiSau * 100) + ' % trọng lượng đè lên hai bánh sau.', 'The car weighs ' + Math.round(kl.tong) + ' g, ' + Math.round(kl.taiSau * 100) + ' % of it on the two rear wheels.')
+          : T('Xe nặng ' + Math.round(kl.tong) + ' g, ' + Math.round(kl.taiBanh * 100) + ' % trọng lượng đè lên hai bánh chủ động.', 'The car weighs ' + Math.round(kl.tong) + ' g, ' + Math.round(kl.taiBanh * 100) + ' % of it on the two drive wheels.')))
+        .append(veBanh(), veDanhSachCong(banLap), veCoCau(banLap), veSon());
       return $p;
     }
     let cb = banLap.camBien.find((x) => khoaCua(x) == chon);
@@ -1266,7 +1296,7 @@ var SRABangLapRap = new function() {
       if (k) chiTiet(k);
       return;
     }
-    let e = $(ev.target).closest('[data-thao], [data-son-phan], [data-cao], [data-servo-truc], [data-servo-goc], [data-servo-tay], [data-servo-gan], [data-ir], [data-ir-tu-the], [data-co-kieu], [data-co-dau], [data-co-mau], [data-thu-nam-cham], [data-thu-sung]')[0];
+    let e = $(ev.target).closest('[data-thao], [data-son-phan], [data-cao], [data-servo-truc], [data-servo-goc], [data-servo-tay], [data-servo-gan], [data-ir], [data-banh], [data-ir-tu-the], [data-co-kieu], [data-co-dau], [data-co-mau], [data-thu-nam-cham], [data-thu-sung]')[0];
     if (!e) return;
     if (bamServo(e)) return;
     if (bamCoCau(e)) return;
@@ -1276,6 +1306,11 @@ var SRABangLapRap = new function() {
         let n = $bang.find('[data-ir-tu-the="' + ten + '"][data-buoc="' + buoc + '"]')[0];
         if (n && !n.disabled) n.focus();
       }
+      return;
+    }
+    if (e.getAttribute('data-banh')) {
+      let ma = e.getAttribute('data-banh');
+      if (apDung(datBanh(ma))) { let n = $bang.find('[data-banh="' + ma + '"]')[0]; if (n) n.focus(); }
       return;
     }
     if (e.getAttribute('data-ir')) {
@@ -1863,7 +1898,7 @@ var SRABangLapRap = new function() {
         apDung({ c: L.chuanHoaCauHinh({}), boChon: true, tb: T('Đã đưa xe về bản lắp mặc định. Bấm ↶ để hoàn tác.', 'The car is back to the default build. Press ↶ to undo.') }); xoaLuu();
       });
       $bang.find('.sra-lr-thao-het').on('click', function() {
-        apDung({ c: L.chuanHoaCauHinh({ sa: [], duoi: [], tren: [], gam: [], son: self.cauHinh.son, ir: self.cauHinh.ir, nghiengIR: self.cauHinh.nghiengIR, caoIR: self.cauHinh.caoIR }), boChon: true, tb: T('Đã tháo hết cảm biến. Bấm ↶ để hoàn tác.', 'Removed all sensors. Press ↶ to undo.') });
+        apDung({ c: L.chuanHoaCauHinh({ banh: self.cauHinh.banh, sa: [], duoi: [], tren: [], gam: [], son: self.cauHinh.son, ir: self.cauHinh.ir, nghiengIR: self.cauHinh.nghiengIR, caoIR: self.cauHinh.caoIR }), boChon: true, tb: T('Đã tháo hết cảm biến. Bấm ↶ để hoàn tác.', 'Removed all sensors. Press ↶ to undo.') });
       });
       veLai('');
       cameraGan();

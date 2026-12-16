@@ -35,6 +35,7 @@
     boLop: 0.85,           // bán kính bo mép lốp (cm): mặt cắt lốp gần như nửa hình tròn
     xBanh: 5.7,                    // tâm bánh cách trục dọc xe (khoảng cách hai bánh 11,4 cm)
     zBi: 10.5,                     // bi tự do ở phía trước
+    zTruoc: 11.6,                  // xe 4 bánh (omni, mecanum): trục hai bánh trước, thay cho bi tự do
     dBi: 1.6,
     dayKhung: 0.2,                 // tôn nhôm 2 mm
     yDay: 1.8,                     // mặt dưới tấm đáy cách sân 1,8 cm
@@ -55,6 +56,18 @@
     quanTinhRoto: 1.3,                      // g·cm² của rôto; quy về trục ra nhân với tỉ số truyền bình phương
     tocDoLenhToiDa: 800                     // độ/giây ứng với lệnh 100 % (giữ quy ước của GEARS)
   };
+
+  // Bánh có con lăn (omni, mecanum): con lăn quay tự do quanh trục của nó, nên mặt sân chỉ đẩy được bánh theo
+  // phương trục con lăn tại điểm chạm. gocConLan: góc giữa trục con lăn và trục bánh (mecanum 45°, omni 90°).
+  // Lốp vẫn là một hình trụ bo tròn (hình bao các con lăn); lực ma sát theo từng phương do vat-li.js tự tính.
+  //   maSat: hệ số ma sát (con lăn cao su) theo phương trục con lăn; maSatLan: lực cản lăn của con lăn (ổ trục)
+  //   khoiLuong: một bánh (g), soConLan, dConLan: đường kính giữa con lăn (cm)
+  const LOAI_BANH = ['thuong', 'omni', 'mecanum'];
+  const BANH_CON_LAN = {
+    omni: { gocConLan: 90, maSat: 0.8, maSatLan: 0.03, khoiLuong: 32, soConLan: 10, dConLan: 1.0, dDia: 5.2 },
+    mecanum: { gocConLan: 45, maSat: 0.8, maSatLan: 0.03, khoiLuong: 42, soConLan: 10, dConLan: 1.1, dDia: 4.9 }
+  };
+  const bonBanh = (c) => !!c && LOAI_BANH.indexOf(c.banh) > 0;
 
   // ---------- Hàm viết gọn ----------
   const hop = (kt, vt, vl, them) => Object.assign({ k: 'hop', kt: kt, vt: vt, vl: vl }, them);
@@ -280,7 +293,7 @@
   const quayServo = (m) => Q.nhan(Q.truc([0, 1, 0], -m.xoay), Q.truc([1, 0, 0], -m.nghieng));
   const NAP = { x0: -4.3, x1: 4.3, z0: 0.4, z1: 6.7 };   // mặt nắp mạch chủ
   const MAC_DINH = {
-    banh: 'thuong',     // hiện chỉ có bánh thường (vi sai 2 bánh + bi tự do)
+    banh: 'thuong',     // 'thuong': 2 bánh + bi tự do; 'omni', 'mecanum': 4 bánh, 4 motor
     sieuAm: true,
     lo: [null, 'doLine', null, 'doLine', 'cham'],   // 5 lỗ dưới mũi, từ trái sang phải: 'doLine', 'cham' hoặc null
     nap: ['gyro', 'gps']                            // 2 chỗ trên nắp mạch chủ: 'gyro', 'gps' hoặc null
@@ -313,11 +326,12 @@
   }
 
   // Cảm biến trên giá bên ở vị trí u, góc goc có nằm ngang bánh xe không (theo chiều dọc thân xe)
-  const nganBanh = (gia, u, goc) => !!GIA[gia].caoTrenBanh && u - nuaRongSieuAm(goc) < TS.rBanh + 0.45;      // 0,45 cm: khi xoay, vỏ còn bị đẩy ra và lệch về phía bánh
+  // Xe 4 bánh (c.banh omni/mecanum): khe giữa bánh sau và bánh trước (z 3,6…8) ngắn hơn cảm biến, nên giá bên luôn ngang bánh.
+  const nganBanh = (gia, u, goc, c) => !!GIA[gia].caoTrenBanh && (bonBanh(c) || u - nuaRongSieuAm(goc) < TS.rBanh + 0.45);      // 0,45 cm: khi xoay, vỏ còn bị đẩy ra và lệch về phía bánh
   // Khoảng độ cao (tâm cảm biến so với mặt sân, cm) cho phép tại vị trí u, góc goc
   // c (tuỳ chọn): cấu hình đã chuẩn hoá; có cơ cấu công tác ở mũi thì siêu âm mũi phải cao hơn cơ cấu
   function gioiHanCao(gia, u, goc, c) {
-    let g = GIA[gia], min = nganBanh(gia, u, goc) ? g.caoTrenBanh : g.cao[0];
+    let g = GIA[gia], min = nganBanh(gia, u, goc, c) ? g.caoTrenBanh : g.cao[0];
     if (c && c.co && gia == 'truoc') min = Math.max(min, CO.caoSa[c.co.loai]);
     return [min, g.cao[1]];
   }
@@ -443,7 +457,7 @@
   const LOAI_GIA = ['sieuAm', 'laze', 'camera', 'namCham', 'mauXa'];
   function chuanHoaCauHinh(vao) {
     vao = vao || {};
-    let c = { banh: vao.banh || MAC_DINH.banh };
+    let c = { banh: LOAI_BANH.indexOf(vao.banh) >= 0 ? vao.banh : MAC_DINH.banh };
     // --- Siêu âm: mỗi giá nhiều nhất một cảm biến ---
     let saVao = Array.isArray(vao.sa) ? vao.sa
       : ((vao.sieuAm == null ? MAC_DINH.sieuAm : !!vao.sieuAm) ? [{ gia: 'truoc', u: vao.sieuAmX, goc: vao.sieuAmGoc }] : []);
@@ -451,7 +465,7 @@
     saVao.forEach(function(m) {
       if (!m || !GIA[m.gia] || c.sa.some((n) => n.gia == m.gia)) return;
       let goc = tron2(kep(Number(m.goc) || 0, -GOC_SA, GOC_SA)), gh = gioiHanU(m.gia, goc);
-      let u = tron2(kep(Number(m.u) || 0, gh[0], gh[1])), ch = gioiHanCao(m.gia, u, goc), cao = m.cao == null || !isFinite(Number(m.cao)) ? GIA[m.gia].y : Number(m.cao);
+      let u = tron2(kep(Number(m.u) || 0, gh[0], gh[1])), ch = gioiHanCao(m.gia, u, goc, { banh: c.banh }), cao = m.cao == null || !isFinite(Number(m.cao)) ? GIA[m.gia].y : Number(m.cao);
       let loai = LOAI_GIA.indexOf(m.loai) >= 0 ? m.loai : 'sieuAm';
       if (loai != 'sieuAm' && c.sa.filter((n) => n.loai == loai).length >= TOI_DA[loai]) return;
       if (loai == 'namCham' && c.sa.filter((n) => n.loai == 'namCham').length + (c.gam || []).filter((n) => n.loai == 'namCham').length >= TOI_DA.namCham) return;
@@ -880,6 +894,43 @@
   const CO_DEM = () => CO.truot.zRay - CO.zMat;
 
   // ---------- Lắp xe ----------
+  // Bánh omni hoặc mecanum Ø 6,37 cm như bánh thường. Hình va chạm: một trụ bo tròn (hình bao các con lăn), không
+  // có ma sát của Bullet (maSat 0); lực ma sát theo phương trục con lăn do vat-li.js tính (trường conLan).
+  // Hình nhìn thấy: hai đĩa moay-ơ và các con lăn (khối "trong", không có hình va chạm riêng).
+  //   chieu: chiều nghiêng con lăn của mecanum. Trục con lăn = cos45°·x + chieu·sin45°·(x × u), với x là trục bánh
+  //   (sang phải xe) và u hướng từ tâm bánh ra con lăn. Con lăn đang chạm sân có u hướng xuống, x × u hướng ra sau,
+  //   nên nhìn từ trên xuống, chieu = 1 thì trục con lăn chạm sân chạy chéo từ trước–trái sang sau–phải.
+  function banhConLan(loai, s, tam, cong, id, ten, chieu, sonVanh) {
+    let B = BANH_CON_LAN[loai], R = TS.rBanh, W = TS.rongBanh, vlDia = sonVanh ? 'son:' + sonVanh : 'nhom';
+    let khoi = [
+      tru(TS.dBanh, W, 'x', [0, 0, 0], 'cao_su', { dTrong: B.dDia, kieu: 'lop', bo: TS.boLop, an: true }),   // hình bao con lăn: va chạm, không vẽ
+      tru(B.dDia, 0.12, 'x', [-W / 2 + 0.06, 0, 0], vlDia, { trong: true }),
+      tru(B.dDia, 0.12, 'x', [W / 2 - 0.06, 0, 0], vlDia, { trong: true }),
+      tru(1.8, W - 0.24, 'x', [0, 0, 0], 'nhua_den', { trong: true })                                        // moay-ơ
+    ];
+    let n = B.soConLan, rC = R - B.dConLan / 2, g = B.gocConLan * PI / 180;
+    // omni: hai hàng con lăn so le, trục con lăn theo tiếp tuyến vành; mecanum: một hàng, trục nghiêng 45° so với trục bánh
+    let hang = loai == 'omni' ? [[-W / 4, 0], [W / 4, 0.5]] : [[0, 0]];
+    let dai = loai == 'omni' ? 2 * PI * rC / n * 0.82 : (W - 0.1) / Math.cos(g);
+    for (let h of hang) for (let i = 0; i < n; i++) {
+      let phi = 2 * PI * (i + h[1]) / n;
+      let ur = [0, -Math.cos(phi), Math.sin(phi)], t = V.co([1, 0, 0], ur);                // hướng từ tâm bánh ra con lăn, tiếp tuyến
+      let truc = V.donVi(V.cong(V.nhan([1, 0, 0], Math.cos(g)), V.nhan(t, chieu * Math.sin(g))));
+      let ex = V.co(truc, ur);
+      khoi.push({ k: 'tru', d: B.dConLan, h: dai, truc: 'y', vt: V.cong([h[0], 0, 0], V.nhan(ur, rC)), xoay: Q.tuTruc(ex, truc, ur), vl: 'cao_su', trong: true, bo: B.dConLan * 0.35 });
+    }
+    let chiSoConLan = khoi.map((k, i) => i).slice(4);
+    let kq = {
+      id: id, ten: 'Bánh ' + (loai == 'omni' ? 'omni' : 'mecanum') + ' ' + ten, cong: cong, ben: s,
+      tam: tam, truc: [1, 0, 0], d: TS.dBanh, rong: W,
+      phan: [{ chiSo: [1, 2], khoiLuong: B.khoiLuong * 0.3 }, { chiSo: [3], khoiLuong: B.khoiLuong * 0.15 }, { chiSo: chiSoConLan, khoiLuong: B.khoiLuong * 0.55 }],
+      khoi: khoi, trangTri: [],
+      dongCo: DONG_CO, maSat: 0,
+      conLan: { loai: loai, goc: B.gocConLan, chieu: chieu, maSat: B.maSat, maSatLan: B.maSatLan }
+    };
+    return kq;
+  }
+
   function lapXe(cauHinhVao) {
     let c = chuanHoaCauHinh(cauHinhVao);
     // Vị trí (x) và ổ mạch chủ của các mô-đun dưới mũi xe
@@ -935,8 +986,10 @@
     let R = TS.rBanh, e = TS.dayKhung, y0 = TS.yDay, y1 = y0 + e;   // y1: mặt trên tấm đáy
     let than = [], day = [], camBien = [], vatPhu = [], tacDong = [];
     let them = (ct) => { than.push(ct); return ct; };
-    // Cổng động cơ: A, B là hai bánh; sau đó servo trên nắp, motor của cơ cấu công tác, đầu công tác, nam châm dưới gầm
-    let soCongDC = 2;
+    // Cổng động cơ: A, B là hai bánh (xe 4 bánh: A, B bánh sau, C, D bánh trước); sau đó servo trên nắp,
+    // motor của cơ cấu công tác, đầu công tác, nam châm dưới gầm
+    let bon = bonBanh(c), zT = TS.zTruoc;
+    let soCongDC = bon ? 4 : 2;
     const congDC = () => 'out' + 'ABCDEFGHIJ'[soCongDC++];
     let namChamGam = null;
 
@@ -976,6 +1029,20 @@
       ] });
     }
 
+    // --- Xe 4 bánh: hai motor TT phía trước, đặt ngược với hai motor sau (trục ra ở mũi, thân motor quay về đuôi).
+    // Đuôi motor trước (z ≈ zTruoc − 5,7) còn cách đuôi motor sau (z ≈ 5,7) 0,2 cm.
+    if (bon) for (let s of [-1, 1]) {
+      them({ id: 'motor_truoc_' + (s < 0 ? 'trai' : 'phai'), ten: 'Động cơ giảm tốc TT trước ' + (s < 0 ? 'trái' : 'phải'), nhom: 'dongCo', khoiLuong: 29, khoi: [
+        hop([1.9, 2.25, 3.7], [s * 3.3, R, zT - 0.75], 'nhua_vang', { vat: 0.06 }),
+        tru(2.0, 2.3, 'z', [s * 3.3, R, zT - 3.75], 'thep_ma'),
+        tru(1.9, 0.5, 'z', [s * 3.3, R, zT - 5.15], 'nhua_den'),
+        hop([0.5, 0.9, 0.3], [s * 2.6, R, zT - 5.55], 'dong'),
+        tru(0.54, 0.6, 'x', [s * (TS.xBanh - TS.rongBanh / 2 - 0.3), R, zT], 'thep')
+      ], trangTri: [
+        { k: 'nhan', kt: [1.5, 1.2], vt: [s * 2.35, R, zT - 0.75], phap: [-s, 0, 0], len: [0, 1, 0], ve: 'nhan_motor' }
+      ] });
+    }
+
     // --- Hộp pin 2 × 18650 nằm giữa hai motor ---
     // có bút vẽ thì hộp pin dời lên phía mũi, nhường chỗ giữa hai motor cho ống giữ bút ở tâm quay
     let zPin = c.but ? BUT.zPinBut : BUT.zPinCo;
@@ -1011,8 +1078,8 @@
       lang(lucGiac(0.5), 0.6, 'y', [-3.8, yVach + 0.3, 6.4], 'dong'), lang(lucGiac(0.5), 0.6, 'y', [3.8, yVach + 0.3, 6.4], 'dong')
     ], trangTri: [] });
 
-    // --- Vỏ bi tự do (viên bi là vật thể riêng, lăn tự do trong vỏ) ---
-    them({ id: 'voBi', ten: 'Vỏ bi tự do', nhom: 'bi', khoiLuong: 6, khoi: [
+    // --- Vỏ bi tự do (viên bi là vật thể riêng, lăn tự do trong vỏ); xe 4 bánh không có bi ---
+    if (!bon) them({ id: 'voBi', ten: 'Vỏ bi tự do', nhom: 'bi', khoiLuong: 6, khoi: [
       tru(2.2, y0 - 0.95, 'y', [0, (y0 + 0.95) / 2, TS.zBi], 'thep_ma'),
       hop([3.2, 0.15, 1.2], [0, y0 - 0.075, TS.zBi], 'thep_ma')
     ], trangTri: [] });
@@ -1255,7 +1322,8 @@
         tam: [0, yBanLe, zBanLe], truc: [1, 0, 0],
         // khối viết trong hệ gắn với bản lề (tấm treo thẳng xuống, mặt sau trùng mặt phẳng bản lề)
         khoi: [
-          hop([10.0, 2.2, 0.4], [0, -1.1, 0.2], c.son.canGat ? 'son:' + c.son.canGat : 'nhua_cam', { vat: 0.06 }),
+          // xe 4 bánh: tấm cản hẹp lại 9 cm để lọt giữa hai bánh trước (mặt trong bánh cách giữa xe 4,8 cm)
+          hop([bon ? 9.0 : 10.0, 2.2, 0.4], [0, -1.1, 0.2], c.son.canGat ? 'son:' + c.son.canGat : 'nhua_cam', { vat: 0.06 }),
           tru(0.3, 8.1, 'x', [0, 0, 0], 'thep')                                                    // chốt bản lề
         ],
         trangTri: [],
@@ -1476,7 +1544,15 @@
 
     // --- Bánh xe (vật thể riêng, nối với khung bằng khớp bản lề có motor) ---
     let banh = [];
-    for (let s of [-1, 1]) {
+    if (bon) {
+      // A sau trái, B sau phải, C trước trái, D trước phải. Mecanum xếp kiểu chữ X nhìn từ trên xuống: hai bánh chéo
+      // nhau (trước trái và sau phải) cùng chiều con lăn, nên bốn bánh cùng quay tới thì phần đẩy ngang triệt tiêu.
+      [[-1, 0, 'outA', 'sau_trai', 'sau trái', 1], [1, 0, 'outB', 'sau_phai', 'sau phải', -1],
+       [-1, zT, 'outC', 'truoc_trai', 'trước trái', -1], [1, zT, 'outD', 'truoc_phai', 'trước phải', 1]].forEach(function(w) {
+        banh.push(banhConLan(c.banh, w[0], [w[0] * TS.xBanh, R, w[1]], w[2], w[3], w[4], w[5], c.son.vanh));
+      });
+    }
+    if (!bon) for (let s of [-1, 1]) {
       let khoi = [
         // Lốp cao su mặt cắt tròn (bo mép gần hết bề rộng, còn 1 mm mặt phẳng ở giữa): lốp chạm sân ở đúng
         // giữa bề rộng, nên khoảng cách hai điểm chạm sân bằng đúng khoảng cách hai bánh. Lốp trụ phẳng tuyệt
@@ -1494,7 +1570,7 @@
       });
     }
 
-    let bi = { id: 'bi', ten: 'Bi tự do', tam: [0, TS.dBi / 2, TS.zBi], d: TS.dBi, matDo: TS.thep, vl: 'thep', maSat: 0.25 };
+    let bi = bon ? null : { id: 'bi', ten: 'Bi tự do', tam: [0, TS.dBi / 2, TS.zBi], d: TS.dBi, matDo: TS.thep, vl: 'thep', maSat: 0.25 };
 
     than = than.concat(day);
     return { cauHinh: c, than: than, banh: banh, bi: bi, canGat: canGat, servo: servo, but: but, camBien: camBien, vatPhu: vatPhu, tacDong: tacDong, thongSo: TS, dongCo: DONG_CO };
@@ -1526,8 +1602,11 @@
       let roto = b.dongCo.quanTinhRoto * b.dongCo.tiSoTruyen * b.dongCo.tiSoTruyen;
       return { m: kl.m, tam: kl.tam, I: kl.I, quanTinhRoto: roto };
     });
-    let bi = { m: 4 / 3 * PI * Math.pow(banLap.bi.d / 2, 3) * banLap.bi.matDo };
-    bi.I = 0.4 * bi.m * Math.pow(banLap.bi.d / 2, 2);
+    let bi = null;
+    if (banLap.bi) {
+      bi = { m: 4 / 3 * PI * Math.pow(banLap.bi.d / 2, 3) * banLap.bi.matDo };
+      bi.I = 0.4 * bi.m * Math.pow(banLap.bi.d / 2, 2);
+    }
     let canGat = null;
     if (banLap.canGat) {
       chuanBi(banLap.canGat);
@@ -1547,13 +1626,16 @@
     // Trọng tâm cả xe (để báo cáo và chia tải lên bánh)
     let tong = than.m, tam = V.nhan(than.tam, than.m);
     banLap.banh.forEach(function(b, i) { tong += banh[i].m; tam = V.cong(tam, V.nhan(V.cong(b.tam, banh[i].tam), banh[i].m)); });
-    tong += bi.m; tam = V.cong(tam, V.nhan(banLap.bi.tam, bi.m));
+    if (bi) { tong += bi.m; tam = V.cong(tam, V.nhan(banLap.bi.tam, bi.m)); }
     if (canGat) { tong += canGat.m; tam = V.cong(tam, V.nhan(V.cong(banLap.canGat.tam, canGat.tam), canGat.m)); }
     if (servo) { tong += servo.m; tam = V.cong(tam, V.nhan(V.cong(banLap.servo.tam, servo.tam), servo.m)); }
     (banLap.vatPhu || []).forEach(function(v) { let k = vatPhu[v.id]; tong += k.m; tam = V.cong(tam, V.nhan(V.cong(v.tam, k.tam), k.m)); });
     tam = V.nhan(tam, 1 / tong);
     return { than: than, banh: banh, bi: bi, canGat: canGat, servo: servo, vatPhu: vatPhu, tong: tong, tam: tam,
-      taiBanh: 1 - tam[2] / banLap.thongSo.zBi };   // phần trọng lượng đè lên hai bánh chủ động
+      // phần trọng lượng đè lên hai bánh chủ động (xe 4 bánh: cả bốn bánh đều chủ động)
+      taiBanh: bi ? 1 - tam[2] / banLap.thongSo.zBi : 1,
+      // xe 4 bánh: phần trọng lượng đè lên hai bánh sau
+      taiSau: bi ? null : 1 - tam[2] / banLap.thongSo.zTruoc };
   }
 
   // Phần mô tả (HTML) và các trường tương thích của tệp robot, tính từ bản lắp.
@@ -1575,19 +1657,28 @@
     let cb = banLap.camBien.map((c) => '<li>' + T('Cổng ' + c.cong.slice(2) + ' (ổ ' + c.oMach + ' trên mạch chủ): ', 'Port ' + c.cong.slice(2) + ' (socket ' + c.oMach + ' on the main board): ') + TEN_CB[c.loai] + (c.ten ? ' ' + c.ten : '') + '</li>');
     let dc = dongCoPhu(banLap).map((d) => '<li>' + T('Cổng ' + d.cong.slice(3) + ' (ổ ' + d.oMach + ' trên mạch chủ): ', 'Port ' + d.cong.slice(3) + ' (socket ' + d.oMach + ' on the main board): ') + TEN_DC[d.loai] +
       (d.ten ? ' (' + d.ten + ')' : '') + (d.loai == 'truot' ? T(', hành trình ' + so(d.hanhTrinh) + ' cm', ', stroke ' + so(d.hanhTrinh) + ' cm') : '') + '</li>').join('');
+    let bon = !banLap.bi, tenBanh = { omni: 'omni', mecanum: 'mecanum' }[banLap.cauHinh.banh];
+    let dcBanhVi = bon ? '<li>Cổng A: Bánh ' + tenBanh + ' sau trái</li><li>Cổng B: Bánh ' + tenBanh + ' sau phải</li><li>Cổng C: Bánh ' + tenBanh + ' trước trái</li><li>Cổng D: Bánh ' + tenBanh + ' trước phải</li>'
+      : '<li>Cổng A: Bánh trái</li><li>Cổng B: Bánh phải</li>';
+    let dcBanhEn = bon ? '<li>Port A: Rear left ' + tenBanh + ' wheel</li><li>Port B: Rear right ' + tenBanh + ' wheel</li><li>Port C: Front left ' + tenBanh + ' wheel</li><li>Port D: Front right ' + tenBanh + ' wheel</li>'
+      : '<li>Port A: Left wheel</li><li>Port B: Right wheel</li>';
+    let taiVi = bon ? Math.round(kl.taiSau * 100) + ' % đè lên hai bánh sau' : Math.round(kl.taiBanh * 100) + ' % đè lên hai bánh chủ động';
+    let taiEn = bon ? Math.round(kl.taiSau * 100) + ' % on the two rear wheels' : Math.round(kl.taiBanh * 100) + ' % on the two drive wheels';
+    let truoc = bon ? '<li>Trục trước cách trục sau: ' + so(banLap.thongSo.zTruoc) + ' cm</li>' : '';
+    let truocEn = bon ? '<li>Front to rear axle: ' + so(banLap.thongSo.zTruoc) + ' cm</li>' : '';
     return Object.assign({
       longerDescription: T(
         '<h3>Kích thước</h3><ul>' +
         '<li>Đường kính bánh: ' + so(banLap.thongSo.dBanh, 2) + ' cm (chu vi ' + banLap.thongSo.chuViBanh + ' cm)</li>' +
-        '<li>Khoảng cách hai bánh (tâm đến tâm): ' + so(2 * banLap.thongSo.xBanh) + ' cm</li>' +
-        '<li>Khối lượng: ' + Math.round(kl.tong) + ' g, ' + Math.round(kl.taiBanh * 100) + ' % đè lên hai bánh chủ động</li></ul>' +
-        '<h3>Động cơ</h3><ul><li>Cổng A: Bánh trái</li><li>Cổng B: Bánh phải</li>' + dc + '</ul>' +
+        '<li>Khoảng cách hai bánh (tâm đến tâm): ' + so(2 * banLap.thongSo.xBanh) + ' cm</li>' + truoc +
+        '<li>Khối lượng: ' + Math.round(kl.tong) + ' g, ' + taiVi + '</li></ul>' +
+        '<h3>Động cơ</h3><ul>' + dcBanhVi + dc + '</ul>' +
         '<h3>Cảm biến</h3><ul>' + (cb.length ? cb.join('') : '<li>Chưa lắp cảm biến nào</li>') + '</ul>',
         '<h3>Dimensions</h3><ul>' +
         '<li>Wheel diameter: ' + so(banLap.thongSo.dBanh, 2) + ' cm (circumference ' + banLap.thongSo.chuViBanh + ' cm)</li>' +
-        '<li>Wheel spacing (center to center): ' + so(2 * banLap.thongSo.xBanh) + ' cm</li>' +
-        '<li>Mass: ' + Math.round(kl.tong) + ' g, ' + Math.round(kl.taiBanh * 100) + ' % on the two drive wheels</li></ul>' +
-        '<h3>Motors</h3><ul><li>Port A: Left wheel</li><li>Port B: Right wheel</li>' + dc + '</ul>' +
+        '<li>Wheel spacing (center to center): ' + so(2 * banLap.thongSo.xBanh) + ' cm</li>' + truocEn +
+        '<li>Mass: ' + Math.round(kl.tong) + ' g, ' + taiEn + '</li></ul>' +
+        '<h3>Motors</h3><ul>' + dcBanhEn + dc + '</ul>' +
         '<h3>Sensors</h3><ul>' + (cb.length ? cb.join('') : '<li>No sensors fitted</li>') + '</ul>'),
       sraXe: banLap.cauHinh
     }, truongTuongThich(banLap, kl));
@@ -1600,7 +1691,7 @@
     let TSx = banLap.thongSo;
     let L = 17, lech = -kl.than.tam[2];    // gốc vật thể của thân là trọng tâm thân
     return {
-      wheels: true, caster: true,
+      wheels: true, caster: !!banLap.bi,
       wheelDiameter: Math.round(TSx.dBanh * 10000) / 10000,
       wheelWidth: TSx.rongBanh,
       wheelToBodyOffset: 0.3,
@@ -1609,12 +1700,13 @@
       bodyHeight: 9,
       bodyEdgeToWheelCenterZ: Math.round((L / 2 - lech) * 10000) / 10000,
       bodyEdgeToWheelCenterY: 1,
-      bodyMass: Math.round(kl.than.m), wheelMass: Math.round(kl.banh[0].m), casterMass: Math.round(kl.bi.m),
+      bodyMass: Math.round(kl.than.m), wheelMass: Math.round(kl.banh[0].m), casterMass: kl.bi ? Math.round(kl.bi.m) : 0,
       casterDiameter: TSx.dBi
     };
   }
 
   return { NAM_CHAM: NAM_CHAM, SUNG: SUNG, LOAI_GIA: LOAI_GIA, TEN_CB: TEN_CB, CO: CO, N20_298: N20_298, N20_100: N20_100, SERVO_KEP: SERVO_KEP, GOC_KHEP: GOC_KHEP, chuanHoaCo: chuanHoaCo, soOCo: soOCo, hanhTrinhTruot: hanhTrinhTruot, dongCoPhu: dongCoPhu, nuaGam: nuaGam,
+    LOAI_BANH: LOAI_BANH, BANH_CON_LAN: BANH_CON_LAN, bonBanh: bonBanh,
     TS: TS, DONG_CO: DONG_CO, DAY: DAY, MAC_DINH: MAC_DINH, X_LO: X_LO, X_NAP: X_NAP, TOI_DA: TOI_DA, SO_O: SO_O, BUT: BUT, GIA: GIA, DS_GIA: DS_GIA, SON: SON, gioiHanU: gioiHanU, gioiHanCao: gioiHanCao, nganBanh: nganBanh, X_DUOI: X_DUOI, KC_DUOI: KC_DUOI, GOC_SA: GOC_SA, KHUON_NAP: KHUON_NAP, NAP: NAP,
     gioiHanSieuAmX: gioiHanSieuAmX, nuaRongSieuAm: nuaRongSieuAm, loiDuoi: loiDuoi, loiNap: loiNap, loiGam: loiGam, GAM: GAM, SERVO: SERVO, TAY: TAY, DS_TAY: DS_TAY, GAN_SERVO: GAN_SERVO, loiGanServo: loiGanServo, quayServo: quayServo, huongTay: huongTay, KC_GAM: KC_GAM, TOI_DA_DUOI: TOI_DA_DUOI, chongNap: chongNap, mienNap: mienNap, ganO: ganO, IR: IR, gioiHanIR: gioiHanIR, chuanHoaCauHinh: chuanHoaCauHinh, moTaRobot: moTaRobot, lapXe: lapXe, tinhXe: tinhXe, chuanBi: chuanBi, truongTuongThich: truongTuongThich };
 });

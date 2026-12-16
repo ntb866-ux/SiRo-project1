@@ -1,5 +1,6 @@
 // Chụp ảnh xe lắp mô-đun từ nhiều góc (có và không có khung hitbox).
 // Chạy: node scripts/xe/chup-anh.js [thư-mục-lưu]
+// Xe lắp khác mặc định: SIRO_XE='{"banh":"mecanum"}' node scripts/xe/chup-anh.js anh-mecanum
 const { mo, napXe } = require('./chung.js');
 const path = require('path');
 const fs = require('fs');
@@ -19,7 +20,7 @@ const GOC = [
   const dir = process.argv[2] || path.join(process.cwd(), 'anh-xe');
   fs.mkdirSync(dir, { recursive: true });
   const { browser, page } = await mo({ viewport: { width: 1100, height: 760 }, dsf: 2 });
-  await napXe(page);
+  await napXe(page, process.env.SIRO_XE ? { sraXe: JSON.parse(process.env.SIRO_XE) } : undefined);
   // chỉ chừa khung 3D
   await page.evaluate(() => {
     babylon.setCameraMode('arc');

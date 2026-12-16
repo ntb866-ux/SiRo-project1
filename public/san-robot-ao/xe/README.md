@@ -2,7 +2,7 @@
 
 Xe 2 bánh kiểu xe kit bán lẻ (khung nhôm, motor giảm tốc TT, mạch chủ có nắp, cảm biến dạng mô-đun nối bằng dây RJ25). Toàn bộ hình 3D, hitbox, khối lượng và mô phỏng cảm biến trong thư mục này là mã viết riêng cho Sân Robot Ảo, không dùng thân hộp, bánh và cảm biến có sẵn của GEARS.
 
-Đã có: khung, bánh thường, cảm biến (dò line, màu, siêu âm, chạm, gyro, GPS), servo, bút vẽ, nam châm điện, laze, lidar, camera, cảm biến màu nhìn xa, cơ cấu công tác ở mũi (giá cố định, cánh tay 1 hoặc 2 đoạn, thanh trượt; đầu nam châm, kẹp gắp hoặc súng bắn bi) và bảng lắp ráp kéo thả. Chưa có: bánh omni, mecanum, bánh to và bánh nhỏ.
+Đã có: khung, bánh thường, cảm biến (dò line, màu, siêu âm, chạm, gyro, GPS), servo, bút vẽ, nam châm điện, laze, lidar, camera, cảm biến màu nhìn xa, cơ cấu công tác ở mũi (giá cố định, cánh tay 1 hoặc 2 đoạn, thanh trượt; đầu nam châm, kẹp gắp hoặc súng bắn bi) bảng lắp ráp kéo thả, bánh omni và bánh mecanum (xe 4 bánh, 4 motor). Chưa có: bánh to và bánh nhỏ.
 
 Xe này là robot của mọi sân: robot cũ của GEARS (robot chuẩn `co-ban` và các robot bài học) đã bỏ khỏi các bài. Mỗi bài lắp xe theo tệp code mẫu của bài (`code-mau/<mã-bài>.json`, trường `xe`).
 
@@ -135,6 +135,16 @@ Cấu hình lắp là trường `sraXe` trong tệp robot:
 - **Điều khiển từng bánh.** Mỗi bánh có motor riêng. Chuyển động của xe là kết quả của lực ma sát tại hai bánh và bi, không có chỗ nào tính sẵn chuyển động của thân.
 - **Lốp.** Lốp mặt cắt tròn nên chạm sân ở đúng giữa bề rộng lốp. Lốp trụ phẳng tuyệt đối cứng thì điểm chạm có thể rơi bất kì đâu trên bề rộng 1,8 cm, đo được xe quay lệch ±4 % so với lí thuyết.
 
+## Bánh omni và mecanum
+
+Chọn ở bảng Lắp ráp xe, mục **Bánh xe** (cấu hình `banh: 'thuong' | 'omni' | 'mecanum'`). Omni và mecanum dùng chung một khung 4 bánh thẳng hàng: thêm trục trước cách trục sau 11,6 cm, hai motor TT đặt đối xứng, bỏ bi tự do, tấm cản hẹp lại 9 cm để không chạm bánh trước. Cổng motor: A sau trái, B sau phải, C trước trái, D trước phải.
+
+- **Vì sao tự tính ma sát.** Ma sát dị hướng của Bullet tính theo khung riêng của vật, khung này quay theo bánh, nên chỉ đúng cho omni (con lăn 90°). Con lăn mecanum nghiêng 45° so với trục bánh, Ammo không cho đặt hướng ma sát của điểm chạm. Vì vậy lốp bao của bánh con lăn có ma sát 0: Bullet chỉ tính phản lực pháp tuyến N, còn lực ma sát do `GiaiConLan` trong `vat-li.js` tính ở mỗi bước 1/240 s.
+- **Mô hình con lăn.** Tại điểm chạm, con lăn chỉ cho trượt tự do theo phương vuông góc với trục con lăn (con lăn tự quay). Theo phương trục con lăn d (lệch trục bánh 45° với mecanum, 90° với omni), ma sát Coulomb chặn trượt, |F| ≤ μN với μ = 0,8. Theo phương lăn tự do chỉ có cản lăn μ = 0,03.
+- **Bộ giải.** Gauss–Seidel 12 vòng trên mô hình "cụm": thân xe và 4 bánh coi như một vật rắn, cộng thêm một bậc tự do quay tương đối cho mỗi bánh (quán tính trục bánh kể cả rôto quy đổi). Motor là ràng buộc vận tốc có xung giới hạn, cùng nằm trong bộ giải để lực motor và ma sát cân bằng nhau trong một bước. N lấy từ xung pháp tuyến của bước trước. Xong thì chia thay đổi vận tốc về từng vật thể.
+- **Chiều con lăn.** Kiểu chữ X nhìn từ trên (A và D cùng chiều, B và C cùng chiều). Động học: v_tới = R(ωA+ωB+ωC+ωD)/4, v_phải = R(−ωA+ωB+ωC−ωD)/4, ω_quay = R(ωA−ωB+ωC−ωD)/(4(lx+ly)).
+- **Số đo** (`kiem-tra-banh-con-lan.js`, 400 °/s mỗi bánh): mecanum tới 22,22 cm/s, sang ngang ±22,22 cm/s (lí thuyết 22,22), chéo 11,11 cm/s, quay 110,5 °/s (lí thuyết 110,7), đứng yên trôi 0,001 cm/s, bị đẩy ngang khi bánh giữ: xê 0,11 cm. Omni tới 22,22 cm/s, quay 221,9 °/s (lí thuyết 223,4), bị đẩy ngang trượt 6,6 cm (omni thẳng hàng không giữ được phương ngang). Khối lượng: mecanum 694 g, omni 654 g.
+
 ## Cảm biến
 
 | Cảm biến | Mô phỏng |
@@ -229,6 +239,8 @@ Những chỗ mô hình chưa đúng hẳn với xe thật, kèm mức sai đã 
 - **Dây cảm biến trên tay quay.** Không vẽ dây từ cảm biến trên tay quay về mạch chủ (dây thật xoắn theo tay quay); sơ đồ bảng lắp ráp vẽ dây đó từ servo.
 - **Cơ cấu công tác.** Không vẽ dây từ motor và đầu công tác về mạch chủ. Nam châm hút theo hộp bao của vật, không theo hình thật; không có từ dư, không hút nhau giữa hai vật sắt.
 - **Không nhận màu.** TCRT5000 chỉ phân biệt sáng và tối, nên bài phân loại ô màu không làm được bằng xe này.
+- **Bánh con lăn.** Con lăn là hình vẽ; hitbox của bánh là lốp bao trụ bo mép, nên bánh lăn êm như lốp tròn chứ không giật theo từng con lăn. Bốn điểm chạm trên sân cứng là siêu tĩnh, đôi lúc một bánh có N gần 0 trong vài bước; chuyển động vẫn đúng vì ba bánh còn lại gánh. Omni thẳng hàng nhận lệnh bánh mâu thuẫn (hai cặp chéo đẩy ngược) thì cặp thắng quyết định, xe thật cũng trượt khó đoán như vậy.
+- **Mắt dưới gầm trên xe 4 bánh.** Giới hạn chỗ gắn dưới gầm vẫn tính tránh vỏ bi dù xe 4 bánh không có bi.
 - **Bài cũ căn theo robot cũ.** Vùng chấm điểm sát tường và quãng trôi khi phanh trong các bài cảm biến chạm, khoảng cách được đo theo kích thước và quán tính của robot `co-ban`. Xe mới dài hơn và dừng gấp hơn nên nhiều lời giải mẫu không đạt đủ sao.
 
 ## Kiểm tra tự động
@@ -242,6 +254,7 @@ node scripts/xe/kiem-tra-ir.js              # chế độ tương tự và số 
 node scripts/xe/kiem-tra-servo.js           # hướng lắp, tay quay, chương trình Python điều khiển servo, bảng lắp ráp
 node scripts/xe/kiem-tra-co-cau.js          # nam châm, cánh tay, cần cẩu, thanh trượt, kẹp gắp, bảng lắp ráp, 7 robot mẫu
 node scripts/xe/kiem-tra-thiet-bi.js        # laze, lidar, camera, màu nhìn xa, súng bắn bi (tầm xa so với ném xiên), bảng lắp ráp
+node scripts/xe/kiem-tra-banh-con-lan.js    # mecanum và omni: tới, ngang, chéo, quay, bị đẩy ngang
 node scripts/xe/kiem-tra-lap-rap.js         # 1414 bản lắp đều dựng được; kéo thả, bấm chọn, bàn phím, lưu lại
 SIRO_LAP='{"lo":["doLine","cham","doLine","doLine",null]}' node scripts/xe/kiem-tra-hitbox.js   # hitbox của một bản lắp khác
 node scripts/xe/do-fps.js                   # tốc độ khung hình, so với robot chuẩn
