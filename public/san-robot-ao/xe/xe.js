@@ -304,6 +304,16 @@ var SRAXe = new function() {
     r.sensorCount = 0;
     r.motorCount = 2;
     r.componentIndex = 0;
+    // Xe 4 bánh (omni, mecanum): bánh trước trái, trước phải là động cơ cổng C, D (bánh sau vẫn là A, B như xe 2 bánh)
+    r.sraBanhPhu = [];
+    for (let i = 2; i < banLap.banh.length; i++) {
+      let w = new BanhXe(banLap.banh[i], vl.banh[i], nut.banh[i]);
+      w.stop();
+      w.componentIndex = r.componentIndex++;
+      r.motorCount++;
+      r.components.push(w);
+      r.sraBanhPhu.push(w);
+    }
     if (vl.servo) {
       let s = new ServoXe(banLap.servo, vl, nut.servo);
       s.componentIndex = r.componentIndex++;
