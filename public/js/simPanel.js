@@ -211,11 +211,26 @@ var simPanel = new function() {
 
   // Key controls for joystick
   this.setupJoystickKeyControls = function() {
-    let left, right, up, down;
+    let left, right, up, down, shift = false;
 
-    function moveTank(leftWheel, rightWheel) {
+    // Xe 4 bánh của Sân Robot Ảo (omni, mecanum): bánh trước C, D (robot.sraBanhPhu) mặc định quay theo
+    // bánh sau cùng bên; mecanum đi ngang thì đặt riêng.
+    function chayBanh(w, v) {
+      w.speed_sp = v;
+      if (v == 0) {
+        w.stop();
+      } else {
+        w.runForever();
+      }
+    }
+
+    function moveTank(leftWheel, rightWheel, frontLeft, frontRight) {
       if (typeof babylon.world.manualMoved == 'function') {
         babylon.world.manualMoved();
+      }
+      if (robot.sraBanhPhu && robot.sraBanhPhu.length >= 2) {
+        chayBanh(robot.sraBanhPhu[0], frontLeft == null ? leftWheel : frontLeft);
+        chayBanh(robot.sraBanhPhu[1], frontRight == null ? rightWheel : frontRight);
       }
 
       robot.leftWheel.speed_sp = leftWheel;
@@ -237,6 +252,14 @@ var simPanel = new function() {
       // undefined, phép tính ra NaN và bánh quay giật ngược hết cỡ.)
       let l = 0, r = 0;
       let SPEED = 200;
+      let mecanum = robot.sraBanLap && robot.sraBanLap.cauHinh && robot.sraBanLap.cauHinh.banh == 'mecanum';
+
+      // Xe mecanum: giữ Shift + ← / → để đi ngang (A, D ngược chiều B, C)
+      if (mecanum && shift && (left || right) && !up && !down) {
+        let s = right ? SPEED : -SPEED;
+        moveTank(-s, s, s, -s);
+        return;
+      }
 
       if (up) {
         l = SPEED;
@@ -273,6 +296,7 @@ var simPanel = new function() {
         return;
       }
 
+      shift = event.shiftKey;
       if (event.key == 'ArrowLeft') {
         left = true;
       } else if (event.key == 'ArrowUp') {
@@ -294,6 +318,7 @@ var simPanel = new function() {
       if (self.$joystick.hasClass('closed')) {
         return;
       }
+      shift = event.shiftKey;
       if (event.key == 'ArrowLeft') {
         left = false;
       } else if (event.key == 'ArrowUp') {
@@ -311,6 +336,7 @@ var simPanel = new function() {
       right = false;
       up = false;
       down = false;
+      shift = false;
       drive();
     });
   };
@@ -322,6 +348,7 @@ var simPanel = new function() {
       message:
         '<p>' +
         'Use the arrow keys to manually drive the robot. ' +
+        'Mecanum robot: hold Shift with the left/right arrow to slide sideways. ' +
         'The virtual joystick window must be opened and selected (...click on it) for keyboard controls to work. ' +
         '</p>'
     }
