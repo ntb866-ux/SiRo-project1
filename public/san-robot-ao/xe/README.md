@@ -143,6 +143,7 @@ Chọn ở bảng Lắp ráp xe, mục **Bánh xe** (cấu hình `banh: 'thuong'
 - **Mô hình con lăn.** Tại điểm chạm, con lăn chỉ cho trượt tự do theo phương vuông góc với trục con lăn (con lăn tự quay). Theo phương trục con lăn d (lệch trục bánh 45° với mecanum, 90° với omni), ma sát Coulomb chặn trượt, |F| ≤ μN với μ = 0,8. Theo phương lăn tự do chỉ có cản lăn μ = 0,03.
 - **Bộ giải.** Gauss–Seidel 12 vòng trên mô hình "cụm": thân xe và 4 bánh coi như một vật rắn, cộng thêm một bậc tự do quay tương đối cho mỗi bánh (quán tính trục bánh kể cả rôto quy đổi). Motor là ràng buộc vận tốc có xung giới hạn, cùng nằm trong bộ giải để lực motor và ma sát cân bằng nhau trong một bước. N lấy từ xung pháp tuyến của bước trước. Xong thì chia thay đổi vận tốc về từng vật thể.
 - **Chiều con lăn.** Kiểu chữ X nhìn từ trên (A và D cùng chiều, B và C cùng chiều). Động học: v_tới = R(ωA+ωB+ωC+ωD)/4, v_phải = R(−ωA+ωB+ωC−ωD)/4, ω_quay = R(ωA−ωB+ωC−ωD)/(4(lx+ly)).
+- **Lệnh di chuyển.** Khối Cơ bản "đi", "quay", "đi mãi", "chạy bánh trái/phải" chạy cả 4 bánh (bánh trước theo bánh sau cùng bên). Lệnh GEARS cũng vậy: trên xe 4 bánh, mã sinh ra thay `tank_drive`, `steering_drive` bằng `MoveTank4`, `MoveSteering4` (ev3dev), hoặc `left_motor`, `right_motor` bằng cặp bánh (Pybricks). Xe mecanum có thêm khối "đi ngang", "đi theo hướng … °" (0 tới, 90 phải, −90 trái, 180 lùi) và "đi ngang mãi", thân xe giữ hướng bằng con quay; cả omni và mecanum có khối "chạy bánh A B C D". Khối đi ngang trên xe không phải mecanum báo lỗi rõ ràng. Python viết tay: `Drivetrain(front_left_port='outC', front_right_port='outD', mecanum=True)` với `strafe_for`, `move_for`, `move_on`; `MoveTank4.on4(a, b, c, d)`. Điều khiển bằng phím: Shift + ←/→ để xe mecanum đi ngang. Quay tại chỗ không có con quay dùng khoảng cách bánh hiệu dụng 2(lx + ly) = 23 cm cho mecanum.
 - **Số đo** (`kiem-tra-banh-con-lan.js`, 400 °/s mỗi bánh): mecanum tới 22,22 cm/s, sang ngang ±22,22 cm/s (lí thuyết 22,22), chéo 11,11 cm/s, quay 110,5 °/s (lí thuyết 110,7), đứng yên trôi 0,001 cm/s, bị đẩy ngang khi bánh giữ: xê 0,11 cm. Omni tới 22,22 cm/s, quay 221,9 °/s (lí thuyết 223,4), bị đẩy ngang trượt 6,6 cm (omni thẳng hàng không giữ được phương ngang). Khối lượng: mecanum 694 g, omni 654 g.
 
 ## Cảm biến
@@ -255,6 +256,7 @@ node scripts/xe/kiem-tra-servo.js           # hướng lắp, tay quay, chương
 node scripts/xe/kiem-tra-co-cau.js          # nam châm, cánh tay, cần cẩu, thanh trượt, kẹp gắp, bảng lắp ráp, 7 robot mẫu
 node scripts/xe/kiem-tra-thiet-bi.js        # laze, lidar, camera, màu nhìn xa, súng bắn bi (tầm xa so với ném xiên), bảng lắp ráp
 node scripts/xe/kiem-tra-banh-con-lan.js    # mecanum và omni: tới, ngang, chéo, quay, bị đẩy ngang
+node scripts/xe/kiem-tra-lenh-bon-banh.js   # khối, lệnh GEARS, Pybricks, phím trên xe 4 bánh; xe 2 bánh như cũ
 node scripts/xe/kiem-tra-lap-rap.js         # 1414 bản lắp đều dựng được; kéo thả, bấm chọn, bàn phím, lưu lại
 SIRO_LAP='{"lo":["doLine","cham","doLine","doLine",null]}' node scripts/xe/kiem-tra-hitbox.js   # hitbox của một bản lắp khác
 node scripts/xe/do-fps.js                   # tốc độ khung hình, so với robot chuẩn

@@ -138,6 +138,16 @@ var sanRobotAo = new function() {
     '#sra-quay_banh_tooltip#': { en: 'Spin each wheel by the given amount (negative = backward). No gyro correction: the robot does exactly what the wheels do', vi: 'Quay mỗi bánh đúng số vòng (hoặc số độ) này, số âm là quay lùi. Không có con quay sửa hướng: robot đi đúng như bánh quay' },
     '#sra-chay_banh#': { en: 'run left wheel %1 %% right wheel %2 %%', vi: 'chạy bánh trái %1 %% bánh phải %2 %%' },
     '#sra-chay_banh_tooltip#': { en: 'Run each wheel at its own speed (0 to 100 %, negative = backward) until stop', vi: 'Cho mỗi bánh chạy với tốc độ riêng (0 đến 100 %, số âm là lùi) cho đến lệnh dừng' },
+    '#sra-di_ngang#': { en: 'slide %1 %2 cm', vi: 'đi ngang %1 %2 cm' },
+    '#sra-sang_trai#': { en: 'left ←', vi: 'sang trái ←' },
+    '#sra-sang_phai#': { en: 'right →', vi: 'sang phải →' },
+    '#sra-di_ngang_tooltip#': { en: 'Mecanum wheels only: slide sideways for the given distance without turning the body', vi: 'Chỉ xe bánh mecanum: đi ngang đúng quãng đường này, thân xe không quay' },
+    '#sra-di_huong#': { en: 'move toward %1 ° for %2 cm', vi: 'đi theo hướng %1 ° được %2 cm' },
+    '#sra-di_huong_tooltip#': { en: 'Mecanum wheels only. Direction measured from the front of the robot: 0 forward, 90 right, -90 left, 180 backward, 45 diagonally forward right. The body keeps its heading', vi: 'Chỉ xe bánh mecanum. Hướng tính từ mũi xe: 0 tới, 90 sang phải, -90 sang trái, 180 lùi, 45 chéo lên bên phải. Thân xe giữ nguyên hướng' },
+    '#sra-chay_ngang#': { en: 'keep sliding %1', vi: 'đi ngang %1 mãi' },
+    '#sra-chay_ngang_tooltip#': { en: 'Mecanum wheels only: keep sliding sideways until another movement block or stop', vi: 'Chỉ xe bánh mecanum: đi ngang liên tục cho đến khi gặp lệnh di chuyển khác hoặc lệnh dừng' },
+    '#sra-chay_4_banh#': { en: 'run wheels A %1 %% B %2 %% C %3 %% D %4 %%', vi: 'chạy bánh A %1 %% B %2 %% C %3 %% D %4 %%' },
+    '#sra-chay_4_banh_tooltip#': { en: '4-wheel robot: speed of each wheel (negative = backward). A rear left, B rear right, C front left, D front right', vi: 'Xe 4 bánh: tốc độ từng bánh (số âm là lùi). A sau trái, B sau phải, C trước trái, D trước phải' },
     '#sra-dat_toc_do#': { en: 'set speed to %1 %%', vi: 'đặt tốc độ %1 %%' },
     '#sra-dat_toc_do_tooltip#': { en: 'Speed from 0 to 100 % for the move and turn blocks', vi: 'Tốc độ từ 0 đến 100 % cho các khối đi và quay' },
     '#sra-lap_mai#': { en: 'forever %1 %2', vi: 'lặp mãi %1 %2' },
@@ -332,6 +342,10 @@ var sanRobotAo = new function() {
   // ghi không còn cảm biến loại đó mà robot có cảm biến cùng loại ở cổng khác thì chuyển sang đó.
   this.lamMoiCamBien = function() {
     if (typeof Blockly == 'undefined' || !Blockly.Workspace || !Blockly.Workspace.getAll) return;
+    // Đổi loại bánh (thường / omni / mecanum) thì bảng khối Cơ bản hiện hoặc ẩn khối đi ngang
+    if (self.laCoBan() && blockly.displayedWorkspace && self.khoiBonBanh().khoa != self.khoaToolbox) {
+      try { blockly.displayedWorkspace.updateToolbox(self.toolboxCoBan()); } catch (e) { console.warn(e); }
+    }
     Blockly.Workspace.getAll().forEach(function(ws) {
       if (ws.isFlyout || !ws.getAllBlocks) return;
       ws.getAllBlocks(false).forEach(function(b) {
@@ -401,6 +415,35 @@ var sanRobotAo = new function() {
         args0: [soVao('TRAI'), soVao('PHAI')],
         inputsInline: true, previousStatement: null, nextStatement: null,
         style: 'sra_dong_co', tooltip: '#sra-chay_banh_tooltip#',
+      },
+      {
+        type: 'sra_di_ngang', message0: '#sra-di_ngang#',
+        args0: [
+          { type: 'field_dropdown', name: 'HUONG', options: [['#sra-sang_phai#', 'PHAI'], ['#sra-sang_trai#', 'TRAI']] },
+          soVao('CM'),
+        ],
+        inputsInline: true, previousStatement: null, nextStatement: null,
+        style: 'sra_chuyen_dong', tooltip: '#sra-di_ngang_tooltip#',
+      },
+      {
+        type: 'sra_di_huong', message0: '#sra-di_huong#',
+        args0: [soVao('GOC'), soVao('CM')],
+        inputsInline: true, previousStatement: null, nextStatement: null,
+        style: 'sra_chuyen_dong', tooltip: '#sra-di_huong_tooltip#',
+      },
+      {
+        type: 'sra_chay_ngang', message0: '#sra-chay_ngang#',
+        args0: [
+          { type: 'field_dropdown', name: 'HUONG', options: [['#sra-sang_phai#', 'PHAI'], ['#sra-sang_trai#', 'TRAI']] },
+        ],
+        previousStatement: null, nextStatement: null,
+        style: 'sra_chuyen_dong', tooltip: '#sra-chay_ngang_tooltip#',
+      },
+      {
+        type: 'sra_chay_4_banh', message0: '#sra-chay_4_banh#',
+        args0: [soVao('A'), soVao('B'), soVao('C'), soVao('D')],
+        inputsInline: true, previousStatement: null, nextStatement: null,
+        style: 'sra_dong_co', tooltip: '#sra-chay_4_banh_tooltip#',
       },
       {
         type: 'sra_dat_toc_do', message0: '#sra-dat_toc_do#',
@@ -474,7 +517,72 @@ var sanRobotAo = new function() {
         if (c.type == 'GyroSensor') { conQuay = i; break; }
       }
     }
-    return { banh: banh, truc: truc, conQuay: conQuay };
+    // Xe 4 bánh của bảng Lắp ráp xe (omni, mecanum): bánh trước là motor C, D.
+    // Mecanum quay tại chỗ chậm hơn vì bánh đẩy chéo 45°: ω = R·ω_bánh / (lx + ly), nên khoảng cách
+    // bánh hiệu dụng khi quay là 2(lx + ly) = khoảng cách hai bánh + khoảng cách hai trục.
+    let loaiBanh = 'thuong';
+    if (typeof robot != 'undefined' && robot.sraBanLap && robot.sraBanLap.cauHinh && robot.sraBanhPhu && robot.sraBanhPhu.length >= 2) {
+      loaiBanh = robot.sraBanLap.cauHinh.banh || 'thuong';
+      if (loaiBanh == 'mecanum') truc = truc + robot.sraBanLap.thongSo.zTruoc;
+    }
+    return { banh: banh, truc: Math.round(truc * 1000) / 1000, conQuay: conQuay, loaiBanh: loaiBanh, bonBanh: loaiBanh != 'thuong' };
+  };
+
+  // Xe 4 bánh: thay tank_drive, steering_drive (ev3dev) hoặc left_motor, right_motor (Pybricks) bằng bản
+  // điều khiển cả bánh trước cùng bên, để mọi khối di chuyển (khối Cơ bản lẫn khối GEARS) chạy đủ 4 bánh.
+  this.maBonBanh = function(k, pybricks) {
+    if (!k.bonBanh) return '';
+    if (!pybricks) return (
+      '# Xe 4 banh (' + k.loaiBanh + '): banh truoc C, D quay theo banh sau A, B cung ben\n' +
+      'from siro.drivetrain import MoveTank4, MoveSteering4\n' +
+      'tank_drive = MoveTank4(OUTPUT_A, OUTPUT_B, OUTPUT_C, OUTPUT_D)\n' +
+      'steering_drive = MoveSteering4(OUTPUT_A, OUTPUT_B, OUTPUT_C, OUTPUT_D)\n' +
+      'left_motor = tank_drive.left_motor\n' +
+      'right_motor = tank_drive.right_motor\n' +
+      '\n'
+    );
+    return (
+      '# Xe 4 banh (' + k.loaiBanh + '): banh truoc C, D quay theo banh sau A, B cung ben\n' +
+      'class SraCapBanh:\n' +
+      '    def __init__(self, sau, truoc):\n' +
+      '        self.sau = sau\n' +
+      '        self.truoc = truoc\n' +
+      '    def run(self, speed):\n' +
+      '        self.truoc.run(speed)\n' +
+      '        self.sau.run(speed)\n' +
+      '    def dc(self, duty):\n' +
+      '        self.truoc.dc(duty)\n' +
+      '        self.sau.dc(duty)\n' +
+      '    def stop(self):\n' +
+      '        self.truoc.stop()\n' +
+      '        self.sau.stop()\n' +
+      '    def brake(self):\n' +
+      '        self.truoc.brake()\n' +
+      '        self.sau.brake()\n' +
+      '    def hold(self):\n' +
+      '        self.truoc.hold()\n' +
+      '        self.sau.hold()\n' +
+      '    def angle(self):\n' +
+      '        return self.sau.angle()\n' +
+      '    def speed(self):\n' +
+      '        return self.sau.speed()\n' +
+      '    def reset_angle(self, angle=0):\n' +
+      '        self.truoc.reset_angle(angle)\n' +
+      '        self.sau.reset_angle(angle)\n' +
+      '    def run_time(self, speed, time, then=Stop.HOLD, wait=True):\n' +
+      '        self.truoc.run_time(speed, time, then, False)\n' +
+      '        self.sau.run_time(speed, time, then, wait)\n' +
+      '    def run_angle(self, speed, rotation_angle, then=Stop.HOLD, wait=True):\n' +
+      '        self.truoc.run_angle(speed, rotation_angle, then, False)\n' +
+      '        self.sau.run_angle(speed, rotation_angle, then, wait)\n' +
+      '    def run_target(self, speed, target_angle, then=Stop.HOLD, wait=True):\n' +
+      '        self.truoc.run_target(speed, self.truoc.angle() + target_angle - self.sau.angle(), then, False)\n' +
+      '        self.sau.run_target(speed, target_angle, then, wait)\n' +
+      '\n' +
+      'left_motor = SraCapBanh(motorA, motorC)\n' +
+      'right_motor = SraCapBanh(motorB, motorD)\n' +
+      '\n'
+    );
   };
 
   // Nếu robot có con quay và có mô-đun siro.drivetrain (G2), khối đi/quay dùng bộ
@@ -485,8 +593,9 @@ var sanRobotAo = new function() {
       'def sra_dong_bo_huong():\n' +
       '    pass\n' +
       '\n';
-    if (!k.conQuay) return ma;
-    return (
+    if (k.bonBanh) return self.maDrivetrain4(k);
+    if (!k.conQuay) return ma + self.maKhongDiNgang(k);
+    return self.maKhongDiNgang(k) + (
       '# Bo dieu khien chinh xac theo con quay (siro.drivetrain), neu co\n' +
       'sra_dt = None\n' +
       'try:\n' +
@@ -523,6 +632,77 @@ var sanRobotAo = new function() {
       '            sra_dt.tank.on(max(-100, min(100, v - lech)), max(-100, min(100, v + lech)))\n' +
       '            time.sleep(0.005)\n' +
       '        sra_dt.tank.on(v_dich, v_dich)\n' +
+      '\n'
+    );
+  };
+
+  // Xe 2 bánh: khối đi ngang báo lỗi rõ ràng thay vì làm xe đứng yên.
+  this.maKhongDiNgang = function(k) {
+    return (
+      'def sra_khong_di_ngang():\n' +
+      '    raise ValueError("Xe nay khong di ngang duoc: chi xe banh mecanum moi di ngang, di cheo (Lap rap xe > Banh xe > Mecanum)")\n' +
+      '\n' +
+      'def sra_di_huong(goc, cm):\n' +
+      '    sra_khong_di_ngang()\n' +
+      '\n' +
+      'def sra_chay_huong(goc):\n' +
+      '    sra_khong_di_ngang()\n' +
+      '\n' +
+      'def sra_chay_4_banh(a, b, c, d):\n' +
+      '    sra_chay_banh(a, b)\n' +
+      '\n'
+    );
+  };
+
+  // Xe 4 bánh (omni, mecanum): mọi khối đi qua Drivetrain của siro.drivetrain với cổng bánh trước.
+  // Không có con quay thì Drivetrain không giữ hướng và quay theo góc bánh.
+  this.maDrivetrain4 = function(k) {
+    let coQuay = !!k.conQuay;
+    return (
+      '# Xe 4 banh: Drivetrain dieu khien ca banh truoc (C trai, D phai)' + (k.loaiBanh == 'mecanum' ? ', di ngang/cheo duoc' : '') + '\n' +
+      'from siro.drivetrain import Drivetrain\n' +
+      'sra_dt = Drivetrain(gyro_port=' + (coQuay ? '\'in' + k.conQuay + '\'' : 'None') + ', wheel_diameter=SRA_BANH_CM, wheel_spacing=SRA_TRUC_CM,\n' +
+      '                    front_left_port=\'outC\', front_right_port=\'outD\', mecanum=' + (k.loaiBanh == 'mecanum' ? 'True' : 'False') + ')\n' +
+      '\n' +
+      'def sra_dong_bo_huong():\n' +
+      '    sra_dt.heading = sra_dt._angle()\n' +
+      '\n' +
+      'def sra_huong_lech():\n' +
+      '    if abs(sra_dt._angle() - sra_dt.heading) > 15:\n' +
+      '        sra_dong_bo_huong()\n' +
+      '\n' +
+      'def sra_di(cm):\n' +
+      '    sra_huong_lech()\n' +
+      '    sra_dt.drive_for(cm, sra[\'toc_do\'])\n' +
+      '\n' +
+      'def sra_quay(do):\n' +
+      '    sra_huong_lech()\n' +
+      '    sra_dt.turn_for(do, sra[\'toc_do\'])\n' +
+      '\n' +
+      'def sra_chay(huong):\n' +
+      '    sra_huong_lech()\n' +
+      '    sra_dt.move_on(0 if huong > 0 else 180, sra[\'toc_do\'])\n' +
+      '\n' +
+      'def sra_xoay(huong):\n' +
+      '    v = sra[\'toc_do\'] * huong\n' +
+      '    sra_dt.tank.on(v, -v)\n' +
+      '\n' +
+      'def sra_dung():\n' +
+      '    sra_dt.tank.off(brake=True)\n' +
+      '\n' +
+      'def sra_chay_banh(trai, phai):\n' +
+      '    sra_dt.tank.on(max(-100, min(100, trai)), max(-100, min(100, phai)))\n' +
+      '\n' +
+      'def sra_chay_4_banh(a, b, c, d):\n' +
+      '    sra_dt.tank.on4(a, b, c, d)\n' +
+      '\n' +
+      'def sra_di_huong(goc, cm):\n' +
+      '    sra_huong_lech()\n' +
+      '    sra_dt.move_for(goc, cm, sra[\'toc_do\'])\n' +
+      '\n' +
+      'def sra_chay_huong(goc):\n' +
+      '    sra_huong_lech()\n' +
+      '    sra_dt.move_on(goc, sra[\'toc_do\'])\n' +
       '\n'
     );
   };
@@ -568,6 +748,18 @@ var sanRobotAo = new function() {
       },
       sra_dung: function() {
         return 'sra_dung()\n';
+      },
+      sra_di_ngang: function(block) {
+        return 'sra_di_huong(' + (block.getFieldValue('HUONG') == 'TRAI' ? '-90' : '90') + ', ' + so(block, 'CM', '0') + ')\n';
+      },
+      sra_di_huong: function(block) {
+        return 'sra_di_huong(' + so(block, 'GOC', '0') + ', ' + so(block, 'CM', '0') + ')\n';
+      },
+      sra_chay_ngang: function(block) {
+        return 'sra_chay_huong(' + (block.getFieldValue('HUONG') == 'TRAI' ? '-90' : '90') + ')\n';
+      },
+      sra_chay_4_banh: function(block) {
+        return 'sra_chay_4_banh(' + ['A', 'B', 'C', 'D'].map((c) => so(block, c, '0')).join(', ') + ')\n';
       },
       sra_quay_banh: function(block) {
         let heSo = block.getFieldValue('DON_VI') == 'DO' ? '' : ' * 360';
@@ -760,15 +952,18 @@ var sanRobotAo = new function() {
       let genCodeGoc = gen.genCode;
       gen.genCode = function() {
         let code = genCodeGoc.apply(gen, arguments);
+        let moc = '# Here is where your code starts';
+        let k = self.kichThuocRobot();
+        let bon = self.maBonBanh(k, gen === pybricks_generator);
         if (/\bsra(_[a-z_]+\(|\[)/.test(code)) {
-          let moc = '# Here is where your code starts';
-          let k = self.kichThuocRobot();
-          code = code.replace(moc, cap[1](k) + self.maDrivetrain(k) + moc);
+          code = code.replace(moc, bon + cap[1](k) + self.maDrivetrain(k) + moc);
+        } else if (bon) {
+          code = code.replace(moc, bon + moc);
         }
         return code;
       };
     });
-    Blockly.Python.addReservedWords('sra_quay_banh,sra_chay_banh,sra_toc_do_doc,sra,sra_di,sra_quay,sra_chay,sra_xoay,sra_dung,sra_dps,sra_dt,sra_dong_bo_huong,Drivetrain,SRA_BANH_CM,SRA_TRUC_CM');
+    Blockly.Python.addReservedWords('sra_quay_banh,sra_chay_banh,sra_toc_do_doc,sra,sra_di,sra_quay,sra_chay,sra_xoay,sra_dung,sra_dps,sra_dt,sra_dong_bo_huong,Drivetrain,SRA_BANH_CM,SRA_TRUC_CM,sra_di_huong,sra_chay_huong,sra_chay_4_banh,sra_khong_di_ngang,sra_huong_lech,SraCapBanh,MoveTank4,MoveSteering4');
   };
 
   // ==========================================================================
@@ -781,7 +976,25 @@ var sanRobotAo = new function() {
     return '<category name="' + ten + '" colour="' + self.MAU[nhom][0] + '" ' + (them || '') + '>' + noiDung + '</category>';
   }
 
-  this.toolboxCoBan = function() {
+  // Khối riêng cho xe 4 bánh: đi ngang, đi theo hướng chỉ hiện khi xe dùng bánh mecanum; khối chạy
+  // từng bánh A–D hiện cho cả omni và mecanum. tatCa = true: hiện hết (bảng khối Nâng cao).
+  this.khoiBonBanh = function(tatCa) {
+    let k = self.kichThuocRobot();
+    let mec = tatCa || k.loaiBanh == 'mecanum', bon = tatCa || k.bonBanh;
+    return {
+      chuyenDong: mec ? (
+        '<block type="sra_di_ngang"><field name="HUONG">PHAI</field>' + soBong('CM', 20) + '</block>' +
+        '<block type="sra_di_ngang"><field name="HUONG">TRAI</field>' + soBong('CM', 20) + '</block>' +
+        '<block type="sra_di_huong">' + soBong('GOC', 45) + soBong('CM', 20) + '</block>' +
+        '<block type="sra_chay_ngang"></block>') : '',
+      dongCo: bon ? '<block type="sra_chay_4_banh">' + soBong('A', 50) + soBong('B', -50) + soBong('C', -50) + soBong('D', 50) + '</block>' : '',
+      khoa: (mec ? 'm' : '') + (bon ? '4' : ''),
+    };
+  };
+
+  this.toolboxCoBan = function(tatCa) {
+    let bon = self.khoiBonBanh(tatCa);
+    self.khoaToolbox = bon.khoa;
     let xml =
       '<xml xmlns="https://developers.google.com/blockly/xml" id="toolbox" style="display: none">' +
       danhMuc(i18n.get('#blk-motion#'), 'chuyen_dong',
@@ -791,12 +1004,14 @@ var sanRobotAo = new function() {
         '<block type="sra_quay"><field name="HUONG">TRAI</field>' + soBong('DO', 90) + '</block>' +
         '<block type="sra_chay"></block>' +
         '<block type="sra_xoay"></block>' +
+        bon.chuyenDong +
         '<block type="sra_dung"></block>' +
         '<block type="sra_dat_toc_do">' + soBong('TOC_DO', 50) + '</block>'
       , 'id="sraChuyenDong"') +
       danhMuc(i18n.get('#blk-motor#'), 'dong_co',
         '<block type="sra_quay_banh">' + soBong('TRAI', 1) + soBong('PHAI', 1) + '<field name="DON_VI">VONG</field></block>' +
         '<block type="sra_chay_banh">' + soBong('TRAI', 50) + soBong('PHAI', 50) + '</block>' +
+        bon.dongCo +
         '<block type="sra_dung"></block>' +
         '<block type="sleep"><field name="units">SECONDS</field>' + soBong('seconds', 1) + '</block>' +
         '<block type="sra_dat_toc_do">' + soBong('TOC_DO', 50) + '</block>'
@@ -869,7 +1084,7 @@ var sanRobotAo = new function() {
         if (f.textContent == 'Hello world') f.textContent = 'Xin chào';
       }
     }
-    let coBan = self.toolboxCoBan();
+    let coBan = self.toolboxCoBan(true);
     let de = toolboxXml.createElement('category');
     de.setAttribute('name', i18n.get('#sra-co_ban#') + ' – ' + i18n.get('#blk-motion#'));
     de.setAttribute('id', 'sraDe');
@@ -877,7 +1092,7 @@ var sanRobotAo = new function() {
     ['sraChuyenDong', 'sraDongCo', 'sraButVe', 'sraCamBien'].forEach(function(id) {
       coBan.querySelector('[id="' + id + '"]').querySelectorAll(':scope > block').forEach(function(b) {
         // Nhóm Động cơ lặp lại vài khối của nhóm khác cho tiện, chỉ lấy hai khối riêng
-        if (id == 'sraDongCo' && !/^sra_(quay|chay)_banh$/.test(b.getAttribute('type'))) return;
+        if (id == 'sraDongCo' && !/^sra_(quay_banh|chay_banh|chay_4_banh)$/.test(b.getAttribute('type'))) return;
         de.appendChild(toolboxXml.importNode(b, true));
       });
     });
