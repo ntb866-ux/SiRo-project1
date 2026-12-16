@@ -26,6 +26,50 @@
     '#sra-mau_thay_tooltip#': { en: 'True when the color sensor sees this color', vi: 'Đúng khi cảm biến màu nhận ra màu này' },
   });
 
+  // Mắt dò line TCRT5000 chỉ đo hồng ngoại hắt lại (một kênh), không đo màu: ô vàng, đỏ, xanh nhạt…
+  // hắt hồng ngoại gần bằng nền trắng nên đọc ra "trắng". Với loại mắt này khối "thấy màu" chỉ đúng với đen, trắng.
+  const MAU_IR_DUOC = { BLACK: true, WHITE: true };
+  const CANH_BAO_IR = sraT(
+    'Mắt dò line TCRT5000 không phân biệt được màu: nó chỉ đo ánh sáng hồng ngoại hắt lại, nên ô vàng, đỏ, xanh… ' +
+      'đều giống nền trắng (hoặc xám) và khối này không bao giờ đúng. Với mắt dò line chỉ hỏi được đen hoặc trắng. ' +
+      'Muốn nhận màu: menu Robot → Lắp ráp xe, gắn khay "Màu" (cảm biến màu TCS34725) rồi chọn cảm biến đó ở ô đầu khối.',
+    'The TCRT5000 line sensor cannot tell colors apart: it only measures reflected infrared light, so yellow, red, blue… ' +
+      'look like white (or grey) and this block is never true. With a line sensor ask only for black or white. ' +
+      'To detect colors: Robot menu → Build car, mount a "Color" part (TCS34725 color sensor) and pick it in the first slot of this block.');
+
+  // Loại cảm biến ('doLine', 'mau', 'mauXa'…) mà vị trí giữa/trái/phải hoặc CONG<n> trỏ tới, hoặc null
+  function loaiCamBien(viTri) {
+    let cong = sanRobotAo.congCamBienMau()[viTri];
+    let cb = cong ? sanRobotAo.dsCamBien('mau').filter((x) => x.cong == cong)[0] : null;
+    return cb ? cb.loai : null;
+  }
+  const laMatIRHoiMau = (viTri, mau) => !MAU_IR_DUOC[mau] && loaiCamBien(viTri) == 'doLine';
+  sanRobotAo.laMatIRHoiMau = laMatIRHoiMau;
+
+  // Dấu cảnh báo (tam giác vàng) trên khối hỏi màu bằng mắt dò line. Kiểm tra lại khi sửa khối
+  // và mỗi giây (học sinh có thể thay xe trong bảng Lắp ráp xe mà không đụng tới khối).
+  function danhDauKhoi() {
+    let ws = typeof blockly != 'undefined' && blockly.workspace;
+    if (!ws || !ws.getAllBlocks) return;
+    ws.getAllBlocks(false).forEach(function(b) {
+      if (b.type != 'sra_mau_thay' && b.type != 'sra_thay_mau') return;
+      let sai = false;
+      try { sai = laMatIRHoiMau(b.getFieldValue('CAM_BIEN') || 'GIUA', b.getFieldValue('color')); } catch (e) {}
+      let icon = b.getIcon ? b.getIcon('warning') : b.warning;     // Blockly 10+: biểu tượng 'warning'
+      let cu = icon && icon.getText ? icon.getText() : null;
+      if (sai && cu != CANH_BAO_IR) b.setWarningText(CANH_BAO_IR);
+      else if (!sai && icon) b.setWarningText(null);
+    });
+  }
+  let henDanhDau = setInterval(function() {
+    if (typeof blockly == 'undefined' || !blockly.workspace) return;
+    if (!blockly.workspace.sraDanhDauIR) {
+      blockly.workspace.sraDanhDauIR = true;
+      blockly.workspace.addChangeListener(function(e) { if (!e.isUiEvent) danhDauKhoi(); });
+    }
+    danhDauKhoi();
+  }, 1000);
+
   const TEN_VI_TRI = { GIUA: 'giữa', TRAI: 'trái', PHAI: 'phải' };
   const TEN_CONG = (viTri) => TEN_VI_TRI[viTri] || ('o cong ' + String(viTri).replace('CONG', ''));
   const MAU = [
@@ -128,8 +172,17 @@
         let viTri = block.getFieldValue('CAM_BIEN');
         let cong = sanRobotAo.congCamBienMau()[viTri];
         if (!cong) return [thieuCamBien(viTri), Blockly.Python.ORDER_FUNCTION_CALL];
-        let ten = uyQuyen(gen, 'color', { color: block.getFieldValue('color'), type: 'NUMBER' }, block)[0];
-        return ['sra_doc_mau(color_sensor_in' + cong + ') == ' + ten, Blockly.Python.ORDER_RELATIONAL];
+        let mau = block.getFieldValue('color');
+        let ten = uyQuyen(gen, 'color', { color: mau, type: 'NUMBER' }, block)[0];
+        // mắt dò line hỏi màu khác đen/trắng: vẫn chạy, nhưng lần đọc đầu tiên in lời nhắc ra bảng Console
+        let doc = laMatIRHoiMau(viTri, mau)
+          ? 'sra_doc_mau_ir(color_sensor_in' + cong + ', \'' + TEN_CONG(viTri) + '\')'
+          : 'sra_doc_mau(color_sensor_in' + cong + ')';
+        return [doc + ' == ' + ten, Blockly.Python.ORDER_RELATIONAL];
+      },
+      // khối cũ "cảm biến … thấy màu" (giao-dien.js): sinh mã như khối mới, mặc định cảm biến giữa
+      sra_thay_mau: function(block) {
+        return uyQuyen(gen, 'sra_mau_thay', { CAM_BIEN: block.getFieldValue('CAM_BIEN') || 'GIUA' }, block);
       },
     };
   }
@@ -155,6 +208,16 @@
     'def sra_doc_mau(cb):\n' +
     '    sra_sua_huong()\n' +
     '    return cb.color\n' +
+    '\n' +
+    'sra_da_nhac_ir = {}\n' +
+    '\n' +
+    'def sra_doc_mau_ir(cb, ten):\n' +
+    '    if ten not in sra_da_nhac_ir:\n' +
+    '        sra_da_nhac_ir[ten] = True\n' +
+    '        print(' + JSON.stringify(sraT(
+      'Chú ý: mắt dò line {} (TCRT5000) chỉ đo ánh sáng hồng ngoại hắt lại, không phân biệt được màu. Ô vàng, đỏ, xanh… đều đọc ra trắng hoặc xám nên khối "thấy màu" này không bao giờ đúng. Muốn nhận màu, gắn cảm biến màu TCS34725 (menu Robot → Lắp ráp xe, khay "Màu").',
+      'Note: line sensor {} (TCRT5000) only measures reflected infrared light and cannot tell colors apart. Yellow, red, blue… read as white or grey, so this "sees color" block is never true. To detect colors, mount a TCS34725 color sensor (Robot menu → Build car, "Color" part).')) + '.replace("{}", ten))\n' +
+    '    return sra_doc_mau(cb)\n' +
     '\n';
   // Chỉ thêm khi robot có con quay và đã có bộ điều khiển siro.drivetrain (sra_dt)
   const MA_GIU_HUONG =
@@ -194,6 +257,16 @@
     '\n' +
     'def sra_doc_mau(cb):\n' +
     '    return cb.color()\n' +
+    '\n' +
+    'sra_da_nhac_ir = {}\n' +
+    '\n' +
+    'def sra_doc_mau_ir(cb, ten):\n' +
+    '    if ten not in sra_da_nhac_ir:\n' +
+    '        sra_da_nhac_ir[ten] = True\n' +
+    '        print(' + JSON.stringify(sraT(
+      'Chú ý: mắt dò line {} (TCRT5000) chỉ đo ánh sáng hồng ngoại hắt lại, không phân biệt được màu. Ô vàng, đỏ, xanh… đều đọc ra trắng hoặc xám nên khối "thấy màu" này không bao giờ đúng. Muốn nhận màu, gắn cảm biến màu TCS34725 (menu Robot → Lắp ráp xe, khay "Màu").',
+      'Note: line sensor {} (TCRT5000) only measures reflected infrared light and cannot tell colors apart. Yellow, red, blue… read as white or grey, so this "sees color" block is never true. To detect colors, mount a TCS34725 color sensor (Robot menu → Build car, "Color" part).')) + '.replace("{}", ten))\n' +
+    '    return sra_doc_mau(cb)\n' +
     '\n';
   const MA_THIEU =
     'def sra_thieu_cam_bien(ten):\n' +
@@ -211,7 +284,7 @@
       let code = genCodeGoc.apply(gen, arguments);
       let moc = '# Here is where your code starts';
       let them = '';
-      if (/\bsra_(doc_sang|doc_mau)\(/.test(code)) {
+      if (/\bsra_(doc_sang|doc_mau|doc_mau_ir)\(/.test(code)) {
         them += cap[1];
         if (gen === ev3dev2_generator && /^sra_dt = None$/m.test(code) && /\bdef sra_dung\(/.test(code)) them += MA_GIU_HUONG;
       }
@@ -220,5 +293,5 @@
       return code;
     };
   });
-  Blockly.Python.addReservedWords('sra_gioi_han,sra_chay_goc,sra_thieu_cam_bien,sra_thieu_cb,sra_giu,sra_sua_huong,sra_doc_sang,sra_doc_mau,sra_tat_giu');
+  Blockly.Python.addReservedWords('sra_gioi_han,sra_chay_goc,sra_thieu_cam_bien,sra_thieu_cb,sra_giu,sra_sua_huong,sra_doc_sang,sra_doc_mau,sra_doc_mau_ir,sra_da_nhac_ir,sra_tat_giu');
 })();
