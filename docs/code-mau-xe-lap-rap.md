@@ -1331,3 +1331,76 @@ khi bắt đầu
 
 Đi một hình bát giác quanh sân khấu: 8 đoạn bằng nhau, sau mỗi đoạn hướng đi giảm 45° (quay ngược chiều kim đồng hồ). Thân xe không quay, chỉ hướng đi đổi.
 
+## Chặng 9 · Nhiệm vụ thám hiểm và cứu hộ
+
+### Thu mẫu băng trên sao Hỏa
+
+`11-nhiem-vu-tham-hiem/01-thu-mau-bang-sao-hoa` · sân `sao-hoa` · code mẫu đạt **3 sao** · 10 khối
+
+**Xe: Xe tự hành một mắt dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Một mắt dò line dưới gầm, đúng giữa hai bánh: thấy băng là tâm xe đang trên băng, dừng ngay là xe đứng giữa mảng băng. Con quay giúp xe đi thẳng.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        đi tới mãi
+        chờ đến khi (độ sáng giữa < 40)
+        chờ đến khi (độ sáng giữa > 60)
+        dừng lại
+        chờ 2 giây
+```
+
+Lặp 3 lần: chạy tới, chờ ra khỏi chỗ sáng (lần đầu xe đang trên đất nên qua ngay), chờ gặp băng, dừng và khoan 2 giây.
+
+### Đường vòng sau sạt lở
+
+`11-nhiem-vu-tham-hiem/02-duong-vong-sau-sat-lo` · sân `duong-sat-lo` · code mẫu đạt **3 sao** · 13 khối
+
+**Xe: Xe cứu trợ có siêu âm mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Một siêu âm trên giá phía mũi nhìn thẳng về trước, con quay để đi thẳng và quay đúng 90°.
+
+```
+khi bắt đầu
+    đi tới 25 cm
+    lặp lại 2 lần
+        nếu (khoảng cách < 40) thì
+            quay phải 90 độ
+            đi tới 50 cm
+            quay trái 90 độ
+            đi tới 65 cm
+            quay trái 90 độ
+            đi tới 50 cm
+            quay phải 90 độ
+        không thì
+            đi tới 65 cm
+```
+
+Tới ngã rẽ 1, lặp 2 lần: phía trước gần hơn 40 cm (đất đá chắn) thì đi đường vòng sang phải rồi về đường chính ở ngã rẽ kế tiếp, không thì đi thẳng 65 cm.
+
+### Thám hiểm hang ngầm
+
+`11-nhiem-vu-tham-hiem/03-tham-hiem-hang-ngam` · sân `hang-ngam` · code mẫu đạt **3 sao** · 22 khối
+
+**Xe: Xe thám hiểm: siêu âm, mắt gầm, bút vẽ.** siêu âm trên giá mũi; mắt dò line dưới gầm (x = 0, z = 4 cm); con quay trên nắp.
+
+Siêu âm trên giá mũi để thấy vách đá, một mắt dò line dưới gầm giữa hai bánh để thấy ba lô, bút vẽ để vẽ bản đồ, con quay để quay đúng góc.
+
+```
+khi bắt đầu
+    but
+    đi tới 50 cm
+    chờ 2 giây
+    lặp đến khi (độ sáng giữa > 60)
+        đi tới mãi
+        chờ đến khi ((khoảng cách < 12) hoặc (độ sáng giữa > 60))
+        dừng lại
+        nếu (độ sáng giữa < 60) thì
+            quay phải 90 độ
+            nếu (khoảng cách < 30) thì
+                quay trái 180 độ
+```
+
+Hạ bút, vào cửa hầm và đứng 2 giây thả trạm. Rồi lặp cho tới khi thấy ba lô: chạy tới khi vách gần hoặc thấy ba lô, dừng; chưa thấy ba lô thì quay phải, bên phải cũng là vách thì quay sang trái.
+
