@@ -457,16 +457,312 @@ luu('code-mau', '03-tham-hiem-hang-ngam', {
     'sao': 3,
 })
 
+# ===========================================================================
+# Đợt 2 (bài 4–6): thứ tự trong chặng theo thứ tự unit của giáo trình gốc:
+# hút bụi (cảm biến số) 4, tòa nhà sập (cảm biến tương tự) 6, băng 10, đường vòng 20, một vòng đua 25, hang ngầm 30.
+# Xe có siêu âm giá mũi: cảm biến nằm trước điểm giữa hai bánh F = 13,5 cm (đo trên sân).
+# ===========================================================================
+F_SA = 13.5
+
+# ---------------------------------------------------------------------------
+# Bài 4. Robot hút bụi (cảm biến chạm: tín hiệu số)
+# ---------------------------------------------------------------------------
+anh = Image.new('RGB', (N, N), (196, 160, 118))       # sàn gỗ
+d = ImageDraw.Draw(anh)
+for k in range(0, 200, 12):                           # ván gỗ
+    d.line([p(-100, 100 - k), p(100, 100 - k)], fill=(176, 140, 100), width=3)
+    for j in range(-100, 100, 50):
+        x = j + (k * 7) % 50
+        d.line([p(x, 100 - k), p(x, 88 - k)], fill=(176, 140, 100), width=2)
+d.rectangle(chu_nhat(-87.5, 0, 25, 200), fill=(120, 130, 140))   # hành lang ngoài phòng
+luu_san('phong-khach', anh, 'Phòng khách sàn gỗ',
+        'Sân 200 cm × 200 cm lát sàn gỗ. Phòng khách chiếm phần bên phải, giới hạn bởi tường trái, tường dưới và ghế sofa ở trên.')
+
+X_TRAI, Y_DUOI = -75, -90
+BD4 = {'x': -62.5, 'y': -72, 'goc': 0}
+TRAN_SOFA = [30, 50, 70]                 # mép dưới ghế sofa (mặt robot đâm vào), đổi theo phiên bản
+
+
+def phong(tran):
+    return [hop(X_TRAI - 2, 5, 4, 190, 14, '#9E9E9E'),                       # tường trái
+            hop(12.5, Y_DUOI - 2, 175, 4, 14, '#9E9E9E'),                   # tường dưới
+            hop(12.5, tran + 10, 175, 20, 10, '#1E3A8A'),                   # ghế sofa
+            hop(12.5, tran + 22, 175, 6, 22, '#172554')]                    # lưng ghế
+
+
+def bui(tran):
+    return {
+        'bui1': {'x': -62.5, 'y': round((Y_DUOI + tran) / 2, 1), 'rong': 18, 'dai': 18},
+        'bui2': {'x': -12.5, 'y': tran - 20, 'rong': 18, 'dai': 18},
+        'bui3': {'x': 37.5, 'y': round((Y_DUOI + tran) / 2 + 10, 1), 'rong': 18, 'dai': 18},
+        'bui4': {'x': 62.5, 'y': Y_DUOI + 22, 'rong': 18, 'dai': 18},
+    }
+
+
+luu('thu-thach', '04-robot-hut-bui', {
+    'tieuDe': 'Robot hút bụi',
+    'tieuDeEn': 'Robot vacuum',
+    'thuTu': 4,
+    'san': 'phong-khach',
+    'robot': 'co-ban',
+    'cheDo': 'co-ban',
+    'viTriBatDau': BD4,
+    'vung': {k: dict(v, ten='vết bụi %s' % k[-1], tenEn='dust spot %s' % k[-1], mau='#78350F')
+             for k, v in bui(TRAN_SOFA[0]).items()},
+    'bienThe': [{'vatThe': phong(t), 'vung': bui(t)} for t in TRAN_SOFA],
+    'hienTiaDo': True,
+    'thoiGianToiDa': 200,
+    'deBai': ('Robot hút bụi phải dọn sạch **phòng khách**: đi qua cả **4 vết bụi** (ô nâu). Robot không có bản đồ, không biết phòng dài bao nhiêu: '
+              'ghế sofa mỗi ngày bị kê ở một chỗ khác (mỗi lần bấm Chạy là một chỗ).\n\n'
+              'Robot chỉ có **công tắc chạm** ở tấm cản phía mũi. Hãy cho robot đi kiểu **cắt cỏ**: chạy thẳng tới khi đâm vào ghế hay tường, '
+              'lùi một chút, quay sang làn bên cạnh (mỗi làn rộng 25 cm), rồi chạy ngược lại. Pin chỉ đủ cho robot đi **6 làn**.\n\n'
+              'Robot xuất phát ở góc dưới trái của phòng, mũi chỉ lên.'),
+    'nguyenLi': ('**Công tắc chạm là cảm biến số.** Bên trong tấm cản có một công tắc hành trình: hai lá kim loại được lò xo giữ tách nhau. '
+                 'Tấm cản bị ép thì hai lá chạm nhau, dòng điện đi qua, mạch đọc được **1** ("đang chạm"); thả ra thì lò xo đẩy tách, mạch đọc **0**. '
+                 'Chỉ có hai giá trị, không có "chạm một nửa", nên gọi là tín hiệu **số** (digital). Robot hút bụi thật cũng có tấm cản như vậy '
+                 'phía trước, đâm vào chân bàn là biết.\n\n'
+                 '**Lực tương tác.** Khi tấm cản ép vào ghế, ghế cũng ép lại tấm cản một lực bằng như vậy, ngược chiều (định luật III Newton). '
+                 'Chính lực ghế ép lại đó nén lò xo và đóng công tắc.\n\n'
+                 '**Đi kiểu cắt cỏ.** Hai làn liền nhau ngược chiều: làn đi lên thì cuối làn quay phải, làn đi xuống thì cuối làn quay trái. '
+                 'Một lượt lặp gồm một làn lên và một làn xuống, nên 6 làn là **lặp 3 lần**. Robot không cần biết phòng dài bao nhiêu, '
+                 'vì công tắc báo khi nào hết làn.\n\n'
+                 'Nói với học sinh: đi trong phòng tối, bạn giơ tay ra trước, chạm tường thì biết tới nơi. Tay bạn chỉ báo "chạm" hay "chưa chạm".'),
+    'mucTieu': [
+        {'loai': 'quaCacVung', 'vung': ['bui1', 'bui2', 'bui3', 'bui4'], 'theoThuTu': False, 'moTa': 'Đi qua cả 4 vết bụi'},
+        {'loai': 'dungKhoi', 'khoi': 'sra_dang_cham', 'tenKhoi': 'cảm biến chạm', 'tenKhoiEn': 'touch sensor', 'moTa': 'Dùng công tắc chạm'},
+    ],
+    'sao': [
+        {'moTa': 'Đi qua cả 4 vết bụi, có dùng công tắc chạm'},
+        {'moTa': 'Dọn xong trong 120 giây',
+         'dieuKien': [{'loai': 'thoiGianDuoi', 'giay': 120}]},
+        {'moTa': 'Dùng vòng lặp, tối đa 16 khối lệnh',
+         'dieuKien': [{'loai': 'dungKhoi', 'khoi': ['controls_repeat_ext', 'controls_repeat'], 'tenKhoi': 'vòng lặp', 'tenKhoiEn': 'loop'},
+                      {'loai': 'soKhoiToiDa', 'khoi': 16}]},
+    ],
+    'goiY': [
+        'Một làn: **chạy tới mãi**, **đợi đến khi** cảm biến chạm đang bị nhấn, **dừng**, **lùi 5 cm**. Chạy thử xem robot dừng ở đâu.',
+        {'noiDung': ('Sang làn bên phải sau khi đi lên: **quay phải 90**, **đi tới 25**, **quay phải 90**. '
+                     'Sau khi đi xuống thì sang phải bằng **quay trái 90**, **đi tới 25**, **quay trái 90**.'),
+         'moSauLanThu': 1},
+        {'noiDung': ('Lời giải 15 khối: **lặp lại 3 lần** { chạy tới mãi; đợi đến khi đang chạm; dừng; lùi 5; quay phải 90; đi tới 25; quay phải 90; '
+                     'chạy tới mãi; đợi đến khi đang chạm; dừng; lùi 5; quay trái 90; đi tới 25; quay trái 90 }.'),
+         'moSauLanThu': 2},
+    ],
+})
+MOT_LAN = [['chay'], ['cho', ['cham']], ['dung'], ['lui', 5]]
+luu('code-mau', '04-robot-hut-bui', {
+    'bai': CHANG + '/04-robot-hut-bui',
+    'tenXe': 'Robot hút bụi có tấm cản',
+    'giaiThichXe': 'Công tắc chạm có tấm cản dưới mũi xe, con quay để quay đúng 90° ở cuối mỗi làn.',
+    'xe': {'sa': [], 'duoi': [{'loai': 'cham', 'x': 0}], 'gam': [], 'tren': [GYRO], 'son': {'khung': '#455a64'}},
+    'chuongTrinh': [['lap', 3, MOT_LAN + [['phai', 90], ['di', 25], ['phai', 90]] + MOT_LAN + [['trai', 90], ['di', 25], ['trai', 90]]]],
+    'giaiThichCode': 'Lặp 3 lần: đi lên tới khi đâm ghế, lùi, sang làn phải; đi xuống tới khi đâm tường, lùi, sang làn phải.',
+    'sao': 3,
+})
+
+# ---------------------------------------------------------------------------
+# Bài 5. Khảo sát tòa nhà sập (siêu âm: tín hiệu tương tự)
+# ---------------------------------------------------------------------------
+anh, d = nen_hat((150, 146, 138), 18, hat=3000, seed=5)
+for y in range(-100, 100, 25):                       # vạch gạch lát đường phố
+    d.line([p(-100, y), p(100, y)], fill=(135, 131, 124), width=2)
+luu_san('khu-pho-dong-dat', anh, 'Khu phố sau động đất',
+        'Sân 200 cm × 200 cm, nền đường lát gạch xám. Các tòa nhà đổ sập dựng theo từng lượt chạy.')
+BD5 = {'x': -60, 'y': -80, 'goc': 0}
+# (mặt tòa A phía bắc, mặt tòa B phía đông, mặt tòa C phía nam)
+BIEN_THE_NHA = [(0, 40, -70), (20, 60, -55), (40, 20, -80)]
+
+
+def nha_sap(x0, x1, y0, y1, seed):
+    rd = random.Random(seed)
+    ds = [hop((x0 + x1) / 2, (y0 + y1) / 2, x1 - x0, y1 - y0, 12, '#8D8D8D')]
+    for _ in range(4):        # gạch vụn chồng trên đỉnh (lùi vào trong, không lấn ra mặt trước)
+        w, h = rd.uniform(8, 16), rd.uniform(8, 16)
+        cx, cy = rd.uniform(x0 + w / 2 + 3, x1 - w / 2 - 3), rd.uniform(y0 + h / 2 + 3, y1 - h / 2 - 3)
+        ds.append({**hop(cx, cy, w, h, rd.uniform(4, 9), rd.choice(['#A1887F', '#795548', '#9E9E9E'])),
+                   'position': [round(cx, 2), round(cy, 2), 14]})
+    return ds
+
+
+def vung_nha(yA, xB, yC, d0, d1):
+    """vùng mà điểm giữa hai bánh phải nằm trong khi siêu âm đo d0…d1 cm tới mặt tòa nhà"""
+    rA = yA - F_SA          # vị trí khi đo 0 cm
+    yHang = yA - F_SA - 10  # hàng ngang robot đi sang tòa B (dừng ở 10 cm)
+    rB = xB - F_SA
+    xCot = xB - F_SA - 10
+    rC = yC + F_SA
+    return {
+        'A': {'x': BD5['x'], 'y': round(rA - (d0 + d1) / 2, 2), 'rong': 16, 'dai': d1 - d0},
+        'B': {'x': round(rB - (d0 + d1) / 2, 2), 'y': yHang, 'rong': d1 - d0, 'dai': 16},
+        'C': {'x': xCot, 'y': round(rC + (d0 + d1) / 2, 2), 'rong': 16, 'dai': d1 - d0},
+    }
+
+
+def vung_bt5(bt):
+    rong = {'gan' + k: v for k, v in vung_nha(*bt, 3, 25).items()}
+    hep = {'dung' + k: v for k, v in vung_nha(*bt, 7.5, 12.5).items()}
+    return {**rong, **hep}
+
+
+ten_nha = {'A': ('tòa nhà phía bắc', 'north building'), 'B': ('tòa nhà phía đông', 'east building'), 'C': ('tòa nhà phía nam', 'south building')}
+vung5 = {}
+for k, v in vung_bt5(BIEN_THE_NHA[0]).items():
+    t = ten_nha[k[-1]]
+    if k.startswith('gan'):
+        vung5[k] = dict(v, ten='trước ' + t[0], tenEn='in front of the ' + t[1], an=True)
+    else:
+        vung5[k] = dict(v, ten='cách ' + t[0] + ' 8–12 cm', tenEn='8–12 cm from the ' + t[1], an=True)
+luu('thu-thach', '05-khao-sat-toa-nha-sap', {
+    'tieuDe': 'Khảo sát tòa nhà sập',
+    'tieuDeEn': 'Inspect the collapsed buildings',
+    'thuTu': 6,
+    'san': 'khu-pho-dong-dat',
+    'robot': 'co-ban',
+    'cheDo': 'co-ban',
+    'viTriBatDau': BD5,
+    'vung': vung5,
+    'bienThe': [{'vatThe': nha_sap(-95, -20, yA, yA + 35, 1) + nha_sap(xB, xB + 35, -40, 95, 2) + nha_sap(-30, 95, -98, yC, 3),
+                 'vung': vung_bt5((yA, xB, yC))} for (yA, xB, yC) in BIEN_THE_NHA],
+    'hienTiaDo': True,
+    'soDo': True,
+    'deBai': ('Sau trận động đất, ba tòa nhà trong khu phố bị sập. Người vào gần rất nguy hiểm, nên xe khảo sát vào trước để **chụp ảnh từng tòa**.\n\n'
+              'Xe xuất phát ở góc dưới trái, mũi chỉ lên. Lần lượt: chạy tới **tòa phía bắc**, dừng **cách tường 8–12 cm** (gần để ảnh rõ, '
+              'nhưng không chạm vì tường có thể đổ thêm), đứng yên **2 giây** để chụp ảnh, rồi **quay phải 90°** để nhìn sang tòa kế tiếp '
+              '(phía đông), làm y như vậy, rồi tới tòa phía nam.\n\n'
+              'Khoảng cách tới mỗi tòa thay đổi theo lượt chạy. Xe có **cảm biến siêu âm** ở mũi.'),
+    'nguyenLi': ('**Cảm biến tương tự (analog).** Công tắc chạm chỉ báo 0 hoặc 1. Siêu âm thì báo một **số đo liên tục**: 31,4 cm; 12,0 cm; 8,7 cm… '
+                 'Số đo thay đổi dần theo khoảng cách thật, nên gọi là tín hiệu **tương tự** (giống như, tương ứng với đại lượng thật). '
+                 'Nhờ vậy xe biết được "còn bao xa", không phải đâm vào mới biết, và dừng được ở một khoảng chọn trước.\n\n'
+                 '**Vì sao xe dừng hơi quá?** Chương trình đọc cảm biến từng lần, mỗi lần cách nhau một chút, và xe đang chạy còn có **quán tính**: '
+                 'sau lệnh dừng, xe trôi thêm vài mm đến hơn 1 cm. Đặt ngưỡng 10 cm thì xe đứng ở khoảng 8,7 cm. Muốn dừng đúng hơn thì giảm tốc độ '
+                 'hoặc chọn ngưỡng lớn hơn một chút.\n\n'
+                 '**Vòng lặp.** Ba lần khảo sát giống nhau: chạy, chờ gần, dừng, chụp, quay phải. Viết một lần, lặp 3 lần.\n\n'
+                 'Nói với học sinh: công tắc chạm như hỏi "tới chưa?" và chỉ nghe "chưa… chưa… rồi!". Siêu âm như hỏi "còn bao xa?" và nghe "30 cm… 20 cm… 10 cm".'),
+    'mucTieu': [
+        {'loai': 'dungLaiTrongCacVung', 'vung': ['ganA', 'ganB', 'ganC'], 'giay': 1.5, 'theoThuTu': True,
+         'moTa': 'Đứng yên chụp ảnh trước cả 3 tòa nhà, theo thứ tự bắc, đông, nam'},
+    ],
+    'sao': [
+        {'moTa': 'Chụp ảnh được cả 3 tòa nhà'},
+        {'moTa': 'Không chạm tòa nhà nào',
+         'dieuKien': [{'loai': 'khongChamTuong', 'moTa': 'Không chạm tòa nhà nào'}]},
+        {'moTa': 'Dừng cách cả 3 tòa 8–12 cm, dùng vòng lặp, tối đa 6 khối lệnh',
+         'dieuKien': [{'loai': 'dungLaiTrongCacVung', 'vung': ['dungA', 'dungB', 'dungC'], 'giay': 1.5,
+                       'moTa': 'Dừng cách cả 3 tòa 8–12 cm'},
+                      {'loai': 'dungKhoi', 'khoi': ['controls_repeat_ext', 'controls_repeat'], 'tenKhoi': 'vòng lặp', 'tenKhoiEn': 'loop'},
+                      {'loai': 'soKhoiToiDa', 'khoi': 6}]},
+    ],
+    'goiY': [
+        'Bật "Hiện tia đo của cảm biến" và chạy thử **chạy tới mãi**: số cm trên tia đỏ giảm dần khi xe tới gần tòa nhà.',
+        {'noiDung': 'Một tòa: **chạy tới mãi**, **đợi đến khi** khoảng cách < 10, **dừng**, **đợi 2 giây**, **quay phải 90**.', 'moSauLanThu': 1},
+        {'noiDung': 'Lời giải 6 khối: **lặp lại 3 lần** { chạy tới mãi; đợi đến khi khoảng cách < 10; dừng; đợi 2 giây; quay phải 90 }.', 'moSauLanThu': 2},
+    ],
+    'thoiGianToiDa': 90,
+})
+luu('code-mau', '05-khao-sat-toa-nha-sap', {
+    'bai': CHANG + '/05-khao-sat-toa-nha-sap',
+    'tenXe': 'Xe khảo sát có siêu âm mũi',
+    'giaiThichXe': 'Một siêu âm trên giá phía mũi đo khoảng cách tới tường, con quay để quay đúng 90°.',
+    'xe': {'sa': [{'gia': 'truoc', 'u': 0, 'goc': 0, 'cao': 5.6}], 'duoi': [], 'gam': [], 'tren': [GYRO], 'son': {'khung': '#f9a825'}},
+    'chuongTrinh': [['lap', 3, [['chay'], ['cho', ['<', ['kc'], 10]], ['dung'], ['nghi', 2], ['phai', 90]]]],
+    'giaiThichCode': 'Lặp 3 lần: chạy tới khi siêu âm đo dưới 10 cm, dừng, đứng 2 giây chụp ảnh, quay phải nhìn sang tòa kế tiếp.',
+    'sao': 3,
+})
+
+# ---------------------------------------------------------------------------
+# Bài 6. Một vòng đường đua (dò line liên tục bằng 3 mắt)
+# ---------------------------------------------------------------------------
+anh = Image.new('RGB', (N, N), (245, 245, 242))
+d = ImageDraw.Draw(anh)
+AX, AY, RR, NET = 70, 55, 35, 2      # nửa rộng, nửa cao, bán kính góc, bề rộng vạch (cm)
+d.rounded_rectangle([*p(-AX, AY), *p(AX, -AY)], radius=RR * PX, outline=(20, 20, 20), width=NET * PX)
+X_VACH = -30
+d.rectangle(chu_nhat(X_VACH, -AY, 4, 14), fill=(20, 20, 20))          # vạch xuất phát / về đích
+for k in range(6):                                                    # ô cờ trang trí cạnh vạch (xa đường)
+    d.rectangle(chu_nhat(X_VACH - 4 + (k % 2) * 4, -AY - 12 - (k // 2) * 4, 4, 4), fill=(60, 60, 60))
+luu_san('duong-dua-vong', anh, 'Đường đua một vòng',
+        'Sân 200 cm × 200 cm nền trắng, đường đua khép kín vẽ vạch đen rộng 2 cm (hình chữ nhật 140 × 110 cm bo góc bán kính 35 cm). '
+        'Vạch xuất phát đen dày 4 cm cắt ngang đường ở cạnh dưới.')
+BD6 = {'x': X_VACH + 15, 'y': -AY, 'goc': 90}
+luu('thu-thach', '06-mot-vong-duong-dua', {
+    'tieuDe': 'Một vòng đường đua',
+    'tieuDeEn': 'One lap of the track',
+    'thuTu': 25,
+    'san': 'duong-dua-vong',
+    'robot': 'co-ban',
+    'cheDo': 'co-ban',
+    'viTriBatDau': BD6,
+    'vung': {
+        'kt1': {'ten': 'cạnh phải', 'tenEn': 'right side', 'x': AX, 'y': 0, 'rong': 24, 'dai': 24, 'an': True},
+        'kt2': {'ten': 'cạnh trên', 'tenEn': 'top side', 'x': 0, 'y': AY, 'rong': 24, 'dai': 24, 'an': True},
+        'kt3': {'ten': 'cạnh trái', 'tenEn': 'left side', 'x': -AX, 'y': 0, 'rong': 24, 'dai': 24, 'an': True},
+        'dich': {'ten': 'vạch về đích', 'tenEn': 'finish line', 'x': X_VACH - 4, 'y': -AY, 'rong': 14, 'dai': 16, 'an': True},
+    },
+    'soDo': ['doSangTrai', 'doSangGiua', 'doSangPhai'],
+    'nguong': 50,
+    'thoiGianToiDa': 90,
+    'deBai': ('Xe đứng trên đường đua ngay sau **vạch xuất phát**, mũi hướng sang phải. Hãy cho xe **dò line chạy đúng một vòng** '
+              '(ngược chiều kim đồng hồ) rồi **dừng ngay ở vạch xuất phát**.\n\n'
+              'Vạch xuất phát là một thanh đen dày cắt ngang đường: chỉ ở đó **cả mắt trái lẫn mắt phải** cùng thấy đen. '
+              'Xe có **3 mắt dò line** dưới gầm, cách nhau 3 cm.'),
+    'nguyenLi': ('**Điều khiển phản hồi.** Dò line là một vòng lặp chạy liên tục: đọc cảm biến, so với điều mong muốn ("vạch ở giữa"), '
+                 'sửa bánh xe, rồi lại đọc. Kết quả của lần sửa trước quay lại thành dữ liệu cho lần sau, nên gọi là **phản hồi** '
+                 '(tiếng Anh *feedback*: "cho ăn ngược lại"), hay **điều khiển vòng kín**. Máy điều hòa giữ nhiệt độ phòng, người đi xe đạp giữ thăng bằng '
+                 'cũng làm theo vòng lặp này.\n\n'
+                 '**Rẽ nhánh liên tục.** Khác bài đường vòng (chỉ quyết định hai lần ở hai ngã rẽ), ở đây xe quyết định vài chục lần mỗi giây: '
+                 'mắt trái thấy đen thì lệch phải, rẽ trái; mắt phải thấy đen thì rẽ phải; không thì đi thẳng.\n\n'
+                 '**Nhận ra vạch về đích.** Vạch đường chỉ rộng 2 cm nên không bao giờ cùng lúc nằm dưới mắt trái và mắt phải (cách nhau 6 cm). '
+                 'Chỉ thanh xuất phát dày và rộng mới làm cả hai mắt cùng đen: đó là điều kiện thoát vòng lặp. '
+                 'Xe xuất phát sau vạch, nên phải đi hết một vòng mới gặp lại nó.\n\n'
+                 'Nói với học sinh: đi xe đạp trên lề đường hẹp, thấy bánh lệch trái thì bạn lái sang phải một chút, lệch phải thì lái sang trái. '
+                 'Mắt nhìn, tay sửa, liên tục, không bao giờ ngừng.'),
+    'mucTieu': [
+        {'loai': 'quaCacVung', 'vung': ['kt1', 'kt2', 'kt3'], 'theoThuTu': True, 'moTa': 'Chạy hết một vòng theo đường đua'},
+        {'loai': 'dungTrongVung', 'vung': 'dich', 'moTa': 'Dừng ở vạch xuất phát'},
+    ],
+    'sao': [
+        {'moTa': 'Chạy đúng một vòng, dừng ở vạch xuất phát'},
+        {'moTa': 'Dùng ít nhất 2 mắt dò line',
+         'dieuKien': [{'loai': 'dungCamBien', 'toiThieu': 2}]},
+        {'moTa': 'Xong một vòng trong 40 giây',
+         'dieuKien': [{'loai': 'thoiGianDuoi', 'giay': 40}]},
+    ],
+    'goiY': [
+        'Bắt đầu với bài dò line 3 mắt đã làm: rẽ trái khi mắt trái thấy đen, rẽ phải khi mắt phải thấy đen, không thì đi thẳng.',
+        {'noiDung': ('Thay "lặp mãi" bằng **lặp lại cho đến khi** (độ sáng trái < 50) **và** (độ sáng phải < 50). '
+                     'Sau vòng lặp thêm **dừng**.'), 'moSauLanThu': 1},
+        {'noiDung': ('Lời giải: lặp lại cho đến khi trái < 50 và phải < 50 { nếu trái < 50 thì chạy bánh trái -15, phải 30; '
+                     'không thì nếu phải < 50 thì chạy bánh trái 30, phải -15; không thì chạy bánh 30, 30 }; dừng.'), 'moSauLanThu': 2},
+    ],
+})
+luu('code-mau', '06-mot-vong-duong-dua', {
+    'bai': CHANG + '/06-mot-vong-duong-dua',
+    'tenXe': 'Xe đua ba mắt dò line',
+    'giaiThichXe': 'Ba mắt dò line dưới gầm cách nhau 3 cm (trái, giữa, phải), cách điểm giữa hai bánh 4 cm về phía mũi.',
+    'xe': {'sa': [], 'duoi': [], 'gam': [{'loai': 'doLine', 'x': -3, 'z': 4}, {'loai': 'doLine', 'x': 0, 'z': 4},
+                                         {'loai': 'doLine', 'x': 3, 'z': 4}], 'tren': [GYRO], 'son': {'khung': '#2e7d32'}},
+    'chuongTrinh': [
+        ['lapDen', ['va', ['<', ['sang', 'TRAI'], 50], ['<', ['sang', 'PHAI'], 50]], [
+            ['neu', ['<', ['sang', 'TRAI'], 50], [['banh', -15, 30]],
+             [['neu', ['<', ['sang', 'PHAI'], 50], [['banh', 30, -15]], [['banh', 30, 30]]]]]]],
+        ['dung'],
+    ],
+    'giaiThichCode': 'Dò line bật/tắt bằng hai mắt ngoài; khi cả hai mắt ngoài cùng thấy đen (vạch xuất phát) thì thoát vòng lặp và dừng.',
+    'sao': 3,
+})
+
 with open(os.path.join(GOC, 'thu-thach', CHANG, 'chang.json'), 'w', encoding='utf-8') as f:
     json.dump({
         'thuTu': 110,
         'ten': 'Chặng 9 · Nhiệm vụ thám hiểm và cứu hộ',
         'tenEn': 'Stage 9 · Exploration and rescue missions',
-        'moTa': ('Ba nhiệm vụ có cốt truyện: lấy mẫu băng trên sao Hỏa, tìm đường vòng khi đường sạt lở, tự lái trong hang ngầm '
-                 'để tìm ba lô cứu hộ. Bài cuối ghép mọi thứ đã học: vòng lặp, rẽ nhánh, hai cảm biến và bút vẽ.'),
-        'moTaEn': ('Three story missions: collect ice on Mars, detour around a landslide, drive alone through a cave to find a '
-                   'rescue backpack. The last one combines everything: loops, decisions, two sensors and the pen.'),
+        'moTa': ('Sáu nhiệm vụ có cốt truyện: robot hút bụi, khảo sát tòa nhà sập, lấy mẫu băng trên sao Hỏa, tìm đường vòng khi '
+                 'đường sạt lở, chạy một vòng đường đua, tự lái trong hang ngầm tìm ba lô cứu hộ. Bài cuối ghép mọi thứ đã học: '
+                 'vòng lặp, rẽ nhánh, hai cảm biến và bút vẽ.'),
+        'moTaEn': ('Six story missions: robot vacuum, inspect collapsed buildings, collect ice on Mars, detour around a landslide, '
+                   'one lap of a track, drive alone through a cave to find a rescue backpack. The last one combines everything: '
+                   'loops, decisions, two sensors and the pen.'),
         'moKhoaTuanTu': False,
     }, f, ensure_ascii=False, indent=2)
     f.write('\n')
-print('Đã sinh 3 sân, 3 bài, 3 code mẫu trong', CHANG)
+print('Đã sinh 7 sân, 6 bài, 6 code mẫu trong', CHANG)

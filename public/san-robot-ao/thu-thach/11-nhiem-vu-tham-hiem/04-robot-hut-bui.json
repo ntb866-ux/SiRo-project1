@@ -1,0 +1,414 @@
+{
+  "tieuDe": "Robot hút bụi",
+  "tieuDeEn": "Robot vacuum",
+  "thuTu": 4,
+  "san": "phong-khach",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -62.5,
+    "y": -72,
+    "goc": 0
+  },
+  "vung": {
+    "bui1": {
+      "x": -62.5,
+      "y": -30.0,
+      "rong": 18,
+      "dai": 18,
+      "ten": "vết bụi 1",
+      "tenEn": "dust spot 1",
+      "mau": "#78350F"
+    },
+    "bui2": {
+      "x": -12.5,
+      "y": 10,
+      "rong": 18,
+      "dai": 18,
+      "ten": "vết bụi 2",
+      "tenEn": "dust spot 2",
+      "mau": "#78350F"
+    },
+    "bui3": {
+      "x": 37.5,
+      "y": -20.0,
+      "rong": 18,
+      "dai": 18,
+      "ten": "vết bụi 3",
+      "tenEn": "dust spot 3",
+      "mau": "#78350F"
+    },
+    "bui4": {
+      "x": 62.5,
+      "y": -68,
+      "rong": 18,
+      "dai": 18,
+      "ten": "vết bụi 4",
+      "tenEn": "dust spot 4",
+      "mau": "#78350F"
+    }
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -77,
+            5,
+            7.0
+          ],
+          "size": [
+            4,
+            190,
+            14
+          ],
+          "color": "#9E9E9E",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            -92,
+            7.0
+          ],
+          "size": [
+            175,
+            4,
+            14
+          ],
+          "color": "#9E9E9E",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            40,
+            5.0
+          ],
+          "size": [
+            175,
+            20,
+            10
+          ],
+          "color": "#1E3A8A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            52,
+            11.0
+          ],
+          "size": [
+            175,
+            6,
+            22
+          ],
+          "color": "#172554",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "bui1": {
+          "x": -62.5,
+          "y": -30.0,
+          "rong": 18,
+          "dai": 18
+        },
+        "bui2": {
+          "x": -12.5,
+          "y": 10,
+          "rong": 18,
+          "dai": 18
+        },
+        "bui3": {
+          "x": 37.5,
+          "y": -20.0,
+          "rong": 18,
+          "dai": 18
+        },
+        "bui4": {
+          "x": 62.5,
+          "y": -68,
+          "rong": 18,
+          "dai": 18
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -77,
+            5,
+            7.0
+          ],
+          "size": [
+            4,
+            190,
+            14
+          ],
+          "color": "#9E9E9E",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            -92,
+            7.0
+          ],
+          "size": [
+            175,
+            4,
+            14
+          ],
+          "color": "#9E9E9E",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            60,
+            5.0
+          ],
+          "size": [
+            175,
+            20,
+            10
+          ],
+          "color": "#1E3A8A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            72,
+            11.0
+          ],
+          "size": [
+            175,
+            6,
+            22
+          ],
+          "color": "#172554",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "bui1": {
+          "x": -62.5,
+          "y": -20.0,
+          "rong": 18,
+          "dai": 18
+        },
+        "bui2": {
+          "x": -12.5,
+          "y": 30,
+          "rong": 18,
+          "dai": 18
+        },
+        "bui3": {
+          "x": 37.5,
+          "y": -10.0,
+          "rong": 18,
+          "dai": 18
+        },
+        "bui4": {
+          "x": 62.5,
+          "y": -68,
+          "rong": 18,
+          "dai": 18
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -77,
+            5,
+            7.0
+          ],
+          "size": [
+            4,
+            190,
+            14
+          ],
+          "color": "#9E9E9E",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            -92,
+            7.0
+          ],
+          "size": [
+            175,
+            4,
+            14
+          ],
+          "color": "#9E9E9E",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            80,
+            5.0
+          ],
+          "size": [
+            175,
+            20,
+            10
+          ],
+          "color": "#1E3A8A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            92,
+            11.0
+          ],
+          "size": [
+            175,
+            6,
+            22
+          ],
+          "color": "#172554",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "bui1": {
+          "x": -62.5,
+          "y": -10.0,
+          "rong": 18,
+          "dai": 18
+        },
+        "bui2": {
+          "x": -12.5,
+          "y": 50,
+          "rong": 18,
+          "dai": 18
+        },
+        "bui3": {
+          "x": 37.5,
+          "y": 0.0,
+          "rong": 18,
+          "dai": 18
+        },
+        "bui4": {
+          "x": 62.5,
+          "y": -68,
+          "rong": 18,
+          "dai": 18
+        }
+      }
+    }
+  ],
+  "hienTiaDo": true,
+  "thoiGianToiDa": 200,
+  "deBai": "Robot hút bụi phải dọn sạch **phòng khách**: đi qua cả **4 vết bụi** (ô nâu). Robot không có bản đồ, không biết phòng dài bao nhiêu: ghế sofa mỗi ngày bị kê ở một chỗ khác (mỗi lần bấm Chạy là một chỗ).\n\nRobot chỉ có **công tắc chạm** ở tấm cản phía mũi. Hãy cho robot đi kiểu **cắt cỏ**: chạy thẳng tới khi đâm vào ghế hay tường, lùi một chút, quay sang làn bên cạnh (mỗi làn rộng 25 cm), rồi chạy ngược lại. Pin chỉ đủ cho robot đi **6 làn**.\n\nRobot xuất phát ở góc dưới trái của phòng, mũi chỉ lên.",
+  "nguyenLi": "**Công tắc chạm là cảm biến số.** Bên trong tấm cản có một công tắc hành trình: hai lá kim loại được lò xo giữ tách nhau. Tấm cản bị ép thì hai lá chạm nhau, dòng điện đi qua, mạch đọc được **1** (\"đang chạm\"); thả ra thì lò xo đẩy tách, mạch đọc **0**. Chỉ có hai giá trị, không có \"chạm một nửa\", nên gọi là tín hiệu **số** (digital). Robot hút bụi thật cũng có tấm cản như vậy phía trước, đâm vào chân bàn là biết.\n\n**Lực tương tác.** Khi tấm cản ép vào ghế, ghế cũng ép lại tấm cản một lực bằng như vậy, ngược chiều (định luật III Newton). Chính lực ghế ép lại đó nén lò xo và đóng công tắc.\n\n**Đi kiểu cắt cỏ.** Hai làn liền nhau ngược chiều: làn đi lên thì cuối làn quay phải, làn đi xuống thì cuối làn quay trái. Một lượt lặp gồm một làn lên và một làn xuống, nên 6 làn là **lặp 3 lần**. Robot không cần biết phòng dài bao nhiêu, vì công tắc báo khi nào hết làn.\n\nNói với học sinh: đi trong phòng tối, bạn giơ tay ra trước, chạm tường thì biết tới nơi. Tay bạn chỉ báo \"chạm\" hay \"chưa chạm\".",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "bui1",
+        "bui2",
+        "bui3",
+        "bui4"
+      ],
+      "theoThuTu": false,
+      "moTa": "Đi qua cả 4 vết bụi"
+    },
+    {
+      "loai": "dungKhoi",
+      "khoi": "sra_dang_cham",
+      "tenKhoi": "cảm biến chạm",
+      "tenKhoiEn": "touch sensor",
+      "moTa": "Dùng công tắc chạm"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đi qua cả 4 vết bụi, có dùng công tắc chạm"
+    },
+    {
+      "moTa": "Dọn xong trong 120 giây",
+      "dieuKien": [
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 120
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng vòng lặp, tối đa 16 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "vòng lặp",
+          "tenKhoiEn": "loop"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 16
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Một làn: **chạy tới mãi**, **đợi đến khi** cảm biến chạm đang bị nhấn, **dừng**, **lùi 5 cm**. Chạy thử xem robot dừng ở đâu.",
+    {
+      "noiDung": "Sang làn bên phải sau khi đi lên: **quay phải 90**, **đi tới 25**, **quay phải 90**. Sau khi đi xuống thì sang phải bằng **quay trái 90**, **đi tới 25**, **quay trái 90**.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 15 khối: **lặp lại 3 lần** { chạy tới mãi; đợi đến khi đang chạm; dừng; lùi 5; quay phải 90; đi tới 25; quay phải 90; chạy tới mãi; đợi đến khi đang chạm; dừng; lùi 5; quay trái 90; đi tới 25; quay trái 90 }.",
+      "moSauLanThu": 2
+    }
+  ]
+}

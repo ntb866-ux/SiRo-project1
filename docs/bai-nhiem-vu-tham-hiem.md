@@ -1,16 +1,21 @@
 # Nhiệm vụ thám hiểm và cứu hộ (Chặng 9)
 
-Tài liệu cho giáo viên. Ba bài có cốt truyện trong thư mục `thu-thach/11-nhiem-vu-tham-hiem`, chế độ khối **Cơ bản**. Ý tưởng lấy từ các challenge trong giáo trình lập trình robot của CMU Robotics Academy (Search for Ice / Ice Sample Collection, Detour Detection / Washed Out Roadway, Subterranean Challenge). Đề gốc nằm trên CS2N và phải đăng nhập mới xem được, nên sân, số đo và luật chấm ở đây là thiết kế riêng của Sân Robot Ảo, chỉ giữ tinh thần của từng bài.
+Tài liệu cho giáo viên. Sáu bài có cốt truyện trong thư mục `thu-thach/11-nhiem-vu-tham-hiem`, chế độ khối **Cơ bản**. Ý tưởng lấy từ các challenge trong giáo trình lập trình robot của CMU Robotics Academy (Vacuum, Investigate the Collapsed Building, Search for Ice / Ice Sample Collection, Detour Detection / Washed Out Roadway, Line Track Lap, Subterranean Challenge). Đề gốc nằm trên CS2N và phải đăng nhập mới xem được, nên sân, số đo và luật chấm ở đây là thiết kế riêng của Sân Robot Ảo, chỉ giữ tinh thần của từng bài.
 
 Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-nhiem-vu.py`. Kiểm tra code mẫu trên mọi phiên bản sân: `node scripts/code-mau/kiem-tra-code-mau.js 11-nhiem-vu-tham-hiem` (cần `python3 -m http.server 1337` trong `public/`).
 
+Thứ tự trong chặng theo thứ tự unit của giáo trình gốc: cảm biến số, cảm biến tương tự, vòng lặp, rẽ nhánh, quyết định liên tục, dự án cuối.
+
 | Bài | Ý lập trình | Cảm biến | Ý khoa học | Phiên bản sân |
 |---|---|---|---|---|
+| 4. Robot hút bụi | đợi đến khi, lặp n lần, đi kiểu cắt cỏ | công tắc chạm | tín hiệu số; định luật III Newton | 3 |
+| 5. Khảo sát tòa nhà sập | đợi đến khi (so sánh số), lặp n lần | siêu âm mũi | tín hiệu tương tự; quán tính làm xe dừng quá | 3 |
 | 1. Thu mẫu băng trên sao Hỏa | vòng lặp lặp lại n lần, đợi đến khi | mắt dò line dưới gầm | suất phản chiếu (albedo), ngưỡng | 4 |
 | 2. Đường vòng sau sạt lở | nếu … thì … không thì trong vòng lặp | siêu âm mũi | đo khoảng cách bằng tiếng vang | 4 |
+| 6. Một vòng đường đua | lặp đến khi (và), nếu lồng nhau liên tục | 3 mắt dò line | điều khiển phản hồi (vòng kín) | 1 |
 | 3. Thám hiểm hang ngầm (bài cuối khóa) | lặp đến khi, nếu lồng nhau, hoặc, chia bài toán | siêu âm + mắt dò line + bút vẽ | sóng vô tuyến bị đất đá chặn; cảm biến không cần ánh sáng | 3 |
 
-Mỗi lần bấm Chạy, sân chọn ngẫu nhiên một phiên bản, nên học sinh không đo sẵn quãng đường được mà phải dùng cảm biến. Dạy sau các chặng cảm biến màu, cảm biến khoảng cách và vòng lặp.
+Thứ tự trong danh sách bài: 4, 5, 1, 2, 6, 3 (trường `thuTu`; tên tệp giữ số cũ để không mất tiến độ học sinh). Mỗi lần bấm Chạy, sân chọn ngẫu nhiên một phiên bản, nên học sinh không đo sẵn quãng đường được mà phải dùng cảm biến. Dạy sau các chặng cảm biến màu, cảm biến khoảng cách và vòng lặp.
 
 ## Bài 1. Thu mẫu băng trên sao Hỏa
 
@@ -115,10 +120,71 @@ Từ nguyên: tiếng Anh *subterranean* từ Latinh *sub* (dưới) + *terra* (
 | Quên "đợi 2 giây" ở cửa hầm | 2 sao (1 và 3): báo chỉ đứng yên 0,2–0,3 giây ở cửa hầm |
 | Mắt dò line đặt giữa gầm cùng chỗ bút | Bảng lắp ráp không cho, báo đụng ống giữ bút |
 
+## Bài 4. Robot hút bụi
+
+**Đề.** Phòng khách sàn gỗ, tường trái ở x = −75, tường dưới ở y = −90, ghế sofa chắn phía trên ở y = 30, 50 hoặc 70 tùy phiên bản. Robot chỉ có công tắc chạm có tấm cản ở mũi, phải đi kiểu cắt cỏ 6 làn (mỗi làn 25 cm) để qua cả 4 vết bụi. Vết bụi gần ghế đổi chỗ theo phiên bản, nên đi theo quãng đo sẵn sẽ không qua được.
+
+**Chấm sao.**
+- 1 sao: đi qua cả 4 vết bụi (không cần theo thứ tự), có dùng khối cảm biến chạm.
+- 2 sao: xong trong 120 giây.
+- 3 sao: dùng vòng lặp, tối đa 16 khối.
+
+Bài này **không** có tiêu chí "không chạm tường": robot dùng chính việc đâm vào tường để biết hết làn.
+
+**Code mẫu (15 khối, 3 sao cả 3 phiên bản, 76–84 s):** lặp lại 3 lần { chạy tới mãi; đợi đến khi đang chạm; dừng; lùi 5; quay phải 90; đi tới 25; quay phải 90; chạy tới mãi; đợi đến khi đang chạm; dừng; lùi 5; quay trái 90; đi tới 25; quay trái 90 }. Bỏ hai khối "lùi 5" vẫn 3 sao (13 khối, 66–74 s): xe quay được ngay sát tường vì tâm quay cách tường hơn 15 cm. Khối lùi vẫn nên giữ khi dạy, vì robot thật có thể kẹt bánh khi quay sát tường.
+
+**Nguyên lí cho giáo viên.** Công tắc hành trình (microswitch) có lá tiếp điểm và lò xo. Tấm cản bị ép thì tiếp điểm đóng, mạch đọc mức điện áp cao, chương trình nhận "đang chạm"; thả ra lò xo đẩy tiếp điểm mở. Chỉ có hai trạng thái nên là tín hiệu **số** (digital, từ Latinh *digitus* "ngón tay", vì người xưa đếm bằng ngón tay: tín hiệu chỉ nhận những giá trị đếm được). Lực đóng công tắc là phản lực của ghế lên tấm cản, bằng và ngược chiều lực tấm cản ép vào ghế (định luật III Newton).
+
+> Nói với học sinh: đi trong phòng tối, bạn giơ tay ra trước, chạm tường mới biết tới nơi. Tay chỉ báo "chạm" hay "chưa chạm".
+
+## Bài 5. Khảo sát tòa nhà sập
+
+**Đề.** Ba khối nhà đổ (hộp xám có gạch vụn trên đỉnh) ở phía bắc, đông, nam của đường đi; khoảng cách tới từng tòa đổi theo phiên bản. Xe chạy tới tòa phía bắc, dừng cách 8–12 cm, đứng 2 giây chụp ảnh, quay phải 90° sang tòa phía đông, rồi tòa phía nam.
+
+**Chấm sao.**
+- 1 sao: đứng yên ít nhất 1,5 giây trước cả 3 tòa theo thứ tự, khi siêu âm cách mặt tòa từ 3 đến 25 cm.
+- 2 sao: không chạm tòa nào.
+- 3 sao: đứng yên 1,5 giây ở khoảng 8–12 cm trước cả 3 tòa, dùng vòng lặp, tối đa 6 khối.
+
+Vùng chấm tính từ số đo: siêu âm của xe nằm trước điểm giữa hai bánh 13,5 cm (đo trên sân: tâm xe cách mặt vật 25,5 cm thì siêu âm đọc 12,0 cm).
+
+**Code mẫu (6 khối, 3 sao cả 3 phiên bản, 18–20 s):** lặp lại 3 lần { chạy tới mãi; đợi đến khi khoảng cách < 10; dừng; đợi 2 giây; quay phải 90 }. Với ngưỡng 10 cm, xe đứng ở khoảng 8,7 cm.
+
+**Nguyên lí cho giáo viên.** Siêu âm cho số đo **tương tự** (analog, từ Hi Lạp *analogos* "tương ứng, cùng tỉ lệ"): số đo biến thiên liên tục theo khoảng cách thật, khác công tắc chạm chỉ có 0 và 1. Vì vậy xe biết "còn bao xa" và dừng ở khoảng chọn trước. Xe dừng quá ngưỡng 1–1,5 cm vì hai lí do: chương trình đọc cảm biến từng lần cách nhau một khoảng thời gian (trong lúc đó xe vẫn đi), và sau lệnh dừng xe còn **quán tính**. Có thể cho học sinh thử tốc độ khác nhau rồi ghi chỗ dừng, để thấy chạy nhanh thì trôi xa hơn.
+
+> Nói với học sinh: công tắc chạm như hỏi "tới chưa?" và chỉ nghe "chưa, chưa, rồi!". Siêu âm như hỏi "còn bao xa?" và nghe "30 cm, 20 cm, 10 cm".
+
+## Bài 6. Một vòng đường đua
+
+**Đề.** Đường đua khép kín vạch đen 2 cm (hình chữ nhật 140 × 110 cm bo góc bán kính 35 cm), vạch xuất phát đen dày 4 cm, dài 14 cm cắt ngang cạnh dưới ở x = −30. Xe đứng ngay sau vạch, mũi sang phải. Chạy đúng một vòng ngược chiều kim đồng hồ và dừng ở vạch.
+
+**Chấm sao.**
+- 1 sao: đi qua cạnh phải, cạnh trên, cạnh trái theo thứ tự, rồi dừng ở vạch xuất phát.
+- 2 sao: dùng ít nhất 2 mắt dò line.
+- 3 sao: xong một vòng trong 40 giây.
+
+**Code mẫu (7 khối, 3 sao, 26,8 s):** lặp lại cho đến khi (trái < 50) và (phải < 50) { nếu trái < 50 thì bánh −15, 30; không thì nếu phải < 50 thì bánh 30, −15; không thì bánh 30, 30 }; dừng. Xe: 3 mắt dò line dưới gầm (x = −3, 0, 3; z = 4).
+
+**Nguyên lí cho giáo viên.** Dò line là **điều khiển phản hồi** (vòng kín): đo, so với mục tiêu, sửa, rồi đo lại kết quả của chính lần sửa đó. Ở đây là điều khiển bật/tắt (bang-bang): chỉ có ba mức lái (rẽ trái, thẳng, rẽ phải), nên xe lắc nhẹ quanh vạch. Muốn mượt hơn thì lái tỉ lệ với độ lệch (điều khiển P), có thể làm bài mở rộng cho học sinh khá. Điều kiện thoát vòng lặp dùng hình học: hai mắt ngoài cách nhau 6 cm, vạch đường chỉ 2 cm, nên chỉ thanh xuất phát dày mới phủ cả hai mắt.
+
+Từ nguyên: *feedback* (tiếng Anh, đầu thế kỉ 20, ban đầu trong kĩ thuật điện tử radio) = *feed* (cho ăn, cấp vào) + *back* (ngược lại): một phần đầu ra được cấp ngược về đầu vào. Tiếng Việt *phản hồi* (phản 反 = ngược lại, hồi 回 = quay về), tiếng Trung 反馈 (phản quỹ, "đưa trả lại"), tiếng Pháp *rétroaction*.
+
+> Nói với học sinh: đi xe đạp trên lề hẹp, thấy lệch trái thì lái sang phải một chút, lệch phải thì lái sang trái. Mắt nhìn, tay sửa, liên tục.
+
+**Lỗi thường gặp (đã chạy thử, bài 4–6):**
+
+| Học sinh làm | Kết quả |
+|---|---|
+| Bài 5: đợi 1 giây thay vì 2 giây | 0 sao: xe chỉ đứng yên khoảng 0,7 giây trước mỗi tòa (mất khoảng 0,3 giây để dừng hẳn) |
+| Bài 5: ngưỡng quá nhỏ, khoảng cách < 4 | 0 sao: xe không đứng yên được trước tòa nhà nào |
+| Bài 6: thoát vòng lặp khi mắt **giữa** thấy đen | 0 sao, dừng ngay sau 0,5 giây: xe đứng trên vạch đường nên mắt giữa đã thấy đen từ đầu |
+
 ## Gợi ý xếp buổi học
 
 | Buổi | Nội dung |
 |---|---|
-| 1 | Bài 1. Mở đầu bằng thí nghiệm áo trắng áo đen hoặc soi đèn pin lên giấy trắng và giấy đen. Cho học sinh tự đọc biểu đồ độ sáng để chọn ngưỡng. |
-| 2 | Bài 2. Đo thời gian tiếng vọng (vỗ tay trước một bức tường lớn cách 50 m, tiếng vọng về sau khoảng 0,3 s). Vẽ sơ đồ khối "nếu" trên bảng trước khi lập trình. |
-| 3–4 | Bài 3 theo nhóm: mỗi nhóm nộp bản đồ hầm (ảnh chụp nét bút) và kể lại các lần sửa chương trình. |
+| 1 | Bài 4 và 5: so sánh cảm biến số (công tắc) và cảm biến tương tự (siêu âm). Cho học sinh bật tắt một công tắc đèn rồi xoay núm chỉnh âm lượng để thấy khác biệt. |
+| 2 | Bài 1. Mở đầu bằng thí nghiệm áo trắng áo đen hoặc soi đèn pin lên giấy trắng và giấy đen. Cho học sinh tự đọc biểu đồ độ sáng để chọn ngưỡng. |
+| 3 | Bài 2. Đo thời gian tiếng vọng (vỗ tay trước một bức tường lớn cách 50 m, tiếng vọng về sau khoảng 0,3 s). Vẽ sơ đồ khối "nếu" trên bảng trước khi lập trình. |
+| 4 | Bài 6. Thi chạy một vòng nhanh nhất, rồi bàn: vì sao chạy nhanh hơn thì dễ văng khỏi vạch? |
+| 5–6 | Bài 3 theo nhóm: mỗi nhóm nộp bản đồ hầm (ảnh chụp nét bút) và kể lại các lần sửa chương trình. |

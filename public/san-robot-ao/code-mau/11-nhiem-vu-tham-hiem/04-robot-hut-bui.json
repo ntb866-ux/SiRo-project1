@@ -1,0 +1,91 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/04-robot-hut-bui",
+  "tenXe": "Robot hút bụi có tấm cản",
+  "giaiThichXe": "Công tắc chạm có tấm cản dưới mũi xe, con quay để quay đúng 90° ở cuối mỗi làn.",
+  "xe": {
+    "sa": [],
+    "duoi": [
+      {
+        "loai": "cham",
+        "x": 0
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#455a64"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      3,
+      [
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "cham"
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "lui",
+          5
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          25
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "cham"
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "lui",
+          5
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          25
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Lặp 3 lần: đi lên tới khi đâm ghế, lùi, sang làn phải; đi xuống tới khi đâm tường, lùi, sang làn phải.",
+  "sao": 3
+}
