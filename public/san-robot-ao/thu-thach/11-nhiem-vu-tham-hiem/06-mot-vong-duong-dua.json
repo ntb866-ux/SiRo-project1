@@ -1,0 +1,111 @@
+{
+  "tieuDe": "Một vòng đường đua",
+  "tieuDeEn": "One lap of the track",
+  "thuTu": 25,
+  "san": "duong-dua-vong",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -15,
+    "y": -55,
+    "goc": 90
+  },
+  "vung": {
+    "kt1": {
+      "ten": "cạnh phải",
+      "tenEn": "right side",
+      "x": 70,
+      "y": 0,
+      "rong": 24,
+      "dai": 24,
+      "an": true
+    },
+    "kt2": {
+      "ten": "cạnh trên",
+      "tenEn": "top side",
+      "x": 0,
+      "y": 55,
+      "rong": 24,
+      "dai": 24,
+      "an": true
+    },
+    "kt3": {
+      "ten": "cạnh trái",
+      "tenEn": "left side",
+      "x": -70,
+      "y": 0,
+      "rong": 24,
+      "dai": 24,
+      "an": true
+    },
+    "dich": {
+      "ten": "vạch về đích",
+      "tenEn": "finish line",
+      "x": -34,
+      "y": -55,
+      "rong": 14,
+      "dai": 16,
+      "an": true
+    }
+  },
+  "soDo": [
+    "doSangTrai",
+    "doSangGiua",
+    "doSangPhai"
+  ],
+  "nguong": 50,
+  "thoiGianToiDa": 90,
+  "deBai": "Xe đứng trên đường đua ngay sau **vạch xuất phát**, mũi hướng sang phải. Hãy cho xe **dò line chạy đúng một vòng** (ngược chiều kim đồng hồ) rồi **dừng ngay ở vạch xuất phát**.\n\nVạch xuất phát là một thanh đen dày cắt ngang đường: chỉ ở đó **cả mắt trái lẫn mắt phải** cùng thấy đen. Xe có **3 mắt dò line** dưới gầm, cách nhau 3 cm.",
+  "nguyenLi": "**Điều khiển phản hồi.** Dò line là một vòng lặp chạy liên tục: đọc cảm biến, so với điều mong muốn (\"vạch ở giữa\"), sửa bánh xe, rồi lại đọc. Kết quả của lần sửa trước quay lại thành dữ liệu cho lần sau, nên gọi là **phản hồi** (tiếng Anh *feedback*: \"cho ăn ngược lại\"), hay **điều khiển vòng kín**. Máy điều hòa giữ nhiệt độ phòng, người đi xe đạp giữ thăng bằng cũng làm theo vòng lặp này.\n\n**Rẽ nhánh liên tục.** Khác bài đường vòng (chỉ quyết định hai lần ở hai ngã rẽ), ở đây xe quyết định vài chục lần mỗi giây: mắt trái thấy đen thì lệch phải, rẽ trái; mắt phải thấy đen thì rẽ phải; không thì đi thẳng.\n\n**Nhận ra vạch về đích.** Vạch đường chỉ rộng 2 cm nên không bao giờ cùng lúc nằm dưới mắt trái và mắt phải (cách nhau 6 cm). Chỉ thanh xuất phát dày và rộng mới làm cả hai mắt cùng đen: đó là điều kiện thoát vòng lặp. Xe xuất phát sau vạch, nên phải đi hết một vòng mới gặp lại nó.\n\nNói với học sinh: đi xe đạp trên lề đường hẹp, thấy bánh lệch trái thì bạn lái sang phải một chút, lệch phải thì lái sang trái. Mắt nhìn, tay sửa, liên tục, không bao giờ ngừng.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "kt1",
+        "kt2",
+        "kt3"
+      ],
+      "theoThuTu": true,
+      "moTa": "Chạy hết một vòng theo đường đua"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng ở vạch xuất phát"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Chạy đúng một vòng, dừng ở vạch xuất phát"
+    },
+    {
+      "moTa": "Dùng ít nhất 2 mắt dò line",
+      "dieuKien": [
+        {
+          "loai": "dungCamBien",
+          "toiThieu": 2
+        }
+      ]
+    },
+    {
+      "moTa": "Xong một vòng trong 40 giây",
+      "dieuKien": [
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 40
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Bắt đầu với bài dò line 3 mắt đã làm: rẽ trái khi mắt trái thấy đen, rẽ phải khi mắt phải thấy đen, không thì đi thẳng.",
+    {
+      "noiDung": "Thay \"lặp mãi\" bằng **lặp lại cho đến khi** (độ sáng trái < 50) **và** (độ sáng phải < 50). Sau vòng lặp thêm **dừng**.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải: lặp lại cho đến khi trái < 50 và phải < 50 { nếu trái < 50 thì chạy bánh trái -15, phải 30; không thì nếu phải < 50 thì chạy bánh trái 30, phải -15; không thì chạy bánh 30, 30 }; dừng.",
+      "moSauLanThu": 2
+    }
+  ]
+}

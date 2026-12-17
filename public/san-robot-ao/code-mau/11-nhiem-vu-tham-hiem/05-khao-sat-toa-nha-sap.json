@@ -1,0 +1,61 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/05-khao-sat-toa-nha-sap",
+  "tenXe": "Xe khảo sát có siêu âm mũi",
+  "giaiThichXe": "Một siêu âm trên giá phía mũi đo khoảng cách tới tường, con quay để quay đúng 90°.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#f9a825"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      3,
+      [
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "<",
+            [
+              "kc"
+            ],
+            10
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "nghi",
+          2
+        ],
+        [
+          "phai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Lặp 3 lần: chạy tới khi siêu âm đo dưới 10 cm, dừng, đứng 2 giây chụp ảnh, quay phải nhìn sang tòa kế tiếp.",
+  "sao": 3
+}

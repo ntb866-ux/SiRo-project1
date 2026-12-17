@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Đường đua một vòng",
+  "moTaSan": "Sân 200 cm × 200 cm nền trắng, đường đua khép kín vẽ vạch đen rộng 2 cm (hình chữ nhật 140 × 110 cm bo góc bán kính 35 cm). Vạch xuất phát đen dày 4 cm cắt ngang đường ở cạnh dưới.",
+  "options": {
+    "imageURL": "san-robot-ao/san/duong-dua-vong/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

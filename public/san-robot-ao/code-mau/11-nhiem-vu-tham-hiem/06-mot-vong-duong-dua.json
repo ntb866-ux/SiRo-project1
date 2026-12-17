@@ -1,0 +1,112 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/06-mot-vong-duong-dua",
+  "tenXe": "Xe đua ba mắt dò line",
+  "giaiThichXe": "Ba mắt dò line dưới gầm cách nhau 3 cm (trái, giữa, phải), cách điểm giữa hai bánh 4 cm về phía mũi.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "doLine",
+        "x": -3,
+        "z": 4
+      },
+      {
+        "loai": "doLine",
+        "x": 0,
+        "z": 4
+      },
+      {
+        "loai": "doLine",
+        "x": 3,
+        "z": 4
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#2e7d32"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapDen",
+      [
+        "va",
+        [
+          "<",
+          [
+            "sang",
+            "TRAI"
+          ],
+          50
+        ],
+        [
+          "<",
+          [
+            "sang",
+            "PHAI"
+          ],
+          50
+        ]
+      ],
+      [
+        [
+          "neu",
+          [
+            "<",
+            [
+              "sang",
+              "TRAI"
+            ],
+            50
+          ],
+          [
+            [
+              "banh",
+              -15,
+              30
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "<",
+                [
+                  "sang",
+                  "PHAI"
+                ],
+                50
+              ],
+              [
+                [
+                  "banh",
+                  30,
+                  -15
+                ]
+              ],
+              [
+                [
+                  "banh",
+                  30,
+                  30
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Dò line bật/tắt bằng hai mắt ngoài; khi cả hai mắt ngoài cùng thấy đen (vạch xuất phát) thì thoát vòng lặp và dừng.",
+  "sao": 3
+}
