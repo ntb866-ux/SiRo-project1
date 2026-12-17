@@ -1280,3 +1280,54 @@ khi bắt đầu
 
 Vẽ lại hầm ngục thành lưới ô, bỏ qua quái vật, cổng và đèn: lên 1 ô (30 cm), rẽ trái, sang 2 ô (60 cm) để vòng qua ô nứt, rẽ phải, lên 2 ô (60 cm) vào hộp xanh. Năm khối, đường ngắn nhất.
 
+## Chặng 8 · Xe bánh mecanum
+
+### Đỗ ngang vào khe hẹp
+
+`10-xe-mecanum/01-do-ngang-vao-khe-hep` · sân `luoi-toa-do` · code mẫu đạt **3 sao** · 2 khối
+
+**Xe: Xe bánh mecanum có con quay.** con quay trên nắp.
+
+Bốn bánh mecanum, mỗi bánh một motor (A sau trái, B sau phải, C trước trái, D trước phải), con quay trên nắp mạch chủ. Con quay giúp khối "đi ngang", "đi theo hướng" giữ thân xe không bị xoay.
+
+```
+khi bắt đầu
+    đi tới 78,3 cm
+    ngang
+```
+
+Đi thẳng lên ngang hàng với khe, rồi đi ngang sang phải vào khe. Thân xe không quay lần nào.
+
+### Đi chéo qua hành lang
+
+`10-xe-mecanum/02-di-cheo-qua-hanh-lang` · sân `luoi-toa-do` · code mẫu đạt **3 sao** · 1 khối
+
+**Xe: Xe bánh mecanum có con quay.** con quay trên nắp.
+
+Bốn bánh mecanum, mỗi bánh một motor (A sau trái, B sau phải, C trước trái, D trước phải), con quay trên nắp mạch chủ. Con quay giúp khối "đi ngang", "đi theo hướng" giữ thân xe không bị xoay.
+
+```
+khi bắt đầu
+    huong
+```
+
+Một khối đi theo hướng 45° (chéo lên bên phải) được 7 đường chéo ô. Chỉ bánh A và D quay, thân xe giữ hướng nhờ con quay.
+
+### Xe quay phim vòng quanh sân khấu
+
+`10-xe-mecanum/03-vong-quanh-san-khau` · sân `luoi-toa-do` · code mẫu đạt **3 sao** · 5 khối
+
+**Xe: Xe bánh mecanum có con quay.** con quay trên nắp.
+
+Bốn bánh mecanum, mỗi bánh một motor (A sau trái, B sau phải, C trước trái, D trước phải), con quay trên nắp mạch chủ. Con quay giúp khối "đi ngang", "đi theo hướng" giữ thân xe không bị xoay.
+
+```
+khi bắt đầu
+    đặt hướng = 67,5
+    lặp lại 8 lần
+        huong
+        thay đổi hướng thêm -45
+```
+
+Đi một hình bát giác quanh sân khấu: 8 đoạn bằng nhau, sau mỗi đoạn hướng đi giảm 45° (quay ngược chiều kim đồng hồ). Thân xe không quay, chỉ hướng đi đổi.
+
