@@ -1,0 +1,141 @@
+{
+  "tieuDe": "Xe quay phim vòng quanh sân khấu",
+  "tieuDeEn": "Camera cart around the stage",
+  "thuTu": 30,
+  "san": "luoi-toa-do",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -60,
+    "goc": 0
+  },
+  "vung": {
+    "S": {
+      "ten": "mốc Nam (xuất phát)",
+      "tenEn": "South mark (start)",
+      "x": 0,
+      "y": -60,
+      "rong": 24,
+      "dai": 24,
+      "mau": "vang"
+    },
+    "E": {
+      "ten": "mốc Đông",
+      "tenEn": "East mark",
+      "x": 60,
+      "y": 0,
+      "rong": 24,
+      "dai": 24,
+      "mau": "xanh"
+    },
+    "N": {
+      "ten": "mốc Bắc",
+      "tenEn": "North mark",
+      "x": 0,
+      "y": 60,
+      "rong": 24,
+      "dai": 24,
+      "mau": "xanh"
+    },
+    "W": {
+      "ten": "mốc Tây",
+      "tenEn": "West mark",
+      "x": -60,
+      "y": 0,
+      "rong": 24,
+      "dai": 24,
+      "mau": "xanh"
+    }
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        0,
+        0,
+        4
+      ],
+      "size": [
+        40,
+        40,
+        8
+      ],
+      "color": "#F59E0B",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    }
+  ],
+  "deBai": "Xe mecanum mang máy quay phim, ống kính gắn ở **mũi xe** và phải **luôn hướng lên trên** (về phía khán đài). Xe đi một vòng quanh sân khấu tròn ở giữa sân, ngược chiều kim đồng hồ: từ mốc Nam qua mốc **Đông**, mốc **Bắc**, mốc **Tây** rồi **về lại mốc Nam**.\n\nSuốt đường đi thân xe không được quay quá 10°, không chạm sân khấu.",
+  "nguyenLi": "**Chuyển động tịnh tiến trên đường cong.** Một vật chuyển động tịnh tiến khi mọi điểm trên nó đi những đường giống hệt nhau và thân vật không xoay. Đường đi không nhất thiết thẳng: cabin của **vòng đu quay** đi theo đường tròn nhưng luôn thẳng đứng, đó là tịnh tiến trên quỹ đạo tròn. Xe trong bài cũng vậy: vận tốc đổi hướng liên tục, còn thân xe giữ nguyên hướng.\n\nXe 2 bánh muốn đổi hướng đi thì phải quay thân xe. Xe mecanum đổi hướng đi bằng cách đổi tỉ lệ tốc độ 4 bánh: hợp lực của 4 bánh đổi hướng, nhưng mômen (tác dụng làm quay) của chúng quanh tâm xe vẫn cân bằng nên thân không quay. Con quay đo góc lệch nhỏ và chỉnh lại.\n\nVòng lặp giúp viết gọn: mỗi lần lặp đi một đoạn thẳng rồi **giảm biến hướng** đi một lượng bằng nhau. Giảm 90° mỗi lần (4 đoạn) thì đường đi là hình vuông đứng trên một đỉnh, giảm 45° (8 đoạn) thì là bát giác, gần tròn hơn. Tổng các lần đổi hướng luôn là 360°.\n\nNói với học sinh: hãy nhìn cabin đu quay, nó đi một vòng tròn lớn mà người ngồi trong cabin không bao giờ bị lộn ngược.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "E",
+        "N",
+        "W"
+      ],
+      "theoThuTu": true
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "S",
+      "moTa": "Về lại mốc Nam"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Qua mốc Đông, Bắc, Tây theo thứ tự và về lại mốc Nam"
+    },
+    {
+      "moTa": "Ống kính luôn hướng lên (thân xe lệch tối đa 10°), không chạm sân khấu",
+      "dieuKien": [
+        {
+          "loai": "giuHuong",
+          "goc": 0,
+          "saiSo": 10
+        },
+        {
+          "loai": "khongChamTuong",
+          "moTa": "Không chạm sân khấu"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng vòng lặp và biến hướng, tối đa 6 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ]
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": "math_change",
+          "tenKhoi": "\"thay đổi biến … một lượng …\"",
+          "tenKhoiEn": "\"change variable … by …\""
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 6
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Từ mốc Nam tới mốc Đông là đi chéo lên bên phải: hướng 45°. Từ Đông tới Bắc là chéo lên bên trái: hướng -45°. Mỗi đoạn dài khoảng 85 cm (đường chéo của hình vuông cạnh 60 cm).",
+    {
+      "noiDung": "Bốn hướng lần lượt là 45, -45, -135, -225. Mỗi lần hướng **giảm 90**. Tạo biến \"hướng\" (nhóm Biến), đặt bằng 45, rồi lặp 4 lần: đi theo hướng (biến hướng) 85 cm, thay đổi biến hướng một lượng -90.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đi bát giác cho tròn hơn: đặt hướng = 67,5; lặp 8 lần: **đi theo hướng** (hướng) được 45,9 cm, **thay đổi** hướng một lượng -45.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}

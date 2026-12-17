@@ -1,0 +1,30 @@
+{
+  "bai": "10-xe-mecanum/02-di-cheo-qua-hanh-lang",
+  "tenXe": "Xe bánh mecanum có con quay",
+  "giaiThichXe": "Bốn bánh mecanum, mỗi bánh một motor (A sau trái, B sau phải, C trước trái, D trước phải), con quay trên nắp mạch chủ. Con quay giúp khối \"đi ngang\", \"đi theo hướng\" giữ thân xe không bị xoay.",
+  "xe": {
+    "banh": "mecanum",
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#6a1b9a"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "huong",
+      45,
+      247.5
+    ]
+  ],
+  "giaiThichCode": "Một khối đi theo hướng 45° (chéo lên bên phải) được 7 đường chéo ô. Chỉ bánh A và D quay, thân xe giữ hướng nhờ con quay.",
+  "sao": 3
+}
