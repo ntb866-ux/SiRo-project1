@@ -1,0 +1,405 @@
+{
+  "tieuDe": "Đường vòng sau sạt lở",
+  "tieuDeEn": "Detour after the landslide",
+  "thuTu": 20,
+  "san": "duong-sat-lo",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -37.5,
+    "y": -85,
+    "goc": 0
+  },
+  "vung": {
+    "nga1": {
+      "ten": "ngã rẽ 1",
+      "tenEn": "junction 1",
+      "x": -37.5,
+      "y": -60,
+      "rong": 26,
+      "dai": 26,
+      "mau": "vang"
+    },
+    "nga2": {
+      "ten": "ngã rẽ 2",
+      "tenEn": "junction 2",
+      "x": -37.5,
+      "y": 5,
+      "rong": 26,
+      "dai": 26,
+      "mau": "vang"
+    },
+    "lang": {
+      "ten": "cổng làng",
+      "tenEn": "village gate",
+      "x": -37.5,
+      "y": 70,
+      "rong": 30,
+      "dai": 30,
+      "mau": "xanh"
+    },
+    "vong1": {
+      "x": 12.5,
+      "y": -27.5,
+      "rong": 30,
+      "dai": 30,
+      "ten": "đường vòng 1 (khi đường chính thông)",
+      "tenEn": "detour 1 (while the main road is clear)",
+      "an": true
+    },
+    "vong2": {
+      "x": 12.5,
+      "y": 37.5,
+      "rong": 30,
+      "dai": 30,
+      "ten": "đường vòng 2 (khi đường chính thông)",
+      "tenEn": "detour 2 (while the main road is clear)",
+      "an": true
+    }
+  },
+  "bienThe": [
+    {
+      "vatThe": [],
+      "vung": {
+        "vong1": {
+          "x": 12.5,
+          "y": -27.5,
+          "rong": 30,
+          "dai": 30
+        },
+        "vong2": {
+          "x": 12.5,
+          "y": 37.5,
+          "rong": 30,
+          "dai": 30
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            -27.5,
+            6.0
+          ],
+          "size": [
+            34,
+            14,
+            12
+          ],
+          "color": "#7C5A3A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -43.5,
+            -26.5,
+            8.0
+          ],
+          "size": [
+            14,
+            10,
+            16
+          ],
+          "color": "#6B4A2E",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -29.5,
+            -28.5,
+            7.0
+          ],
+          "size": [
+            12,
+            9,
+            14
+          ],
+          "color": "#8D6E4E",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "vong1": {
+          "x": 900,
+          "y": -27.5,
+          "rong": 30,
+          "dai": 30
+        },
+        "vong2": {
+          "x": 12.5,
+          "y": 37.5,
+          "rong": 30,
+          "dai": 30
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            37.5,
+            6.0
+          ],
+          "size": [
+            34,
+            14,
+            12
+          ],
+          "color": "#7C5A3A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -43.5,
+            38.5,
+            8.0
+          ],
+          "size": [
+            14,
+            10,
+            16
+          ],
+          "color": "#6B4A2E",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -29.5,
+            36.5,
+            7.0
+          ],
+          "size": [
+            12,
+            9,
+            14
+          ],
+          "color": "#8D6E4E",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "vong1": {
+          "x": 12.5,
+          "y": -27.5,
+          "rong": 30,
+          "dai": 30
+        },
+        "vong2": {
+          "x": 900,
+          "y": 37.5,
+          "rong": 30,
+          "dai": 30
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            -27.5,
+            6.0
+          ],
+          "size": [
+            34,
+            14,
+            12
+          ],
+          "color": "#7C5A3A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -43.5,
+            -26.5,
+            8.0
+          ],
+          "size": [
+            14,
+            10,
+            16
+          ],
+          "color": "#6B4A2E",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -29.5,
+            -28.5,
+            7.0
+          ],
+          "size": [
+            12,
+            9,
+            14
+          ],
+          "color": "#8D6E4E",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            37.5,
+            6.0
+          ],
+          "size": [
+            34,
+            14,
+            12
+          ],
+          "color": "#7C5A3A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -43.5,
+            38.5,
+            8.0
+          ],
+          "size": [
+            14,
+            10,
+            16
+          ],
+          "color": "#6B4A2E",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -29.5,
+            36.5,
+            7.0
+          ],
+          "size": [
+            12,
+            9,
+            14
+          ],
+          "color": "#8D6E4E",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "vong1": {
+          "x": 900,
+          "y": -27.5,
+          "rong": 30,
+          "dai": 30
+        },
+        "vong2": {
+          "x": 900,
+          "y": 37.5,
+          "rong": 30,
+          "dai": 30
+        }
+      }
+    }
+  ],
+  "hienTiaDo": true,
+  "deBai": "Sau trận mưa lũ, xe cứu trợ phải chở hàng **về làng** (ô xanh ở trên). Đường chính có hai đoạn có thể đã bị **đất đá sạt lở** chắn ngang, nhưng không ai biết đoạn nào: mỗi lần bấm Chạy, đường bị chặn ở chỗ khác (có lần không bị chặn, có lần bị chặn cả hai).\n\nTới mỗi **ngã rẽ** (ô vàng), xe dùng **cảm biến siêu âm** nhìn về phía trước. Đường phía trước thông thì đi thẳng. Bị chặn thì rẽ phải vào **đường đất vòng**, đi qua đoạn sạt lở rồi quay về đường chính ở ngã rẽ kế tiếp.\n\nĐường đất xấu và chậm, nên chỉ đi vòng khi thật sự cần. Số đo: xe xuất phát cách ngã rẽ 1 là 25 cm, hai ngã rẽ (và ngã rẽ 2 với cổng làng) cách nhau 65 cm, đường vòng cách đường chính 50 cm.",
+  "nguyenLi": "**Siêu âm đo khoảng cách bằng tiếng vang.** Cảm biến phát một chuỗi xung âm thanh tần số 40 kHz (tai người chỉ nghe tới khoảng 20 kHz), rồi đo thời gian chờ tiếng vang dội về. Âm thanh đi trong không khí khoảng **343 m/s**, đi tới vật rồi quay lại, nên khoảng cách = vận tốc × thời gian ÷ 2. Đống đất cách 15 cm thì tiếng vang về sau chưa tới một phần nghìn giây. Dơi và cá heo cũng \"nhìn\" bằng tiếng vang như vậy.\n\n**Rẽ nhánh.** Khối \"nếu … thì … không thì\" cho xe hai cách làm, chọn một tuỳ theo điều kiện lúc đó. Câu hỏi ở mỗi ngã rẽ giống nhau (\"phía trước gần hơn 40 cm không?\"), nên đặt khối nếu vào trong **vòng lặp 2 lần**: một khối quyết định dùng được cho cả hai ngã rẽ.\n\n**Chọn ngưỡng.** Đường thông thì siêu âm đo được từ 70 cm trở lên (tới đống đất ở xa hơn hoặc tới tường sân); bị chặn thì chỉ khoảng 15–20 cm. Ngưỡng nằm giữa hai nhóm số, ví dụ 40 cm, là an toàn.\n\nNói với học sinh: giống bạn hét vào vách núi rồi đếm xem bao lâu thì nghe tiếng vọng lại. Vách càng xa, tiếng vọng càng lâu.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "lang",
+      "moTa": "Xe dừng ở cổng làng"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Xe dừng ở cổng làng"
+    },
+    {
+      "moTa": "Không chạm đất đá hay tường, chỉ đi đường vòng khi đường chính bị chặn",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong",
+          "moTa": "Không chạm đất đá hay tường"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "vong1"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "vong2"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng vòng lặp và khối \"nếu … thì … không thì\", tối đa 12 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "vòng lặp",
+          "tenKhoiEn": "loop"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": "controls_if",
+          "tenKhoi": "\"nếu … thì … không thì\"",
+          "tenKhoiEn": "\"if … then … else\""
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 12
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Bật \"Hiện tia đo của cảm biến\" rồi chạy thử tới ngã rẽ 1: khi đường thông và khi bị chặn, siêu âm đo được bao nhiêu cm?",
+    {
+      "noiDung": "Đi 25 cm tới ngã rẽ 1. Ở ngã rẽ: **nếu** khoảng cách phía trước < 40 **thì** đi đường vòng (quay phải 90, đi 50, quay trái 90, đi 65, quay trái 90, đi 50, quay phải 90), **không thì** đi tới 65 cm. Sau đó xe đứng ở ngã rẽ 2, làm lại y hệt.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 11 khối: đi tới 25 cm; **lặp lại 2 lần** { nếu khoảng cách < 40 thì [7 khối đường vòng] không thì [đi tới 65 cm] }.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}

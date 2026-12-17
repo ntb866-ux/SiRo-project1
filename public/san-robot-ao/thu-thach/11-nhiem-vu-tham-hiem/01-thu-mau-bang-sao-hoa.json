@@ -1,0 +1,422 @@
+{
+  "tieuDe": "Thu mẫu băng trên sao Hỏa",
+  "tieuDeEn": "Collect ice samples on Mars",
+  "thuTu": 10,
+  "san": "sao-hoa",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -85,
+    "goc": 0
+  },
+  "vung": {
+    "bang1": {
+      "x": 0,
+      "y": -50,
+      "rong": 36,
+      "dai": 18,
+      "ten": "mảng băng 1",
+      "tenEn": "ice patch 1",
+      "mau": "lam"
+    },
+    "bang2": {
+      "x": 0,
+      "y": 0,
+      "rong": 36,
+      "dai": 18,
+      "ten": "mảng băng 2",
+      "tenEn": "ice patch 2",
+      "mau": "lam"
+    },
+    "bang3": {
+      "x": 0,
+      "y": 55,
+      "rong": 36,
+      "dai": 18,
+      "ten": "mảng băng 3",
+      "tenEn": "ice patch 3",
+      "mau": "lam"
+    }
+  },
+  "bienThe": [
+    {
+      "vung": {
+        "bang1": {
+          "x": 0,
+          "y": -50,
+          "rong": 36,
+          "dai": 18
+        },
+        "bang2": {
+          "x": 0,
+          "y": 0,
+          "rong": 36,
+          "dai": 18
+        },
+        "bang3": {
+          "x": 0,
+          "y": 55,
+          "rong": 36,
+          "dai": 18
+        }
+      },
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -50,
+            0.1
+          ],
+          "size": [
+            30,
+            12,
+            0.2
+          ],
+          "color": "#E0F2FE",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            0,
+            0.1
+          ],
+          "size": [
+            30,
+            12,
+            0.2
+          ],
+          "color": "#E0F2FE",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            55,
+            0.1
+          ],
+          "size": [
+            30,
+            12,
+            0.2
+          ],
+          "color": "#E0F2FE",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ]
+    },
+    {
+      "vung": {
+        "bang1": {
+          "x": 0,
+          "y": -35,
+          "rong": 36,
+          "dai": 18
+        },
+        "bang2": {
+          "x": 0,
+          "y": 25,
+          "rong": 36,
+          "dai": 18
+        },
+        "bang3": {
+          "x": 0,
+          "y": 70,
+          "rong": 36,
+          "dai": 18
+        }
+      },
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -35,
+            0.1
+          ],
+          "size": [
+            30,
+            12,
+            0.2
+          ],
+          "color": "#E0F2FE",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            25,
+            0.1
+          ],
+          "size": [
+            30,
+            12,
+            0.2
+          ],
+          "color": "#E0F2FE",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            70,
+            0.1
+          ],
+          "size": [
+            30,
+            12,
+            0.2
+          ],
+          "color": "#E0F2FE",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ]
+    },
+    {
+      "vung": {
+        "bang1": {
+          "x": 0,
+          "y": -60,
+          "rong": 36,
+          "dai": 18
+        },
+        "bang2": {
+          "x": 0,
+          "y": 5,
+          "rong": 36,
+          "dai": 18
+        },
+        "bang3": {
+          "x": 0,
+          "y": 40,
+          "rong": 36,
+          "dai": 18
+        }
+      },
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -60,
+            0.1
+          ],
+          "size": [
+            30,
+            12,
+            0.2
+          ],
+          "color": "#E0F2FE",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            5,
+            0.1
+          ],
+          "size": [
+            30,
+            12,
+            0.2
+          ],
+          "color": "#E0F2FE",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            40,
+            0.1
+          ],
+          "size": [
+            30,
+            12,
+            0.2
+          ],
+          "color": "#E0F2FE",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ]
+    },
+    {
+      "vung": {
+        "bang1": {
+          "x": 0,
+          "y": -25,
+          "rong": 36,
+          "dai": 18
+        },
+        "bang2": {
+          "x": 0,
+          "y": 20,
+          "rong": 36,
+          "dai": 18
+        },
+        "bang3": {
+          "x": 0,
+          "y": 65,
+          "rong": 36,
+          "dai": 18
+        }
+      },
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -25,
+            0.1
+          ],
+          "size": [
+            30,
+            12,
+            0.2
+          ],
+          "color": "#E0F2FE",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            20,
+            0.1
+          ],
+          "size": [
+            30,
+            12,
+            0.2
+          ],
+          "color": "#E0F2FE",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            65,
+            0.1
+          ],
+          "size": [
+            30,
+            12,
+            0.2
+          ],
+          "color": "#E0F2FE",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ]
+    }
+  ],
+  "soDo": [
+    "doSangGiua"
+  ],
+  "nguong": 60,
+  "deBai": "Xe tự hành vừa đáp xuống một đồng bằng trên **sao Hỏa**. Ảnh chụp từ vệ tinh cho thấy dọc đường khảo sát có **3 mảng băng** nằm lẫn trong đất đá sẫm màu, nhưng không biết chính xác chúng ở đâu: mỗi lần bấm Chạy, vị trí các mảng băng lại khác.\n\nHãy cho xe đi dọc đường khảo sát, **dừng lại trên từng mảng băng** và đứng yên **2 giây** để khoan lấy mẫu, rồi đi tiếp tới mảng sau. Lấy đủ 3 mẫu thì xong.\n\nXe có một **mắt dò line dưới gầm**, đúng giữa hai bánh. Mắt này đo **độ sáng phản xạ** của mặt đất ngay bên dưới.",
+  "nguyenLi": "**Băng sáng, đá tối: suất phản chiếu (albedo).** Mỗi bề mặt hắt lại một phần ánh sáng chiếu tới nó. Phần hắt lại đó gọi là suất phản chiếu, hay albedo (tiếng Latinh *albus* là \"trắng\"). Đá bazan sẫm trên sao Hỏa chỉ hắt lại khoảng 15–25 % ánh sáng, băng và tuyết hắt lại 50–90 %.\n\nMắt dò line có một **đèn hồng ngoại** chiếu xuống đất và một **tranzito quang** đo ánh sáng dội lên. Trên đá, số đo khoảng 30; trên băng, số đo gần 100. Chọn một **ngưỡng** ở giữa (60) là phân biệt được.\n\n**Vì sao phải dùng vòng lặp?** Ba lần lấy mẫu giống hệt nhau: đi, chờ thấy băng, dừng, khoan 2 giây. Viết một lần rồi lặp 3 lần thì chương trình ngắn, sửa một chỗ là đúng cả ba. Chú ý: sau khi khoan xong, xe vẫn đang đứng trên băng. Phải **đợi ra khỏi băng** (số đo tụt xuống) rồi mới chờ mảng băng kế tiếp, nếu không xe sẽ \"thấy băng\" ngay tại chỗ và dừng mãi một chỗ.\n\nChuyện thật: năm 2008, tàu đổ bộ Phoenix của NASA đào một rãnh trên sao Hỏa và thấy những cục trắng sáng. Bốn ngày sau chúng biến mất: đó là băng nước thăng hoa.\n\nNói với học sinh: mặc áo trắng ngoài nắng thấy mát hơn áo đen, vì áo trắng hắt ánh sáng đi. Cảm biến của xe \"nhìn\" xuống đất và biết chỗ nào hắt nhiều ánh sáng: chỗ đó là băng.",
+  "mucTieu": [
+    {
+      "loai": "dungLaiTrongCacVung",
+      "vung": [
+        "bang1",
+        "bang2",
+        "bang3"
+      ],
+      "giay": 1.5,
+      "theoThuTu": true,
+      "moTa": "Khoan đủ 2 giây trên cả 3 mảng băng"
+    },
+    {
+      "loai": "dungKhoi",
+      "khoi": [
+        "sra_do_sang",
+        "sra_mau_thay",
+        "sra_thay_mau"
+      ],
+      "tenKhoi": "cảm biến màu",
+      "tenKhoiEn": "colour sensor",
+      "moTa": "Dùng mắt dò line để tìm băng"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Khoan đủ 2 giây trên cả 3 mảng băng"
+    },
+    {
+      "moTa": "Không chạm tường sân, xong trong 45 giây",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 45
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng vòng lặp, tối đa 7 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat",
+            "controls_whileUntil"
+          ],
+          "tenKhoi": "vòng lặp",
+          "tenKhoiEn": "loop"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 7
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Bấm Chạy vài lần với khối **chạy tới mãi** và nhìn biểu đồ độ sáng: trên đất đá số đo khoảng bao nhiêu, trên băng khoảng bao nhiêu?",
+    {
+      "noiDung": "Lấy một mẫu: **chạy tới mãi**, **đợi đến khi** độ sáng > 60, **dừng**, **đợi 2 giây**. Trước khi chờ mảng tiếp theo, xe phải ra khỏi mảng băng đang đứng: **đợi đến khi** độ sáng < 40.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 6 khối: **lặp lại 3 lần** { chạy tới mãi; đợi đến khi độ sáng < 40; đợi đến khi độ sáng > 60; dừng; đợi 2 giây }.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}
