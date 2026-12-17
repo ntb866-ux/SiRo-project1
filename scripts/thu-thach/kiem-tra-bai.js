@@ -21,6 +21,7 @@ const ROBOT = process.env.SIRO_ROBOT ? '&robot=' + process.env.SIRO_ROBOT : '';
 // ['lapDenKhiGan', cm, [...]] lặp cho đến khi khoảng cách phía trước < cm,
 // ['neuGocDuong', [...nếu], [...nếu không]],
 // ['demBanh', vòng] quay phải bằng cách đếm vòng bánh (move_tank_for 50 %, −50 %).
+// Xe mecanum: ['ngang', 'PHAI'|'TRAI', cm] đi ngang, ['huong', góc, cm] đi theo hướng (góc là số hoặc ['bien', tên]).
 //
 // BÀI MỚI: đừng thêm vào bảng CA dưới đây (bảng chung, các PR thêm bài song song sẽ xung đột).
 // Viết lời giải vào tệp riêng scripts/thu-thach/loi-giai/<chặng>/<bài>.js:
@@ -174,6 +175,10 @@ function khoi(l) {
     case 'datBien': return '<block type="variables_set"><field name="VAR" id="' + idBien(l[1]) + '">' + l[1] + '</field>' + so('VALUE', l[2]);
     case 'tangBien': return '<block type="math_change"><field name="VAR" id="' + idBien(l[1]) + '">' + l[1] + '</field>' + so('DELTA', l[2]);
     case 'di': return '<block type="sra_di"><field name="HUONG">TOI</field>' + so('CM', l[1]);
+    case 'ngang': return '<block type="sra_di_ngang"><field name="HUONG">' + l[1] + '</field>' + so('CM', l[2]);
+    case 'huong': return '<block type="sra_di_huong">' + (Array.isArray(l[1])
+      ? gt('GOC', '<block type="variables_get"><field name="VAR" id="' + idBien(l[1][1]) + '">' + l[1][1] + '</field></block>')
+      : so('GOC', l[1])) + so('CM', l[2]);
     case 'lui': return '<block type="sra_di"><field name="HUONG">LUI</field>' + so('CM', l[1]);
     case 'phai': return '<block type="sra_quay"><field name="HUONG">PHAI</field>' + so('DO', l[1]);
     case 'trai': return '<block type="sra_quay"><field name="HUONG">TRAI</field>' + so('DO', l[1]);

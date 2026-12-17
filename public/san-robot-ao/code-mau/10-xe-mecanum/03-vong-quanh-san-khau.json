@@ -1,0 +1,49 @@
+{
+  "bai": "10-xe-mecanum/03-vong-quanh-san-khau",
+  "tenXe": "Xe bánh mecanum có con quay",
+  "giaiThichXe": "Bốn bánh mecanum, mỗi bánh một motor (A sau trái, B sau phải, C trước trái, D trước phải), con quay trên nắp mạch chủ. Con quay giúp khối \"đi ngang\", \"đi theo hướng\" giữ thân xe không bị xoay.",
+  "xe": {
+    "banh": "mecanum",
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#6a1b9a"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "datBien",
+      "hướng",
+      67.5
+    ],
+    [
+      "lap",
+      8,
+      [
+        [
+          "huong",
+          [
+            "bien",
+            "hướng"
+          ],
+          45.9
+        ],
+        [
+          "tangBien",
+          "hướng",
+          -45
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Đi một hình bát giác quanh sân khấu: 8 đoạn bằng nhau, sau mỗi đoạn hướng đi giảm 45° (quay ngược chiều kim đồng hồ). Thân xe không quay, chỉ hướng đi đổi.",
+  "sao": 3
+}

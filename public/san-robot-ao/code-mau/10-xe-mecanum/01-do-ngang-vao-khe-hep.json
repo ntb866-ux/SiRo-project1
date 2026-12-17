@@ -1,0 +1,34 @@
+{
+  "bai": "10-xe-mecanum/01-do-ngang-vao-khe-hep",
+  "tenXe": "Xe bánh mecanum có con quay",
+  "giaiThichXe": "Bốn bánh mecanum, mỗi bánh một motor (A sau trái, B sau phải, C trước trái, D trước phải), con quay trên nắp mạch chủ. Con quay giúp khối \"đi ngang\", \"đi theo hướng\" giữ thân xe không bị xoay.",
+  "xe": {
+    "banh": "mecanum",
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#6a1b9a"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "di",
+      78.3
+    ],
+    [
+      "ngang",
+      "PHAI",
+      51
+    ]
+  ],
+  "giaiThichCode": "Đi thẳng lên ngang hàng với khe, rồi đi ngang sang phải vào khe. Thân xe không quay lần nào.",
+  "sao": 3
+}

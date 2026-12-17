@@ -85,6 +85,7 @@ Các loại điều kiện (`loai`) có sẵn, dùng được cả trong `mucTie
 | `thoiGianDuoi` | `giay` | Thời gian chạy không quá số giây. |
 | `soKhoiToiDa` | `khoi` | Số khối lệnh không quá `khoi`. Không tính khối mũ "When Started" và khối số/phép toán gắn bên trong. Học sinh viết Python thì điều kiện này không đạt. |
 | `huongCuoi` | `goc`, `saiSo` (mặc định 10) | Lúc kết thúc, robot quay mặt về hướng `goc` ± `saiSo` độ. |
+| `giuHuong` | `saiSo` (mặc định 10), `goc` (không bắt buộc) | Suốt lượt chạy (mọi khung hình), thân xe lệch khỏi hướng `goc` (không ghi thì hướng lúc xuất phát) không quá `saiSo` độ. Quay đi rồi quay về vẫn không đạt. Dùng cho bài xe mecanum (đi ngang, đi chéo mà không quay thân). Mã: `core/giu-huong.js`. |
 | `dungKhoi` | `khoi` (tên loại khối Blockly, chuỗi hoặc mảng), `toiThieu` (mặc định 1), `tenKhoi` (tên đọc, không bắt buộc) | Chương trình có ít nhất `toiThieu` khối thuộc các loại đó, ví dụ `["controls_repeat_ext", "controls_repeat"]` để bắt buộc dùng vòng lặp, `["sra_ha_but", "penDown"]` cho khối hạ bút. Viết Python thì không đạt. |
 | `veGiongMau` | `mau` (tên trong `hinhMau`), `saiSo` (cm, mặc định 4), `phu`, `chinhXac` (%, mặc định 90) | Nét bút vẽ trùng hình mẫu: ít nhất `phu` % chiều dài hình mẫu có nét vẽ đi qua (cách không quá `saiSo`), và ít nhất `chinhXac` % chiều dài nét vẽ nằm sát hình mẫu. Cách chấm: [bai-gyro-but-ve.md](bai-gyro-but-ve.md#cách-chấm-nét-vẽ-so-với-hình-mẫu). |
 | `dungCamBien` | `toiThieu` | Chương trình khối dùng ít nhất `toiThieu` cảm biến màu khác nhau (giữa, trái, phải). Viết Python thì không đạt. |

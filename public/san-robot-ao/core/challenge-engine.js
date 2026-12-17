@@ -102,6 +102,9 @@ SRA.world = new function() {
     let ds = [robot.body].concat(robot.body.getChildMeshes(false));
     if (robot.leftWheel && robot.leftWheel.mesh) ds.push(robot.leftWheel.mesh);
     if (robot.rightWheel && robot.rightWheel.mesh) ds.push(robot.rightWheel.mesh);
+    // Xe 4 bánh (omni, mecanum): bánh trước C, D nhô ra trước mũi xe nên thường chạm vật cản trước thân
+    // (bánh của xe lắp mô-đun là nút gốc, hình nằm ở các mesh con)
+    (robot.sraBanhPhu || []).forEach(w => { if (w && w.mesh) ds.push(w.mesh, ...(w.mesh.getChildMeshes ? w.mesh.getChildMeshes(false) : [])); });
     return ds.filter(m => m && m.isEnabled() && m.getTotalVertices && m.getTotalVertices() > 0);
   }
 
@@ -280,7 +283,15 @@ SRA.docJSON = function(url) {
 SRA.lechTrucBanh = function() {
   let ro = (typeof robot != 'undefined' && robot.options) || {};
   if (ro.wheels === false || !ro.bodyLength || ro.bodyEdgeToWheelCenterZ == null) return 0;
-  return ro.bodyLength / 2 - ro.bodyEdgeToWheelCenterZ;
+  let lech = ro.bodyLength / 2 - ro.bodyEdgeToWheelCenterZ;
+  // Xe 4 bánh (omni, mecanum) quay tại chỗ quanh điểm giữa 4 bánh, không quanh trục sau:
+  // lấy điểm giữa trục sau và trục trước làm vị trí xe.
+  let banh = ro.sraXe && ro.sraXe.banh;
+  if (banh == 'mecanum' || banh == 'omni') {
+    let ts = typeof SRALinhKien != 'undefined' && SRALinhKien.TS;
+    lech += ((ts && ts.zTruoc) || 11.6) / 2;
+  }
+  return lech;
 };
 
 // Bài có "bienThe" (các phiên bản sân): mỗi lượt chạy chọn ngẫu nhiên một phiên bản.

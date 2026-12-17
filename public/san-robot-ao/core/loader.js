@@ -69,6 +69,7 @@
     .then(() => napScript('code-mau.js'))
     .then(() => napScript('chia-vung.js'))
     .then(() => napScript('dung-lai-trong-vung.js'))
+    .then(() => napScript('giu-huong.js'))
     .then(choSanSang)
     .then(() => SRA.napBai(id))
     .catch(function(e) {

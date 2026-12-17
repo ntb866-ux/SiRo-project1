@@ -1,0 +1,118 @@
+{
+  "tieuDe": "Đỗ ngang vào khe hẹp",
+  "tieuDeEn": "Slide into a tight parking gap",
+  "thuTu": 10,
+  "san": "luoi-toa-do",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 40,
+    "y": -70,
+    "goc": 0
+  },
+  "vung": {
+    "choDo": {
+      "ten": "khe đỗ",
+      "tenEn": "parking gap",
+      "x": 92,
+      "y": 8.0,
+      "rong": 16,
+      "dai": 26,
+      "mau": "vang"
+    },
+    "ngayNgan": {
+      "ten": "giữa khe, sát lề (lệch tối đa 2 cm)",
+      "tenEn": "middle of the gap, close to the kerb (2 cm off at most)",
+      "x": 91,
+      "y": 8.35,
+      "rong": 4,
+      "dai": 4,
+      "an": true
+    }
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        92,
+        -25,
+        6.0
+      ],
+      "size": [
+        16,
+        40,
+        12
+      ],
+      "color": "#DC2626",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        92,
+        41,
+        6.0
+      ],
+      "size": [
+        16,
+        40,
+        12
+      ],
+      "color": "#2563EB",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    }
+  ],
+  "deBai": "Hai ô tô (đỏ và xanh) đỗ sát **lề phải** của sân. Giữa chúng có một **khe trống dài 26 cm**, xe mecanum của bạn dài gần 19 cm.\n\nHãy đưa xe vào khe và **đỗ dọc theo lề** như ô tô thật: mũi xe vẫn chỉ lên trên, thân xe nằm gọn giữa hai xe, không chạm xe nào và không chạm lề.\n\nÔ tô thường phải lùi tới lùi lui nhiều lần mới vào được khe hẹp. Xe bánh mecanum có cách khác: **đi ngang**.",
+  "nguyenLi": "**Vì sao bánh mecanum đi ngang được?** Mỗi bánh mecanum có các con lăn nhỏ đặt chéo 45° quanh vành. Con lăn quay tự do quanh trục của nó, nên mặt sàn chỉ đẩy được bánh theo **dọc trục con lăn**, tức là theo phương chéo 45°. Mỗi bánh vì thế đẩy xe theo một hướng chéo, gồm một phần \"tới hoặc lùi\" và một phần \"sang ngang\".\n\nKhi đi ngang sang phải, bánh A (sau trái) và D (trước phải) quay tới, bánh B (sau phải) và C (trước trái) quay lùi. Phần \"tới\" của A, D và phần \"lùi\" của B, C bằng nhau, ngược chiều nên **triệt tiêu nhau**; phần \"sang phải\" của cả bốn bánh cùng chiều nên **cộng lại**. Hợp lực chỉ còn hướng sang phải: đó là **tổng hợp lực** theo quy tắc hình bình hành. Các lực lại đặt đối xứng quanh tâm xe nên không làm xe quay.\n\nNói với học sinh: bốn bạn cùng đẩy một cái bàn theo bốn hướng chéo. Hai bạn đẩy chéo lên, hai bạn đẩy chéo xuống, phần lên và phần xuống \"cãi nhau\" hết, chỉ còn phần sang ngang, nên bàn trượt ngang.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "choDo",
+      "moTa": "Xe dừng trong khe đỗ"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Xe dừng trong khe đỗ"
+    },
+    {
+      "moTa": "Không chạm xe nào, không chạm lề",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong",
+          "moTa": "Không chạm xe nào, không chạm lề"
+        }
+      ]
+    },
+    {
+      "moTa": "Đỗ ngay ngắn: mũi xe chỉ lên (lệch tối đa 5°), xe nằm giữa khe và sát lề",
+      "dieuKien": [
+        {
+          "loai": "huongCuoi",
+          "goc": 0,
+          "saiSo": 5
+        },
+        {
+          "loai": "dungTrongVung",
+          "vung": "ngayNgan"
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Trước hết đi thẳng lên cho tới khi xe nằm ngang hàng với khe. Mỗi ô lưới là 25 cm, đếm ô để tính quãng đường.",
+    {
+      "noiDung": "Xe xuất phát ở x = 40, khe ở sát lề x = 100. Xe rộng gần 14 cm, muốn mép phải cách lề 2 cm thì tâm xe ở x = 91. Dùng khối **đi ngang sang phải … cm** trong nhóm Di chuyển.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 2 khối: **đi tới 78 cm**, rồi **đi ngang sang phải 51 cm**.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}

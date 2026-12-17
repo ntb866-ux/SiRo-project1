@@ -26,6 +26,8 @@
   //   ['chay'] ['chayLui'] ['xoay', 'PHAI'|'TRAI'] ['dung']       đi/quay mãi, dừng
   //   ['toc', %] ['banh', trái %, phải %] ['quayBanh', trái, phải, 'VONG'|'DO']
   //   ['nghi', giây] ['cho', đk] ['bip'] ['but'] ['nhacBut'] ['goc0']
+  //   Xe mecanum: ['ngang', 'PHAI'|'TRAI', cm] đi ngang, ['huong', góc, cm] đi theo hướng (0 tới, 90 phải),
+  //   ['chayNgang', 'PHAI'|'TRAI'] đi ngang mãi, ['bonBanh', A %, B %, C %, D %] chạy 4 bánh
   //   ['lap', n, [...]] ['lapMai', [...]] ['lapDen', đk, [...]] ['neu', đk, [...], [...không thì]]
   //   ['datBien', tên, giá trị] ['tangBien', tên, giá trị]
   // Giá trị: số, ['kc'] khoảng cách siêu âm, ['cham'] đang chạm, ['goc'] góc quay,
@@ -83,6 +85,10 @@
         case 'toc': return '<block type="sra_dat_toc_do">' + vao('TOC_DO', l[1]);
         case 'banh': return '<block type="sra_chay_banh">' + vao('TRAI', l[1]) + vao('PHAI', l[2]);
         case 'quayBanh': return '<block type="sra_quay_banh"><field name="DON_VI">' + (l[3] || 'VONG') + '</field>' + vao('TRAI', l[1]) + vao('PHAI', l[2]);
+        case 'ngang': return '<block type="sra_di_ngang"><field name="HUONG">' + (l[1] || 'PHAI') + '</field>' + vao('CM', l[2]);
+        case 'huong': return '<block type="sra_di_huong">' + vao('GOC', l[1]) + vao('CM', l[2]);
+        case 'chayNgang': return '<block type="sra_chay_ngang"><field name="HUONG">' + (l[1] || 'PHAI') + '</field>';
+        case 'bonBanh': return '<block type="sra_chay_4_banh">' + vao('A', l[1]) + vao('B', l[2]) + vao('C', l[3]) + vao('D', l[4]);
         case 'nghi': return '<block type="sleep"><field name="units">SECONDS</field>' + vao('seconds', l[1]);
         case 'cho': return '<block type="wait_until"><value name="value">' + khoiGiaTri(l[1]) + '</value>';
         case 'bip': return '<block type="beep"><field name="block">BLOCK</field>';
