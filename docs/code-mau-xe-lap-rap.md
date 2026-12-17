@@ -1333,6 +1333,55 @@ khi bắt đầu
 
 ## Chặng 9 · Nhiệm vụ thám hiểm và cứu hộ
 
+### Robot hút bụi
+
+`11-nhiem-vu-tham-hiem/04-robot-hut-bui` · sân `phong-khach` · code mẫu đạt **3 sao** · 17 khối
+
+**Xe: Robot hút bụi có tấm cản.** công tắc chạm dưới mũi (x = 0 cm); con quay trên nắp.
+
+Công tắc chạm có tấm cản dưới mũi xe, con quay để quay đúng 90° ở cuối mỗi làn.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        đi tới mãi
+        chờ đến khi đang chạm
+        dừng lại
+        đi lùi 5 cm
+        quay phải 90 độ
+        đi tới 25 cm
+        quay phải 90 độ
+        đi tới mãi
+        chờ đến khi đang chạm
+        dừng lại
+        đi lùi 5 cm
+        quay trái 90 độ
+        đi tới 25 cm
+        quay trái 90 độ
+```
+
+Lặp 3 lần: đi lên tới khi đâm ghế, lùi, sang làn phải; đi xuống tới khi đâm tường, lùi, sang làn phải.
+
+### Khảo sát tòa nhà sập
+
+`11-nhiem-vu-tham-hiem/05-khao-sat-toa-nha-sap` · sân `khu-pho-dong-dat` · code mẫu đạt **3 sao** · 8 khối
+
+**Xe: Xe khảo sát có siêu âm mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Một siêu âm trên giá phía mũi đo khoảng cách tới tường, con quay để quay đúng 90°.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        đi tới mãi
+        chờ đến khi (khoảng cách < 10)
+        dừng lại
+        chờ 2 giây
+        quay phải 90 độ
+```
+
+Lặp 3 lần: chạy tới khi siêu âm đo dưới 10 cm, dừng, đứng 2 giây chụp ảnh, quay phải nhìn sang tòa kế tiếp.
+
 ### Thu mẫu băng trên sao Hỏa
 
 `11-nhiem-vu-tham-hiem/01-thu-mau-bang-sao-hoa` · sân `sao-hoa` · code mẫu đạt **3 sao** · 10 khối
@@ -1378,6 +1427,29 @@ khi bắt đầu
 ```
 
 Tới ngã rẽ 1, lặp 2 lần: phía trước gần hơn 40 cm (đất đá chắn) thì đi đường vòng sang phải rồi về đường chính ở ngã rẽ kế tiếp, không thì đi thẳng 65 cm.
+
+### Một vòng đường đua
+
+`11-nhiem-vu-tham-hiem/06-mot-vong-duong-dua` · sân `duong-dua-vong` · code mẫu đạt **3 sao** · 16 khối
+
+**Xe: Xe đua ba mắt dò line.** mắt dò line dưới gầm (x = -3, z = 4 cm); mắt dò line dưới gầm (x = 0, z = 4 cm); mắt dò line dưới gầm (x = 3, z = 4 cm); con quay trên nắp.
+
+Ba mắt dò line dưới gầm cách nhau 3 cm (trái, giữa, phải), cách điểm giữa hai bánh 4 cm về phía mũi.
+
+```
+khi bắt đầu
+    lặp đến khi (độ sáng trái < 50) và (độ sáng phải < 50)
+        nếu (độ sáng trái < 50) thì
+            chạy bánh trái -15 % bánh phải 30 %
+        không thì
+            nếu (độ sáng phải < 50) thì
+                chạy bánh trái 30 % bánh phải -15 %
+            không thì
+                chạy bánh trái 30 % bánh phải 30 %
+    dừng lại
+```
+
+Dò line bật/tắt bằng hai mắt ngoài; khi cả hai mắt ngoài cùng thấy đen (vạch xuất phát) thì thoát vòng lặp và dừng.
 
 ### Thám hiểm hang ngầm
 
