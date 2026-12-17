@@ -1,0 +1,87 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/02-duong-vong-sau-sat-lo",
+  "tenXe": "Xe cứu trợ có siêu âm mũi",
+  "giaiThichXe": "Một siêu âm trên giá phía mũi nhìn thẳng về trước, con quay để đi thẳng và quay đúng 90°.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#c62828"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "di",
+      25
+    ],
+    [
+      "lap",
+      2,
+      [
+        [
+          "neu",
+          [
+            "<",
+            [
+              "kc"
+            ],
+            40
+          ],
+          [
+            [
+              "phai",
+              90
+            ],
+            [
+              "di",
+              50.0
+            ],
+            [
+              "trai",
+              90
+            ],
+            [
+              "di",
+              65
+            ],
+            [
+              "trai",
+              90
+            ],
+            [
+              "di",
+              50.0
+            ],
+            [
+              "phai",
+              90
+            ]
+          ],
+          [
+            [
+              "di",
+              65
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Tới ngã rẽ 1, lặp 2 lần: phía trước gần hơn 40 cm (đất đá chắn) thì đi đường vòng sang phải rồi về đường chính ở ngã rẽ kế tiếp, không thì đi thẳng 65 cm.",
+  "sao": 3
+}

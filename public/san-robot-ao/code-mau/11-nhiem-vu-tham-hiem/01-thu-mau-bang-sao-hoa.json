@@ -1,0 +1,68 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/01-thu-mau-bang-sao-hoa",
+  "tenXe": "Xe tự hành một mắt dưới gầm",
+  "giaiThichXe": "Một mắt dò line dưới gầm, đúng giữa hai bánh: thấy băng là tâm xe đang trên băng, dừng ngay là xe đứng giữa mảng băng. Con quay giúp xe đi thẳng.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "doLine",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#b45309"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      3,
+      [
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "<",
+            [
+              "sang",
+              "GIUA"
+            ],
+            40
+          ]
+        ],
+        [
+          "cho",
+          [
+            ">",
+            [
+              "sang",
+              "GIUA"
+            ],
+            60
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "nghi",
+          2
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Lặp 3 lần: chạy tới, chờ ra khỏi chỗ sáng (lần đầu xe đang trên đất nên qua ngay), chờ gặp băng, dừng và khoan 2 giây.",
+  "sao": 3
+}

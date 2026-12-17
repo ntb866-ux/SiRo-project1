@@ -1,0 +1,122 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/03-tham-hiem-hang-ngam",
+  "tenXe": "Xe thám hiểm: siêu âm, mắt gầm, bút vẽ",
+  "giaiThichXe": "Siêu âm trên giá mũi để thấy vách đá, một mắt dò line dưới gầm giữa hai bánh để thấy ba lô, bút vẽ để vẽ bản đồ, con quay để quay đúng góc.",
+  "xe": {
+    "but": true,
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "doLine",
+        "x": 0,
+        "z": 4
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#37474f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "but"
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "nghi",
+      2
+    ],
+    [
+      "lapDen",
+      [
+        ">",
+        [
+          "sang",
+          "GIUA"
+        ],
+        60
+      ],
+      [
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "hoac",
+            [
+              "<",
+              [
+                "kc"
+              ],
+              12
+            ],
+            [
+              ">",
+              [
+                "sang",
+                "GIUA"
+              ],
+              60
+            ]
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "neu",
+          [
+            "<",
+            [
+              "sang",
+              "GIUA"
+            ],
+            60
+          ],
+          [
+            [
+              "phai",
+              90
+            ],
+            [
+              "neu",
+              [
+                "<",
+                [
+                  "kc"
+                ],
+                30
+              ],
+              [
+                [
+                  "trai",
+                  180
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Hạ bút, vào cửa hầm và đứng 2 giây thả trạm. Rồi lặp cho tới khi thấy ba lô: chạy tới khi vách gần hoặc thấy ba lô, dừng; chưa thấy ba lô thì quay phải, bên phải cũng là vách thì quay sang trái.",
+  "sao": 3
+}
