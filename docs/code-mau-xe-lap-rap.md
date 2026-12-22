@@ -3556,6 +3556,148 @@ Khối "lấy" đi tới kiện hàng, hạ lồng, kéo về cột xe chạy r�
 
 ## Chặng 11 · Luyện đề WRO
 
+### Chọn quả chín cho siêu thị
+
+`13-luyen-de-wro/2018-e1-chon-qua-chin` · sân `wro-2018-sieu-thi` · code mẫu đạt **3 sao** · 18 khối
+
+**Xe: Xe chọn quả: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa thấy quả trước khi lồng trùm lên.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    lặp lại 5 lần
+        đi tới 24 cm
+        nếu mắt giữa thấy RED thì
+            đi tới 9 cm
+            quay động cơ C tới 0 độ, tốc độ 50 %
+            đi lùi 33 cm
+            quay phải 180 độ
+            đi tới 36 cm
+            quay động cơ C tới 80 độ, tốc độ 50 %
+            đi lùi 36 cm
+            quay phải 180 độ
+        không thì
+            đi lùi 24 cm
+        quay phải 90 độ
+        đi tới 36 cm
+        quay trái 90 độ
+```
+
+Mỗi vòng lặp xét một chỗ. Quả đỏ thì trùm lồng, kéo xuống siêu thị rồi quay lại lối đi. Không đỏ thì lùi về lối đi. Sau đó sang chỗ kế tiếp.
+
+### Đưa thức ăn về đúng nơi
+
+`13-luyen-de-wro/2018-e2-thuc-an-dung-noi` · sân `wro-2018-thuc-an` · code mẫu đạt **3 sao** · 32 khối
+
+**Xe: Xe phân loại thức ăn: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng, động cơ cổng C. Cảm biến màu nhìn xa đọc màu món ăn. Con quay giúp quay đúng góc.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đặt hướng = 0
+    đặt kệ = -60
+    lặp lại 3 lần
+        quay tới (kệ)
+        đi tới 24 cm
+        nếu mắt giữa thấy GREEN thì
+            đặt đích = 120
+        nếu mắt giữa thấy YELLOW thì
+            đặt đích = 180
+        nếu mắt giữa thấy BLUE thì
+            đặt đích = 240
+        đi tới 9 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 33 cm
+        quay tới (đích)
+        đi tới 36 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 36 cm
+        thay đổi kệ thêm 60
+    định nghĩa khối quay tới (n)
+        quay phải (n - hướng) độ
+        đặt hướng = n
+```
+
+Biến "kệ" là hướng của món đang lấy, "đích" là hướng của nơi nhận, "hướng" là hướng xe đang nhìn. Khối "quay tới" quay phải n − hướng độ, số âm thì xe quay trái.
+
+### Gieo cây theo dữ liệu đất
+
+`13-luyen-de-wro/2018-j1-gieo-theo-du-lieu-dat` · sân `wro-2018-du-lieu-dat` · code mẫu đạt **3 sao** · 21 khối
+
+**Xe: Xe gieo cây: lồng và mắt dò line dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Mắt dò line đặt đúng giữa hai bánh, nên xe dừng ở đâu là đọc thẻ ở đó. Cánh tay ở mũi mang lồng, động cơ cổng C.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 60 %
+    đặt đất = danh sách trống
+    lặp lại 4 lần
+        đi tới 17 cm
+        thêm độ sáng giữa vào cuối danh sách đất
+    với mỗi thẻ trong danh sách đất
+        đi tới 35 cm
+        nếu (thẻ > 50) thì
+            quay trái 90 độ
+            đi tới 28 cm
+            quay động cơ C tới 0 độ, tốc độ 50 %
+            đi lùi 28 cm
+            quay phải 180 độ
+            đi tới 28 cm
+            quay động cơ C tới 80 độ, tốc độ 50 %
+            đi lùi 28 cm
+            quay trái 90 độ
+```
+
+Vòng lặp đầu đọc bốn thẻ và ghi độ sáng vào danh sách "đất". Vòng lặp sau đi qua từng thửa, lấy từng mục trong danh sách theo thứ tự. Mục lớn hơn 50 là đất màu mỡ thì trồng.
+
+### Chở cây con tránh rào
+
+`13-luyen-de-wro/2018-j2-cho-cay-tranh-rao` · sân `wro-2018-nong-trai` · code mẫu đạt **3 sao** · 33 khối
+
+**Xe: Xe chở cây con: lồng và siêu âm bên hông.** siêu âm trên giá trái; con quay trên nắp.
+
+Cảm biến siêu âm gắn bên hông trái nên lồng ở mũi không che mất. Cánh tay ở mũi mang lồng, động cơ cổng C.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    lặp lại 3 lần
+        đặt vòng = 0
+        nếu (khoảng cách < 40) thì
+            đặt vòng = 30
+        quay phải 90 độ
+        đi tới 28 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 28 cm
+        quay trái 90 độ
+        đi tới vòng cm
+        quay trái 90 độ
+        đi tới 45 cm
+        quay trái 90 độ
+        đi tới vòng cm
+        quay phải 90 độ
+        đi tới 15 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 15 cm
+        quay phải 90 độ
+        đi tới vòng cm
+        quay trái 90 độ
+        đi lùi 45 cm
+        quay phải 90 độ
+        đi tới (60 - vòng) cm
+```
+
+Biến "vòng" là độ lệch sang phải: 30 khi đường thẳng có rào, 0 khi không. Mọi cột dùng chung một chuỗi lệnh. Cuối vòng lặp, xe đi 60 − vòng để tới đúng cột kế tiếp.
+
 ### Thu hoạch cà chua
 
 `13-luyen-de-wro/2024-e1-thu-hoach-ca-chua` · sân `wro-2024-vuon-ca-chua` · code mẫu đạt **3 sao** · 20 khối
