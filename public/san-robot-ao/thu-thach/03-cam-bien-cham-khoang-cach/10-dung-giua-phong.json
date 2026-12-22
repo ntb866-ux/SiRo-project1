@@ -1,0 +1,383 @@
+{
+  "tieuDe": "Dừng đúng giữa phòng",
+  "tieuDeEn": "Stop in the middle of the room",
+  "thuTu": 100,
+  "san": "phong-trong",
+  "anhBai": "san/phong-trong/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "khoangCach"
+  ],
+  "hienTiaDo": true,
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -17.5,
+            87,
+            6.0
+          ],
+          "size": [
+            163,
+            4,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -17.5,
+            -42,
+            6.0
+          ],
+          "size": [
+            163,
+            4,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            62,
+            22.5,
+            6.0
+          ],
+          "size": [
+            4,
+            125,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -97,
+            22.5,
+            6.0
+          ],
+          "size": [
+            4,
+            125,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "vung": {
+        "giua": {
+          "x": -17.5,
+          "y": 22.5
+        },
+        "dungGiua": {
+          "x": -17.5,
+          "y": 22.5
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            22.5,
+            47,
+            6.0
+          ],
+          "size": [
+            143,
+            4,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            22.5,
+            -82,
+            6.0
+          ],
+          "size": [
+            143,
+            4,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            92,
+            -17.5,
+            6.0
+          ],
+          "size": [
+            4,
+            125,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -47,
+            -17.5,
+            6.0
+          ],
+          "size": [
+            4,
+            125,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "vung": {
+        "giua": {
+          "x": 22.5,
+          "y": -17.5
+        },
+        "dungGiua": {
+          "x": 22.5,
+          "y": -17.5
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -16.5,
+            97,
+            6.0
+          ],
+          "size": [
+            125,
+            4,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -16.5,
+            -57,
+            6.0
+          ],
+          "size": [
+            125,
+            4,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            44,
+            20.0,
+            6.0
+          ],
+          "size": [
+            4,
+            150,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -77,
+            20.0,
+            6.0
+          ],
+          "size": [
+            4,
+            150,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "vung": {
+        "giua": {
+          "x": -16.5,
+          "y": 20.0
+        },
+        "dungGiua": {
+          "x": -16.5,
+          "y": 20.0
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            22.5,
+            57,
+            6.0
+          ],
+          "size": [
+            133,
+            4,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            22.5,
+            -92,
+            6.0
+          ],
+          "size": [
+            133,
+            4,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            87,
+            -17.5,
+            6.0
+          ],
+          "size": [
+            4,
+            145,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -42,
+            -17.5,
+            6.0
+          ],
+          "size": [
+            4,
+            145,
+            12
+          ],
+          "color": "#CFD8DC",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "vung": {
+        "giua": {
+          "x": 22.5,
+          "y": -17.5
+        },
+        "dungGiua": {
+          "x": 22.5,
+          "y": -17.5
+        }
+      }
+    }
+  ],
+  "vung": {
+    "giua": {
+      "x": 0,
+      "y": 0,
+      "rong": 16,
+      "dai": 16,
+      "ten": "giữa phòng",
+      "tenEn": "middle of the room",
+      "an": true
+    },
+    "dungGiua": {
+      "x": 0,
+      "y": 0,
+      "rong": 7,
+      "dai": 7,
+      "ten": "đúng tâm phòng",
+      "tenEn": "exact centre of the room",
+      "an": true
+    }
+  },
+  "deBai": "Người thợ cần treo một chiếc đèn ở **chính giữa** căn phòng hình chữ nhật, và nhờ robot đánh dấu chỗ đó. Mỗi lần bấm Chạy, phòng có **kích thước khác** và robot đứng ở **một chỗ khác** trong phòng. Tâm phòng không được đánh dấu.\n\nRobot chỉ có một mắt **siêu âm** ở mũi. Hãy cho nó đo tới các vách, tính toán, rồi tự đi tới **tâm phòng**.\n\nThử làm với một chiều trước: đo vách phía trước, quay lưng đo vách phía sau. Robot phải đi bao nhiêu để cách đều hai vách?",
+  "nguyenLi": "Gọi khoảng cách tới vách trước là **a**, tới vách sau là **b**. Ở chính giữa, hai khoảng cách bằng nhau và bằng **trung bình cộng** (a + b) : 2. Robot đang cách vách sau b, nên phải đi về phía vách sau một đoạn b − (a + b) : 2 = **(b − a) : 2**. Kết quả âm nghĩa là đi ngược lại, robot sẽ tự lùi.\n\nLàm một lần cho chiều dài, một lần cho chiều rộng là tới tâm. Hai chiều vuông góc nhau nên **độc lập**: đi dọc không làm đổi khoảng cách tới hai vách bên. Trong vật lí, ta cũng tách chuyển động ném ngang thành hai phương để tính riêng.\n\nPhép trừ còn có một cái lợi. Mắt siêu âm nằm ở mũi chứ không ở tâm xe, nên cả a và b đều thiếu đi cùng một đoạn. Khi lấy b − a, hai phần thiếu đó **triệt tiêu**. Các nhà đo lường gọi đây là phép đo **vi sai**, dùng để khử sai số chung.\n\nNói với học sinh: hai bạn chia kẹo, bạn này 10 viên, bạn kia 4 viên. Chênh nhau 6 viên, nên chỉ cần đưa sang **một nửa phần chênh**, 3 viên, là bằng nhau.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "giua",
+      "moTa": "Dừng ở giữa phòng (lệch tối đa 8 cm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Dừng ở giữa phòng"
+    },
+    {
+      "moTa": "Đúng tâm phòng (lệch tối đa 3,5 cm), không chạm vách",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "dungGiua"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 5 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 5
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Vách trước cách 80, vách sau cách 40. Robot phải đi về phía nào và đi bao nhiêu để cách đều hai vách?",
+    {
+      "noiDung": "Đặt **a** = khoảng cách, quay phải 180 độ, lúc này khoảng cách đo được là b. Đi tới (khoảng cách − a) : 2.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 5 khối: **lặp lại 2 lần** { đặt **a** = khoảng cách; quay phải 180; đi tới **((khoảng cách − a) : 2)**; quay phải 90 }.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}

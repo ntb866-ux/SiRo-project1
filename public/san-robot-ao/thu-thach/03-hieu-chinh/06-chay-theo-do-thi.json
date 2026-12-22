@@ -1,0 +1,171 @@
+{
+  "tieuDe": "Chạy theo đồ thị",
+  "tieuDeEn": "Drive the graph",
+  "thuTu": 60,
+  "san": "do-thi-quang-duong",
+  "anhBai": "san/do-thi-quang-duong/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "thoiGian",
+    "tien",
+    "tocDo"
+  ],
+  "viTriBatDau": {
+    "x": 90,
+    "y": -60,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        68,
+        -60,
+        3.0
+      ],
+      "size": [
+        6,
+        6,
+        6
+      ],
+      "color": "#FB8C00",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -100,
+        -60,
+        2.5
+      ],
+      "size": [
+        5,
+        5,
+        5
+      ],
+      "color": "#FB8C00",
+      "physicsOptions": false
+    }
+  ],
+  "chuyenDong": [
+    {
+      "vatThe": 0,
+      "diem": [
+        [
+          0,
+          68,
+          -60,
+          0
+        ],
+        [
+          4,
+          68,
+          0,
+          0
+        ],
+        [
+          7,
+          68,
+          0,
+          0
+        ],
+        [
+          9,
+          68,
+          40,
+          0
+        ],
+        [
+          13,
+          68,
+          -20,
+          0
+        ]
+      ]
+    },
+    {
+      "vatThe": 1,
+      "diem": [
+        [
+          0,
+          -100,
+          -60,
+          0
+        ],
+        [
+          4,
+          -52,
+          0,
+          0
+        ],
+        [
+          7,
+          -16,
+          0,
+          0
+        ],
+        [
+          9,
+          8,
+          40,
+          0
+        ],
+        [
+          13,
+          56,
+          -20,
+          0
+        ]
+      ]
+    }
+  ],
+  "chuyenDongTheoXe": true,
+  "deBai": "Trên sân có vẽ một **đồ thị**: trục ngang là thời gian t (giây), trục đứng là vị trí s (cm) của robot trên làn chạy bên phải. Thang đo của đồ thị và của làn chạy **bằng nhau**.\n\nHãy cho robot chạy **đúng như đồ thị**. Khi robot bắt đầu lăn bánh, một khối cam chạy dọc đồ thị và một khối cam nữa chạy cạnh làn. Robot phải đi ngang hàng với nó suốt **13 giây**.\n\nĐồ thị có bốn đoạn. Với mỗi đoạn, hãy đọc: robot đi mấy xentimét, trong mấy giây, tới hay lùi? Dùng khối **chạy bánh trái … % bánh phải … %** và khối **chờ**. Với xe này, **1 %** cho tốc độ khoảng **0,58 cm/s**.",
+  "nguyenLi": "Trên đồ thị vị trí theo thời gian, **độ dốc là vận tốc**: v = Δs/Δt.\n\nĐoạn 1: 60 cm trong 4 s, v = **15 cm/s**. Đoạn 2: nằm ngang, Δs = 0 nên robot **đứng yên**, dù thời gian vẫn trôi. Đoạn 3 dốc hơn: 40 cm trong 2 s, v = **20 cm/s**. Đoạn 4 dốc xuống: −60 cm trong 4 s, v = **−15 cm/s**, dấu trừ nghĩa là chạy **lùi**.\n\nTốc độ xe tỉ lệ với phần trăm công suất, nên muốn 15 cm/s thì đặt 15 : 0,58 ≈ 26 %, muốn 20 cm/s thì đặt khoảng 34 %. Tại các chỗ gãy, đồ thị đòi vận tốc đổi ngay lập tức, nghĩa là gia tốc lớn vô hạn. Robot thật cần một thời gian ngắn để tăng tốc và hãm, nên luôn lệch một chút ở đó.\n\nNói với học sinh: đồ thị này không phải hình con đường. Robot chỉ chạy lên xuống trên một đường thẳng. Đồ thị là cuốn nhật kí ghi \"giây này đang ở đâu\": dốc đứng là đi nhanh, nằm ngang là đứng nghỉ, dốc xuống là quay về.",
+  "mucTieu": [
+    {
+      "loai": "baoSatVat",
+      "vatThe": 0,
+      "saiSo": 12,
+      "phanTram": 90
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Bám đồ thị, lệch không quá 12 cm trong 90 % thời gian"
+    },
+    {
+      "moTa": "Bám sát hơn: lệch không quá 6 cm trong 90 % thời gian",
+      "dieuKien": [
+        {
+          "loai": "baoSatVat",
+          "vatThe": 0,
+          "saiSo": 6,
+          "phanTram": 90
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 9 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 9
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Lấy ngón tay di theo đồ thị từ trái sang phải và đếm giây. Lúc nào ngón tay đi ngang? Lúc đó robot làm gì?",
+    {
+      "noiDung": "Tính vận tốc từng đoạn bằng s chia t, rồi chia cho 0,58 để ra số phần trăm. Đoạn cuối dốc xuống nên số phần trăm là số âm.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 9 khối: chạy bánh 26 26, chờ 4 giây; dừng, chờ 3 giây; chạy bánh 34 34, chờ 2 giây; chạy bánh −26 −26, chờ 4 giây; dừng.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 40
+}

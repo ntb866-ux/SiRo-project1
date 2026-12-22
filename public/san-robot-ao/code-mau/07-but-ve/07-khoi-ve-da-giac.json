@@ -1,0 +1,94 @@
+{
+  "bai": "07-but-ve/07-khoi-ve-da-giac",
+  "tenXe": "Xe vẽ: bút ở tâm quay và con quay",
+  "giaiThichXe": "Bút vẽ cắm ngay dưới điểm giữa trục hai bánh, là tâm quay của xe, nên khi quay tại chỗ ngòi bút đứng yên và góc của hình vẽ nhọn. Con quay trên nắp mạch chủ giúp đi thẳng, quay đúng góc.",
+  "xe": {
+    "but": true,
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#4527a0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "goi",
+      "đa giác",
+      3,
+      40
+    ],
+    [
+      "di",
+      60
+    ],
+    [
+      "goi",
+      "đa giác",
+      4,
+      30
+    ],
+    [
+      "di",
+      60
+    ],
+    [
+      "goi",
+      "đa giác",
+      6,
+      24
+    ],
+    [
+      "dinhNghia",
+      "đa giác",
+      [
+        [
+          "but"
+        ],
+        [
+          "lap",
+          [
+            "bien",
+            "n"
+          ],
+          [
+            [
+              "di",
+              [
+                "bien",
+                "canh"
+              ]
+            ],
+            [
+              "trai",
+              [
+                "/",
+                360,
+                [
+                  "bien",
+                  "n"
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "nhacBut"
+        ]
+      ],
+      [
+        "n",
+        "canh"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"đa giác\" nhận số cạnh n và độ dài cạnh, lặp n lần \"đi một cạnh, quay trái 360 : n độ\". Chương trình chính gọi khối đó ba lần với ba cặp số, giữa hai lần gọi đi 60 cm khi bút đã nhấc.",
+  "sao": 3
+}

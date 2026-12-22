@@ -38,6 +38,10 @@ const ANH = [
 ];
 
 (async () => {
+  // Bài mới: ghi góc chụp vào tệp riêng scripts/san/goc-chup/<tên>.json (mảng các dòng như ANH),
+  // đừng thêm vào ANH, để các PR thêm bài không xung đột nhau.
+  const THU = path.join(__dirname, 'goc-chup');
+  for (const tep of fs.readdirSync(THU).sort()) ANH.push(...JSON.parse(fs.readFileSync(path.join(THU, tep), 'utf8')));
   const chon = process.argv.slice(2);
   const tam = fs.mkdtempSync(path.join(os.tmpdir(), 'thumb-'));
   for (const s of ANH) {

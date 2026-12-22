@@ -1,0 +1,50 @@
+{
+  "bai": "02-vong-lap/03-go-loi-xe-tuoi-hoa",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#2e7d32"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      3,
+      [
+        [
+          "phai",
+          45
+        ],
+        [
+          "di",
+          36
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          36
+        ],
+        [
+          "phai",
+          45
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp đi một chữ V nằm ngang: quay phải 45°, đi 36 cm tới luống hoa bên phải, quay trái 90°, đi 36 cm tới luống bên trái, rồi quay phải 45° để nhìn lại lên trên. Lặp 3 lần là đủ sáu luống.",
+  "sao": 3
+}

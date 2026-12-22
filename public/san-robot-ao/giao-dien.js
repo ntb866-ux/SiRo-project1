@@ -164,6 +164,9 @@ var sanRobotAo = new function() {
     '#sra-goc_quay#': { en: 'heading (degrees) read by %1', vi: 'góc quay (độ) đo bởi %1' },
     '#sra-goc_quay_tooltip#': { en: 'How many degrees the robot has turned. Turning right increases it', vi: 'Robot đã quay được bao nhiêu độ. Quay phải thì số tăng' },
     '#sra-dat_lai_goc#': { en: 'reset heading of %1 to 0', vi: 'đặt lại góc quay của %1 về 0' },
+    '#sra-dong_ho#': { en: 'timer (seconds)', vi: 'đồng hồ (giây)' },
+    '#sra-dong_ho_tooltip#': { en: 'Seconds since the program started, or since the timer was last reset', vi: 'Số giây tính từ lúc chương trình bắt đầu, hoặc từ lần đặt lại đồng hồ gần nhất' },
+    '#sra-dat_lai_dong_ho#': { en: 'reset timer to 0', vi: 'đặt lại đồng hồ về 0' },
     '#sra-cam#': { en: 'orange', vi: 'cam' },
     '#sra-tim#': { en: 'purple', vi: 'tím' },
     '#sra-hong#': { en: 'pink', vi: 'hồng' },
@@ -500,6 +503,14 @@ var sanRobotAo = new function() {
         args0: [{ type: 'field_cam_bien', name: 'CONG', nhom: 'gyro' }],
         previousStatement: null, nextStatement: null, style: 'sra_cam_bien',
       },
+      {
+        type: 'sra_dong_ho', message0: '#sra-dong_ho#',
+        output: 'Number', style: 'sra_cam_bien', tooltip: '#sra-dong_ho_tooltip#',
+      },
+      {
+        type: 'sra_dat_lai_dong_ho', message0: '#sra-dat_lai_dong_ho#',
+        previousStatement: null, nextStatement: null, style: 'sra_cam_bien',
+      },
     ];
   };
 
@@ -812,6 +823,12 @@ var sanRobotAo = new function() {
           : uyQuyen(gen, 'reset_gyro', { port: cb.cong })(block);
         return ma + 'sra_dong_bo_huong()\n';
       },
+      sra_dong_ho: function() {
+        return ['(time.time() - sra[\'moc_gio\'])', Blockly.Python.ORDER_ATOMIC];
+      },
+      sra_dat_lai_dong_ho: function() {
+        return 'sra[\'moc_gio\'] = time.time()\n';
+      },
     };
   };
 
@@ -819,7 +836,7 @@ var sanRobotAo = new function() {
   this.maDauEv3dev = function(k) {
     return (
       '# San Robot Ao: lenh co ban (di, quay, dung)\n' +
-      'sra = {\'toc_do\': 50}\n' +
+      'sra = {\'toc_do\': 50, \'moc_gio\': time.time()}\n' +
       'SRA_BANH_CM = ' + k.banh + '  # duong kinh banh xe\n' +
       'SRA_TRUC_CM = ' + k.truc + '  # khoang cach giua hai banh\n' +
       '\n' +
@@ -882,7 +899,8 @@ var sanRobotAo = new function() {
     return (
       '# San Robot Ao: lenh co ban (di, quay, dung)\n' +
       'import math\n' +
-      'sra = {\'toc_do\': 50}\n' +
+      'import time\n' +
+      'sra = {\'toc_do\': 50, \'moc_gio\': time.time()}\n' +
       'SRA_BANH_CM = ' + k.banh + '  # duong kinh banh xe\n' +
       'SRA_TRUC_CM = ' + k.truc + '  # khoang cach giua hai banh\n' +
       '\n' +
@@ -1030,7 +1048,9 @@ var sanRobotAo = new function() {
         '<block type="sra_thay_mau"></block>' +
         '<block type="sra_dang_cham"></block>' +
         '<block type="sra_goc_quay"></block>' +
-        '<block type="sra_dat_lai_goc"></block>'
+        '<block type="sra_dat_lai_goc"></block>' +
+        '<block type="sra_dong_ho"></block>' +
+        '<block type="sra_dat_lai_dong_ho"></block>'
       , 'id="sraCamBien"') +
       danhMuc(i18n.get('#blk-control#'), 'dieu_khien',
         '<block type="sleep"><field name="units">SECONDS</field>' + soBong('seconds', 1) + '</block>' +

@@ -1,0 +1,75 @@
+{
+  "bai": "03-cam-bien-cham-khoang-cach/11-sung-ban-toc-do",
+  "tenXe": "Xe siêu âm mũi",
+  "giaiThichXe": "Một siêu âm trên giá phía mũi nhìn vào đuôi xe đua. Con quay trên nắp giúp quay đúng 90° để đi dọc cây thước.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#37474f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "datBien",
+      "d1",
+      [
+        "kc"
+      ]
+    ],
+    [
+      "nghi",
+      2
+    ],
+    [
+      "datBien",
+      "v",
+      [
+        "/",
+        [
+          "-",
+          [
+            "kc"
+          ],
+          [
+            "bien",
+            "d1"
+          ]
+        ],
+        2
+      ]
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      [
+        "*",
+        [
+          "bien",
+          "v"
+        ],
+        6
+      ]
+    ]
+  ],
+  "giaiThichCode": "Đo hai lần cách nhau 2 giây, lấy phần tăng thêm chia 2 ra tốc độ. Trên thước mỗi cm/s dài 6 cm nên đi v × 6 cm.",
+  "sao": 3
+}

@@ -1,0 +1,44 @@
+{
+  "bai": "01-di-chuyen/07-tau-ve-cang-canh-huyen",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "di",
+      100
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      75
+    ],
+    [
+      "phai",
+      127
+    ],
+    [
+      "di",
+      125
+    ]
+  ],
+  "giaiThichCode": "Hai cạnh góc vuông là 100 và 75 cm nên cạnh huyền dài 125 cm. Góc trong tại phao thứ hai khoảng 53°, góc cần quay là 180° − 53° = 127°.",
+  "sao": 3
+}

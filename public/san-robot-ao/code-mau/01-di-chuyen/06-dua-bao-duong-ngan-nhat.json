@@ -1,0 +1,66 @@
+{
+  "bai": "01-di-chuyen/06-dua-bao-duong-ngan-nhat",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#c62828"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      80
+    ],
+    [
+      "lui",
+      80
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      80
+    ],
+    [
+      "lap",
+      2,
+      [
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          40
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          40
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Ghé nhà lẻ loi ở góc dưới trái trước, lùi về (khỏi phải quay đầu), rồi đi lên qua hai nhà. Hai nhà cuối nằm chéo như bậc thang nên lặp lại 2 lần \"phải 40, lên 40\". Tổng cộng 400 cm.",
+  "sao": 3
+}

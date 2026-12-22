@@ -235,6 +235,18 @@ SRA.chuyenDong = new function() {
       }
     },
 
+    // Cả lượt chạy, tâm robot đi tổng cộng không quá cm (quay tại chỗ không tính)
+    quangDuongToiDa: {
+      moTa: function(dk) {
+        return sraT('Tổng quãng đường không quá ' + gon(dk.cm) + ' cm', 'Travel no more than ' + gon(dk.cm) + ' cm in total');
+      },
+      kiemTra: function(dk) {
+        let v = soDo().quangDuong || 0;
+        let dat = v <= dk.cm;
+        return { dat: dat, lyDo: sraT('Robot đi tổng cộng ' + so(v, 0) + ' cm' + (dat ? '.' : ', cần không quá ' + gon(dk.cm) + ' cm.'), 'The robot travelled ' + so(v, 0) + ' cm in total' + (dat ? '.' : ', at most ' + gon(dk.cm) + ' cm allowed.')) };
+      }
+    },
+
     // Lúc dừng, robot lệch khỏi đường thẳng xuất phát không quá cm
     lechNgangToiDa: {
       moTa: function(dk) {
