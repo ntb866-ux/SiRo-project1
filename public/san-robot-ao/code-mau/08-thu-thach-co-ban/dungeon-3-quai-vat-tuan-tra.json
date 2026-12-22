@@ -1,0 +1,55 @@
+{
+  "bai": "08-thu-thach-co-ban/dungeon-3-quai-vat-tuan-tra",
+  "tenXe": "Xe siêu âm mũi",
+  "giaiThichXe": "Một siêu âm trên giá phía mũi nhìn thẳng ra trước. Từ ô xuất phát, nó thấy quái vật khi quái vật đứng giữa đường. Con quay trên nắp giúp xe đi thẳng.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ad1457"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "cho",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        40
+      ]
+    ],
+    [
+      "cho",
+      [
+        ">",
+        [
+          "kc"
+        ],
+        40
+      ]
+    ],
+    [
+      "di",
+      100
+    ]
+  ],
+  "giaiThichCode": "Chờ tới khi thấy quái vật chắn trước mặt, rồi chờ tới khi nó vừa đi khỏi. Lúc đó đường còn trống khoảng 5 giây, đủ để đi hết 100 cm.",
+  "sao": 3
+}

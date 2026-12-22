@@ -27,6 +27,9 @@ const ROBOT = process.env.SIRO_ROBOT ? '&robot=' + process.env.SIRO_ROBOT : '';
 // Viết lời giải vào tệp riêng scripts/thu-thach/loi-giai/<chặng>/<bài>.js:
 //   module.exports = [ { ten: 'đúng', sao: 3, ma: [['di', 100]] }, … ];
 // Lệnh tự đọc mọi tệp trong thư mục đó.
+// Cần khối mà danh sách trên không có (biến trong phép tính, khối tự tạo, động cơ…): thay `ma` bằng `mau`,
+// viết theo cách viết gọn của code mẫu (public/san-robot-ao/core/code-mau.js).
+const codeMau = require('../../public/san-robot-ao/core/code-mau.js');
 const CA = {
   '01-di-chuyen/01-tien-toi-o-dich': [
     { ten: 'đúng', sao: 3, ma: [['di', 100]] },
@@ -240,7 +243,7 @@ function xml(ds) {
         blockly.loadXmlText(x);
         filesManager.modified = false;
         SRA.ketQuaCuoi = null;
-      }, xml(ca.ma));
+      }, ca.mau ? codeMau.xml(ca.mau) : xml(ca.ma));
       await page.waitForTimeout(800);
       await page.evaluate(() => SRA.chay());
       await page.waitForFunction(() => SRA.ketQuaCuoi, null, { timeout: 300000, polling: 500 });

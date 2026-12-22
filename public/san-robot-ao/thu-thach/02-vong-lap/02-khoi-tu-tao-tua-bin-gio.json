@@ -1,0 +1,154 @@
+{
+  "tieuDe": "Ba tua-bin gió",
+  "tieuDeEn": "Three wind turbines",
+  "thuTu": 20,
+  "san": "canh-dong-gio",
+  "anhBai": "san/canh-dong-gio/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -50,
+    "y": -37.5,
+    "goc": 0
+  },
+  "hinhMau": {
+    "tuaBin": {
+      "buoc": [
+        [
+          "lap",
+          3,
+          [
+            [
+              "di",
+              25
+            ],
+            [
+              "lui",
+              25
+            ],
+            [
+              "phai",
+              120
+            ]
+          ]
+        ],
+        [
+          "nhac"
+        ],
+        [
+          "di",
+          75
+        ],
+        [
+          "ha"
+        ],
+        [
+          "lap",
+          3,
+          [
+            [
+              "di",
+              25
+            ],
+            [
+              "lui",
+              25
+            ],
+            [
+              "phai",
+              120
+            ]
+          ]
+        ],
+        [
+          "nhac"
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          100
+        ],
+        [
+          "ha"
+        ],
+        [
+          "lap",
+          3,
+          [
+            [
+              "di",
+              25
+            ],
+            [
+              "lui",
+              25
+            ],
+            [
+              "phai",
+              120
+            ]
+          ]
+        ],
+        [
+          "nhac"
+        ]
+      ],
+      "mau": "#6f8f7a"
+    }
+  },
+  "deBai": "Trên cánh đồng có **ba tua-bin gió** giống hệt nhau, mỗi cái có 3 cánh dài **25 cm**, hai cánh kề nhau tạo góc **120°**. Robot đang đứng ở trục của tua-bin thứ nhất, nhìn lên trên. Tua-bin thứ hai ở phía trước **75 cm**. Từ đó **quay phải** và đi **100 cm** là tới tua-bin thứ ba.\n\nVẽ đủ ba tua-bin. Vì đoạn đường giữa các tua-bin khác nhau, một vòng lặp không gói được cả bài. Hãy dạy robot một lệnh mới: vào nhóm **Khối của tôi**, tạo khối **tua-bin**, đặt các lệnh vẽ một tua-bin vào đó, rồi **gọi** nó ba lần.\n\nNhớ **nhấc bút** khi đi từ chỗ này sang chỗ kia.",
+  "nguyenLi": "Khối tự tạo (hàm, chương trình con) đặt tên cho một nhóm lệnh để dùng lại ở nhiều chỗ. Vòng lặp chỉ dùng được khi các lần lặp nối tiếp nhau và **giống nhau hoàn toàn**; hàm dùng được cả khi giữa các lần gọi có việc khác xen vào.\n\nĐể ghép được ở mọi chỗ, hàm nên **trả robot về trạng thái lúc đầu**: đúng chỗ cũ, đúng hướng cũ, bút đã nhấc. Mỗi cánh đi tới 25 cm rồi lùi 25 cm nên độ dời bằng 0. Ba lần quay 120° cộng lại là 360° nên hướng không đổi. Nhờ vậy, nơi gọi không cần biết bên trong hàm làm gì.\n\nTua-bin gió thật cũng đặt ba cánh cách đều 120°. Ba vectơ dài bằng nhau, lệch nhau 120° thì có **tổng bằng 0**, nên trọng tâm của bộ cánh nằm đúng trên trục và trục không bị lắc khi quay.\n\nNói với học sinh: bạn khắc con dấu một lần rồi đóng lên giấy bao nhiêu chỗ cũng được. Muốn đổi hình, bạn chỉ sửa con dấu, không phải sửa từng chỗ đã đóng.",
+  "mucTieu": [
+    {
+      "loai": "veGiongMau",
+      "mau": "tuaBin",
+      "saiSo": 4,
+      "phu": 90,
+      "chinhXac": 90,
+      "moTa": "Vẽ chồng khít lên ba tua-bin"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Vẽ được ba tua-bin, không có nét thừa"
+    },
+    {
+      "moTa": "Tạo khối riêng và gọi nó ít nhất 3 lần",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn",
+            "procedures_callreturn"
+          ],
+          "toiThieu": 3,
+          "tenKhoi": "gọi khối tự tạo"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 12 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 12
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Vẽ một tua-bin trước đã. Mỗi cánh: đi tới rồi lùi về trục. Ba cánh cách đều thì mỗi lần quay bao nhiêu độ?",
+    {
+      "noiDung": "Khối **tua-bin** gồm: hạ bút; lặp 3 lần { đi tới 25, lùi 25, quay phải 120 }; nhấc bút. Vẽ xong, robot đứng đúng trục và nhìn đúng hướng cũ.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Chương trình chính: **tua-bin**; đi 75; **tua-bin**; quay phải 90, đi 100; **tua-bin**.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 180
+}

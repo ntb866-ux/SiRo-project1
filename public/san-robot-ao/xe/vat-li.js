@@ -571,6 +571,30 @@ var SRAXeVatLi = (function() {
     function quetVatTu() {
       vatTu = scene.meshes.filter((m) => m.isMagnetic && m.physicsImpostor && m.physicsImpostor.physicsBody && m.physicsImpostor.mass > 0);
     }
+    // Ma sát ở mặt nam châm. Lực giữ ở trên chỉ vừa đủ treo vật, nên bộ giải gần như không có phản lực để sinh
+    // ma sát và vật treo trượt khỏi nam châm khi xe tăng tốc. Nam châm thật ép vật bằng cả lực hút Fh, mặt tiếp
+    // xúc chịu được lực trượt tới μ·Fh và mômen tới khoảng μ·Fh·r, mặt vật tự xoay cho áp phẳng vào mặt hút. Phản lực đặt lại lên vật mang nam châm.
+    const MU_NC = 0.3, R_NC = 1;
+    function maSatMatHut(nc, m, b, pB, q, n, Fh, h) {
+      let kl = m.physicsImpostor.mass, e = m.getBoundingInfo().boundingBox.extendSize;
+      let wB = docVanTocGoc(b), r = V.tru(q, pB);
+      let vB = V.cong(docVanToc(b), V.co(wB, r));
+      let dv = V.tru(vanTocDiem(nc.me.body, nc.me.com, q), vB);
+      let vt = V.tru(dv, V.nhan(n, V.cham(dv, n)));                        // phần trượt trong mặt hút
+      let F = V.nhan(vt, 0.25 * kl / h), lon = V.dai(F), toiDa = MU_NC * Fh;
+      if (lon > toiDa) F = V.nhan(F, toiDa / lon);
+      let I = kl * (e.x * e.x + e.y * e.y + e.z * e.z) * 2 / 9;             // quán tính trung bình của khối hộp
+      let qB = docQuay(b), mat = [[1, 0, 0], [0, 1, 0], [0, 0, 1]].map((t) => Q.quay(qB, t))
+        .reduce((a, t) => Math.abs(V.cham(t, n)) > Math.abs(V.cham(a, n)) ? t : a);
+      if (V.cham(mat, n) > 0) mat = V.nhan(mat, -1);                        // mặt vật đang áp vào nam châm, hướng ra ngoài
+      let M = V.cong(V.nhan(V.tru(docVanTocGoc(nc.me.body), wB), 0.25 * I / h), V.nhan(V.co(mat, V.nhan(n, -1)), 900 * I)), Ml = V.dai(M), Mt = toiDa * R_NC;
+      if (Ml > Mt) M = V.nhan(M, Mt / Ml);
+      let f = bv(F), rel = bv(r), mo = bv(M);
+      b.applyForce(f, rel); b.applyTorque(mo);
+      let fn = bv(V.nhan(F, -1)), reln = bv(V.tru(q, viTriVat(nc.me.body))), mn = bv(V.nhan(M, -1));
+      nc.me.body.applyForce(fn, reln); nc.me.body.applyTorque(mn);
+      [f, rel, mo, fn, reln, mn].forEach((x) => Ammo.destroy(x));
+    }
     if (this.namCham.length) this.truocBuoc.push(function(h) {
       if (self.thoiGian - lanQuet > 0.25) { quetVatTu(); lanQuet = self.thoiGian; }
       for (let nc of self.namCham) {
@@ -600,6 +624,7 @@ var SRAXeVatLi = (function() {
           b.activate(); b.applyForce(f, rel); Ammo.destroy(f); Ammo.destroy(rel);
           let fn = bv(V.nhan(huong, -F)), reln = bv(V.tru(mat, pMe));
           nc.me.body.applyForce(fn, reln); Ammo.destroy(fn); Ammo.destroy(reln);
+          if (d < 0.3) maSatMatHut(nc, m, b, pB, q, n, F0 * Math.pow(NC.a / (NC.a + d), 4), h);
           nc.vatHut.push({ mesh: m, d: d, F: F });
         }
       }

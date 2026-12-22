@@ -1,0 +1,299 @@
+{
+  "worldName": "custom",
+  "tenSan": "Con đường hình số 8",
+  "moTaSan": "Mười lăm ô 25 cm treo trên vực, xếp thành hai vòng vuông cạnh 50 cm chung một góc. Gốc tọa độ (0, 0) ở ô chung, cũng là ô xuất phát.",
+  "options": {
+    "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+    "groundType": "box",
+    "imageScale": 1,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": false,
+    "groundFriction": 1,
+    "groundRestitution": 0,
+    "timer": "none",
+    "startPos": "center",
+    "objects": [
+      {
+        "type": "box",
+        "position": [
+          0,
+          25,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          50,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          25,
+          50,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          50,
+          50,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          50,
+          25,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          50,
+          0,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          25,
+          0,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          -25,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          -50,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -25,
+          -50,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -50,
+          -50,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -50,
+          -25,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -50,
+          0,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -25,
+          0,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-5b/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      }
+    ]
+  }
+}

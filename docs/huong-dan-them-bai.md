@@ -58,6 +58,10 @@ Bài mẫu đầy đủ: [`thu-thach/01-di-chuyen/01-tien-toi-o-dich.json`](../p
 | `cong` | không | Ô nút mở cổng: `[{ "vung": "nut", "vatThe": 0 }]`. Lần đầu robot vào vùng thì vật thể thứ 0 trong `vatThe` của bài (cánh cổng) thôi chặn đường và chìm xuống. Xem [`core/cong-va-vat-pham.js`](../public/san-robot-ao/core/cong-va-vat-pham.js) và bài `08-thu-thach-co-ban/dungeon-4-…`. |
 | `vatPham` | không | Vật phẩm nhặt được: `[{ "vung": "xu1", "vatThe": 0 }]`. Vật thể xoay tại chỗ, robot vào vùng thì nó biến mất. Chấm "nhặt đủ" bằng `quaCacVung`. Vật phẩm ghi `"physicsOptions": false`. Xem bài `08-thu-thach-co-ban/loops-5-…`. |
 | `meCung` | không | Mê cung ngẫu nhiên có mã số: `{ "cot": 5, "hang": 5, "o": 40, "soBan": 100 }`, khung tự dựng `bienThe`. Thêm `&meCung=37` vào địa chỉ thì luôn ra mê cung số 37 (cả lớp cùng một mê cung). Tệp code mẫu ghi `"thuBan": [0, 4, …]` để lệnh kiểm tra chỉ thử vài bản. Xem [`core/me-cung-ngau-nhien.js`](../public/san-robot-ao/core/me-cung-ngau-nhien.js). |
+| `chuyenDong` | không | Vật thể tự di chuyển: `[{ "vatThe": 0, "diem": [[0, 50, 50, 180], [3, 0, 50, 180]], "lap": true, "lechPha": 2 }]`, mỗi điểm là `[giây, x, y, góc]`. Mỗi `bienThe` ghi đè được để đổi nhịp. Vật thể ghi `"physicsOptions": "fixed"`. Xem [`core/vat-chuyen-dong.js`](../public/san-robot-ao/core/vat-chuyen-dong.js), bài `08-thu-thach-co-ban/dungeon-3-…` và `03-cam-bien-cham-khoang-cach/08-xe-bam-duoi`. |
+| `ketThucSauGiay` | không | Lượt chạy tự kết thúc và được chấm sau chừng đó giây, dùng cho bài có khối "lặp mãi" không có đích. |
+| `den` | không | Đèn giao thông: `[{ "vatThe": [0, 2], "vung": "quaDuong1", "xanhLuc": [4, 9] }]`. Các vật thể đỏ, tới giây `xanhLuc` thì chuyển xanh (mảng hai số: chọn ngẫu nhiên). Chấm bằng `khongVuotDenDo`. Xem bài `03-cam-bien-mau/09-den-giao-thong`. |
+| `sieuAmThayHop` | không | `true`: siêu âm thấy hộp bao của các mô hình (xe hơi…) thay cho vỏ cong của chúng, vì vỏ cong làm lệch tiếng vọng. |
 | `anhBai` | nên có | Ảnh nhỏ hiện trên trang chọn bài, đường dẫn tính từ `san-robot-ao/`, ví dụ `san/gears-loops-5/thumb.png`. Ảnh phải là **xe lắp mô-đun trên sân của chính bài đó**: thêm một dòng góc chụp vào `scripts/san/chup-thumb-bai.js` rồi chạy lệnh đó. |
 
 ## 4. Điều kiện và cách chấm sao
@@ -89,6 +93,9 @@ Các loại điều kiện (`loai`) có sẵn, dùng được cả trong `mucTie
 | `thoiGianDuoi` | `giay` | Thời gian chạy không quá số giây. |
 | `soKhoiToiDa` | `khoi` | Số khối lệnh không quá `khoi`. Không tính khối mũ "When Started" và khối số/phép toán gắn bên trong. Học sinh viết Python thì điều kiện này không đạt. |
 | `huongCuoi` | `goc`, `saiSo` (mặc định 10) | Lúc kết thúc, robot quay mặt về hướng `goc` ± `saiSo` độ. |
+| `giuKhoangCach` | `vatThe`, `tu`, `den`, `tuGiay`, `phanTram` | Khe hở giữa mũi xe và đuôi vật chuyển động (`chuyenDong`) nằm trong `tu` đến `den` cm ít nhất `phanTram` % thời gian, tính từ giây `tuGiay`. Mã: `core/vat-chuyen-dong.js`. |
+| `khongVuotDenDo` | | Robot không vào vùng sau đèn (`den`) khi đèn còn đỏ. |
+| `vatTheNhacCao` | `vatThe`, `cao` | Có lúc vật thể được nhấc lên ít nhất `cao` cm so với lúc đầu. Dùng trong `sao`. |
 | `giuHuong` | `saiSo` (mặc định 10), `goc` (không bắt buộc) | Suốt lượt chạy (mọi khung hình), thân xe lệch khỏi hướng `goc` (không ghi thì hướng lúc xuất phát) không quá `saiSo` độ. Quay đi rồi quay về vẫn không đạt. Dùng cho bài xe mecanum (đi ngang, đi chéo mà không quay thân). Mã: `core/giu-huong.js`. |
 | `vatTheRaKhoiVong` | `vatThe` (số thứ tự trong `vatThe` của bài, vật của phiên bản sân nối tiếp sau; số hoặc mảng), `tam` ([x, y], mặc định [0, 0]), `banKinh` | Lúc kết thúc, tâm vật cách `tam` xa hơn `banKinh` cm (bị đẩy ra khỏi võ đài). Vật đẩy được: `physicsOptions` là đối tượng có `mass`. Mã: `core/vat-the-day.js`. |
 | `vatTheTrongVung` | `vatThe`, `vung` | Lúc kết thúc, tâm mọi vật trong danh sách nằm trong vùng chữ nhật `vung`. |

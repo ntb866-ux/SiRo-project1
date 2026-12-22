@@ -1,0 +1,289 @@
+{
+  "tieuDe": "Sáu đồng xu trên hình số 8",
+  "tieuDeEn": "Six coins on a figure eight",
+  "thuTu": 68,
+  "nguonGoc": "Chuyển từ thử thách GEARS challenges_basic \"Loops: Repeat 5b\" (GPL v3).",
+  "san": "gears-loops-5b",
+  "anhBai": "san/gears-loops-5b/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "dayVuc": -15,
+  "khungNhin": {
+    "x": 0,
+    "y": 0,
+    "rong": 140,
+    "dai": 140
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        0,
+        25,
+        10
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/coin.gltf.glb",
+      "modelScale": 20,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        50,
+        50,
+        10
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/coin.gltf.glb",
+      "modelScale": 20,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        25,
+        0,
+        10
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/coin.gltf.glb",
+      "modelScale": 20,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        0,
+        -25,
+        10
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/coin.gltf.glb",
+      "modelScale": 20,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -50,
+        -50,
+        10
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/coin.gltf.glb",
+      "modelScale": 20,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -25,
+        0,
+        10
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/coin.gltf.glb",
+      "modelScale": 20,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "vatPham": [
+    {
+      "vung": "xu1",
+      "vatThe": 0
+    },
+    {
+      "vung": "xu2",
+      "vatThe": 1
+    },
+    {
+      "vung": "xu3",
+      "vatThe": 2
+    },
+    {
+      "vung": "xu4",
+      "vatThe": 3
+    },
+    {
+      "vung": "xu5",
+      "vatThe": 4
+    },
+    {
+      "vung": "xu6",
+      "vatThe": 5
+    }
+  ],
+  "vung": {
+    "xu1": {
+      "x": 0,
+      "y": 25,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đồng xu 1",
+      "tenEn": "coin 1",
+      "an": true
+    },
+    "xu2": {
+      "x": 50,
+      "y": 50,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đồng xu 2",
+      "tenEn": "coin 2",
+      "an": true
+    },
+    "xu3": {
+      "x": 25,
+      "y": 0,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đồng xu 3",
+      "tenEn": "coin 3",
+      "an": true
+    },
+    "xu4": {
+      "x": 0,
+      "y": -25,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đồng xu 4",
+      "tenEn": "coin 4",
+      "an": true
+    },
+    "xu5": {
+      "x": -50,
+      "y": -50,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đồng xu 5",
+      "tenEn": "coin 5",
+      "an": true
+    },
+    "xu6": {
+      "x": -25,
+      "y": 0,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đồng xu 6",
+      "tenEn": "coin 6",
+      "an": true
+    },
+    "nha": {
+      "x": 0,
+      "y": 0,
+      "rong": 25,
+      "dai": 25,
+      "ten": "ô xuất phát",
+      "tenEn": "start tile",
+      "mau": "lam"
+    }
+  },
+  "deBai": "Con đường treo trên vực có dạng **số 8**: hai vòng vuông, tâm hai góc kề nhau cách nhau **50 cm**, dính nhau ở một góc. Robot đứng ngay **góc chung**, mặt hướng **lên trên**. Trên đường có **6 đồng xu**.\n\nNhặt đủ sáu đồng xu mà không rơi, rồi dừng ở ô xuất phát (ô lam).\n\nThử tìm cách viết chỉ với **5 khối**. Gợi ý nằm ở câu hỏi: đi xong vòng thứ nhất, robot cần làm gì để vòng thứ hai **giống hệt** vòng thứ nhất?",
+  "nguyenLi": "Hình số 8 ở đây có **đối xứng tâm**: quay cả hình 180° quanh góc chung thì hình trùng với chính nó, vòng trên bên phải thành vòng dưới bên trái. Vì vậy nếu robot quay 180° tại góc chung, đường đi trước mặt nó giống hệt đường đi lúc đầu, và **cùng một đoạn chương trình** dùng lại được.\n\nChương trình có hai tầng lặp. Vòng lặp **trong** đi hết một hình vuông (4 lần). Vòng lặp **ngoài** làm việc đó 2 lần, mỗi lần kết thúc bằng một cú quay 180°. Số lần chạy của khối nằm trong cùng là **tích** 2 × 4 = 8. Tổng góc quay là 2 × (4 × 90° + 180°) = 1080°, đúng ba vòng, nên cuối cùng robot lại nhìn lên trên.\n\nNói với học sinh: một ngày trên đồng hồ có 24 lần kim phút quay hết vòng, mỗi vòng lại có 60 phút nhỏ. Vòng lặp nhỏ nằm trong vòng lặp lớn cũng như phút nằm trong giờ.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "xu1",
+        "xu2",
+        "xu3",
+        "xu4",
+        "xu5",
+        "xu6"
+      ],
+      "theoThuTu": false,
+      "moTa": "Nhặt đủ sáu đồng xu"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Nhặt đủ sáu đồng xu"
+    },
+    {
+      "moTa": "Về dừng ở ô xuất phát",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "nha"
+        }
+      ]
+    },
+    {
+      "moTa": "Lặp trong lặp: tối đa 5 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 5
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Đi một vòng vuông thì dùng vòng lặp nào? Sau vòng đó robot đứng ở đâu và nhìn về hướng nào?",
+    {
+      "noiDung": "Đi xong vòng thứ nhất, robot về góc chung và lại nhìn lên trên. Muốn vòng thứ hai cũng là \"đi 50, quay phải 90\" thì robot phải nhìn xuống dưới.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 5 khối: **lặp lại 2 lần** { **lặp lại 4 lần** { đi tới 50 cm, quay phải 90 độ }, quay phải 180 độ }.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 120
+}

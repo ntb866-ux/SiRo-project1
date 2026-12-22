@@ -1,0 +1,300 @@
+{
+  "tieuDe": "Xe bám đuôi giữ khoảng cách",
+  "tieuDeEn": "Follow the car ahead",
+  "thuTu": 80,
+  "san": "duong-cao-toc",
+  "anhBai": "san/duong-cao-toc/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "khoangCach"
+  ],
+  "hienTiaDo": true,
+  "hienKhe": true,
+  "viTriBatDau": {
+    "x": 0,
+    "y": -152.7,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        0,
+        -98,
+        8.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Cars/delivery.glb",
+      "modelScale": 12,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "chuyenDong": [
+    {
+      "vatThe": 0,
+      "diem": [
+        [
+          0,
+          0,
+          -98,
+          180
+        ],
+        [
+          1,
+          0,
+          -98,
+          180
+        ],
+        [
+          7,
+          0,
+          -38,
+          180
+        ],
+        [
+          10,
+          0,
+          -38,
+          180
+        ],
+        [
+          16,
+          0,
+          58,
+          180
+        ],
+        [
+          20,
+          0,
+          82,
+          180
+        ],
+        [
+          22,
+          0,
+          82,
+          180
+        ]
+      ]
+    }
+  ],
+  "bienThe": [
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 0,
+          "diem": [
+            [
+              0,
+              0,
+              -98,
+              180
+            ],
+            [
+              1,
+              0,
+              -98,
+              180
+            ],
+            [
+              7,
+              0,
+              -38,
+              180
+            ],
+            [
+              10,
+              0,
+              -38,
+              180
+            ],
+            [
+              16,
+              0,
+              58,
+              180
+            ],
+            [
+              20,
+              0,
+              82,
+              180
+            ],
+            [
+              22,
+              0,
+              82,
+              180
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 0,
+          "diem": [
+            [
+              0,
+              0,
+              -98,
+              180
+            ],
+            [
+              1,
+              0,
+              -98,
+              180
+            ],
+            [
+              6,
+              0,
+              -18,
+              180
+            ],
+            [
+              9,
+              0,
+              -3,
+              180
+            ],
+            [
+              12,
+              0,
+              -3,
+              180
+            ],
+            [
+              20,
+              0,
+              93,
+              180
+            ],
+            [
+              22,
+              0,
+              93,
+              180
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 0,
+          "diem": [
+            [
+              0,
+              0,
+              -98,
+              180
+            ],
+            [
+              1,
+              0,
+              -98,
+              180
+            ],
+            [
+              4,
+              0,
+              -74,
+              180
+            ],
+            [
+              8,
+              0,
+              -6,
+              180
+            ],
+            [
+              12,
+              0,
+              10,
+              180
+            ],
+            [
+              18,
+              0,
+              94,
+              180
+            ],
+            [
+              22,
+              0,
+              94,
+              180
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "ketThucSauGiay": 22,
+  "deBai": "Trước mặt robot là một chiếc **xe giao hàng**. Nó lúc chạy nhanh, lúc chạy chậm, có lúc **dừng hẳn**, và mỗi lần bấm Chạy lại chạy một kiểu khác. Robot phải **bám theo**, giữ khe hở khoảng **20 cm**: quá gần thì đâm, quá xa thì mất dấu.\n\nLượt chạy tự kết thúc sau **22 giây**, nên bạn dùng được khối **lặp mãi**. Khe hở hiện ở khung trạng thái trong lúc chạy.\n\nCách \"gần thì dừng, xa thì chạy\" làm robot giật cục. Hãy cho **tốc độ phụ thuộc vào khoảng cách**.",
+  "nguyenLi": "Đây là **điều khiển tỉ lệ**, nguyên lí của hệ thống giữ khoảng cách trên ô tô. Gọi e = khoảng cách đo được − 20 là **sai lệch**. Đặt tốc độ hai bánh bằng **K × e**. Còn xa thì e lớn, xe chạy nhanh; tới gần thì e nhỏ dần, xe tự chậm lại; đúng 20 cm thì e = 0, xe đứng yên; quá gần thì e âm, xe **tự lùi**.\n\nKhi xe trước chạy đều với tốc độ v, robot cũng phải chạy với tốc độ v, nên e không thể bằng 0: robot luôn chậm lại phía sau một đoạn e = v/K. K lớn thì đoạn này nhỏ, nhưng K quá lớn thì robot phản ứng gắt và dao động quanh vị trí cân bằng, giống một lò xo quá cứng. Bài này K từ 3 đến 5 chạy tốt.\n\nNói với học sinh: tưởng tượng có một sợi dây thun nối robot với xe trước. Xe trước chạy xa thì dây căng, kéo robot chạy nhanh. Lại gần thì dây chùng, robot chạy chậm lại.",
+  "mucTieu": [
+    {
+      "loai": "giuKhoangCach",
+      "vatThe": 0,
+      "tu": 8,
+      "den": 34,
+      "tuGiay": 3,
+      "phanTram": 95
+    },
+    {
+      "loai": "khongChamTuong",
+      "moTa": "Không đâm vào xe trước"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Bám được xe trước đến hết đường, không đâm"
+    },
+    {
+      "moTa": "Bám sát: khe hở từ 12 đến 32 cm trong ít nhất 90 % thời gian",
+      "dieuKien": [
+        {
+          "loai": "giuKhoangCach",
+          "vatThe": 0,
+          "tu": 12,
+          "den": 32,
+          "tuGiay": 3,
+          "phanTram": 90
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 2 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 2
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Khi khoảng cách là 40 cm, 25 cm, 20 cm và 10 cm, bạn muốn robot chạy nhanh hay chậm, tới hay lùi?",
+    {
+      "noiDung": "Tốc độ cần bằng 0 khi khoảng cách bằng 20 và tăng dần khi xa hơn. Biểu thức (khoảng cách − 20) làm đúng việc đó, nhưng còn hơi nhỏ, nên nhân thêm một số K.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 2 khối: **lặp mãi** { **chạy bánh trái** (khoảng cách − 20) × 4 **bánh phải** (khoảng cách − 20) × 4 }. Nếu xe chạy lâu bị lệch hướng, trừ **góc quay** ở bánh trái và cộng **góc quay** ở bánh phải.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 40
+}

@@ -1,0 +1,343 @@
+{
+  "tieuDe": "Lách qua quái vật tuần tra",
+  "tieuDeEn": "Slip past the patrolling monster",
+  "thuTu": 54,
+  "nguonGoc": "Chuyển từ thử thách GEARS challenges_basic \"Dungeon 3\" (GPL v3).",
+  "san": "gears-dungeon-3",
+  "anhBai": "san/gears-dungeon-3/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "soDo": [
+    "khoangCach"
+  ],
+  "hienTiaDo": true,
+  "dayVuc": -15,
+  "khungNhin": {
+    "x": 15,
+    "y": 50,
+    "rong": 150,
+    "dai": 150
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        50,
+        50,
+        6.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "modelURL": "models/Quaternius - Cute Monsters/Ghost.glb",
+      "modelScale": 8,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false,
+      "modelAnimation": "Walk"
+    }
+  ],
+  "chuyenDong": [
+    {
+      "vatThe": 0,
+      "diem": [
+        [
+          0,
+          50,
+          50,
+          180
+        ],
+        [
+          3,
+          50,
+          50,
+          180
+        ],
+        [
+          4,
+          0,
+          50,
+          180
+        ],
+        [
+          5,
+          0,
+          50,
+          180
+        ],
+        [
+          6,
+          50,
+          50,
+          180
+        ],
+        [
+          7,
+          50,
+          50,
+          180
+        ]
+      ],
+      "lap": true,
+      "lechPha": 0
+    }
+  ],
+  "bienThe": [
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 0,
+          "diem": [
+            [
+              0,
+              50,
+              50,
+              180
+            ],
+            [
+              3,
+              50,
+              50,
+              180
+            ],
+            [
+              4,
+              0,
+              50,
+              180
+            ],
+            [
+              5,
+              0,
+              50,
+              180
+            ],
+            [
+              6,
+              50,
+              50,
+              180
+            ],
+            [
+              7,
+              50,
+              50,
+              180
+            ]
+          ],
+          "lap": true,
+          "lechPha": 0
+        }
+      ]
+    },
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 0,
+          "diem": [
+            [
+              0,
+              50,
+              50,
+              180
+            ],
+            [
+              3,
+              50,
+              50,
+              180
+            ],
+            [
+              4,
+              0,
+              50,
+              180
+            ],
+            [
+              5,
+              0,
+              50,
+              180
+            ],
+            [
+              6,
+              50,
+              50,
+              180
+            ],
+            [
+              7,
+              50,
+              50,
+              180
+            ]
+          ],
+          "lap": true,
+          "lechPha": 1.6
+        }
+      ]
+    },
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 0,
+          "diem": [
+            [
+              0,
+              50,
+              50,
+              180
+            ],
+            [
+              3,
+              50,
+              50,
+              180
+            ],
+            [
+              4,
+              0,
+              50,
+              180
+            ],
+            [
+              5,
+              0,
+              50,
+              180
+            ],
+            [
+              6,
+              50,
+              50,
+              180
+            ],
+            [
+              7,
+              50,
+              50,
+              180
+            ]
+          ],
+          "lap": true,
+          "lechPha": 2.6
+        }
+      ]
+    },
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 0,
+          "diem": [
+            [
+              0,
+              50,
+              50,
+              180
+            ],
+            [
+              3,
+              50,
+              50,
+              180
+            ],
+            [
+              4,
+              0,
+              50,
+              180
+            ],
+            [
+              5,
+              0,
+              50,
+              180
+            ],
+            [
+              6,
+              50,
+              50,
+              180
+            ],
+            [
+              7,
+              50,
+              50,
+              180
+            ]
+          ],
+          "lap": true,
+          "lechPha": 4.4
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "dich": {
+      "x": 0,
+      "y": 100,
+      "rong": 25,
+      "dai": 25,
+      "ten": "ô đích xanh",
+      "tenEn": "green goal tile",
+      "mau": "xanh"
+    }
+  },
+  "deBai": "Con đường thẳng treo trên vực dẫn tới **ô đích xanh**. Một con **quái vật ma** bay lượn, tuần tra từ nhánh bên phải: cứ mỗi **7 giây** nó lao ra chắn giữa đường, đứng 1 giây rồi quay về.\n\nHãy đưa robot tới ô đích mà **không đụng quái vật** và không rơi. Mỗi lần bấm Chạy, quái vật ở một chỗ khác trong lượt tuần tra, nên chờ sẵn một số giây cố định là không an toàn.\n\nQuan sát vài lượt tuần tra trước khi viết chương trình: lúc nào là lúc còn **nhiều thời gian nhất** để băng qua?",
+  "nguyenLi": "Chuyển động của quái vật là **tuần hoàn** với chu kì T = 7 s. Trong mỗi chu kì, giữa đường bị chắn khoảng 2 s và trống khoảng 5 s. Robot cần khoảng 3 đến 4 s để băng qua, vẫn vừa trong 5 s đó, nhưng chỉ khi xuất phát **ngay lúc quái vật vừa đi**.\n\nThấy đường trống chưa đủ, vì không biết nó đã trống bao lâu. Thời điểm an toàn là lúc trạng thái **đổi** từ \"bị chắn\" sang \"trống\". Trong điện tử, đây là bắt **sườn** của tín hiệu thay vì đọc mức của tín hiệu. Chương trình cần hai lần chờ: chờ thấy quái vật, rồi chờ nó đi khỏi. Lần chờ thứ nhất làm robot **đồng bộ** với chu kì của quái vật.\n\nNói với học sinh: bạn muốn qua cửa xoay hoặc nhảy vào dây đang quay. Bạn không nhảy vào lúc thấy trống, mà đợi dây vừa quất qua trước mặt rồi mới nhảy, vì lúc đó còn lâu dây mới quay lại.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng trên ô đích xanh"
+    },
+    {
+      "loai": "khongChamTuong",
+      "moTa": "Không đụng quái vật"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Tới ô đích, không đụng quái vật"
+    },
+    {
+      "moTa": "Dùng cảm biến khoảng cách để chọn lúc đi",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "wait_until",
+          "tenKhoi": "chờ đến khi"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 3 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 3
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Bật \"Hiện tia đo\" và xem số đo khoảng cách khi quái vật đứng giữa đường, rồi khi nó đi khỏi.",
+    {
+      "noiDung": "Nếu chỉ chờ \"đường trống\" rồi đi, có lượt quái vật sắp lao ra ngay sau đó. Bạn cần biết chắc quái vật **vừa mới đi**.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 3 khối: **chờ đến khi** ⟨khoảng cách < 40⟩, **chờ đến khi** ⟨khoảng cách > 40⟩, **đi tới 100 cm**.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 40
+}

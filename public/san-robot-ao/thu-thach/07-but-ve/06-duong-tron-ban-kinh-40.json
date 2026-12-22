@@ -1,0 +1,380 @@
+{
+  "tieuDe": "Vẽ đường tròn bán kính 40 cm",
+  "tieuDeEn": "Draw a circle of radius 40 cm",
+  "thuTu": 60,
+  "san": "luoi-toa-do",
+  "anhBai": "san/luoi-toa-do/thumb-duong-tron.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "quayThan"
+  ],
+  "viTriBatDau": {
+    "x": -40,
+    "y": 0,
+    "goc": 0
+  },
+  "vung": {
+    "xuatPhat": {
+      "x": -40,
+      "y": 0,
+      "rong": 16,
+      "dai": 16,
+      "ten": "điểm xuất phát",
+      "tenEn": "start point",
+      "mau": "xanh"
+    }
+  },
+  "hinhMau": {
+    "tron": {
+      "net": [
+        [
+          [
+            -40.0,
+            0.0
+          ],
+          [
+            -39.85,
+            3.49
+          ],
+          [
+            -39.39,
+            6.95
+          ],
+          [
+            -38.64,
+            10.35
+          ],
+          [
+            -37.59,
+            13.68
+          ],
+          [
+            -36.25,
+            16.9
+          ],
+          [
+            -34.64,
+            20.0
+          ],
+          [
+            -32.77,
+            22.94
+          ],
+          [
+            -30.64,
+            25.71
+          ],
+          [
+            -28.28,
+            28.28
+          ],
+          [
+            -25.71,
+            30.64
+          ],
+          [
+            -22.94,
+            32.77
+          ],
+          [
+            -20.0,
+            34.64
+          ],
+          [
+            -16.9,
+            36.25
+          ],
+          [
+            -13.68,
+            37.59
+          ],
+          [
+            -10.35,
+            38.64
+          ],
+          [
+            -6.95,
+            39.39
+          ],
+          [
+            -3.49,
+            39.85
+          ],
+          [
+            -0.0,
+            40.0
+          ],
+          [
+            3.49,
+            39.85
+          ],
+          [
+            6.95,
+            39.39
+          ],
+          [
+            10.35,
+            38.64
+          ],
+          [
+            13.68,
+            37.59
+          ],
+          [
+            16.9,
+            36.25
+          ],
+          [
+            20.0,
+            34.64
+          ],
+          [
+            22.94,
+            32.77
+          ],
+          [
+            25.71,
+            30.64
+          ],
+          [
+            28.28,
+            28.28
+          ],
+          [
+            30.64,
+            25.71
+          ],
+          [
+            32.77,
+            22.94
+          ],
+          [
+            34.64,
+            20.0
+          ],
+          [
+            36.25,
+            16.9
+          ],
+          [
+            37.59,
+            13.68
+          ],
+          [
+            38.64,
+            10.35
+          ],
+          [
+            39.39,
+            6.95
+          ],
+          [
+            39.85,
+            3.49
+          ],
+          [
+            40.0,
+            0.0
+          ],
+          [
+            39.85,
+            -3.49
+          ],
+          [
+            39.39,
+            -6.95
+          ],
+          [
+            38.64,
+            -10.35
+          ],
+          [
+            37.59,
+            -13.68
+          ],
+          [
+            36.25,
+            -16.9
+          ],
+          [
+            34.64,
+            -20.0
+          ],
+          [
+            32.77,
+            -22.94
+          ],
+          [
+            30.64,
+            -25.71
+          ],
+          [
+            28.28,
+            -28.28
+          ],
+          [
+            25.71,
+            -30.64
+          ],
+          [
+            22.94,
+            -32.77
+          ],
+          [
+            20.0,
+            -34.64
+          ],
+          [
+            16.9,
+            -36.25
+          ],
+          [
+            13.68,
+            -37.59
+          ],
+          [
+            10.35,
+            -38.64
+          ],
+          [
+            6.95,
+            -39.39
+          ],
+          [
+            3.49,
+            -39.85
+          ],
+          [
+            0.0,
+            -40.0
+          ],
+          [
+            -3.49,
+            -39.85
+          ],
+          [
+            -6.95,
+            -39.39
+          ],
+          [
+            -10.35,
+            -38.64
+          ],
+          [
+            -13.68,
+            -37.59
+          ],
+          [
+            -16.9,
+            -36.25
+          ],
+          [
+            -20.0,
+            -34.64
+          ],
+          [
+            -22.94,
+            -32.77
+          ],
+          [
+            -25.71,
+            -30.64
+          ],
+          [
+            -28.28,
+            -28.28
+          ],
+          [
+            -30.64,
+            -25.71
+          ],
+          [
+            -32.77,
+            -22.94
+          ],
+          [
+            -34.64,
+            -20.0
+          ],
+          [
+            -36.25,
+            -16.9
+          ],
+          [
+            -37.59,
+            -13.68
+          ],
+          [
+            -38.64,
+            -10.35
+          ],
+          [
+            -39.39,
+            -6.95
+          ],
+          [
+            -39.85,
+            -3.49
+          ],
+          [
+            -40.0,
+            -0.0
+          ]
+        ]
+      ]
+    }
+  },
+  "deBai": "Các hình trước đều có góc nhọn. Lần này robot phải vẽ một **đường tròn** bán kính **40 cm**, tâm ở giữa sân. Robot đứng ở mép trái đường tròn, nhìn lên trên, và phải **vừa đi vừa rẽ phải**.\n\nKhối \"đi … cm\" và \"quay … độ\" không làm được điều đó. Hãy dùng khối **chạy bánh trái … bánh phải …** với hai tốc độ khác nhau. Khoảng cách giữa hai bánh xe là **11,4 cm**. Hãy **tính** tỉ số hai tốc độ, đừng dò mò.",
+  "nguyenLi": "Khi xe đi theo cung tròn, hai bánh vẽ hai đường tròn **cùng tâm**. Bánh ngoài (trái) có bán kính R + d/2 = 40 + 5,7 = 45,7 cm, bánh trong (phải) có bán kính R − d/2 = 34,3 cm. Hai bánh quay hết vòng trong **cùng thời gian**, tức là cùng tốc độ góc ω, mà v = ω·r, nên\n\n**v trái : v phải = 45,7 : 34,3 ≈ 1,33 = 4 : 3**.\n\nChọn 60 % và 45 % là đúng tỉ số này. Chọn 40 % và 30 % cũng cho cùng đường tròn, chỉ chậm hơn: **tỉ số** quyết định bán kính, **độ lớn** quyết định thời gian. Hai bánh bằng nhau thì R lớn vô hạn (đi thẳng); một bánh đứng yên thì R = d/2.\n\nĐi hết đường tròn thì thân xe cũng quay đúng 360°, nên con quay cho biết lúc nào dừng.\n\nNói với học sinh: hai bạn nắm hai đầu cây gậy và đi vòng quanh cột cờ. Bạn ở ngoài phải bước nhanh hơn thì gậy mới luôn thẳng hướng cột. Xe đi vòng cũng vậy, bánh ngoài phải chạy nhanh hơn.",
+  "mucTieu": [
+    {
+      "loai": "veGiongMau",
+      "mau": "tron",
+      "saiSo": 4,
+      "phu": 90,
+      "chinhXac": 90,
+      "moTa": "Vẽ chồng khít lên đường tròn bán kính 40 cm"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Vẽ được đường tròn trùng hình mẫu"
+    },
+    {
+      "moTa": "Dừng lại ở điểm xuất phát, mặt nhìn lên trên",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "xuatPhat"
+        },
+        {
+          "loai": "huongCuoi",
+          "goc": 0,
+          "saiSo": 12
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 4 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 4
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Vẽ hai đường tròn cùng tâm: một của bánh trái, một của bánh phải. Đường nào dài hơn?",
+    {
+      "noiDung": "Bán kính hai đường là 40 + 5,7 và 40 − 5,7. Tỉ số tốc độ bằng tỉ số hai bán kính, khoảng 4 : 3. Để biết khi nào đi hết vòng, xem **góc quay** của con quay.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 4 khối: hạ bút; **chạy bánh trái 60 % bánh phải 45 %**; **chờ đến khi** ⟨góc quay > 357⟩; dừng.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}

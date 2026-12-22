@@ -1,0 +1,79 @@
+{
+  "bai": "02-vong-lap/02-khoi-tu-tao-tua-bin-gio",
+  "tenXe": "Xe vẽ: bút ở tâm quay và con quay",
+  "giaiThichXe": "Bút vẽ cắm ngay dưới điểm giữa trục hai bánh, là tâm quay của xe, nên khi quay tại chỗ ngòi bút đứng yên và góc của hình vẽ nhọn. Con quay trên nắp mạch chủ giúp đi thẳng, quay đúng góc.",
+  "xe": {
+    "but": true,
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "goi",
+      "tua-bin"
+    ],
+    [
+      "di",
+      75
+    ],
+    [
+      "goi",
+      "tua-bin"
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      100
+    ],
+    [
+      "goi",
+      "tua-bin"
+    ],
+    [
+      "dinhNghia",
+      "tua-bin",
+      [
+        [
+          "but"
+        ],
+        [
+          "lap",
+          3,
+          [
+            [
+              "di",
+              25
+            ],
+            [
+              "lui",
+              25
+            ],
+            [
+              "phai",
+              120
+            ]
+          ]
+        ],
+        [
+          "nhacBut"
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"tua-bin\" hạ bút, vẽ 3 cánh rồi nhấc bút, trả xe về đúng trục và đúng hướng cũ. Chương trình chính chỉ lo đi từ chỗ này sang chỗ kia và gọi khối đó ba lần.",
+  "sao": 3
+}

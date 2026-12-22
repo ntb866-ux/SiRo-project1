@@ -1,0 +1,48 @@
+{
+  "bai": "08-thu-thach-co-ban/loops-5b-hinh-so-8",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#0277bd"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      2,
+      [
+        [
+          "lap",
+          4,
+          [
+            [
+              "di",
+              50
+            ],
+            [
+              "phai",
+              90
+            ]
+          ]
+        ],
+        [
+          "phai",
+          180
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Vòng lặp trong đi hết một hình vuông. Vòng lặp ngoài làm việc đó hai lần, giữa hai lần quay 180° để hình vuông thứ hai nằm ở phía đối diện.",
+  "sao": 3
+}

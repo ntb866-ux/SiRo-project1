@@ -1,0 +1,77 @@
+{
+  "bai": "08-thu-thach-co-ban/forklift-0-xe-nang-nam-cham",
+  "tenXe": "Xe nâng có nam châm điện",
+  "giaiThichXe": "Thanh trượt ở mũi xe mang nam châm điện. Động cơ cổng C quay bánh răng đưa nam châm lên xuống, cổng D cấp điện cho nam châm. Con quay trên nắp giúp đi thẳng và quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#f57f17"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      720
+    ],
+    [
+      "di",
+      60
+    ],
+    [
+      "dongCoToi",
+      "C",
+      30,
+      360
+    ],
+    [
+      "dongCo",
+      "D",
+      100
+    ],
+    [
+      "dongCoToi",
+      "C",
+      30,
+      720
+    ],
+    [
+      "lui",
+      45
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      40
+    ],
+    [
+      "dongCoToi",
+      "C",
+      30,
+      360
+    ],
+    [
+      "dungDongCo",
+      "D"
+    ]
+  ],
+  "giaiThichCode": "Giơ nam châm lên, đi 60 cm cho nó tới ngay trên thùng, hạ xuống, bật nam châm rồi nâng thùng lên. Lùi, quay phải, đi 40 cm tới kho, hạ xuống và ngắt nam châm.",
+  "sao": 3
+}

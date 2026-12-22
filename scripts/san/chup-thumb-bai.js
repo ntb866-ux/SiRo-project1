@@ -1,5 +1,5 @@
 // Chụp ảnh nhỏ của bài: xe lắp mô-đun kiểu mBot (đúng xe trong code mẫu của bài) đứng trên sân của bài.
-// Ảnh ghi vào san/<sân>/thumb.png (320 × 320); tệp bài có "anhBai" thì trang chọn bài hiện ảnh này.
+// Ảnh ghi vào đường dẫn "anhBai" của tệp bài (320 × 320), trang chọn bài hiện ảnh này.
 // Cần: web server phục vụ thư mục public ở cổng 1337 (cd public && python3 -m http.server 1337), Playwright, Python có Pillow.
 // Chạy: node scripts/san/chup-thumb-bai.js [phần mã bài …]      (không ghi tên: chụp hết)
 //       SIRO_THU_MUC_ANH=thu-muc  → lưu ra chỗ khác để xem thử
@@ -20,6 +20,16 @@ const ANH = [
   { bai: CHANG + 'loops-2b-vong-ba-goc', a: -115, b: 38, r: 128, t: [27, -2] },
   { bai: CHANG + 'loops-5-nhat-ba-dong-xu', a: -115, b: 44, r: 130, t: [27, 26] },
   { bai: CHANG + 'dungeon-4-o-vang-mo-cong', a: -55, b: 46, r: 178, t: [45, 28], xe: { x: 75, y: 50, goc: 270 } },
+  { bai: CHANG + 'loops-5b-hinh-so-8', a: -115, b: 44, r: 165, t: [2, -2] },
+  { bai: CHANG + 'dungeon-3-quai-vat-tuan-tra', a: -60, b: 50, r: 150, t: [14, 42] },
+  { bai: '03-cam-bien-mau/09-den-giao-thong', a: -70, b: 48, r: 135, t: [4, -40], xe: { x: 0, y: -62, goc: 0 } },
+  { bai: '07-but-ve/05-xoan-oc-vuong', a: -90, b: 25, r: 150, t: [5, 0] },
+  { bai: '07-but-ve/06-duong-tron-ban-kinh-40', a: -90, b: 30, r: 135, t: [-3, 0] },
+  { bai: '02-vong-lap/02-khoi-tu-tao-tua-bin-gio', a: -90, b: 28, r: 205, t: [2, 2] },
+  { bai: '03-cam-bien-cham-khoang-cach/07-huong-trong-nhat', ban: 0, a: -110, b: 38, r: 190, t: [6, 0] },
+  { bai: '03-cam-bien-cham-khoang-cach/08-xe-bam-duoi', a: -55, b: 58, r: 95, t: [0, -112] },
+  { bai: '03-cam-bien-cham-khoang-cach/09-khe-do-du-dai', ban: 0, a: -145, b: 48, r: 130, t: [18, -72] },
+  { bai: CHANG + 'forklift-0-xe-nang-nam-cham', a: -50, b: 52, r: 75, t: [4, 46], xe: { x: 0, y: 32, goc: 0 } },
   { bai: THI + '06-vong-quanh-ba-cot', a: -75, b: 40, r: 230, t: [0, -8], xe: { x: -34, y: -14, goc: 315 } },
   { bai: THI + '07-me-cung-vach', ban: 0, a: -100, b: 30, r: 235, t: [0, -6], xe: { x: 0, y: -80, goc: 0 } },
   { bai: THI + '08-xe-tu-lai', ban: 0, a: -120, b: 40, r: 300, t: [-15, -5], xe: { x: -100, y: -40, goc: 0 } },
@@ -53,10 +63,10 @@ const ANH = [
       return new Promise((r) => BABYLON.Tools.CreateScreenshotUsingRenderTarget(babylon.engine, cam, { width: 640, height: 640 }, r, 'image/png', 4, true));
     }, s);
     await browser.close();
-    const san = JSON.parse(fs.readFileSync(path.join(GOC, 'thu-thach', s.bai + '.json'), 'utf8')).san;
-    const goc = path.join(tam, san + '.png');
+    const anhBai = JSON.parse(fs.readFileSync(path.join(GOC, 'thu-thach', s.bai + '.json'), 'utf8')).anhBai;
+    const goc = path.join(tam, 'goc.png');
     fs.writeFileSync(goc, Buffer.from(du.split(',')[1], 'base64'));
-    const ra = process.env.SIRO_THU_MUC_ANH ? path.join(process.env.SIRO_THU_MUC_ANH, san + '.png') : path.join(GOC, 'san', san, 'thumb.png');
+    const ra = process.env.SIRO_THU_MUC_ANH ? path.join(process.env.SIRO_THU_MUC_ANH, path.basename(s.bai) + '.png') : path.join(GOC, anhBai);
     execFileSync('python3', ['-c', 'import sys; from PIL import Image; Image.open(sys.argv[1]).convert("RGB").resize((320, 320), Image.LANCZOS).save(sys.argv[2])', goc, ra]);
     console.log(s.bai, '→', ra);
   }

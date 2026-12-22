@@ -1,0 +1,46 @@
+{
+  "bai": "07-but-ve/06-duong-tron-ban-kinh-40",
+  "tenXe": "Xe vẽ: bút ở tâm quay và con quay",
+  "giaiThichXe": "Bút vẽ cắm ngay dưới điểm giữa trục hai bánh, là tâm quay của xe, nên khi quay tại chỗ ngòi bút đứng yên và góc của hình vẽ nhọn. Con quay trên nắp mạch chủ giúp đi thẳng, quay đúng góc.",
+  "xe": {
+    "but": true,
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#00838f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "but"
+    ],
+    [
+      "banh",
+      60,
+      45
+    ],
+    [
+      "cho",
+      [
+        ">",
+        [
+          "goc"
+        ],
+        357
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Hai bánh chạy 60 % và 45 %, tỉ số 4 : 3 bằng tỉ số bán kính hai vết bánh, nên tâm xe đi trên đường tròn bán kính 40 cm. Con quay báo thân xe quay gần đủ 360° thì dừng.",
+  "sao": 3
+}

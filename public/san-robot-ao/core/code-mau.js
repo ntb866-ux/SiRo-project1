@@ -30,6 +30,8 @@
   //   ['chayNgang', 'PHAI'|'TRAI'] đi ngang mãi, ['bonBanh', A %, B %, C %, D %] chạy 4 bánh
   //   ['lap', n, [...]] ['lapMai', [...]] ['lapDen', đk, [...]] ['neu', đk, [...], [...không thì]]
   //   ['datBien', tên, giá trị] ['tangBien', tên, giá trị]
+  //   ['dinhNghia', tên, [...]] khối tự tạo (viết ở mức ngoài cùng, chỗ nào cũng được), ['goi', tên] gọi nó
+  //   ['dongCo', cổng, %] chạy động cơ ở cổng (bật nam châm), ['dongCoToi', cổng, %, độ] quay tới góc, ['dungDongCo', cổng]
   // Giá trị: số, ['kc'] khoảng cách siêu âm, ['cham'] đang chạm, ['goc'] góc quay,
   //   ['sang', 'GIUA'|'TRAI'|'PHAI'] độ sáng phản xạ, ['mau', vị trí, 'BLACK'|…] thấy màu,
   //   ['bien', tên], ['<'|'>'|'=', a, b], ['+'|'-'|'*'|'/', a, b], ['va'|'hoac', a, b], ['khong', a]
@@ -102,6 +104,10 @@
           '<value name="IF0">' + khoiGiaTri(l[1]) + '</value><statement name="DO0">' + chuoi(l[2]) + '</statement>' +
           (l[3] ? '<statement name="ELSE">' + chuoi(l[3]) + '</statement>' : '');
         case 'datBien': return '<block type="variables_set">' + vBien(l[1]) + vao('VALUE', l[2]);
+        case 'goi': return '<block type="procedures_callnoreturn"><mutation name="' + an(l[1]) + '"></mutation>';
+        case 'dongCo': return '<block type="run_motor"><field name="port">' + l[1] + '</field><field name="unit">PERCENT</field>' + vao('speed', l[2]);
+        case 'dongCoToi': return '<block type="run_motor_to"><field name="port">' + l[1] + '</field><field name="unit">PERCENT</field><field name="block">BLOCK</field>' + vao('speed', l[2]) + vao('degrees', l[3]);
+        case 'dungDongCo': return '<block type="stop_motor"><field name="port">' + l[1] + '</field><field name="stop_action">BRAKE</field>';
         case 'tangBien': return '<block type="math_change">' + vBien(l[1]) + vao('DELTA', l[2]);
       }
       throw new Error('lệnh lạ: ' + l[0]);
@@ -110,10 +116,13 @@
       if (!ds || !ds.length) return '';
       return khoi(ds[0]) + (ds.length > 1 ? '<next>' + chuoi(ds.slice(1)) + '</next>' : '') + '</block>';
     }
-    let than = chuoi(ds);
+    let than = chuoi((ds || []).filter((l) => l[0] != 'dinhNghia'));
+    let khoiRieng = (ds || []).filter((l) => l[0] == 'dinhNghia').map((l, i) =>
+      '<block type="procedures_defnoreturn" x="420" y="' + (40 + 320 * i) + '"><field name="NAME">' + an(l[1]) + '</field>' +
+      '<statement name="STACK">' + chuoi(l[2]) + '</statement></block>').join('');
     let dsBien = Object.keys(bien).map((t) => '<variable id="' + bien[t] + '">' + an(t) + '</variable>').join('');
     return '<xml xmlns="https://developers.google.com/blockly/xml">' + (dsBien ? '<variables>' + dsBien + '</variables>' : '') +
-      '<block type="when_started" x="60" y="40" deletable="false"><data>Main</data>' + (than ? '<next>' + than + '</next>' : '') + '</block></xml>';
+      '<block type="when_started" x="60" y="40" deletable="false"><data>Main</data>' + (than ? '<next>' + than + '</next>' : '') + '</block>' + khoiRieng + '</xml>';
   }
 
   // Số khối của chương trình viết gọn (không tính khối "khi bắt đầu" và ô số), để giáo viên đối chiếu
@@ -121,6 +130,7 @@
     let n = 0;
     function gt(v) { if (Array.isArray(v)) { n++; v.slice(1).forEach(gt); } }
     function lenh(l) {
+      if (l[0] == 'dinhNghia') return l[2].forEach(lenh);
       n++;
       l.slice(1).forEach(function(x) {
         if (Array.isArray(x) && x.length && Array.isArray(x[0])) x.forEach(lenh);

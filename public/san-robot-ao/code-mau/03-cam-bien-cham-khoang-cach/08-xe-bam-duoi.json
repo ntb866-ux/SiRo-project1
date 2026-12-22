@@ -1,0 +1,73 @@
+{
+  "bai": "03-cam-bien-cham-khoang-cach/08-xe-bam-duoi",
+  "tenXe": "Xe siêu âm mũi",
+  "giaiThichXe": "Một siêu âm trên giá phía mũi nhìn vào đuôi xe trước. Con quay trên nắp cho biết xe đang lệch hướng bao nhiêu độ để tự chỉnh thẳng lại.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#283593"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapMai",
+      [
+        [
+          "banh",
+          [
+            "-",
+            [
+              "*",
+              [
+                "-",
+                [
+                  "kc"
+                ],
+                20
+              ],
+              4
+            ],
+            [
+              "goc"
+            ]
+          ],
+          [
+            "+",
+            [
+              "*",
+              [
+                "-",
+                [
+                  "kc"
+                ],
+                20
+              ],
+              4
+            ],
+            [
+              "goc"
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp đọc khoảng cách, lấy phần dư so với 20 cm nhân 4 làm tốc độ (%) cho cả hai bánh. Xa thì nhanh, gần thì chậm, gần quá thì số âm nên xe lùi. Phần trừ và cộng góc quay giữ xe chạy thẳng: xe lệch sang phải thì bánh trái chậm lại, bánh phải nhanh lên.",
+  "sao": 3
+}

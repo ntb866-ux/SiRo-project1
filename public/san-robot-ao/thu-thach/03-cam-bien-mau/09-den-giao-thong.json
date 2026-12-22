@@ -1,0 +1,318 @@
+{
+  "tieuDe": "Qua hai ngã tư có đèn",
+  "tieuDeEn": "Two traffic lights",
+  "thuTu": 25,
+  "san": "pho-hai-den",
+  "anhBai": "san/pho-hai-den/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "mauGiua"
+  ],
+  "viTriBatDau": {
+    "x": 0,
+    "y": -90,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        0,
+        -50,
+        0.05
+      ],
+      "size": [
+        24,
+        24,
+        0.1
+      ],
+      "color": "#D92C2C",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        25,
+        -42,
+        8.0
+      ],
+      "size": [
+        1.6,
+        1.6,
+        16
+      ],
+      "color": "#3A3F47",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        25,
+        -42,
+        18.5
+      ],
+      "size": [
+        5,
+        4,
+        5
+      ],
+      "color": "#D92C2C",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        20,
+        0.05
+      ],
+      "size": [
+        24,
+        24,
+        0.1
+      ],
+      "color": "#D92C2C",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        25,
+        28,
+        8.0
+      ],
+      "size": [
+        1.6,
+        1.6,
+        16
+      ],
+      "color": "#3A3F47",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        25,
+        28,
+        18.5
+      ],
+      "size": [
+        5,
+        4,
+        5
+      ],
+      "color": "#D92C2C",
+      "physicsOptions": "fixed"
+    }
+  ],
+  "den": [
+    {
+      "vatThe": [
+        0,
+        2
+      ],
+      "vung": "quaDuong1",
+      "xanhLuc": 6
+    },
+    {
+      "vatThe": [
+        3,
+        5
+      ],
+      "vung": "quaDuong2",
+      "xanhLuc": 14
+    }
+  ],
+  "bienThe": [
+    {
+      "den": [
+        {
+          "vatThe": [
+            0,
+            2
+          ],
+          "vung": "quaDuong1",
+          "xanhLuc": [
+            4,
+            6
+          ]
+        },
+        {
+          "vatThe": [
+            3,
+            5
+          ],
+          "vung": "quaDuong2",
+          "xanhLuc": [
+            9,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "den": [
+        {
+          "vatThe": [
+            0,
+            2
+          ],
+          "vung": "quaDuong1",
+          "xanhLuc": [
+            8,
+            10
+          ]
+        },
+        {
+          "vatThe": [
+            3,
+            5
+          ],
+          "vung": "quaDuong2",
+          "xanhLuc": [
+            18,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "den": [
+        {
+          "vatThe": [
+            0,
+            2
+          ],
+          "vung": "quaDuong1",
+          "xanhLuc": [
+            1,
+            2
+          ]
+        },
+        {
+          "vatThe": [
+            3,
+            5
+          ],
+          "vung": "quaDuong2",
+          "xanhLuc": [
+            14,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "den": [
+        {
+          "vatThe": [
+            0,
+            2
+          ],
+          "vung": "quaDuong1",
+          "xanhLuc": [
+            5,
+            7
+          ]
+        },
+        {
+          "vatThe": [
+            3,
+            5
+          ],
+          "vung": "quaDuong2",
+          "xanhLuc": [
+            6,
+            8
+          ]
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "quaDuong1": {
+      "x": 0,
+      "y": -16,
+      "rong": 60,
+      "dai": 26,
+      "ten": "ngã tư 1",
+      "tenEn": "crossing 1",
+      "an": true
+    },
+    "quaDuong2": {
+      "x": 0,
+      "y": 54,
+      "rong": 60,
+      "dai": 26,
+      "ten": "ngã tư 2",
+      "tenEn": "crossing 2",
+      "an": true
+    },
+    "dich": {
+      "x": 0,
+      "y": 90,
+      "rong": 30,
+      "dai": 26,
+      "ten": "điểm đến (ô lam)",
+      "tenEn": "destination (blue)",
+      "mau": "lam"
+    }
+  },
+  "deBai": "Robot chạy trên phố và phải qua **hai ngã tư**. Trước mỗi ngã tư có một **ô đèn** trên mặt đường: **đỏ** là phải chờ, **xanh lá** là được đi. Tâm ô đèn thứ nhất cách robot **40 cm**, tâm ô đèn thứ hai cách ô thứ nhất **70 cm**, điểm đến cách ô thứ hai **70 cm**.\n\nMỗi lần bấm Chạy, thời điểm đèn chuyển xanh lại **khác nhau**. Có khi robot tới nơi thì đèn đã xanh sẵn. Hãy tới **điểm đến** mà không vượt đèn đỏ lần nào.",
+  "nguyenLi": "Ở các bài màu trước, màu trên sân đứng yên và robot di chuyển để đọc nó. Bài này ngược lại: robot **đứng yên** trên ô đèn còn **màu thay đổi theo thời gian**. Khối \"chờ đến khi\" hỏi cảm biến liên tục, nhiều lần mỗi giây, và chỉ cho chạy tiếp khi câu trả lời là đúng. Cách này gọi là **thăm dò** (polling).\n\nCảm biến màu chiếu ánh sáng trắng rồi đo riêng phần đỏ, lục, lam phản xạ lại. Mặt đỏ phản xạ chủ yếu ánh sáng đỏ, mặt xanh lá phản xạ chủ yếu ánh sáng lục, nên khi đèn đổi màu, tỉ lệ ba phần này đổi theo.\n\n\"Chờ 5 giây\" là điều khiển **theo thời gian** (vòng hở): đúng hay sai phụ thuộc may rủi. \"Chờ đến khi thấy xanh\" là điều khiển **theo sự kiện** (vòng kín): đúng với mọi thời điểm, và nếu đèn đã xanh thì không tốn giây nào.\n\nNói với học sinh: bạn đứng ở vạch dừng và nhìn đèn. Bạn không nhắm mắt đếm tới năm rồi đi, mà nhìn cho tới khi đèn xanh.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng ở điểm đến"
+    },
+    {
+      "loai": "khongVuotDenDo",
+      "moTa": "Không vượt đèn đỏ"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Tới điểm đến, không vượt đèn đỏ"
+    },
+    {
+      "moTa": "Dùng cảm biến màu để biết đèn đã xanh",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_mau_thay",
+            "sra_thay_mau"
+          ],
+          "tenKhoi": "thấy màu"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 5 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 5
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Robot dừng ở đâu thì cảm biến màu dưới gầm nằm đúng trên ô đèn?",
+    {
+      "noiDung": "Đi tới giữa ô đèn, rồi dùng **chờ đến khi** ⟨thấy màu xanh lá⟩. Nếu đèn đã xanh sẵn thì khối này cho qua ngay.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 5 khối: đi tới 40 cm; **lặp lại 2 lần** { **chờ đến khi** ⟨thấy xanh lá⟩, đi tới 70 cm }.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}
