@@ -1,0 +1,114 @@
+{
+  "bai": "13-luyen-de-wro/2021-e1-go-bong-den-hong",
+  "tenXe": "Xe thợ điện: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn chúc xuống nên thấy bóng đèn trước khi lồng trùm lên.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#00838f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "lap",
+      6,
+      [
+        [
+          "di",
+          24
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "di",
+              9
+            ],
+            [
+              "dongCoToi",
+              "C",
+              50,
+              0
+            ],
+            [
+              "lui",
+              33
+            ],
+            [
+              "phai",
+              180
+            ],
+            [
+              "di",
+              20
+            ],
+            [
+              "dongCoToi",
+              "C",
+              50,
+              80
+            ],
+            [
+              "lui",
+              20
+            ],
+            [
+              "phai",
+              180
+            ]
+          ],
+          [
+            [
+              "lui",
+              24
+            ]
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          25
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp kiểm tra một ổ đèn. Thấy đỏ thì kéo bóng về khu tái chế, không thấy đỏ thì lùi về. Cả hai nhánh đều kết thúc ở lối giữa, mặt nhìn lên, nên lệnh sang ổ kế tiếp dùng chung.",
+  "sao": 3
+}

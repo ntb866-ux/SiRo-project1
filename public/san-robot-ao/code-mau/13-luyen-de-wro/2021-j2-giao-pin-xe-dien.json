@@ -1,0 +1,288 @@
+{
+  "bai": "13-luyen-de-wro/2021-j2-giao-pin-xe-dien",
+  "tenXe": "Xe giao pin: lồng và mắt màu dưới gầm",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu gắn dưới gầm, ngay giữa hai bánh, đọc thẻ màu trên lối đi.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long"
+    },
+    "son": {
+      "khung": "#2e7d32"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "dsMoi",
+      "xe"
+    ],
+    [
+      "lap",
+      6,
+      [
+        [
+          "di",
+          25
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "GREEN"
+          ],
+          [
+            [
+              "dsThem",
+              "xe",
+              2
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "mau",
+                "GIUA",
+                "BLUE"
+              ],
+              [
+                [
+                  "dsThem",
+                  "xe",
+                  1
+                ]
+              ],
+              [
+                [
+                  "dsThem",
+                  "xe",
+                  0
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "datBien",
+      "ô",
+      5
+    ],
+    [
+      "datBien",
+      "pin",
+      1
+    ],
+    [
+      "datBien",
+      "mức",
+      2
+    ],
+    [
+      "lap",
+      2,
+      [
+        [
+          "datBien",
+          "i",
+          0
+        ],
+        [
+          "lap",
+          6,
+          [
+            [
+              "neu",
+              [
+                "va",
+                [
+                  "=",
+                  [
+                    "dsLay",
+                    "xe",
+                    [
+                      "bien",
+                      "i"
+                    ]
+                  ],
+                  [
+                    "bien",
+                    "mức"
+                  ]
+                ],
+                [
+                  "<",
+                  [
+                    "bien",
+                    "pin"
+                  ],
+                  4
+                ]
+              ],
+              [
+                [
+                  "goi",
+                  "giao pin",
+                  [
+                    "bien",
+                    "i"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "tangBien",
+              "i",
+              1
+            ]
+          ]
+        ],
+        [
+          "tangBien",
+          "mức",
+          -1
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "tới cột",
+      [
+        [
+          "di",
+          [
+            "*",
+            25,
+            [
+              "-",
+              [
+                "bien",
+                "n"
+              ],
+              [
+                "bien",
+                "ô"
+              ]
+            ]
+          ]
+        ],
+        [
+          "datBien",
+          "ô",
+          [
+            "bien",
+            "n"
+          ]
+        ]
+      ],
+      [
+        "n"
+      ]
+    ],
+    [
+      "dinhNghia",
+      "giao pin",
+      [
+        [
+          "goi",
+          "tới cột",
+          [
+            "bien",
+            "pin"
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          23
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          23
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "goi",
+          "tới cột",
+          [
+            "bien",
+            "xe nào"
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          17
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          17
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "tangBien",
+          "pin",
+          1
+        ]
+      ],
+      [
+        "xe nào"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Lượt đầu ghi sáu con số vào danh sách \"xe\". Sau đó biến \"mức\" bằng 2 rồi 1: dò danh sách, xe nào đúng mức và còn pin thì gọi khối \"giao pin\". Khối \"tới cột\" chạy 25 × (n − ô) cm, số âm thì lùi.",
+  "sao": 3
+}
