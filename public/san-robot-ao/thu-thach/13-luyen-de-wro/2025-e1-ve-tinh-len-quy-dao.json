@@ -1,0 +1,445 @@
+{
+  "tieuDe": "Đưa vệ tinh lên quỹ đạo",
+  "tieuDeEn": "Send satellites into orbit",
+  "thuTu": 710,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2025. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2025-quy-dao",
+  "anhBai": "san/wro-2025-quy-dao/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -50,
+    "y": -65,
+    "goc": 0
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            25,
+            -25,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "vệ tinh đỏ",
+          "tenEn": "red satellite"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -50,
+            -25,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "vệ tinh vàng",
+          "tenEn": "yellow satellite"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            50,
+            -25,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "vệ tinh xanh lá",
+          "tenEn": "green satellite"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -25,
+            -25,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "vệ tinh xanh dương",
+          "tenEn": "blue satellite"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -25,
+            -25,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "vệ tinh đỏ",
+          "tenEn": "red satellite"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            50,
+            -25,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "vệ tinh vàng",
+          "tenEn": "yellow satellite"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            -25,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "vệ tinh xanh lá",
+          "tenEn": "green satellite"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -50,
+            -25,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "vệ tinh xanh dương",
+          "tenEn": "blue satellite"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            50,
+            -25,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "vệ tinh đỏ",
+          "tenEn": "red satellite"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            -25,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "vệ tinh vàng",
+          "tenEn": "yellow satellite"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -50,
+            -25,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "vệ tinh xanh lá",
+          "tenEn": "green satellite"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            25,
+            -25,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "vệ tinh xanh dương",
+          "tenEn": "blue satellite"
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "q1": {
+      "x": 0,
+      "y": -3,
+      "rong": 170,
+      "dai": 17,
+      "ten": "quỹ đạo đỏ",
+      "tenEn": "red orbit",
+      "an": true
+    },
+    "q2": {
+      "x": 0,
+      "y": 19,
+      "rong": 170,
+      "dai": 17,
+      "ten": "quỹ đạo vàng",
+      "tenEn": "yellow orbit",
+      "an": true
+    },
+    "q3": {
+      "x": 0,
+      "y": 41,
+      "rong": 170,
+      "dai": 17,
+      "ten": "quỹ đạo xanh lá",
+      "tenEn": "green orbit",
+      "an": true
+    },
+    "q4": {
+      "x": 0,
+      "y": 63,
+      "rong": 170,
+      "dai": 17,
+      "ten": "quỹ đạo xanh dương",
+      "tenEn": "blue orbit",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": 0,
+      "vung": "q1",
+      "diem": 20
+    },
+    {
+      "vatThe": 1,
+      "vung": "q2",
+      "diem": 20
+    },
+    {
+      "vatThe": 2,
+      "vung": "q3",
+      "diem": 20
+    },
+    {
+      "vatThe": 3,
+      "vung": "q4",
+      "diem": 20
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Bốn vệ tinh đang chờ bay lên trời! Hãy đẩy **mỗi vệ tinh** lên **quỹ đạo cùng màu**. Mỗi vệ tinh đúng quỹ đạo được **20 điểm**.\n\nHàng xám có **năm chỗ đỗ** nhưng chỉ có **bốn vệ tinh**. Mỗi lần bấm Chạy, vệ tinh lại đổi chỗ và **chỗ trống** cũng đổi.\n\nTính từ dưới lên, quỹ đạo số **1** màu **đỏ**, số **2** màu **vàng**, số **3** màu **xanh lá**, số **4** màu **xanh dương**.\n\n**Số đo**: xe đứng ngay dưới chỗ đỗ đầu tiên bên trái, các chỗ đỗ cách nhau **25 cm**. Quỹ đạo 1 cao hơn hàng vệ tinh **22 cm**, mỗi quỹ đạo tiếp theo cao thêm **22 cm** nữa.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ) và **cảm biến màu** nhìn chúc xuống. Đi tới **14 cm** thì thấy rõ màu vệ tinh. Đi thêm **9 cm** thì vệ tinh nằm trong lồng, sát trước mũi xe.",
+  "nguyenLi": "**Độ cao theo số thứ tự.** Quỹ đạo số n cao hơn hàng vệ tinh 22 × n. Vì vậy quãng đẩy là **22 × n**, tỉ lệ thuận với n. Một công thức dùng cho cả bốn quỹ đạo. Mũi xe còn cách vệ tinh khoảng 2 cm lúc hạ lồng, nên vệ tinh dừng thấp hơn chính giữa quỹ đạo 2 cm. Quỹ đạo rộng 17 cm nên sai số đó không sao.\n\n**Số 0 nghĩa là không có gì.** Trước khi đọc màu, đặt bậc = 0. Thấy màu nào thì bậc đổi thành 1, 2, 3 hoặc 4. Nếu đọc xong mà bậc vẫn bằng 0 thì chỗ đó trống, và xe bỏ qua.\n\n**Vì sao vệ tinh không rơi?** Trọng lực luôn kéo vệ tinh về phía Trái Đất. Nhưng vệ tinh bay ngang rất nhanh, nên trong lúc nó rơi xuống thì mặt đất cũng cong đi. Nó rơi mãi mà không chạm đất. Càng lên cao trọng lực càng yếu nên vệ tinh bay **chậm hơn**: ở độ cao 400 km khoảng 7,7 km/s, còn ở 35 786 km chỉ khoảng 3,1 km/s.\n\nNói với học sinh: quay một viên bi buộc dây quanh đầu. Tay bạn kéo dây vào, viên bi lại muốn bay thẳng ra, nên nó chạy vòng tròn. Trọng lực chính là sợi dây vô hình đó.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 40,
+      "moTa": "Ít nhất hai vệ tinh đúng quỹ đạo (40 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ít nhất hai vệ tinh đúng quỹ đạo"
+    },
+    {
+      "moTa": "Cả bốn vệ tinh đúng quỹ đạo",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 80,
+          "moTa": "Cả bốn vệ tinh đúng quỹ đạo (80 điểm)"
+        }
+      ]
+    },
+    {
+      "moTa": "Cả bốn vệ tinh, có vòng lặp, tối đa 28 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 80,
+          "moTa": "Cả bốn vệ tinh đúng quỹ đạo (80 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 28
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm một chỗ đỗ trước. Xe cần biết điều gì về vệ tinh để biết phải đẩy bao xa?",
+    {
+      "noiDung": "Giơ lồng, đi 14, đọc màu, đi 9, hạ lồng, đẩy tới, giơ lồng, rồi lùi về hàng xe. Vệ tinh đỏ cần đẩy 22 cm. Vệ tinh vàng thì sao?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đặt **bậc** = 0, rồi dùng bốn khối nếu: đỏ thì bậc = 1, vàng 2, xanh lá 3, xanh dương 4. Quãng đẩy = **22 × bậc**.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "**Lặp 5 lần**: đi 14, đọc màu, **nếu bậc > 0** thì đẩy lên rồi lùi về, lùi 14, quay phải 90, đi 25, quay trái 90.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 240
+}
