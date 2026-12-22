@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Xưởng kiểm hàng",
+  "moTaSan": "Băng chuyền chạy ngang từ máy đóng gói bên trái sang thùng hàng bên phải, hàng ô đánh số 0 đến 6 ở phía dưới. Sân 240 cm × 150 cm có tường.",
+  "options": {
+    "imageURL": "san-robot-ao/san/xuong-kiem-hang/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}
