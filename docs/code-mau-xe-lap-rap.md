@@ -3698,6 +3698,300 @@ khi bắt đầu
 
 Biến "vòng" là độ lệch sang phải: 30 khi đường thẳng có rào, 0 khi không. Mọi cột dùng chung một chuỗi lệnh. Cuối vòng lặp, xe đi 60 − vòng để tới đúng cột kế tiếp.
 
+### Đẩy cây đổ khỏi phố
+
+`13-luyen-de-wro/2020-e1-day-cay-do` · sân `wro-2020-cay-do` · code mẫu đạt **3 sao** · 25 khối
+
+**Xe: Xe dọn cây có laze bên trái.** siêu âm trên giá trái; con quay trên nắp.
+
+Laze gắn ở giá bên trái, nhìn vuông góc với đường chạy nên thấy rõ hai đầu thân cây. Mũi xe phẳng để đẩy. Con quay giữ xe chạy thẳng và quay đúng 90°.
+
+```
+khi bắt đầu
+    đặt tốc độ 40 %
+    đi tới mãi
+    chờ đến khi (khoảng cách < 45)
+    đặt đầu = số vòng bánh trái đã lăn
+    chờ đến khi (khoảng cách > 45)
+    đặt cuối = số vòng bánh trái đã lăn
+    dừng lại
+    đi lùi ((20 * (số vòng bánh trái đã lăn - ((đầu + cuối) / 2))) - 6) cm
+    quay trái 90 độ
+    đi tới 54 cm
+    đi lùi 54 cm
+```
+
+Xe chạy ngang qua thân cây và ghi số vòng bánh ở hai đầu cây. Trung bình cộng của hai số là điểm giữa. Xe lùi về đúng điểm đó, quay trái, đẩy cây qua phố rồi lùi về.
+
+### Giao hàng cứu trợ
+
+`13-luyen-de-wro/2020-e2-giao-hang-cuu-tro` · sân `wro-2020-cuu-tro` · code mẫu đạt **3 sao** · 50 khối
+
+**Xe: Xe giao hàng: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa trên mũi nhìn chúc xuống nên thấy món hàng trước khi lồng trùm lên.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đặt x = -60
+    đặt cột = -60
+    đặt bệnh viện = -60
+    đặt trường học = -10
+    đặt nhà ở = 40
+    lặp lại 4 lần
+        tới (cột)
+        đi tới 24 cm
+        đặt đích = 999
+        nếu mắt giữa thấy RED thì
+            đặt đích = bệnh viện
+            thay đổi bệnh viện thêm 20
+        nếu mắt giữa thấy BLUE thì
+            đặt đích = trường học
+            thay đổi trường học thêm 20
+        nếu mắt giữa thấy YELLOW thì
+            đặt đích = nhà ở
+            thay đổi nhà ở thêm 20
+        nếu (đích < 999) thì
+            đi tới 9 cm
+            quay động cơ C tới 0 độ, tốc độ 50 %
+            đi lùi 33 cm
+            tới (đích)
+            quay phải 180 độ
+            đi tới 33 cm
+            quay động cơ C tới 80 độ, tốc độ 50 %
+            đi lùi 33 cm
+            quay phải 180 độ
+        không thì
+            đi lùi 24 cm
+        thay đổi cột thêm 40
+    định nghĩa khối tới (n)
+        quay phải 90 độ
+        đi tới (n - x) cm
+        quay trái 90 độ
+        đặt x = n
+```
+
+Biến "x" là chỗ xe đang đứng, "cột" là món đang xét. Mỗi khu có một biến giữ tọa độ chỗ trống kế tiếp. Biến "đích" bằng 999 nghĩa là không giao món này.
+
+### Đọc mã phố, dọn tuyết và rải sỏi
+
+`13-luyen-de-wro/2020-j1-doc-ma-don-tuyet` · sân `wro-2020-ma-pho` · code mẫu đạt **3 sao** · 25 khối
+
+**Xe: Xe ủi tuyết có cảm biến màu dưới mũi.** mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Mũi xe phẳng để đẩy tuyết và sỏi. Cảm biến màu dưới mũi nhìn xuống đọc hai ô gạch mã. Con quay giữ xe đi thẳng và quay đúng 90°.
+
+```
+khi bắt đầu
+    đặt tốc độ 60 %
+    lặp lại 4 lần
+        đặt mã = 0
+        lặp lại 2 lần
+            đi tới 10 cm
+            đặt mã = (2 * mã)
+            nếu (độ sáng giữa > 50) thì
+                thay đổi mã thêm 1
+        đi tới 20 cm
+        nếu (mã = 0) thì
+            đặt mã = 4
+        quay trái 90 độ
+        đi tới (22 * mã) cm
+        đi lùi (22 * mã) cm
+        quay phải 90 độ
+```
+
+Vòng lặp trong đọc hai ô gạch thành số từ 0 đến 3. Mã 0 đổi thành 4 vì kho tuyết ở sau đoạn 3. Quãng đẩy luôn là 22 × mã.
+
+### Kéo xe mắc kẹt trong tuyết
+
+`13-luyen-de-wro/2020-j2-keo-xe-mac-ket` · sân `wro-2020-xe-mac-ket` · code mẫu đạt **3 sao** · 21 khối
+
+**Xe: Xe cứu hộ: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U để kéo xe, động cơ cổng C. Cảm biến màu nhìn xa trên mũi nhìn chúc xuống mặt đường phía trước để tìm xe đỏ.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 60 %
+    lặp lại 3 lần
+        đặt bước = 0
+        lặp đến khi mắt giữa thấy RED
+            đi tới 20 cm
+            thay đổi bước thêm 1
+        đi tới 9 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi (9 + (20 * bước)) cm
+        quay phải 180 độ
+        đi tới 16 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 16 cm
+        quay trái 90 độ
+        đi tới 40 cm
+        quay trái 90 độ
+```
+
+Biến "bước" đếm số lần đi 20 cm cho tới khi thấy xe đỏ. Lúc kéo về, robot lùi đúng 20 × bước + 9 nên luôn về lại làn xe. Ba phố dùng chung một vòng lặp.
+
+### Gỡ bóng đèn hỏng
+
+`13-luyen-de-wro/2021-e1-go-bong-den-hong` · sân `wro-2021-day-den` · code mẫu đạt **3 sao** · 18 khối
+
+**Xe: Xe thợ điện: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn chúc xuống nên thấy bóng đèn trước khi lồng trùm lên.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    lặp lại 6 lần
+        đi tới 24 cm
+        nếu mắt giữa thấy RED thì
+            đi tới 9 cm
+            quay động cơ C tới 0 độ, tốc độ 50 %
+            đi lùi 33 cm
+            quay phải 180 độ
+            đi tới 20 cm
+            quay động cơ C tới 80 độ, tốc độ 50 %
+            đi lùi 20 cm
+            quay phải 180 độ
+        không thì
+            đi lùi 24 cm
+        quay phải 90 độ
+        đi tới 25 cm
+        quay trái 90 độ
+```
+
+Mỗi vòng lặp kiểm tra một ổ đèn. Thấy đỏ thì kéo bóng về khu tái chế, không thấy đỏ thì lùi về. Cả hai nhánh đều kết thúc ở lối giữa, mặt nhìn lên, nên lệnh sang ổ kế tiếp dùng chung.
+
+### Lắp pin mặt trời đúng hướng nắng
+
+`13-luyen-de-wro/2021-e2-lap-pin-mat-troi` · sân `wro-2021-huong-nang` · code mẫu đạt **3 sao** · 21 khối
+
+**Xe: Xe lắp pin: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn vào chỗ trước mũi để tìm mặt trời. Con quay giúp quay đúng từng nấc 45°.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 60 %
+    đặt n = 0
+    lặp đến khi mắt giữa thấy YELLOW
+        quay phải 45 độ
+        thay đổi n thêm 1
+    quay trái (90 + (45 * n)) độ
+    đi tới 19 cm
+    quay động cơ C tới 0 độ, tốc độ 50 %
+    đi tới 71 cm
+    quay phải (90 + (45 * n)) độ
+    đi tới 20 cm
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi lùi 20 cm
+```
+
+Vòng lặp đến khi quay từng nấc 45° và đếm vào biến n. Xe quay về phía nhà, đẩy tấm pin tới tâm nhà, rồi quay phải 90 + 45 × n để nhìn đúng hướng nắng và đẩy tấm pin ra ô mái.
+
+### Xếp xe vào bãi cùng màu
+
+`13-luyen-de-wro/2021-j1-xep-xe-vao-bai` · sân `wro-2021-bai-do` · code mẫu đạt **3 sao** · 43 khối
+
+**Xe: Xe kéo ô tô: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn chúc xuống nên thấy màu ô tô trước khi lồng trùm lên.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 60 %
+    đặt i = 0
+    đặt đỏ = 45
+    đặt lá = 45
+    đặt dương = 45
+    lặp lại 6 lần
+        đi tới (20 + (16 * i)) cm
+        nếu mắt giữa thấy RED thì
+            đặt góc = 90
+            đặt xa = đỏ
+            thay đổi đỏ thêm -16
+        không thì
+            nếu mắt giữa thấy GREEN thì
+                đặt góc = 180
+                đặt xa = lá
+                thay đổi lá thêm -16
+            không thì
+                đặt góc = 270
+                đặt xa = dương
+                thay đổi dương thêm -16
+        đi tới 7 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi (27 + (16 * i)) cm
+        quay phải góc độ
+        đi tới xa cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi xa cm
+        quay trái góc độ
+        thay đổi i thêm 1
+```
+
+Biến i là thứ tự ô tô trong hàng. Mỗi nhánh nếu ghi góc quay và quãng đường tới chỗ trống của bãi cùng màu, rồi bớt 16 cm cho xe sau. Phần lái xe dùng chung cho cả ba màu.
+
+### Giao pin cho xe điện trước
+
+`13-luyen-de-wro/2021-j2-giao-pin-xe-dien` · sân `wro-2021-tram-sac` · code mẫu đạt **3 sao** · 52 khối
+
+**Xe: Xe giao pin: lồng và mắt màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu gắn dưới gầm, ngay giữa hai bánh, đọc thẻ màu trên lối đi.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đặt xe = danh sách trống
+    lặp lại 6 lần
+        đi tới 25 cm
+        nếu mắt giữa thấy GREEN thì
+            thêm 2 vào cuối danh sách xe
+        không thì
+            nếu mắt giữa thấy BLUE thì
+                thêm 1 vào cuối danh sách xe
+            không thì
+                thêm 0 vào cuối danh sách xe
+    đặt ô = 5
+    đặt pin = 1
+    đặt mức = 2
+    lặp lại 2 lần
+        đặt i = 0
+        lặp lại 6 lần
+            nếu (mục số i của danh sách xe = mức) và (pin < 4) thì
+                giao pin (i)
+            thay đổi i thêm 1
+        thay đổi mức thêm -1
+    định nghĩa khối tới cột (n)
+        đi tới (25 * (n - ô)) cm
+        đặt ô = n
+    định nghĩa khối giao pin (xe nào)
+        tới cột (pin)
+        quay phải 90 độ
+        đi tới 23 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 23 cm
+        quay trái 90 độ
+        tới cột (xe nào)
+        quay trái 90 độ
+        đi tới 17 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 17 cm
+        quay phải 90 độ
+        thay đổi pin thêm 1
+```
+
+Lượt đầu ghi sáu con số vào danh sách "xe". Sau đó biến "mức" bằng 2 rồi 1: dò danh sách, xe nào đúng mức và còn pin thì gọi khối "giao pin". Khối "tới cột" chạy 25 × (n − ô) cm, số âm thì lùi.
+
 ### Đưa bọ rùa ra bãi cỏ
 
 `13-luyen-de-wro/2022-e1-dua-bo-rua-ra-co` · sân `wro-2022-vuon-bo-rua` · code mẫu đạt **3 sao** · 5 khối
