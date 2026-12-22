@@ -1,0 +1,42 @@
+{
+  "bai": "08-thu-thach-co-ban/loops-2b-vong-ba-goc",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#6a1b9a"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          25
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          25
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi góc là đi 25 cm, quay phải 90°, đi 25 cm. Có ba góc giống nhau nên lặp 3 lần. Hai lần đi 25 cm liền nhau của hai vòng lặp ghép thành đoạn 50 cm.",
+  "sao": 3
+}

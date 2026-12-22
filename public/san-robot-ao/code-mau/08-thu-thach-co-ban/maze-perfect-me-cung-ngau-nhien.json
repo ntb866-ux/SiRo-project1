@@ -1,0 +1,67 @@
+{
+  "bai": "08-thu-thach-co-ban/maze-perfect-me-cung-ngau-nhien",
+  "tenXe": "Xe siêu âm mũi",
+  "giaiThichXe": "Một siêu âm trên giá phía mũi. Quay xe để \"nhìn\" sang phải, sang trái: một cảm biến dùng cho cả ba hướng. Con quay trên nắp giữ cho mỗi lần quay đúng 90°.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#2e7d32"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapMai",
+      [
+        [
+          "phai",
+          90
+        ],
+        [
+          "lapDen",
+          [
+            ">",
+            [
+              "kc"
+            ],
+            25
+          ],
+          [
+            [
+              "trai",
+              90
+            ]
+          ]
+        ],
+        [
+          "di",
+          40
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Quy tắc bàn tay phải: ở mỗi ô quay phải trước; còn tường trước mặt thì quay trái cho tới khi trống; rồi đi 40 cm sang ô kế. Cùng một chương trình ra được cả 100 mê cung.",
+  "sao": 3,
+  "thuBan": [
+    0,
+    4,
+    20,
+    42,
+    99
+  ]
+}

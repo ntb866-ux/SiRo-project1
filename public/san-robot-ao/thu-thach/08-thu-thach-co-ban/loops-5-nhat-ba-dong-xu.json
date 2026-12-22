@@ -1,0 +1,190 @@
+{
+  "tieuDe": "Nhặt ba đồng xu",
+  "tieuDeEn": "Collect three coins",
+  "thuTu": 67,
+  "nguonGoc": "Chuyển từ thử thách GEARS challenges_basic \"Loops: Repeat 5\" (GPL v3).",
+  "san": "gears-loops-5",
+  "anhBai": "san/gears-loops-5/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "dayVuc": -15,
+  "khungNhin": {
+    "x": 25,
+    "y": 25,
+    "rong": 100,
+    "dai": 100
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        0,
+        50,
+        10
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/coin.gltf.glb",
+      "modelScale": 20,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        50,
+        50,
+        10
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/coin.gltf.glb",
+      "modelScale": 20,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        50,
+        0,
+        10
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/coin.gltf.glb",
+      "modelScale": 20,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "vatPham": [
+    {
+      "vung": "xu1",
+      "vatThe": 0
+    },
+    {
+      "vung": "xu2",
+      "vatThe": 1
+    },
+    {
+      "vung": "xu3",
+      "vatThe": 2
+    }
+  ],
+  "vung": {
+    "xu1": {
+      "x": 0,
+      "y": 50,
+      "rong": 16,
+      "dai": 16,
+      "ten": "đồng xu 1",
+      "tenEn": "coin 1",
+      "an": true
+    },
+    "xu2": {
+      "x": 50,
+      "y": 50,
+      "rong": 16,
+      "dai": 16,
+      "ten": "đồng xu 2",
+      "tenEn": "coin 2",
+      "an": true
+    },
+    "xu3": {
+      "x": 50,
+      "y": 0,
+      "rong": 16,
+      "dai": 16,
+      "ten": "đồng xu 3",
+      "tenEn": "coin 3",
+      "an": true
+    },
+    "nha": {
+      "x": 0,
+      "y": 0,
+      "rong": 25,
+      "dai": 25,
+      "ten": "ô xuất phát",
+      "tenEn": "start tile",
+      "mau": "lam"
+    }
+  },
+  "deBai": "Con đường là một **vòng vuông**, tâm hai góc kề nhau cách nhau **50 cm**, treo trên vực. Robot đứng ở góc dưới bên trái, mặt hướng **lên trên**. Ba góc còn lại, mỗi góc có một **đồng xu**.\n\nNhặt đủ **ba đồng xu** mà không rơi xuống vực: robot đi vào giữa góc là nhặt được xu. Sau đó quay **về ô xuất phát** (ô lam) để lấy thêm sao.",
+  "nguyenLi": "Đi hết một vòng kín rồi trở về đúng hướng ban đầu thì tổng các góc quay luôn bằng **360°**. Hình vuông có 4 góc như nhau nên mỗi góc quay 360° : 4 = **90°**. Với đa giác đều n cạnh, mỗi góc robot phải quay 360° : n.\n\nVì 4 cạnh dài bằng nhau và 4 góc quay bằng nhau, cả vòng là 4 lần lặp của cặp lệnh \"đi 50 cm, quay phải 90°\". Sai số góc cũng lặp theo: mỗi góc quay thiếu 2° thì sau 4 góc robot lệch 8°, nên xe dùng con quay để quay chính xác.\n\nNói với học sinh: đi vòng quanh sân trường hình vuông, tới góc nào bạn cũng làm y như nhau: rẽ phải rồi đi hết cạnh. Đi đủ bốn cạnh là về chỗ cũ.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "xu1",
+        "xu2",
+        "xu3"
+      ],
+      "theoThuTu": false,
+      "moTa": "Nhặt đủ ba đồng xu"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Nhặt đủ ba đồng xu"
+    },
+    {
+      "moTa": "Về dừng ở ô xuất phát",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "nha"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng khối lặp lại, tối đa 3 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 3
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Robot làm gì ở cạnh thứ nhất? Ở cạnh thứ hai robot có làm khác đi không?",
+    {
+      "noiDung": "Mỗi cạnh gồm hai lệnh: **đi tới 50 cm**, **quay phải 90 độ**. Muốn về lại chỗ cũ thì phải đi mấy cạnh?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 3 khối: **lặp lại 4 lần** { đi tới 50 cm, quay phải 90 độ }. Nếu chỉ lặp 3 lần, robot nhặt đủ xu nhưng dừng ở góc cuối.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}

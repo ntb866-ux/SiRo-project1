@@ -1,0 +1,62 @@
+{
+  "bai": "08-thu-thach-co-ban/conditions-7-ba-mau-ba-huong",
+  "tenXe": "Xe một cảm biến màu dưới gầm",
+  "giaiThichXe": "Một cảm biến màu TCS34725 dưới gầm, giữa hai bánh, nằm ngay trên ô màu khi xe đứng ở tâm sân. Cảm biến đo riêng ba kênh đỏ, lục, lam nên phân biệt được cả màu vàng. Con quay trên nắp giúp quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#c62828"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "neu",
+      [
+        "mau",
+        "GIUA",
+        "RED"
+      ],
+      [
+        [
+          "trai",
+          90
+        ]
+      ]
+    ],
+    [
+      "neu",
+      [
+        "mau",
+        "GIUA",
+        "GREEN"
+      ],
+      [
+        [
+          "phai",
+          90
+        ]
+      ]
+    ],
+    [
+      "di",
+      25
+    ]
+  ],
+  "giaiThichCode": "Thấy đỏ thì quay trái 90°, thấy xanh lá thì quay phải 90°, thấy vàng thì cả hai khối nếu đều bỏ qua nên xe giữ hướng thẳng. Sau đó đi tới 25 cm.",
+  "sao": 3
+}
