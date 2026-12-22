@@ -3554,3 +3554,133 @@ khi bắt đầu
 
 Khối "lấy" đi tới kiện hàng, hạ lồng, kéo về cột xe chạy rồi giơ lồng. Chương trình lấy kiện 2, 4 và 5 điểm, bỏ kiện 1 điểm vì tốn giờ mà ít điểm, rồi lùi về nhà.
 
+## Chặng 11 · Luyện đề WRO
+
+### Nối dây loa cho sân khấu
+
+`13-luyen-de-wro/2026-e1-noi-day-loa` · sân `wro-2026-san-khau` · code mẫu đạt **3 sao** · 26 khối
+
+**Xe: Xe kéo dây có lồng trên cánh tay.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C nâng hạ. Con quay giúp quay đúng 90°.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 60 %
+    đặt bên = 1
+    lặp lại 2 lần
+        quay phải (90 * bên) độ
+        đi tới 53 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 18 cm
+        quay trái (90 * bên) độ
+        đi tới 68 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 68 cm
+        quay trái (90 * bên) độ
+        đi tới 35 cm
+        quay phải (90 * bên) độ
+        đặt bên = (-1 * bên)
+```
+
+Vòng lặp chạy hai lần, mỗi lần một bên. Biến "bên" bằng 1 rồi −1 làm mọi góc quay đổi chiều, còn quãng đường giữ nguyên.
+
+### Xếp nốt nhạc lên khuông
+
+`13-luyen-de-wro/2026-e2-xep-not-nhac` · sân `wro-2026-khuong-nhac` · code mẫu đạt **3 sao** · 38 khối
+
+**Xe: Xe xếp nốt nhạc: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa nằm trên mũi, nhìn chúc xuống nên thấy nốt nhạc trước khi lồng trùm lên.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đặt ô = 0
+    đặt cột = 0
+    lặp lại 4 lần
+        tới cột (cột)
+        đi tới 24 cm
+        nếu mắt giữa thấy RED thì
+            đặt đích = 0
+        không thì
+            nếu mắt giữa thấy YELLOW thì
+                đặt đích = 1
+            không thì
+                nếu mắt giữa thấy GREEN thì
+                    đặt đích = 2
+                không thì
+                    đặt đích = 3
+        đi tới 9 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 33 cm
+        tới cột (đích)
+        quay phải 180 độ
+        đi tới 36 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 36 cm
+        quay phải 180 độ
+        thay đổi cột thêm 1
+    định nghĩa khối tới cột (n)
+        quay phải 90 độ
+        đi tới (40 * (n - ô)) cm
+        quay trái 90 độ
+        đặt ô = n
+```
+
+Biến "cột" là nốt đang lấy, "đích" là cột có màu đó, "ô" là cột xe đang đứng. Khối "tới cột" tính quãng đường bằng 40 × (n − ô), số âm thì xe lùi.
+
+### Dựng lại ba tháp cổ
+
+`13-luyen-de-wro/2026-j1-dung-lai-thap-co` · sân `wro-2026-thap-co` · code mẫu đạt **3 sao** · 20 khối
+
+**Xe: Xe dựng tháp có nam châm điện.** con quay trên nắp.
+
+Thanh trượt ở mũi mang nam châm điện, động cơ C đưa lên xuống, cổng D cấp điện cho nam châm. Con quay giúp quay đúng 60° và 180°.
+
+```
+khi bắt đầu
+    quay động cơ C tới 850 độ, tốc độ 60 %
+    đặt i = 1
+    lặp lại 3 lần
+        quay phải 60 độ
+        đi tới 30 cm
+        quay động cơ C tới 360 độ, tốc độ 60 %
+        chạy động cơ D ở 100 %
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi lùi 30 cm
+        quay phải 180 độ
+        đi tới 30 cm
+        quay động cơ C tới (360 + (60 * i)) độ, tốc độ 60 %
+        dừng động cơ D
+        chờ 0,5 giây
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi lùi 30 cm
+        thay đổi i thêm 1
+```
+
+Mỗi vòng lặp dựng một tháp: quay 60° tới đỉnh, lấy, quay nửa vòng tới đế, đặt. Biến i là số tháp, cũng là số bậc của đế, nên góc đặt là 360 + 60 × i.
+
+### Quét đường lát gạch cổ
+
+`13-luyen-de-wro/2026-j2-quet-duong-lat-gach` · sân `wro-2026-duong-gach` · code mẫu đạt **3 sao** · 7 khối
+
+**Xe: Xe quét mũi phẳng.** con quay trên nắp.
+
+Không cần cánh tay hay cảm biến khoảng cách, chỉ dùng thanh ngang ở mũi để đẩy đất. Con quay giữ cho các làn song song.
+
+```
+khi bắt đầu
+    đặt tốc độ 60 %
+    lặp lại 5 lần
+        đi tới 72 cm
+        đi lùi 72 cm
+        quay phải 90 độ
+        đi tới 9,5 cm
+        quay trái 90 độ
+```
+
+Mỗi vòng lặp quét một làn rồi dịch sang phải 9,5 cm. Năm làn phủ hết 48 cm bề rộng đường.
+
