@@ -1,0 +1,126 @@
+{
+  "tieuDe": "Đường đua dò line",
+  "tieuDeEn": "Line-following race",
+  "thuTu": 50,
+  "san": "duong-dua-toc-do",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -68.5,
+    "y": -86,
+    "goc": 0
+  },
+  "vung": {
+    "moc1": {
+      "x": 0,
+      "y": 70,
+      "rong": 24,
+      "dai": 30,
+      "ten": "mốc 1",
+      "tenEn": "checkpoint 1",
+      "an": true
+    },
+    "moc2": {
+      "x": 62,
+      "y": 45,
+      "rong": 30,
+      "dai": 24,
+      "ten": "mốc 2",
+      "tenEn": "checkpoint 2",
+      "an": true
+    },
+    "moc3": {
+      "x": -8,
+      "y": -5,
+      "rong": 30,
+      "dai": 24,
+      "ten": "mốc 3",
+      "tenEn": "checkpoint 3",
+      "an": true
+    },
+    "moc4": {
+      "x": 48,
+      "y": -50,
+      "rong": 30,
+      "dai": 24,
+      "ten": "mốc 4",
+      "tenEn": "checkpoint 4",
+      "an": true
+    },
+    "dich": {
+      "x": -10,
+      "y": -70.00063934055069,
+      "rong": 30,
+      "dai": 24,
+      "ten": "vạch đích",
+      "tenEn": "finish line",
+      "an": true
+    }
+  },
+  "soDo": [
+    "doSangGiua",
+    "doSangPhai"
+  ],
+  "nguong": 50,
+  "thoiGianToiDa": 90,
+  "deBai": "Thi dò line tốc độ: xe nào chạy **hết đường đua nhanh nhất** mà không lạc khỏi vạch thì thắng. Đường dài khoảng 5,6 m, có đoạn thẳng dài, cua chữ U và khúc chữ S. **Vạch ngang dày** ở cuối là đích: xe phải dừng ở đó.\n\nXe có 2 mắt dò line dưới mũi:\n\n- **Mắt giữa** nằm đúng trên **mép phải** của vạch đen. Lệch sang phải thì thấy trắng (số đo lớn), lệch sang trái thì thấy đen (số đo nhỏ).\n- **Mắt phải** nằm trên nền trắng. Chỉ ở vạch đích thì **cả hai mắt** mới cùng thấy đen.\n\nBắt đầu bằng cách lái **bật/tắt** (thấy trắng thì rẽ trái, thấy đen thì rẽ phải), rồi thử cách lái **tỉ lệ**: lệch ít lái ít, lệch nhiều lái nhiều.",
+  "nguyenLi": "**Lái bật/tắt.** Xe chỉ biết \"trắng\" hay \"đen\", nên lần nào cũng bẻ lái hết cỡ, kể cả khi chỉ lệch 1 mm. Xe đi ngoằn ngoèo quanh mép vạch.\n\n**Lái tỉ lệ.** Vùng mắt nhìn thấy là một đốm nhỏ. Khi đốm nằm nửa trên vạch, nửa trên nền thì số đo ở khoảng giữa, nên số đo cho biết xe **lệch bao nhiêu**, không chỉ lệch về bên nào. Tính:\n\n- lệch = độ sáng − 50\n- bánh trái = tốc độ − k × lệch\n- bánh phải = tốc độ + k × lệch\n\nĐi đúng mép thì lệch gần 0, hai bánh chạy gần đều. Số **k** gọi là hệ số lái: k quá nhỏ thì không kịp ôm cua, k quá lớn thì xe lại lắc như lái bật/tắt.\n\n**Vì sao không chạy hết tốc độ?** Mỗi vòng lặp máy mất một khoảng thời gian để đọc cảm biến. Xe chạy càng nhanh thì giữa hai lần đọc đi được càng xa, đến cua có thể đã trượt khỏi vạch rồi mới biết.\n\nNói với học sinh: khi đi xe đạp, lệch một chút bạn chỉ nghiêng tay lái một chút. Nếu lần nào cũng bẻ lái thật mạnh, xe sẽ loạng choạng.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "moc1",
+        "moc2",
+        "moc3",
+        "moc4"
+      ],
+      "theoThuTu": true,
+      "moTa": "Đi hết đường đua, không đi tắt"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng ở vạch đích"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đi hết đường đua và dừng ở vạch đích"
+    },
+    {
+      "moTa": "Về đích trong 30 giây",
+      "dieuKien": [
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 30
+        }
+      ]
+    },
+    {
+      "moTa": "Lái tỉ lệ (dùng khối phép tính) và về đích trong 20 giây",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "math_arithmetic",
+          "tenKhoi": "phép tính (+ − × ÷)",
+          "tenKhoiEn": "arithmetic (+ − × ÷)"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 20
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm bản bật/tắt trước: **lặp lại cho đến khi** mắt phải < 50 **và** mắt giữa < 50. Trong vòng lặp, **nếu** mắt giữa > 50 thì chạy bánh 30, 70, **không thì** chạy bánh 70, 30. Hết vòng lặp thì dừng.",
+    {
+      "noiDung": "Đổi sang lái tỉ lệ: tạo biến **lệch**. Đầu mỗi vòng lặp, đặt lệch = độ sáng mắt giữa − 50. Bánh trái chạy (tốc độ − k × lệch), bánh phải chạy (tốc độ + k × lệch). Thử tốc độ 40, k = 0,4 trước, rồi tăng dần cả hai.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 4 khối: lặp cho đến khi (phải < 50 và giữa < 50) { đặt lệch = giữa − 50; chạy bánh (60 − 0,6 × lệch), (60 + 0,6 × lệch) }; dừng.",
+      "moSauLanThu": 2
+    }
+  ]
+}
