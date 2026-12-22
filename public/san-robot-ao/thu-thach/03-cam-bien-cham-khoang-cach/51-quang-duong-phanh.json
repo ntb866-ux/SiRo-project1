@@ -1,0 +1,659 @@
+{
+  "tieuDe": "Quãng đường phanh",
+  "tieuDeEn": "Braking distance",
+  "thuTu": 510,
+  "san": "duong-dong-bang",
+  "anhBai": "san/duong-dong-bang/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "khoangCach",
+    "tocDo",
+    "tocDoPhanh",
+    "quangPhanh"
+  ],
+  "hienTiaDo": true,
+  "matSan": {
+    "maSat": 0.1
+  },
+  "viTriBatDau": {
+    "x": 0,
+    "y": -100,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        -46,
+        -84,
+        10.4
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Holiday/treePineSnow.glb",
+      "modelScale": 13,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        50,
+        -52,
+        12.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        40,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Holiday/treePineSnow.glb",
+      "modelScale": 15,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -52,
+        -18,
+        12.8
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        80,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Holiday/treePineSnow.glb",
+      "modelScale": 16,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        44,
+        12,
+        9.6
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        20,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Holiday/treePineSnow.glb",
+      "modelScale": 12,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -42,
+        50,
+        11.2
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        10,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Holiday/treePineSnow.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        52,
+        78,
+        12.8
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        60,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Holiday/treePineSnow.glb",
+      "modelScale": 16,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -54,
+        100,
+        10.4
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Holiday/treePineSnow.glb",
+      "modelScale": 13,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -20,
+            62,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -12,
+            62,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#FAFAFA",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -4,
+            62,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            4,
+            62,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#FAFAFA",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12,
+            62,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            20,
+            62,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#FAFAFA",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            40,
+            0.05
+          ],
+          "size": [
+            48,
+            2,
+            0.1
+          ],
+          "color": "#2E7D32",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -20,
+            40,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -12,
+            40,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#FAFAFA",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -4,
+            40,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            4,
+            40,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#FAFAFA",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12,
+            40,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            20,
+            40,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#FAFAFA",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            18,
+            0.05
+          ],
+          "size": [
+            48,
+            2,
+            0.1
+          ],
+          "color": "#2E7D32",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -20,
+            86,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -12,
+            86,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#FAFAFA",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -4,
+            86,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            4,
+            86,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#FAFAFA",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12,
+            86,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            20,
+            86,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#FAFAFA",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            64,
+            0.05
+          ],
+          "size": [
+            48,
+            2,
+            0.1
+          ],
+          "color": "#2E7D32",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -20,
+            74,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -12,
+            74,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#FAFAFA",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -4,
+            74,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            4,
+            74,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#FAFAFA",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12,
+            74,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            20,
+            74,
+            5.0
+          ],
+          "size": [
+            8,
+            4,
+            10
+          ],
+          "color": "#FAFAFA",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            52,
+            0.05
+          ],
+          "size": [
+            48,
+            2,
+            0.1
+          ],
+          "color": "#2E7D32",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ]
+    }
+  ],
+  "deBai": "Mặt đường **đóng băng**, bánh xe bám rất kém. Phía trước có một **rào chắn**, mỗi lần bấm Chạy lại ở một chỗ khác. Robot phải dừng sao cho mắt siêu âm cách rào **20 cm** (vạch xanh lá).\n\nRa lệnh dừng rồi, xe vẫn **trượt thêm** một đoạn. Đoạn đó gọi là **quãng đường phanh**.\n\n**Bước 1, đo.** Đặt tốc độ **20 %**, cho xe chạy tới khi khoảng cách nhỏ hơn 60 cm thì dừng lại. Đọc **quãng đường phanh** trên bảng số đo. Làm lại với **40 %** và **60 %**, ghi ba kết quả ra giấy.\n\n**Bước 2, tính.** Tìm quy luật của ba con số, rồi dự đoán quãng đường phanh ở **75 %** (tốc độ cao nhất của xe này). Phải ra lệnh dừng khi còn cách rào bao nhiêu để xe trượt tới đúng 20 cm?",
+  "nguyenLi": "Bánh đã khóa nhưng xe vẫn trượt vì có **quán tính**. Chỉ có lực **ma sát** cản lại, và trên băng lực này nhỏ. Lúc bắt đầu phanh, xe có động năng ½mv². Ma sát phải sinh công F·d để lấy hết động năng đó: F·d = ½mv², suy ra **d = v² : (2a)**, với a = F : m là độ lớn gia tốc hãm.\n\nVì có **v bình phương**, tốc độ gấp **2** thì quãng đường phanh gấp **4**, tốc độ gấp **3** thì gấp **9**. Trên đường này a khoảng 58 cm/s². Ở 40 %, xe chạy 23 cm/s và trượt khoảng 4,6 cm. Lên 75 %, tốc độ gấp 1,875 lần, nên quãng đường phanh gấp 1,875² ≈ 3,5 lần, khoảng **16 cm**.\n\nTrên sân khô bình thường, cùng tốc độ đó xe chỉ trượt khoảng 2 cm. Đường trơn làm a nhỏ đi, nên d dài ra. Ô tô thật còn phải cộng thêm quãng đường đi trong lúc tài xế **phản xạ**, khoảng 1 giây.\n\nNói với học sinh: bạn chạy trên sàn nhà ướt rồi đứng khựng lại, chân vẫn trượt đi. Chạy nhanh gấp đôi thì không trượt xa gấp đôi mà xa gấp **bốn**. Vì vậy trời mưa phải đi chậm và giữ khoảng cách xa hơn.",
+  "mucTieu": [
+    {
+      "loai": "khoangCachCuoi",
+      "tu": 10,
+      "den": 30,
+      "moTa": "Dừng gần vạch: cách rào từ 10 đến 30 cm"
+    },
+    {
+      "loai": "khongChamTuong",
+      "moTa": "Không đâm vào rào"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Dừng cách rào từ 10 đến 30 cm"
+    },
+    {
+      "moTa": "Phanh khi đang chạy nhanh: từ 40 cm/s trở lên",
+      "dieuKien": [
+        {
+          "loai": "tocDoKhiPhanh",
+          "tu": 40
+        }
+      ]
+    },
+    {
+      "moTa": "Tính đúng: phanh từ 40 cm/s mà vẫn dừng cách rào 16 đến 24 cm",
+      "dieuKien": [
+        {
+          "loai": "tocDoKhiPhanh",
+          "tu": 40
+        },
+        {
+          "loai": "khoangCachCuoi",
+          "tu": 16,
+          "den": 24
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "So quãng đường phanh ở 40 % với ở 20 %. Tốc độ gấp đôi, quãng đường phanh có gấp đôi không?",
+    {
+      "noiDung": "Ở 20 % xe trượt khoảng 1 cm, ở 40 % khoảng 4,6 cm, ở 60 % khoảng 10,4 cm. Tỉ lệ gần với 1 : 4 : 9, tức là 1², 2², 3². Ở 75 %, tốc độ gấp 75 : 60 = 1,25 lần so với 60 %.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Ở 75 %: 10,4 × 1,25² ≈ 16 cm. Lời giải: đặt tốc độ **75**; chạy tới mãi; chờ đến khi khoảng cách < **38**; dừng lại. Số 38 gồm 20 cm còn lại, 16 cm trượt và khoảng 2 cm xe kịp chạy giữa hai lần đọc cảm biến.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 40
+}
