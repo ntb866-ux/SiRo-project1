@@ -1,0 +1,74 @@
+{
+  "bai": "10-xe-mecanum/04-nhan-vien-kho",
+  "tenXe": "Xe kho hàng: bánh mecanum, siêu âm ở mũi",
+  "giaiThichXe": "Bốn bánh mecanum để đi ngang dọc kệ. Siêu âm trên giá mũi luôn nhìn vào kệ. Con quay giữ thân xe không bị xoay.",
+  "xe": {
+    "banh": "mecanum",
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ea580c"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        12
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "chayNgang",
+      "PHAI"
+    ],
+    [
+      "cho",
+      [
+        ">",
+        [
+          "kc"
+        ],
+        25
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "ngang",
+      "PHAI",
+      11
+    ],
+    [
+      "di",
+      22
+    ]
+  ],
+  "giaiThichCode": "Tới gần kệ thì dừng, đi ngang sang phải tới khi khoảng cách tăng vọt là gặp ô trống. Đi ngang thêm một đoạn cho vào giữa ô rồi tiến vào.",
+  "sao": 3
+}
