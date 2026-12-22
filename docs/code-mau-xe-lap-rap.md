@@ -103,6 +103,24 @@ khi bắt đầu
 
 Tiến tới điểm 1, rẽ phải tới điểm 2, rồi lùi thẳng về điểm 3 thay vì quay đầu.
 
+### Mời bánh từng bạn
+
+`01-di-chuyen/09-moi-banh-tung-ban` · sân `san-choi-tron` · code mẫu đạt **3 sao** · 4 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    lặp lại 5 lần
+        quay phải 72 độ
+        bíp
+        chờ 1 giây
+```
+
+Năm bạn cách đều nên lần nào cũng quay 360 : 5 = 72°. Ba việc quay, bíp, đợi lặp lại y hệt cho từng bạn.
+
 ### Vẽ hình vuông
 
 `01-di-chuyen/05-ve-hinh-vuong` · sân `luoi-toa-do` · code mẫu đạt **3 sao** · 4 khối
@@ -419,6 +437,23 @@ khi bắt đầu
 ```
 
 Chếch mũi 37° ngược dòng thì phần vận tốc 15 × sin 37° = 9 cm/s vừa khử dòng nước, còn 15 × cos 37° = 12 cm/s đưa thuyền thẳng sang bờ kia. Đi 150 cm so với nước để qua sông, thêm 10 cm ở hai đầu bến.
+
+### Len rừng gạt ổ sâu
+
+`03-hieu-chinh/09-len-rung-gat-o-sau` · sân `rung-len-loi` · code mẫu đạt **3 sao** · 3 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    lặp lại 2 lần
+        quay bánh trái 4,82 bánh phải 3,03 vòng
+        quay bánh trái 3,03 bánh phải 4,82 vòng
+```
+
+Khối thứ nhất vòng bên trái một cây: bánh trái ở ngoài nên lăn 4,82 vòng, bánh phải 3,03 vòng. Khối thứ hai đổi vai hai bánh để vòng bên phải cây kế tiếp. Bốn cây là hai lần lặp.
 
 ## Chặng 2 · Bút vẽ và đa giác
 
@@ -835,6 +870,63 @@ khi bắt đầu
 ```
 
 Mỗi vòng lặp đọc khoảng cách, trừ 10 rồi nhân 2,5 làm tốc độ cho hai bánh. Ở xa, kết quả vượt 100 nên xe chạy hết tốc độ. Từ khoảng 40 cm trở vào, xe chậm dần. Còn 12 cm thì tốc độ chỉ khoảng 5 %, dừng lại rất nhẹ.
+
+### Đi tuần quanh kho
+
+`03-cam-bien-cham-khoang-cach/54-di-tuan-quanh-kho` · sân `kho-hang-dem` · code mẫu đạt **3 sao** · 11 khối
+
+**Xe: Xe tuần tra có siêu âm.** siêu âm trên giá mũi; con quay trên nắp.
+
+Siêu âm ở mũi canh phía trước. Con quay giữ đường tuần tra vuông vức qua nhiều vòng.
+
+```
+khi bắt đầu
+    đặt bước = 0
+    lặp đến khi (khoảng cách < 25)
+        nếu (bước = 6) thì
+            quay phải 90 độ
+            đặt bước = 0
+        đi tới 15 cm
+        thay đổi bước thêm 1
+```
+
+Mỗi lần lặp đi một bước 15 cm. Đủ sáu bước là hết cạnh 90 cm thì quay phải và đếm lại. Trước mỗi bước, vòng lặp hỏi siêu âm một lần, thấy vật gần hơn 25 cm thì thoát ra và xe đứng yên.
+
+### Vườn cây có vật cản
+
+`03-cam-bien-cham-khoang-cach/53-vuon-cay-co-vat-can` · sân `vuon-cay-hang-xien` · code mẫu đạt **3 sao** · 24 khối
+
+**Xe: Xe vườn cây có siêu âm.** siêu âm trên giá mũi; con quay trên nắp.
+
+Siêu âm ở mũi nhìn dọc lối đi để thấy thùng hàng. Con quay giữ cho mỗi lần quay đúng 90°, vì đường vòng tránh có bốn lần quay.
+
+```
+khi bắt đầu
+    lặp lại 2 lần
+        đi dọc lối
+        quay phải 90 độ
+        đi tới 50 cm
+        quay phải 90 độ
+        đi dọc lối
+        quay trái 150 độ
+    định nghĩa khối đi dọc lối
+        đặt bước = 0
+        lặp đến khi (bước > 6)
+            nếu (khoảng cách < 25) thì
+                quay trái 90 độ
+                đi tới 20 cm
+                quay phải 90 độ
+                đi tới 60 cm
+                quay phải 90 độ
+                đi tới 20 cm
+                quay trái 90 độ
+                thay đổi bước thêm 3
+            không thì
+                đi tới 20 cm
+                thay đổi bước thêm 1
+```
+
+Khối "đi dọc lối" đi bảy bước 20 cm. Trước mỗi bước nó đo khoảng cách. Thấy thùng gần hơn 25 cm thì đi vòng ba cạnh hình chữ nhật và tính là 3 bước. Chương trình chính là đường đi quanh hai hàng cây như bài trước.
 
 ## Chặng 4 · Cảm biến màu
 
@@ -1631,6 +1723,29 @@ khi bắt đầu
 ```
 
 Ba phần nối nhau. Lấy hàng: giơ lồng, đi 40 cm, hạ lồng trùm thùng. Chở: mắt nào thấy đen thì lái về phía đó, tới khi cả hai mắt cùng thấy đen (vạch ngang). Thả: dừng, giơ lồng, lùi 25 cm.
+
+### Dò line đúng bốn vòng bánh
+
+`09-do-line-nang-cao/do-line-bon-vong-banh` · sân `duong-chay-tron` · code mẫu đạt **3 sao** · 15 khối
+
+**Xe: Xe dò line hai mắt.** mắt dò line dưới gầm (x = -3, z = 7 cm); mắt dò line dưới gầm (x = 3, z = 7 cm); con quay trên nắp.
+
+Hai mắt dò line dưới gầm nằm hai bên vạch, cách nhau 6 cm, nên vạch 3 cm lọt giữa hai mắt khi xe đi đúng. Bộ đếm vòng có sẵn trong động cơ.
+
+```
+khi bắt đầu
+    lặp đến khi ((số vòng bánh trái đã lăn + số vòng bánh phải đã lăn) > 8)
+        nếu (độ sáng trái < 50) thì
+            chạy bánh trái 0 % bánh phải 35 %
+        không thì
+            nếu (độ sáng phải < 50) thì
+                chạy bánh trái 35 % bánh phải 0 %
+            không thì
+                chạy bánh trái 30 % bánh phải 30 %
+    dừng lại
+```
+
+Mắt nào thấy đen thì lái về phía đó. Vòng lặp dừng khi tổng số vòng của hai bánh vượt 8, tức là trung bình mỗi bánh 4 vòng, bằng 80 cm của điểm giữa xe.
 
 ## Chặng 5 · Con quay (gyro)
 
@@ -2737,6 +2852,183 @@ khi bắt đầu
 ```
 
 Xe chạy tới khi độ sáng xuống dưới ngưỡng, dừng 2 giây để bơm keo, đi thêm 7 cm cho ra khỏi vết nứt rồi tìm tiếp. Vòng lặp mãi tự kết thúc khi xe vào trạm kĩ thuật, nên không cần biết trước có mấy vết nứt.
+
+### Tay dò công tắc trên cao
+
+`11-nhiem-vu-tham-hiem/12-tay-do-cong-tac-tren-cao` · sân `nha-may-den` · code mẫu đạt **3 sao** · 9 khối
+
+**Xe: Xe có công tắc ở đầu cánh tay.** con quay trên nắp.
+
+Cánh tay một đoạn ở mũi, động cơ cổng C nâng hạ. Đầu tay bắt công tắc hành trình, con lăn nhô lên trên nên bị nhấn khi tay đụng vật từ dưới lên. Con quay giữ cho xe quay đúng 90°.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        đi tới 45 cm
+        quay phải 90 độ
+        chạy động cơ C ở 30 %
+        chờ đến khi đang chạm
+        dừng động cơ C
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        quay trái 90 độ
+```
+
+Ba hộp cách đều nên lặp ba lần. Phần hay nhất là ba khối giữa: cho tay chạy lên, đợi công tắc bị nhấn, dừng tay. Tay dừng ở góc nào là do hộp treo cao hay thấp, chương trình không cần biết.
+
+### Tập thể dục qua gương
+
+`11-nhiem-vu-tham-hiem/13-tap-the-duc-qua-guong` · sân `phong-tap-guong` · code mẫu đạt **3 sao** · 10 khối
+
+**Xe: Xe tập thể dục.** con quay trên nắp.
+
+Cánh tay một đoạn, động cơ cổng C. Con quay để quay đúng góc qua nhiều động tác.
+
+```
+khi bắt đầu
+    lặp lại 2 lần
+        quay phải 45 độ
+        vươn tay
+        quay trái 90 độ
+        vươn tay
+        quay phải 45 độ
+    định nghĩa khối vươn tay
+        quay động cơ C tới 60 độ, tốc độ 50 %
+        chờ 0,5 giây
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        chờ 0,5 giây
+```
+
+Huấn luyện viên quay trái theo người nó, nên robot quay phải. Khối "vươn tay" dùng cho cả hai bên. Ba góc quay +45, −90, +45 cộng lại bằng 0 nên hết một lượt robot lại nhìn thẳng.
+
+### Giao hàng lên ba bệ
+
+`11-nhiem-vu-tham-hiem/14-giao-hang-ba-be` · sân `kho-ba-be` · code mẫu đạt **3 sao** · 21 khối
+
+**Xe: Xe nâng có nam châm điện.** con quay trên nắp.
+
+Thanh trượt ở mũi mang nam châm điện, nâng cao tối đa 6 cm. Động cơ C đưa nam châm lên xuống, cổng D cấp điện cho nam châm. Con quay giúp quay đúng 90° và 180°.
+
+```
+khi bắt đầu
+    quay động cơ C tới 850 độ, tốc độ 60 %
+    giao hàng (430)
+    đi tới 50 cm
+    giao hàng (510)
+    đi tới 50 cm
+    giao hàng (590)
+    đi tới 50 cm
+    định nghĩa khối giao hàng (độ)
+        quay trái 90 độ
+        đi tới 20 cm
+        quay động cơ C tới 360 độ, tốc độ 60 %
+        chạy động cơ D ở 100 %
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi lùi 20 cm
+        quay phải 180 độ
+        đi tới 20 cm
+        quay động cơ C tới độ độ, tốc độ 60 %
+        dừng động cơ D
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi lùi 20 cm
+        quay trái 90 độ
+```
+
+Khối "giao hàng" lấy thùng bên trái, quay nửa vòng, đặt lên bệ bên phải rồi về giữa lối. Tham số "độ" là góc của động cơ C khi thùng vừa chạm mặt bệ. Chương trình chính chỉ còn gọi khối ba lần với ba số.
+
+### Mang thuốc qua mê cung
+
+`11-nhiem-vu-tham-hiem/15-mang-thuoc-qua-me-cung` · sân `me-cung-benh-vien` · code mẫu đạt **3 sao** · 13 khối
+
+**Xe: Xe nâng có nam châm điện.** con quay trên nắp.
+
+Thanh trượt mang nam châm điện ở mũi. Nhấc hộp lên khỏi sàn thì hộp không cọ sàn và không bị văng khi quay. Con quay giúp đi giữa hành lang.
+
+```
+khi bắt đầu
+    quay động cơ C tới 600 độ, tốc độ 60 %
+    đi tới 30 cm
+    quay động cơ C tới 360 độ, tốc độ 60 %
+    chạy động cơ D ở 100 %
+    quay động cơ C tới 600 độ, tốc độ 60 %
+    đi lùi 30 cm
+    quay phải 90 độ
+    đi tới 135 cm
+    quay trái 90 độ
+    đi tới 120 cm
+    quay động cơ C tới 360 độ, tốc độ 60 %
+    dừng động cơ D
+    quay động cơ C tới 600 độ, tốc độ 60 %
+```
+
+Lấy hộp thuốc rồi lùi về ô xuất phát, đi dọc hành lang dưới ba ô, rẽ lên ba ô nữa. Đoạn cuối bớt 15 cm vì hộp thuốc nằm trước trục bánh 15 cm.
+
+### Camera tìm ô đỗ trống
+
+`11-nhiem-vu-tham-hiem/16-camera-tim-o-do` · sân `bai-xe-co-bien` · code mẫu đạt **3 sao** · 12 khối
+
+**Xe: Xe có camera bên hông.** siêu âm trên giá mũi; siêu âm trên giá trái; con quay trên nắp.
+
+Camera OV2640 gắn bên hông trái, ngay trên trục bánh, nên khi biển ở giữa ảnh thì trục bánh cũng ngang tâm ô. Siêu âm ở mũi đo khoảng cách tới tường cuối ô. Con quay giữ xe chạy thẳng.
+
+```
+khi bắt đầu
+    đặt tốc độ 30 %
+    đi tới mãi
+    chờ đến khi (vị trí màu GREEN trong ảnh camera < 2)
+    dừng lại
+    quay trái 90 độ
+    đi tới mãi
+    chờ đến khi (khoảng cách < 13)
+    dừng lại
+```
+
+Biển xanh hiện ở mép phải của ảnh rồi trôi dần vào giữa. Số đo xuống dưới 2 thì xe đứng ngang ô trống. Quay trái, chạy vào tới khi siêu âm báo còn 13 cm.
+
+### Hút bụi ban đêm
+
+`11-nhiem-vu-tham-hiem/17-hut-bui-ban-dem` · sân `phong-ngu` · code mẫu đạt **3 sao** · 10 khối
+
+**Xe: Xe hút bụi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Siêu âm ở mũi để thấy tường. Cảm biến ánh sáng có sẵn trên mạch chủ. Con quay giữ xe chạy song song với tường.
+
+```
+khi bắt đầu
+    lặp mãi
+        nếu (độ sáng phòng < 50) thì
+            nếu (khoảng cách < 20) thì
+                quay phải 90 độ
+            không thì
+                đi tới mãi
+        không thì
+            dừng lại
+```
+
+Câu hỏi ngoài cùng là đèn: sáng thì dừng. Tối thì mới hỏi tới tường: gần tường thì quay phải, không thì chạy tới. Vòng lặp mãi hỏi lại hai câu này nhiều lần mỗi giây.
+
+### Đèn hiệu Morse
+
+`11-nhiem-vu-tham-hiem/18-den-hieu-morse` · sân `bien-dem` · code mẫu đạt **3 sao** · 10 khối
+
+**Xe: Xe có đèn báo.** con quay trên nắp.
+
+Con quay giúp đi thẳng ra mỏm đất. Đèn báo nằm trên nắp mạch chủ, sáng kèm tiếng bíp.
+
+```
+khi bắt đầu
+    đi tới 60 cm
+    phát chữ (0,4)
+    chờ 0,8 giây
+    phát chữ (1,2)
+    chờ 0,8 giây
+    phát chữ (0,4)
+    định nghĩa khối phát chữ (dài)
+        lặp lại 3 lần
+            sáng đèn báo dài giây
+            chờ 0,4 giây
+```
+
+Khối "phát chữ" phát ba nháy, tham số "dài" cho biết mỗi nháy sáng bao lâu: 0,4 giây là chữ S, 1,2 giây là chữ O. Giữa hai chữ chờ thêm 0,8 giây để đủ 3 đơn vị.
 
 ## Chặng 10 · Sân thi robot
 
