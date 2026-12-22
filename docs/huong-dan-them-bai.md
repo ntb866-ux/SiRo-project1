@@ -60,6 +60,7 @@ Bài mẫu đầy đủ: [`thu-thach/01-di-chuyen/01-tien-toi-o-dich.json`](../p
 | `meCung` | không | Mê cung ngẫu nhiên có mã số: `{ "cot": 5, "hang": 5, "o": 40, "soBan": 100 }`, khung tự dựng `bienThe`. Thêm `&meCung=37` vào địa chỉ thì luôn ra mê cung số 37 (cả lớp cùng một mê cung). Tệp code mẫu ghi `"thuBan": [0, 4, …]` để lệnh kiểm tra chỉ thử vài bản. Xem [`core/me-cung-ngau-nhien.js`](../public/san-robot-ao/core/me-cung-ngau-nhien.js). |
 | `chuyenDong` | không | Vật thể tự di chuyển: `[{ "vatThe": 0, "diem": [[0, 50, 50, 180], [3, 0, 50, 180]], "lap": true, "lechPha": 2 }]`, mỗi điểm là `[giây, x, y, góc]`. Mỗi `bienThe` ghi đè được để đổi nhịp. Vật thể ghi `"physicsOptions": "fixed"`. Xem [`core/vat-chuyen-dong.js`](../public/san-robot-ao/core/vat-chuyen-dong.js), bài `08-thu-thach-co-ban/dungeon-3-…` và `03-cam-bien-cham-khoang-cach/08-xe-bam-duoi`. |
 | `chuyenDongTheoXe` | không | `true`: vật trong `chuyenDong` đứng yên ở điểm đầu cho tới khi robot bắt đầu lăn bánh. Xem bài `03-hieu-chinh/06-chay-theo-do-thi`. |
+| `dongNuoc`, `hienVecto` | không | Dòng nước đẩy xe: `"dongNuoc": [{ "vung": "song", "vx": 9, "vy": 0 }]` (cm/s). Trong vùng đó xe bị mang theo, còn khối "đi tới … cm" vẫn đo quãng đường so với nước. `hienVecto: true` vẽ ba mũi tên vận tốc trên xe. Dòng số đo thêm: `tocDoNuoc`, `tocDoDong`, `tocDoBo`. Xem [`core/dong-nuoc.js`](../public/san-robot-ao/core/dong-nuoc.js) và bài `03-hieu-chinh/08-thuyen-qua-song`. |
 | `ketThucSauGiay` | không | Lượt chạy tự kết thúc và được chấm sau chừng đó giây, dùng cho bài có khối "lặp mãi" không có đích. |
 | `den` | không | Đèn giao thông: `[{ "vatThe": [0, 2], "vung": "quaDuong1", "xanhLuc": [4, 9] }]`. Các vật thể đỏ, tới giây `xanhLuc` thì chuyển xanh (mảng hai số: chọn ngẫu nhiên). Chấm bằng `khongVuotDenDo`. Xem bài `03-cam-bien-mau/09-den-giao-thong`. |
 | `sieuAmThayHop` | không | `true`: siêu âm thấy hộp bao của các mô hình (xe hơi…) thay cho vỏ cong của chúng, vì vỏ cong làm lệch tiếng vọng. |
@@ -96,6 +97,7 @@ Các loại điều kiện (`loai`) có sẵn, dùng được cả trong `mucTie
 | `huongCuoi` | `goc`, `saiSo` (mặc định 10) | Lúc kết thúc, robot quay mặt về hướng `goc` ± `saiSo` độ. |
 | `giuKhoangCach` | `vatThe`, `tu`, `den`, `tuGiay`, `phanTram` | Khe hở giữa mũi xe và đuôi vật chuyển động (`chuyenDong`) nằm trong `tu` đến `den` cm ít nhất `phanTram` % thời gian, tính từ giây `tuGiay`. Mã: `core/vat-chuyen-dong.js`. |
 | `baoSatVat` | `vatThe`, `saiSo`, `phanTram` | Theo chiều y, tâm robot cách vật chuyển động không quá `saiSo` cm trong ít nhất `phanTram` % thời gian vật đi. |
+| `gapNhau` | `vatThe`, `saiSo` | Lúc bánh robot ngừng quay lần cuối, vật chuyển động (`chuyenDong`, chạy dọc trục y ở làn bên cạnh) đang ngang robot, lệch không quá `saiSo` cm. Mã: `core/gap-nhau.js`. |
 | `khongVuotDenDo` | | Robot không vào vùng sau đèn (`den`) khi đèn còn đỏ. |
 | `vatTheNhacCao` | `vatThe`, `cao` | Có lúc vật thể được nhấc lên ít nhất `cao` cm so với lúc đầu. Dùng trong `sao`. |
 | `quangDuongToiDa` | `cm` | Tổng quãng đường robot đã đi không quá `cm`. Dùng khi chấm đường đi ngắn. Mã: `core/so-do-chuyen-dong.js`. |
