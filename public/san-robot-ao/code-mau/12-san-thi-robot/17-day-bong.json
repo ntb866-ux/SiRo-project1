@@ -1,0 +1,104 @@
+{
+  "bai": "12-san-thi-robot/17-day-bong",
+  "tenXe": "Xe đẩy bóng: cảm biến màu nhìn xa và mắt dò line",
+  "giaiThichXe": "Cảm biến màu nhìn xa ở giá mũi đọc màu bóng trước khi chạm. Mắt dò line ở mũi thấy vạch giữa sân. Mũi xe phẳng để đẩy bóng.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6,
+        "loai": "mauXa"
+      }
+    ],
+    "duoi": [
+      {
+        "loai": "doLine",
+        "x": 0
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#00838f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      80
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "di",
+          20
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "CONG2",
+            "YELLOW"
+          ],
+          [
+            [
+              "chay"
+            ],
+            [
+              "cho",
+              [
+                "<",
+                [
+                  "sang",
+                  "GIUA"
+                ],
+                30
+              ]
+            ],
+            [
+              "dung"
+            ],
+            [
+              "lui",
+              88
+            ]
+          ],
+          [
+            [
+              "lui",
+              20
+            ]
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          40
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ],
+    [
+      "nghi",
+      2
+    ]
+  ],
+  "giaiThichCode": "Mỗi làn: tới gần bóng, nhìn màu. Bóng vàng thì đẩy tới vạch rồi lùi về, bóng khác thì lùi về ngay. Sau đó sang làn bên phải.",
+  "sao": 3
+}

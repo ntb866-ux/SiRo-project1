@@ -1,0 +1,90 @@
+{
+  "bai": "12-san-thi-robot/18-ruot-duoi",
+  "tenXe": "Xe rượt đuổi: mắt dò line và siêu âm ở mũi",
+  "giaiThichXe": "Mắt dò line ở giữa mũi, nằm trên mép phải của vạch. Siêu âm ở giá mũi thấy thùng tròn sau xe trước.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [
+      {
+        "loai": "doLine",
+        "x": 0
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapDen",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        12
+      ],
+      [
+        [
+          "datBien",
+          "lệch",
+          [
+            "-",
+            [
+              "sang",
+              "GIUA"
+            ],
+            50
+          ]
+        ],
+        [
+          "banh",
+          [
+            "-",
+            50,
+            [
+              "*",
+              0.6,
+              [
+                "bien",
+                "lệch"
+              ]
+            ]
+          ],
+          [
+            "+",
+            50,
+            [
+              "*",
+              0.6,
+              [
+                "bien",
+                "lệch"
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Bám mép phải của vạch bằng lái tỉ lệ ở tốc độ 50 %. Siêu âm thấy thùng tròn gần hơn 12 cm thì dừng.",
+  "sao": 3
+}
