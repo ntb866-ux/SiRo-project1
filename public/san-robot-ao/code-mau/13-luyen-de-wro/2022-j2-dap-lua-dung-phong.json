@@ -1,0 +1,152 @@
+{
+  "bai": "13-luyen-de-wro/2022-j2-dap-lua-dung-phong",
+  "tenXe": "Xe chữa cháy: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng để kéo bình nước, động cơ cổng C. Cảm biến màu nhìn xa trên mũi phân biệt lửa đỏ với người áo vàng. Con quay giúp quay đúng 90° và 180°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#d84315"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "datBien",
+      "đã dập",
+      0
+    ],
+    [
+      "lapDen",
+      [
+        "=",
+        [
+          "bien",
+          "đã dập"
+        ],
+        2
+      ],
+      [
+        [
+          "di",
+          26
+        ],
+        [
+          "datBien",
+          "cháy",
+          0
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "datBien",
+              "cháy",
+              1
+            ]
+          ]
+        ],
+        [
+          "lui",
+          26
+        ],
+        [
+          "neu",
+          [
+            "=",
+            [
+              "bien",
+              "cháy"
+            ],
+            1
+          ],
+          [
+            [
+              "phai",
+              180
+            ],
+            [
+              "di",
+              19
+            ],
+            [
+              "dongCoToi",
+              "C",
+              50,
+              0
+            ],
+            [
+              "lui",
+              19
+            ],
+            [
+              "phai",
+              180
+            ],
+            [
+              "di",
+              18
+            ],
+            [
+              "dongCoToi",
+              "C",
+              50,
+              80
+            ],
+            [
+              "lui",
+              18
+            ],
+            [
+              "tangBien",
+              "đã dập",
+              1
+            ]
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          40
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp xem một phòng. Biến \"cháy\" nhớ màu vừa nhìn thấy, biến \"đã dập\" đếm số đám cháy đã xử lí. Đếm đủ hai thì vòng lặp dừng.",
+  "sao": 3
+}

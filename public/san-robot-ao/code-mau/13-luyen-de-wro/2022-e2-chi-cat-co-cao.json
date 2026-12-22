@@ -1,0 +1,79 @@
+{
+  "bai": "13-luyen-de-wro/2022-e2-chi-cat-co-cao",
+  "tenXe": "Xe cắt cỏ có lưỡi nâng hạ",
+  "giaiThichXe": "Thanh trượt ở mũi mang một đầu thép làm lưỡi cắt, động cơ C đưa lên xuống. Siêu âm gắn cao 10,6 cm nên chỉ thấy cỏ cao. Con quay giúp quay đúng 90°.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 10.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#558b2f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      60,
+      500
+    ],
+    [
+      "lap",
+      5,
+      [
+        [
+          "neu",
+          [
+            "<",
+            [
+              "kc"
+            ],
+            40
+          ],
+          [
+            [
+              "di",
+              27
+            ],
+            [
+              "lui",
+              27
+            ]
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          30
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Đặt lưỡi cắt một lần ở đầu chương trình. Trước mỗi luống, khối \"nếu\" hỏi siêu âm: gần thì là cỏ cao, đi tới cắt rồi lùi về. Xa thì là hoa, bỏ qua.",
+  "sao": 3
+}

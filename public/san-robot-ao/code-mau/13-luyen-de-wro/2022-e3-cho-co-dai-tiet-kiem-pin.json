@@ -1,0 +1,163 @@
+{
+  "bai": "13-luyen-de-wro/2022-e3-cho-co-dai-tiet-kiem-pin",
+  "tenXe": "Xe chở cỏ có lồng trên cánh tay",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C nâng hạ. Con quay giúp quay đúng 90° và 180°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long"
+    },
+    "son": {
+      "khung": "#6d4c41"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "datBien",
+      "x",
+      -60
+    ],
+    [
+      "goi",
+      "chở",
+      -90,
+      -60
+    ],
+    [
+      "goi",
+      "chở",
+      -30,
+      81
+    ],
+    [
+      "goi",
+      "chở",
+      30,
+      93
+    ],
+    [
+      "dinhNghia",
+      "chở",
+      [
+        [
+          "goi",
+          "tới",
+          [
+            "bien",
+            "cỏ"
+          ]
+        ],
+        [
+          "di",
+          19
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          19
+        ],
+        [
+          "goi",
+          "tới",
+          [
+            "bien",
+            "thùng"
+          ]
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "di",
+          19
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          19
+        ],
+        [
+          "phai",
+          180
+        ]
+      ],
+      [
+        "cỏ",
+        "thùng"
+      ]
+    ],
+    [
+      "dinhNghia",
+      "tới",
+      [
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          [
+            "-",
+            [
+              "bien",
+              "nơi"
+            ],
+            [
+              "bien",
+              "x"
+            ]
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "datBien",
+          "x",
+          [
+            "bien",
+            "nơi"
+          ]
+        ]
+      ],
+      [
+        "nơi"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"chở\" nhận hai số: cột có cỏ và cột có thùng. Muốn thử phương án khác chỉ cần đổi thứ tự và các con số ở ba lần gọi. Hai cây vào thùng xa thả ở 81 và 93 để không đụng nhau.",
+  "sao": 3
+}

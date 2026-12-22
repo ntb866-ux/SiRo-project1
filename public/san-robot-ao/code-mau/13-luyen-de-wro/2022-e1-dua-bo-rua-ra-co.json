@@ -1,0 +1,46 @@
+{
+  "bai": "13-luyen-de-wro/2022-e1-dua-bo-rua-ra-co",
+  "tenXe": "Xe làm vườn mũi phẳng",
+  "giaiThichXe": "Bài này chỉ cần thanh ngang ở mũi để đẩy. Con quay giúp quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#2e7d32"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      50
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "di",
+          65
+        ],
+        [
+          "lui",
+          5
+        ],
+        [
+          "phai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Đi 65 cm để đẩy bọ rùa qua hẳn mép lối đi, lùi 5 cm để trục bánh về đúng góc vuông, rồi quay sang cạnh kế tiếp.",
+  "sao": 3
+}

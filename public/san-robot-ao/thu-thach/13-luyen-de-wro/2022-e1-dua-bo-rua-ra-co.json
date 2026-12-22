@@ -1,0 +1,386 @@
+{
+  "tieuDe": "Đưa bọ rùa ra bãi cỏ",
+  "tieuDeEn": "Move the ladybugs to the grass",
+  "thuTu": 410,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2022. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2022-vuon-bo-rua",
+  "anhBai": "san/wro-2022-vuon-bo-rua/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -30,
+    "y": -30,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        -30,
+        6,
+        1.5
+      ],
+      "size": [
+        3,
+        5
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "bọ rùa 1",
+      "tenEn": "ladybug 1",
+      "imageType": "cylinder",
+      "imageURL": "san-robot-ao/san/wro-2022-vuon-bo-rua/bo-rua.png",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        6,
+        30,
+        1.5
+      ],
+      "size": [
+        3,
+        5
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "bọ rùa 2",
+      "tenEn": "ladybug 2",
+      "imageType": "cylinder",
+      "imageURL": "san-robot-ao/san/wro-2022-vuon-bo-rua/bo-rua.png",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        30,
+        -6,
+        1.5
+      ],
+      "size": [
+        3,
+        5
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "bọ rùa 3",
+      "tenEn": "ladybug 3",
+      "imageType": "cylinder",
+      "imageURL": "san-robot-ao/san/wro-2022-vuon-bo-rua/bo-rua.png",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        180,
+        0
+      ]
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -6,
+        -30,
+        1.5
+      ],
+      "size": [
+        3,
+        5
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "bọ rùa 4",
+      "tenEn": "ladybug 4",
+      "imageType": "cylinder",
+      "imageURL": "san-robot-ao/san/wro-2022-vuon-bo-rua/bo-rua.png",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        270,
+        0
+      ]
+    },
+    {
+      "type": "box",
+      "position": [
+        -30,
+        57.75,
+        2.0
+      ],
+      "size": [
+        34,
+        1.5,
+        4
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "hàng rào 1",
+      "tenEn": "fence 1",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        57.75,
+        30,
+        2.0
+      ],
+      "size": [
+        1.5,
+        34,
+        4
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "hàng rào 2",
+      "tenEn": "fence 2",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        30,
+        -57.75,
+        2.0
+      ],
+      "size": [
+        34,
+        1.5,
+        4
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "hàng rào 3",
+      "tenEn": "fence 3",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -57.75,
+        -30,
+        2.0
+      ],
+      "size": [
+        1.5,
+        34,
+        4
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "hàng rào 4",
+      "tenEn": "fence 4",
+      "castShadows": false,
+      "receiveShadows": false
+    }
+  ],
+  "vung": {
+    "co1": {
+      "x": -30,
+      "y": 51.5,
+      "rong": 34,
+      "dai": 9,
+      "ten": "bãi cỏ 1",
+      "tenEn": "lawn 1",
+      "an": true
+    },
+    "co2": {
+      "x": 51.5,
+      "y": 30,
+      "rong": 9,
+      "dai": 34,
+      "ten": "bãi cỏ 2",
+      "tenEn": "lawn 2",
+      "an": true
+    },
+    "co3": {
+      "x": 30,
+      "y": -51.5,
+      "rong": 34,
+      "dai": 9,
+      "ten": "bãi cỏ 3",
+      "tenEn": "lawn 3",
+      "an": true
+    },
+    "co4": {
+      "x": -51.5,
+      "y": -30,
+      "rong": 9,
+      "dai": 34,
+      "ten": "bãi cỏ 4",
+      "tenEn": "lawn 4",
+      "an": true
+    },
+    "nha": {
+      "x": -30,
+      "y": -30,
+      "rong": 14,
+      "dai": 14,
+      "ten": "ô xuất phát",
+      "tenEn": "start square",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": 0,
+      "vung": "co1",
+      "diem": 5
+    },
+    {
+      "vatThe": 1,
+      "vung": "co2",
+      "diem": 5
+    },
+    {
+      "vatThe": 2,
+      "vung": "co3",
+      "diem": 5
+    },
+    {
+      "vatThe": 3,
+      "vung": "co4",
+      "diem": 5
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Bốn con **bọ rùa** đang bò trên lối đi, xe làm vườn chạy qua sẽ cán phải chúng. Hãy dùng **mũi xe** đẩy từng con ra **bãi cỏ** bên ngoài lối đi. Mỗi con được **5 điểm**.\n\nXe đi một vòng theo lối đi hình vuông rồi về ô xuất phát. Mỗi cạnh có một con bọ rùa nằm giữa đường.\n\n**Số đo**: tim lối đi là hình vuông cạnh **60 cm**. Mép ngoài lối đi cách tim **15 cm**, hàng rào trắng cách tim **27 cm**. Mũi xe ở trước trục bánh **13 cm**, bọ rùa rộng **5 cm**.\n\nBọ rùa phải nằm **trọn** trên cỏ, nhưng đừng ép nó vào **hàng rào**. Xe phải đi bao nhiêu xentimét thì vừa?",
+  "nguyenLi": "**Đi quá rồi lùi lại.** Xe đi 60 cm là trục bánh tới góc vuông, mũi xe ở 60 + 13 = 73 cm. Mép ngoài lối đi ở 60 + 15 = 75 cm, nên bọ rùa vẫn còn chạm lối đi. Phải đi thêm ít nhất 2 cm. Hàng rào ở 60 + 27 = 87 cm, trừ bọ rùa 5 cm và mũi xe 13 cm thì trục chỉ được tới 69 cm. Vậy quãng đường nằm trong khoảng **62 đến 69 cm**, chọn 65 là ở giữa.\n\n**Quãng đường khác độ dời.** Đi 65 rồi lùi 5: quãng đường là 70 cm, còn độ dời chỉ 60 cm. Nhờ độ dời đúng bằng cạnh hình vuông, xe quay ở đúng góc và bốn cạnh giống hệt nhau, nên vòng lặp dùng được.\n\n**Vì sao bọ rùa dừng lại khi xe lùi?** Mũi xe chỉ đẩy được, không kéo được. Khi xe rời ra, bọ rùa chỉ còn chịu lực **ma sát** với cỏ, lực này ngược chiều chuyển động nên nó dừng gần như ngay.\n\nNói với học sinh: bạn bước 6 bước tới, 1 bước lui. Chân bạn đã bước 7 lần, nhưng bạn chỉ cách chỗ cũ 5 bước.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 10,
+      "moTa": "Đưa ít nhất hai con bọ rùa ra bãi cỏ (10 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đưa ít nhất hai con bọ rùa ra bãi cỏ"
+    },
+    {
+      "moTa": "Đưa đủ bốn con, hàng rào còn nguyên chỗ",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 20,
+          "moTa": "Đưa cả bốn con bọ rùa ra bãi cỏ (20 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Đưa đủ bốn con, về ô xuất phát, có vòng lặp, tối đa 5 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 20,
+          "moTa": "Đưa cả bốn con bọ rùa ra bãi cỏ (20 điểm)"
+        },
+        {
+          "loai": "dungTrongVung",
+          "vung": "nha"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 5
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm một cạnh trước. Đi đúng 60 cm thì con bọ rùa nằm ở đâu, đã ra hẳn khỏi lối đi chưa?",
+    {
+      "noiDung": "Trục bánh phải đi từ 62 đến 69 cm. Chọn một số ở giữa, ví dụ 65.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đi quá góc 5 cm thì phải lùi 5 cm rồi mới quay phải 90.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "**Lặp lại 4 lần** { đi tới 65, lùi 5, quay phải 90 }.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 90
+}

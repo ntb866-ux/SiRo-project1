@@ -1,0 +1,60 @@
+{
+  "bai": "13-luyen-de-wro/2022-e4-bat-ba-tram-bom",
+  "tenXe": "Xe thợ bơm có đầu đẩy nâng hạ",
+  "giaiThichXe": "Thanh trượt ở mũi mang đầu đẩy bằng thép, động cơ C đưa lên xuống nên chọn được độ cao đẩy. Con quay giúp quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#0277bd"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      60,
+      850
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          28
+        ],
+        [
+          "lui",
+          28
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          40
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Đầu đẩy lên cao nhất một lần ở đầu chương trình. Mỗi vòng lặp đẩy đổ một trụ rồi sang trụ bên cạnh.",
+  "sao": 3
+}

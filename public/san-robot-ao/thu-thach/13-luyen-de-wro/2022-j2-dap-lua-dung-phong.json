@@ -1,0 +1,790 @@
+{
+  "tieuDe": "Dập lửa đúng phòng",
+  "tieuDeEn": "Put out the right fires",
+  "thuTu": 470,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Junior 2022. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2022-dap-lua",
+  "anhBai": "san/wro-2022-dap-lua/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -60,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        -60,
+        -36,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#2563EB",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "bình nước 1",
+      "tenEn": "water bottle 1"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -20,
+        -36,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#2563EB",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "bình nước 2",
+      "tenEn": "water bottle 2"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        20,
+        -36,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#2563EB",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "bình nước 3",
+      "tenEn": "water bottle 3"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        60,
+        -36,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#2563EB",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "bình nước 4",
+      "tenEn": "water bottle 4"
+    },
+    {
+      "type": "box",
+      "position": [
+        -80,
+        48,
+        4.5
+      ],
+      "size": [
+        1.5,
+        52,
+        9
+      ],
+      "color": "#64748B",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -40,
+        48,
+        4.5
+      ],
+      "size": [
+        1.5,
+        52,
+        9
+      ],
+      "color": "#64748B",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        48,
+        4.5
+      ],
+      "size": [
+        1.5,
+        52,
+        9
+      ],
+      "color": "#64748B",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        40,
+        48,
+        4.5
+      ],
+      "size": [
+        1.5,
+        52,
+        9
+      ],
+      "color": "#64748B",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        80,
+        48,
+        4.5
+      ],
+      "size": [
+        1.5,
+        52,
+        9
+      ],
+      "color": "#64748B",
+      "physicsOptions": "fixed"
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            52,
+            3.5
+          ],
+          "size": [
+            7,
+            6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đám cháy ở phòng 1",
+          "tenEn": "fire in room 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            52,
+            3.5
+          ],
+          "size": [
+            7,
+            6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đám cháy ở phòng 3",
+          "tenEn": "fire in room 3"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            52,
+            4.5
+          ],
+          "size": [
+            9,
+            6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "người ở phòng 2",
+          "tenEn": "person in room 2"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p1",
+          "diem": 15
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p2",
+          "diem": -3
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p3",
+          "diem": 15
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p4",
+          "diem": -3
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            52,
+            3.5
+          ],
+          "size": [
+            7,
+            6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đám cháy ở phòng 2",
+          "tenEn": "fire in room 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            52,
+            3.5
+          ],
+          "size": [
+            7,
+            6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đám cháy ở phòng 3",
+          "tenEn": "fire in room 3"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            52,
+            4.5
+          ],
+          "size": [
+            9,
+            6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "người ở phòng 1",
+          "tenEn": "person in room 1"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p1",
+          "diem": -3
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p2",
+          "diem": 15
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p3",
+          "diem": 15
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p4",
+          "diem": -3
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            52,
+            3.5
+          ],
+          "size": [
+            7,
+            6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đám cháy ở phòng 1",
+          "tenEn": "fire in room 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            52,
+            3.5
+          ],
+          "size": [
+            7,
+            6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đám cháy ở phòng 2",
+          "tenEn": "fire in room 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            52,
+            4.5
+          ],
+          "size": [
+            9,
+            6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "người ở phòng 3",
+          "tenEn": "person in room 3"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p1",
+          "diem": 15
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p2",
+          "diem": 15
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p3",
+          "diem": -3
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p4",
+          "diem": -3
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            52,
+            3.5
+          ],
+          "size": [
+            7,
+            6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đám cháy ở phòng 2",
+          "tenEn": "fire in room 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            52,
+            3.5
+          ],
+          "size": [
+            7,
+            6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đám cháy ở phòng 4",
+          "tenEn": "fire in room 4"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            52,
+            4.5
+          ],
+          "size": [
+            9,
+            6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "người ở phòng 3",
+          "tenEn": "person in room 3"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p1",
+          "diem": -3
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p2",
+          "diem": 15
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p3",
+          "diem": -3
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "vung": "p4",
+          "diem": 15
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "p1": {
+      "x": -60,
+      "y": 48,
+      "rong": 37,
+      "dai": 51,
+      "ten": "phòng 1",
+      "tenEn": "room 1",
+      "an": true
+    },
+    "p2": {
+      "x": -20,
+      "y": 48,
+      "rong": 37,
+      "dai": 51,
+      "ten": "phòng 2",
+      "tenEn": "room 2",
+      "an": true
+    },
+    "p3": {
+      "x": 20,
+      "y": 48,
+      "rong": 37,
+      "dai": 51,
+      "ten": "phòng 3",
+      "tenEn": "room 3",
+      "an": true
+    },
+    "p4": {
+      "x": 60,
+      "y": 48,
+      "rong": 37,
+      "dai": 51,
+      "ten": "phòng 4",
+      "tenEn": "room 4",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "vung": "p1",
+      "diem": 15
+    },
+    {
+      "vatThe": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "vung": "p2",
+      "diem": -3
+    },
+    {
+      "vatThe": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "vung": "p3",
+      "diem": 15
+    },
+    {
+      "vatThe": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "vung": "p4",
+      "diem": -3
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Nhà máy có **hai phòng cháy** (cột **đỏ**), một phòng có **người** (cột **vàng**), một phòng trống. Hãy đưa **một bình nước** vào **mỗi phòng cháy**. Đúng phòng được **15 điểm**, đưa nước vào phòng không cháy bị **trừ 3 điểm**.\n\nMỗi lần bấm Chạy, đám cháy ở **phòng khác**. Dập xong đám thứ hai thì **dừng**, không đi xem các phòng còn lại.\n\n**Số đo**: bốn phòng cách nhau **40 cm**, xe đứng ở hành lang trước phòng 1. Cột lửa cách hành lang **52 cm** về phía trước. Đối diện mỗi phòng có một bình nước, cách hành lang **36 cm** về phía sau.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay thấy rõ vật khi vật cách trục bánh **26 cm**.",
+  "nguyenLi": "**Tìm kiếm tuần tự.** Xem lần lượt từng phòng, gặp phòng cháy thì xử lí. Biết trước có đúng hai đám cháy, nên đếm tới 2 là dừng được. Vòng lặp \"**lặp cho đến khi**\" hợp hơn \"lặp 4 lần\": may thì xong sau hai phòng, xui mới phải xem cả bốn.\n\n**Nhìn rồi nhớ.** Cảm biến chỉ thấy màu khi xe đang ở gần cột lửa. Lùi ra lấy nước là không thấy nữa. Vì vậy phải cất kết quả vào **biến** ngay lúc nhìn thấy, rồi mới quyết định.\n\n**Nước dập lửa thế nào?** Lửa cần ba thứ: chất cháy, khí oxygen và nhiệt độ đủ cao. Nước hoá hơi thu rất nhiều nhiệt, khoảng 2,3 triệu jun cho mỗi kilôgam, nên vật cháy nguội xuống dưới nhiệt độ cháy. Hơi nước còn đẩy bớt không khí ra xa. Cháy xăng dầu hoặc cháy điện thì **không** được dùng nước.\n\nNói với học sinh: bạn mất hai chiếc bút trong bốn ngăn kéo. Tìm đủ hai chiếc rồi thì không cần mở ngăn còn lại.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 12,
+      "moTa": "Dập được ít nhất một đám cháy (12 điểm trở lên)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Dập được ít nhất một đám cháy"
+    },
+    {
+      "moTa": "Dập cả hai đám cháy, không phí bình nước nào",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 30,
+          "moTa": "Mỗi phòng cháy có một bình nước, không phí bình nào (30 điểm)"
+        }
+      ]
+    },
+    {
+      "moTa": "Dập cả hai, không đụng cột lửa và người, dùng khối \"lặp cho đến khi\"",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 30,
+          "moTa": "Mỗi phòng cháy có một bình nước, không phí bình nào (30 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_whileUntil"
+          ],
+          "tenKhoi": "lặp cho đến khi",
+          "tenKhoiEn": "repeat until"
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm với phòng 1 trước: đi tới gần, đọc màu, lùi về. Lùi về rồi thì làm sao nhớ là phòng đó có cháy?",
+    {
+      "noiDung": "Đi 26, **nếu** thấy màu đỏ thì đặt biến **cháy** = 1, lùi 26. Nhớ đặt cháy = 0 trước khi nhìn phòng mới.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lấy nước: quay phải 180, đi 19, hạ lồng, lùi 19. Dập lửa: quay phải 180, đi 18, giơ lồng, lùi 18, tăng **đã dập** thêm 1.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "**Lặp cho đến khi đã dập = 2** { nhìn phòng; nếu cháy = 1 thì lấy nước và dập; quay phải 90, đi 40, quay trái 90 }.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 200
+}

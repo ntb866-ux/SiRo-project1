@@ -1,0 +1,186 @@
+{
+  "tieuDe": "Chở cỏ dại, tiết kiệm pin",
+  "tieuDeEn": "Haul the weeds, save the battery",
+  "thuTu": 430,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2022. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2022-vuon-rau",
+  "anhBai": "san/wro-2022-vuon-rau/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -60,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        -90,
+        36,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cỏ dại A",
+      "tenEn": "weed A"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -30,
+        36,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cỏ dại B",
+      "tenEn": "weed B"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        30,
+        36,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cỏ dại C",
+      "tenEn": "weed C"
+    }
+  ],
+  "vung": {
+    "gan": {
+      "x": -60,
+      "y": -36,
+      "rong": 38,
+      "dai": 20,
+      "ten": "thùng ủ gần",
+      "tenEn": "near compost bin",
+      "an": true
+    },
+    "xa": {
+      "x": 90,
+      "y": -36,
+      "rong": 38,
+      "dai": 20,
+      "ten": "thùng ủ xa",
+      "tenEn": "far compost bin",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": [
+        0,
+        1,
+        2
+      ],
+      "vung": "gan",
+      "diem": 9
+    },
+    {
+      "vatThe": [
+        0,
+        1,
+        2
+      ],
+      "vung": "xa",
+      "diem": 12
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Ba cây **cỏ dại A, B, C** mọc trong vườn rau. Hãy chở chúng vào thùng ủ phân. **Thùng gần** được **9 điểm** một cây, **thùng xa** được **12 điểm** một cây.\n\nPin chỉ đủ cho xe đi tổng cộng **580 cm**, tính cả lúc lùi. Hãy tìm cách được ít nhất **33 điểm** mà không hết pin. Cây nào vào thùng nào, và chở cây nào trước?\n\n**Số đo**: xe đứng ở lối đi giữa, vị trí **x = −60**. Cỏ dại A ở **−90**, B ở **−30**, C ở **30**. Thùng gần ở **−60**, thùng xa ở **90**. Cỏ dại và thùng ủ đều cách lối đi giữa **36 cm**. Thùng rộng 38 cm, nên thả lệch nhau vài xentimét cho hai cây khỏi đụng nhau.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.",
+  "nguyenLi": "**Lập bảng trước khi chạy.** Mỗi cây, dù vào thùng nào, cũng tốn một phần cố định: đi vào và lùi ra hai lần, 4 × 19 = 76 cm. Ba cây là 228 cm. Phần còn lại là đi dọc lối, bằng tổng các **khoảng cách trên trục số** |x₂ − x₁|.\n\n**Ba cây vào thùng xa** được 36 điểm nhưng cần khoảng 800 cm, quá pin. **Ba cây vào thùng gần** chỉ được 27 điểm. Muốn 33 điểm thì đúng một cây vào thùng gần: 9 + 12 + 12.\n\n**Cây nào vào thùng gần?** Cây A ở sát thùng gần và xa thùng xa nhất, nên cho A vào thùng gần lợi nhất. Đi −60 → −90 → −60 → −30 → 90 → 30 → 90 là 30 + 30 + 30 + 120 + 60 + 60 = 330 cm. Cộng 228 cm là **558 cm**. Đổi thứ tự hay đổi cây thì ít nhất cũng 618 cm, hết pin.\n\nTìm cách tốt nhất khi tài nguyên có hạn gọi là bài toán **tối ưu**. Xe giao hàng ngày nào cũng giải bài này.\n\nNói với học sinh: bạn có 20 nghìn để mua quà vặt. Không mua món đắt nhất cho cả ba lần được, nên phải chọn lần nào mua món rẻ.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 27,
+      "moTa": "Chở cả ba cây cỏ dại vào thùng ủ (27 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Chở cả ba cây cỏ dại vào thùng ủ"
+    },
+    {
+      "moTa": "Được ít nhất 33 điểm",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 33
+        }
+      ]
+    },
+    {
+      "moTa": "Được ít nhất 33 điểm và đi không quá 580 cm",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 33
+        },
+        {
+          "loai": "quangDuongToiDa",
+          "cm": 580
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Vẽ trục số từ −90 đến 90, ghi A, B, C và hai thùng lên đó. Cây nào ở gần thùng gần nhất?",
+    {
+      "noiDung": "Lấy một cây: đứng thẳng cột, đi 19, hạ lồng, lùi 19. Thả: quay phải 180, đi 19, giơ lồng, lùi 19, quay phải 180.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Khối **tới (nơi)**: quay phải 90, đi **nơi − x**, quay trái 90, đặt x = nơi. Số âm thì xe tự lùi. Khối **chở (cỏ, thùng)** gọi khối tới hai lần.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Chở A vào thùng gần trước, rồi B, rồi C vào thùng xa: chở (−90, −60), chở (−30, 81), chở (30, 93).",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 200
+}
