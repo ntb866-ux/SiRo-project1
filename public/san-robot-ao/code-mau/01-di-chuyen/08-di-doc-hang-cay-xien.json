@@ -1,0 +1,54 @@
+{
+  "bai": "01-di-chuyen/08-di-doc-hang-cay-xien",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#c62828"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      2,
+      [
+        [
+          "di",
+          140
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          50
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          140
+        ],
+        [
+          "trai",
+          150
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp đi một hình chữ U quanh một hàng cây. Cuối chữ U thứ nhất robot nhìn xuống dưới, quay trái 180° − 30° = 150° thì hướng của nó song song với hàng 2. Lần quay cuối cùng ở nhà kho là thừa nhưng không ảnh hưởng, đổi lại chương trình chỉ còn 7 khối.",
+  "sao": 3
+}
