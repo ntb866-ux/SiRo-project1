@@ -1,0 +1,152 @@
+{
+  "bai": "12-san-thi-robot/08-xe-tu-lai",
+  "tenXe": "Xe tự lái: siêu âm ở mũi, cảm biến màu nhìn xa trên trụ",
+  "giaiThichXe": "Siêu âm ở giá mũi đo khoảng cách tới cột và tường. Cảm biến màu nhìn xa đặt trên trụ cao để nhìn qua đầu siêu âm và đọc màu cột. Con quay giữ cho xe chạy thẳng và rẽ đúng 90°.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "son": {
+      "khung": "#263238"
+    },
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      },
+      {
+        "loai": "servo",
+        "x": 0,
+        "z": 4.5,
+        "nghieng": 0,
+        "xoay": 0,
+        "tay": "don",
+        "gan": [
+          "mauXa"
+        ]
+      }
+    ]
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      4,
+      [
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "<",
+            [
+              "kc"
+            ],
+            10
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "phai",
+              90
+            ],
+            [
+              "di",
+              24
+            ],
+            [
+              "trai",
+              90
+            ],
+            [
+              "di",
+              48
+            ],
+            [
+              "trai",
+              90
+            ],
+            [
+              "di",
+              24
+            ],
+            [
+              "phai",
+              90
+            ]
+          ],
+          [
+            [
+              "trai",
+              90
+            ],
+            [
+              "di",
+              24
+            ],
+            [
+              "phai",
+              90
+            ],
+            [
+              "di",
+              48
+            ],
+            [
+              "phai",
+              90
+            ],
+            [
+              "di",
+              24
+            ],
+            [
+              "trai",
+              90
+            ]
+          ]
+        ],
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "<",
+            [
+              "kc"
+            ],
+            38
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "phai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi cạnh đường: chạy tới gần cột, đọc màu, né sang bên đúng rồi về giữa đường, chạy tới góc thì rẽ phải. Lặp lại 4 lần là hết một vòng.",
+  "sao": 3
+}

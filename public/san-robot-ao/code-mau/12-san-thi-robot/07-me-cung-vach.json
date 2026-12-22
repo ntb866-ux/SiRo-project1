@@ -1,0 +1,77 @@
+{
+  "bai": "12-san-thi-robot/07-me-cung-vach",
+  "tenXe": "Xe dò mê cung vạch: mắt dò line ở mũi, cảm biến màu dưới gầm",
+  "giaiThichXe": "Mắt dò line ở giữa mũi soi nhánh đường trước mặt khi xe đứng trên nút. Cảm biến màu dưới gầm nhận ra ô đỏ. Con quay giúp quay đúng 90° nhiều lần liên tiếp.",
+  "xe": {
+    "sa": [],
+    "duoi": [
+      {
+        "loai": "doLine",
+        "x": 0
+      }
+    ],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      60
+    ],
+    [
+      "lapDen",
+      [
+        "mau",
+        "CONG7",
+        "RED"
+      ],
+      [
+        [
+          "trai",
+          90
+        ],
+        [
+          "lapDen",
+          [
+            "<",
+            [
+              "sang",
+              "GIUA"
+            ],
+            50
+          ],
+          [
+            [
+              "phai",
+              90
+            ]
+          ]
+        ],
+        [
+          "di",
+          40
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Ở mỗi nút: quay trái, chưa thấy vạch thì quay phải dần cho tới khi thấy, rồi đi sang nút kế tiếp. Thấy đỏ thì dừng.",
+  "sao": 3
+}

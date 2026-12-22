@@ -1,0 +1,984 @@
+{
+  "tieuDe": "Xe tự lái né cột màu",
+  "tieuDeEn": "Self-driving car: colour pillars",
+  "thuTu": 80,
+  "san": "xe-tu-lai",
+  "anhBai": "san/xe-tu-lai/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -100,
+    "y": -75,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        0,
+        0,
+        5.0
+      ],
+      "size": [
+        100,
+        100,
+        10
+      ],
+      "color": "#26313D",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "tường trong",
+      "tenEn": "inner wall"
+    }
+  ],
+  "vung": {
+    "dung1": {
+      "x": -75,
+      "y": 0,
+      "rong": 46,
+      "dai": 14,
+      "ten": "bên đúng của cột 1",
+      "tenEn": "correct side of pillar 1",
+      "an": true
+    },
+    "sai1": {
+      "x": -125,
+      "y": 0,
+      "rong": 46,
+      "dai": 14,
+      "ten": "bên sai của cột 1",
+      "tenEn": "wrong side of pillar 1",
+      "an": true
+    },
+    "dung2": {
+      "x": 5,
+      "y": 125,
+      "rong": 14,
+      "dai": 46,
+      "ten": "bên đúng của cột 2",
+      "tenEn": "correct side of pillar 2",
+      "an": true
+    },
+    "sai2": {
+      "x": 5,
+      "y": 75,
+      "rong": 14,
+      "dai": 46,
+      "ten": "bên sai của cột 2",
+      "tenEn": "wrong side of pillar 2",
+      "an": true
+    },
+    "dung3": {
+      "x": 75,
+      "y": 5,
+      "rong": 46,
+      "dai": 14,
+      "ten": "bên đúng của cột 3",
+      "tenEn": "correct side of pillar 3",
+      "an": true
+    },
+    "sai3": {
+      "x": 125,
+      "y": 5,
+      "rong": 46,
+      "dai": 14,
+      "ten": "bên sai của cột 3",
+      "tenEn": "wrong side of pillar 3",
+      "an": true
+    },
+    "dung4": {
+      "x": 0,
+      "y": -125,
+      "rong": 14,
+      "dai": 46,
+      "ten": "bên đúng của cột 4",
+      "tenEn": "correct side of pillar 4",
+      "an": true
+    },
+    "sai4": {
+      "x": 0,
+      "y": -75,
+      "rong": 14,
+      "dai": 46,
+      "ten": "bên sai của cột 4",
+      "tenEn": "wrong side of pillar 4",
+      "an": true
+    },
+    "dich": {
+      "x": -100,
+      "y": -88,
+      "rong": 60,
+      "dai": 46,
+      "ten": "ô xuất phát",
+      "tenEn": "start box",
+      "an": true
+    }
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -100,
+            0,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            5,
+            100,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            100,
+            5,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -100,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        }
+      ],
+      "vung": {
+        "dung1": {
+          "x": -75,
+          "y": 0,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai1": {
+          "x": -125,
+          "y": 0,
+          "rong": 46,
+          "dai": 14
+        },
+        "dung2": {
+          "x": 5,
+          "y": 125,
+          "rong": 14,
+          "dai": 46
+        },
+        "sai2": {
+          "x": 5,
+          "y": 75,
+          "rong": 14,
+          "dai": 46
+        },
+        "dung3": {
+          "x": 75,
+          "y": 5,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai3": {
+          "x": 125,
+          "y": 5,
+          "rong": 46,
+          "dai": 14
+        },
+        "dung4": {
+          "x": 0,
+          "y": -125,
+          "rong": 14,
+          "dai": 46
+        },
+        "sai4": {
+          "x": 0,
+          "y": -75,
+          "rong": 14,
+          "dai": 46
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -100,
+            -5,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            100,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            100,
+            -5,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            5,
+            -100,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        }
+      ],
+      "vung": {
+        "dung1": {
+          "x": -125,
+          "y": -5,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai1": {
+          "x": -75,
+          "y": -5,
+          "rong": 46,
+          "dai": 14
+        },
+        "dung2": {
+          "x": 0,
+          "y": 125,
+          "rong": 14,
+          "dai": 46
+        },
+        "sai2": {
+          "x": 0,
+          "y": 75,
+          "rong": 14,
+          "dai": 46
+        },
+        "dung3": {
+          "x": 75,
+          "y": -5,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai3": {
+          "x": 125,
+          "y": -5,
+          "rong": 46,
+          "dai": 14
+        },
+        "dung4": {
+          "x": 5,
+          "y": -75,
+          "rong": 14,
+          "dai": 46
+        },
+        "sai4": {
+          "x": 5,
+          "y": -125,
+          "rong": 14,
+          "dai": 46
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -100,
+            5,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            -5,
+            100,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            100,
+            0,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            -5,
+            -100,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        }
+      ],
+      "vung": {
+        "dung1": {
+          "x": -75,
+          "y": 5,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai1": {
+          "x": -125,
+          "y": 5,
+          "rong": 46,
+          "dai": 14
+        },
+        "dung2": {
+          "x": -5,
+          "y": 75,
+          "rong": 14,
+          "dai": 46
+        },
+        "sai2": {
+          "x": -5,
+          "y": 125,
+          "rong": 14,
+          "dai": 46
+        },
+        "dung3": {
+          "x": 125,
+          "y": 0,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai3": {
+          "x": 75,
+          "y": 0,
+          "rong": 46,
+          "dai": 14
+        },
+        "dung4": {
+          "x": -5,
+          "y": -125,
+          "rong": 14,
+          "dai": 46
+        },
+        "sai4": {
+          "x": -5,
+          "y": -75,
+          "rong": 14,
+          "dai": 46
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -100,
+            0,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            -5,
+            100,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            100,
+            -5,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -100,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        }
+      ],
+      "vung": {
+        "dung1": {
+          "x": -125,
+          "y": 0,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai1": {
+          "x": -75,
+          "y": 0,
+          "rong": 46,
+          "dai": 14
+        },
+        "dung2": {
+          "x": -5,
+          "y": 75,
+          "rong": 14,
+          "dai": 46
+        },
+        "sai2": {
+          "x": -5,
+          "y": 125,
+          "rong": 14,
+          "dai": 46
+        },
+        "dung3": {
+          "x": 75,
+          "y": -5,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai3": {
+          "x": 125,
+          "y": -5,
+          "rong": 46,
+          "dai": 14
+        },
+        "dung4": {
+          "x": 0,
+          "y": -125,
+          "rong": 14,
+          "dai": 46
+        },
+        "sai4": {
+          "x": 0,
+          "y": -75,
+          "rong": 14,
+          "dai": 46
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -100,
+            -5,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            5,
+            100,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            100,
+            0,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            5,
+            -100,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        }
+      ],
+      "vung": {
+        "dung1": {
+          "x": -75,
+          "y": -5,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai1": {
+          "x": -125,
+          "y": -5,
+          "rong": 46,
+          "dai": 14
+        },
+        "dung2": {
+          "x": 5,
+          "y": 125,
+          "rong": 14,
+          "dai": 46
+        },
+        "sai2": {
+          "x": 5,
+          "y": 75,
+          "rong": 14,
+          "dai": 46
+        },
+        "dung3": {
+          "x": 125,
+          "y": 0,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai3": {
+          "x": 75,
+          "y": 0,
+          "rong": 46,
+          "dai": 14
+        },
+        "dung4": {
+          "x": 5,
+          "y": -75,
+          "rong": 14,
+          "dai": 46
+        },
+        "sai4": {
+          "x": 5,
+          "y": -125,
+          "rong": 14,
+          "dai": 46
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -100,
+            5,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            100,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            100,
+            5,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        },
+        {
+          "type": "box",
+          "position": [
+            -5,
+            -100,
+            10.0
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        }
+      ],
+      "vung": {
+        "dung1": {
+          "x": -125,
+          "y": 5,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai1": {
+          "x": -75,
+          "y": 5,
+          "rong": 46,
+          "dai": 14
+        },
+        "dung2": {
+          "x": 0,
+          "y": 75,
+          "rong": 14,
+          "dai": 46
+        },
+        "sai2": {
+          "x": 0,
+          "y": 125,
+          "rong": 14,
+          "dai": 46
+        },
+        "dung3": {
+          "x": 125,
+          "y": 5,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai3": {
+          "x": 75,
+          "y": 5,
+          "rong": 46,
+          "dai": 14
+        },
+        "dung4": {
+          "x": -5,
+          "y": -75,
+          "rong": 14,
+          "dai": 46
+        },
+        "sai4": {
+          "x": -5,
+          "y": -125,
+          "rong": 14,
+          "dai": 46
+        }
+      }
+    }
+  ],
+  "hienTiaDo": false,
+  "thoiGianToiDa": 200,
+  "deBai": "Xe tự lái phải chạy **một vòng** quanh khối tường đen theo chiều kim đồng hồ rồi dừng lại ở ô xuất phát. Giữa mỗi cạnh đường có một **cột màu** làm biển báo:\n\n- **Cột đỏ**: đi qua **bên phải** của cột.\n- **Cột xanh lá**: đi qua **bên trái** của cột.\n\nTrái, phải tính theo chiều xe đang chạy. Mỗi lần bấm Chạy, màu cột và chỗ đứng của cột lại đổi.\n\nSố đo: đường rộng 100 cm, xe chạy giữa đường. Xe có **siêu âm** ở mũi, **cảm biến màu nhìn xa** và **con quay** trên nắp.",
+  "nguyenLi": "**Cảm nhận, quyết định, hành động.** Xe tự lái nào cũng lặp ba bước này. Siêu âm trả lời \"có gì phía trước không, cách bao xa?\". Cảm biến màu trả lời \"đó là biển gì?\". Chương trình chọn đường, hai bánh thực hiện.\n\n**Siêu âm** phát âm thanh 40 kHz rồi đo thời gian tiếng vang quay về. Khoảng cách = tốc độ âm thanh × thời gian ÷ 2, chia 2 vì âm thanh đi một lượt và về một lượt.\n\n**Vì sao phải tới gần mới đọc màu?** Chùm nhìn của cảm biến màu loe ra như đèn pin. Ở xa, cột chỉ chiếm một phần chùm sáng nên màu bị lẫn với nền. Tới gần thì cột chiếm phần lớn chùm sáng, màu đọc được mới chắc.\n\n**Hai loại vật cản.** Cột và tường đều làm siêu âm báo gần. Ở đây thứ tự luôn là cột rồi tới tường ở góc đường, nên chương trình biết đang gặp cái nào.\n\nNói với học sinh: bạn đi trong hành lang đông người. Thấy người phía trước thì nhìn xem họ nhường bên nào, rồi mới bước tránh sang bên đó.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "dung1",
+        "dung2",
+        "dung3",
+        "dung4"
+      ],
+      "theoThuTu": true,
+      "moTa": "Qua đúng bên của cả bốn cột"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Chạy đủ một vòng, dừng ở ô xuất phát"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Qua đúng bên cả bốn cột, về lại ô xuất phát"
+    },
+    {
+      "moTa": "Không đi sai bên, không chạm cột hay tường",
+      "dieuKien": [
+        {
+          "loai": "khongVaoVung",
+          "vung": [
+            "sai1",
+            "sai2",
+            "sai3",
+            "sai4"
+          ],
+          "moTa": "Không đi sai bên cột nào"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng vòng lặp và khối \"nếu\", tối đa 26 khối, trong 150 giây",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại … lần",
+          "tenKhoiEn": "repeat … times"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": "controls_if",
+          "tenKhoi": "nếu … thì",
+          "tenKhoiEn": "if … then"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 26
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 150
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Bốn cạnh đường giống hệt nhau. Làm xong một cạnh (gặp cột, né cột, tới góc thì rẽ phải) rồi đặt vào **lặp lại 4 lần**.",
+    {
+      "noiDung": "Gặp cột: **chạy tới mãi**, **đợi đến khi** khoảng cách < 10, **dừng**. **Nếu** thấy màu đỏ thì né sang phải: phải 90, đi 24, trái 90, đi 48, trái 90, đi 24, phải 90. **Không thì** làm ngược lại, đổi trái thành phải.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Tới góc: sau khi né cột, xe lại ở giữa đường. **Chạy tới mãi**, **đợi đến khi** khoảng cách < 38 (tường ngoài), **dừng**, quay phải 90. Hết 4 lần lặp là xe về ô xuất phát.",
+      "moSauLanThu": 2
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "bai": "12-san-thi-robot/06-vong-quanh-ba-cot",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Chỉ giữ con quay để đo góc thân xe. Bài này không cần nhìn cột, chỉ cần chạy đúng cung tròn.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "di",
+      50
+    ],
+    [
+      "goc0"
+    ],
+    [
+      "banh",
+      24,
+      40
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "goc"
+        ],
+        -264
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "trai",
+      [
+        "+",
+        270,
+        [
+          "goc"
+        ]
+      ]
+    ],
+    [
+      "di",
+      78
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      22
+    ],
+    [
+      "goc0"
+    ],
+    [
+      "banh",
+      40,
+      24
+    ],
+    [
+      "cho",
+      [
+        ">",
+        [
+          "goc"
+        ],
+        264
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "phai",
+      [
+        "-",
+        270,
+        [
+          "goc"
+        ]
+      ]
+    ],
+    [
+      "di",
+      72
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      109
+    ],
+    [
+      "goc0"
+    ],
+    [
+      "banh",
+      40,
+      24
+    ],
+    [
+      "cho",
+      [
+        ">",
+        [
+          "goc"
+        ],
+        174
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "phai",
+      [
+        "-",
+        180,
+        [
+          "goc"
+        ]
+      ]
+    ],
+    [
+      "di",
+      133
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Mỗi cung tròn: đặt góc về 0, cho hai bánh chạy khác tốc độ, đợi gần đủ góc thì dừng, rồi quay bù phần góc còn thiếu. Giữa các cung là những đoạn thẳng.",
+  "sao": 3
+}

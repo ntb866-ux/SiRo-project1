@@ -1,0 +1,254 @@
+{
+  "tieuDe": "Vòng quanh ba cột",
+  "tieuDeEn": "Around three posts",
+  "thuTu": 60,
+  "san": "vong-quanh-ba-cot",
+  "anhBai": "san/vong-quanh-ba-cot/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -28,
+    "y": -80,
+    "goc": 0
+  },
+  "vung": {
+    "c1phai": {
+      "x": -25,
+      "y": -30,
+      "rong": 26,
+      "dai": 26,
+      "ten": "bên phải cột 1",
+      "tenEn": "right of post 1",
+      "an": true
+    },
+    "c1tren": {
+      "x": -50,
+      "y": -5,
+      "rong": 26,
+      "dai": 26,
+      "ten": "phía trên cột 1",
+      "tenEn": "above post 1",
+      "an": true
+    },
+    "c1trai": {
+      "x": -75,
+      "y": -30,
+      "rong": 26,
+      "dai": 26,
+      "ten": "bên trái cột 1",
+      "tenEn": "left of post 1",
+      "an": true
+    },
+    "c1duoi": {
+      "x": -50,
+      "y": -55,
+      "rong": 26,
+      "dai": 26,
+      "ten": "phía dưới cột 1",
+      "tenEn": "below post 1",
+      "an": true
+    },
+    "c2trai": {
+      "x": 25,
+      "y": -30,
+      "rong": 26,
+      "dai": 26,
+      "ten": "bên trái cột 2",
+      "tenEn": "left of post 2",
+      "an": true
+    },
+    "c2tren": {
+      "x": 50,
+      "y": -5,
+      "rong": 26,
+      "dai": 26,
+      "ten": "phía trên cột 2",
+      "tenEn": "above post 2",
+      "an": true
+    },
+    "c2phai": {
+      "x": 75,
+      "y": -30,
+      "rong": 26,
+      "dai": 26,
+      "ten": "bên phải cột 2",
+      "tenEn": "right of post 2",
+      "an": true
+    },
+    "c2duoi": {
+      "x": 50,
+      "y": -55,
+      "rong": 26,
+      "dai": 26,
+      "ten": "phía dưới cột 2",
+      "tenEn": "below post 2",
+      "an": true
+    },
+    "c3trai": {
+      "x": -25,
+      "y": 57,
+      "rong": 26,
+      "dai": 26,
+      "ten": "bên trái cột 3",
+      "tenEn": "left of post 3",
+      "an": true
+    },
+    "c3tren": {
+      "x": 0,
+      "y": 82,
+      "rong": 26,
+      "dai": 26,
+      "ten": "phía trên cột 3",
+      "tenEn": "above post 3",
+      "an": true
+    },
+    "c3phai": {
+      "x": 25,
+      "y": 57,
+      "rong": 26,
+      "dai": 26,
+      "ten": "bên phải cột 3",
+      "tenEn": "right of post 3",
+      "an": true
+    },
+    "dich": {
+      "x": 19,
+      "y": -76,
+      "rong": 30,
+      "dai": 30,
+      "ten": "ô về đích",
+      "tenEn": "finish box"
+    }
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        -50,
+        -30,
+        6.0
+      ],
+      "size": [
+        12,
+        8
+      ],
+      "color": "#EA7317",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột 1",
+      "tenEn": "post 1"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        50,
+        -30,
+        6.0
+      ],
+      "size": [
+        12,
+        8
+      ],
+      "color": "#EA7317",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột 2",
+      "tenEn": "post 2"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        0,
+        57,
+        6.0
+      ],
+      "size": [
+        12,
+        8
+      ],
+      "color": "#EA7317",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột 3",
+      "tenEn": "post 3"
+    }
+  ],
+  "soDo": [
+    "quayThan",
+    "quangDuong",
+    "thoiGian"
+  ],
+  "thoiGianToiDa": 120,
+  "deBai": "Chạy vòng quanh ba cột theo đúng thứ tự, không chạm cột, rồi về ô đích:\n\n- **Cột 1** (bên trái): vòng ngược chiều kim đồng hồ.\n- **Cột 2** (bên phải): vòng cùng chiều kim đồng hồ.\n- **Cột 3** (phía trên): vòng cùng chiều kim đồng hồ, rồi chạy thẳng về ô xanh.\n\nSố đo: hai cột cách nhau 100 cm. Xe xuất phát cách tâm cột 1 là 22 cm về bên phải và thấp hơn 50 cm, mũi chỉ lên. Vòng tròn mờ quanh mỗi cột có bán kính 22 cm.",
+  "nguyenLi": "**Cung tròn.** Khi xe đi theo cung tròn, bánh ngoài phải lăn quãng dài hơn bánh trong trong cùng một thời gian, nên phải quay nhanh hơn. Gọi R là bán kính cung (tính tới giữa hai bánh), b là khoảng cách hai bánh thì:\n\ntốc độ bánh trong ÷ tốc độ bánh ngoài = (R − b/2) ÷ (R + b/2)\n\nTỉ số này quyết định vòng to hay nhỏ. Tăng tốc cả hai bánh cùng một tỉ lệ thì vòng gần như không đổi, chỉ đi nhanh hơn.\n\n**Sai số cộng dồn.** Quay thiếu 5° rồi chạy thẳng 100 cm thì lệch ngang khoảng 9 cm. Con quay đo góc thật của thân xe, nên dùng nó để biết lúc nào đủ góc và quay bù phần còn thiếu.\n\nNói với học sinh: mấy bạn khoác vai nhau đi vòng tròn. Bạn đứng ngoài cùng phải bước dài và nhanh, bạn trong cùng gần như giậm chân tại chỗ.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "c1phai",
+        "c1tren",
+        "c1trai",
+        "c1duoi",
+        "c2trai",
+        "c2tren",
+        "c2phai",
+        "c2duoi",
+        "c3trai",
+        "c3tren",
+        "c3phai"
+      ],
+      "theoThuTu": true,
+      "moTa": "Vòng quanh cột 1, 2, 3 đúng thứ tự và đúng chiều"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Vòng đủ ba cột, dừng ở ô đích"
+    },
+    {
+      "moTa": "Không chạm cột, xong trong 90 giây",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 90
+        }
+      ]
+    },
+    {
+      "moTa": "Chạy cung tròn bằng khối chạy hai bánh, xong trong 60 giây",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_chay_banh",
+          "tenKhoi": "chạy bánh trái … bánh phải …",
+          "tenKhoiEn": "run left wheel … right wheel …"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 60
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm cột 1 trước. Đi tới 50 cm thì xe ở ngay bên phải cột 1. Từ đó cho bánh trái chạy chậm hơn bánh phải để xe vòng sang trái.",
+    {
+      "noiDung": "Một cung tròn gồm: **đặt lại góc quay về 0**, **chạy bánh** với hai tốc độ khác nhau, **đợi đến khi** góc quay đủ, **dừng**. Quay trái thì góc là số âm. Vòng quanh cột 1 là 270 độ. Muốn vòng to hơn thì cho hai tốc độ gần nhau hơn.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Vòng quanh cột 1: đặt góc về 0; chạy bánh trái 24 bánh phải 40; đợi đến khi góc < -264; dừng; quay trái (270 + góc) để bù phần còn thiếu. Sau đó: đi 78, trái 90, đi 22 là tới bên trái cột 2. Vòng phải thì đổi hai tốc độ cho nhau và đợi góc > 264.",
+      "moSauLanThu": 2
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 # Sân thi robot (Chặng 10)
 
-Tài liệu cho giáo viên. Năm bài trong thư mục `thu-thach/12-san-thi-robot`, chế độ khối **Cơ bản**, dành cho học sinh khá giỏi muốn luyện thi. Mỗi bài dựng theo **tinh thần thể lệ** của một loại cuộc thi robot phổ biến cho học sinh. Bản vẽ sân, hình ảnh, tên gọi và nhãn hiệu của các cuộc thi đều có bản quyền và không có giấy phép mở, nên ở đây **không chép** sân nào: bố cục, kích thước, màu và luật chấm là thiết kế riêng của Sân Robot Ảo. Chỉ giữ những quy tắc hình học chung, ai cũng dùng được (vạch đen trên nền trắng, dấu màu vuông nhỏ, lưới ô vuông, vòng tròn có viền trắng).
+Tài liệu cho giáo viên. Mười bài trong thư mục `thu-thach/12-san-thi-robot`, chế độ khối **Cơ bản**, dành cho học sinh khá giỏi muốn luyện thi. Mỗi bài dựng theo **tinh thần thể lệ** của một loại cuộc thi robot phổ biến cho học sinh. Bản vẽ sân, hình ảnh, tên gọi và nhãn hiệu của các cuộc thi đều có bản quyền và không có giấy phép mở, nên ở đây **không chép** sân nào: bố cục, kích thước, màu và luật chấm là thiết kế riêng của Sân Robot Ảo. Chỉ giữ những quy tắc hình học chung, ai cũng dùng được (vạch đen trên nền trắng, dấu màu vuông nhỏ, lưới ô vuông, vòng tròn có viền trắng).
 
-Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-thi.py`. Kiểm tra code mẫu trên mọi phiên bản sân: `node scripts/code-mau/kiem-tra-code-mau.js 12-san-thi-robot` (cần `python3 -m http.server 1337` trong `public/`).
+Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-thi.py` (bài 1–5) và `python3 scripts/san/tao-bai-san-thi-2.py` (bài 6–10). Kiểm tra code mẫu trên mọi phiên bản sân: `node scripts/code-mau/kiem-tra-code-mau.js 12-san-thi-robot` (cần `python3 -m http.server 1337` trong `public/`).
 
 | Bài | Cảm hứng từ loại cuộc thi | Ý lập trình | Cảm biến | Ý khoa học | Phiên bản sân |
 |---|---|---|---|---|---|
@@ -11,8 +11,13 @@ Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-t
 | 3. Võ đài sumo | sumo robot | lặp n lần, quay mãi, đợi đến khi | siêu âm + mắt dò line | lực đẩy và ma sát trượt | 5 |
 | 4. Thảm nhiệm vụ: phân loại kiện hàng | thảm nhiệm vụ (vật đặt sẵn, màu bốc thăm) | nếu … không thì nếu (ba nhánh) | cảm biến màu nhìn xa | ba kênh màu R, G, B; đẩy vật qua trọng tâm | 3 |
 | 5. Đường đua dò line | dò line tốc độ | lặp đến khi, biến, phép tính | 2 mắt dò line | điều khiển tỉ lệ (chữ P trong PID); độ trễ | 1 |
+| 6. Vòng quanh ba cột | thi lái robot vòng cọc | chạy hai bánh khác tốc độ, đợi đến khi | con quay | bán kính cung và tỉ số tốc độ; sai số cộng dồn | 1 |
+| 7. Mê cung vạch | mê cung dò line | hai vòng lặp đến khi lồng nhau | mắt dò line + cảm biến màu dưới gầm | luật bàn tay trái trên đồ thị cây | 4 |
+| 8. Xe tự lái né cột màu | xe tự lái thu nhỏ | lặp 4 lần, nếu … không thì | siêu âm + cảm biến màu nhìn xa | cảm nhận, quyết định, hành động; tiếng vang | 6 |
+| 9. Mặt bàn không thành | robot trên mặt bàn | đợi đến khi, chọn tốc độ | mắt dò line + cảm biến màu dưới gầm | phản xạ hồng ngoại; quãng đường dừng; trọng tâm | 4 |
+| 10. Gom lon vào gôn | dọn lon, đưa vật vào gôn | lặp 3 lần, đợi đến khi | siêu âm nhìn sang bên + mắt dò line | quét có hệ thống; chùm siêu âm; đẩy qua trọng tâm | 4 |
 
-Ở bài 1–4, mỗi lần bấm Chạy, sân chọn ngẫu nhiên một phiên bản, nên học sinh không đo sẵn quãng đường được mà phải dùng cảm biến. Dạy sau các chặng cảm biến màu, cảm biến khoảng cách, vòng lặp và chặng 9 (Nhiệm vụ thám hiểm). Thứ tự gợi ý khi dạy: 3, 4, 1, 5, 2 (sumo ngắn nhất, mê cung dài nhất).
+Ở các bài 1–4 và 7–10, mỗi lần bấm Chạy, sân chọn ngẫu nhiên một phiên bản, nên học sinh không đo sẵn quãng đường được mà phải dùng cảm biến. Dạy sau các chặng cảm biến màu, cảm biến khoảng cách, vòng lặp và chặng 9 (Nhiệm vụ thám hiểm). Thứ tự gợi ý khi dạy: 9, 3, 4, 6, 10, 1, 7, 5, 8, 2 (từ chương trình ngắn, một cảm biến tới chương trình dài, nhiều cảm biến).
 
 Các loại cuộc thi tham khảo (đọc luật gốc để biết thêm, không dùng hình của họ trong lớp nếu chưa xin phép): cứu hộ dò line và mê cung cứu hộ của RoboCup Junior Rescue, thảm nhiệm vụ của WRO RoboMission (ở Việt Nam là thể thức Robotacon), sumo robot và dò line tốc độ (luật chung của nhiều giải). Trang chính thức: [RoboCup Junior Rescue](https://junior.robocup.org/rcj-rescue-line/), [WRO](https://wro-association.org/).
 
@@ -206,9 +211,172 @@ Từ nguyên: *PID* viết tắt ba từ tiếng Anh *proportional* (tỉ lệ),
 
 **Mở rộng cho học sinh giỏi (thêm chữ D):** thêm biến `lệch cũ`, tính lái = k × lệch + d × (lệch − lệch cũ), cuối vòng lặp đặt lệch cũ = lệch. Với tốc độ 70, k = 0,9, d = 0,5 xe về đích trong khoảng 17,1 s (hai lượt thử). Chữ I ít cần ở bài này.
 
+## Bài 6. Vòng quanh ba cột
+
+**Đề.** Sân 200 × 200 cm, ba cột cam đường kính 8 cm ở ba đỉnh tam giác đều cạnh 100 cm. Xe vòng cột 1 ngược chiều kim đồng hồ, cột 2 và cột 3 cùng chiều kim đồng hồ, rồi về ô xanh. Không có phiên bản khác, nên cả lớp so thời gian với nhau được.
+
+**Chấm sao.**
+- 1 sao: đi qua các mốc ẩn quanh từng cột theo đúng thứ tự, dừng ở ô đích.
+- 2 sao: không chạm cột, xong trong 90 giây.
+- 3 sao: dùng khối chạy hai bánh, xong trong 60 giây.
+
+**Code mẫu (24 khối, 3 sao, 56–57 s).** Một cung tròn quanh cột 1:
+
+```
+đặt lại góc quay về 0
+chạy bánh trái 24, bánh phải 40
+đợi đến khi góc quay < −264
+dừng
+quay trái (270 + góc quay)        ← bù phần góc còn thiếu
+```
+
+**Nguyên lí cho giáo viên.** Xe quay quanh một tâm nằm trên đường nối dài hai trục bánh. Cả xe có cùng tốc độ góc ω, bánh cách tâm r chạy với tốc độ v = ω·r. Với khoảng cách hai bánh b, bán kính R tính tới giữa hai bánh:
+
+v_trong / v_ngoài = (R − b/2) / (R + b/2)
+
+Khoảng cách hai bánh hiệu dụng đo từ lượt chạy thử là khoảng 11,4 cm. Muốn R = 22 cm thì tỉ số phải là 16,3 / 27,7 ≈ 0,59, nên chọn 24 và 40.
+
+Bước quay bù cần thiết vì xe không dừng tức thì, và mỗi góc sai sẽ thành độ lệch ngang ở đoạn thẳng sau: lệch ≈ quãng đường × sin(góc sai). Sai 5° trên 100 cm là lệch gần 9 cm.
+
+Từ nguyên: *gyroscope* (con quay hồi chuyển) do Léon Foucault đặt năm 1852, ghép từ tiếng Hy Lạp *gŷros* "vòng tròn" và *skopeîn* "nhìn": dụng cụ để "nhìn thấy sự quay" của Trái Đất. "Hồi chuyển" là Hán Việt 回轉, "quay vòng". Con quay trong điện thoại và trong xe robot ngày nay không còn đĩa quay, mà là một mẩu silic rung rất nhỏ.
+
+> Nói với học sinh: mấy bạn khoác vai nhau đi vòng tròn. Bạn ngoài cùng phải bước dài và nhanh, bạn trong cùng gần như giậm chân tại chỗ.
+
+**Mở rộng.** Đổi hai số thành 48 và 80 (tỉ số giữ nguyên): vòng có còn như cũ không? Vì sao xe thật chạy nhanh thì vòng hay bị rộng ra?
+
+## Bài 7. Mê cung vạch
+
+**Đề.** Đường đi là vạch đen 3 cm trên lưới 5 × 5 nút cách nhau 40 cm. Xe phải tự dò tới ô đỏ. Bốn mê cung, đều không có vòng kín; luật bàn tay trái đi 11–20 đoạn.
+
+**Chấm sao.**
+- 1 sao: dừng ở ô đỏ.
+- 2 sao: dùng cảm biến nhìn vạch, xong trong 240 giây.
+- 3 sao: tối đa 7 khối.
+
+**Code mẫu (7 khối, 3 sao trên cả 4 mê cung, 90–175 s tuỳ mê cung):**
+
+```
+đặt tốc độ 60 %
+lặp lại cho đến khi màu cổng 7 thấy đỏ
+  quay trái 90
+  lặp lại cho đến khi độ sáng giữa < 50: quay phải 90
+  đi 40
+dừng
+```
+
+**Nguyên lí cho giáo viên.** Coi nút là đỉnh, vạch là cạnh thì mê cung là một **đồ thị**. Không có vòng kín thì đồ thị là một **cây**, và luật bàn tay trái đi hết cây theo chiều sâu: mỗi cạnh đi nhiều nhất hai lần, nên chắc chắn gặp đích. Nếu có vòng kín, luật này có thể đi quanh mãi. Đây chính là thuật toán "tìm theo chiều sâu" học ở tin học THPT.
+
+Mắt dò line nằm trước trục bánh 12 cm. Khi xe đứng tâm trên nút và quay về một hướng, mắt nằm trên vạch của nhánh đó nếu có. Vì vậy xe "nhìn" được một nhánh mà chưa cần đi vào.
+
+Từ nguyên: *thuật toán* dịch từ *algorithm*, bắt nguồn từ tên nhà toán học al-Khwārizmī (thế kỉ 9), người vùng Khwarazm ở Trung Á. Sách của ông dịch sang tiếng Latin mở đầu bằng "Dixit Algorizmi" (Algorizmi nói rằng), và tên người dần thành tên cách tính. "Thuật" 術 là cách làm, "toán" 算 là tính. *Nút* trong tiếng Anh là *node*, từ tiếng Latin *nodus*, "nút thắt".
+
+> Nói với học sinh: vào mê cung, đặt tay trái lên tường và đi không nhấc tay ra. Có thể đi hơi xa, nhưng không bao giờ bị lạc.
+
+**Lỗi hay gặp.** Dùng mắt dò line để hỏi "có thấy đỏ không": mắt hồng ngoại không phân biệt được màu, phải dùng cảm biến màu ở cổng 7.
+
+**Mở rộng.** Đổi thành luật bàn tay phải: mê cung nào nhanh hơn, mê cung nào chậm hơn? Ghi lại đường đã đi, bỏ các ngõ cụt để lần sau đi đường ngắn nhất.
+
+## Bài 8. Xe tự lái né cột màu
+
+**Đề.** Đường vuông rộng 100 cm quanh khối tường đen 100 × 100 cm. Giữa mỗi cạnh có một cột 8 × 8 × 20 cm: đỏ thì qua bên phải, xanh lá thì qua bên trái. Sáu phiên bản đổi màu cột và chỗ đứng (lệch dọc tới 5 cm).
+
+**Chấm sao.**
+- 1 sao: qua đúng bên của bốn cột theo thứ tự, dừng ở ô xuất phát.
+- 2 sao: không vào bên sai của cột nào, không chạm cột hay tường.
+- 3 sao: dùng vòng lặp và khối "nếu", tối đa 26 khối, trong 150 giây.
+
+**Xe:** siêu âm trên giá mũi; cảm biến màu nhìn xa gắn trên tay servo ở nắp, cao khoảng 12 cm, nhìn qua đầu siêu âm; con quay. Servo đứng yên ở giữa.
+
+**Code mẫu (23 khối, 3 sao trên cả 6 phiên bản, 110–112 s):**
+
+```
+lặp lại 4 lần
+  chạy tới mãi; đợi đến khi khoảng cách < 10; dừng
+  nếu thấy đỏ: phải 90; đi 24; trái 90; đi 48; trái 90; đi 24; phải 90
+  không thì:   trái 90; đi 24; phải 90; đi 48; phải 90; đi 24; trái 90
+  chạy tới mãi; đợi đến khi khoảng cách < 38; dừng; quay phải 90
+```
+
+**Nguyên lí cho giáo viên.** Siêu âm phát xung 40 kHz, đo thời gian t tới khi tiếng vang về: d = v·t/2, với v ≈ 343 m/s ở 20 °C. Vật cách 10 cm thì t ≈ 0,58 ms. Cảm biến màu nhìn xa lấy trung bình ánh sáng trong một hình nón rộng 30°: ở khoảng cách d, vòng nhìn có bán kính d × tan 15° ≈ 0,27·d. Cột rộng 8 cm lấp đầy vòng nhìn khi cách khoảng 15 cm trở lại.
+
+Ngưỡng 38 ở góc đường tính từ hình học: siêu âm nằm trước giữa hai bánh 13,5 cm, tường ngoài cách tim đường 50 cm, nên khi xe đứng giữa ngã rẽ siêu âm đọc khoảng 50 − 13,5 = 36,5 cm; cộng thêm quãng phanh thì thành 38.
+
+Từ nguyên: *tự lái* tiếng Anh là *autonomous*, từ tiếng Hy Lạp *autós* "tự mình" và *nómos* "luật": kẻ tự đặt luật cho mình. Từ này vốn dùng cho thành phố tự trị, sau mới dùng cho máy. Tiếng Trung là 自动驾驶 (tự động giá sử: tự động cầm cương, lái xe).
+
+> Nói với học sinh: bạn đi trong hành lang đông người. Thấy người phía trước thì nhìn xem họ nhường bên nào, rồi mới bước tránh sang bên đó.
+
+**Mở rộng.** Xe dừng hẳn trước mỗi cột nên an toàn mà chậm. Làm sao đọc màu khi xe còn đang chạy? Khi đó cần đọc màu ở khoảng cách bao nhiêu?
+
+## Bài 9. Mặt bàn không thành
+
+**Đề.** Mặt bàn 240 × 80 cm treo cao, không có thành. Xe đẩy lon rơi khỏi mép xa rồi về khu nhà màu đỏ. Bốn phiên bản đổi chỗ xe và chỗ lon. Xe rơi thì lượt chạy kết thúc.
+
+**Chấm sao.**
+- 1 sao: lon rơi, xe dừng trong khu nhà.
+- 2 sao: xong trong 60 giây.
+- 3 sao: dùng khối độ sáng phản xạ, tối đa 11 khối.
+
+**Code mẫu (10 khối, 3 sao trên cả 4 phiên bản, 33,5–35 s):**
+
+```
+đặt tốc độ 20 %; chạy tới mãi
+đợi đến khi độ sáng giữa < 40; dừng
+lùi 20; quay phải 180
+đặt tốc độ 50 %; chạy tới mãi
+đợi đến khi màu cổng 7 thấy đỏ; đi 10
+```
+
+**Số đo khi thử các tốc độ khác:**
+
+| Tốc độ lúc đẩy | Kết quả (mỗi phiên bản sân ít nhất một lượt) |
+|---|---|
+| 20 % | không rơi lượt nào (20 lượt) |
+| 40 % | không rơi lượt nào (8 lượt) |
+| 60 % | rơi 3 trong 4 phiên bản |
+| 100 % | rơi cả 2 phiên bản đã thử |
+
+Lời giải sai để so sánh: đo sẵn rồi đi 196 cm. Lon rơi khi xe xuất phát ở x = −89, nhưng vẫn còn trên bàn khi xe xuất phát ở x = −104.
+
+**Nguyên lí cho giáo viên.** Lượng hồng ngoại quay về mắt giảm rất nhanh khi mặt phản xạ lùi ra xa, nên ngoài mép bàn số đo gần 0. Quãng đường dừng gồm hai phần: s = v·t_phản ứng + v²/(2a). Mắt dò nằm trước bánh trước nhỏ khoảng 2 cm, và bánh chủ động còn lùi sau 12 cm. Khi bánh nhỏ ra khỏi mép thì mũi xe chúi xuống. Lon rơi khi trọng tâm của nó vượt qua mép bàn: lúc đó trọng lực tạo mô-men làm lon lật ra ngoài.
+
+Từ nguyên: *hồng ngoại* là Hán Việt 紅外, "phía ngoài màu đỏ" của dải quang phổ. Tiếng Anh *infrared* dùng tiếng Latin *infra*, "phía dưới": tần số thấp hơn đỏ. Cùng một thứ ánh sáng, tiếng Trung và tiếng Việt nhìn theo vị trí trên dải màu, tiếng Anh nhìn theo thang cao thấp. William Herschel phát hiện ra nó năm 1800 khi đặt nhiệt kế ngoài vạch đỏ và thấy nhiệt kế vẫn nóng lên.
+
+> Nói với học sinh: đi trong phòng tối gần cầu thang, bạn đưa chân ra dò trước. Hết sàn thì rụt chân lại. Đi càng nhanh càng khó rụt kịp.
+
+## Bài 10. Gom lon vào gôn
+
+**Đề.** Sân 240 × 200 cm, ba lon đứng rải rác, vùng gôn xanh nhạt ở phía trên vạch đen. Bốn phiên bản, các lon luôn cách nhau ít nhất 40 cm theo chiều ngang.
+
+**Chấm sao.**
+- 1 sao: lon bên trái nhất nằm trong gôn.
+- 2 sao: cả ba lon nằm trong gôn.
+- 3 sao: dùng vòng lặp và siêu âm, tối đa 13 khối, trong 120 giây.
+
+**Code mẫu (11 khối, 3 sao trên cả 4 phiên bản, 53–56 s):**
+
+```
+lặp lại 3 lần
+  chạy tới mãi; đợi đến khi khoảng cách < 60; dừng
+  đi 11; quay trái 90
+  chạy tới mãi; đợi đến khi độ sáng giữa < 50; dừng
+  lùi 97; quay phải 90
+```
+
+**Nguyên lí cho giáo viên.** Chùm siêu âm loe ra nên lon được "thấy" sớm khi còn chếch phía trước; ngoài ra siêu âm gắn trước trục bánh, còn xe quay quanh trục bánh. Hai điều này cộng lại thành quãng đi thêm 11 cm, xác định bằng cách đo thử. Nếu bỏ bước này: mũi xe lệch lon khoảng 11 cm, và khi chạy thử mỗi lượt chỉ được nhiều nhất một lon vào gôn. Đi thêm 8 cm thì còn lệch 3 cm, đôi lúc vẫn trượt lon (3 trong 29 lượt); 11 cm thì không trượt lượt nào. Quét theo làn song song là cách máy gặt, máy hút bụi và tàu tìm kiếm cứu nạn dùng để không bỏ sót chỗ nào.
+
+Từ nguyên: *gôn* mượn từ tiếng Anh *goal*, có mặt trong tiếng Việt cùng với môn bóng đá. Trong tiếng Anh trung đại, *gol* có nghĩa "ranh giới, giới hạn"; gốc xa hơn chưa rõ. Tiếng Việt còn gọi là "khung thành", tiếng Trung là 球門 (cầu môn, "cửa bóng"), từ đó ta có "cầu môn".
+
+> Nói với học sinh: nhặt rác trên sân trường, bạn đi dọc hàng rào và nhìn sang một bên. Thấy rác thì bước vào nhặt, rồi quay lại đúng chỗ cũ đi tiếp.
+
+**Mở rộng.** Nếu không biết trước có mấy lon thì lặp đến khi nào? (Gợi ý: đến khi chạy hết sân; có thể đếm bằng quãng đường hoặc thêm một siêu âm ở mũi.)
+
 ## Gợi ý xếp buổi học
 
 - Buổi 1 (45 phút): bài 3 (sumo) rồi bài 4 (thảm nhiệm vụ). Hai bài ngắn, nhấn mạnh vật lí: ma sát, trọng tâm, cảm biến màu.
 - Buổi 2 (45 phút): bài 1 (dò line cứu hộ). Cho học sinh tự làm dò line 2 mắt trước, sau đó thêm nhánh ngã tư; dùng phiên bản 4 để thảo luận "đọc đúng lúc".
 - Buổi 3 (45 phút): bài 5 (đường đua). Cho cả lớp làm bản bật/tắt trước, ghi thời gian lên bảng, rồi đổi sang lái tỉ lệ. Chia nhóm, mỗi nhóm giữ nguyên tốc độ và chỉ thay k, vẽ đồ thị thời gian theo k.
 - Buổi 4 (60–90 phút): bài 2 (mê cung cứu hộ). Mỗi lượt chạy mất khoảng 3,5 phút giả lập, nên cho học sinh chạy thử thuật toán bàn tay phải trên giấy kẻ ô trước khi lập trình.
+- Buổi 5 (45 phút): bài 9 (mặt bàn) rồi bài 10 (gom lon). Ở bài 9 cho mỗi nhóm thử một tốc độ khác nhau, ghi lại xe dừng cách mép bao xa hoặc có rơi không.
+- Buổi 6 (45 phút): bài 6 (ba cột). Tính tỉ số tốc độ trên giấy trước, chạy thử một cung, đo lại rồi mới ghép cả đường.
+- Buổi 7 (60 phút): bài 7 (mê cung vạch) rồi so sánh với bài 2: cùng là mê cung, một bài hỏi "có tường không", bài kia hỏi "có đường không".
+- Buổi 8 (60 phút): bài 8 (xe tự lái). Làm xong một cạnh đường rồi mới đặt vào vòng lặp.
