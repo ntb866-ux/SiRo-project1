@@ -1,0 +1,178 @@
+{
+  "bai": "13-luyen-de-wro/2019-e1-don-khach-ve-nha",
+  "tenXe": "Taxi có lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu trên mũi nhìn chúc xuống, thấy màu áo trước khi lồng trùm lên.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#f59e0b"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "datBien",
+      "khách",
+      0
+    ],
+    [
+      "datBien",
+      "trạm",
+      1
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          40
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          24
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "WHITE"
+          ],
+          [
+            [
+              "di",
+              9
+            ],
+            [
+              "dongCoToi",
+              "C",
+              50,
+              0
+            ],
+            [
+              "lui",
+              33
+            ],
+            [
+              "trai",
+              90
+            ],
+            [
+              "di",
+              [
+                "-",
+                [
+                  "+",
+                  [
+                    "*",
+                    40,
+                    [
+                      "bien",
+                      "trạm"
+                    ]
+                  ],
+                  15
+                ],
+                [
+                  "*",
+                  15,
+                  [
+                    "bien",
+                    "khách"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "dongCoToi",
+              "C",
+              50,
+              80
+            ],
+            [
+              "lui",
+              [
+                "-",
+                [
+                  "+",
+                  [
+                    "*",
+                    40,
+                    [
+                      "bien",
+                      "trạm"
+                    ]
+                  ],
+                  15
+                ],
+                [
+                  "*",
+                  15,
+                  [
+                    "bien",
+                    "khách"
+                  ]
+                ]
+              ]
+            ],
+            [
+              "phai",
+              90
+            ],
+            [
+              "tangBien",
+              "khách",
+              1
+            ]
+          ],
+          [
+            [
+              "lui",
+              24
+            ]
+          ]
+        ],
+        [
+          "tangBien",
+          "trạm",
+          1
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Vòng lặp ghé lần lượt bốn trạm. Khối \"nếu\" chỉ chở người áo trắng. Biến \"trạm\" cho biết quãng đường về nhà, biến \"khách\" chừa chỗ cho người sau.",
+  "sao": 3
+}

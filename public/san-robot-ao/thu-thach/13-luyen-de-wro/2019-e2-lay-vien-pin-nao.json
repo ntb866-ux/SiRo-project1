@@ -1,0 +1,334 @@
+{
+  "tieuDe": "Lấy viên pin nào?",
+  "tieuDeEn": "Which battery is the better pick?",
+  "thuTu": 120,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2019. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2019-tram-sac",
+  "anhBai": "san/wro-2019-tram-sac/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -90,
+    "y": 0,
+    "goc": 90
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        -90,
+        45,
+        1.9
+      ],
+      "size": [
+        3.8,
+        4.4
+      ],
+      "color": "#0F172A",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "pin A",
+      "tenEn": "battery A"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        0,
+        -45,
+        1.9
+      ],
+      "size": [
+        3.8,
+        4.4
+      ],
+      "color": "#0F172A",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "pin B",
+      "tenEn": "battery B"
+    },
+    {
+      "type": "box",
+      "position": [
+        -22.5,
+        0,
+        3.0
+      ],
+      "size": [
+        3,
+        18,
+        6
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "rào chắn giữa phố",
+      "tenEn": "middle barrier"
+    },
+    {
+      "type": "box",
+      "position": [
+        -67.5,
+        45,
+        3.0
+      ],
+      "size": [
+        3,
+        18,
+        6
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "rào chắn cạnh pin A",
+      "tenEn": "barrier next to battery A"
+    },
+    {
+      "type": "box",
+      "position": [
+        -67.5,
+        -22.5,
+        6.0
+      ],
+      "size": [
+        12,
+        12,
+        12
+      ],
+      "color": "#FCA5A5",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -22.5,
+        -22.5,
+        9.0
+      ],
+      "size": [
+        12,
+        12,
+        18
+      ],
+      "color": "#93C5FD",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        22.5,
+        -22.5,
+        4.5
+      ],
+      "size": [
+        12,
+        12,
+        9
+      ],
+      "color": "#FCD34D",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        67.5,
+        -22.5,
+        7.5
+      ],
+      "size": [
+        12,
+        12,
+        15
+      ],
+      "color": "#C4B5FD",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -67.5,
+        22.5,
+        8.0
+      ],
+      "size": [
+        12,
+        12,
+        16
+      ],
+      "color": "#6EE7B7",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -22.5,
+        22.5,
+        5.0
+      ],
+      "size": [
+        12,
+        12,
+        10
+      ],
+      "color": "#FDBA74",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        22.5,
+        22.5,
+        10.0
+      ],
+      "size": [
+        12,
+        12,
+        20
+      ],
+      "color": "#F9A8D4",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        67.5,
+        22.5,
+        6.0
+      ],
+      "size": [
+        12,
+        12,
+        12
+      ],
+      "color": "#A5B4FC",
+      "physicsOptions": "fixed"
+    }
+  ],
+  "vung": {
+    "sac": {
+      "x": 90,
+      "y": 0,
+      "rong": 20,
+      "dai": 20,
+      "ten": "trạm sạc",
+      "tenEn": "charging station",
+      "an": true
+    },
+    "ben": {
+      "x": -90,
+      "y": 0,
+      "rong": 21,
+      "dai": 21,
+      "ten": "bến xe",
+      "tenEn": "depot",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": [
+        0,
+        1
+      ],
+      "vung": "sac",
+      "diem": 20
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Trạm sạc xe buýt điện đang thiếu pin. Trong phố có **hai viên pin** A và B giống hệt nhau, trạm chỉ cần **một viên**. Hãy chọn một viên, chở tới **trạm sạc** (ô xanh có tia chớp) rồi quay về **bến xe** (ô trắng).\n\nPin A nằm **sát** bến xe. Pin B xa hơn nhiều. Vậy lấy viên nào thì **cả chuyến đi** ngắn hơn? Hãy tính trên giấy trước khi lập trình.\n\nHai **rào chắn trắng** đang chặn đường: đừng làm chúng xê dịch. Đừng đụng vào các ngôi nhà.\n\n**Số đo**: đường phố là lưới ô vuông, mỗi cạnh **45 cm**. Xe đứng ở bến, mũi chỉ sang phải. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.",
+  "nguyenLi": "**Gần xe chưa chắc gần đường.** Cả chuyến gồm ba chặng: bến tới pin, pin tới trạm, trạm về bến. Phải cộng cả ba rồi mới so sánh.\n\n- Pin B nằm **ngay trên đường** tới trạm, nên lấy nó không tốn thêm xentimét nào.\n- Pin A nằm trong **ngõ cụt** vì rào chắn. Xe vào rồi phải quay ra, tốn thêm 28 + 28 = **56 cm** (đã trừ 17 cm lồng nhô ra trước).\n\n**Khoảng cách trong thành phố** không phải đường chim bay. Xe chỉ đi theo phố nên quãng đường là số cạnh ô cộng lại. Bến và trạm cách nhau 4 cạnh theo đường thẳng, nhưng rào chắn bắt xe đi vòng xuống rồi lên, thành **6 cạnh**.\n\n**Đi ngắn thì tốn ít điện.** Khi xe chạy đều, động cơ sinh công để thắng **lực cản**. Công bằng lực cản nhân quãng đường, nên đường dài gấp đôi thì tốn năng lượng gần gấp đôi. Xe điện thật cũng tìm đường theo cách này.\n\nNói với học sinh: trên đường đi học có sẵn tiệm bánh thì ghé mua ở đó. Tiệm sát nhà nhưng ngược đường thì vẫn phải quay lại.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 20,
+      "moTa": "Một viên pin nằm trong trạm sạc"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Một viên pin nằm trong trạm sạc"
+    },
+    {
+      "moTa": "Xe về lại bến, không chạm nhà, hai rào chắn còn nguyên chỗ",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 20,
+          "moTa": "Một viên pin nằm trong trạm sạc"
+        },
+        {
+          "loai": "dungTrongVung",
+          "vung": "ben"
+        },
+        {
+          "loai": "khongChamTuong"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Xe về lại bến và cả chuyến đi không quá 535 cm",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 20,
+          "moTa": "Một viên pin nằm trong trạm sạc"
+        },
+        {
+          "loai": "dungTrongVung",
+          "vung": "ben"
+        },
+        {
+          "loai": "quangDuongToiDa",
+          "cm": 535
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Lấy bút tô đường đi cho từng viên pin: bến, pin, trạm sạc, rồi về bến. Đếm số cạnh ô của mỗi đường.",
+    {
+      "noiDung": "Rào chắn ở giữa buộc xe phải đi vòng. Đi vòng phía dưới thì gặp viên pin nào?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Tới pin B: giơ lồng, đi 45, phải 90, đi 45, trái 90, đi **28** (45 − 17), hạ lồng. Trục bánh còn cách góc phố bên phải 135 − 28 = **107 cm**.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đi 107, trái 90, đi 28, giơ lồng. Về bến là đi ngược lại: lùi 28, trái 90, đi 135, phải 90, đi 45, trái 90, đi 45.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 150
+}

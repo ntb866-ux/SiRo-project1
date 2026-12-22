@@ -1,0 +1,111 @@
+{
+  "bai": "13-luyen-de-wro/2019-e2-lay-vien-pin-nao",
+  "tenXe": "Xe chở pin có lồng",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C nâng hạ. Con quay giúp rẽ đúng 90° ở từng góc phố.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long"
+    },
+    "son": {
+      "khung": "#16a34a"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      60
+    ],
+    [
+      "di",
+      45
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      45
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      28
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      0
+    ],
+    [
+      "di",
+      107
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      28
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "lui",
+      28
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      135
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      45
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      45
+    ]
+  ],
+  "giaiThichCode": "Xe lấy pin B vì nó nằm sẵn trên đường tới trạm sạc. Lúc về, xe đi lại đúng các đoạn phố đó theo thứ tự ngược.",
+  "sao": 3
+}

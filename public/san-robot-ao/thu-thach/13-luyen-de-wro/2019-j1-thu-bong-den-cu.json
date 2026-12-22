@@ -1,0 +1,421 @@
+{
+  "tieuDe": "Thu bóng đèn cũ",
+  "tieuDeEn": "Collect the old light bulbs",
+  "thuTu": 160,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Junior 2019. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2019-ngoi-nha-bon-phong",
+  "anhBai": "san/wro-2019-ngoi-nha-bon-phong/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        27,
+        52,
+        4.5
+      ],
+      "size": [
+        2.4,
+        34,
+        9
+      ],
+      "color": "#E5E7EB",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.9,
+        "restitution": 0
+      },
+      "ten": "vách trên bên phải",
+      "tenEn": "upper right wall"
+    },
+    {
+      "type": "box",
+      "position": [
+        27,
+        -52,
+        4.5
+      ],
+      "size": [
+        2.4,
+        34,
+        9
+      ],
+      "color": "#E5E7EB",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.9,
+        "restitution": 0
+      },
+      "ten": "vách dưới bên phải",
+      "tenEn": "lower right wall"
+    },
+    {
+      "type": "box",
+      "position": [
+        -27,
+        52,
+        4.5
+      ],
+      "size": [
+        2.4,
+        34,
+        9
+      ],
+      "color": "#E5E7EB",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.9,
+        "restitution": 0
+      },
+      "ten": "vách trên bên trái",
+      "tenEn": "upper left wall"
+    },
+    {
+      "type": "box",
+      "position": [
+        -27,
+        -52,
+        4.5
+      ],
+      "size": [
+        2.4,
+        34,
+        9
+      ],
+      "color": "#E5E7EB",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.9,
+        "restitution": 0
+      },
+      "ten": "vách dưới bên trái",
+      "tenEn": "lower left wall"
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            55,
+            50,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#111111",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bóng đèn cũ bên phải",
+          "tenEn": "old right bulb"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -55,
+            -50,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#111111",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bóng đèn cũ bên trái",
+          "tenEn": "old left bulb"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            55,
+            -50,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#111111",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bóng đèn cũ bên phải",
+          "tenEn": "old right bulb"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -55,
+            50,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#111111",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bóng đèn cũ bên trái",
+          "tenEn": "old left bulb"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            55,
+            -50,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#111111",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bóng đèn cũ bên phải",
+          "tenEn": "old right bulb"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -55,
+            -50,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#111111",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bóng đèn cũ bên trái",
+          "tenEn": "old left bulb"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            55,
+            50,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#111111",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bóng đèn cũ bên phải",
+          "tenEn": "old right bulb"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -55,
+            50,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#111111",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bóng đèn cũ bên trái",
+          "tenEn": "old left bulb"
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "rac": {
+      "x": 0,
+      "y": 51,
+      "rong": 31,
+      "dai": 33,
+      "ten": "thùng rác",
+      "tenEn": "trash area",
+      "an": true
+    },
+    "giua": {
+      "x": 0,
+      "y": 0,
+      "rong": 24,
+      "dai": 24,
+      "ten": "ô xuất phát",
+      "tenEn": "start area",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": [
+        4,
+        5
+      ],
+      "vung": "rac",
+      "diem": 20
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Ngôi nhà sắp thay đèn mới, nhưng còn **hai bóng đèn cũ** màu đen. Hãy bỏ cả hai vào **thùng rác** (ô xám viền đen). Mỗi bóng được **20 điểm**.\n\n**Manh mối**: bên **phải** nhà có đúng **một** bóng cũ, nằm ở phòng **vàng** hoặc phòng **xanh lá**. Bên **trái** cũng có đúng **một** bóng cũ, nằm ở phòng **đỏ** hoặc phòng **xanh dương**. Mỗi lần bấm Chạy, chỗ nằm lại thay đổi.\n\nVậy phải ngó vào mấy phòng thì biết chắc cả hai bóng ở đâu? Đừng làm xê dịch bốn **vách tường**, và cuối cùng hãy về **ô xuất phát**.\n\n**Số đo**: xe đứng giữa nhà, mũi chỉ lên. Trục của hai phòng mỗi bên cách xe **55 cm**. Bóng đèn cách hành lang **50 cm**, lên hoặc xuống. Tâm thùng rác cách ô xuất phát **51 cm** về phía trên.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay: đi tới **27 cm** thì biết có bóng đen hay chỉ là sàn xám, đi thêm **6 cm** thì bóng nằm trong lồng.",
+  "nguyenLi": "**Suy luận loại trừ.** Biết chắc bóng nằm ở một trong hai phòng. Phòng trên **không có** thì phòng dưới **phải có**, khỏi cần nhìn. Một câu hỏi có hoặc không cho đúng **1 bit** thông tin. Hai bên nhà có 2 × 2 = 4 khả năng, nên **2 câu hỏi** là đủ. Hỏi cả 4 phòng thì thừa một nửa.\n\nTrong khối lệnh, đó là nhánh **\"nếu không thì\"**: vào nhánh đó là đã biết câu trả lời.\n\n**Vì sao thấy được màu đen?** Vật đen **hấp thụ** gần hết ánh sáng chiếu vào, còn sàn xám **phản xạ** được gần một nửa. Cảm biến nhận về rất ít ánh sáng thì báo đen.\n\n**Hai bên đối xứng.** Biến **bên** bằng 1 rồi −1 đổi chiều mọi góc quay, nên chỉ cần viết một lần cho cả hai bên. Quãng vào thùng rác là 34 + 6 × bên: bóng đầu sâu 40 cm, bóng sau 28 cm, hai bóng không húc nhau.\n\nNgoài đời, bóng đèn cũ không được vứt chung với rác thường. Bóng huỳnh quang có một ít **thủy ngân** độc nên phải thu gom riêng.\n\nNói với học sinh: bạn giấu viên kẹo trong một trong hai bàn tay. Tôi mở tay trái thấy trống, thế là biết ngay kẹo ở tay phải.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 20,
+      "moTa": "Bỏ được ít nhất một bóng đèn cũ vào thùng rác (20 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Bỏ được ít nhất một bóng đèn cũ vào thùng rác"
+    },
+    {
+      "moTa": "Bỏ được cả hai, bốn vách còn nguyên chỗ, xe về ô xuất phát",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 40,
+          "moTa": "Cả hai bóng đèn cũ nằm trong thùng rác (40 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "loai": "dungTrongVung",
+          "vung": "giua"
+        }
+      ]
+    },
+    {
+      "moTa": "Bỏ được cả hai, có vòng lặp, tối đa 28 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 40,
+          "moTa": "Cả hai bóng đèn cũ nằm trong thùng rác (40 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 28
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm bên phải trước. Xe đứng ở hành lang, nhìn vào phòng vàng và không thấy bóng nào. Bóng ở đâu?",
+    {
+      "noiDung": "Tới bên phải: phải 90, đi 55, trái 90, đi 27, hỏi có thấy **màu đen** không. Có thì đi 6, hạ lồng, lùi 33.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Không thấy thì khỏi hỏi thêm: lùi 27, quay 180, đi 33, hạ lồng, lùi 33, quay 180. Hai nhánh kết thúc ở **cùng một chỗ, cùng một hướng**.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Tới thùng rác: trái 90, đi 55, phải 90, đi vào, giơ lồng, lùi ra. Bên trái thì mọi góc 90 đổi chiều: dùng biến **bên** và **lặp 2 lần**. Quãng vào thùng rác: **34 + 6 × bên**.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 200
+}

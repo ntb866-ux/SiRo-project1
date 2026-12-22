@@ -1,0 +1,286 @@
+{
+  "bai": "13-luyen-de-wro/2019-j2-lap-den-thong-minh",
+  "tenXe": "Xe lắp đèn: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu trên mũi nhìn chúc xuống nên thấy màu đèn trước khi lồng trùm lên.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#1d4ed8"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dsMoi",
+      "X"
+    ],
+    [
+      "dsThem",
+      "X",
+      -70
+    ],
+    [
+      "dsThem",
+      "X",
+      -20
+    ],
+    [
+      "dsThem",
+      "X",
+      25
+    ],
+    [
+      "dsThem",
+      "X",
+      75
+    ],
+    [
+      "dsMoi",
+      "Y"
+    ],
+    [
+      "dsThem",
+      "Y",
+      55
+    ],
+    [
+      "dsThem",
+      "Y",
+      80
+    ],
+    [
+      "dsThem",
+      "Y",
+      60
+    ],
+    [
+      "dsThem",
+      "Y",
+      40
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "datBien",
+      "đang ở",
+      0
+    ],
+    [
+      "datBien",
+      "ngăn",
+      -40
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "goi",
+          "tới x",
+          [
+            "bien",
+            "ngăn"
+          ]
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "di",
+          24
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "datBien",
+              "phòng",
+              0
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "mau",
+                "GIUA",
+                "YELLOW"
+              ],
+              [
+                [
+                  "datBien",
+                  "phòng",
+                  1
+                ]
+              ],
+              [
+                [
+                  "neu",
+                  [
+                    "mau",
+                    "GIUA",
+                    "GREEN"
+                  ],
+                  [
+                    [
+                      "datBien",
+                      "phòng",
+                      2
+                    ]
+                  ],
+                  [
+                    [
+                      "datBien",
+                      "phòng",
+                      3
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "di",
+          9
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          33
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "goi",
+          "tới x",
+          [
+            "dsLay",
+            "X",
+            [
+              "bien",
+              "phòng"
+            ]
+          ]
+        ],
+        [
+          "di",
+          [
+            "-",
+            [
+              "dsLay",
+              "Y",
+              [
+                "bien",
+                "phòng"
+              ]
+            ],
+            17
+          ]
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          [
+            "-",
+            [
+              "dsLay",
+              "Y",
+              [
+                "bien",
+                "phòng"
+              ]
+            ],
+            17
+          ]
+        ],
+        [
+          "tangBien",
+          "ngăn",
+          40
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "tới x",
+      [
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          [
+            "-",
+            [
+              "bien",
+              "a"
+            ],
+            [
+              "bien",
+              "đang ở"
+            ]
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "datBien",
+          "đang ở",
+          [
+            "bien",
+            "a"
+          ]
+        ]
+      ],
+      [
+        "a"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Hai danh sách X, Y là bảng địa chỉ của bốn phòng. Màu đèn đổi thành số phòng, số phòng tra ra tọa độ. Khối \"tới x\" đi một đoạn bằng x mới trừ x cũ.",
+  "sao": 3
+}
