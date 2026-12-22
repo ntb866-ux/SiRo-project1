@@ -78,7 +78,8 @@ def nho_nguoi():
         'tieuDe': 'Robot nhờ người giúp', 'tieuDeEn': 'The robot that asks for help', 'thuTu': 8,
         'nutBam': True, 'soDo': ['khoangCach', 'mauGiua'], 'hienTiaDo': True,
         'viTriBatDau': {'x': 0, 'y': -98, 'goc': 0},
-        'vung': {'phong': vung(0, 92, 56, 24, ten='tấm thảm xanh dương', tenEn='blue mat', an=True)},
+        # rộng hơn tấm thảm về phía dưới: mắt màu thấy thảm khi trục bánh còn cách mép thảm vài cm
+        'vung': {'phong': vung(0, 87, 56, 34, ten='tấm thảm xanh dương', tenEn='blue mat', an=True)},
         'bienThe': [ban(-40, 25), ban(-10, 50), ban(-50, -5, 45), ban(10)],
         'deBai': 'Robot mang thuốc dọc hành lang bệnh viện tới **tấm thảm xanh dương** trước phòng bệnh. Trên đường có những thùng hàng ai đó để quên, **mỗi lượt một số lượng và vị trí khác**. Robot không đẩy nổi, cũng không có chỗ để lách.\n\n'
                  'Nhưng quanh đó có người sẵn lòng giúp. Hãy viết chương trình: thấy thùng trước mặt thì **dừng lại và đợi**. Người đó dời thùng đi rồi **bấm nút trên xe** để báo "xong rồi, đi tiếp nhé".\n\n'

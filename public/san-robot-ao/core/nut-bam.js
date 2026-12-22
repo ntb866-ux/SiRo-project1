@@ -68,7 +68,8 @@
   nut.className = 'sra-nut-tren-xe';
   nut.hidden = true;
   nut.innerHTML = '<span class="mat"></span><span class="chu"></span>';
-  nut.querySelector('.chu').textContent = sraT('Bấm nút trên xe', 'Press the button on the car');
+  nut.querySelector('.chu').textContent = sraT('Bấm nút', 'Press');
+  nut.title = sraT('Bấm nút trên xe', 'Press the button on the car');
   let cha = document.getElementById('simPanel');
   if (cha) cha.appendChild(nut);
 
@@ -147,7 +148,10 @@
     for (let c of (robot.components || [])) {
       if (c.type != 'GyroSensor' || c.sraLaBan) continue;
       c.sraLaBan = true;
-      c.reset = function() { [c.yawRotation, c.pitchRotation, c.rollRotation].forEach((r) => { r.rotationAdjustment = 0; }); c.heading.adjustment = 0; };
+      // robot của GEARS nhớ góc thật và một số bù; xe lắp ráp cộng dồn từ 0 nên phải đặt lại theo hướng của xe
+      c.reset = c.yawRotation
+        ? function() { [c.yawRotation, c.pitchRotation, c.rollRotation, c.heading].forEach((r) => { r.rotationAdjustment = r.adjustment = 0; }); }
+        : function() { c.goc = [0, SRA.hieuGoc(w.viTriRobot().goc, 0), 0]; };
       c.reset();
     }
   }
