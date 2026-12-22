@@ -3698,6 +3698,180 @@ khi bắt đầu
 
 Biến "vòng" là độ lệch sang phải: 30 khi đường thẳng có rào, 0 khi không. Mọi cột dùng chung một chuỗi lệnh. Cuối vòng lặp, xe đi 60 − vòng để tới đúng cột kế tiếp.
 
+### Đưa bọ rùa ra bãi cỏ
+
+`13-luyen-de-wro/2022-e1-dua-bo-rua-ra-co` · sân `wro-2022-vuon-bo-rua` · code mẫu đạt **3 sao** · 5 khối
+
+**Xe: Xe làm vườn mũi phẳng.** con quay trên nắp.
+
+Bài này chỉ cần thanh ngang ở mũi để đẩy. Con quay giúp quay đúng 90°.
+
+```
+khi bắt đầu
+    đặt tốc độ 50 %
+    lặp lại 4 lần
+        đi tới 65 cm
+        đi lùi 5 cm
+        quay phải 90 độ
+```
+
+Đi 65 cm để đẩy bọ rùa qua hẳn mép lối đi, lùi 5 cm để trục bánh về đúng góc vuông, rồi quay sang cạnh kế tiếp.
+
+### Chỉ cắt cỏ cao
+
+`13-luyen-de-wro/2022-e2-chi-cat-co-cao` · sân `wro-2022-bai-co-cao` · code mẫu đạt **3 sao** · 10 khối
+
+**Xe: Xe cắt cỏ có lưỡi nâng hạ.** siêu âm trên giá mũi; con quay trên nắp.
+
+Thanh trượt ở mũi mang một đầu thép làm lưỡi cắt, động cơ C đưa lên xuống. Siêu âm gắn cao 10,6 cm nên chỉ thấy cỏ cao. Con quay giúp quay đúng 90°.
+
+```
+khi bắt đầu
+    quay động cơ C tới 500 độ, tốc độ 60 %
+    lặp lại 5 lần
+        nếu (khoảng cách < 40) thì
+            đi tới 27 cm
+            đi lùi 27 cm
+        quay phải 90 độ
+        đi tới 30 cm
+        quay trái 90 độ
+```
+
+Đặt lưỡi cắt một lần ở đầu chương trình. Trước mỗi luống, khối "nếu" hỏi siêu âm: gần thì là cỏ cao, đi tới cắt rồi lùi về. Xa thì là hoa, bỏ qua.
+
+### Chở cỏ dại, tiết kiệm pin
+
+`13-luyen-de-wro/2022-e3-cho-co-dai-tiet-kiem-pin` · sân `wro-2022-vuon-rau` · code mẫu đạt **3 sao** · 26 khối
+
+**Xe: Xe chở cỏ có lồng trên cánh tay.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C nâng hạ. Con quay giúp quay đúng 90° và 180°.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đặt x = -60
+    chở (-90; -60)
+    chở (-30; 81)
+    chở (30; 93)
+    định nghĩa khối chở (cỏ, thùng)
+        tới (cỏ)
+        đi tới 19 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 19 cm
+        tới (thùng)
+        quay phải 180 độ
+        đi tới 19 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 19 cm
+        quay phải 180 độ
+    định nghĩa khối tới (nơi)
+        quay phải 90 độ
+        đi tới (nơi - x) cm
+        quay trái 90 độ
+        đặt x = nơi
+```
+
+Khối "chở" nhận hai số: cột có cỏ và cột có thùng. Muốn thử phương án khác chỉ cần đổi thứ tự và các con số ở ba lần gọi. Hai cây vào thùng xa thả ở 81 và 93 để không đụng nhau.
+
+### Bật ba trạm bơm nước
+
+`13-luyen-de-wro/2022-e4-bat-ba-tram-bom` · sân `wro-2022-tram-bom` · code mẫu đạt **3 sao** · 7 khối
+
+**Xe: Xe thợ bơm có đầu đẩy nâng hạ.** con quay trên nắp.
+
+Thanh trượt ở mũi mang đầu đẩy bằng thép, động cơ C đưa lên xuống nên chọn được độ cao đẩy. Con quay giúp quay đúng 90°.
+
+```
+khi bắt đầu
+    quay động cơ C tới 850 độ, tốc độ 60 %
+    lặp lại 3 lần
+        đi tới 28 cm
+        đi lùi 28 cm
+        quay phải 90 độ
+        đi tới 40 cm
+        quay trái 90 độ
+```
+
+Đầu đẩy lên cao nhất một lần ở đầu chương trình. Mỗi vòng lặp đẩy đổ một trụ rồi sang trụ bên cạnh.
+
+### Đánh dấu người bị nạn lên bản đồ
+
+`13-luyen-de-wro/2022-j1-danh-dau-nguoi-len-ban-do` · sân `wro-2022-ban-do-cuu-nan` · code mẫu đạt **3 sao** · 37 khối
+
+**Xe: Xe trinh sát có siêu âm bên trái và lồng.** siêu âm trên giá trái; con quay trên nắp.
+
+Siêu âm gắn bên trái nhìn vào phòng khi xe chạy dọc hành lang. Cánh tay ở mũi mang lồng để kéo thẻ. Con quay giữ hướng.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đặt x = 0
+    đặt người = danh sách trống
+    lặp lại 4 lần
+        nếu (khoảng cách < 45) thì
+            thêm x vào cuối danh sách người
+        tới ((x + 40))
+    đặt thẻ = 90
+    với mỗi p trong danh sách người
+        tới (thẻ)
+        quay phải 90 độ
+        đi tới 33 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 33 cm
+        quay trái 90 độ
+        tới ((p / 2))
+        quay phải 90 độ
+        đi tới 33 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 33 cm
+        quay trái 90 độ
+        thay đổi thẻ thêm 25
+    định nghĩa khối tới (nơi)
+        đi tới (nơi - x) cm
+        đặt x = nơi
+```
+
+Phần một đi qua bốn phòng và ghi x của phòng có người vào danh sách. Phần hai lấy từng mục p ra, kéo một thẻ tới ô p : 2 trên bản đồ. Biến "thẻ" tăng 25 để lần sau lấy thẻ thứ hai.
+
+### Dập lửa đúng phòng
+
+`13-luyen-de-wro/2022-j2-dap-lua-dung-phong` · sân `wro-2022-dap-lua` · code mẫu đạt **3 sao** · 27 khối
+
+**Xe: Xe chữa cháy: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng để kéo bình nước, động cơ cổng C. Cảm biến màu nhìn xa trên mũi phân biệt lửa đỏ với người áo vàng. Con quay giúp quay đúng 90° và 180°.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đặt đã dập = 0
+    lặp đến khi (đã dập = 2)
+        đi tới 26 cm
+        đặt cháy = 0
+        nếu mắt giữa thấy RED thì
+            đặt cháy = 1
+        đi lùi 26 cm
+        nếu (cháy = 1) thì
+            quay phải 180 độ
+            đi tới 19 cm
+            quay động cơ C tới 0 độ, tốc độ 50 %
+            đi lùi 19 cm
+            quay phải 180 độ
+            đi tới 18 cm
+            quay động cơ C tới 80 độ, tốc độ 50 %
+            đi lùi 18 cm
+            thay đổi đã dập thêm 1
+        quay phải 90 độ
+        đi tới 40 cm
+        quay trái 90 độ
+```
+
+Mỗi vòng lặp xem một phòng. Biến "cháy" nhớ màu vừa nhìn thấy, biến "đã dập" đếm số đám cháy đã xử lí. Đếm đủ hai thì vòng lặp dừng.
+
 ### Dò cá voi bằng tiếng vọng
 
 `13-luyen-de-wro/2023-e1-do-ca-voi` · sân `wro-2023-vinh-ca-voi` · code mẫu đạt **3 sao** · 19 khối
