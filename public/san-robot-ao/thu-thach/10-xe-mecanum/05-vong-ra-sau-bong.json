@@ -6,9 +6,6 @@
   "anhBai": "san/san-bong/thumb-mecanum.png",
   "robot": "co-ban",
   "cheDo": "co-ban",
-  "soDo": [
-    "khoangCach"
-  ],
   "hienTiaDo": true,
   "viTriBatDau": {
     "x": 0,
@@ -204,7 +201,7 @@
     }
   ],
   "thoiGianToiDa": 90,
-  "deBai": "Cầu thủ robot đứng quay mặt về **gôn**, còn **bóng nằm sau lưng**. Hãy vòng ra sau bóng rồi sút bóng vào gôn.\n\nLuật:\n\n- Camera ở mũi xe phải luôn nhìn về gôn: thân xe **không được quay** (lệch tối đa 10°) suốt lượt chạy.\n- Điểm giữa xe không được vượt qua **vạch đen**. Bóng phải tự lăn phần đường còn lại vào gôn.\n\nMỗi lần bấm Chạy, khoảng cách từ xe tới bóng lại đổi. Xe có **siêu âm ở đuôi** (nhìn về phía bóng) và **mắt dò line ở mũi** (thấy vạch đen). Bóng có đường kính 11 cm, xe dài gần 19 cm.",
+  "deBai": "Cầu thủ robot đứng quay mặt về **gôn**, còn **bóng nằm sau lưng**. Hãy vòng ra sau bóng rồi sút bóng vào gôn.\n\nLuật:\n\n- Mũi xe phải luôn hướng về gôn: thân xe **không được quay** (lệch tối đa 10°) suốt lượt chạy.\n- Điểm giữa xe không được vượt qua **vạch đen**. Bóng phải tự lăn phần đường còn lại vào gôn.\n\nMỗi lần bấm Chạy, khoảng cách từ xe tới bóng lại đổi. Xe có **siêu âm ở đuôi** (nhìn về phía bóng) và **mắt dò line ở mũi** (thấy vạch đen). Bóng có đường kính 11 cm, xe dài gần 19 cm.",
   "nguyenLi": "**Bóng đi theo hướng của lực đẩy.** Muốn bóng lăn về gôn thì lực phải hướng về gôn, nên xe phải đứng ở phía đối diện: gôn, bóng, xe nằm trên một đường thẳng.\n\n**Độ dời.** Xe đi sang phải, đi lùi, rồi đi sang trái một đoạn bằng đoạn đầu. Hai đoạn ngang bằng nhau, ngược chiều nên **triệt tiêu**. Tổng độ dời chỉ còn đoạn lùi: xe nằm đúng trên đường thẳng cũ, nhưng ở phía sau bóng. Quãng đường đi được thì dài hơn độ dời nhiều.\n\n**Tính đoạn lùi.** Siêu âm đo từ đuôi xe tới mặt gần của bóng. Xe phải lùi hết khoảng đó, qua cả bóng (11 cm), rồi thêm chiều dài thân xe để mũi xe nằm sau bóng, và chừa vài xentimét. Vậy đoạn lùi = số đo + một hằng số.\n\n**Quán tính.** Xe dừng ở vạch nhưng bóng không gắn vào xe, nên bóng giữ vận tốc và lăn tiếp, chậm dần vì lực cản.\n\nNói với học sinh: bạn bước sang phải 2 bước, lùi 5 bước, bước sang trái 2 bước. Mặt bạn vẫn nhìn về trước, và bạn chỉ như vừa lùi 5 bước.",
   "mucTieu": [
     {

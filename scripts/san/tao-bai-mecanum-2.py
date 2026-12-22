@@ -178,7 +178,7 @@ luu('thu-thach', '05-vong-ra-sau-bong', {
     'anhBai': 'san/san-bong/thumb-mecanum.png',
     'robot': 'co-ban',
     'cheDo': 'co-ban',
-    'soDo': ['khoangCach'],
+    # Không bật soDo: dòng của bảng ghi "Khoảng cách phía trước", mà siêu âm bài này ở đuôi. Nhãn trên tia đo đã hiện số cm
     'hienTiaDo': True,
     'viTriBatDau': {'x': BONG[0][0], 'y': BONG[0][1], 'goc': 0},
     'vung': {
@@ -194,7 +194,7 @@ luu('thu-thach', '05-vong-ra-sau-bong', {
     'thoiGianToiDa': 90,
     'deBai': ('Cầu thủ robot đứng quay mặt về **gôn**, còn **bóng nằm sau lưng**. Hãy vòng ra sau bóng rồi sút bóng vào gôn.\n\n'
               'Luật:\n\n'
-              '- Camera ở mũi xe phải luôn nhìn về gôn: thân xe **không được quay** (lệch tối đa 10°) suốt lượt chạy.\n'
+              '- Mũi xe phải luôn hướng về gôn: thân xe **không được quay** (lệch tối đa 10°) suốt lượt chạy.\n'
               '- Điểm giữa xe không được vượt qua **vạch đen**. Bóng phải tự lăn phần đường còn lại vào gôn.\n\n'
               'Mỗi lần bấm Chạy, khoảng cách từ xe tới bóng lại đổi. Xe có **siêu âm ở đuôi** (nhìn về phía bóng) và **mắt dò line ở mũi** '
               '(thấy vạch đen). Bóng có đường kính 11 cm, xe dài gần 19 cm.'),
