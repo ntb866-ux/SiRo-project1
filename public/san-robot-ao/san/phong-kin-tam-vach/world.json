@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Căn phòng kín tám vách",
+  "moTaSan": "Sàn 260 cm × 260 cm có tường, tám vách do bài dựng. Hai vòng chấm có bán kính 25 cm và 50 cm. Gốc tọa độ (0, 0) ở giữa sàn.",
+  "options": {
+    "imageURL": "san-robot-ao/san/phong-kin-tam-vach/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Đường ống dẫn khí",
+  "moTaSan": "Sân 160 cm × 260 cm. Một ống thép chạy dọc giữa sân. Trên ống có vạch đen báo trước từng mối hàn, vạch dưới cùng là vạch xuất phát.",
+  "options": {
+    "imageURL": "san-robot-ao/san/duong-ong-dan-khi/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

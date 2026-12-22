@@ -1,0 +1,1031 @@
+{
+  "tieuDe": "Nhớ đường quay về",
+  "tieuDeEn": "Remember the way back",
+  "thuTu": 590,
+  "san": "rung-the-mau",
+  "anhBai": "san/rung-the-mau/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "soDo": [
+    "mauGiua"
+  ],
+  "viTriBatDau": {
+    "x": 0,
+    "y": -100,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        -60,
+        -80,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_oak.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -60,
+        -40,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        130,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -60,
+        0,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        260,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_default.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -60,
+        40,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_oak.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -20,
+        -80,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        70,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_default.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -20,
+        -40,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        200,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_oak.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -20,
+        0,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        330,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -20,
+        40,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        100,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_default.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        20,
+        -80,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        140,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        20,
+        -40,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        270,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_default.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        20,
+        0,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        40,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_oak.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        20,
+        40,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        170,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        60,
+        -80,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        210,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_oak.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        60,
+        -40,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        340,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        60,
+        0,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        110,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_default.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        60,
+        40,
+        8.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        240,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_oak.glb",
+      "modelScale": 14,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -60,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#F2C40F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -20,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#28A745",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40,
+            -20,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40,
+            20,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#28A745",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            80,
+            20,
+            1.5
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "modelURL": "models/KayKit - Dungeon/coinsLarge.gltf.glb",
+          "modelScale": 14,
+          "physicsOptions": false,
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "moc1": {
+          "x": 0,
+          "y": -60
+        },
+        "moc2": {
+          "x": 0,
+          "y": -20
+        },
+        "moc3": {
+          "x": 40,
+          "y": -20
+        },
+        "moc4": {
+          "x": 40,
+          "y": 20
+        },
+        "khoBau": {
+          "x": 80,
+          "y": 20
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -60,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -40,
+            -60,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#28A745",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -40,
+            -20,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#F2C40F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -40,
+            20,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            -80,
+            20,
+            1.5
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "modelURL": "models/KayKit - Dungeon/coinsLarge.gltf.glb",
+          "modelScale": 14,
+          "physicsOptions": false,
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "moc1": {
+          "x": 0,
+          "y": -60
+        },
+        "moc2": {
+          "x": -40,
+          "y": -60
+        },
+        "moc3": {
+          "x": -40,
+          "y": -20
+        },
+        "moc4": {
+          "x": -40,
+          "y": 20
+        },
+        "khoBau": {
+          "x": -80,
+          "y": 20
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -60,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#28A745",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40,
+            -60,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40,
+            -20,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -20,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#F2C40F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            -40,
+            -20,
+            1.5
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "modelURL": "models/KayKit - Dungeon/coinsLarge.gltf.glb",
+          "modelScale": 14,
+          "physicsOptions": false,
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "moc1": {
+          "x": 0,
+          "y": -60
+        },
+        "moc2": {
+          "x": 40,
+          "y": -60
+        },
+        "moc3": {
+          "x": 40,
+          "y": -20
+        },
+        "moc4": {
+          "x": 0,
+          "y": -20
+        },
+        "khoBau": {
+          "x": -40,
+          "y": -20
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -60,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#F2C40F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -20,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -40,
+            -20,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#28A745",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -40,
+            20,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            -80,
+            20,
+            1.5
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "modelURL": "models/KayKit - Dungeon/coinsLarge.gltf.glb",
+          "modelScale": 14,
+          "physicsOptions": false,
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "moc1": {
+          "x": 0,
+          "y": -60
+        },
+        "moc2": {
+          "x": 0,
+          "y": -20
+        },
+        "moc3": {
+          "x": -40,
+          "y": -20
+        },
+        "moc4": {
+          "x": -40,
+          "y": 20
+        },
+        "khoBau": {
+          "x": -80,
+          "y": 20
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -60,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#28A745",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40,
+            -60,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40,
+            -20,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#F2C40F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40,
+            20,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#28A745",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            80,
+            20,
+            1.5
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "modelURL": "models/KayKit - Dungeon/coinsLarge.gltf.glb",
+          "modelScale": 14,
+          "physicsOptions": false,
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "moc1": {
+          "x": 0,
+          "y": -60
+        },
+        "moc2": {
+          "x": 40,
+          "y": -60
+        },
+        "moc3": {
+          "x": 40,
+          "y": -20
+        },
+        "moc4": {
+          "x": 40,
+          "y": 20
+        },
+        "khoBau": {
+          "x": 80,
+          "y": 20
+        }
+      }
+    }
+  ],
+  "vung": {
+    "moc1": {
+      "x": 0,
+      "y": -60,
+      "rong": 14,
+      "dai": 14,
+      "ten": "thẻ màu 1",
+      "tenEn": "colour card 1",
+      "an": true
+    },
+    "moc2": {
+      "x": 0,
+      "y": -60,
+      "rong": 14,
+      "dai": 14,
+      "ten": "thẻ màu 2",
+      "tenEn": "colour card 2",
+      "an": true
+    },
+    "moc3": {
+      "x": 0,
+      "y": -60,
+      "rong": 14,
+      "dai": 14,
+      "ten": "thẻ màu 3",
+      "tenEn": "colour card 3",
+      "an": true
+    },
+    "moc4": {
+      "x": 0,
+      "y": -60,
+      "rong": 14,
+      "dai": 14,
+      "ten": "thẻ màu 4",
+      "tenEn": "colour card 4",
+      "an": true
+    },
+    "khoBau": {
+      "x": 0,
+      "y": 0,
+      "rong": 14,
+      "dai": 14,
+      "ten": "kho báu",
+      "tenEn": "treasure",
+      "an": true
+    },
+    "nha": {
+      "x": 0,
+      "y": -100,
+      "rong": 18,
+      "dai": 18,
+      "ten": "nhà (ô lam)",
+      "tenEn": "home (blue)",
+      "mau": "lam"
+    }
+  },
+  "cong": [
+    {
+      "vung": "moc2",
+      "vatThe": 16,
+      "thongBao": "Sóc tha mất thẻ số 1 rồi!",
+      "thongBaoEn": "A squirrel took card 1!"
+    },
+    {
+      "vung": "moc3",
+      "vatThe": 17,
+      "thongBao": "Sóc tha mất thẻ số 2 rồi!",
+      "thongBaoEn": "A squirrel took card 2!"
+    },
+    {
+      "vung": "moc4",
+      "vatThe": 18,
+      "thongBao": "Sóc tha mất thẻ số 3 rồi!",
+      "thongBaoEn": "A squirrel took card 3!"
+    },
+    {
+      "vung": "khoBau",
+      "vatThe": 19,
+      "thongBao": "Sóc tha mất thẻ số 4 rồi!",
+      "thongBaoEn": "A squirrel took card 4!"
+    }
+  ],
+  "vatPham": [
+    {
+      "vung": "khoBau",
+      "vatThe": 20
+    }
+  ],
+  "deBai": "Robot từ **nhà** (ô lam) vào rừng tìm **kho báu**. Các lối mòn cắt nhau thành ô vuông cạnh **40 cm**. Bốn ngã tư đầu tiên có thẻ màu chỉ đường: **đỏ** là rẽ trái, **xanh lá** là rẽ phải, **vàng** là đi thẳng. Qua đủ bốn thẻ, đi thêm **40 cm** là tới kho báu.\n\nLấy được kho báu rồi, robot phải **quay về nhà bằng đúng lối cũ**. Nhưng robot đi khỏi thẻ nào thì con sóc tha mất thẻ đó, nên lúc về không còn thẻ để đọc. Robot phải **tự nhớ** đường đã đi.\n\nMỗi lần bấm Chạy, đường đi đổi khác. Bài mở ở chế độ khối **Nâng cao**, các khối danh sách nằm trong nhóm **Danh sách**.\n\nTrước khi lập trình, hãy đi thử: rẽ phải, đi thẳng, rẽ trái, rồi quay lưng đi ngược về chỗ cũ. Lần rẽ **đầu tiên** lúc về là rẽ bên nào?",
+  "nguyenLi": "Muốn đi ngược một con đường thì phải đổi **hai thứ**. Một là **thứ tự**: ngã rẽ gặp sau cùng lúc đi lại là ngã rẽ gặp đầu tiên lúc về. Hai là **chiều quay**: lúc đi rẽ phải thì lúc về rẽ trái.\n\nTrong tin học, cách nhớ \"vào sau, ra trước\" gọi là **ngăn xếp** (stack). Nút Hoàn tác trên máy tính cũng dùng ngăn xếp: việc làm sau cùng được gỡ ra trước tiên. Ở bài này, mỗi góc quay mới được chèn vào **đầu** danh sách, nên khi đọc danh sách từ đầu tới cuối, robot gặp ngã rẽ gần nhất trước.\n\nTrong hình học, mỗi bước \"quay góc a rồi đi 40 cm\" là một **phép dời hình**. Phép ngược của \"làm A rồi làm B\" là \"gỡ B rồi gỡ A\". Về tới nhà thì **độ dời** của cả chuyến bằng 0, dù **quãng đường** đã đi là 400 cm.\n\nNói với học sinh: buổi sáng bạn đi tất rồi mới đi giày. Tối về, bạn phải cởi giày trước rồi mới cởi được tất. Việc làm sau thì gỡ trước.",
+  "mucTieu": [
+    {
+      "loai": "denVung",
+      "vung": "khoBau",
+      "moTa": "Lấy được kho báu"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "nha",
+      "moTa": "Về dừng ở nhà"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Lấy kho báu rồi về tới nhà"
+    },
+    {
+      "moTa": "Nhớ đường bằng danh sách, không đụng cây",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "lists_setIndex",
+          "tenKhoi": "chèn vào danh sách"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 16 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 16
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Vẽ một đường đi có ba ngã rẽ ra giấy, ghi \"trái\" hoặc \"phải\" ở mỗi ngã. Bây giờ xoay tờ giấy, đi từ cuối về đầu và ghi lại. So hai dãy chữ: thứ tự thế nào, trái phải thế nào?",
+    {
+      "noiDung": "Đổi mỗi màu thành một góc: đỏ −90, xanh lá 90, vàng 0, cất vào biến **goc**. Rồi **chèn goc vào vị trí đầu tiên** của danh sách **duong**, và quay phải **goc** độ. Tới kho báu thì quay phải 180 để quay đầu.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lúc về: quay phải 180, đi tới 40, rồi **với mỗi thành phần buoc trong danh sách duong** { quay **trái** buoc độ, đi tới 40 cm }. Vì chèn vào đầu, danh sách đã xếp sẵn theo thứ tự lúc về.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 150
+}

@@ -1,0 +1,71 @@
+{
+  "bai": "03-cam-bien-cham-khoang-cach/52-dung-em-truoc-tuong",
+  "tenXe": "Xe siêu âm mũi",
+  "giaiThichXe": "Một siêu âm trên giá phía mũi nhìn thẳng vào quầy và đo khoảng cách liên tục. Con quay trên nắp để xem xe có lệch hướng không.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ad1457"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapDen",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        12
+      ],
+      [
+        [
+          "banh",
+          [
+            "*",
+            [
+              "-",
+              [
+                "kc"
+              ],
+              10
+            ],
+            2.5
+          ],
+          [
+            "*",
+            [
+              "-",
+              [
+                "kc"
+              ],
+              10
+            ],
+            2.5
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp đọc khoảng cách, trừ 10 rồi nhân 2,5 làm tốc độ cho hai bánh. Ở xa, kết quả vượt 100 nên xe chạy hết tốc độ. Từ khoảng 40 cm trở vào, xe chậm dần. Còn 12 cm thì tốc độ chỉ khoảng 5 %, dừng lại rất nhẹ.",
+  "sao": 3
+}

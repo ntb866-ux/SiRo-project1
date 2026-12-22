@@ -122,11 +122,18 @@ var SRAXe = new function() {
     this.gocMin = gocMin; this.gocMax = gocMax;
     let kep = (g) => Math.max(gocMin, Math.min(gocMax, g));
     let runToPosGoc = this.runToPosition, stopGoc = this.stop, renderGoc = this.render;
-    this.runToPosition = function() { b.position_target = kep(b.position_target); runToPosGoc(); };
+    // Báo "đang chạy" ngay: Python chỉ đợi trạng thái này 0,1 giây, máy vẽ chậm hơn thì nó tưởng motor đã xong
+    this.runToPosition = function() { b.position_target = kep(b.position_target); runToPosGoc(); b.state = b.states.RUNNING; };
     this.stop = function(giuTai) { stopGoc(typeof giuTai == 'number' ? kep(giuTai) : kep(b.position)); };
     this.reset = function() { b.mode = b.modes.STOP; b._speed_sp = 0; dc.gocDung = null; b.stop_action = 'hold'; b.stop(); };
+    let tKet = 0;                         // ms: đứng yên sát đích mà chưa vào ngưỡng dừng của BanhXe
     this.render = function(delta) {
       renderGoc(delta);
+      // Tay nằm ngang bị trọng lượng kéo võng khoảng 0,6°, quá ngưỡng dừng 0,5° của BanhXe: ra lệnh tới góc đang
+      // đứng thì motor không bao giờ báo xong và chương trình chờ mãi. Đứng yên sát đích 0,3 giây thì coi như đã tới.
+      let ket = b.mode == b.modes.RUN_TO_POS && Math.abs(b.position_target - b.position) < 1.5 && Math.abs(b.speed) < 3;
+      tKet = ket ? tKet + delta : 0;
+      if (tKet > 300) { tKet = 0; b.stop(b.position_target); }
       // chạy mãi hoặc chạy theo thời gian: tới đầu hành trình thì dừng và giữ ở đó
       if ((b.mode == b.modes.RUN || b.mode == b.modes.RUN_TIL_TIME) && ((b.position >= gocMax && b._speed_sp > 0) || (b.position <= gocMin && b._speed_sp < 0))) {
         b.stop(b.position >= gocMax ? gocMax : gocMin);

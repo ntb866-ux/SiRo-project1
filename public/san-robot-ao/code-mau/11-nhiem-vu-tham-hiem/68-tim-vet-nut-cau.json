@@ -1,0 +1,60 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/68-tim-vet-nut-cau",
+  "tenXe": "Xe soi mặt cầu",
+  "giaiThichXe": "Một mắt dò line dưới gầm, giữa hai bánh, nên khi mắt thấy vết nứt thì tâm xe đang ở ngay trên vết nứt. Con quay trên nắp giúp xe đi thẳng giữa hai lan can.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "doLine",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#f9a825"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapMai",
+      [
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "<",
+            [
+              "sang",
+              "GIUA"
+            ],
+            25
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "nghi",
+          2
+        ],
+        [
+          "di",
+          7
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Xe chạy tới khi độ sáng xuống dưới ngưỡng, dừng 2 giây để bơm keo, đi thêm 7 cm cho ra khỏi vết nứt rồi tìm tiếp. Vòng lặp mãi tự kết thúc khi xe vào trạm kĩ thuật, nên không cần biết trước có mấy vết nứt.",
+  "sao": 3
+}

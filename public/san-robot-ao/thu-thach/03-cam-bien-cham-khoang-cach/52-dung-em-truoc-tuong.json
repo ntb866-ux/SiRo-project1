@@ -1,0 +1,579 @@
+{
+  "tieuDe": "Bưng phở: dừng thật êm",
+  "tieuDeEn": "Carry the soup: stop gently",
+  "thuTu": 520,
+  "san": "quan-pho",
+  "anhBai": "san/quan-pho/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "khoangCach",
+    "tocDo",
+    "giamToc"
+  ],
+  "hienTiaDo": true,
+  "giaTocBanh": 2.5,
+  "viTriBatDau": {
+    "x": 0,
+    "y": -100,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -48,
+        -70,
+        4.0
+      ],
+      "size": [
+        22,
+        22,
+        8
+      ],
+      "color": "#8D5B3A",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "model",
+      "position": [
+        -52,
+        -73,
+        9.61
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Food/bowlSoup.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -43,
+        -65,
+        9.61
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Food/bowlBroth.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        48,
+        -30,
+        4.0
+      ],
+      "size": [
+        22,
+        22,
+        8
+      ],
+      "color": "#8D5B3A",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "model",
+      "position": [
+        44,
+        -33,
+        9.61
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Food/bowlSoup.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        53,
+        -25,
+        9.61
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Food/bowlBroth.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -48,
+        10,
+        4.0
+      ],
+      "size": [
+        22,
+        22,
+        8
+      ],
+      "color": "#8D5B3A",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "model",
+      "position": [
+        -52,
+        7,
+        9.61
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Food/bowlSoup.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -43,
+        15,
+        9.61
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Food/bowlBroth.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        48,
+        50,
+        4.0
+      ],
+      "size": [
+        22,
+        22,
+        8
+      ],
+      "color": "#8D5B3A",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "model",
+      "position": [
+        44,
+        47,
+        9.61
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Food/bowlSoup.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        53,
+        55,
+        9.61
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Food/bowlBroth.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            77,
+            4.5
+          ],
+          "size": [
+            60,
+            14,
+            9
+          ],
+          "color": "#6D4C41",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            77,
+            9.5
+          ],
+          "size": [
+            62,
+            15,
+            1
+          ],
+          "color": "#A1887F",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            -18,
+            77,
+            11.61
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Food/bowlSoup.glb",
+          "modelScale": 14,
+          "physicsOptions": false,
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            18,
+            77,
+            11.61
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Food/bowlBroth.glb",
+          "modelScale": 14,
+          "physicsOptions": false,
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            57,
+            4.5
+          ],
+          "size": [
+            60,
+            14,
+            9
+          ],
+          "color": "#6D4C41",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            57,
+            9.5
+          ],
+          "size": [
+            62,
+            15,
+            1
+          ],
+          "color": "#A1887F",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            -18,
+            57,
+            11.61
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Food/bowlSoup.glb",
+          "modelScale": 14,
+          "physicsOptions": false,
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            18,
+            57,
+            11.61
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Food/bowlBroth.glb",
+          "modelScale": 14,
+          "physicsOptions": false,
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            97,
+            4.5
+          ],
+          "size": [
+            60,
+            14,
+            9
+          ],
+          "color": "#6D4C41",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            97,
+            9.5
+          ],
+          "size": [
+            62,
+            15,
+            1
+          ],
+          "color": "#A1887F",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            -18,
+            97,
+            11.61
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Food/bowlSoup.glb",
+          "modelScale": 14,
+          "physicsOptions": false,
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            18,
+            97,
+            11.61
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Food/bowlBroth.glb",
+          "modelScale": 14,
+          "physicsOptions": false,
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            87,
+            4.5
+          ],
+          "size": [
+            60,
+            14,
+            9
+          ],
+          "color": "#6D4C41",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            87,
+            9.5
+          ],
+          "size": [
+            62,
+            15,
+            1
+          ],
+          "color": "#A1887F",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            -18,
+            87,
+            11.61
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Food/bowlSoup.glb",
+          "modelScale": 14,
+          "physicsOptions": false,
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            18,
+            87,
+            11.61
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Food/bowlBroth.glb",
+          "modelScale": 14,
+          "physicsOptions": false,
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ]
+    }
+  ],
+  "deBai": "Robot bưng một **tô phở đầy** tới quầy ở cuối thảm đỏ. Quầy ở một chỗ khác mỗi lần bấm Chạy. Xe phải dừng khi mắt siêu âm cách quầy từ **8 đến 13 cm**.\n\nPhanh gấp thì nước phở sánh ra ngoài. Bảng số đo có dòng **giảm tốc mạnh nhất**: mỗi giây xe mất đi bao nhiêu cm/s. Tô phở chịu được tối đa **120 cm/s²**.\n\nThử kiểu **bật tắt** trước: chạy nhanh, tới gần thì dừng. Xem số giảm tốc. Chạy thật chậm thì phở không đổ, nhưng khách đợi lâu.\n\nCó cách vừa nhanh vừa êm: **càng gần quầy, xe càng chậm**. Tốc độ có thể là một **phép tính** thay cho một con số cố định không?",
+  "nguyenLi": "Khi xe hãm đột ngột, nước phở vẫn muốn đi tiếp với tốc độ cũ vì có **quán tính**, nên dồn về phía trước và tràn ra. Đại lượng quyết định là **gia tốc**: a = Δv : Δt. Cùng giảm từ 44 cm/s về 0, hãm trong 0,2 giây thì a = 220 cm/s², hãm trong 1 giây thì chỉ 44 cm/s².\n\nKiểu bật tắt chỉ có hai mức: chạy hết tốc độ hoặc dừng. Kiểu **tỉ lệ** đặt tốc độ (%) = **K × (khoảng cách − 10)**. Còn xa, kết quả lớn hơn 100 nên xe chạy hết tốc độ. Lại gần, tốc độ giảm dần theo khoảng cách. Mỗi giây xe đi được một phần nhất định của đoạn còn lại, nên khoảng cách giảm theo **hàm mũ**, giống nước nóng nguội dần: lúc đầu nhanh, càng về sau càng chậm.\n\nK lớn thì tới nhanh nhưng hãm gắt, K nhỏ thì êm nhưng lề mề. K từ 2 đến 3 hợp với xe này. Thang máy và tàu điện cũng giảm tốc dần trước khi dừng để khách không bị chúi người.\n\nNói với học sinh: bạn bưng bát canh đầy từ bếp ra bàn. Bạn không chạy rồi đứng khựng lại, mà bước chậm dần khi tới gần bàn. Robot làm y như vậy, chỉ khác là nó tính bước chân bằng một phép nhân.",
+  "mucTieu": [
+    {
+      "loai": "khoangCachCuoi",
+      "tu": 8,
+      "den": 13,
+      "moTa": "Dừng cách quầy từ 8 đến 13 cm"
+    },
+    {
+      "loai": "khongChamTuong",
+      "moTa": "Không đụng quầy"
+    },
+    {
+      "loai": "giamTocToiDa",
+      "cmS2": 120,
+      "moTa": "Phở không sánh: giảm tốc không quá 120 cm/s²"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Dừng đúng chỗ, phở không sánh"
+    },
+    {
+      "moTa": "Phở còn nóng: tối đa 6,5 giây",
+      "dieuKien": [
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 6.5
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 3 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 3
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Khi bưng bát canh, bạn đi nhanh nhất ở đoạn nào và chậm nhất ở đoạn nào? Con số nào robot đọc được cho biết nó đang ở đoạn nào?",
+    {
+      "noiDung": "Dùng khối **chạy bánh trái … % bánh phải … %** trong vòng lặp, và đặt vào cả hai ô phép tính **(khoảng cách − 10) × 2**. Cách quầy 40 cm thì ra 60 %, cách 15 cm thì ra 10 %.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 3 khối: **lặp cho đến khi** khoảng cách < 12 { chạy bánh trái (khoảng cách − 10) × 2,5, bánh phải (khoảng cách − 10) × 2,5 }; dừng lại.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 40
+}

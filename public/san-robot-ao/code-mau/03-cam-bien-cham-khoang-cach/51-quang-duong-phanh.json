@@ -1,0 +1,51 @@
+{
+  "bai": "03-cam-bien-cham-khoang-cach/51-quang-duong-phanh",
+  "tenXe": "Xe siêu âm mũi",
+  "giaiThichXe": "Một siêu âm trên giá phía mũi nhìn thẳng vào rào chắn. Con quay trên nắp giữ xe chạy thẳng lúc tăng tốc trên băng.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#0277bd"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      75
+    ],
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        38
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Xe chạy 75 % (khoảng 43 cm/s) và ra lệnh dừng khi còn cách rào 38 cm. Xe trượt thêm khoảng 16 cm trên băng rồi đứng lại cách rào khoảng 20 cm.",
+  "sao": 3
+}

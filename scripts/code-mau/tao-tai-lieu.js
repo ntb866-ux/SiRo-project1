@@ -20,6 +20,8 @@ function gt(v) {
     case 'sang': return 'độ sáng ' + viTri(v[1] || 'GIUA');
     case 'mau': return 'mắt ' + viTri(v[1] || 'GIUA') + ' thấy ' + v[2];
     case 'dh': return 'đồng hồ (giây)';
+    case 'ngauNhien': return 'số ngẫu nhiên từ ' + gt(v[1]) + ' đến ' + gt(v[2]);
+    case 'dsLay': return 'mục số ' + gt(v[2]) + ' của danh sách ' + v[1];
     case 'bien': return v[1];
     case 'va': return gt(v[1]) + ' và ' + gt(v[2]);
     case 'hoac': return '(' + gt(v[1]) + ' hoặc ' + gt(v[2]) + ')';
@@ -55,6 +57,9 @@ function dong(ds, lui) {
       case 'dongHo0': r.push(t + 'đặt lại đồng hồ về 0'); break;
       case 'dsMoi': r.push(t + 'đặt ' + l[1] + ' = danh sách trống'); break;
       case 'dsThem': r.push(t + 'thêm ' + gt(l[2]) + ' vào cuối danh sách ' + l[1]); break;
+      case 'dsChen': r.push(t + 'chèn ' + gt(l[2]) + ' vào đầu danh sách ' + l[1]); break;
+      case 'dsLap': r.push(t + 'đặt ' + l[1] + ' = danh sách ' + gt(l[2]) + ' mục, mục nào cũng là ' + gt(l[3])); break;
+      case 'dsDat': r.push(t + 'đặt mục số ' + gt(l[2]) + ' của danh sách ' + l[1] + ' = ' + gt(l[3])); break;
       case 'moi': r.push(t + 'với mỗi ' + l[1] + ' trong danh sách ' + l[2]); r.push(...dong(l[3], lui + 1)); break;
       case 'dongCo': r.push(t + 'chạy động cơ ' + l[1] + ' ở ' + gt(l[2]) + ' %'); break;
       case 'dongCoToi': r.push(t + 'quay động cơ ' + l[1] + ' tới ' + gt(l[3]) + ' độ, tốc độ ' + gt(l[2]) + ' %'); break;

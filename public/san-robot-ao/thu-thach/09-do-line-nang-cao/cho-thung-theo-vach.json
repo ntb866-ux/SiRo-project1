@@ -1,0 +1,155 @@
+{
+  "tieuDe": "Chở thùng theo vạch",
+  "tieuDeEn": "Haul the barrel along the line",
+  "thuTu": 650,
+  "san": "xuong-cho-thung",
+  "anhBai": "san/xuong-cho-thung/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -90,
+    "y": -80,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        -90,
+        -23,
+        2
+      ],
+      "size": [
+        4,
+        4.6
+      ],
+      "color": "#C2410C",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "ten": "thùng hàng",
+      "tenEn": "barrel"
+    }
+  ],
+  "vung": {
+    "moc1": {
+      "x": -90,
+      "y": 20,
+      "rong": 24,
+      "dai": 24,
+      "ten": "mốc 1",
+      "tenEn": "checkpoint 1",
+      "an": true
+    },
+    "moc2": {
+      "x": -45,
+      "y": 70,
+      "rong": 24,
+      "dai": 24,
+      "ten": "mốc 2",
+      "tenEn": "checkpoint 2",
+      "an": true
+    },
+    "moc3": {
+      "x": 0,
+      "y": 20,
+      "rong": 24,
+      "dai": 24,
+      "ten": "mốc 3",
+      "tenEn": "checkpoint 3",
+      "an": true
+    },
+    "oTha": {
+      "x": 87.00026179190309,
+      "y": -30.000087263966982,
+      "rong": 26,
+      "dai": 34,
+      "ten": "ô thả hàng",
+      "tenEn": "drop-off box",
+      "an": true
+    },
+    "lui": {
+      "x": 34.000261791903085,
+      "y": -30.000087263966982,
+      "rong": 24,
+      "dai": 24,
+      "ten": "chỗ lùi ra trên vạch",
+      "tenEn": "back-off spot on the line",
+      "an": true
+    }
+  },
+  "soDo": [
+    "doSangTrai",
+    "doSangPhai",
+    "thoiGian"
+  ],
+  "nguong": 50,
+  "hienTiaDo": false,
+  "thoiGianToiDa": 120,
+  "deBai": "Xe chở hàng trong xưởng chạy theo vạch đen. Nhiệm vụ có **ba việc nối tiếp**:\n\n1. **Lấy hàng**: thùng cam nằm trên vạch, cách trục bánh xe **57 cm**. Tới nơi thì hạ lồng trùm lên thùng.\n2. **Dò line**: kéo thùng đi theo vạch, qua ba khúc cua, tới **vạch ngang dày**.\n3. **Thả hàng**: dừng ở vạch ngang, giơ lồng để thùng nằm lại trong **ô cam**, rồi **lùi ra 25 cm**.\n\nLồng treo ở đầu cánh tay, động cơ cổng **C**: quay tới góc **80** là giơ lên, góc **0** là hạ xuống. Lồng hạ xuống thì trùm lấy vật cách trục bánh **17 cm**.\n\nDưới gầm có hai **mắt dò line**, mỗi mắt lệch 3 cm sang một bên vạch.",
+  "nguyenLi": "**Chia việc lớn thành việc nhỏ.** Lấy, chở, thả là ba chương trình ngắn. Làm chạy được từng phần rồi mới ghép. Khi ghép, phải để ý **chỗ nối**: lấy hàng xong thì xe phải còn nằm trên vạch, vì phần dò line bắt đầu từ đúng chỗ đó.\n\n**Dò line bằng hai mắt.** Vạch nằm giữa hai mắt thì cả hai thấy nền trắng, ánh sáng phản xạ nhiều. Vạch đen hấp thụ ánh sáng nên mắt nào thấy tối là vạch đang ở phía đó, xe phải lái về phía ấy. Cả hai mắt cùng tối thì chỉ có thể là vạch ngang: đó là tín hiệu dừng.\n\n**Vì sao thùng đi theo được cả khi cua?** Theo quán tính, thùng muốn đi thẳng. Thanh lồng đẩy ngang vào thùng, tạo ra lực hướng tâm bẻ hướng chuyển động của nó. Ma sát với sàn thì luôn kéo thùng lại, nên thùng nằm sát thanh trước hoặc thanh bên của lồng tùy lúc.\n\nNói với học sinh: úp cái rổ lên quả bóng rồi vừa kéo rổ vừa đi theo đường kẻ trên sân. Tới vạch đích thì nhấc rổ lên, đi lùi ra, bóng ở lại.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "moc1",
+        "moc2",
+        "moc3"
+      ],
+      "theoThuTu": true,
+      "moTa": "Xe đi theo vạch, không đi tắt"
+    },
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": [
+        0
+      ],
+      "vung": "oTha",
+      "moTa": "Thùng nằm trong ô cam"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Chở được thùng tới ô cam"
+    },
+    {
+      "moTa": "Thả thùng rồi lùi xe ra",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "lui"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng mắt dò line, xong trong 40 giây",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_do_sang",
+          "tenKhoi": "độ sáng phản xạ (mắt dò line)",
+          "tenKhoiEn": "reflected light (line sensor)"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 40
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm riêng phần lấy hàng trước: giơ lồng, đi tới, hạ lồng. Thùng cách 57 cm, lồng trùm vật cách 17 cm, vậy phải đi bao nhiêu?",
+    {
+      "noiDung": "Phần dò line: **lặp lại cho đến khi** sáng trái < 50 **và** sáng phải < 50. Bên trong: **nếu** sáng trái < 50 thì lái sang trái, **không thì nếu** sáng phải < 50 thì lái sang phải, **không thì** chạy thẳng. Hết vòng lặp thì dừng.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Số đã thử: C tới 80, đi 40, C tới 0. Chạy thẳng 40, 40; lái sang trái -10, 45; lái sang phải 45, -10. Cuối cùng: dừng, C tới 80, lùi 25.",
+      "moSauLanThu": 2
+    }
+  ]
+}
