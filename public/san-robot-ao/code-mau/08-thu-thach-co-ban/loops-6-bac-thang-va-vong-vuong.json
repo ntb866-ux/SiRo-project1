@@ -1,0 +1,64 @@
+{
+  "bai": "08-thu-thach-co-ban/loops-6-bac-thang-va-vong-vuong",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#d84315"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          25
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          25
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ],
+    [
+      "di",
+      25
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "di",
+          50
+        ],
+        [
+          "phai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Vòng lặp đầu leo ba bậc thang. Xe đi thêm 25 cm tới góc của vòng vuông, rồi vòng lặp thứ hai đi hết bốn cạnh 50 cm và trở về đúng ô lam.",
+  "sao": 3
+}

@@ -1,0 +1,120 @@
+{
+  "tieuDe": "Hầm ngục: tránh ô nứt",
+  "tieuDeEn": "Dungeon: avoid the cracked tile",
+  "thuTu": 52,
+  "nguonGoc": "Chuyển từ thử thách GEARS \"Dungeon 2\" (GPL v3).",
+  "san": "gears-dungeon-2",
+  "anhBai": "san/gears-dungeon-2/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "dayVuc": -15,
+  "khungNhin": {
+    "x": 62.5,
+    "y": -25,
+    "rong": 175,
+    "dai": 110
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        50,
+        0,
+        -5
+      ],
+      "size": [
+        25,
+        25,
+        10
+      ],
+      "imageType": "top",
+      "color": "#C49678",
+      "imageURL": "san-robot-ao/san/gears-dungeon-2/o-nut.png",
+      "physicsOptions": {
+        "friction": 1
+      },
+      "receiveShadows": true,
+      "castShadows": false
+    }
+  ],
+  "bayRoi": [
+    {
+      "vung": "oNut",
+      "vatThe": 0
+    }
+  ],
+  "vung": {
+    "dich": {
+      "x": 125,
+      "y": 0,
+      "rong": 25,
+      "dai": 25,
+      "ten": "cửa ra (ô xanh)",
+      "tenEn": "exit (green tile)",
+      "mau": "xanh"
+    },
+    "oNut": {
+      "x": 50,
+      "y": 0,
+      "rong": 25,
+      "dai": 25,
+      "ten": "ô nứt",
+      "tenEn": "cracked tile",
+      "an": true
+    }
+  },
+  "deBai": "Robot đứng trên phiến đá đầu tiên, mặt hướng **lên trên**. Mỗi phiến rộng **25 cm**, ngoài các phiến đá là vực sâu. Cửa ra (**ô xanh**) ở tận cùng bên phải.\n\nĐường ngắn nhất là đi thẳng, nhưng giữa đường có một **ô nứt**: robot vừa bước vào thì ô đó sập xuống.\n\nHãy đi **đường vòng** ở phía dưới và **dừng trên ô xanh**. Bạn có thể cho robot thử ô nứt một lần để xem chuyện gì xảy ra.",
+  "nguyenLi": "Phiến đá đứng yên khi các lực lên nó cân bằng: trọng lực của phiến và áp lực của robot hướng xuống, lực giữ của mép đá hướng lên. Ô nứt chỉ chịu được sức nặng của chính nó. Robot đi vào thì tổng lực kéo xuống vượt quá lực giữ, phiến đá **mất cân bằng** và cả hai cùng rơi.\n\nVề lập trình, đây là bài toán **tìm đường có vùng cấm**. Coi mỗi phiến là một điểm, hai phiến kề nhau thì nối bằng một đoạn. Bỏ điểm \"ô nứt\" khỏi bản đồ rồi mới tìm đường ngắn nhất: đường thẳng dài 125 cm bị loại, đường vòng dài 225 cm là ngắn nhất trong các đường **đi được**.\n\nNói với học sinh: đường tắt qua mặt ao đóng băng mỏng thì ngắn thật, nhưng băng không đỡ nổi bạn. Đi vòng quanh bờ dài hơn mà tới nơi.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng trên ô xanh"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": "oNut",
+      "moTa": "Không đi vào ô nứt"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Tới ô xanh bằng đường an toàn"
+    },
+    {
+      "moTa": "Tổng quãng đường không quá 240 cm",
+      "dieuKien": [
+        {
+          "loai": "quangDuongToiDa",
+          "cm": 240
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 10 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 10
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Dùng ngón tay đi thử đường vòng trên hình. Robot phải rẽ mấy lần, mỗi lần rẽ bên nào?",
+    {
+      "noiDung": "Đường vòng có 5 đoạn: sang phải 25 cm, xuống 50 cm, sang phải 50 cm, lên 50 cm, sang phải 50 cm.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 10 khối: quay phải, đi 25; quay phải, đi 50; quay trái, đi 50; quay trái, đi 50; quay phải, đi 50. Mỗi lần quay 90 độ.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}
