@@ -164,6 +164,27 @@ khi bắt đầu
 
 Hai cạnh góc vuông là 100 và 75 cm nên cạnh huyền dài 125 cm. Góc trong tại phao thứ hai khoảng 53°, góc cần quay là 180° − 53° = 127°.
 
+### Đi dọc hàng cây xiên
+
+`01-di-chuyen/08-di-doc-hang-cay-xien` · sân `vuon-cay-hang-xien` · code mẫu đạt **3 sao** · 7 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    lặp lại 2 lần
+        đi tới 140 cm
+        quay phải 90 độ
+        đi tới 50 cm
+        quay phải 90 độ
+        đi tới 140 cm
+        quay trái 150 độ
+```
+
+Mỗi vòng lặp đi một hình chữ U quanh một hàng cây. Cuối chữ U thứ nhất robot nhìn xuống dưới, quay trái 180° − 30° = 150° thì hướng của nó song song với hàng 2. Lần quay cuối cùng ở nhà kho là thừa nhưng không ảnh hưởng, đổi lại chương trình chỉ còn 7 khối.
+
 ## Chặng 2 · Vòng lặp và biến
 
 ### Hình vuông bằng vòng lặp
@@ -754,6 +775,41 @@ khi bắt đầu
 
 Bấm giờ khi quả nặng vừa tới trước mắt. Đợi nó đi khỏi rồi quay lại hai lần, tức là trở lại đúng chỗ và đúng chiều ban đầu. Số giây lúc đó là chu kì, nhân 20 ra số cm trên thước.
 
+### Quãng đường phanh
+
+`03-cam-bien-cham-khoang-cach/51-quang-duong-phanh` · sân `duong-dong-bang` · code mẫu đạt **3 sao** · 6 khối
+
+**Xe: Xe siêu âm mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Một siêu âm trên giá phía mũi nhìn thẳng vào rào chắn. Con quay trên nắp giữ xe chạy thẳng lúc tăng tốc trên băng.
+
+```
+khi bắt đầu
+    đặt tốc độ 75 %
+    đi tới mãi
+    chờ đến khi (khoảng cách < 38)
+    dừng lại
+```
+
+Xe chạy 75 % (khoảng 43 cm/s) và ra lệnh dừng khi còn cách rào 38 cm. Xe trượt thêm khoảng 16 cm trên băng rồi đứng lại cách rào khoảng 20 cm.
+
+### Bưng phở: dừng thật êm
+
+`03-cam-bien-cham-khoang-cach/52-dung-em-truoc-tuong` · sân `quan-pho` · code mẫu đạt **3 sao** · 11 khối
+
+**Xe: Xe siêu âm mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Một siêu âm trên giá phía mũi nhìn thẳng vào quầy và đo khoảng cách liên tục. Con quay trên nắp để xem xe có lệch hướng không.
+
+```
+khi bắt đầu
+    lặp đến khi (khoảng cách < 12)
+        chạy bánh trái ((khoảng cách - 10) * 2,5) % bánh phải ((khoảng cách - 10) * 2,5) %
+    dừng lại
+```
+
+Mỗi vòng lặp đọc khoảng cách, trừ 10 rồi nhân 2,5 làm tốc độ cho hai bánh. Ở xa, kết quả vượt 100 nên xe chạy hết tốc độ. Từ khoảng 40 cm trở vào, xe chậm dần. Còn 12 cm thì tốc độ chỉ khoảng 5 %, dừng lại rất nhẹ.
+
 ## Chặng 4 · Cảm biến màu
 
 ### Dừng ở vạch đen
@@ -1070,6 +1126,27 @@ khi bắt đầu
 ```
 
 Biến d là khoảng cách từ mép nước, lúc đầu là 15. Đi từng bước 1 cm và cộng vào d cho tới khi gặp bóng cọc. Lùi về chỗ cũ, quay phải rồi đi d × 3 cm dọc cây thước, vì tam giác trên sông lớn gấp 3 lần tam giác trên bờ.
+
+### Kiểm hàng trên băng chuyền
+
+`03-cam-bien-mau/12-kiem-hang-bang-chuyen` · sân `xuong-kiem-hang` · code mẫu đạt **3 sao** · 14 khối
+
+**Xe: Xe kiểm hàng có cảm biến màu nhìn xa.** siêu âm trên giá mũi; con quay trên nắp.
+
+Cảm biến màu nhìn xa trên giá phía mũi, nhìn thẳng ra băng chuyền để đọc màu món hàng cách khoảng 10 cm. Con quay trên nắp giúp quay đúng 90° để đi dọc hàng ô số.
+
+```
+khi bắt đầu
+    đặt lỗi = 0
+    lặp đến khi (đồng hồ (giây) > 20)
+        nếu mắt giữa thấy RED thì
+            thay đổi lỗi thêm 1
+            chờ đến khi không mắt giữa thấy RED
+    quay phải 90 độ
+    đi tới (lỗi * 22) cm
+```
+
+Trong 20 giây, robot hỏi liên tục "có thấy đỏ không". Thấy đỏ thì cộng 1 rồi chờ món đó đi khỏi mới hỏi tiếp, nên mỗi món lỗi chỉ được đếm một lần dù dài hay ngắn. Mỗi ô số cách nhau 22 cm nên đi lỗi × 22 cm.
 
 ## Chặng 7 · Dò line nâng cao
 
