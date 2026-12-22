@@ -251,6 +251,32 @@ khi bắt đầu
 
 Mỗi vòng lặp đi một chữ V nằm ngang: quay phải 45°, đi 36 cm tới luống hoa bên phải, quay trái 90°, đi 36 cm tới luống bên trái, rồi quay phải 45° để nhìn lại lên trên. Lặp 3 lần là đủ sáu luống.
 
+### Gieo xúc xắc 20 lần
+
+`02-vong-lap/04-gieo-xuc-xac-20-lan` · sân `bieu-do-xuc-xac` · code mẫu đạt **3 sao** · 23 khối
+
+**Xe: Xe vẽ: bút ở tâm quay và con quay.** con quay trên nắp.
+
+Bút vẽ cắm ngay dưới điểm giữa trục hai bánh, là tâm quay của xe, nên khi quay tại chỗ ngòi bút đứng yên và góc của hình vẽ nhọn. Con quay trên nắp mạch chủ giúp đi thẳng, quay đúng góc.
+
+```
+khi bắt đầu
+    đặt dem = danh sách 6 mục, mục nào cũng là 0
+    lặp lại 20 lần
+        đặt mat = số ngẫu nhiên từ 1 đến 6
+        đặt mục số (mat - 1) của danh sách dem = (mục số (mat - 1) của danh sách dem + 1)
+    với mỗi n trong danh sách dem
+        hạ bút
+        đi tới (n * 6) cm
+        nhấc bút
+        đi lùi (n * 6) cm
+        quay phải 90 độ
+        đi tới 28 cm
+        quay trái 90 độ
+```
+
+Danh sách "dem" có sáu ô, lúc đầu đều là 0. Mỗi lần gieo, ô của mặt vừa ra được cộng 1. Danh sách đánh số từ 0 nên ô của mặt 1 là ô số 0, vì vậy có phép trừ 1. Gieo xong, robot lấy từng ô ra, vẽ một cột cao 6 cm cho mỗi lần đếm, rồi lùi về chân cột và sang cột kế tiếp.
+
 ## Chặng 2 · Hiệu chỉnh động cơ
 
 ### Một vòng bánh đi bao xa?
@@ -1127,6 +1153,38 @@ khi bắt đầu
 
 Biến d là khoảng cách từ mép nước, lúc đầu là 15. Đi từng bước 1 cm và cộng vào d cho tới khi gặp bóng cọc. Lùi về chỗ cũ, quay phải rồi đi d × 3 cm dọc cây thước, vì tam giác trên sông lớn gấp 3 lần tam giác trên bờ.
 
+### Nhớ đường quay về
+
+`03-cam-bien-mau/12-nho-duong-quay-ve` · sân `rung-the-mau` · code mẫu đạt **3 sao** · 21 khối
+
+**Xe: Xe một cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Một cảm biến màu dưới gầm, giữa hai bánh, nằm đúng trên thẻ khi xe dừng ở ngã tư. Con quay trên nắp giúp xe quay đúng góc, vì cả chuyến có chín lần quay và sai số cộng dồn.
+
+```
+khi bắt đầu
+    đặt duong = danh sách trống
+    lặp lại 4 lần
+        đi tới 40 cm
+        nếu mắt giữa thấy RED thì
+            đặt goc = -90
+        không thì
+            nếu mắt giữa thấy GREEN thì
+                đặt goc = 90
+            không thì
+                đặt goc = 0
+        chèn goc vào đầu danh sách duong
+        quay phải goc độ
+    đi tới 40 cm
+    quay phải 180 độ
+    đi tới 40 cm
+    với mỗi buoc trong danh sách duong
+        quay trái buoc độ
+        đi tới 40 cm
+```
+
+Lúc đi: ở mỗi ngã tư, đổi màu thành góc quay, chèn góc đó vào đầu danh sách rồi mới quay. Lúc về: quay đầu, đi 40 cm về ngã tư gần nhất, rồi lấy từng góc trong danh sách ra và quay theo chiều ngược lại.
+
 ### Kiểm hàng trên băng chuyền
 
 `03-cam-bien-mau/12-kiem-hang-bang-chuyen` · sân `xuong-kiem-hang` · code mẫu đạt **3 sao** · 14 khối
@@ -1545,6 +1603,34 @@ khi bắt đầu
 ```
 
 Chương trình đi qua 5 góc theo thứ tự. Ở mỗi góc: bám vạch cho đến khi siêu âm đọc dưới 8 cm (khối ở ngay trước mũi), rồi vòng qua khối về phía đường đi tiếp: quay 90°, đi 32 cm, quay ngược 90°, chạy tới khi một mắt thấy đen, đi 4 cm, quay 90° để nằm lại dọc đường. Góc C khác các góc còn lại: đoạn chéo sau C dẫn thẳng vào góc khối D, mà siêu âm không nghe được tiếng vọng từ mặt nghiêng 45°. Vì vậy xe không bám đoạn chéo: tới khối C, xe quay mặt về tường trái và chạy lùi tới khi siêu âm đọc trên 79 cm (xe đứng ngay trên khối D), quay mặt lên chạy tới khi cách tường trên 34 cm (chỗ đủ rộng để quay đầu mà mũi xe không quét vào khối D), quay 180° rồi chạy tới khối D: lúc này mặt trên của khối vuông góc với tia đo. Sau góc E, xe bám vạch đi lên tới khi cách tường trên 12 cm thì dừng trong ô đích.
+
+### Chở thùng theo vạch
+
+`09-do-line-nang-cao/cho-thung-theo-vach` · sân `xuong-cho-thung` · code mẫu đạt **3 sao** · 21 khối
+
+**Xe: Xe chở thùng: lồng trên cánh tay, hai mắt dò line.** mắt dò line dưới gầm (x = -3, z = 7 cm); mắt dò line dưới gầm (x = 3, z = 7 cm); con quay trên nắp.
+
+Cánh tay ở mũi mang lồng, động cơ cổng C nâng hạ. Hai mắt dò line dưới gầm nằm hai bên vạch, cách nhau 6 cm, nên vạch 3 cm lọt giữa hai mắt khi xe đi đúng.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi tới 40 cm
+    quay động cơ C tới 0 độ, tốc độ 50 %
+    lặp đến khi (độ sáng trái < 50) và (độ sáng phải < 50)
+        nếu (độ sáng trái < 50) thì
+            chạy bánh trái -10 % bánh phải 45 %
+        không thì
+            nếu (độ sáng phải < 50) thì
+                chạy bánh trái 45 % bánh phải -10 %
+            không thì
+                chạy bánh trái 40 % bánh phải 40 %
+    dừng lại
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi lùi 25 cm
+```
+
+Ba phần nối nhau. Lấy hàng: giơ lồng, đi 40 cm, hạ lồng trùm thùng. Chở: mắt nào thấy đen thì lái về phía đó, tới khi cả hai mắt cùng thấy đen (vạch ngang). Thả: dừng, giơ lồng, lùi 25 cm.
 
 ## Chặng 5 · Con quay (gyro)
 
