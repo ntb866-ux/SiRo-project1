@@ -607,15 +607,141 @@ luu('code-mau', '04-tham-phan-loai', {
     'sao': 3,
 })
 
+# ===========================================================================
+# Bài 5. Đường đua dò line: bám mép vạch bằng lái tỉ lệ (chữ P trong PID), chấm theo thời gian
+# ===========================================================================
+NET5 = 3                                     # vạch rộng 3 cm: mắt bám MÉP vạch, lệch vào trong 3 cm mới lạc sang mép kia
+XP5 = (-70, -82)                             # đầu vạch
+# Tim đường: ('thang', dài) hoặc ('cua', bán kính, góc; dương = cua phải)
+DUONG5 = [('thang', 122), ('cua', 30, 90), ('thang', 80), ('cua', 25, 180), ('thang', 30), ('cua', 20, -90), ('thang', 10),
+          ('cua', 20, -90), ('thang', 20), ('cua', 20, 90), ('cua', 20, 90), ('thang', 50)]
+SS5 = 4                                      # vẽ to gấp 4 rồi thu nhỏ cho mép cong mịn
+
+
+def tim_duong(xp, duong, buoc=0.25):
+    """Các điểm (x, y, hướng) dọc tim đường, cách nhau khoảng `buoc` cm"""
+    x, y, h = xp[0], xp[1], 0.0
+    ds = [(x, y, h)]
+    for doan in duong:
+        dai = doan[1] if doan[0] == 'thang' else math.radians(abs(doan[2])) * doan[1]
+        n = max(1, round(dai / buoc))
+        cong = 0 if doan[0] == 'thang' else doan[2] / n
+        for _ in range(n):
+            g = math.radians(h + cong / 2)
+            x, y, h = x + math.sin(g) * dai / n, y + math.cos(g) * dai / n, h + cong
+            ds.append((x, y, h))
+    return ds
+
+
+TIM5 = tim_duong(XP5, DUONG5)
+DAI5 = sum(math.hypot(b[0] - a[0], b[1] - a[1]) for a, b in zip(TIM5, TIM5[1:]))
+DAI5_M = ('%.1f' % (DAI5 / 100)).replace('.', ',')
+X_DICH5, Y_DICH5 = TIM5[-1][0], TIM5[-1][1]
+print('  đường đua dài %.0f cm, cuối ở (%.1f, %.1f)' % (DAI5, X_DICH5, Y_DICH5))
+anh = Image.new('RGB', (N * SS5, N * SS5), (250, 250, 248))
+d = ImageDraw.Draw(anh)
+r = NET5 / 2 * PX * SS5
+for x, y, _ in TIM5:
+    a, b = p(x, y)
+    d.ellipse([a * SS5 - r, b * SS5 - r, a * SS5 + r, b * SS5 + r], fill=DEN)
+d.rectangle([v * SS5 for v in chu_nhat(X_DICH5, Y_DICH5, 4, 24)], fill=DEN)            # vạch đích cắt ngang
+anh = anh.resize((N, N), Image.LANCZOS)
+luu_san('duong-dua-toc-do', anh, 'Đường đua dò line',
+        'Sân 200 cm × 200 cm nền trắng, một vạch đen rộng 3 cm dài khoảng %s m: đoạn thẳng dài, cua rộng, cua chữ U và '
+        'khúc chữ S gắt. Vạch ngang dày ở cuối đường là đích.' % DAI5_M)
+
+
+BD5 = {'x': XP5[0] + NET5 / 2, 'y': XP5[1] - 4, 'goc': 0}       # mắt giữa nằm đúng trên mép phải của vạch
+V5, K5 = 60, 0.6                             # tốc độ chung (%) và hệ số lái của code mẫu
+LECH = ['bien', 'lệch']
+
+
+def moc(x, y, rong, dai, i):
+    return {'x': x, 'y': y, 'rong': rong, 'dai': dai, 'ten': 'mốc %d' % i, 'tenEn': 'checkpoint %d' % i, 'an': True}
+
+
+luu('thu-thach', '05-duong-dua-do-line', {
+    'tieuDe': 'Đường đua dò line',
+    'tieuDeEn': 'Line-following race',
+    'thuTu': 50,
+    'san': 'duong-dua-toc-do',
+    'robot': 'co-ban',
+    'cheDo': 'co-ban',
+    'viTriBatDau': BD5,
+    'vung': {
+        # mốc ẩn dọc đường: phải đi hết đường, không cắt ngang từ chỗ xuất phát sang đích
+        'moc1': moc(0, 70, 24, 30, 1), 'moc2': moc(62, 45, 30, 24, 2), 'moc3': moc(-8, -5, 30, 24, 3), 'moc4': moc(48, -50, 30, 24, 4),
+        'dich': {'x': -10, 'y': Y_DICH5, 'rong': 30, 'dai': 24, 'ten': 'vạch đích', 'tenEn': 'finish line', 'an': True},
+    },
+    'soDo': ['doSangGiua', 'doSangPhai'],
+    'nguong': 50,
+    'thoiGianToiDa': 90,
+    'deBai': ('Thi dò line tốc độ: xe nào chạy **hết đường đua nhanh nhất** mà không lạc khỏi vạch thì thắng. '
+              'Đường dài khoảng %s m, có đoạn thẳng dài, cua chữ U và khúc chữ S. **Vạch ngang dày** ở cuối là đích: xe phải dừng ở đó.\n\n'
+              'Xe có 2 mắt dò line dưới mũi:\n\n'
+              '- **Mắt giữa** nằm đúng trên **mép phải** của vạch đen. Lệch sang phải thì thấy trắng (số đo lớn), lệch sang trái thì thấy đen (số đo nhỏ).\n'
+              '- **Mắt phải** nằm trên nền trắng. Chỉ ở vạch đích thì **cả hai mắt** mới cùng thấy đen.\n\n'
+              'Bắt đầu bằng cách lái **bật/tắt** (thấy trắng thì rẽ trái, thấy đen thì rẽ phải), rồi thử cách lái **tỉ lệ**: lệch ít lái ít, lệch nhiều lái nhiều.'
+              % DAI5_M),
+    'nguyenLi': ('**Lái bật/tắt.** Xe chỉ biết "trắng" hay "đen", nên lần nào cũng bẻ lái hết cỡ, kể cả khi chỉ lệch 1 mm. Xe đi ngoằn ngoèo quanh mép vạch.\n\n'
+                 '**Lái tỉ lệ.** Vùng mắt nhìn thấy là một đốm nhỏ. Khi đốm nằm nửa trên vạch, nửa trên nền thì số đo ở khoảng giữa, '
+                 'nên số đo cho biết xe **lệch bao nhiêu**, không chỉ lệch về bên nào. Tính:\n\n'
+                 '- lệch = độ sáng − 50\n'
+                 '- bánh trái = tốc độ − k × lệch\n'
+                 '- bánh phải = tốc độ + k × lệch\n\n'
+                 'Đi đúng mép thì lệch gần 0, hai bánh chạy gần đều. Số **k** gọi là hệ số lái: k quá nhỏ thì không kịp ôm cua, k quá lớn thì xe lại lắc như lái bật/tắt.\n\n'
+                 '**Vì sao không chạy hết tốc độ?** Mỗi vòng lặp máy mất một khoảng thời gian để đọc cảm biến. Xe chạy càng nhanh thì giữa hai lần đọc '
+                 'đi được càng xa, đến cua có thể đã trượt khỏi vạch rồi mới biết.\n\n'
+                 'Nói với học sinh: khi đi xe đạp, lệch một chút bạn chỉ nghiêng tay lái một chút. Nếu lần nào cũng bẻ lái thật mạnh, xe sẽ loạng choạng.'),
+    'mucTieu': [
+        {'loai': 'quaCacVung', 'vung': ['moc1', 'moc2', 'moc3', 'moc4'], 'theoThuTu': True, 'moTa': 'Đi hết đường đua, không đi tắt'},
+        {'loai': 'dungTrongVung', 'vung': 'dich', 'moTa': 'Dừng ở vạch đích'},
+    ],
+    'sao': [
+        {'moTa': 'Đi hết đường đua và dừng ở vạch đích'},
+        {'moTa': 'Về đích trong 30 giây', 'dieuKien': [{'loai': 'thoiGianDuoi', 'giay': 30}]},
+        {'moTa': 'Lái tỉ lệ (dùng khối phép tính) và về đích trong 20 giây',
+         'dieuKien': [{'loai': 'dungKhoi', 'khoi': 'math_arithmetic', 'tenKhoi': 'phép tính (+ − × ÷)', 'tenKhoiEn': 'arithmetic (+ − × ÷)'},
+                      {'loai': 'thoiGianDuoi', 'giay': 20}]},
+    ],
+    'goiY': [
+        ('Làm bản bật/tắt trước: **lặp lại cho đến khi** mắt phải < 50 **và** mắt giữa < 50. Trong vòng lặp, **nếu** mắt giữa > 50 thì chạy bánh 30, 70, '
+         '**không thì** chạy bánh 70, 30. Hết vòng lặp thì dừng.'),
+        {'noiDung': ('Đổi sang lái tỉ lệ: tạo biến **lệch**. Đầu mỗi vòng lặp, đặt lệch = độ sáng mắt giữa − 50. Bánh trái chạy (tốc độ − k × lệch), '
+                     'bánh phải chạy (tốc độ + k × lệch). Thử tốc độ 40, k = 0,4 trước, rồi tăng dần cả hai.'),
+         'moSauLanThu': 1},
+        {'noiDung': ('Lời giải 4 khối: lặp cho đến khi (phải < 50 và giữa < 50) { đặt lệch = giữa − 50; chạy bánh (60 − 0,6 × lệch), (60 + 0,6 × lệch) }; dừng.'),
+         'moSauLanThu': 2},
+    ],
+})
+luu('code-mau', '05-duong-dua-do-line', {
+    'bai': CHANG + '/05-duong-dua-do-line',
+    'tenXe': 'Xe đua dò line: 2 mắt bám mép vạch',
+    'giaiThichXe': ('Hai mắt dò line TCRT5000 dưới mũi: mắt giữa nằm trên mép phải của vạch để đo xe lệch bao nhiêu, mắt phải cách 3 cm '
+                    'nằm trên nền trắng để nhận ra vạch đích. Mắt đặt xa trục bánh nên thấy khúc cua trước khi bánh xe tới đó.'),
+    'xe': {'sa': [], 'duoi': [{'loai': 'doLine', 'x': 0}, {'loai': 'doLine', 'x': 3}], 'gam': [], 'tren': [GYRO], 'son': {'khung': '#dc2626'}},
+    'chuongTrinh': [
+        ['lapDen', ['va', ['<', ['sang', 'PHAI'], 50], ['<', ['sang', 'GIUA'], 50]], [
+            ['datBien', 'lệch', ['-', ['sang', 'GIUA'], 50]],
+            ['banh', ['-', V5, ['*', K5, LECH]], ['+', V5, ['*', K5, LECH]]],
+        ]],
+        ['dung'],
+    ],
+    'giaiThichCode': ('Mỗi vòng lặp đo xe lệch khỏi mép vạch bao nhiêu (độ sáng − 50), rồi chia tốc độ cho hai bánh theo số đo đó: lệch ít lái ít, '
+                      'lệch nhiều lái nhiều. Khi cả hai mắt cùng thấy đen là tới vạch đích thì dừng.'),
+    'ghiChu': 'Máy yếu đọc cảm biến thưa hơn nên xe dễ lạc ở cua. Khi đó giảm tốc độ xuống 40 và k xuống 0,4.',
+    'sao': 3,
+})
+
 with open(os.path.join(GOC, 'thu-thach', CHANG, 'chang.json'), 'w', encoding='utf-8') as f:
     json.dump({
         'thuTu': 120,
         'ten': 'Chặng 10 · Sân thi robot',
         'tenEn': 'Stage 10 · Robot competition fields',
-        'moTa': ('Bốn sân dựng theo tinh thần các cuộc thi robot cho học sinh: dò line cứu hộ có dấu xanh ở ngã rẽ, mê cung cứu hộ '
-                 'có ô hố và ô màu, võ đài sumo, thảm nhiệm vụ đưa khối về đúng vùng màu. Dành cho học sinh muốn luyện thi.'),
-        'moTaEn': ('Four fields in the spirit of student robot competitions: rescue line with green turn markers, rescue maze with '
-                   'holes and coloured tiles, sumo ring, mission mat sorting blocks by colour. For students training for contests.'),
+        'moTa': ('Năm sân dựng theo tinh thần các cuộc thi robot cho học sinh: dò line cứu hộ có dấu xanh ở ngã rẽ, mê cung cứu hộ '
+                 'có ô hố và ô màu, võ đài sumo, thảm nhiệm vụ đưa khối về đúng vùng màu, đường đua dò line tốc độ. Dành cho học sinh muốn luyện thi.'),
+        'moTaEn': ('Five fields in the spirit of student robot competitions: rescue line with green turn markers, rescue maze with '
+                   'holes and coloured tiles, sumo ring, mission mat sorting blocks by colour, line-following race. For students training for contests.'),
         'moKhoaTuanTu': False,
     }, f, ensure_ascii=False, indent=2)
     f.write('\n')

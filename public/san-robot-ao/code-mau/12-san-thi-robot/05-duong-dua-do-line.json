@@ -1,0 +1,100 @@
+{
+  "bai": "12-san-thi-robot/05-duong-dua-do-line",
+  "tenXe": "Xe đua dò line: 2 mắt bám mép vạch",
+  "giaiThichXe": "Hai mắt dò line TCRT5000 dưới mũi: mắt giữa nằm trên mép phải của vạch để đo xe lệch bao nhiêu, mắt phải cách 3 cm nằm trên nền trắng để nhận ra vạch đích. Mắt đặt xa trục bánh nên thấy khúc cua trước khi bánh xe tới đó.",
+  "xe": {
+    "sa": [],
+    "duoi": [
+      {
+        "loai": "doLine",
+        "x": 0
+      },
+      {
+        "loai": "doLine",
+        "x": 3
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#dc2626"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapDen",
+      [
+        "va",
+        [
+          "<",
+          [
+            "sang",
+            "PHAI"
+          ],
+          50
+        ],
+        [
+          "<",
+          [
+            "sang",
+            "GIUA"
+          ],
+          50
+        ]
+      ],
+      [
+        [
+          "datBien",
+          "lệch",
+          [
+            "-",
+            [
+              "sang",
+              "GIUA"
+            ],
+            50
+          ]
+        ],
+        [
+          "banh",
+          [
+            "-",
+            60,
+            [
+              "*",
+              0.6,
+              [
+                "bien",
+                "lệch"
+              ]
+            ]
+          ],
+          [
+            "+",
+            60,
+            [
+              "*",
+              0.6,
+              [
+                "bien",
+                "lệch"
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp đo xe lệch khỏi mép vạch bao nhiêu (độ sáng − 50), rồi chia tốc độ cho hai bánh theo số đo đó: lệch ít lái ít, lệch nhiều lái nhiều. Khi cả hai mắt cùng thấy đen là tới vạch đích thì dừng.",
+  "ghiChu": "Máy yếu đọc cảm biến thưa hơn nên xe dễ lạc ở cua. Khi đó giảm tốc độ xuống 40 và k xuống 0,4.",
+  "sao": 3
+}

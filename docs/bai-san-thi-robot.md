@@ -1,6 +1,6 @@
 # Sân thi robot (Chặng 10)
 
-Tài liệu cho giáo viên. Bốn bài trong thư mục `thu-thach/12-san-thi-robot`, chế độ khối **Cơ bản**, dành cho học sinh khá giỏi muốn luyện thi. Mỗi bài dựng theo **tinh thần thể lệ** của một loại cuộc thi robot phổ biến cho học sinh. Bản vẽ sân, hình ảnh, tên gọi và nhãn hiệu của các cuộc thi đều có bản quyền và không có giấy phép mở, nên ở đây **không chép** sân nào: bố cục, kích thước, màu và luật chấm là thiết kế riêng của Sân Robot Ảo. Chỉ giữ những quy tắc hình học chung, ai cũng dùng được (vạch đen trên nền trắng, dấu màu vuông nhỏ, lưới ô vuông, vòng tròn có viền trắng).
+Tài liệu cho giáo viên. Năm bài trong thư mục `thu-thach/12-san-thi-robot`, chế độ khối **Cơ bản**, dành cho học sinh khá giỏi muốn luyện thi. Mỗi bài dựng theo **tinh thần thể lệ** của một loại cuộc thi robot phổ biến cho học sinh. Bản vẽ sân, hình ảnh, tên gọi và nhãn hiệu của các cuộc thi đều có bản quyền và không có giấy phép mở, nên ở đây **không chép** sân nào: bố cục, kích thước, màu và luật chấm là thiết kế riêng của Sân Robot Ảo. Chỉ giữ những quy tắc hình học chung, ai cũng dùng được (vạch đen trên nền trắng, dấu màu vuông nhỏ, lưới ô vuông, vòng tròn có viền trắng).
 
 Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-thi.py`. Kiểm tra code mẫu trên mọi phiên bản sân: `node scripts/code-mau/kiem-tra-code-mau.js 12-san-thi-robot` (cần `python3 -m http.server 1337` trong `public/`).
 
@@ -10,10 +10,11 @@ Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-t
 | 2. Mê cung cứu hộ | mê cung cứu hộ (lưới ô, ô hố đen, ô màu) | lặp đến khi, biến, nếu lồng nhau | siêu âm + cảm biến màu | thuật toán bàn tay phải; hai cảm biến bù chỗ mù | 3 |
 | 3. Võ đài sumo | sumo robot | lặp n lần, quay mãi, đợi đến khi | siêu âm + mắt dò line | lực đẩy và ma sát trượt | 5 |
 | 4. Thảm nhiệm vụ: phân loại kiện hàng | thảm nhiệm vụ (vật đặt sẵn, màu bốc thăm) | nếu … không thì nếu (ba nhánh) | cảm biến màu nhìn xa | ba kênh màu R, G, B; đẩy vật qua trọng tâm | 3 |
+| 5. Đường đua dò line | dò line tốc độ | lặp đến khi, biến, phép tính | 2 mắt dò line | điều khiển tỉ lệ (chữ P trong PID); độ trễ | 1 |
 
-Mỗi lần bấm Chạy, sân chọn ngẫu nhiên một phiên bản, nên học sinh không đo sẵn quãng đường được mà phải dùng cảm biến. Dạy sau các chặng cảm biến màu, cảm biến khoảng cách, vòng lặp và chặng 9 (Nhiệm vụ thám hiểm). Thứ tự gợi ý khi dạy: 3, 4, 1, 2 (sumo ngắn nhất, mê cung dài nhất).
+Ở bài 1–4, mỗi lần bấm Chạy, sân chọn ngẫu nhiên một phiên bản, nên học sinh không đo sẵn quãng đường được mà phải dùng cảm biến. Dạy sau các chặng cảm biến màu, cảm biến khoảng cách, vòng lặp và chặng 9 (Nhiệm vụ thám hiểm). Thứ tự gợi ý khi dạy: 3, 4, 1, 5, 2 (sumo ngắn nhất, mê cung dài nhất).
 
-Các loại cuộc thi tham khảo (đọc luật gốc để biết thêm, không dùng hình của họ trong lớp nếu chưa xin phép): cứu hộ dò line và mê cung cứu hộ của RoboCup Junior Rescue, thảm nhiệm vụ của WRO RoboMission (ở Việt Nam là thể thức Robotacon), sumo robot (luật chung của nhiều giải). Trang chính thức: [RoboCup Junior Rescue](https://junior.robocup.org/rcj-rescue-line/), [WRO](https://wro-association.org/).
+Các loại cuộc thi tham khảo (đọc luật gốc để biết thêm, không dùng hình của họ trong lớp nếu chưa xin phép): cứu hộ dò line và mê cung cứu hộ của RoboCup Junior Rescue, thảm nhiệm vụ của WRO RoboMission (ở Việt Nam là thể thức Robotacon), sumo robot và dò line tốc độ (luật chung của nhiều giải). Trang chính thức: [RoboCup Junior Rescue](https://junior.robocup.org/rcj-rescue-line/), [WRO](https://wro-association.org/).
 
 ## Điều kiện chấm mới
 
@@ -158,8 +159,56 @@ Xe: cảm biến màu nhìn xa (TCS34725 có thấu kính) trên giá mũi, nhì
 
 **Mở rộng cho học sinh giỏi:** thêm khối cho xe quay về ô xuất phát sau khi giao hàng (nhiều cuộc thi cộng điểm khi robot về lại vùng xuất phát).
 
+## Bài 5. Đường đua dò line
+
+**Đề.** Sân 200 × 200 cm, vạch đen rộng 3 cm dài khoảng 5,6 m: đoạn thẳng dài, cua bán kính 30 cm, cua chữ U bán kính 25 cm, khúc chữ S bán kính 20 cm. Vạch ngang dày 4 cm ở cuối là đích. Đường không đổi giữa các lượt, nên cả lớp so thời gian với nhau được.
+
+**Chấm sao.**
+- 1 sao: đi qua bốn mốc ẩn dọc đường theo đúng thứ tự (không đi tắt), dừng ở vạch đích.
+- 2 sao: về đích trong 30 giây.
+- 3 sao: dùng khối phép tính (lái tỉ lệ) và về đích trong 20 giây.
+
+**Code mẫu (4 khối, 3 sao, 16,8–18,0 s):**
+
+```
+lặp cho đến khi (mắt phải < 50 và mắt giữa < 50)
+  đặt lệch = mắt giữa − 50
+  chạy bánh (60 − 0,6 × lệch), (60 + 0,6 × lệch)
+dừng
+```
+
+Xe: mắt giữa nằm trên **mép phải** của vạch, mắt phải cách 3 cm nằm trên nền trắng để nhận ra vạch đích.
+
+**Nguyên lí cho giáo viên.** Mắt hồng ngoại thu ánh sáng hắt về từ một đốm nhỏ trên sân. Khi đốm nằm vắt qua mép vạch, số đo tỉ lệ gần đúng với phần đốm nằm trên nền trắng. Vì vậy trong khoảng ±2,5 mm quanh mép, số đo tăng từ khoảng 9 % lên 88 % và cho biết xe **lệch bao nhiêu**. Ngoài khoảng đó số đo bão hoà, chỉ còn biết lệch về bên nào. (Xem [mo-hinh-lambert-tcrt5000.md](mo-hinh-lambert-tcrt5000.md).)
+
+Bộ điều khiển tỉ lệ lấy độ chênh tốc độ hai bánh = 2·k·lệch. Xe hai bánh quay với tốc độ góc ω = (v_phải − v_trái) / khoảng cách hai bánh, nên lệch càng nhiều xe quay về càng nhanh. Đây là **phản hồi âm**: số đo sai lệch được dùng để làm giảm chính sai lệch đó.
+
+Độ trễ giới hạn tốc độ. Mỗi vòng lặp mất một lần đọc cảm biến; xe chạy càng nhanh thì quãng đường đi được giữa hai lần đọc càng dài. Mắt đặt cách trục bánh khoảng 12 cm về phía trước giúp thấy khúc cua sớm, bù bớt độ trễ.
+
+**Số đo khi chạy thử** (mỗi dòng ít nhất hai lượt):
+
+| Cách lái | Thời gian | Ghi chú |
+|---|---|---|
+| Bật/tắt 30/70 | khoảng 21 s | 2 sao |
+| Bật/tắt 40/80 | lạc ở khúc chữ S | bẻ lái không đủ mạnh |
+| Bật/tắt 36/84 | 18,5 s | bật/tắt nhanh nhất đã thử; 2 sao vì không dùng phép tính |
+| Tỉ lệ 60, k = 0,6 | 16,8–18,0 s | code mẫu |
+| Tỉ lệ 60, k = 0,8 | 19,5 s | k lớn, xe lắc nhiều hơn nên chậm lại |
+| Tỉ lệ 70, k = 0,8 | lạc ở khúc chữ S | quá nhanh |
+
+Lái bật/tắt chỉnh khéo chỉ chậm hơn code mẫu khoảng 1 giây, nên đừng nói với học sinh rằng bật/tắt "sai". Khác biệt rõ hơn là độ lắc: trên đoạn thẳng đầu, hướng xe dao động (độ lệch chuẩn) khoảng 2° với lái tỉ lệ của code mẫu và khoảng 3° với bật/tắt 30/70. Đồ thị độ sáng vẫn cho thấy mắt giữa lên xuống giữa khoảng 10 và 90 ở các khúc cua, vì vùng đo được độ lệch chỉ rộng khoảng 5 mm.
+
+**Máy yếu.** Máy vẽ hình chậm thì đọc cảm biến thưa hơn, xe dễ lạc ở cua. Khi giả lập máy chậm khoảng 1,6 lần, code mẫu vẫn về đích trong 18 s, còn bật/tắt 30/70 bị lạc (mỗi cách thử một lượt). Máy chậm 3 lần thì code mẫu cũng lạc. Nếu gặp, cho học sinh giảm tốc độ xuống 40, k xuống 0,4 (khoảng 24 s, 2 sao). Khi thi đua cả lớp, nên chạy trên cùng một máy.
+
+Từ nguyên: *PID* viết tắt ba từ tiếng Anh *proportional* (tỉ lệ), *integral* (tích phân), *derivative* (đạo hàm). *Proportional* từ tiếng Latin *pro portione*, "theo phần của mỗi bên". "Tỉ lệ" là chữ Hán 比例: tỉ = so sánh, lệ = lệ, quy tắc. *Integral* từ *integer*, "nguyên vẹn" (gộp lại thành toàn thể); *derivative* từ *derivare*, "dẫn nước ra khỏi dòng" (*rivus* = dòng suối). Kĩ sư Nicolas Minorsky phân tích cách lái này năm 1922 khi nghiên cứu lái tàu thuỷ tự động: ông để ý rằng người lái tàu giỏi không chỉ nhìn độ lệch hiện tại, mà còn nhìn độ lệch đã kéo dài bao lâu và đang thay đổi nhanh thế nào.
+
+> Nói với học sinh: đi xe đạp lệch một chút, bạn chỉ nghiêng tay lái một chút. Nếu lần nào cũng bẻ lái thật mạnh, xe sẽ loạng choạng.
+
+**Mở rộng cho học sinh giỏi (thêm chữ D):** thêm biến `lệch cũ`, tính lái = k × lệch + d × (lệch − lệch cũ), cuối vòng lặp đặt lệch cũ = lệch. Với tốc độ 70, k = 0,9, d = 0,5 xe về đích trong khoảng 17,1 s (hai lượt thử). Chữ I ít cần ở bài này.
+
 ## Gợi ý xếp buổi học
 
 - Buổi 1 (45 phút): bài 3 (sumo) rồi bài 4 (thảm nhiệm vụ). Hai bài ngắn, nhấn mạnh vật lí: ma sát, trọng tâm, cảm biến màu.
 - Buổi 2 (45 phút): bài 1 (dò line cứu hộ). Cho học sinh tự làm dò line 2 mắt trước, sau đó thêm nhánh ngã tư; dùng phiên bản 4 để thảo luận "đọc đúng lúc".
-- Buổi 3 (60–90 phút): bài 2 (mê cung cứu hộ). Mỗi lượt chạy mất khoảng 3,5 phút giả lập, nên cho học sinh chạy thử thuật toán bàn tay phải trên giấy kẻ ô trước khi lập trình.
+- Buổi 3 (45 phút): bài 5 (đường đua). Cho cả lớp làm bản bật/tắt trước, ghi thời gian lên bảng, rồi đổi sang lái tỉ lệ. Chia nhóm, mỗi nhóm giữ nguyên tốc độ và chỉ thay k, vẽ đồ thị thời gian theo k.
+- Buổi 4 (60–90 phút): bài 2 (mê cung cứu hộ). Mỗi lượt chạy mất khoảng 3,5 phút giả lập, nên cho học sinh chạy thử thuật toán bàn tay phải trên giấy kẻ ô trước khi lập trình.
