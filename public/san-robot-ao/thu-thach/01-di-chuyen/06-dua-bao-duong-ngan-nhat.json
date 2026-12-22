@@ -1,0 +1,600 @@
+{
+  "tieuDe": "Đưa báo theo đường ngắn nhất",
+  "tieuDeEn": "Shortest newspaper route",
+  "thuTu": 60,
+  "san": "pho-dua-bao",
+  "anhBai": "san/pho-dua-bao/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "quangDuong"
+  ],
+  "viTriBatDau": {
+    "x": 0,
+    "y": -80,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -60,
+        -60,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#EFE3CF",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -60,
+        -60,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#B5483A",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -60,
+        -20,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#F5D7C4",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -60,
+        -20,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#4F6F8F",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -60,
+        20,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#DDE7EE",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -60,
+        20,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#7B5B4B",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -60,
+        60,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#F3E9B8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -60,
+        60,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#B5483A",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -20,
+        -60,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#F3E9B8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -20,
+        -60,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#7B5B4B",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -20,
+        -20,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#EFE3CF",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -20,
+        -20,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#B5483A",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -20,
+        20,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#F5D7C4",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -20,
+        20,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#4F6F8F",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -20,
+        60,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#DDE7EE",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -20,
+        60,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#7B5B4B",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        20,
+        -60,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#DDE7EE",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        20,
+        -60,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#4F6F8F",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        20,
+        -20,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#F3E9B8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        20,
+        -20,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#7B5B4B",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        20,
+        20,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#EFE3CF",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        20,
+        20,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#B5483A",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        20,
+        60,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#F5D7C4",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        20,
+        60,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#4F6F8F",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        60,
+        -60,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#F5D7C4",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        60,
+        -60,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#B5483A",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        60,
+        -20,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#DDE7EE",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        60,
+        -20,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#4F6F8F",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        60,
+        20,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#F3E9B8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        60,
+        20,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#7B5B4B",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        60,
+        60,
+        3.5
+      ],
+      "size": [
+        12,
+        12,
+        7
+      ],
+      "color": "#EFE3CF",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        60,
+        60,
+        8.25
+      ],
+      "size": [
+        9,
+        13.5,
+        2.5
+      ],
+      "color": "#B5483A",
+      "physicsOptions": false
+    }
+  ],
+  "vung": {
+    "nhaA": {
+      "x": 0,
+      "y": -40,
+      "rong": 16,
+      "dai": 16,
+      "ten": "nhà A",
+      "tenEn": "house A",
+      "mau": "vang"
+    },
+    "nhaB": {
+      "x": 40,
+      "y": 40,
+      "rong": 16,
+      "dai": 16,
+      "ten": "nhà B",
+      "tenEn": "house B",
+      "mau": "vang"
+    },
+    "nhaC": {
+      "x": -80,
+      "y": -80,
+      "rong": 16,
+      "dai": 16,
+      "ten": "nhà C",
+      "tenEn": "house C",
+      "mau": "vang"
+    },
+    "nhaD": {
+      "x": 0,
+      "y": 0,
+      "rong": 16,
+      "dai": 16,
+      "ten": "nhà D",
+      "tenEn": "house D",
+      "mau": "vang"
+    },
+    "nhaE": {
+      "x": 80,
+      "y": 80,
+      "rong": 16,
+      "dai": 16,
+      "ten": "nhà E",
+      "tenEn": "house E",
+      "mau": "vang"
+    }
+  },
+  "deBai": "Robot đi đưa báo cho **năm nhà** (ô vàng) trong khu phố. Các con đường cách nhau **40 cm**, giữa các con đường là nhà cửa nên robot phải đi theo đường phố.\n\nGhé nhà nào trước cũng được và dừng ở nhà cuối cùng. Nhưng bình của robot có hạn: hãy tìm **thứ tự** sao cho tổng quãng đường **ngắn nhất**. Bảng số đo cho biết robot đã đi bao nhiêu xentimét.\n\nTrước khi lập trình, vẽ khu phố ra giấy và thử ít nhất **ba thứ tự** khác nhau. Nhà gần nhất có nên ghé đầu tiên không?",
+  "nguyenLi": "Đây là **bài toán người giao hàng**. Với 5 nhà có 5 × 4 × 3 × 2 × 1 = **120 thứ tự**. Với 10 nhà đã có hơn 3,6 triệu, nên các hãng giao hàng phải dùng máy tính và vẫn chỉ tìm được lời giải gần tốt nhất.\n\nCách nghĩ tự nhiên là \"luôn đến nhà gần nhất\", gọi là thuật toán **tham lam**. Ở đây cách đó cho 560 cm: robot đi thẳng lên và bỏ sót nhà ở góc dưới trái, cuối cùng phải quay lại rất xa. Lời giải tốt nhất chỉ **400 cm**: chịu đi ngược một đoạn lúc đầu. Lựa chọn tốt nhất ở từng bước chưa chắc cho kết quả tốt nhất cho cả chuyến.\n\nTrong phố ô vuông, khoảng cách giữa hai điểm là **số ô ngang cộng số ô dọc**, không phải đường chéo. Quãng đường ngắn hơn thì công thắng ma sát A = F·s cũng nhỏ hơn, robot đỡ tốn pin.\n\nNói với học sinh: đi siêu thị, bạn sắp danh sách theo từng dãy kệ rồi mới đi. Nếu nhớ món nào đi lấy món đó, bạn sẽ đi qua một dãy kệ nhiều lần.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "nhaA",
+        "nhaB",
+        "nhaC",
+        "nhaD",
+        "nhaE"
+      ],
+      "theoThuTu": false,
+      "moTa": "Đưa báo đủ năm nhà"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đưa báo đủ năm nhà"
+    },
+    {
+      "moTa": "Quãng đường không quá 500 cm, không đụng nhà nào",
+      "dieuKien": [
+        {
+          "loai": "quangDuongToiDa",
+          "cm": 500
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Đường ngắn nhất: không quá 415 cm",
+      "dieuKien": [
+        {
+          "loai": "quangDuongToiDa",
+          "cm": 415
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Nhà nào nằm lẻ loi, xa các nhà còn lại? Nếu để nó đến cuối thì chuyện gì xảy ra?",
+    {
+      "noiDung": "Bốn nhà nằm dần về phía trên bên phải. Chỉ có một nhà ở góc dưới bên trái. Thử ghé nhà đó **trước**.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Thứ tự tốt nhất: rẽ trái đi 80 cm tới nhà ở góc dưới trái, lùi 80 cm về chỗ cũ, rồi đi lên 80 cm qua hai nhà, sau đó phải 40, lên 40, phải 40, lên 40.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 120
+}

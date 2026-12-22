@@ -1,0 +1,265 @@
+{
+  "tieuDe": "Tàu về cảng theo đường thẳng",
+  "tieuDeEn": "Sail straight back to port",
+  "thuTu": 70,
+  "san": "bien-hai-dang",
+  "anhBai": "san/bien-hai-dang/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "quangDuong",
+    "quayThan"
+  ],
+  "viTriBatDau": {
+    "x": -40,
+    "y": -60,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -68,
+        52,
+        3.0
+      ],
+      "size": [
+        9,
+        9,
+        6
+      ],
+      "color": "#D32F2F",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -68,
+        52,
+        9.0
+      ],
+      "size": [
+        8,
+        8,
+        6
+      ],
+      "color": "#F5F5F5",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -68,
+        52,
+        15.0
+      ],
+      "size": [
+        7,
+        7,
+        6
+      ],
+      "color": "#D32F2F",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -68,
+        52,
+        21.0
+      ],
+      "size": [
+        6,
+        6,
+        6
+      ],
+      "color": "#F5F5F5",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -68,
+        52,
+        25.5
+      ],
+      "size": [
+        4,
+        4,
+        3
+      ],
+      "color": "#FFD54F",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        64,
+        52,
+        3.0
+      ],
+      "size": [
+        9,
+        9,
+        6
+      ],
+      "color": "#D32F2F",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        64,
+        52,
+        9.0
+      ],
+      "size": [
+        8,
+        8,
+        6
+      ],
+      "color": "#F5F5F5",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        64,
+        52,
+        15.0
+      ],
+      "size": [
+        7,
+        7,
+        6
+      ],
+      "color": "#D32F2F",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        64,
+        52,
+        21.0
+      ],
+      "size": [
+        6,
+        6,
+        6
+      ],
+      "color": "#F5F5F5",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        64,
+        52,
+        25.5
+      ],
+      "size": [
+        4,
+        4,
+        3
+      ],
+      "color": "#FFD54F",
+      "physicsOptions": false
+    }
+  ],
+  "vung": {
+    "haiDang1": {
+      "x": -40,
+      "y": 40,
+      "rong": 14,
+      "dai": 14,
+      "ten": "phao hải đăng 1",
+      "tenEn": "lighthouse buoy 1",
+      "mau": "vang"
+    },
+    "haiDang2": {
+      "x": 35,
+      "y": 40,
+      "rong": 14,
+      "dai": 14,
+      "ten": "phao hải đăng 2",
+      "tenEn": "lighthouse buoy 2",
+      "mau": "vang"
+    },
+    "cang": {
+      "x": -40,
+      "y": -60,
+      "rong": 18,
+      "dai": 18,
+      "ten": "cảng (ô xanh)",
+      "tenEn": "port (green)",
+      "mau": "xanh"
+    },
+    "giuaCang": {
+      "x": -40,
+      "y": -60,
+      "rong": 9,
+      "dai": 9,
+      "ten": "giữa cảng",
+      "tenEn": "middle of the port",
+      "an": true
+    }
+  },
+  "deBai": "Robot là một con tàu kiểm tra hải đăng. Từ **cảng** (ô xanh), tàu chạy lên **100 cm** tới phao thứ nhất, rồi sang phải **75 cm** tới phao thứ hai.\n\nTrời sắp có bão. Từ phao thứ hai, tàu phải **chạy thẳng về cảng**, không vòng lại đường cũ.\n\nHãy **tính** trước hai con số: tàu phải **quay phải bao nhiêu độ**, và chạy **bao nhiêu xentimét**?",
+  "nguyenLi": "Hai chặng đi và đường về tạo thành một **tam giác vuông**. Theo **định lí Pythagore**, đường về dài √(100² + 75²) = √15625 = **125 cm**. Đây là tam giác 3 : 4 : 5 phóng to 25 lần.\n\nGóc của tam giác ở phao thứ hai có tan = 100 : 75, nên góc đó khoảng **53°**. Tàu đang nhìn sang phải, muốn nhìn về cảng thì phải quay góc **bù** với nó: 180° − 53° = **127°**.\n\nVật lí phân biệt hai đại lượng. **Quãng đường** là tổng chiều dài đã đi: 100 + 75 + 125 = 300 cm. **Độ dời** là vectơ nối thẳng từ điểm đầu tới điểm cuối. Tới phao thứ hai, quãng đường là 175 cm nhưng độ dời chỉ 125 cm. Về đến cảng, độ dời bằng **0** dù tàu đã chạy 300 cm.\n\nNói với học sinh: từ góc sân trường tới góc đối diện, bạn có thể đi men hai cạnh hoặc cắt chéo qua sân. Cả hai cách đều đến cùng một chỗ, nhưng đi chéo thì ngắn hơn.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "haiDang1",
+        "haiDang2"
+      ],
+      "theoThuTu": true,
+      "moTa": "Ghé hai phao theo thứ tự"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "cang",
+      "moTa": "Về dừng ở cảng"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ghé hai phao rồi về cảng"
+    },
+    {
+      "moTa": "Về thẳng: tổng quãng đường không quá 310 cm",
+      "dieuKien": [
+        {
+          "loai": "quangDuongToiDa",
+          "cm": 310
+        }
+      ]
+    },
+    {
+      "moTa": "Tính chính xác: dừng ngay giữa cảng, tối đa 5 khối",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "giuaCang"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 5
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Vẽ đường đi ra giấy kẻ ô, tỉ lệ 1 ô là 25 cm. Đường về là cạnh nào của tam giác?",
+    {
+      "noiDung": "Đường về là cạnh huyền: √(100² + 75²). Dùng thước đo góc đo góc ở phao thứ hai, rồi lấy 180° trừ đi.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 5 khối: đi 100, quay phải 90, đi 75, **quay phải 127**, **đi 125**.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}

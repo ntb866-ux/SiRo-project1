@@ -1,0 +1,134 @@
+{
+  "tieuDe": "Một khối vẽ mọi đa giác",
+  "tieuDeEn": "One block draws any polygon",
+  "thuTu": 70,
+  "san": "luoi-toa-do",
+  "anhBai": "san/luoi-toa-do/thumb-da-giac.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -75,
+    "y": -15,
+    "goc": 90
+  },
+  "hinhMau": {
+    "daGiac": {
+      "buoc": [
+        [
+          "lap",
+          3,
+          [
+            [
+              "di",
+              40
+            ],
+            [
+              "trai",
+              120.0
+            ]
+          ]
+        ],
+        [
+          "nhac"
+        ],
+        [
+          "di",
+          60
+        ],
+        [
+          "ha"
+        ],
+        [
+          "lap",
+          4,
+          [
+            [
+              "di",
+              30
+            ],
+            [
+              "trai",
+              90.0
+            ]
+          ]
+        ],
+        [
+          "nhac"
+        ],
+        [
+          "di",
+          60
+        ],
+        [
+          "ha"
+        ],
+        [
+          "lap",
+          6,
+          [
+            [
+              "di",
+              24
+            ],
+            [
+              "trai",
+              60.0
+            ]
+          ]
+        ]
+      ]
+    }
+  },
+  "deBai": "Trên một hàng ngang có ba hình: **tam giác đều** cạnh **40 cm**, **hình vuông** cạnh **30 cm** và **lục giác đều** cạnh **24 cm**. Góc dưới trái của các hình cách đều nhau **60 cm**. Robot đứng ở góc dưới trái của tam giác, nhìn sang phải.\n\nHãy vẽ cả ba hình. Bạn có thể viết ba đoạn chương trình khác nhau, nhưng có cách gọn hơn: tạo **một khối** tên **đa giác** có hai **đầu vào** là **n** (số cạnh) và **canh** (độ dài cạnh), rồi gọi nó ba lần với các số khác nhau.\n\nĐể thêm đầu vào: vào nhóm **Khối của tôi**, kéo khối định nghĩa ra, bấm vào **bánh răng** trên khối đó.",
+  "nguyenLi": "Đi hết một vòng quanh đa giác, robot lại nhìn về hướng cũ, nên tổng các góc quay luôn bằng **360°**, dù hình có mấy cạnh. Đa giác đều có n góc quay bằng nhau, nên mỗi góc quay là **360° : n**. Tam giác quay 120°, hình vuông 90°, lục giác 60°.\n\nVì mọi đa giác đều theo **cùng một quy luật**, chỉ khác hai con số, ta viết quy luật một lần và để hai con số đó thành **tham số**. Công thức vật lí cũng như vậy: s = v·t dùng cho cả con kiến và máy bay, chỉ thay giá trị của v và t.\n\nCho n lớn dần thì góc quay nhỏ dần và hình càng giống đường tròn. Archimedes đã dùng đa giác 96 cạnh để tính số π.\n\nNói với học sinh: khối có tham số giống máy pha nước. Bạn chỉ có một cái máy, nhưng chọn vị cam hay vị chanh, cốc to hay cốc nhỏ thì ra ly khác nhau.",
+  "mucTieu": [
+    {
+      "loai": "veGiongMau",
+      "mau": "daGiac",
+      "saiSo": 4,
+      "phu": 90,
+      "chinhXac": 90,
+      "moTa": "Vẽ chồng khít lên ba đa giác"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Vẽ được ba đa giác, không có nét thừa"
+    },
+    {
+      "moTa": "Tạo khối riêng và gọi nó ít nhất 3 lần",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn",
+            "procedures_callreturn"
+          ],
+          "toiThieu": 3,
+          "tenKhoi": "gọi khối tự tạo"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 10 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 10
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Viết ba đoạn chương trình vẽ ba hình ra giấy, đặt cạnh nhau. Những con số nào khác nhau, phần nào giống hệt?",
+    {
+      "noiDung": "Trong khối **đa giác**: hạ bút, **lặp lại n lần** { đi tới **canh**, quay trái (**360 : n**) }, nhấc bút.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 10 khối: khối **đa giác** như trên (5 khối), chương trình chính: đa giác(3, 40), đi 60, đa giác(4, 30), đi 60, đa giác(6, 24).",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 150
+}

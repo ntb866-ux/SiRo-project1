@@ -1,0 +1,391 @@
+{
+  "tieuDe": "Số nhà viết bằng nhị phân",
+  "tieuDeEn": "House number in binary",
+  "thuTu": 90,
+  "san": "pho-nhi-phan",
+  "anhBai": "san/pho-nhi-phan/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "mauGiua"
+  ],
+  "viTriBatDau": {
+    "x": -87.5,
+    "y": -60,
+    "goc": 0
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            -35,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#111111",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            -10,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            15,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#111111",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "nha": {
+          "x": 37.5,
+          "y": 42
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            -35,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            -10,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#111111",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            15,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#111111",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "nha": {
+          "x": -12.5,
+          "y": 42
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            -35,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#111111",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            -10,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#111111",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            15,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "nha": {
+          "x": 62.5,
+          "y": 42
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            -35,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            -10,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            15,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#111111",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "nha": {
+          "x": -62.5,
+          "y": 42
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            -35,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#111111",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            -10,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -87.5,
+            15,
+            0.05
+          ],
+          "size": [
+            15,
+            15,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "nha": {
+          "x": 12.5,
+          "y": 42
+        }
+      }
+    }
+  ],
+  "vung": {
+    "nha": {
+      "x": -87.5,
+      "y": 42,
+      "rong": 18,
+      "dai": 18,
+      "ten": "trước cửa nhà cần tìm",
+      "tenEn": "in front of the right house",
+      "an": true
+    }
+  },
+  "deBai": "Robot giao hàng tới một trong **tám nhà** đánh số **0 đến 7**. Số nhà được ghi bằng **ba ô mật mã** trên đường: ô **đen** là số **1**, ô **trắng** là số **0**. Đây là một số **nhị phân**, chữ số hàng cao đọc trước.\n\nBa ô cách nhau **25 cm**, ô đầu cách robot **25 cm**. Đường ngang cách ô cuối **27 cm**. Nhà số 0 nằm ngay đầu đường ngang, mỗi nhà sau cách nhà trước **25 cm**.\n\nMỗi lần bấm Chạy, mật mã đổi khác. Robot phải tự đọc, tự đổi ra số và dừng **trước đúng nhà**.\n\nVí dụ: đen, trắng, đen là 101 trong hệ nhị phân, bằng 4 + 0 + 1 = **5**.",
+  "nguyenLi": "Hệ thập phân dùng mười chữ số, mỗi hàng gấp 10 lần hàng bên phải. Hệ **nhị phân** chỉ dùng 0 và 1, mỗi hàng gấp **2** lần hàng bên phải: 4, 2, 1. Ba chữ số nhị phân (3 **bit**) viết được 2 × 2 × 2 = **8** số, từ 0 đến 7.\n\nMáy tính dùng nhị phân vì trong mạch điện dễ phân biệt hai trạng thái: có điện áp hay không. Mã vạch và đĩa CD cũng vậy, cảm biến chỉ cần biết ánh sáng phản xạ **nhiều** hay **ít**. Ở bài này, ô trắng phản xạ hầu hết ánh sáng, ô đen hấp thụ hầu hết.\n\nKhi các chữ số đến **lần lượt**, có một cách đổi rất gọn: mỗi lần đọc thêm một chữ số thì **nhân số đang có với 2** rồi cộng chữ số mới. Với 101: 0 → 0 × 2 + 1 = 1 → 1 × 2 + 0 = 2 → 2 × 2 + 1 = 5.\n\nNói với học sinh: bạn có ba tờ tiền giấy mệnh giá 4 đồng, 2 đồng và 1 đồng. Ô đen là lấy tờ đó, ô trắng là bỏ qua. Cộng lại sẽ ra số nhà, và số nào từ 0 đến 7 cũng ghép được.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "nha",
+      "moTa": "Dừng trước đúng nhà"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Dừng trước đúng nhà"
+    },
+    {
+      "moTa": "Đọc mật mã trong vòng lặp và nhớ bằng biến",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 9 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 9
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Trên đường cạnh ba ô có ghi 4, 2, 1. Ô đen thì cộng thêm số đó. Bạn cần một biến để giữ tổng.",
+    {
+      "noiDung": "Muốn dùng vòng lặp, hãy làm mỗi lần giống nhau: đi tới 25, đặt **so** = **so × 2**, nếu thấy màu đen thì tăng **so** thêm 1.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 9 khối: đặt **so** = 0; lặp 3 lần { đi 25; đặt so = so × 2; nếu thấy đen thì tăng so thêm 1 }; đi 27; quay phải 90; đi tới (**so × 25**).",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}

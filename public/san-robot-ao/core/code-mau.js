@@ -30,11 +30,13 @@
   //   ['chayNgang', 'PHAI'|'TRAI'] đi ngang mãi, ['bonBanh', A %, B %, C %, D %] chạy 4 bánh
   //   ['lap', n, [...]] ['lapMai', [...]] ['lapDen', đk, [...]] ['neu', đk, [...], [...không thì]]
   //   ['datBien', tên, giá trị] ['tangBien', tên, giá trị]
-  //   ['dinhNghia', tên, [...]] khối tự tạo (viết ở mức ngoài cùng, chỗ nào cũng được), ['goi', tên] gọi nó
+  //   ['dinhNghia', tên, [...], [tham số]] khối tự tạo (viết ở mức ngoài cùng, chỗ nào cũng được), ['goi', tên, giá trị, …] gọi nó.
+  //   Tham số dùng trong khối như một biến: ['bien', tên tham số]
+  //   ['dongHo0'] đặt lại đồng hồ, ['dsMoi', tên] danh sách trống, ['dsThem', tên, giá trị] thêm vào cuối, ['moi', biến, tên danh sách, [...]] lặp qua từng mục
   //   ['dongCo', cổng, %] chạy động cơ ở cổng (bật nam châm), ['dongCoToi', cổng, %, độ] quay tới góc, ['dungDongCo', cổng]
   // Giá trị: số, ['kc'] khoảng cách siêu âm, ['cham'] đang chạm, ['goc'] góc quay,
   //   ['sang', 'GIUA'|'TRAI'|'PHAI'] độ sáng phản xạ, ['mau', vị trí, 'BLACK'|…] thấy màu,
-  //   ['bien', tên], ['<'|'>'|'=', a, b], ['+'|'-'|'*'|'/', a, b], ['va'|'hoac', a, b], ['khong', a]
+  //   ['dh'] đồng hồ (giây), ['bien', tên], ['<'|'>'|'=', a, b], ['+'|'-'|'*'|'/', a, b], ['va'|'hoac', a, b], ['khong', a]
   function xml(ds) {
     let bien = {};
     const idBien = (ten) => bien[ten] = bien[ten] || 'sraBien' + Object.keys(bien).length;
@@ -63,6 +65,7 @@
         case 'goc': return '<block type="sra_goc_quay">' + truongCong('gyro') + '</block>';
         case 'sang': return '<block type="sra_do_sang"><field name="CAM_BIEN">' + (v[1] || 'GIUA') + '</field></block>';
         case 'mau': return '<block type="sra_mau_thay"><field name="CAM_BIEN">' + (v[1] || 'GIUA') + '</field><field name="color">' + v[2] + '</field></block>';
+        case 'dh': return '<block type="sra_dong_ho"></block>';
         case 'bien': return '<block type="variables_get">' + vBien(v[1]) + '</block>';
         case 'va': case 'hoac':
           return '<block type="logic_operation"><field name="OP">' + (v[0] == 'va' ? 'AND' : 'OR') + '</field>' +
@@ -73,6 +76,7 @@
       if (PHEP[v[0]]) return '<block type="math_arithmetic"><field name="OP">' + PHEP[v[0]] + '</field>' + vao('A', v[1]) + vao('B', v[2]) + '</block>';
       throw new Error('giá trị lạ: ' + v[0]);
     }
+    const thamSo = (ten) => ((ds || []).find((l) => l[0] == 'dinhNghia' && l[1] == ten) || [])[3] || [];
     // Mở thẻ khối (chưa đóng: chuoi() đóng sau khi gắn khối kế tiếp)
     function khoi(l) {
       switch (l[0]) {
@@ -104,7 +108,13 @@
           '<value name="IF0">' + khoiGiaTri(l[1]) + '</value><statement name="DO0">' + chuoi(l[2]) + '</statement>' +
           (l[3] ? '<statement name="ELSE">' + chuoi(l[3]) + '</statement>' : '');
         case 'datBien': return '<block type="variables_set">' + vBien(l[1]) + vao('VALUE', l[2]);
-        case 'goi': return '<block type="procedures_callnoreturn"><mutation name="' + an(l[1]) + '"></mutation>';
+        case 'goi': return '<block type="procedures_callnoreturn"><mutation name="' + an(l[1]) + '">' + thamSo(l[1]).map((t) => '<arg name="' + an(t) + '"></arg>').join('') + '</mutation>' +
+          l.slice(2).map((v, i) => vao('ARG' + i, v)).join('');
+        case 'dongHo0': return '<block type="sra_dat_lai_dong_ho">';
+        case 'dsMoi': return '<block type="variables_set">' + vBien(l[1]) + '<value name="VALUE"><block type="lists_create_with"><mutation items="0"></mutation></block></value>';
+        case 'dsThem': return '<block type="lists_setIndex"><mutation at="false"></mutation><field name="MODE">INSERT</field><field name="WHERE">LAST</field>' +
+          '<value name="LIST"><block type="variables_get">' + vBien(l[1]) + '</block></value>' + vao('TO', l[2]);
+        case 'moi': return '<block type="controls_forEach">' + vBien(l[1]) + '<value name="LIST"><block type="variables_get">' + vBien(l[2]) + '</block></value><statement name="DO">' + chuoi(l[3]) + '</statement>';
         case 'dongCo': return '<block type="run_motor"><field name="port">' + l[1] + '</field><field name="unit">PERCENT</field>' + vao('speed', l[2]);
         case 'dongCoToi': return '<block type="run_motor_to"><field name="port">' + l[1] + '</field><field name="unit">PERCENT</field><field name="block">BLOCK</field>' + vao('speed', l[2]) + vao('degrees', l[3]);
         case 'dungDongCo': return '<block type="stop_motor"><field name="port">' + l[1] + '</field><field name="stop_action">BRAKE</field>';
@@ -118,11 +128,12 @@
     }
     let than = chuoi((ds || []).filter((l) => l[0] != 'dinhNghia'));
     let khoiRieng = (ds || []).filter((l) => l[0] == 'dinhNghia').map((l, i) =>
-      '<block type="procedures_defnoreturn" x="420" y="' + (40 + 320 * i) + '"><field name="NAME">' + an(l[1]) + '</field>' +
+      '<block type="procedures_defnoreturn" x="420" y="' + (40 + 320 * i) + '">' +
+      (l[3] ? '<mutation>' + l[3].map((t) => '<arg name="' + an(t) + '" varid="' + idBien(t) + '"></arg>').join('') + '</mutation>' : '') + '<field name="NAME">' + an(l[1]) + '</field>' +
       '<statement name="STACK">' + chuoi(l[2]) + '</statement></block>').join('');
     let dsBien = Object.keys(bien).map((t) => '<variable id="' + bien[t] + '">' + an(t) + '</variable>').join('');
-    return '<xml xmlns="https://developers.google.com/blockly/xml">' + (dsBien ? '<variables>' + dsBien + '</variables>' : '') +
-      '<block type="when_started" x="60" y="40" deletable="false"><data>Main</data>' + (than ? '<next>' + than + '</next>' : '') + '</block>' + khoiRieng + '</xml>';
+    return '<xml xmlns="https://developers.google.com/blockly/xml">' + (dsBien ? '<variables>' + dsBien + '</variables>' : '') + khoiRieng +
+      '<block type="when_started" x="60" y="40" deletable="false"><data>Main</data>' + (than ? '<next>' + than + '</next>' : '') + '</block>' + '</xml>';
   }
 
   // Số khối của chương trình viết gọn (không tính khối "khi bắt đầu" và ô số), để giáo viên đối chiếu

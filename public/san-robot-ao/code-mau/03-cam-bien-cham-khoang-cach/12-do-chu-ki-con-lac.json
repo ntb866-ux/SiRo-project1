@@ -1,0 +1,92 @@
+{
+  "bai": "03-cam-bien-cham-khoang-cach/12-do-chu-ki-con-lac",
+  "tenXe": "Xe siêu âm mũi",
+  "giaiThichXe": "Một siêu âm trên giá phía mũi, nhìn thẳng vào điểm giữa của con lắc. Con quay trên nắp giúp quay đúng 90° để đi dọc cây thước.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#3949ab"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "cho",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        60
+      ]
+    ],
+    [
+      "dongHo0"
+    ],
+    [
+      "lap",
+      2,
+      [
+        [
+          "cho",
+          [
+            ">",
+            [
+              "kc"
+            ],
+            60
+          ]
+        ],
+        [
+          "cho",
+          [
+            "<",
+            [
+              "kc"
+            ],
+            60
+          ]
+        ]
+      ]
+    ],
+    [
+      "datBien",
+      "T",
+      [
+        "dh"
+      ]
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      [
+        "*",
+        [
+          "bien",
+          "T"
+        ],
+        20
+      ]
+    ]
+  ],
+  "giaiThichCode": "Bấm giờ khi quả nặng vừa tới trước mắt. Đợi nó đi khỏi rồi quay lại hai lần, tức là trở lại đúng chỗ và đúng chiều ban đầu. Số giây lúc đó là chu kì, nhân 20 ra số cm trên thước.",
+  "sao": 3
+}

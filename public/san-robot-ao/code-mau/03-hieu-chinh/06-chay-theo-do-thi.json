@@ -1,0 +1,61 @@
+{
+  "bai": "03-hieu-chinh/06-chay-theo-do-thi",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần hai động cơ chạy đúng tốc độ trong đúng thời gian. Con quay trên nắp để xem bảng số đo, chương trình không dùng tới.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "banh",
+      26,
+      26
+    ],
+    [
+      "nghi",
+      4
+    ],
+    [
+      "dung"
+    ],
+    [
+      "nghi",
+      3
+    ],
+    [
+      "banh",
+      34,
+      34
+    ],
+    [
+      "nghi",
+      2
+    ],
+    [
+      "banh",
+      -26,
+      -26
+    ],
+    [
+      "nghi",
+      4
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Mỗi đoạn của đồ thị thành một cặp \"chạy bánh, chờ\". Số phần trăm là vận tốc của đoạn đó chia cho 0,58, số giây chờ là bề ngang của đoạn trên trục thời gian.",
+  "sao": 3
+}

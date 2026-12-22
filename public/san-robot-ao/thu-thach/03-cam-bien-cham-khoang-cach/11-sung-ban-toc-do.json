@@ -1,0 +1,248 @@
+{
+  "tieuDe": "Đo tốc độ xe đang chạy",
+  "tieuDeEn": "Measure a moving car's speed",
+  "thuTu": 110,
+  "san": "tram-do-toc-do",
+  "anhBai": "san/tram-do-toc-do/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "khoangCach"
+  ],
+  "hienTiaDo": true,
+  "viTriBatDau": {
+    "x": -85,
+    "y": -62,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        -85,
+        -18,
+        4.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Cars/race.glb",
+      "modelScale": 9.3,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "chuyenDong": [
+    {
+      "vatThe": 0,
+      "diem": [
+        [
+          0,
+          -85,
+          -18,
+          180
+        ],
+        [
+          6,
+          -85,
+          30,
+          180
+        ]
+      ]
+    }
+  ],
+  "bienThe": [
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 0,
+          "diem": [
+            [
+              0,
+              -85,
+              -18,
+              180
+            ],
+            [
+              6,
+              -85,
+              30,
+              180
+            ]
+          ]
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": -37,
+          "y": -62
+        },
+        "sat": {
+          "x": -37,
+          "y": -62
+        }
+      }
+    },
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 0,
+          "diem": [
+            [
+              0,
+              -85,
+              -12,
+              180
+            ],
+            [
+              6,
+              -85,
+              60,
+              180
+            ]
+          ]
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": -13,
+          "y": -62
+        },
+        "sat": {
+          "x": -13,
+          "y": -62
+        }
+      }
+    },
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 0,
+          "diem": [
+            [
+              0,
+              -85,
+              -20,
+              180
+            ],
+            [
+              6,
+              -85,
+              70,
+              180
+            ]
+          ]
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": 5,
+          "y": -62
+        },
+        "sat": {
+          "x": 5,
+          "y": -62
+        }
+      }
+    },
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 0,
+          "diem": [
+            [
+              0,
+              -85,
+              -16,
+              180
+            ],
+            [
+              5.16,
+              -85,
+              82.0,
+              180
+            ]
+          ]
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": 29,
+          "y": -62
+        },
+        "sat": {
+          "x": 29,
+          "y": -62
+        }
+      }
+    }
+  ],
+  "vung": {
+    "dung": {
+      "x": -85,
+      "y": -62,
+      "rong": 18,
+      "dai": 20,
+      "ten": "đúng tốc độ trên thước",
+      "tenEn": "right speed on the ruler",
+      "an": true
+    },
+    "sat": {
+      "x": -85,
+      "y": -62,
+      "rong": 12,
+      "dai": 20,
+      "ten": "sát tốc độ thật",
+      "tenEn": "very close to the true speed",
+      "an": true
+    }
+  },
+  "deBai": "Robot làm **trạm đo tốc độ**. Khi bấm Chạy, một chiếc xe đua ở phía trước chạy **đều** ra xa robot. Mỗi lượt xe chạy một tốc độ khác và xuất phát ở một chỗ khác.\n\nHãy đo xem xe chạy bao nhiêu **cm/s**, rồi báo kết quả bằng cách **quay phải và đi tới đúng số đó** trên cây thước vàng. Trên thước, **1 cm/s** dài **6 cm**. Ví dụ đo được 10 cm/s thì đi 60 cm.\n\nRobot có một mắt **siêu âm** ở mũi. Một lần đo chỉ cho biết xe đang ở đâu, chưa cho biết xe chạy nhanh hay chậm.",
+  "nguyenLi": "**Tốc độ** là quãng đường đi được trong một đơn vị thời gian: v = Δs : Δt. Robot đứng yên, nên khoảng cách đo được tăng thêm bao nhiêu thì xe đi được bấy nhiêu. Đo lần một được d₁, chờ 2 giây, đo lần hai được d₂, vậy **v = (d₂ − d₁) : 2**.\n\nKhông cần biết xe xuất phát ở đâu, vì phép trừ đã bỏ vị trí đầu đi. Chờ lâu hơn thì chính xác hơn: siêu âm sai khoảng 0,5 cm, chia cho 2 giây chỉ còn sai 0,25 cm/s, còn chia cho 0,2 giây thì sai tới 2,5 cm/s.\n\nMáy bắn tốc độ laze của cảnh sát giao thông làm đúng như vậy, chỉ khác là đo hàng trăm lần trong nửa giây. Máy dùng sóng radar thì theo cách khác, dựa vào **hiệu ứng Doppler**: sóng dội về từ xe đang chạy có tần số thay đổi.\n\nNói với học sinh: bạn chụp hai tấm ảnh một con ốc sên cách nhau một phút. Một tấm ảnh không cho biết ốc bò nhanh hay chậm, nhưng so hai tấm thì bạn đo được ngay.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dung",
+      "moTa": "Dừng ở đúng tốc độ trên thước (sai không quá 1,5 cm/s)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Báo đúng tốc độ của xe"
+    },
+    {
+      "moTa": "Đo sát: sai không quá 1 cm/s",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "sat"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 5 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 5
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Lúc đầu xe cách robot 40 cm, 2 giây sau cách 60 cm. Mỗi giây xe đi được mấy xentimét?",
+    {
+      "noiDung": "Đặt **d1** = khoảng cách, chờ 2 giây, đặt **v** = (khoảng cách − d1) : 2.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 5 khối: đặt **d1** = khoảng cách; chờ 2 giây; đặt **v** = (khoảng cách − d1) : 2; quay phải 90; đi tới **v × 6** cm.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 40
+}

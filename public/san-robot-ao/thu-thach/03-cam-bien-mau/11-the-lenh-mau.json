@@ -1,0 +1,391 @@
+{
+  "tieuDe": "Đọc thẻ lệnh rồi mới đi",
+  "tieuDeEn": "Read the command cards first",
+  "thuTu": 100,
+  "san": "ban-the-lenh",
+  "anhBai": "san/ban-the-lenh/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "soDo": [
+    "mauGiua"
+  ],
+  "viTriBatDau": {
+    "x": 0,
+    "y": -108,
+    "goc": 0
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -90,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#28A745",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -72,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#F2C40F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -54,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -36,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#F2C40F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 60,
+          "y": 60
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -90,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -72,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#28A745",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -54,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#F2C40F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -36,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#28A745",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 0,
+          "y": 60
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -90,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#F2C40F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -72,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#28A745",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -54,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#28A745",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -36,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#F2C40F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 30,
+          "y": -30
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -90,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#F2C40F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -72,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -54,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#F2C40F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -36,
+            0.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#28A745",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -60,
+          "y": 60
+        }
+      }
+    }
+  ],
+  "vung": {
+    "dich": {
+      "x": 0,
+      "y": 60,
+      "rong": 18,
+      "dai": 18,
+      "ten": "kho báu (chỗ dừng đúng)",
+      "tenEn": "treasure (correct stop)",
+      "an": true
+    }
+  },
+  "deBai": "Robot chạy qua **bốn thẻ màu**, mỗi thẻ là một lệnh: **đỏ** là rẽ trái, **xanh lá** là rẽ phải, **vàng** là đi thẳng. Nhưng lúc đọc thẻ thì **chưa được làm**. Đọc hết bốn thẻ, tới ngã tư đầu bàn cờ, robot mới thực hiện lại các lệnh **theo đúng thứ tự**. Mỗi lệnh: quay theo màu, rồi đi **30 cm**.\n\nThẻ đầu cách robot **18 cm**, các thẻ cách nhau **18 cm**, ngã tư cách thẻ cuối **36 cm**. Mỗi lần bấm Chạy, bộ thẻ đổi khác. Chỗ dừng đúng không được đánh dấu: nếu robot nhớ và làm đúng, nó sẽ tới kho báu.\n\nMột biến chỉ giữ được một giá trị, mà ở đây có bốn lệnh. Hãy dùng **danh sách**. Bài mở ở chế độ khối **Nâng cao**, các khối danh sách nằm trong nhóm **Danh sách**.",
+  "nguyenLi": "**Danh sách** (list) là một dãy ô nhớ có thứ tự, dài thêm được trong lúc chạy. Đọc thẻ nào thì **thêm vào cuối** danh sách. Lúc thực hiện, vòng lặp \"với mỗi mục\" lấy ra từ đầu tới cuối, nên lệnh đọc trước được làm trước.\n\nNhờ vậy chương trình tách thành hai giai đoạn: **đọc** và **thực hiện**. Máy tính cũng chạy theo cách này: chương trình được nạp vào bộ nhớ, rồi bộ xử lí lấy từng lệnh ra làm. Bốn thẻ, mỗi thẻ ba khả năng, cho 3⁴ = **81** bộ thẻ khác nhau, nên không thể viết sẵn cho từng trường hợp.\n\nMẹo: cất luôn **góc quay** vào danh sách thay cho màu. Trái là −90, phải là 90, thẳng là 0. Khi thực hiện chỉ cần \"quay phải (mục đó)\", quay phải −90° chính là quay trái 90°.\n\nNói với học sinh: mẹ dặn bốn món cần mua, bạn ghi lần lượt ra giấy. Tới chợ, bạn đọc tờ giấy từ trên xuống và mua từng món. Danh sách chính là tờ giấy đó.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Làm đúng bốn lệnh và dừng ở kho báu"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Dừng đúng chỗ kho báu"
+    },
+    {
+      "moTa": "Dùng danh sách để nhớ các lệnh",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "lists_setIndex",
+            "controls_forEach"
+          ],
+          "toiThieu": 2,
+          "tenKhoi": "danh sách (thêm mục, lặp qua từng mục)"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 12 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 12
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Đọc một bộ thẻ, viết bốn lệnh ra giấy theo thứ tự rồi tự đi thử bằng bút chì. Bạn đã dùng tờ giấy để làm gì?",
+    {
+      "noiDung": "Đặt biến **lenh** = danh sách trống. Lặp 4 lần: đi tới 18; nếu thấy đỏ thì chèn −90 vào **vị trí cuối cùng** của danh sách, không thì nếu thấy xanh lá thì chèn 90, không thì chèn 0.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Sau khi đi 36 cm tới ngã tư: **với mỗi thành phần buoc trong danh sách lenh** { quay phải **buoc** độ, đi tới 30 cm }.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}

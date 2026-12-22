@@ -1,0 +1,69 @@
+{
+  "bai": "03-cam-bien-cham-khoang-cach/10-dung-giua-phong",
+  "tenXe": "Xe siêu âm mũi",
+  "giaiThichXe": "Một siêu âm trên giá phía mũi, xe quay tại chỗ để đo hai phía đối nhau. Con quay trên nắp giúp quay đúng 180° và 90°.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#6d4c41"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      2,
+      [
+        [
+          "datBien",
+          "a",
+          [
+            "kc"
+          ]
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "di",
+          [
+            "/",
+            [
+              "-",
+              [
+                "kc"
+              ],
+              [
+                "bien",
+                "a"
+              ]
+            ],
+            2
+          ]
+        ],
+        [
+          "phai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Đo vách trước và nhớ vào biến a, quay lưng lại đo vách sau, rồi đi một nửa phần chênh lệch: số âm thì xe lùi. Quay 90° và làm lại cho chiều kia của phòng.",
+  "sao": 3
+}

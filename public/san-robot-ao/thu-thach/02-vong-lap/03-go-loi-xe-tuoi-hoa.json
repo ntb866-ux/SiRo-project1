@@ -1,0 +1,136 @@
+{
+  "tieuDe": "Tìm ba lỗi của xe tưới hoa",
+  "tieuDeEn": "Find three bugs in the watering car",
+  "thuTu": 30,
+  "san": "vuon-hoa",
+  "anhBai": "san/vuon-hoa/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -14,
+    "y": -76,
+    "goc": 0
+  },
+  "vung": {
+    "hoa1": {
+      "x": 11.5,
+      "y": -50.5,
+      "rong": 13,
+      "dai": 13,
+      "ten": "luống hoa 1",
+      "tenEn": "flower bed 1",
+      "mau": "lam"
+    },
+    "hoa2": {
+      "x": -14,
+      "y": -25.1,
+      "rong": 13,
+      "dai": 13,
+      "ten": "luống hoa 2",
+      "tenEn": "flower bed 2",
+      "mau": "lam"
+    },
+    "hoa3": {
+      "x": 11.5,
+      "y": 0.4,
+      "rong": 13,
+      "dai": 13,
+      "ten": "luống hoa 3",
+      "tenEn": "flower bed 3",
+      "mau": "lam"
+    },
+    "hoa4": {
+      "x": -14,
+      "y": 25.8,
+      "rong": 13,
+      "dai": 13,
+      "ten": "luống hoa 4",
+      "tenEn": "flower bed 4",
+      "mau": "lam"
+    },
+    "hoa5": {
+      "x": 11.5,
+      "y": 51.3,
+      "rong": 13,
+      "dai": 13,
+      "ten": "luống hoa 5",
+      "tenEn": "flower bed 5",
+      "mau": "lam"
+    },
+    "hoa6": {
+      "x": -14,
+      "y": 76.7,
+      "rong": 13,
+      "dai": 13,
+      "ten": "luống hoa 6",
+      "tenEn": "flower bed 6",
+      "mau": "lam"
+    }
+  },
+  "maBatDau": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"when_started\" x=\"60\" y=\"40\" deletable=\"false\"><data>Main</data><next><block type=\"controls_repeat_ext\"><value name=\"TIMES\"><shadow type=\"math_number\"><field name=\"NUM\">2</field></shadow></value><statement name=\"DO\"><block type=\"sra_quay\"><field name=\"HUONG\">PHAI</field><value name=\"DO\"><shadow type=\"math_number\"><field name=\"NUM\">45</field></shadow></value><next><block type=\"sra_di\"><field name=\"HUONG\">TOI</field><value name=\"CM\"><shadow type=\"math_number\"><field name=\"NUM\">63</field></shadow></value><next><block type=\"sra_quay\"><field name=\"HUONG\">PHAI</field><value name=\"DO\"><shadow type=\"math_number\"><field name=\"NUM\">90</field></shadow></value><next><block type=\"sra_di\"><field name=\"HUONG\">TOI</field><value name=\"CM\"><shadow type=\"math_number\"><field name=\"NUM\">36</field></shadow></value><next><block type=\"sra_quay\"><field name=\"HUONG\">PHAI</field><value name=\"DO\"><shadow type=\"math_number\"><field name=\"NUM\">45</field></shadow></value></block></next></block></next></block></next></block></next></block></statement></block></next></block></xml>",
+  "deBai": "Bạn cùng lớp đã viết sẵn chương trình cho **xe tưới hoa**: đi theo lối zíc zắc, ghé đủ **sáu luống hoa** (ô lam) từ dưới lên trên rồi dừng ở luống số 6. Mỗi đoạn đường dài **36 cm**, chỗ ngoặt là góc vuông.\n\nNhưng chương trình có **đúng ba lỗi**: một số bị gõ nhầm, một chỗ quay sai chiều và một số lần lặp sai. Khung đã đủ khối, bạn **không cần thêm hay bớt khối nào**.\n\nBấm Chạy, quan sát xem robot sai **từ chỗ nào đầu tiên**, sửa một lỗi, rồi chạy lại.",
+  "nguyenLi": "Tìm lỗi (debug) là làm một **thí nghiệm khoa học** nhỏ: dự đoán robot sẽ đi thế nào, chạy thử, so sánh, rồi đặt giả thuyết xem khối nào gây ra chỗ khác nhau. Mỗi lượt chỉ sửa **một** chỗ, vì đổi hai thứ cùng lúc thì không biết thứ nào có tác dụng. Trong vật lí, đó là nguyên tắc chỉ thay đổi một đại lượng và giữ nguyên các đại lượng khác.\n\nNên sửa lỗi xuất hiện **sớm nhất** trước. Robot đi theo hướng và vị trí của bước trước, nên một lỗi ở đầu làm mọi bước sau trông đều sai.\n\nCó một phép kiểm tra nhanh cho vòng lặp này: sau mỗi vòng, robot phải nhìn lại hướng ban đầu, tức là các góc quay cộng lại bằng 0. Quay phải tính dương, quay trái tính âm: 45 − 90 + 45 = **0°**. Nếu là 45 + 90 + 45 = 180° thì chắc chắn có góc sai chiều.\n\nNói với học sinh: bóng đèn không sáng thì bạn thử thay bóng, rồi mới thử công tắc, rồi mới thử dây. Thay cả ba thứ một lúc thì đèn sáng nhưng bạn không biết cái gì đã hỏng.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "hoa1",
+        "hoa2",
+        "hoa3",
+        "hoa4",
+        "hoa5",
+        "hoa6"
+      ],
+      "theoThuTu": true,
+      "moTa": "Ghé đủ sáu luống hoa theo thứ tự"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ghé đủ sáu luống hoa theo thứ tự"
+    },
+    {
+      "moTa": "Dừng ở luống hoa 6, mặt nhìn lên trên",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "hoa6"
+        },
+        {
+          "loai": "huongCuoi",
+          "goc": 0,
+          "saiSo": 10
+        }
+      ]
+    },
+    {
+      "moTa": "Vẫn chỉ 6 khối, có vòng lặp",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 6
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Robot đi đúng đoạn nào và bắt đầu sai ở đoạn nào? Khối nào điều khiển đoạn sai đầu tiên đó?",
+    {
+      "noiDung": "Đoạn thứ nhất dài quá: so số trong khối \"đi tới\" với 36 cm. Sửa xong thì xem ở chỗ ngoặt robot quay về bên nào.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Ba chỗ cần sửa: **63** thành **36** (gõ ngược hai chữ số), quay **phải** 90 thành quay **trái** 90, lặp **2** lần thành **3** lần.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}

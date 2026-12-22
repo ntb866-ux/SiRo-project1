@@ -1,0 +1,91 @@
+{
+  "bai": "03-cam-bien-mau/10-so-nha-nhi-phan",
+  "tenXe": "Xe một cảm biến màu dưới gầm",
+  "giaiThichXe": "Một cảm biến màu dưới gầm, giữa hai bánh, nằm đúng trên ô mật mã khi xe dừng ở giữa ô. Con quay trên nắp giúp xe đi thẳng và quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#00796b"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "datBien",
+      "so",
+      0
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          25
+        ],
+        [
+          "datBien",
+          "so",
+          [
+            "*",
+            [
+              "bien",
+              "so"
+            ],
+            2
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "BLACK"
+          ],
+          [
+            [
+              "tangBien",
+              "so",
+              1
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "di",
+      27
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      [
+        "*",
+        [
+          "bien",
+          "so"
+        ],
+        25
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến \"so\" bắt đầu bằng 0. Mỗi ô: nhân \"so\" với 2, gặp ô đen thì cộng thêm 1. Đọc xong ba ô, \"so\" là số nhà. Các nhà cách nhau 25 cm nên đi so × 25 cm là tới.",
+  "sao": 3
+}

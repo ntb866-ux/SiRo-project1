@@ -1,0 +1,105 @@
+{
+  "bai": "03-cam-bien-mau/11-the-lenh-mau",
+  "tenXe": "Xe một cảm biến màu dưới gầm",
+  "giaiThichXe": "Một cảm biến màu dưới gầm, giữa hai bánh, nằm đúng trên thẻ khi xe dừng ở giữa thẻ. Con quay trên nắp giúp xe quay đúng góc.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#5e35b1"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dsMoi",
+      "lenh"
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "di",
+          18
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "dsThem",
+              "lenh",
+              -90
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "mau",
+                "GIUA",
+                "GREEN"
+              ],
+              [
+                [
+                  "dsThem",
+                  "lenh",
+                  90
+                ]
+              ],
+              [
+                [
+                  "dsThem",
+                  "lenh",
+                  0
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "di",
+      36
+    ],
+    [
+      "moi",
+      "buoc",
+      "lenh",
+      [
+        [
+          "phai",
+          [
+            "bien",
+            "buoc"
+          ]
+        ],
+        [
+          "di",
+          30
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Giai đoạn đọc: mỗi thẻ đổi thành một góc quay (đỏ −90, xanh 90, vàng 0) và thêm vào cuối danh sách. Giai đoạn làm: lấy từng góc trong danh sách ra, quay góc đó rồi đi 30 cm.",
+  "sao": 3
+}
