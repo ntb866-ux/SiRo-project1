@@ -1690,3 +1690,23 @@ khi bắt đầu
 
 Đi tới đọc màu. Đỏ: vòng sang phải kiện hàng, quay mặt sang trái, đẩy vào vùng đỏ. Xanh lá: đẩy thẳng lên. Còn lại (xanh dương): vòng sang trái, đẩy sang phải.
 
+### Đường đua dò line
+
+`12-san-thi-robot/05-duong-dua-do-line` · sân `duong-dua-toc-do` · code mẫu đạt **3 sao** · 17 khối
+
+**Xe: Xe đua dò line: 2 mắt bám mép vạch.** mắt dò line dưới mũi (x = 0 cm); mắt dò line dưới mũi (x = 3 cm); con quay trên nắp.
+
+Hai mắt dò line TCRT5000 dưới mũi: mắt giữa nằm trên mép phải của vạch để đo xe lệch bao nhiêu, mắt phải cách 3 cm nằm trên nền trắng để nhận ra vạch đích. Mắt đặt xa trục bánh nên thấy khúc cua trước khi bánh xe tới đó.
+
+```
+khi bắt đầu
+    lặp đến khi (độ sáng phải < 50) và (độ sáng giữa < 50)
+        đặt lệch = (độ sáng giữa - 50)
+        chạy bánh trái (60 - (0,6 * lệch)) % bánh phải (60 + (0,6 * lệch)) %
+    dừng lại
+```
+
+Mỗi vòng lặp đo xe lệch khỏi mép vạch bao nhiêu (độ sáng − 50), rồi chia tốc độ cho hai bánh theo số đo đó: lệch ít lái ít, lệch nhiều lái nhiều. Khi cả hai mắt cùng thấy đen là tới vạch đích thì dừng.
+
+> Máy yếu đọc cảm biến thưa hơn nên xe dễ lạc ở cua. Khi đó giảm tốc độ xuống 40 và k xuống 0,4.
+
