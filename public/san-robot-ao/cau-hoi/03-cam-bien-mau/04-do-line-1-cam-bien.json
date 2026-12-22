@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao cho cảm biến bám mép vạch, không nằm giữa vạch?",
+      "dung": "Vì số đo cho biết xe lệch vào trong hay ra ngoài",
+      "sai": [
+        "Vì mép vạch trơn hơn",
+        "Vì giữa vạch không đo được",
+        "Vì bám theo mép thì đường đi ngắn hơn giữa vạch"
+      ],
+      "viSao": "Nằm giữa vạch mà lệch ra, số đo tăng như nhau dù lệch trái hay phải, nên không biết sửa về đâu."
+    },
+    {
+      "hoi": "Cảm biến bám mép trái của vạch và đang thấy đen. Xe phải lái về đâu?",
+      "dung": "Sang trái, ra phía nền trắng",
+      "sai": [
+        "Sang phải, vào sâu trong vạch",
+        "Đi thẳng",
+        "Dừng lại"
+      ],
+      "viSao": "Thấy đen nghĩa là đã lấn vào vạch, vạch nằm bên phải mép. Lái trái để trở ra mép."
+    },
+    {
+      "hoi": "Muốn xe cong sang trái mà vẫn tiến, hai bánh phải chạy thế nào?",
+      "dung": "Bánh phải nhanh hơn bánh trái",
+      "sai": [
+        "Bánh trái nhanh hơn bánh phải",
+        "Hai bánh bằng nhau",
+        "Cả hai bánh lùi"
+      ],
+      "viSao": "Bên nào đi xa hơn thì xe cong về phía ngược lại, giống vận động viên chạy làn ngoài ở khúc cua."
+    },
+    {
+      "hoi": "Vì sao dò line cần vòng lặp chạy liên tục?",
+      "dung": "Vì sửa xong xe lại lệch, phải đo và sửa tiếp",
+      "sai": [
+        "Vì vạch đen dài thêm trong lúc chạy",
+        "Vì cảm biến chỉ sáng khi có vòng lặp",
+        "Vì xe chỉ đi được một cm mỗi lượt"
+      ],
+      "viSao": "Đo, so, sửa, rồi lại đo: đó là điều khiển phản hồi. Chỉ sửa một lần thì tới khúc cong tiếp theo xe sẽ văng ra."
+    }
+  ]
+}

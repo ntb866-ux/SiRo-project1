@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao phải chờ nút được thả ra rồi mới chờ lần bấm kế tiếp?",
+      "dung": "Vì một lần bấm có thể bị tính thành hai",
+      "sai": [
+        "Vì nút cần thời gian để nguội",
+        "Vì robot chỉ nhớ được một lần bấm",
+        "Vì bấm hai lần sẽ làm hỏng nút"
+      ],
+      "viSao": "Ngón tay giữ nút khoảng 0,1 đến 0,3 giây, trong lúc đó chương trình đã hỏi nút nhiều lần và lần nào cũng thấy \"đang bấm\"."
+    },
+    {
+      "hoi": "Xe chạy 30 cm/s. Người bấm nút trễ 0,2 giây so với lúc thấy ô vàng. Trong lúc trễ đó xe đi thêm bao xa?",
+      "dung": "6 cm",
+      "sai": [
+        "0,2 cm",
+        "15 cm",
+        "60 cm"
+      ],
+      "viSao": "s = v × t = 30 × 0,2 = 6 cm. Chạy càng nhanh thì đoạn này càng dài."
+    },
+    {
+      "hoi": "Muốn dừng trúng ô vàng dễ hơn, cách nào hợp lí nhất?",
+      "dung": "Cho xe chạy chậm lại",
+      "sai": [
+        "Cho xe chạy nhanh hơn",
+        "Bấm nút thật mạnh",
+        "Giữ nút lâu hơn"
+      ],
+      "viSao": "Thời gian phản xạ của người khó giảm. Giảm tốc độ thì trong khoảng thời gian đó xe trôi ít hơn."
+    },
+    {
+      "hoi": "\"Chờ đến khi nút được bấm\" khác \"chờ 5 giây\" ở chỗ nào?",
+      "dung": "Khối đầu chờ một sự việc, khối sau chờ thời gian",
+      "sai": [
+        "Hai khối giống nhau",
+        "Khối đầu lúc nào cũng xong nhanh hơn khối sau",
+        "Khối sau cần có cảm biến"
+      ],
+      "viSao": "Người thợ bấm sớm hay muộn thì xe vẫn làm đúng lúc. Còn chờ theo giây thì không biết người thợ đã sẵn sàng chưa."
+    }
+  ]
+}

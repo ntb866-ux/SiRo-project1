@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Cảm biến chạm cho robot biết điều gì?",
+      "dung": "Đang bị nhấn hay không",
+      "sai": [
+        "Tường còn cách bao nhiêu cm",
+        "Tường màu gì",
+        "Robot đang chạy nhanh bao nhiêu"
+      ],
+      "viSao": "Nó là một công tắc, chỉ có hai trạng thái. Vì vậy ta gọi đó là cảm biến số."
+    },
+    {
+      "hoi": "Vì sao dùng khối \"chạy tới\" không ghi số cm?",
+      "dung": "Vì tường đổi chỗ mỗi lần, không biết trước quãng đường",
+      "sai": [
+        "Vì khối có số cm chạy chậm hơn",
+        "Vì cảm biến chạm không hoạt động khi có số cm",
+        "Vì sân không có thước"
+      ],
+      "viSao": "Robot cứ chạy, còn lúc nào dừng thì để cảm biến quyết định."
+    },
+    {
+      "hoi": "Quên khối \"chờ đến khi\", chương trình thành \"chạy tới, dừng, bíp\". Chuyện gì xảy ra?",
+      "dung": "Robot gần như đứng yên tại chỗ rồi kêu bíp",
+      "sai": [
+        "Robot vẫn chạy tới sát tường rồi mới dừng",
+        "Robot chạy mãi không dừng",
+        "Robot chạy lùi"
+      ],
+      "viSao": "Khối \"chạy tới\" chỉ bật động cơ rồi sang khối sau ngay. Không có gì bắt chương trình chờ, nên lệnh dừng tới liền."
+    },
+    {
+      "hoi": "Thiết bị nào hoạt động giống cảm biến chạm nhất?",
+      "dung": "Nút chuông cửa",
+      "sai": [
+        "Nhiệt kế",
+        "Cân điện tử",
+        "Đồng hồ đo tốc độ xe máy"
+      ],
+      "viSao": "Chuông cửa chỉ có nhấn hoặc không nhấn. Ba thứ còn lại cho nhiều giá trị khác nhau."
+    }
+  ]
+}

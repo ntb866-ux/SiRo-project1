@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Robot đang nhìn sang trái và chạy khối \"đi lùi 50 cm\". Nó di chuyển về phía nào?",
+      "dung": "Sang phải",
+      "sai": [
+        "Sang trái",
+        "Lên trên",
+        "Xuống dưới"
+      ],
+      "viSao": "Đi lùi là đi ngược với hướng đầu xe. Đầu xe hướng trái thì xe chuyển động sang phải."
+    },
+    {
+      "hoi": "Muốn lùi vào bãi nằm bên phải, trước khi lùi thì đuôi xe phải hướng về đâu?",
+      "dung": "Về phía bãi",
+      "sai": [
+        "Về phía ngược với bãi",
+        "Lên trên",
+        "Hướng nào cũng được"
+      ],
+      "viSao": "Khi lùi, đuôi xe đi trước. Vì vậy phải quay lưng xe về phía bãi, đầu xe nhìn ra cửa."
+    },
+    {
+      "hoi": "Khi đi lùi, công thức \"quãng đường = số vòng bánh × chu vi bánh\" còn đúng không?",
+      "dung": "Còn đúng, chỉ chiều chuyển động ngược lại",
+      "sai": [
+        "Không, vì xe lùi luôn chậm hơn xe đi tới",
+        "Không, vì chu vi bánh thành số âm",
+        "Chỉ đúng khi lùi dưới một vòng"
+      ],
+      "viSao": "Bánh lăn tới hay lăn lùi, mỗi vòng vẫn trải ra đúng một chu vi."
+    },
+    {
+      "hoi": "Xe lùi vào bãi nhưng đỗ bị xiên vài độ. Nguyên nhân nào hợp lí nhất?",
+      "dung": "Góc quay trước khi lùi chưa đúng 90°",
+      "sai": [
+        "Quãng đường lùi dài hơn chiều dài bãi đỗ",
+        "Bãi đỗ quá rộng",
+        "Robot chạy quá ít khối lệnh"
+      ],
+      "viSao": "Lùi thẳng thì hướng xe không đổi. Xe xiên lúc dừng nghĩa là nó đã xiên từ trước khi lùi."
+    }
+  ]
+}

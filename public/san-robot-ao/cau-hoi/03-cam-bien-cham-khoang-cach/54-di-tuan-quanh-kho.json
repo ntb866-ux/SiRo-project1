@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Không biết trước robot sẽ đi mấy vòng. Loại vòng lặp nào hợp nhất?",
+      "dung": "Lặp lại đến khi thấy thùng ở gần",
+      "sai": [
+        "Lặp lại 4 lần",
+        "Lặp mãi, không có gì để dừng",
+        "Không cần vòng lặp"
+      ],
+      "viSao": "Ta biết dấu hiệu dừng nhưng không biết khi nào nó tới, nên lặp đến khi dấu hiệu đó xuất hiện."
+    },
+    {
+      "hoi": "Vì sao chia cạnh 90 cm thành 6 bước 15 cm thay vì đi một mạch?",
+      "dung": "Để sau mỗi bước robot được nhìn phía trước",
+      "sai": [
+        "Để đi được xa hơn",
+        "Để robot quay ở góc chính xác hơn khi tới nơi",
+        "Để dùng nhiều khối hơn"
+      ],
+      "viSao": "Khi đang chạy khối \"đi 90\", chương trình không hỏi cảm biến. Chia nhỏ thì hỏi được sáu lần mỗi cạnh."
+    },
+    {
+      "hoi": "Biến \"bước\" bằng 6 nghĩa là gì trong chương trình này?",
+      "dung": "Robot đã đi hết một cạnh, phải quay ở góc",
+      "sai": [
+        "Robot đã đi 6 vòng",
+        "Thùng hàng đang ở cách mũi xe đúng 6 cm",
+        "Còn 6 bước nữa là xong"
+      ],
+      "viSao": "6 × 15 = 90 cm, đúng một cạnh. Quay xong thì đặt lại về 0 để đếm cạnh mới."
+    },
+    {
+      "hoi": "Robot chỉ nhìn đường mỗi khi đi xong 15 cm. Ngưỡng dừng nào sau đây nguy hiểm nhất?",
+      "dung": "5 cm",
+      "sai": [
+        "20 cm",
+        "25 cm",
+        "30 cm"
+      ],
+      "viSao": "Lúc hỏi, thùng còn cách 10 cm thì chưa dưới 5 nên robot đi tiếp 15 cm và húc vào. Ngưỡng phải lớn hơn một bước đi."
+    }
+  ]
+}

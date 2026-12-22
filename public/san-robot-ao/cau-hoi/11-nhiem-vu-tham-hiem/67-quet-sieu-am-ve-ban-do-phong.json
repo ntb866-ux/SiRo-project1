@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Mỗi lần quét cần ghi hai số nào để xác định một điểm trên vách?",
+      "dung": "Góc đang nhìn và khoảng cách tới vách",
+      "sai": [
+        "Tốc độ và thời gian chạy",
+        "Màu vách và độ sáng",
+        "Số vòng bánh trái và số vòng bánh phải"
+      ],
+      "viSao": "Biết hướng và khoảng cách là đánh dấu được đúng một điểm. Đó là tọa độ cực."
+    },
+    {
+      "hoi": "Vì sao phải lưu số đo vào biến d trước khi đi vẽ tia?",
+      "dung": "Vì robot di chuyển thì số đo sẽ thay đổi",
+      "sai": [
+        "Vì cảm biến chỉ đo được một lần duy nhất",
+        "Vì bút cần biết màu",
+        "Vì biến làm robot đi thẳng hơn"
+      ],
+      "viSao": "Đi tới rồi lùi về phải dùng cùng một độ dài. Đọc lại cảm biến lúc đứng ở đầu tia sẽ ra số khác."
+    },
+    {
+      "hoi": "Cảm biến đo được 66 cm và nằm trước tâm robot 14 cm. Với tỉ lệ 1 : 2, tia phải dài bao nhiêu?",
+      "dung": "40 cm",
+      "sai": [
+        "33 cm",
+        "26 cm",
+        "80 cm"
+      ],
+      "viSao": "Khoảng cách từ tâm là 66 + 14 = 80, vẽ thu nhỏ một nửa còn 40."
+    },
+    {
+      "hoi": "Quên cộng 14 cm ở mọi lần đo. Đo lại thật nhiều lần có làm bản đồ đúng hơn không?",
+      "dung": "Không, vì lần nào cũng thiếu đúng từng đó",
+      "sai": [
+        "Có, vì lấy trung bình thì sẽ hết sai số",
+        "Có, nếu quay chậm hơn",
+        "Không, vì cảm biến đã hỏng"
+      ],
+      "viSao": "Đây là sai số hệ thống: lặp lại y như nhau. Chỉ sửa được bằng cách tìm ra nguyên nhân rồi cộng bù."
+    }
+  ]
+}

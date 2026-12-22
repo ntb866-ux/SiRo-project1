@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Đường thông đo được từ 70 cm trở lên, bị chặn đo được 15 đến 20 cm. Ngưỡng nào hợp lí nhất?",
+      "dung": "40 cm",
+      "sai": [
+        "10 cm",
+        "18 cm",
+        "90 cm"
+      ],
+      "viSao": "Ngưỡng phải nằm giữa hai nhóm số. Đặt 10 thì không bao giờ thấy bị chặn, đặt 90 thì đường thông cũng có thể bị coi là chặn."
+    },
+    {
+      "hoi": "Vì sao một khối \"nếu\" dùng được cho cả hai ngã rẽ?",
+      "dung": "Vì tới mỗi ngã rẽ, vòng lặp lại cho xe đo lại",
+      "sai": [
+        "Vì hai ngã rẽ luôn giống nhau",
+        "Vì robot nhớ kết quả đã đo ở ngã rẽ đầu",
+        "Vì khối nếu tự chạy mãi"
+      ],
+      "viSao": "Cùng một câu hỏi, nhưng mỗi lượt lặp đọc số đo mới nên câu trả lời có thể khác."
+    },
+    {
+      "hoi": "Đi đường vòng xong, robot phải đứng ở đâu và nhìn hướng nào để lượt lặp sau chạy đúng?",
+      "dung": "Ở ngã rẽ kế tiếp, nhìn dọc theo đường chính",
+      "sai": [
+        "Ở ngã rẽ kế tiếp, nhìn về phía đường vòng",
+        "Ở chỗ xuất phát",
+        "Ở giữa đường vòng"
+      ],
+      "viSao": "Hai nhánh đi khác đường nhưng phải kết thúc ở cùng một chỗ, cùng một hướng. Như vậy lượt sau không cần biết lượt trước đã đi nhánh nào."
+    },
+    {
+      "hoi": "Đường chính dài 65 cm. Đường vòng gồm 50 + 65 + 50 cm. Đường vòng dài hơn bao nhiêu?",
+      "dung": "100 cm",
+      "sai": [
+        "50 cm",
+        "65 cm",
+        "165 cm"
+      ],
+      "viSao": "50 + 65 + 50 = 165, trừ 65 còn 100. Vì vậy chỉ nên đi vòng khi đường thật sự bị chặn."
+    }
+  ]
+}

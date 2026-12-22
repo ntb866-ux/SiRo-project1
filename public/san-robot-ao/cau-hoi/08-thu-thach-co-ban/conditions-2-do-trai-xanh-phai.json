@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Trong khối \"nếu … thì … không thì\", mỗi lần chạy có mấy nhánh được thực hiện?",
+      "dung": "Đúng một nhánh",
+      "sai": [
+        "Cả hai nhánh",
+        "Không nhánh nào nếu điều kiện sai",
+        "Nhánh đầu trước, nhánh sau sau"
+      ],
+      "viSao": "Điều kiện đúng thì chạy nhánh \"thì\", sai thì chạy nhánh \"không thì\". Không bao giờ chạy cả hai."
+    },
+    {
+      "hoi": "Vì sao khối \"đi tới 25 cm\" nên đặt sau khối nếu, không đặt trong từng nhánh?",
+      "dung": "Vì cả hai nhánh đều cần đi, viết một lần là đủ",
+      "sai": [
+        "Vì khối đi không đặt trong khối nếu được",
+        "Vì robot phải đi trước rồi mới quay",
+        "Vì như vậy robot đi nhanh hơn"
+      ],
+      "viSao": "Việc chung để bên ngoài, việc riêng để trong nhánh. Chương trình ngắn hơn và sửa ở một chỗ."
+    },
+    {
+      "hoi": "Bạn đổi điều kiện thành \"nếu thấy xanh lá\" và giữ nguyên hai nhánh \"trái 90 / phải 90\". Kết quả?",
+      "dung": "Robot rẽ ngược với đích ở cả hai trường hợp",
+      "sai": [
+        "Robot vẫn rẽ đúng vì đủ cả hai nhánh",
+        "Chỉ sai khi gặp ô đỏ",
+        "Robot không rẽ nữa"
+      ],
+      "viSao": "Gặp xanh thì rẽ trái, gặp đỏ thì rẽ phải, ngược hết với luật. Đổi điều kiện thì phải đổi chỗ hai nhánh."
+    },
+    {
+      "hoi": "Ô đỏ trông đỏ vì nó làm gì với phần ánh sáng lục và lam?",
+      "dung": "Hấp thụ phần lớn",
+      "sai": [
+        "Hắt lại hết",
+        "Biến chúng thành ánh sáng đỏ",
+        "Cho đi xuyên qua"
+      ],
+      "viSao": "Chỉ phần đỏ dội lại nhiều nên cảm biến và mắt ta nhận ra màu đỏ."
+    }
+  ]
+}
