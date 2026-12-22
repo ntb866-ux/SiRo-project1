@@ -243,6 +243,14 @@ var SRAXeCamBien = (function() {
     img.src = url;
     return null;
   }
+  // Nạp sẵn ảnh của các mặt có hoạ tiết (thảm sân) để lần đo đầu tiên đã đọc được màu thật
+  function napSanAnh(scene) {
+    scene.meshes.forEach(function(m) {
+      let vl = m.origMaterial || m.material;
+      if (!vl || m.sraXe) return;
+      (vl.subMaterials || [vl]).forEach((x) => { if (x) anhCuaTexture(x.diffuseTexture || x.albedoTexture || x.emissiveTexture); });
+    });
+  }
   function docDiemAnh(a, tex, uv) {
     let u = uv.x * (tex.uScale || 1) + (tex.uOffset || 0), v = uv.y * (tex.vScale || 1) + (tex.vOffset || 0);
     u -= Math.floor(u); v -= Math.floor(v);
@@ -305,12 +313,7 @@ var SRAXeCamBien = (function() {
       let t = V.tru([0, 0, 1], V.nhan(cb.huong, V.cham([0, 0, 1], cb.huong)));
       return V.cham(t, t) < 1e-6 ? [1, 0, 0] : V.donVi(t);
     })();
-    // Nạp sẵn ảnh của các mặt có hoạ tiết (thảm sân) để lần đo đầu tiên đã đọc được màu thật
-    scene.meshes.forEach(function(m) {
-      let vl = m.origMaterial || m.material;
-      if (!vl || m.sraXe) return;
-      (vl.subMaterials || [vl]).forEach((x) => { if (x) anhCuaTexture(x.diffuseTexture || x.albedoTexture || x.emissiveTexture); });
-    });
+    napSanAnh(scene);
     // Hệ số phản xạ của mặt sân theo từng kênh đo: TCRT5000 chỉ có một kênh hồng ngoại (ba số bằng nhau),
     // cảm biến màu đo ba kênh đỏ, lục, lam.
     const phanXaCua = rgb
@@ -812,6 +815,7 @@ var SRAXeCamBien = (function() {
         tia.push(new BABYLON.Vector3(Math.sin(a) * Math.cos(b), Math.sin(a) * Math.sin(b), Math.cos(a)));
       }
     });
+    napSanAnh(scene);
     let rgb = [0, 0, 0];
     this.do = function() {
       self.body.computeWorldMatrix(true);

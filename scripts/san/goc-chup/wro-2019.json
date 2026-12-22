@@ -1,0 +1,6 @@
+[
+  {"bai": "13-luyen-de-wro/2019-e1-don-khach-ve-nha", "ban": 0, "a": -90, "b": 40, "r": 285, "t": [0, -4], "xe": {"x": -20, "y": 6, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2019-e2-lay-vien-pin-nao", "a": -90, "b": 38, "r": 270, "t": [0, -4], "xe": {"x": -26, "y": -45, "goc": 90}},
+  {"bai": "13-luyen-de-wro/2019-j1-thu-bong-den-cu", "ban": 0, "a": -90, "b": 36, "r": 210, "t": [0, -4], "xe": {"x": 55, "y": 14, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2019-j2-lap-den-thong-minh", "ban": 0, "a": -90, "b": 36, "r": 225, "t": [0, -4], "xe": {"x": -20, "y": -14, "goc": 0}}
+]

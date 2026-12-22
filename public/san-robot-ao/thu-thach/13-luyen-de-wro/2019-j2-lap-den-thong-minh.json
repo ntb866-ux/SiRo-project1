@@ -1,0 +1,508 @@
+{
+  "tieuDe": "Lắp đèn thông minh",
+  "tieuDeEn": "Install the smart lights",
+  "thuTu": 170,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Junior 2019. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2019-lap-den",
+  "anhBai": "san/wro-2019-lap-den/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -20,
+    "goc": 0
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -40,
+            -70,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đèn xanh lá",
+          "tenEn": "green light"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            -70,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đèn đỏ",
+          "tenEn": "red light"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            40,
+            -70,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đèn xanh dương",
+          "tenEn": "blue light"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 0,
+          "vung": "p2",
+          "diem": 20
+        },
+        {
+          "vatThe": 1,
+          "vung": "p0",
+          "diem": 20
+        },
+        {
+          "vatThe": 2,
+          "vung": "p3",
+          "diem": 20
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -40,
+            -70,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đèn vàng",
+          "tenEn": "yellow light"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            -70,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đèn xanh dương",
+          "tenEn": "blue light"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            40,
+            -70,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đèn đỏ",
+          "tenEn": "red light"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 0,
+          "vung": "p1",
+          "diem": 20
+        },
+        {
+          "vatThe": 1,
+          "vung": "p3",
+          "diem": 20
+        },
+        {
+          "vatThe": 2,
+          "vung": "p0",
+          "diem": 20
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -40,
+            -70,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đèn xanh dương",
+          "tenEn": "blue light"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            -70,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đèn xanh lá",
+          "tenEn": "green light"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            40,
+            -70,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đèn vàng",
+          "tenEn": "yellow light"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 0,
+          "vung": "p3",
+          "diem": 20
+        },
+        {
+          "vatThe": 1,
+          "vung": "p2",
+          "diem": 20
+        },
+        {
+          "vatThe": 2,
+          "vung": "p1",
+          "diem": 20
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -40,
+            -70,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đèn đỏ",
+          "tenEn": "red light"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            -70,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đèn vàng",
+          "tenEn": "yellow light"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            40,
+            -70,
+            1.9
+          ],
+          "size": [
+            3.8,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đèn xanh lá",
+          "tenEn": "green light"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 0,
+          "vung": "p0",
+          "diem": 20
+        },
+        {
+          "vatThe": 1,
+          "vung": "p1",
+          "diem": 20
+        },
+        {
+          "vatThe": 2,
+          "vung": "p2",
+          "diem": 20
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "p0": {
+      "x": -70,
+      "y": 35,
+      "rong": 18,
+      "dai": 18,
+      "ten": "phòng đỏ",
+      "tenEn": "red room",
+      "an": true
+    },
+    "p1": {
+      "x": -20,
+      "y": 60,
+      "rong": 18,
+      "dai": 18,
+      "ten": "phòng vàng",
+      "tenEn": "yellow room",
+      "an": true
+    },
+    "p2": {
+      "x": 25,
+      "y": 40,
+      "rong": 18,
+      "dai": 18,
+      "ten": "phòng xanh lá",
+      "tenEn": "green room",
+      "an": true
+    },
+    "p3": {
+      "x": 75,
+      "y": 20,
+      "rong": 18,
+      "dai": 18,
+      "ten": "phòng xanh dương",
+      "tenEn": "blue room",
+      "an": true
+    }
+  },
+  "diemSo": [],
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Đèn thông minh đã về kho! Mỗi đèn thuộc về **phòng cùng màu**. Hãy mang **ba đèn** từ kho phía dưới lên đặt vào **ô trắng** trong đúng phòng. Mỗi đèn đúng phòng được **20 điểm**.\n\nMỗi lần bấm Chạy, ba đèn trong kho lại **đổi màu và đổi chỗ**, và luôn có một phòng không có đèn mới.\n\nLấy chỗ xe xuất phát làm **gốc tọa độ**, x tăng sang phải, y tăng lên trên. Tâm các phòng (cm):\n\n- phòng 0, **đỏ**: x = **−70**, y = **55**\n- phòng 1, **vàng**: x = **−20**, y = **80**\n- phòng 2, **xanh lá**: x = **25**, y = **60**\n- phòng 3, **xanh dương**: x = **75**, y = **40**\n\nBa ngăn kho ở x = **−40, 0, 40**, cách hành lang **50 cm** về phía dưới. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay: đi tới **24 cm** thì thấy rõ màu đèn, đi thêm **9 cm** thì đèn nằm gọn trong lồng.",
+  "nguyenLi": "**Tọa độ là địa chỉ.** Mỗi điểm trên mặt phẳng ứng với đúng một cặp số (x, y). Muốn đi từ x hiện tại tới x mới thì đi một đoạn bằng **x mới − x cũ**: dương là sang phải, âm là sang trái. Ở đây các phòng nằm không đều nên không có công thức nào như \"40 × số phòng\". Phải **tra bảng**.\n\n**Danh sách là một cái bảng.** Danh sách X giữ bốn hoành độ, danh sách Y giữ bốn tung độ, đánh số từ **0**. Biết đèn thuộc phòng số 2 thì lấy mục 2 của X và mục 2 của Y. Đổi nhà khác chỉ cần đổi tám con số, chương trình giữ nguyên. Robot giao hàng và máy in 3D cũng chạy theo bảng tọa độ.\n\n**Trừ 17 cm** vì vị trí xe tính ở trục bánh, còn đèn nằm trong lồng, trước trục 17 cm.\n\n**Đèn LED tiết kiệm điện thế nào?** Bóng dây tóc nung nóng sợi vonfram tới khoảng 2500 °C, hơn 90 % điện năng biến thành nhiệt. Trong LED, electron rơi xuống mức năng lượng thấp hơn và phát ra ánh sáng trực tiếp, nên cùng độ sáng chỉ tốn chừng 1/6 đến 1/8 điện. Đèn **thông minh** còn tự tắt khi không có người.\n\nNói với học sinh: người đưa thư không nhớ mặt từng nhà. Họ đọc tên, tra địa chỉ trong sổ, rồi đi tới đó.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 20,
+      "moTa": "Ít nhất một đèn nằm đúng phòng (20 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ít nhất một đèn nằm đúng phòng"
+    },
+    {
+      "moTa": "Cả ba đèn nằm đúng phòng",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 60,
+          "moTa": "Cả ba đèn nằm đúng phòng (60 điểm)"
+        }
+      ]
+    },
+    {
+      "moTa": "Cả ba đèn đúng phòng, tra tọa độ từ danh sách và có khối tự tạo",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 60,
+          "moTa": "Cả ba đèn nằm đúng phòng (60 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "lists_getIndex"
+          ],
+          "tenKhoi": "lấy một mục trong danh sách",
+          "tenKhoiEn": "get an item from a list"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "tự tạo",
+          "tenKhoiEn": "your own block"
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm bằng tay một lần: xe đang ở x = −40, cầm đèn xanh dương. Phải đi ngang bao nhiêu, theo chiều nào?",
+    {
+      "noiDung": "Tạo danh sách **X** gồm −70, −20, 25, 75 và danh sách **Y** gồm 55, 80, 60, 40. Mục số 0 là phòng đỏ. Dùng các khối nếu để đổi màu thành số **phòng**.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Khối tự tạo **tới x (a)**: phải 90, đi **a − đang ở**, trái 90, đặt đang ở = a. Biến **đang ở** nhớ hoành độ của xe.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Lặp 3 lần: tới x (ngăn), quay 180, đi 24, đọc màu, đi 9, hạ lồng, lùi 33, quay 180, tới x (mục phòng của X), đi **(mục phòng của Y) − 17**, giơ lồng, lùi lại, tăng ngăn thêm 40.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 240
+}
