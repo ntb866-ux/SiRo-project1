@@ -8,6 +8,8 @@ const RA = path.join(__dirname, '../../docs/code-mau-xe-lap-rap.md');
 const C = require(path.join(GOC, 'core/code-mau.js'));
 
 const VT = { GIUA: 'giữa', TRAI: 'trái', PHAI: 'phải' };
+const viTri = (v) => VT[v] || 'cổng ' + String(v).replace('CONG', '');
+const HUONG = { PHAI: 'sang phải', TRAI: 'sang trái' };
 const so = (x) => String(x).replace('.', ',');
 function gt(v) {
   if (typeof v == 'number') return so(v);
@@ -15,8 +17,9 @@ function gt(v) {
     case 'kc': return 'khoảng cách';
     case 'cham': return 'đang chạm';
     case 'goc': return 'góc quay';
-    case 'sang': return 'độ sáng ' + VT[v[1]];
-    case 'mau': return 'mắt ' + VT[v[1]] + ' thấy ' + v[2];
+    case 'sang': return 'độ sáng ' + viTri(v[1] || 'GIUA');
+    case 'mau': return 'mắt ' + viTri(v[1] || 'GIUA') + ' thấy ' + v[2];
+    case 'dh': return 'đồng hồ (giây)';
     case 'bien': return v[1];
     case 'va': return gt(v[1]) + ' và ' + gt(v[2]);
     case 'hoac': return '(' + gt(v[1]) + ' hoặc ' + gt(v[2]) + ')';
@@ -43,6 +46,21 @@ function dong(ds, lui) {
       case 'nghi': r.push(t + 'chờ ' + gt(l[1]) + ' giây'); break;
       case 'cho': r.push(t + 'chờ đến khi ' + gt(l[1])); break;
       case 'bip': r.push(t + 'bíp'); break;
+      case 'but': r.push(t + 'hạ bút'); break;
+      case 'nhacBut': r.push(t + 'nhấc bút'); break;
+      case 'ngang': r.push(t + 'đi ngang ' + HUONG[l[1] || 'PHAI'] + ' ' + gt(l[2]) + ' cm'); break;
+      case 'huong': r.push(t + 'đi theo hướng ' + gt(l[1]) + ' ° được ' + gt(l[2]) + ' cm'); break;
+      case 'chayNgang': r.push(t + 'đi ngang ' + HUONG[l[1] || 'PHAI'] + ' mãi'); break;
+      case 'bonBanh': r.push(t + 'chạy bánh A ' + gt(l[1]) + ' % B ' + gt(l[2]) + ' % C ' + gt(l[3]) + ' % D ' + gt(l[4]) + ' %'); break;
+      case 'dongHo0': r.push(t + 'đặt lại đồng hồ về 0'); break;
+      case 'dsMoi': r.push(t + 'đặt ' + l[1] + ' = danh sách trống'); break;
+      case 'dsThem': r.push(t + 'thêm ' + gt(l[2]) + ' vào cuối danh sách ' + l[1]); break;
+      case 'moi': r.push(t + 'với mỗi ' + l[1] + ' trong danh sách ' + l[2]); r.push(...dong(l[3], lui + 1)); break;
+      case 'dongCo': r.push(t + 'chạy động cơ ' + l[1] + ' ở ' + gt(l[2]) + ' %'); break;
+      case 'dongCoToi': r.push(t + 'quay động cơ ' + l[1] + ' tới ' + gt(l[3]) + ' độ, tốc độ ' + gt(l[2]) + ' %'); break;
+      case 'dungDongCo': r.push(t + 'dừng động cơ ' + l[1]); break;
+      case 'dinhNghia': r.push(t + 'định nghĩa khối ' + l[1] + (l[3] ? ' (' + l[3].join(', ') + ')' : '')); r.push(...dong(l[2], lui + 1)); break;
+      case 'goi': r.push(t + l[1] + (l.length > 2 ? ' (' + l.slice(2).map(gt).join('; ') + ')' : '')); break;
       case 'goc0': r.push(t + 'đặt lại góc quay'); break;
       case 'datBien': r.push(t + 'đặt ' + l[1] + ' = ' + gt(l[2])); break;
       case 'tangBien': r.push(t + 'thay đổi ' + l[1] + ' thêm ' + gt(l[2])); break;
@@ -62,7 +80,7 @@ function camBien(x) {
   let ds = [];
   for (const s of x.sa || []) ds.push('siêu âm trên giá ' + { truoc: 'mũi', trai: 'trái', phai: 'phải', sau: 'đuôi' }[s.gia] + (s.goc ? ' xoay ' + s.goc + '°' : ''));
   for (const d of x.duoi || []) ds.push((d.loai == 'cham' ? 'công tắc chạm' : 'mắt dò line') + ' dưới mũi (x = ' + so(d.x) + ' cm)');
-  for (const g of x.gam || []) ds.push('mắt dò line dưới gầm (x = ' + so(g.x) + ', z = ' + so(g.z) + ' cm)');
+  for (const g of x.gam || []) ds.push((g.loai == 'mau' ? 'cảm biến màu' : 'mắt dò line') + ' dưới gầm (x = ' + so(g.x) + ', z = ' + so(g.z) + ' cm)');
   for (const t of x.tren || []) ds.push({ gyro: 'con quay', gps: 'GPS', servo: 'servo' }[t.loai] + ' trên nắp');
   return ds.length ? ds.join('; ') : 'không gắn cảm biến';
 }
