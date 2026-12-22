@@ -1150,6 +1150,25 @@ khi bắt đầu
 
 Rẽ phải sang ô B1 và nghỉ 1 giây, rồi đi vòng lên ô B2 và rẽ trái vào ô A2 để tránh bức tường, nghỉ thêm 1 giây.
 
+### Mê cung ngẫu nhiên
+
+`08-thu-thach-co-ban/maze-perfect-me-cung-ngau-nhien` · sân `gears-maze-perfect` · code mẫu đạt **3 sao** · 7 khối
+
+**Xe: Xe siêu âm mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Một siêu âm trên giá phía mũi. Quay xe để "nhìn" sang phải, sang trái: một cảm biến dùng cho cả ba hướng. Con quay trên nắp giữ cho mỗi lần quay đúng 90°.
+
+```
+khi bắt đầu
+    lặp mãi
+        quay phải 90 độ
+        lặp đến khi (khoảng cách > 25)
+            quay trái 90 độ
+        đi tới 40 cm
+```
+
+Quy tắc bàn tay phải: ở mỗi ô quay phải trước; còn tường trước mặt thì quay trái cho tới khi trống; rồi đi 40 cm sang ô kế. Cùng một chương trình ra được cả 100 mê cung.
+
 ### Hầm ngục đầu tiên
 
 `08-thu-thach-co-ban/dungeon-0-ham-nguc-dau-tien` · sân `gears-dungeon-0` · code mẫu đạt **3 sao** · 5 khối
@@ -1189,6 +1208,27 @@ khi bắt đầu
 
 Quay phải để nhìn dọc cầu, đi 2 phiến (50 cm); quay trái để nhìn lên, đi 2 phiến; quay phải lần nữa, đi 2 phiến tới phiến đá xanh. 6 khối, mỗi khối là một bước.
 
+### Hầm ngục: ô vàng mở cổng
+
+`08-thu-thach-co-ban/dungeon-4-o-vang-mo-cong` · sân `gears-dungeon-4` · code mẫu đạt **3 sao** · 7 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    quay phải 90 độ
+    đi tới 50 cm
+    quay trái 90 độ
+    đi tới 50 cm
+    quay phải 90 độ
+    đi tới 50 cm
+    đi lùi 125 cm
+```
+
+Ba lần quay và đi 50 cm đưa xe tới ô vàng, cổng mở. Từ đó xe đi lùi 125 cm dọc hành lang, qua chỗ cổng, tới ô xanh mà không cần quay đầu.
+
 ### Lối đi lơ lửng: rẽ trái ba lần
 
 `08-thu-thach-co-ban/loops-0b-re-trai-ba-lan` · sân `gears-loops-0b` · code mẫu đạt **3 sao** · 3 khối
@@ -1225,6 +1265,41 @@ khi bắt đầu
 
 Một bậc = quay trái 90°, đi 25 cm, quay phải 90°, đi 25 cm; sau mỗi bậc xe lại nhìn lên trên nên lặp 3 lần là lên đủ 3 bậc. Tổng 5 khối.
 
+### Vòng qua ba góc
+
+`08-thu-thach-co-ban/loops-2b-vong-ba-goc` · sân `gears-loops-2b` · code mẫu đạt **3 sao** · 4 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        đi tới 25 cm
+        quay phải 90 độ
+        đi tới 25 cm
+```
+
+Mỗi góc là đi 25 cm, quay phải 90°, đi 25 cm. Có ba góc giống nhau nên lặp 3 lần. Hai lần đi 25 cm liền nhau của hai vòng lặp ghép thành đoạn 50 cm.
+
+### Nhặt ba đồng xu
+
+`08-thu-thach-co-ban/loops-5-nhat-ba-dong-xu` · sân `gears-loops-5` · code mẫu đạt **3 sao** · 3 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    lặp lại 4 lần
+        đi tới 50 cm
+        quay phải 90 độ
+```
+
+Mỗi cạnh là đi 50 cm rồi quay phải 90°. Lặp 4 lần thì xe đi hết vòng vuông, qua cả ba đồng xu và về đúng ô xuất phát, đúng hướng ban đầu.
+
 ### Nhìn màu rồi chọn đường
 
 `08-thu-thach-co-ban/conditions-1-re-theo-mau` · sân `gears-conditions-1` · code mẫu đạt **3 sao** · 4 khối
@@ -1260,6 +1335,25 @@ khi bắt đầu
 ```
 
 Nếu cảm biến thấy đỏ thì quay trái 90°, không thì (ô xanh) quay phải 90°; sau đó đi tới 25 cm vào giữa ô xanh. Bước đi chung cho hai nhánh nên viết một lần sau khối nếu.
+
+### Ba màu, ba hướng
+
+`08-thu-thach-co-ban/conditions-7-ba-mau-ba-huong` · sân `gears-conditions-7` · code mẫu đạt **3 sao** · 7 khối
+
+**Xe: Xe một cảm biến màu dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Một cảm biến màu TCS34725 dưới gầm, giữa hai bánh, nằm ngay trên ô màu khi xe đứng ở tâm sân. Cảm biến đo riêng ba kênh đỏ, lục, lam nên phân biệt được cả màu vàng. Con quay trên nắp giúp quay đúng 90°.
+
+```
+khi bắt đầu
+    nếu mắt giữa thấy RED thì
+        quay trái 90 độ
+    nếu mắt giữa thấy GREEN thì
+        quay phải 90 độ
+    đi tới 25 cm
+```
+
+Thấy đỏ thì quay trái 90°, thấy xanh lá thì quay phải 90°, thấy vàng thì cả hai khối nếu đều bỏ qua nên xe giữ hướng thẳng. Sau đó đi tới 25 cm.
 
 ### Hầm ngục: bỏ qua chi tiết thừa
 
