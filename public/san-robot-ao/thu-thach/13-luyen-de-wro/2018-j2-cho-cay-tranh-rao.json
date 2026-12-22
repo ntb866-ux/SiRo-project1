@@ -1,0 +1,450 @@
+{
+  "tieuDe": "Chở cây con tránh rào",
+  "tieuDeEn": "Carry seedlings around the barriers",
+  "thuTu": 70,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Junior 2018. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2018-nong-trai",
+  "anhBai": "san/wro-2018-nong-trai/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -90,
+    "y": -20,
+    "goc": 90
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        -90,
+        -65,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#16C016",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cây con xanh lá",
+      "tenEn": "green seedling"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -30,
+        -65,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#FACC15",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cây con vàng",
+      "tenEn": "yellow seedling"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        30,
+        -65,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cây con đỏ",
+      "tenEn": "red seedling"
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -90,
+            4,
+            5.5
+          ],
+          "size": [
+            24,
+            4,
+            11
+          ],
+          "color": "#16C016",
+          "physicsOptions": "fixed",
+          "ten": "rào xanh lá",
+          "tenEn": "green barrier"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            4,
+            5.5
+          ],
+          "size": [
+            24,
+            4,
+            11
+          ],
+          "color": "#FACC15",
+          "physicsOptions": "fixed",
+          "ten": "rào vàng",
+          "tenEn": "yellow barrier"
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            4,
+            5.5
+          ],
+          "size": [
+            24,
+            4,
+            11
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "ten": "rào đỏ",
+          "tenEn": "red barrier"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -60,
+            4,
+            5.5
+          ],
+          "size": [
+            24,
+            4,
+            11
+          ],
+          "color": "#16C016",
+          "physicsOptions": "fixed",
+          "ten": "rào xanh lá",
+          "tenEn": "green barrier"
+        },
+        {
+          "type": "box",
+          "position": [
+            -30,
+            4,
+            5.5
+          ],
+          "size": [
+            24,
+            4,
+            11
+          ],
+          "color": "#FACC15",
+          "physicsOptions": "fixed",
+          "ten": "rào vàng",
+          "tenEn": "yellow barrier"
+        },
+        {
+          "type": "box",
+          "position": [
+            60,
+            4,
+            5.5
+          ],
+          "size": [
+            24,
+            4,
+            11
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "ten": "rào đỏ",
+          "tenEn": "red barrier"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -90,
+            4,
+            5.5
+          ],
+          "size": [
+            24,
+            4,
+            11
+          ],
+          "color": "#16C016",
+          "physicsOptions": "fixed",
+          "ten": "rào xanh lá",
+          "tenEn": "green barrier"
+        },
+        {
+          "type": "box",
+          "position": [
+            -30,
+            4,
+            5.5
+          ],
+          "size": [
+            24,
+            4,
+            11
+          ],
+          "color": "#FACC15",
+          "physicsOptions": "fixed",
+          "ten": "rào vàng",
+          "tenEn": "yellow barrier"
+        },
+        {
+          "type": "box",
+          "position": [
+            60,
+            4,
+            5.5
+          ],
+          "size": [
+            24,
+            4,
+            11
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "ten": "rào đỏ",
+          "tenEn": "red barrier"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -60,
+            4,
+            5.5
+          ],
+          "size": [
+            24,
+            4,
+            11
+          ],
+          "color": "#16C016",
+          "physicsOptions": "fixed",
+          "ten": "rào xanh lá",
+          "tenEn": "green barrier"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            4,
+            5.5
+          ],
+          "size": [
+            24,
+            4,
+            11
+          ],
+          "color": "#FACC15",
+          "physicsOptions": "fixed",
+          "ten": "rào vàng",
+          "tenEn": "yellow barrier"
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            4,
+            5.5
+          ],
+          "size": [
+            24,
+            4,
+            11
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "ten": "rào đỏ",
+          "tenEn": "red barrier"
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "ruong0": {
+      "x": -90,
+      "y": 57,
+      "rong": 17,
+      "dai": 17,
+      "ten": "ruộng xanh lá",
+      "tenEn": "green field",
+      "an": true
+    },
+    "ruong1": {
+      "x": -30,
+      "y": 57,
+      "rong": 17,
+      "dai": 17,
+      "ten": "ruộng vàng",
+      "tenEn": "yellow field",
+      "an": true
+    },
+    "ruong2": {
+      "x": 30,
+      "y": 57,
+      "rong": 17,
+      "dai": 17,
+      "ten": "ruộng đỏ",
+      "tenEn": "red field",
+      "an": true
+    },
+    "dich": {
+      "x": 90,
+      "y": -20,
+      "rong": 20,
+      "dai": 20,
+      "ten": "ô đích",
+      "tenEn": "finish square",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": 0,
+      "vung": "ruong0",
+      "diem": 20
+    },
+    {
+      "vatThe": 1,
+      "vung": "ruong1",
+      "diem": 20
+    },
+    {
+      "vatThe": 2,
+      "vung": "ruong2",
+      "diem": 20
+    }
+  ],
+  "hienTiaDo": true,
+  "soDo": [
+    "khoangCach",
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Ba nông trại **xanh lá, vàng, đỏ** đang chờ cây con. Hãy chở mỗi cây từ hàng dưới lên **ô xám** trong ruộng **cùng màu** ở ngay phía trên. Mỗi cây đúng ô được **20 điểm**. Xong việc thì xe dừng ở **ô đích** cuối lối đi.\n\nTừ lối đi lên mỗi ruộng có **hai đường**: đường **thẳng** và đường **vòng** bên phải. Một trong hai đường bị **rào** chắn, và mỗi lần bấm Chạy, rào lại **đổi chỗ**. Đường thẳng có rào thì đi vòng, không có rào thì đi thẳng. Đừng chạm rào.\n\n**Số đo**: xe nhìn sang phải, đứng ngay cột 1. Các cột cách nhau **60 cm**. Cây con ở phía dưới lối đi **45 cm**, ô xám ở phía trên **77 cm**. Rào rộng **24 cm**, cách lối đi **24 cm**. Đường vòng lệch sang phải **30 cm**, đi lên **45 cm** là đã vượt qua hàng rào.\n\nXe có **cảm biến siêu âm bên hông trái**: khi xe nhìn sang phải thì cảm biến nhìn lên phía ruộng. **Cánh tay mang lồng** ở cổng **C** (80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.",
+  "nguyenLi": "**Cảm biến siêu âm** phát tiếng rất cao rồi chờ tiếng vọng. Sóng đi tới vật rồi quay về, nên khoảng cách = tốc độ âm × thời gian : 2. Âm trong không khí đi khoảng 340 m/s. Đường thẳng có rào thì số đo khoảng 10–20 cm, không có rào thì sóng đi tới tận tường, xa hơn nhiều. Lấy ngưỡng **40 cm** để phân biệt.\n\n**Đường vòng là cộng các độ dời.** Sang phải *d*, lên 45, sang trái *d*, lên 15. Hai đoạn ngang ngược chiều nên triệt tiêu, tổng chỉ còn 60 cm đi lên. Xe tới đúng chỗ dù *d* bằng bao nhiêu.\n\n**Một biến thay cho hai chương trình.** Không có rào thì đặt *d* = 0: xe vẫn làm đủ các bước nhưng đoạn ngang dài 0 cm, tức là đi thẳng. Lúc trở về, xe đứng lệch *d* so với cột cũ, nên sang cột kế tiếp chỉ còn **60 − d**.\n\nNói với học sinh: giữa hành lang có vũng nước, bạn bước sang phải, đi qua, rồi bước lại sang trái. Không có vũng nước thì \"bước sang 0 bước\".",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 20,
+      "moTa": "Ít nhất một cây vào đúng ruộng (20 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ít nhất một cây vào đúng ruộng"
+    },
+    {
+      "moTa": "Cả ba cây đúng ruộng, không chạm rào, dừng ở ô đích",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 60,
+          "moTa": "Cả ba cây vào đúng ruộng (60 điểm)"
+        },
+        {
+          "loai": "khongChamTuong"
+        },
+        {
+          "loai": "dungTrongVung",
+          "vung": "dich"
+        }
+      ]
+    },
+    {
+      "moTa": "Cả ba cây đúng ruộng, dùng vòng lặp và biến, tối đa 30 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 60,
+          "moTa": "Cả ba cây vào đúng ruộng (60 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "a variable"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 30
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Vẽ ra giấy hai đường đi từ lối đi lên ruộng: một đường thẳng, một đường vòng qua bên phải rào. Hai đường khác nhau ở những đoạn nào?",
+    {
+      "noiDung": "Lấy cây: quay phải 90, đi 28, hạ lồng, lùi 28, quay trái 90. Trước đó, hãy đọc siêu âm và đặt biến **vòng** bằng 30 nếu số đo nhỏ hơn 40, ngược lại bằng 0.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đi lên: đi (vòng), trái 90, đi 45, trái 90, đi (vòng), phải 90, đi 15, giơ lồng. Khi vòng = 0 thì xe đi thẳng.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Trở về: lùi 15, phải 90, đi (vòng), trái 90, lùi 45, phải 90, đi **60 − vòng** là tới cột kế tiếp. **Lặp 3 lần** tất cả.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 240
+}

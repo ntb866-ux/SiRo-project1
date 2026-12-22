@@ -1,0 +1,502 @@
+{
+  "tieuDe": "Đưa thức ăn về đúng nơi",
+  "tieuDeEn": "Send each food to the right place",
+  "thuTu": 20,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2018. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2018-thuc-an",
+  "anhBai": "san/wro-2018-thuc-an/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        55,
+        0,
+        3.0
+      ],
+      "size": [
+        16,
+        3,
+        6
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "rào trắng phải",
+      "tenEn": "right white barrier"
+    },
+    {
+      "type": "box",
+      "position": [
+        -55,
+        0,
+        3.0
+      ],
+      "size": [
+        16,
+        3,
+        6
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "rào trắng trái",
+      "tenEn": "left white barrier"
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            0.0,
+            50.0,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thức ăn chưa chín",
+          "tenEn": "unripe food"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            43.3,
+            25.0,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thức ăn xấu mã",
+          "tenEn": "ugly food"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -43.3,
+            25.0,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thức ăn hỏng",
+          "tenEn": "spoiled food"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            43.3,
+            25.0,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thức ăn chưa chín",
+          "tenEn": "unripe food"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -43.3,
+            25.0,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thức ăn xấu mã",
+          "tenEn": "ugly food"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0.0,
+            50.0,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thức ăn hỏng",
+          "tenEn": "spoiled food"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -43.3,
+            25.0,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thức ăn chưa chín",
+          "tenEn": "unripe food"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0.0,
+            50.0,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thức ăn xấu mã",
+          "tenEn": "ugly food"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            43.3,
+            25.0,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thức ăn hỏng",
+          "tenEn": "spoiled food"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            0.0,
+            50.0,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thức ăn chưa chín",
+          "tenEn": "unripe food"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -43.3,
+            25.0,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thức ăn xấu mã",
+          "tenEn": "ugly food"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            43.3,
+            25.0,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thức ăn hỏng",
+          "tenEn": "spoiled food"
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "noi0": {
+      "x": 45.9,
+      "y": -26.5,
+      "rong": 16,
+      "dai": 16,
+      "ten": "phòng ủ chín",
+      "tenEn": "ripening room",
+      "an": true
+    },
+    "noi1": {
+      "x": 0.0,
+      "y": -53.0,
+      "rong": 16,
+      "dai": 16,
+      "ten": "xưởng chế biến",
+      "tenEn": "food factory",
+      "an": true
+    },
+    "noi2": {
+      "x": -45.9,
+      "y": -26.5,
+      "rong": 16,
+      "dai": 16,
+      "ten": "bể khí sinh học",
+      "tenEn": "biogas plant",
+      "an": true
+    },
+    "giua": {
+      "x": 0,
+      "y": 0,
+      "rong": 16,
+      "dai": 16,
+      "ten": "vòng tròn giữa sân",
+      "tenEn": "centre circle",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": 2,
+      "vung": "noi0",
+      "diem": 20
+    },
+    {
+      "vatThe": 3,
+      "vung": "noi1",
+      "diem": 20
+    },
+    {
+      "vatThe": 4,
+      "vung": "noi2",
+      "diem": 20
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Thức ăn không bán được vẫn còn ích, đừng vứt đi! Hãy đưa **ba món** về đúng nơi, mỗi món được **20 điểm**:\n\n**Xanh lá** (chưa chín) tới **phòng ủ chín**, hướng **120°**. **Vàng** (xấu mã) tới **xưởng chế biến**, hướng **180°**. **Xanh dương** (đã hỏng) tới **bể khí sinh học**, hướng **240°**.\n\nBa món nằm ở ba lối phía trên, hướng **−60°, 0°, 60°**. Mỗi lần bấm Chạy, chúng lại **đổi chỗ**. Đừng làm xê dịch hai **rào trắng**. Làm xong thì xe đứng ở **vòng tròn giữa sân**.\n\n**Hướng** là góc tính từ hướng nhìn lên, quay phải thì tăng. Xe đứng giữa sân, mũi ở hướng 0°.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ). Từ giữa sân đi **24 cm** thì **cảm biến màu** thấy rõ món ăn, đi thêm **9 cm** thì món ăn nằm trong lồng. Chở tới nơi: đi **36 cm** rồi giơ lồng.",
+  "nguyenLi": "**Hướng là một con số.** Đang ở hướng *a*, muốn nhìn về hướng *n* thì quay phải **n − a** độ. Từ −60° tới 180° là 180 − (−60) = 240°. Kết quả âm thì quay sang trái. Biến **hướng** ghi lại xe đang nhìn đâu, nên một khối tự tạo dùng được cho mọi cặp hướng.\n\n**Màu đổi thành hướng.** Ba khối \"nếu\" biến màu thành số 120, 180 hoặc 240. Từ đó chương trình chỉ làm toán với con số.\n\n**Vì sao đưa về ba nơi này?** Nhiều loại quả vẫn chín tiếp sau khi hái, nhờ khí **etilen** do chính chúng toả ra; phòng ủ giữ khí và nhiệt độ thích hợp. Quả méo vẫn ngon, làm mứt hay nước ép được. Thức ăn hỏng thì vi khuẩn phân huỷ khi **không có oxi**, sinh ra khí **metan** dùng để đun nấu. Đó là chuyển hoá năng lượng hoá học trong thức ăn thành nhiệt.\n\nNói với học sinh: mặt đồng hồ chỉ số 2, muốn tới số 6 thì kim đi 6 − 2 = 4 số. Hướng của xe cũng trừ như vậy.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 20,
+      "moTa": "Ít nhất một món về đúng nơi (20 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ít nhất một món về đúng nơi"
+    },
+    {
+      "moTa": "Cả ba món đúng nơi, rào trắng còn nguyên, xe về giữa sân",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 60,
+          "moTa": "Cả ba món về đúng nơi (60 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            0,
+            1
+          ]
+        },
+        {
+          "loai": "dungTrongVung",
+          "vung": "giua"
+        }
+      ]
+    },
+    {
+      "moTa": "Cả ba món đúng nơi, có vòng lặp và khối tự tạo",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 60,
+          "moTa": "Cả ba món về đúng nơi (60 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "tự tạo",
+          "tenKhoiEn": "your own block"
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Xe đang nhìn về hướng 60°, muốn nhìn về hướng 180° thì quay phải bao nhiêu độ? Bạn làm phép tính gì?",
+    {
+      "noiDung": "Lấy một món: giơ lồng, đi 24, đọc màu, đi 9, hạ lồng, lùi 33. Trả một món: đi 36, giơ lồng, lùi 36.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đặt biến **đích** theo màu: xanh lá 120, vàng 180, xanh dương 240. Khối tự tạo **quay tới (n)**: quay phải **n − hướng**, rồi đặt hướng = n.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đặt hướng = 0, kệ = −60. **Lặp 3 lần**: quay tới (kệ), lấy món, quay tới (đích), trả món, tăng kệ thêm 60.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 180
+}

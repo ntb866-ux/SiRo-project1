@@ -1,0 +1,175 @@
+{
+  "bai": "13-luyen-de-wro/2018-j2-cho-cay-tranh-rao",
+  "tenXe": "Xe chở cây con: lồng và siêu âm bên hông",
+  "giaiThichXe": "Cảm biến siêu âm gắn bên hông trái nên lồng ở mũi không che mất. Cánh tay ở mũi mang lồng, động cơ cổng C.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "trai",
+        "loai": "sieuAm",
+        "u": 0,
+        "goc": 0,
+        "cao": 6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long"
+    },
+    "son": {
+      "khung": "#00838f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "datBien",
+          "vòng",
+          0
+        ],
+        [
+          "neu",
+          [
+            "<",
+            [
+              "kc"
+            ],
+            40
+          ],
+          [
+            [
+              "datBien",
+              "vòng",
+              30
+            ]
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          28
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          28
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          [
+            "bien",
+            "vòng"
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          45
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          [
+            "bien",
+            "vòng"
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          15
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          15
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          [
+            "bien",
+            "vòng"
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "lui",
+          45
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          [
+            "-",
+            60,
+            [
+              "bien",
+              "vòng"
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến \"vòng\" là độ lệch sang phải: 30 khi đường thẳng có rào, 0 khi không. Mọi cột dùng chung một chuỗi lệnh. Cuối vòng lặp, xe đi 60 − vòng để tới đúng cột kế tiếp.",
+  "sao": 3
+}
