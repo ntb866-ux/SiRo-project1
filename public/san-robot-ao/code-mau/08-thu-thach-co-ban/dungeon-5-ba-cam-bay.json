@@ -1,0 +1,99 @@
+{
+  "bai": "08-thu-thach-co-ban/dungeon-5-ba-cam-bay",
+  "tenXe": "Xe siêu âm mũi",
+  "giaiThichXe": "Siêu âm trên giá phía mũi nhìn dọc hành lang để biết quái vật có đang chắn không. Con quay trên nắp giúp xe đi thẳng và quay đúng 90° trên đường hẹp.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#4527a0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "di",
+      25
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      75
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      25
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      25
+    ],
+    [
+      "lui",
+      50
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      25
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        25
+      ]
+    ],
+    [
+      "cho",
+      [
+        ">",
+        [
+          "kc"
+        ],
+        25
+      ]
+    ],
+    [
+      "di",
+      75
+    ]
+  ],
+  "giaiThichCode": "Bảy khối đầu đưa xe vòng qua ô nứt tới ô vàng, cổng mở. Xe lùi 50 cm qua cổng, rẽ lên hành lang trên. Ở đó xe chờ quái vật lao xuống rồi chờ nó vừa đi khỏi, sau đó chạy thẳng 75 cm tới ô xanh.",
+  "sao": 3
+}

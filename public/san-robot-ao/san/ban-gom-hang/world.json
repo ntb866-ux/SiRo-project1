@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Bàn gom hàng",
+  "moTaSan": "Bàn 260 cm × 200 cm có thành. Dải xanh lá bên trái là kho. Bốn kiện hàng nằm ở bốn hàng ngang, xa gần khác nhau, mỗi màu một số điểm. Ô vuông xanh dương là nhà của xe.",
+  "options": {
+    "imageURL": "san-robot-ao/san/ban-gom-hang/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "bai": "03-cam-bien-mau/12-do-be-rong-con-song",
+  "tenXe": "Xe mắt màu dưới gầm",
+  "giaiThichXe": "Một cảm biến màu dưới gầm, đúng giữa hai bánh, nên quãng đường xe đi cũng là quãng đường mắt đi. Con quay trên nắp giúp xe đi thẳng và quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#00695c"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "datBien",
+      "d",
+      15
+    ],
+    [
+      "lapDen",
+      [
+        "mau",
+        "GIUA",
+        "BLACK"
+      ],
+      [
+        [
+          "di",
+          1
+        ],
+        [
+          "tangBien",
+          "d",
+          1
+        ]
+      ]
+    ],
+    [
+      "lui",
+      [
+        "-",
+        [
+          "bien",
+          "d"
+        ],
+        15
+      ]
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      [
+        "*",
+        [
+          "bien",
+          "d"
+        ],
+        3
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến d là khoảng cách từ mép nước, lúc đầu là 15. Đi từng bước 1 cm và cộng vào d cho tới khi gặp bóng cọc. Lùi về chỗ cũ, quay phải rồi đi d × 3 cm dọc cây thước, vì tam giác trên sông lớn gấp 3 lần tam giác trên bờ.",
+  "sao": 3
+}

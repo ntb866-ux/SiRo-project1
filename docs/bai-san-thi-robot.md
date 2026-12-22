@@ -1,8 +1,8 @@
 # Sân thi robot (Chặng 10)
 
-Tài liệu cho giáo viên. Mười lăm bài trong thư mục `thu-thach/12-san-thi-robot`, chế độ khối **Cơ bản** (riêng bài 13 để **Nâng cao**), dành cho học sinh khá giỏi muốn luyện thi. Mỗi bài dựng theo **tinh thần thể lệ** của một loại cuộc thi robot phổ biến cho học sinh. Bản vẽ sân, hình ảnh, tên gọi và nhãn hiệu của các cuộc thi đều có bản quyền và không có giấy phép mở, nên ở đây **không chép** sân nào: bố cục, kích thước, màu và luật chấm là thiết kế riêng của Sân Robot Ảo. Chỉ giữ những quy tắc hình học chung, ai cũng dùng được (vạch đen trên nền trắng, dấu màu vuông nhỏ, lưới ô vuông, vòng tròn có viền trắng).
+Tài liệu cho giáo viên. Mười chín bài trong thư mục `thu-thach/12-san-thi-robot`, chế độ khối **Cơ bản** (riêng bài 13 và 19 để **Nâng cao**), dành cho học sinh khá giỏi muốn luyện thi. Mỗi bài dựng theo **tinh thần thể lệ** của một loại cuộc thi robot phổ biến cho học sinh. Bản vẽ sân, hình ảnh, tên gọi và nhãn hiệu của các cuộc thi đều có bản quyền và không có giấy phép mở, nên ở đây **không chép** sân nào: bố cục, kích thước, màu và luật chấm là thiết kế riêng của Sân Robot Ảo. Chỉ giữ những quy tắc hình học chung, ai cũng dùng được (vạch đen trên nền trắng, dấu màu vuông nhỏ, lưới ô vuông, vòng tròn có viền trắng).
 
-Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-thi.py` (bài 1–5), `python3 scripts/san/tao-bai-san-thi-2.py` (bài 6–10) và `python3 scripts/san/tao-bai-san-thi-3.py` (bài 11–15; lệnh này sinh lại cả 15 bài). Kiểm tra code mẫu trên mọi phiên bản sân: `node scripts/code-mau/kiem-tra-code-mau.js 12-san-thi-robot` (cần `python3 -m http.server 1337` trong `public/`).
+Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-thi.py` (bài 1–5), `python3 scripts/san/tao-bai-san-thi-2.py` (bài 6–10), `python3 scripts/san/tao-bai-san-thi-3.py` (bài 11–15) và `python3 scripts/san/tao-bai-san-thi-4.py` (bài 16–19; lệnh này sinh lại cả 19 bài). Kiểm tra code mẫu trên mọi phiên bản sân: `node scripts/code-mau/kiem-tra-code-mau.js 12-san-thi-robot` (cần `python3 -m http.server 1337` trong `public/`).
 
 | Bài | Cảm hứng từ loại cuộc thi | Ý lập trình | Cảm biến | Ý khoa học | Phiên bản sân |
 |---|---|---|---|---|---|
@@ -21,8 +21,12 @@ Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-t
 | 13. Phòng cứu nạn nhân | phòng cứu nạn sau phần dò line | lặp 2 lần, biến ±1, và / hoặc | cảm biến màu nhìn xa + cánh tay mang lồng | chuyển động tròn; lực hướng tâm | 4 |
 | 14. Dốc và bập bênh | đường dò line có chướng ngại | đợi đến khi | cảm biến màu dưới gầm | mặt phẳng nghiêng; mô-men lực | 3 |
 | 15. Robot đá bóng | robot đá bóng, bài sút gôn trống | tuần tự, đợi đến khi | siêu âm + mắt dò line | quán tính; lực cản | 4 |
+| 16. Chuột mê cung | micromouse (lượt chạy nhanh) | khối riêng có tham số | con quay | loang nước: tìm kiếm theo chiều rộng | 1 |
+| 17. Đẩy bóng sang sân bạn | đẩy bóng sang sân đối phương | lặp 4 lần, nếu … không thì | cảm biến màu nhìn xa + mắt dò line | quán tính; bất biến vòng lặp | 4 |
+| 18. Rượt đuổi trên vạch | hai xe dò line đuổi nhau | lặp đến khi, biến, phép tính | mắt dò line + siêu âm | chuyển động đuổi nhau; tốc độ tương đối | 3 |
+| 19. Bàn gom hàng | robot gom hàng ghi điểm có hạn giờ | khối riêng có tham số | con quay + cánh tay mang lồng | điểm trên giây; bài toán cái túi | 1 |
 
-Ở các bài 1–4, 7–10 và 12–15, mỗi lần bấm Chạy, sân chọn ngẫu nhiên một phiên bản, nên học sinh không đo sẵn quãng đường được mà phải dùng cảm biến. Dạy sau các chặng cảm biến màu, cảm biến khoảng cách, vòng lặp và chặng 9 (Nhiệm vụ thám hiểm). Thứ tự gợi ý khi dạy: 9, 14, 3, 4, 12, 15, 6, 10, 11, 1, 7, 5, 13, 8, 2 (từ chương trình ngắn, một cảm biến tới chương trình dài, nhiều cảm biến).
+Ở các bài 1–4, 7–10, 12–15, 17 và 18, mỗi lần bấm Chạy, sân chọn ngẫu nhiên một phiên bản, nên học sinh không đo sẵn quãng đường được mà phải dùng cảm biến. Dạy sau các chặng cảm biến màu, cảm biến khoảng cách, vòng lặp và chặng 9 (Nhiệm vụ thám hiểm). Thứ tự gợi ý khi dạy: 9, 14, 3, 4, 12, 15, 6, 17, 10, 11, 1, 7, 5, 18, 16, 13, 19, 8, 2 (từ chương trình ngắn, một cảm biến tới chương trình dài, nhiều cảm biến).
 
 Các loại cuộc thi tham khảo (đọc luật gốc để biết thêm, không dùng hình của họ trong lớp nếu chưa xin phép): cứu hộ dò line và mê cung cứu hộ của RoboCup Junior Rescue, thảm nhiệm vụ của WRO RoboMission (ở Việt Nam là thể thức Robotacon), sumo robot và dò line tốc độ (luật chung của nhiều giải). Trang chính thức: [RoboCup Junior Rescue](https://junior.robocup.org/rcj-rescue-line/), [WRO](https://wro-association.org/).
 
@@ -520,6 +524,167 @@ Từ nguyên: *quán tính* là Hán Việt 慣性: quán = quen, tính = tính 
 
 > Nói với học sinh: muốn sút về phía gôn, bạn phải chạy ra sau quả bóng. Chân dừng lại rồi mà bóng vẫn lăn.
 
+## Bài 16. Chuột mê cung
+
+**Đề.** Mê cung 8 × 8 ô, mỗi ô 40 cm. Xe đi từ góc dưới bên trái vào bốn ô vàng ở giữa bằng đường ngắn nhất. Mê cung cố định để cả lớp cùng giải trên giấy.
+
+**Chấm sao.** 1 sao: vào được bốn ô giữa. 2 sao: không chạm tường. 3 sao: đi không quá 590 cm và xong trong 75 giây.
+
+**Các con số loang nước** (0 là đích, hàng dưới cùng bên trái là ô xuất phát):
+
+```
+ 11  10   9   8   7   6   7   6
+ 10  11  10   5   4   5   4   5
+  9   8   7   6   3   2   3   4
+ 10  11   8   0   0   1   2   5
+ 11  12  13   0   0   2   3   6
+ 12  13  14  15  14  13   4   5
+ 13  14  13  14  11  12   7   6
+ 14  13  12  11  10   9   8   7
+```
+
+Đường ngắn nhất dài 14 ô: lên 5, phải 3, lên 1, phải 1, xuống 1, phải 1, xuống 1, trái 1. Đường ngắn thứ nhì dài 18 ô.
+
+**Code mẫu (11 khối, 3 sao, 57–58 giây; 3/3 lượt):**
+
+```
+đặt tốc độ 60
+tới (5; 90)   tới (3; −90)   tới (1; 90)   tới (1; 90)
+tới (1; −90)  tới (1; 90)    tới (1; 90)   tới (1; 0)
+
+khối riêng tới (ô; góc):  đi 40 × ô;  quay phải góc
+```
+
+**Lời giải khác đã thử:** đi đường 18 ô thì tới đích, không chạm tường nhưng dài 720 cm, được 2 sao.
+
+**Khác với cuộc thi thật.** Chuột thật chưa biết bản đồ: lượt đầu nó vừa đi vừa ghi tường, lượt sau mới chạy nhanh. Bài này chỉ có lượt chạy nhanh, phần tìm đường học sinh làm trên giấy.
+
+**Nguyên lí cho giáo viên.** Loang nước là tìm kiếm theo chiều rộng (breadth-first search): xét hết các ô cách đích 1 bước rồi mới tới các ô cách 2 bước. Vì vậy con số ghi vào ô lần đầu luôn là số bước ít nhất. Bám tay vào tường chỉ chắc tới đích khi đích nằm sát tường nối liền với tường ngoài. Ở đây tường quanh đích không nối với tường ngoài, nên cả tay trái lẫn tay phải đều đi vòng mãi. So sánh với bài 2 và bài 7, nơi bám tay luôn thắng.
+
+Từ nguyên: *mê cung* 迷宮: mê = lạc, cung = cung điện, "cung điện làm người ta lạc". Tiếng Anh *maze* cùng gốc với *amaze* (làm sững sờ). *Labyrinth* từ tiếng Hy Lạp *labýrinthos*, toà nhà nhốt quái vật Minotaur trong thần thoại đảo Crete.
+
+> Nói với học sinh: đổ nước vào đích, nước lan ra từng ô. Đi ngược dòng nước là tới đích.
+
+**Mở rộng.** Che một lối đi trên đường ngắn nhất rồi cho học sinh tính lại các con số. Bao nhiêu ô đổi số?
+
+## Bài 17. Đẩy bóng sang sân bạn
+
+**Đề.** Bốn quả bóng nằm trên bốn làn của sân nhà. Đẩy bóng vàng qua vạch đen (+1 điểm mỗi quả), để yên bóng xanh (−2 điểm nếu lọt sang). Bốn phiên bản đổi thứ tự màu.
+
+**Chấm sao.** 1 sao: được ít nhất 1 điểm. 2 sao: cả bốn bóng nằm đúng sân. 3 sao: thêm xe không sang sân bạn, dùng vòng lặp và cảm biến màu, trong 90 giây.
+
+**Code mẫu (13 khối, 3 sao trên cả 4 phiên bản, 71–77 giây; 20/20 lượt):**
+
+```
+đặt tốc độ 80
+lặp lại 4 lần
+  đi 20                                         ← mũi sát bóng
+  nếu cảm biến màu thấy vàng
+    chạy tới mãi; đợi đến khi độ sáng giữa < 30; dừng; lùi 88
+  không thì: lùi 20
+  quay phải 90; đi 40; quay trái 90             ← sang làn kế tiếp
+nghỉ 2 giây
+```
+
+**Bẫy hay gặp.** Xe có hai cảm biến đọc được màu: màu nhìn xa (cổng 2) và mắt dò line (cổng 3). Mắt dò line không thấy màu vàng. Khối "thấy màu" phải chọn đúng **cổng 2**.
+
+**Lời giải sai để so sánh:** đẩy cả bốn quả, không nhìn màu. Ba vàng một xanh thì được 1 điểm (1 sao), hai vàng hai xanh thì −2 điểm (0 sao).
+
+**Khác với cuộc thi thật.** Bản gốc có hai đội, mỗi đội hai robot, và bóng bàn lăn hai chiều. Ở đây chỉ có một xe và không có đối thủ đẩy bóng trả lại.
+
+**Nguyên lí cho giáo viên.** Bóng rời mũi xe khi xe phanh. Bóng không bị phanh nên giữ vận tốc theo quán tính, lăn chậm dần do ma sát lăn và lực cản. Về lập trình, hai nhánh của lệnh "nếu" đều đưa xe về cùng một hàng: điều kiện đúng trước mỗi vòng lặp thì cũng đúng sau vòng lặp. Tin học gọi đó là **bất biến vòng lặp**.
+
+Từ nguyên: tiếng Anh *tennis* có lẽ từ tiếng Pháp *tenez!*, "này, đỡ lấy!", lời người giao bóng hô trước khi đánh. *Bóng* trong tiếng Việt vừa là quả bóng, vừa là bóng râm, bóng hình. *Robot* từ tiếng Séc *robota*, "lao dịch", xuất hiện trong vở kịch R.U.R. của Karel Čapek năm 1920.
+
+> Nói với học sinh: dọn phòng thì phải nhìn xem món nào là rác, món nào còn dùng, rồi mới bỏ đi.
+
+## Bài 18. Rượt đuổi trên vạch
+
+**Đề.** Hai xe chạy cùng chiều trên đường khép kín dài 5,2 m, lúc đầu cách nhau nửa vòng (260 cm). Xe trước chạy đều 10, 12 hoặc 14 cm/s (ba phiên bản). Xe của học sinh phải đuổi kịp rồi dừng, không đâm vào. Xe trước kéo theo một thùng tròn.
+
+**Vì sao có thùng tròn?** Bản đầu không có thùng, và ở phiên bản 12 cm/s có 4/8 lượt xe đâm vào đuôi xe trước ở khúc cua. Mặt sau của xe trước nằm xiên nên sóng siêu âm dội sang bên, cảm biến không nhận lại được. Mặt trụ luôn có một chỗ vuông góc với tia sóng, nên hướng nào cũng thấy. Tàu thuyền cũng gắn bộ phản xạ góc để radar tàu khác nhìn thấy mình, cùng một mục đích.
+
+**Chấm sao.** 1 sao: có lúc khe hở không quá 14 cm, sau khi chạy theo vạch qua hai mốc. 2 sao: không đâm, trong 60 giây. 3 sao: dùng mắt dò line và siêu âm, trong 30 giây.
+
+**Code mẫu (4 khối, 3 sao trên cả 3 phiên bản, 16–22 giây; 18/18 lượt):**
+
+```
+lặp lại cho đến khi khoảng cách < 12
+  đặt lệch = độ sáng giữa − 50
+  chạy bánh 50 − 0,6 × lệch, 50 + 0,6 × lệch
+dừng
+```
+
+**So sánh tính toán với số đo.** Xe đuổi chạy khoảng 25 cm/s. Lúc đầu trục bánh xe cách tâm thùng 272 cm dọc theo vạch, lúc dừng còn khoảng 32 cm (nửa thùng 5, khoảng cách dừng 12, mũi xe 15). Vậy phải thu hẹp 240 cm.
+
+| Xe trước | Hiệu tốc độ | Tính ra | Đo được |
+|---|---|---|---|
+| 10 cm/s | 15 cm/s | 240 ÷ 15 = 16,0 giây | 16,2 giây |
+| 12 cm/s | 13 cm/s | 240 ÷ 13 = 18,5 giây | 18,6 giây |
+| 14 cm/s | 11 cm/s | 240 ÷ 11 = 21,8 giây | 21,5 giây |
+
+**Lời giải khác đã thử:**
+
+- Tốc độ 60 %: 12–15 giây, vẫn 3 sao. Trên máy yếu dễ lạc vạch hơn.
+- Tốc độ 40 %, hệ số 0,5: 21 đến 31 giây, phiên bản nhanh nhất chỉ được 2 sao.
+- Bật/tắt 60/20: 3 sao ở hai phiên bản đã thử (22 và 27 giây).
+- Tốc độ 20 %: mất 105 giây với xe trước 10 cm/s, không bao giờ đuổi kịp xe 14 cm/s.
+- Quay đầu lại đón đường: 0 sao, vì không chạy theo vạch qua các mốc.
+
+**Khác với cuộc thi thật.** Xe trước là xe của máy, chạy đều theo vạch và không phản ứng lại. Đấu hai xe do hai học sinh lập trình thì web chưa làm được.
+
+**Nguyên lí cho giáo viên.** Đây là bài toán chuyển động cùng chiều của Toán 5 và Vật lí 10: t = d / (v₁ − v₂). Trong hệ quy chiếu gắn với xe trước, xe sau tiến lại với vận tốc tương đối v₁ − v₂. Vẽ quãng đường theo thời gian của hai xe trên cùng một đồ thị thì chỗ hai đường cắt nhau là lúc đuổi kịp.
+
+Từ nguyên: *tốc độ* 速度: tốc = nhanh, độ = mức. Tiếng Anh *speed* từ tiếng Anh cổ *spēd*, vốn nghĩa là "thành công, thịnh vượng", còn sót trong lời chúc cổ *Godspeed*. Nghĩa "nhanh" đến sau. *Velocity* từ tiếng Latin *velox*, "nhanh".
+
+> Nói với học sinh: hai bạn chạy quanh sân trường. Mỗi giây bạn nhanh chỉ gần thêm được đúng phần mình chạy hơn.
+
+**Mở rộng.** Cho học sinh đổi tốc độ 50 thành 40, đoán thời gian trước, chạy, rồi so sánh.
+
+## Bài 19. Bàn gom hàng
+
+**Đề.** Trận đấu dài 75 giây. Bốn kiện hàng 2, 4, 1 và 5 điểm nằm ở bốn hàng, xa gần khác nhau. Kéo hàng về kho rồi đưa xe về nhà trước khi hết giờ. Bài để chế độ khối **Nâng cao** vì cần khối "động cơ … quay tới góc". Sân cố định, như bàn thi thật trong một mùa giải.
+
+**Chấm sao.** Hết 75 giây thì chương trình tự dừng và chấm. 1 sao: ít nhất 2 điểm. 2 sao: ít nhất 6 điểm và xe ở nhà. 3 sao: ít nhất 11 điểm, xe ở nhà, dùng khối riêng.
+
+**Code mẫu (18 khối, 3 sao, 70–71 giây; 5/5 lượt):**
+
+```
+động cơ C quay tới góc 80; đặt tốc độ 80
+lấy (48)                                       ← kiện 2 điểm
+trái 90; đi 45; phải 90;  lấy (148)            ← kiện 4 điểm
+trái 90; đi 90; phải 90;  lấy (118)            ← kiện 5 điểm, bỏ qua hàng thứ ba
+trái 90; lùi 135; phải 90                      ← về nhà
+
+khối riêng lấy (xa):  đi xa;  C tới góc 0;  lùi xa;  C tới góc 80
+```
+
+**Bảng điểm trên giây** (tốc độ 80 %, đo trên sân ảo, làm tròn; mỗi lần đổi sang hàng kế tiếp mất thêm khoảng 8 giây):
+
+| Kiện | Điểm | Thời gian lấy | Điểm mỗi giây |
+|---|---|---|---|
+| Xanh lá | 2 | 9 giây | 0,22 |
+| Xanh dương | 4 | 16 giây | 0,25 |
+| Nâu | 1 | 8 giây | 0,13 |
+| Đỏ | 5 | 14 giây | 0,36 |
+
+Lấy cả bốn kiện ở tốc độ 80 % cần hơn 80 giây, nên phải bỏ một kiện.
+
+**Lời giải khác đã thử:**
+
+- Lấy lần lượt cả bốn kiện: hết giờ khi xe chưa về nhà, chỉ được 1 sao. Tăng lên tốc độ 100 % cũng không kịp.
+- Lấy hai kiện gần (2 và 1 điểm): về nhà ở giây 49 nhưng chỉ có 3 điểm, 1 sao.
+
+**Khác với cuộc thi thật.** Bản gốc có hai đội cùng sân, giành nhau hàng. Ở đây chỉ có một xe đấu với đồng hồ.
+
+**Nguyên lí cho giáo viên.** Đây là **bài toán cái túi** (knapsack problem). Chọn theo tỉ số điểm/giây là cách làm nhanh và thường tốt, nhưng không phải lúc nào cũng cho kết quả tốt nhất, vì các kiện không chia nhỏ được. Với bốn kiện thì chỉ có 16 cách chọn, học sinh liệt kê hết được. Mỗi kiện thêm vào làm số cách chọn tăng gấp đôi.
+
+Từ nguyên: *chiến lược* 戰略: chiến = đánh nhau, lược = mưu tính. Tiếng Anh *strategy* từ tiếng Hy Lạp *stratēgós*, "tướng quân": stratós (đạo quân) + ágein (dẫn dắt). Còn *chiến thuật* (*tactics*) từ *taktikós*, "sắp xếp đội hình". Chọn kiện nào là chiến lược, kéo kiện thế nào cho khéo là chiến thuật.
+
+> Nói với học sinh: đi siêu thị chỉ có 2 phút, được lấy gì thì lấy. Bạn chạy tới kệ nào trước?
+
+**Mở rộng.** Đổi hạn giờ thành 60 giây (tưởng tượng), hỏi nên lấy những kiện nào.
+
 ## Gợi ý xếp buổi học
 
 - Buổi 1 (45 phút): bài 3 (sumo) rồi bài 4 (thảm nhiệm vụ). Hai bài ngắn, nhấn mạnh vật lí: ma sát, trọng tâm, cảm biến màu.
@@ -534,3 +699,7 @@ Từ nguyên: *quán tính* là Hán Việt 慣性: quán = quen, tính = tính 
 - Buổi 10 (45 phút): bài 15 (đá bóng). Mỗi nhóm thử một tốc độ sút, đo quãng đường bóng lăn, vẽ đồ thị chung của cả lớp.
 - Buổi 11 (45 phút): bài 11 (hai vạch biên), so sánh với bài 5: một bài bám vạch, một bài tránh vạch.
 - Buổi 12 (60 phút): bài 13 (cứu nạn nhân). Cho học sinh đóng vai xe, dùng rổ nhựa làm lồng, đi từng bước theo chương trình trước khi lập trình.
+- Buổi 13 (45 phút): bài 17 (đẩy bóng). Hỏi trước: đẩy cả bốn quả thì được mấy điểm?
+- Buổi 14 (45 phút): bài 18 (rượt đuổi), sau bài 5. Tính thời gian đuổi kịp trên giấy, rồi chạy và so sánh.
+- Buổi 15 (60 phút): bài 16 (chuột mê cung). Nửa đầu buổi điền số trên giấy in, nửa sau mới lập trình.
+- Buổi 16 (60 phút): bài 19 (bàn gom hàng), sau bài 13. Mỗi nhóm đo thời gian lấy một kiện, góp số liệu thành bảng chung, rồi từng nhóm tự chọn chiến lược và thi.

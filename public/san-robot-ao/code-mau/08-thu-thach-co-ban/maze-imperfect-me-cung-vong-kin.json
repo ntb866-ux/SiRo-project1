@@ -1,0 +1,94 @@
+{
+  "bai": "08-thu-thach-co-ban/maze-imperfect-me-cung-vong-kin",
+  "tenXe": "Xe siêu âm mũi",
+  "giaiThichXe": "Một siêu âm trên giá phía mũi, quay xe để nhìn từng hướng. Con quay trên nắp giữ cho mỗi lần quay đúng 90°, nên biến đếm góc khớp với hướng thật của xe.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#6d4c41"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "datBien",
+      "t",
+      0
+    ],
+    [
+      "lapMai",
+      [
+        [
+          "neu",
+          [
+            "!=",
+            [
+              "bien",
+              "t"
+            ],
+            0
+          ],
+          [
+            [
+              "phai",
+              90
+            ],
+            [
+              "tangBien",
+              "t",
+              90
+            ]
+          ]
+        ],
+        [
+          "lapDen",
+          [
+            ">",
+            [
+              "kc"
+            ],
+            25
+          ],
+          [
+            [
+              "trai",
+              90
+            ],
+            [
+              "tangBien",
+              "t",
+              -90
+            ]
+          ]
+        ],
+        [
+          "di",
+          40
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến t nhớ tổng góc đã quay. Khi t bằng 0 xe cứ đi thẳng theo hướng ban đầu. Khi t khác 0 xe men theo tường bên phải. Nhờ rời tường đúng lúc t về 0, xe không bị kẹt trong vòng kín.",
+  "sao": 3,
+  "thuBan": [
+    0,
+    20,
+    42,
+    99
+  ]
+}

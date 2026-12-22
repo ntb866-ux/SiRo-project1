@@ -339,6 +339,40 @@ khi bắt đầu
 
 Mỗi đoạn của đồ thị thành một cặp "chạy bánh, chờ". Số phần trăm là vận tốc của đoạn đó chia cho 0,58, số giây chờ là bề ngang của đoạn trên trục thời gian.
 
+### Hai xe gặp nhau
+
+`03-hieu-chinh/07-hai-xe-gap-nhau` · sân `duong-hai-xe` · code mẫu đạt **3 sao** · 3 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    chạy bánh trái 17 % bánh phải 17 %
+    chờ 8 giây
+    dừng lại
+```
+
+Taxi cần 8 giây để tới trạm. Robot đi 80 cm trong 8 giây thì tốc độ là 10 cm/s, chia cho 0,58 được khoảng 17 %. Chạy đều 17 % trong 8 giây rồi dừng.
+
+### Thuyền qua sông có dòng chảy
+
+`03-hieu-chinh/08-thuyen-qua-song` · sân `song-co-dong-chay` · code mẫu đạt **3 sao** · 3 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    đặt tốc độ 26 %
+    quay trái 37 độ
+    đi tới 160 cm
+```
+
+Chếch mũi 37° ngược dòng thì phần vận tốc 15 × sin 37° = 9 cm/s vừa khử dòng nước, còn 15 × cos 37° = 12 cm/s đưa thuyền thẳng sang bờ kia. Đi 150 cm so với nước để qua sông, thêm 10 cm ở hai đầu bến.
+
 ## Chặng 2 · Bút vẽ và đa giác
 
 ### Vẽ tam giác đều
@@ -1456,6 +1490,28 @@ khi bắt đầu
 
 Lái tỉ lệ: lặp đến khi tường còn dưới 20 cm, mỗi vòng cho bánh trái chạy 40 − 2 × góc %, bánh phải 40 + 2 × góc %. Xe lệch phải (góc dương) thì bánh phải nhanh hơn, xe lái về trái; lệch càng nhiều lái càng mạnh, về đúng hướng thì hai bánh bằng nhau.
 
+### Tìm cây cầu bị giấu hướng
+
+`06-gyro/03-tim-cau-huong-ngau-nhien` · sân `gears-gyro-random` · code mẫu đạt **3 sao** · 17 khối
+
+**Xe: Xe siêu âm mũi và con quay.** siêu âm trên giá mũi; con quay trên nắp.
+
+Siêu âm trên giá phía mũi quét tìm tường, con quay trên nắp đo góc lúc bắt đầu thấy và lúc hết thấy tường.
+
+```
+khi bắt đầu
+    đặt tốc độ 15 %
+    quay phải mãi
+    chờ đến khi (khoảng cách < 150)
+    đặt a = góc quay
+    chờ đến khi (khoảng cách > 150)
+    dừng lại
+    quay trái ((góc quay - a) / 2) độ
+    đi tới 90 cm
+```
+
+Xe quay chậm sang phải, ghi góc a khi vừa thấy tường và dừng khi vừa hết thấy. Quay ngược lại nửa góc quét thì mũi xe chỉ đúng tâm tường, rồi xe đi 90 cm trên cầu.
+
 ## Chặng 6 · Thử thách cơ bản
 
 ### Tiến vào ô xanh
@@ -1537,6 +1593,29 @@ khi bắt đầu
 
 Quy tắc bàn tay phải: ở mỗi ô quay phải trước; còn tường trước mặt thì quay trái cho tới khi trống; rồi đi 40 cm sang ô kế. Cùng một chương trình ra được cả 100 mê cung.
 
+### Mê cung có vòng kín
+
+`08-thu-thach-co-ban/maze-imperfect-me-cung-vong-kin` · sân `gears-maze-imperfect` · code mẫu đạt **3 sao** · 13 khối
+
+**Xe: Xe siêu âm mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Một siêu âm trên giá phía mũi, quay xe để nhìn từng hướng. Con quay trên nắp giữ cho mỗi lần quay đúng 90°, nên biến đếm góc khớp với hướng thật của xe.
+
+```
+khi bắt đầu
+    đặt t = 0
+    lặp mãi
+        nếu (t != 0) thì
+            quay phải 90 độ
+            thay đổi t thêm 90
+        lặp đến khi (khoảng cách > 25)
+            quay trái 90 độ
+            thay đổi t thêm -90
+        đi tới 40 cm
+```
+
+Biến t nhớ tổng góc đã quay. Khi t bằng 0 xe cứ đi thẳng theo hướng ban đầu. Khi t khác 0 xe men theo tường bên phải. Nhờ rời tường đúng lúc t về 0, xe không bị kẹt trong vòng kín.
+
 ### Hầm ngục đầu tiên
 
 `08-thu-thach-co-ban/dungeon-0-ham-nguc-dau-tien` · sân `gears-dungeon-0` · code mẫu đạt **3 sao** · 5 khối
@@ -1576,6 +1655,30 @@ khi bắt đầu
 
 Quay phải để nhìn dọc cầu, đi 2 phiến (50 cm); quay trái để nhìn lên, đi 2 phiến; quay phải lần nữa, đi 2 phiến tới phiến đá xanh. 6 khối, mỗi khối là một bước.
 
+### Hầm ngục: tránh ô nứt
+
+`08-thu-thach-co-ban/dungeon-2-o-nut-bi-sap` · sân `gears-dungeon-2` · code mẫu đạt **3 sao** · 10 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    quay phải 90 độ
+    đi tới 25 cm
+    quay phải 90 độ
+    đi tới 50 cm
+    quay trái 90 độ
+    đi tới 50 cm
+    quay trái 90 độ
+    đi tới 50 cm
+    quay phải 90 độ
+    đi tới 50 cm
+```
+
+Xe đi 25 cm sang phải rồi rẽ xuống đường vòng, qua ba cạnh dài 50 cm bao quanh ô nứt, trở lại hành lang ở phía bên kia và đi 50 cm tới ô xanh.
+
 ### Lách qua quái vật tuần tra
 
 `08-thu-thach-co-ban/dungeon-3-quai-vat-tuan-tra` · sân `gears-dungeon-3` · code mẫu đạt **3 sao** · 7 khối
@@ -1613,6 +1716,34 @@ khi bắt đầu
 ```
 
 Ba lần quay và đi 50 cm đưa xe tới ô vàng, cổng mở. Từ đó xe đi lùi 125 cm dọc hành lang, qua chỗ cổng, tới ô xanh mà không cần quay đầu.
+
+### Hầm ngục ba cạm bẫy
+
+`08-thu-thach-co-ban/dungeon-5-ba-cam-bay` · sân `gears-dungeon-5` · code mẫu đạt **3 sao** · 18 khối
+
+**Xe: Xe siêu âm mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Siêu âm trên giá phía mũi nhìn dọc hành lang để biết quái vật có đang chắn không. Con quay trên nắp giúp xe đi thẳng và quay đúng 90° trên đường hẹp.
+
+```
+khi bắt đầu
+    đi tới 25 cm
+    quay phải 90 độ
+    đi tới 75 cm
+    quay trái 90 độ
+    đi tới 25 cm
+    quay phải 90 độ
+    đi tới 25 cm
+    đi lùi 50 cm
+    quay trái 90 độ
+    đi tới 25 cm
+    quay trái 90 độ
+    chờ đến khi (khoảng cách < 25)
+    chờ đến khi (khoảng cách > 25)
+    đi tới 75 cm
+```
+
+Bảy khối đầu đưa xe vòng qua ô nứt tới ô vàng, cổng mở. Xe lùi 50 cm qua cổng, rẽ lên hành lang trên. Ở đó xe chờ quái vật lao xuống rồi chờ nó vừa đi khỏi, sau đó chạy thẳng 75 cm tới ô xanh.
 
 ### Lối đi lơ lửng: rẽ trái ba lần
 
@@ -1704,6 +1835,50 @@ khi bắt đầu
 
 Vòng lặp trong đi hết một hình vuông. Vòng lặp ngoài làm việc đó hai lần, giữa hai lần quay 180° để hình vuông thứ hai nằm ở phía đối diện.
 
+### Leo bậc thang rồi đi một vòng
+
+`08-thu-thach-co-ban/loops-6-bac-thang-va-vong-vuong` · sân `gears-loops-6` · code mẫu đạt **3 sao** · 9 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        đi tới 25 cm
+        quay phải 90 độ
+        đi tới 25 cm
+        quay trái 90 độ
+    đi tới 25 cm
+    lặp lại 4 lần
+        đi tới 50 cm
+        quay phải 90 độ
+```
+
+Vòng lặp đầu leo ba bậc thang. Xe đi thêm 25 cm tới góc của vòng vuông, rồi vòng lặp thứ hai đi hết bốn cạnh 50 cm và trở về đúng ô lam.
+
+### Hai khung vuông khác cỡ
+
+`08-thu-thach-co-ban/loops-7-hai-khung-vuong` · sân `gears-loops-7` · code mẫu đạt **3 sao** · 7 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        đi tới 100 cm
+        quay trái 90 độ
+    quay phải 90 độ
+    lặp lại 3 lần
+        đi tới 50 cm
+        quay phải 90 độ
+```
+
+Vòng lặp đầu đi ba cạnh 100 cm và rẽ trái. Lần rẽ cuối bị thừa nên có một khối quay phải bù lại. Vòng lặp sau đi ba cạnh 50 cm và rẽ phải, kết thúc trên ô xanh.
+
 ### Nhìn màu rồi chọn đường
 
 `08-thu-thach-co-ban/conditions-1-re-theo-mau` · sân `gears-conditions-1` · code mẫu đạt **3 sao** · 4 khối
@@ -1759,6 +1934,48 @@ khi bắt đầu
 
 Thấy đỏ thì quay trái 90°, thấy xanh lá thì quay phải 90°, thấy vàng thì cả hai khối nếu đều bỏ qua nên xe giữ hướng thẳng. Sau đó đi tới 25 cm.
 
+### Màu chỉ hướng, gặp ô lam thì dừng
+
+`08-thu-thach-co-ban/conditions-9b-mau-chi-huong-lam-thi-dung` · sân `gears-luoi-200` · code mẫu đạt **3 sao** · 11 khối
+
+**Xe: Xe một cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Cảm biến màu nằm dưới gầm, ngay giữa hai bánh, nên đọc được ô màu lúc xuất phát và biết đúng lúc tâm xe tới mép ô lam. Con quay trên nắp giúp quay đúng 90°.
+
+```
+khi bắt đầu
+    nếu mắt giữa thấy RED thì
+        quay trái 90 độ
+    nếu mắt giữa thấy GREEN thì
+        quay phải 90 độ
+    đi tới mãi
+    chờ đến khi mắt giữa thấy BLUE
+    dừng lại
+    đi tới 10 cm
+```
+
+Hai khối nếu chọn hướng theo màu dưới xe. Xe chạy cho tới khi cảm biến thấy ô lam thì dừng, lúc đó tâm xe vừa qua mép ô, nên đi thêm 10 cm để đứng giữa ô.
+
+### Ba ô màu liên tiếp
+
+`08-thu-thach-co-ban/conditions-12-ba-o-mau-lien-tiep` · sân `gears-luoi-200` · code mẫu đạt **3 sao** · 8 khối
+
+**Xe: Xe một cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Cảm biến màu dưới gầm, giữa hai bánh, nên khi xe đứng giữa ô thì cảm biến cũng nằm giữa ô. Xe quay tại chỗ, cảm biến vẫn ở trên ô màu.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        nếu mắt giữa thấy RED thì
+            quay trái 90 độ
+        nếu mắt giữa thấy GREEN thì
+            quay phải 90 độ
+        đi tới 25 cm
+```
+
+Mỗi lượt lặp xe đọc màu của ô đang đứng, quay theo luật rồi đi 25 cm sang ô kế. Ba lượt là qua hết ba ô màu và tới ô lam.
+
 ### Hầm ngục: bỏ qua chi tiết thừa
 
 `08-thu-thach-co-ban/abstraction-1-ham-nguc-bo-chi-tiet-thua` · sân `gears-abstraction-1` · code mẫu đạt **3 sao** · 5 khối
@@ -1777,6 +1994,31 @@ khi bắt đầu
 ```
 
 Vẽ lại hầm ngục thành lưới ô, bỏ qua quái vật, cổng và đèn: lên 1 ô (30 cm), rẽ trái, sang 2 ô (60 cm) để vòng qua ô nứt, rẽ phải, lên 2 ô (60 cm) vào hộp xanh. Năm khối, đường ngắn nhất.
+
+### Hầm ngục: đích và nút đổi chỗ
+
+`08-thu-thach-co-ban/abstraction-5-dich-doi-cho` · sân `gears-abstraction-5` · code mẫu đạt **3 sao** · 11 khối
+
+**Xe: Xe một cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Cảm biến màu dưới gầm đọc ô màu ở ngã ba để biết cửa ra ở phía nào. Con quay giúp xe đi thẳng trên các phiến đá hẹp.
+
+```
+khi bắt đầu
+    quay phải 90 độ
+    đi tới 50 cm
+    quay trái 90 độ
+    đi tới 75 cm
+    quay trái 90 độ
+    đi tới 75 cm
+    nếu mắt giữa thấy GREEN thì
+        quay phải 90 độ
+    không thì
+        quay trái 90 độ
+    đi tới 25 cm
+```
+
+Xe đi hết cột bên phải nên chắc chắn giẫm lên ô vàng, dù ô đó ở trên hay ở dưới. Qua cổng tới ô màu, xe hỏi màu một lần để rẽ lên hay rẽ xuống, rồi đi 25 cm.
 
 ### Xe nâng nam châm
 
@@ -1801,6 +2043,32 @@ khi bắt đầu
 ```
 
 Giơ nam châm lên, đi 60 cm cho nó tới ngay trên thùng, hạ xuống, bật nam châm rồi nâng thùng lên. Lùi, quay phải, đi 40 cm tới kho, hạ xuống và ngắt nam châm.
+
+### Đặt thùng hàng lên bệ
+
+`08-thu-thach-co-ban/forklift-1-dat-thung-len-be` · sân `ben-cang` · code mẫu đạt **3 sao** · 12 khối
+
+**Xe: Xe nâng có nam châm điện.** con quay trên nắp.
+
+Thanh trượt ở mũi xe mang nam châm điện, nâng cao tối đa 6 cm. Động cơ cổng C đưa nam châm lên xuống, cổng D cấp điện cho nam châm. Con quay trên nắp giúp đi thẳng và quay đúng 90°.
+
+```
+khi bắt đầu
+    quay động cơ C tới 720 độ, tốc độ 50 %
+    đi tới 60 cm
+    quay động cơ C tới 360 độ, tốc độ 30 %
+    chạy động cơ D ở 100 %
+    quay động cơ C tới 850 độ, tốc độ 30 %
+    đi lùi 45 cm
+    quay phải 90 độ
+    đi tới 40 cm
+    quay động cơ C tới 720 độ, tốc độ 30 %
+    dừng động cơ D
+    quay động cơ C tới 850 độ, tốc độ 30 %
+    đi lùi 40 cm
+```
+
+Xe hút thùng rồi nâng lên cao nhất để đáy thùng vượt mặt bệ. Tới bệ, xe hạ tới 720° cho thùng vừa chạm bệ, ngắt nam châm, nâng nam châm lên rồi lùi về ô xanh.
 
 ## Chặng 8 · Xe bánh mecanum
 
@@ -2461,4 +2729,109 @@ khi bắt đầu
 ```
 
 Tới gần bóng thì dừng, đi vòng ra phía sau, quay mũi về gôn, tăng tốc rồi dừng ở vạch đen cho bóng tự lăn vào gôn.
+
+### Chuột mê cung
+
+`12-san-thi-robot/16-chuot-me-cung` · sân `chuot-me-cung` · code mẫu đạt **3 sao** · 14 khối
+
+**Xe: Xe chuột: con quay giữ hướng.** siêu âm trên giá mũi; con quay trên nắp.
+
+Đã có bản đồ nên xe chỉ cần đi đúng số ô và quay đúng 90°. Con quay giữ cho xe chạy giữa lối đi rộng 40 cm.
+
+```
+khi bắt đầu
+    đặt tốc độ 60 %
+    tới (5; 90)
+    tới (3; -90)
+    tới (1; 90)
+    tới (1; 90)
+    tới (1; -90)
+    tới (1; 90)
+    tới (1; 90)
+    tới (1; 0)
+    định nghĩa khối tới (ô, góc)
+        đi tới (40 * ô) cm
+        quay phải góc độ
+```
+
+Khối "tới" đi một số ô rồi quay phải (góc âm là quay trái). Mỗi dòng của chương trình chính là một đoạn thẳng trên đường ngắn nhất, dài 14 ô.
+
+### Đẩy bóng sang sân bạn
+
+`12-san-thi-robot/17-day-bong` · sân `san-day-bong` · code mẫu đạt **3 sao** · 16 khối
+
+**Xe: Xe đẩy bóng: cảm biến màu nhìn xa và mắt dò line.** siêu âm trên giá mũi; mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Cảm biến màu nhìn xa ở giá mũi đọc màu bóng trước khi chạm. Mắt dò line ở mũi thấy vạch giữa sân. Mũi xe phẳng để đẩy bóng.
+
+```
+khi bắt đầu
+    đặt tốc độ 80 %
+    lặp lại 4 lần
+        đi tới 20 cm
+        nếu mắt cổng 2 thấy YELLOW thì
+            đi tới mãi
+            chờ đến khi (độ sáng giữa < 30)
+            dừng lại
+            đi lùi 88 cm
+        không thì
+            đi lùi 20 cm
+        quay phải 90 độ
+        đi tới 40 cm
+        quay trái 90 độ
+    chờ 2 giây
+```
+
+Mỗi làn: tới gần bóng, nhìn màu. Bóng vàng thì đẩy tới vạch rồi lùi về, bóng khác thì lùi về ngay. Sau đó sang làn bên phải.
+
+### Rượt đuổi trên vạch
+
+`12-san-thi-robot/18-ruot-duoi` · sân `duong-dua-kin` · code mẫu đạt **3 sao** · 14 khối
+
+**Xe: Xe rượt đuổi: mắt dò line và siêu âm ở mũi.** siêu âm trên giá mũi; mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Mắt dò line ở giữa mũi, nằm trên mép phải của vạch. Siêu âm ở giá mũi thấy thùng tròn sau xe trước.
+
+```
+khi bắt đầu
+    lặp đến khi (khoảng cách < 12)
+        đặt lệch = (độ sáng giữa - 50)
+        chạy bánh trái (50 - (0,6 * lệch)) % bánh phải (50 + (0,6 * lệch)) %
+    dừng lại
+```
+
+Bám mép phải của vạch bằng lái tỉ lệ ở tốc độ 50 %. Siêu âm thấy thùng tròn gần hơn 12 cm thì dừng.
+
+### Bàn gom hàng
+
+`12-san-thi-robot/19-ban-gom-hang` · sân `ban-gom-hang` · code mẫu đạt **3 sao** · 20 khối
+
+**Xe: Xe gom hàng có lồng trên cánh tay.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng, động cơ cổng C nâng hạ. Hạ lồng trùm lên kiện hàng rồi lùi thì kiện hàng bị kéo theo.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 100 %
+    đặt tốc độ 80 %
+    lấy (48)
+    quay trái 90 độ
+    đi tới 45 cm
+    quay phải 90 độ
+    lấy (148)
+    quay trái 90 độ
+    đi tới 90 cm
+    quay phải 90 độ
+    lấy (118)
+    quay trái 90 độ
+    đi lùi 135 cm
+    quay phải 90 độ
+    định nghĩa khối lấy (xa)
+        đi tới xa cm
+        quay động cơ C tới 0 độ, tốc độ 100 %
+        đi lùi xa cm
+        quay động cơ C tới 80 độ, tốc độ 100 %
+```
+
+Khối "lấy" đi tới kiện hàng, hạ lồng, kéo về cột xe chạy rồi giơ lồng. Chương trình lấy kiện 2, 4 và 5 điểm, bỏ kiện 1 điểm vì tốn giờ mà ít điểm, rồi lùi về nhà.
 

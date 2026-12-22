@@ -31,6 +31,8 @@
 //   { "loai": "baoSatVat", "vatThe": 0, "saiSo": 6, "phanTram": 90 }
 //       Tính theo chiều y, tâm robot cách vật thể không quá saiSo (cm) trong ít nhất phanTram % thời gian
 //       vật thể đi hết lượt của nó (kể từ lúc robot lăn bánh).
+//   { "loai": "duoiKip", "khe": 12 }
+//       Trong lượt chạy có lúc khe hở giữa mũi robot và vật chuyển động đầu tiên không quá `khe` cm.
 //   { "loai": "vatTheNhacCao", "vatThe": 0, "cao": 2 }
 //       Trong lượt chạy có lúc vật thể được nhấc lên khỏi chỗ cũ ít nhất chừng đó cm.
 
@@ -210,6 +212,14 @@
       return { dat: tong > 0 && pt >= dk.phanTram,
         lyDo: sraT('Khe hở nằm trong ' + dk.tu + ' đến ' + dk.den + ' cm ' + pt + ' % thời gian, nhỏ nhất ' + be + ' cm, lớn nhất ' + lon + ' cm.',
           'The gap was within ' + dk.tu + ' to ' + dk.den + ' cm for ' + pt + ' % of the time, smallest ' + be + ' cm, largest ' + lon + ' cm.') };
+    }
+  };
+
+  SRA.luat.duoiKip = {
+    moTa: function(dk) { return dk.moTa || sraT('Đuổi kịp xe trước (khe hở không quá ' + dk.khe + ' cm)', 'Catch the car ahead (gap at most ' + dk.khe + ' cm)'); },
+    kiemTra: function(dk) {
+      let be = Math.max(0, Math.round(Math.min(...mauKhe.map((m) => m[1]), 999)));
+      return { dat: be <= dk.khe, lyDo: sraT('Khe hở nhỏ nhất với xe trước là ' + be + ' cm (cần không quá ' + dk.khe + ' cm).', 'The smallest gap to the car ahead was ' + be + ' cm (needs at most ' + dk.khe + ' cm).') };
     }
   };
 
