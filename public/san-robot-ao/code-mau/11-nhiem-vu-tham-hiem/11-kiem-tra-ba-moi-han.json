@@ -1,0 +1,120 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/11-kiem-tra-ba-moi-han",
+  "tenXe": "Xe kiểm tra ống có cánh tay đo",
+  "giaiThichXe": "Cánh tay một đoạn ở mũi, động cơ cổng C nâng hạ, đầu tay mang nam châm điện làm đầu đo. Mắt dò line dưới mũi thấy vạch đen. Con quay giữ xe chạy thẳng cả lúc tới lẫn lúc lùi.",
+  "xe": {
+    "sa": [],
+    "duoi": [
+      {
+        "loai": "doLine",
+        "x": 0
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#f57c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      60
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          6
+        ],
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "<",
+            [
+              "sang",
+              "GIUA"
+            ],
+            50
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "goi",
+          "kiểm tra"
+        ]
+      ]
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "lui",
+          6
+        ],
+        [
+          "chayLui"
+        ],
+        [
+          "cho",
+          [
+            "<",
+            [
+              "sang",
+              "GIUA"
+            ],
+            50
+          ]
+        ],
+        [
+          "dung"
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "kiểm tra",
+      [
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "nghi",
+          1
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          60
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Nâng tay trước khi chạy. Ba lần: ra khỏi vạch cũ, chạy tới vạch kế, dừng, gọi khối \"kiểm tra\" (hạ tay, đợi 1 giây, nâng tay). Rồi chạy lùi qua ba vạch là về đúng vạch xuất phát.",
+  "sao": 3
+}
