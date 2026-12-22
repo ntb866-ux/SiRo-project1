@@ -34,7 +34,9 @@
   //   Tham số dùng trong khối như một biến: ['bien', tên tham số]
   //   ['dongHo0'] đặt lại đồng hồ, ['dsMoi', tên] danh sách trống, ['dsThem', tên, giá trị] thêm vào cuối, ['moi', biến, tên danh sách, [...]] lặp qua từng mục
   //   ['dongCo', cổng, %] chạy động cơ ở cổng (bật nam châm), ['dongCoToi', cổng, %, độ] quay tới góc, ['dungDongCo', cổng]
-  // Giá trị: số, ['kc'] khoảng cách siêu âm, ['cham'] đang chạm, ['goc'] góc quay,
+  //   ['dsChen', tên, giá trị] chèn vào đầu danh sách, ['dsLap', tên, số mục, giá trị] danh sách gồm nhiều mục giống nhau,
+  //   ['dsDat', tên, vị trí, giá trị] thay mục ở vị trí đó (mục đầu tiên là số 0)
+  // Giá trị: số, ['ngauNhien', từ, đến] số nguyên ngẫu nhiên, ['dsLay', tên, vị trí] mục của danh sách, ['kc'] khoảng cách siêu âm, ['cham'] đang chạm, ['goc'] góc quay,
   //   ['sang', 'GIUA'|'TRAI'|'PHAI'] độ sáng phản xạ, ['mau', vị trí, 'BLACK'|…] thấy màu,
   //   ['dh'] đồng hồ (giây), ['bien', tên], ['<'|'>'|'=', a, b], ['+'|'-'|'*'|'/', a, b], ['va'|'hoac', a, b], ['khong', a]
   function xml(ds) {
@@ -66,6 +68,9 @@
         case 'sang': return '<block type="sra_do_sang"><field name="CAM_BIEN">' + (v[1] || 'GIUA') + '</field></block>';
         case 'mau': return '<block type="sra_mau_thay"><field name="CAM_BIEN">' + (v[1] || 'GIUA') + '</field><field name="color">' + v[2] + '</field></block>';
         case 'dh': return '<block type="sra_dong_ho"></block>';
+        case 'ngauNhien': return '<block type="math_random_int">' + vao('FROM', v[1]) + vao('TO', v[2]) + '</block>';
+        case 'dsLay': return '<block type="lists_getIndex"><mutation statement="false" at="true"></mutation><field name="MODE">GET</field><field name="WHERE">FROM_START</field>' +
+          '<value name="VALUE"><block type="variables_get">' + vBien(v[1]) + '</block></value>' + vao('AT', v[2]) + '</block>';
         case 'bien': return '<block type="variables_get">' + vBien(v[1]) + '</block>';
         case 'va': case 'hoac':
           return '<block type="logic_operation"><field name="OP">' + (v[0] == 'va' ? 'AND' : 'OR') + '</field>' +
@@ -114,6 +119,11 @@
         case 'dsMoi': return '<block type="variables_set">' + vBien(l[1]) + '<value name="VALUE"><block type="lists_create_with"><mutation items="0"></mutation></block></value>';
         case 'dsThem': return '<block type="lists_setIndex"><mutation at="false"></mutation><field name="MODE">INSERT</field><field name="WHERE">LAST</field>' +
           '<value name="LIST"><block type="variables_get">' + vBien(l[1]) + '</block></value>' + vao('TO', l[2]);
+        case 'dsChen': return '<block type="lists_setIndex"><mutation at="false"></mutation><field name="MODE">INSERT</field><field name="WHERE">FIRST</field>' +
+          '<value name="LIST"><block type="variables_get">' + vBien(l[1]) + '</block></value>' + vao('TO', l[2]);
+        case 'dsLap': return '<block type="variables_set">' + vBien(l[1]) + '<value name="VALUE"><block type="lists_repeat">' + vao('ITEM', l[3]) + vao('NUM', l[2]) + '</block></value>';
+        case 'dsDat': return '<block type="lists_setIndex"><mutation at="true"></mutation><field name="MODE">SET</field><field name="WHERE">FROM_START</field>' +
+          '<value name="LIST"><block type="variables_get">' + vBien(l[1]) + '</block></value>' + vao('AT', l[2]) + vao('TO', l[3]);
         case 'moi': return '<block type="controls_forEach">' + vBien(l[1]) + '<value name="LIST"><block type="variables_get">' + vBien(l[2]) + '</block></value><statement name="DO">' + chuoi(l[3]) + '</statement>';
         case 'dongCo': return '<block type="run_motor"><field name="port">' + l[1] + '</field><field name="unit">PERCENT</field>' + vao('speed', l[2]);
         case 'dongCoToi': return '<block type="run_motor_to"><field name="port">' + l[1] + '</field><field name="unit">PERCENT</field><field name="block">BLOCK</field>' + vao('speed', l[2]) + vao('degrees', l[3]);

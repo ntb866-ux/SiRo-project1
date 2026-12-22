@@ -105,6 +105,7 @@ Các loại điều kiện (`loai`) có sẵn, dùng được cả trong `mucTie
 | `oTrongVong` | `tam`, `banKinh` | Suốt lượt chạy (mọi khung hình), điểm giữa hai bánh xe không ra ngoài vòng tròn. |
 | `dungKhoi` | `khoi` (tên loại khối Blockly, chuỗi hoặc mảng), `toiThieu` (mặc định 1), `tenKhoi` (tên đọc, không bắt buộc) | Chương trình có ít nhất `toiThieu` khối thuộc các loại đó, ví dụ `["controls_repeat_ext", "controls_repeat"]` để bắt buộc dùng vòng lặp, `["sra_ha_but", "penDown"]` cho khối hạ bút. Viết Python thì không đạt. |
 | `veGiongMau` | `mau` (tên trong `hinhMau`), `saiSo` (cm, mặc định 4), `phu`, `chinhXac` (%, mặc định 90) | Nét bút vẽ trùng hình mẫu: ít nhất `phu` % chiều dài hình mẫu có nét vẽ đi qua (cách không quá `saiSo`), và ít nhất `chinhXac` % chiều dài nét vẽ nằm sát hình mẫu. Cách chấm: [bai-gyro-but-ve.md](bai-gyro-but-ve.md#cách-chấm-nét-vẽ-so-với-hình-mẫu). |
+| `bieuDoTanSuat` | `soLan`, `x0`, `buoc`, `y0`, `donVi`, `saiSo` (mặc định 2) | Chương trình gieo khối số ngẫu nhiên (1 đến 6) đúng `soLan` lần và bút vẽ sáu cột, cột của mặt k ở x = `x0` + (k − 1) × `buoc`, chân ở y = `y0`, cao bằng số lần ra mặt k × `donVi` cm. Mã: `core/xuc-xac.js`; bảng số đo có thêm dòng `soLanGieo`, `tanSuat`. |
 | `dungCamBien` | `toiThieu` | Chương trình khối dùng ít nhất `toiThieu` cảm biến màu khác nhau (giữa, trái, phải). Viết Python thì không đạt. |
 | `khoangCachCuoi` | `tu`, `den` (cm) | Lúc kết thúc, cảm biến khoảng cách (siêu âm) đo được trong khoảng `tu`…`den`. Số đo tính đúng như khối "khoảng cách (cm) đo bởi cảm biến siêu âm". |
 

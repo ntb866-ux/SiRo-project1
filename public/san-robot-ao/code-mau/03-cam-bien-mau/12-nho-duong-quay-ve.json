@@ -1,0 +1,128 @@
+{
+  "bai": "03-cam-bien-mau/12-nho-duong-quay-ve",
+  "tenXe": "Xe một cảm biến màu dưới gầm",
+  "giaiThichXe": "Một cảm biến màu dưới gầm, giữa hai bánh, nằm đúng trên thẻ khi xe dừng ở ngã tư. Con quay trên nắp giúp xe quay đúng góc, vì cả chuyến có chín lần quay và sai số cộng dồn.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dsMoi",
+      "duong"
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "di",
+          40
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "datBien",
+              "goc",
+              -90
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "mau",
+                "GIUA",
+                "GREEN"
+              ],
+              [
+                [
+                  "datBien",
+                  "goc",
+                  90
+                ]
+              ],
+              [
+                [
+                  "datBien",
+                  "goc",
+                  0
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "dsChen",
+          "duong",
+          [
+            "bien",
+            "goc"
+          ]
+        ],
+        [
+          "phai",
+          [
+            "bien",
+            "goc"
+          ]
+        ]
+      ]
+    ],
+    [
+      "di",
+      40
+    ],
+    [
+      "phai",
+      180
+    ],
+    [
+      "di",
+      40
+    ],
+    [
+      "moi",
+      "buoc",
+      "duong",
+      [
+        [
+          "trai",
+          [
+            "bien",
+            "buoc"
+          ]
+        ],
+        [
+          "di",
+          40
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Lúc đi: ở mỗi ngã tư, đổi màu thành góc quay, chèn góc đó vào đầu danh sách rồi mới quay. Lúc về: quay đầu, đi 40 cm về ngã tư gần nhất, rồi lấy từng góc trong danh sách ra và quay theo chiều ngược lại.",
+  "sao": 3
+}
