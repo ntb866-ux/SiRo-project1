@@ -103,6 +103,8 @@ Các loại điều kiện (`loai`) có sẵn, dùng được cả trong `mucTie
 | `vatTheNhacCao` | `vatThe`, `cao` | Có lúc vật thể được nhấc lên ít nhất `cao` cm so với lúc đầu. Dùng trong `sao`. |
 | `quangDuongToiDa` | `cm` | Tổng quãng đường robot đã đi không quá `cm`. Dùng khi chấm đường đi ngắn. Mã: `core/so-do-chuyen-dong.js`. |
 | `giuHuong` | `saiSo` (mặc định 10), `goc` (không bắt buộc) | Suốt lượt chạy (mọi khung hình), thân xe lệch khỏi hướng `goc` (không ghi thì hướng lúc xuất phát) không quá `saiSo` độ. Quay đi rồi quay về vẫn không đạt. Dùng cho bài xe mecanum (đi ngang, đi chéo mà không quay thân). Mã: `core/giu-huong.js`. |
+| `kiemTraBangTay` | `vatThe` (số hoặc mảng), `banKinh` (mặc định 5), `goc` (mặc định 10), `giay` (mặc định 0,8) | Với từng vật: xe đứng yên, hạ cánh tay một đoạn xuống ngay trên vật đủ `giay` giây. Đo xong vật đổi màu xanh lá. Mã: `core/kiem-tra-bang-tay.js`, bài `11-nhiem-vu-tham-hiem/11-kiem-tra-ba-moi-han`. |
+| `khongKeoLeTay` | `goc` (mặc định 30) | Lúc xe lăn bánh, cánh tay luôn nâng cao hơn `goc` độ. |
 | `vatTheRaKhoiVong` | `vatThe` (số thứ tự trong `vatThe` của bài, vật của phiên bản sân nối tiếp sau; số hoặc mảng), `tam` ([x, y], mặc định [0, 0]), `banKinh` | Lúc kết thúc, tâm vật cách `tam` xa hơn `banKinh` cm (bị đẩy ra khỏi võ đài). Vật đẩy được: `physicsOptions` là đối tượng có `mass`. Mã: `core/vat-the-day.js`. |
 | `diemToiThieu` | `diem` | Lúc kết thúc, tổng điểm theo trường `diemSo` ít nhất bằng `diem`. Mã: `core/diem-so.js`. |
 | `duoiKip` | `khe` | Trong lượt chạy có lúc khe hở giữa mũi xe và vật chuyển động đầu tiên (`chuyenDong`) không quá `khe` cm. Mã: `core/vat-chuyen-dong.js`. |
