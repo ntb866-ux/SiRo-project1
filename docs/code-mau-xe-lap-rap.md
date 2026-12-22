@@ -4894,6 +4894,331 @@ khi bắt đầu
 
 Mỗi vòng lặp quét một làn rồi dịch sang phải 9,5 cm. Năm làn phủ hết 48 cm bề rộng đường.
 
+## Chặng 13 · Thi túi đậu tự động
+
+### Mỗi chuyến một túi
+
+`15-thi-tui-dau/01-moi-chuyen-mot-tui` · sân `tui-dau-o-san` · code mẫu đạt **3 sao** · 20 khối
+
+**Xe: Xe chở túi có nam châm điện.** con quay trên nắp.
+
+Thanh trượt ở mũi mang nam châm điện: động cơ C đưa lên xuống, cổng D cấp điện. Túi đậu có miếng sắt mỏng bên trong nên nam châm hút được.
+
+```
+khi bắt đầu
+    đặt tốc độ 100 %
+    quay động cơ C tới 500 độ, tốc độ 100 %
+    đặt quãng = 42
+    lặp lại 4 lần
+        đi tới 20 cm
+        quay động cơ C tới 360 độ, tốc độ 100 %
+        chạy động cơ D ở 100 %
+        quay động cơ C tới 500 độ, tốc độ 100 %
+        đi lùi 20 cm
+        quay trái 90 độ
+        đi tới quãng cm
+        quay động cơ C tới 360 độ, tốc độ 100 %
+        dừng động cơ D
+        chờ 0,3 giây
+        quay động cơ C tới 500 độ, tốc độ 100 %
+        đi lùi quãng cm
+        quay phải 90 độ
+        thay đổi quãng thêm -6
+```
+
+Mỗi vòng lặp là một chuyến và kết thúc ở đúng chỗ xuất phát. Biến "quãng" bắt đầu từ 42, mỗi chuyến bớt 6, nên túi sau nằm ngay trước túi trước.
+
+### Bậc cao trước
+
+`15-thi-tui-dau/02-bac-cao-truoc` · sân `tui-dau-kim-tu-thap` · code mẫu đạt **3 sao** · 27 khối
+
+**Xe: Xe lên bậc có nam châm điện.** con quay trên nắp.
+
+Thanh trượt ở mũi mang nam châm điện: động cơ C đưa lên xuống, cổng D cấp điện. Túi đậu có miếng sắt mỏng bên trong nên nam châm hút được. Con quay giúp quay đúng góc tới từng bậc.
+
+```
+khi bắt đầu
+    đặt tốc độ 100 %
+    quay động cơ C tới 500 độ, tốc độ 100 %
+    đặt bậc = 4
+    lặp lại 3 lần
+        đi tới 20 cm
+        quay động cơ C tới 360 độ, tốc độ 100 %
+        chạy động cơ D ở 100 %
+        quay động cơ C tới 850 độ, tốc độ 100 %
+        đi lùi 20 cm
+        quay phải (60 + (40 * bậc)) độ
+        đi tới 20 cm
+        quay động cơ C tới (355 + (115 * bậc)) độ, tốc độ 100 %
+        dừng động cơ D
+        chờ 0,3 giây
+        quay động cơ C tới 850 độ, tốc độ 100 %
+        đi lùi 20 cm
+        quay trái (60 + (40 * bậc)) độ
+        thay đổi bậc thêm -1
+```
+
+Biến "bậc" đi 4, 3, 2: làm việc nhiều điểm trước. Hai công thức đổi số bậc thành góc quay của xe và góc của động cơ C.
+
+### Đúng màu, đúng tháp
+
+`15-thi-tui-dau/03-dung-mau-dung-thap` · sân `tui-dau-ba-thap` · code mẫu đạt **3 sao** · 31 khối
+
+**Xe: Xe nhìn màu có nam châm điện.** con quay trên nắp.
+
+Thanh trượt ở mũi mang nam châm điện: động cơ C đưa lên xuống, cổng D cấp điện. Túi đậu có miếng sắt mỏng bên trong nên nam châm hút được. Cảm biến màu ở đầu cần nhìn thẳng xuống túi.
+
+```
+khi bắt đầu
+    đặt tốc độ 100 %
+    quay động cơ C tới 420 độ, tốc độ 100 %
+    lặp lại 3 lần
+        đi tới 18 cm
+        nếu mắt giữa thấy RED thì
+            đặt góc = 120
+            đặt cao = 700
+        không thì
+            nếu mắt giữa thấy BLUE thì
+                đặt góc = 240
+                đặt cao = 700
+            không thì
+                đặt góc = 180
+                đặt cao = 815
+        đi tới 2 cm
+        quay động cơ C tới 360 độ, tốc độ 100 %
+        chạy động cơ D ở 100 %
+        quay động cơ C tới 850 độ, tốc độ 100 %
+        đi lùi 20 cm
+        quay phải góc độ
+        đi tới 20 cm
+        quay động cơ C tới cao độ, tốc độ 100 %
+        dừng động cơ D
+        chờ 0,3 giây
+        quay động cơ C tới 850 độ, tốc độ 100 %
+        đi lùi 20 cm
+        quay trái góc độ
+        quay động cơ C tới 420 độ, tốc độ 100 %
+```
+
+Hai khối "nếu" đổi màu túi thành hai con số: góc quay và độ cao. Phần lấy, chở, đặt và quay về dùng chung cho mọi màu.
+
+### Còn kịp một chuyến nữa không?
+
+`15-thi-tui-dau/04-con-kip-mot-chuyen-khong` · sân `tui-dau-canh-gio` · code mẫu đạt **3 sao** · 27 khối
+
+**Xe: Xe canh giờ có nam châm điện.** con quay trên nắp.
+
+Thanh trượt ở mũi mang nam châm điện: động cơ C đưa lên xuống, cổng D cấp điện. Túi đậu có miếng sắt mỏng bên trong nên nam châm hút được. Cảm biến màu ở đầu cần cho biết túi đã được đặt vào vùng nạp chưa.
+
+```
+khi bắt đầu
+    đặt lại đồng hồ về 0
+    đặt tốc độ 100 %
+    quay động cơ C tới 420 độ, tốc độ 100 %
+    đặt góc = 120
+    lặp đến khi (đồng hồ (giây) > 72)
+        đi tới 18 cm
+        chờ đến khi mắt giữa thấy RED
+        đi tới 2 cm
+        quay động cơ C tới 360 độ, tốc độ 100 %
+        chạy động cơ D ở 100 %
+        quay động cơ C tới 850 độ, tốc độ 100 %
+        đi lùi 20 cm
+        quay phải góc độ
+        đi tới 20 cm
+        quay động cơ C tới 700 độ, tốc độ 100 %
+        dừng động cơ D
+        chờ 0,3 giây
+        quay động cơ C tới 850 độ, tốc độ 100 %
+        đi lùi 20 cm
+        quay trái góc độ
+        quay động cơ C tới 420 độ, tốc độ 100 %
+        thay đổi góc thêm 30
+```
+
+Vòng lặp chỉ bắt đầu một chuyến mới khi đồng hồ chưa quá 72 giây, tức là còn ít nhất 33 giây, đủ cho chuyến chậm nhất. Khối "chờ đến khi" đợi người nạp đặt túi.
+
+## Chặng 14 · Luyện đề MakeX
+
+### Phát vòng từ chồng vòng
+
+`16-luyen-de-makex/2026-i1-phat-vong-tu-chong` · sân `makex-2026-chong-vong` · code mẫu đạt **3 sao** · 27 khối
+
+**Xe: Xe đưa thư có nam châm điện.** con quay trên nắp.
+
+Thanh trượt ở mũi mang nam châm điện, động cơ C đưa lên xuống, cổng D cấp điện cho nam châm. Con quay giúp quay đúng hướng từng góc sân.
+
+```
+khi bắt đầu
+    quay động cơ C tới 850 độ, tốc độ 60 %
+    đặt i = 1
+    lặp lại 4 lần
+        đi tới 23 cm
+        quay động cơ C tới (870 - (200 * i)) độ, tốc độ 60 %
+        chạy động cơ D ở 100 %
+        chờ 0,5 giây
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi lùi 23 cm
+        quay phải ((90 * i) - 45) độ
+        đi tới 50 cm
+        quay động cơ C tới 80 độ, tốc độ 60 %
+        dừng động cơ D
+        chờ 0,5 giây
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi lùi 50 cm
+        quay trái ((90 * i) - 45) độ
+        thay đổi i thêm 1
+```
+
+Biến i là lượt lấy. Mỗi lượt chồng thấp đi một vòng nên góc C giảm 200, còn khu phát nằm xa thêm 90° nên góc quay tăng 90.
+
+### Giải mã địa chỉ gói tin
+
+`16-luyen-de-makex/2026-i2-giai-ma-dia-chi` · sân `makex-2026-ma-dich` · code mẫu đạt **3 sao** · 52 khối
+
+**Xe: Xe đưa thư: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa nằm trên mũi, nhìn chúc xuống nên thấy thẻ khóa và gói tin trước khi lồng trùm lên.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đặt ô = 0
+    đặt cột = 1
+    đi tới 24 cm
+    đọc số
+    đặt khóa = số
+    đi lùi 24 cm
+    lặp lại 3 lần
+        tới cột (cột)
+        đi tới 24 cm
+        đọc số
+        đi tới 9 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 33 cm
+        đặt hộp = (số - khóa)
+        nếu (hộp < 0) thì
+            thay đổi hộp thêm 4
+        tới cột (hộp)
+        quay phải 180 độ
+        đi tới 36 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 36 cm
+        quay phải 180 độ
+        thay đổi cột thêm 1
+    định nghĩa khối đọc số
+        nếu mắt giữa thấy RED thì
+            đặt số = 0
+        không thì
+            nếu mắt giữa thấy YELLOW thì
+                đặt số = 1
+            không thì
+                nếu mắt giữa thấy GREEN thì
+                    đặt số = 2
+                không thì
+                    đặt số = 3
+    định nghĩa khối tới cột (n)
+        quay phải 90 độ
+        đi tới (40 * (n - ô)) cm
+        quay trái 90 độ
+        đặt ô = n
+```
+
+Khối "đọc số" đổi màu thành số từ 0 đến 3. Đọc thẻ khóa một lần, rồi với mỗi gói lấy số của gói trừ khóa, âm thì cộng 4, ra số hộp thư.
+
+### Quay kim giải mã
+
+`16-luyen-de-makex/2026-s1-quay-kim-giai-ma` · sân `makex-2026-kim-giai-ma` · code mẫu đạt **3 sao** · 18 khối
+
+**Xe: Xe quay kim có mắt màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Cảm biến màu dưới gầm đọc thẻ ngay chỗ xuất phát. Con quay hồi chuyển đo góc xe đã quay, cũng là góc của kim. Mũi phẳng đẩy kim.
+
+```
+khi bắt đầu
+    đặt tốc độ 40 %
+    nếu mắt giữa thấy RED thì
+        đặt góc = 90
+    không thì
+        nếu mắt giữa thấy GREEN thì
+            đặt góc = 180
+        không thì
+            đặt góc = 270
+    đi tới 20 cm
+    đặt lại góc quay
+    chạy bánh trái 34 % bánh phải 20 %
+    chờ đến khi (góc quay > (góc - 5))
+    dừng lại
+    đi lùi 15 cm
+```
+
+Đọc thẻ và cất góc vào biến. Bánh trái nhanh gấp 1,7 lần bánh phải nên xe chạy đúng vòng tròn 22 cm, chờ con quay đo đủ góc thì dừng và lùi ra.
+
+### Đổi chỗ khối dữ liệu
+
+`16-luyen-de-makex/2026-s2-doi-cho-khoi-du-lieu` · sân `makex-2026-doi-khoi` · code mẫu đạt **3 sao** · 37 khối
+
+**Xe: Xe chuyển khối có nam châm điện.** con quay trên nắp.
+
+Thanh trượt ở mũi mang nam châm điện, động cơ C đưa lên xuống, cổng D cấp điện cho nam châm. Con quay giúp quay đúng 90°.
+
+```
+khi bắt đầu
+    đặt tốc độ 70 %
+    quay động cơ C tới 850 độ, tốc độ 60 %
+    đặt ô = 0
+    chuyển (0; 2)
+    chuyển (3; 0)
+    chuyển (1; 3)
+    chuyển (4; 1)
+    chuyển (2; 4)
+    định nghĩa khối chuyển (từ, đến)
+        quay phải 90 độ
+        đi tới (30 * (từ - ô)) cm
+        quay trái 90 độ
+        đặt ô = từ
+        đi tới 30 cm
+        quay động cơ C tới 360 độ, tốc độ 60 %
+        chạy động cơ D ở 100 %
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi lùi 30 cm
+        quay phải 90 độ
+        đi tới (30 * (đến - ô)) cm
+        quay trái 90 độ
+        đặt ô = đến
+        đi tới 30 cm
+        quay động cơ C tới 360 độ, tốc độ 60 %
+        dừng động cơ D
+        chờ 0,5 giây
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi lùi 30 cm
+```
+
+Khối "chuyển (từ, đến)" lấy khối ở ô "từ", đặt vào ô "đến". Khối đỏ đầu tiên ra ô tạm số 2, sau đó mỗi lần chuyển lấp đúng ô vừa trống.
+
+### Ba mươi giây tự động
+
+`16-luyen-de-makex/2026-x1-ba-muoi-giay-tu-dong` · sân `makex-2026-30-giay` · code mẫu đạt **3 sao** · 8 khối
+
+**Xe: Xe đẩy vệ tinh mũi phẳng.** con quay trên nắp.
+
+Mũi xe phẳng đẩy vệ tinh đi thẳng. Con quay giúp quay đúng 60° và 120°.
+
+```
+khi bắt đầu
+    đi tới 65 cm
+    đi lùi 65 cm
+    quay phải 60 độ
+    đi tới 25 cm
+    đi lùi 25 cm
+    quay phải 120 độ
+    đi tới 30 cm
+    đi lùi 30 cm
+```
+
+Ba vệ tinh có điểm trên giây cao nhất là vàng, xanh lá, xanh dương, tổng 80 điểm. Hướng của chúng là 0°, 60°, 180° nên xe chỉ quay về một phía.
+
 ## Chặng 16 · Luyện đề RoboCupJunior
 
 ### Hai dấu xanh: quay đầu!
