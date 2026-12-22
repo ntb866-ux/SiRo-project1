@@ -1,0 +1,553 @@
+{
+  "tieuDe": "Xếp nốt nhạc lên khuông",
+  "tieuDeEn": "Put the notes on the staff",
+  "thuTu": 820,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2026-khuong-nhac",
+  "anhBai": "san/wro-2026-khuong-nhac/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -60,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt đỏ",
+          "tenEn": "red note"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt vàng",
+          "tenEn": "yellow note"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt xanh lá",
+          "tenEn": "green note"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt xanh dương",
+          "tenEn": "blue note"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt đỏ",
+          "tenEn": "red note"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt vàng",
+          "tenEn": "yellow note"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt xanh lá",
+          "tenEn": "green note"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt xanh dương",
+          "tenEn": "blue note"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt đỏ",
+          "tenEn": "red note"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt vàng",
+          "tenEn": "yellow note"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt xanh lá",
+          "tenEn": "green note"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt xanh dương",
+          "tenEn": "blue note"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt đỏ",
+          "tenEn": "red note"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt vàng",
+          "tenEn": "yellow note"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt xanh lá",
+          "tenEn": "green note"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "nốt xanh dương",
+          "tenEn": "blue note"
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "o1": {
+      "x": -60,
+      "y": -50,
+      "rong": 18,
+      "dai": 18,
+      "ten": "ô đỏ",
+      "tenEn": "red square",
+      "an": true
+    },
+    "o2": {
+      "x": -20,
+      "y": -50,
+      "rong": 18,
+      "dai": 18,
+      "ten": "ô vàng",
+      "tenEn": "yellow square",
+      "an": true
+    },
+    "o3": {
+      "x": 20,
+      "y": -50,
+      "rong": 18,
+      "dai": 18,
+      "ten": "ô xanh lá",
+      "tenEn": "green square",
+      "an": true
+    },
+    "o4": {
+      "x": 60,
+      "y": -50,
+      "rong": 18,
+      "dai": 18,
+      "ten": "ô xanh dương",
+      "tenEn": "blue square",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": 0,
+      "vung": "o1",
+      "diem": 20
+    },
+    {
+      "vatThe": 1,
+      "vung": "o2",
+      "diem": 20
+    },
+    {
+      "vatThe": 2,
+      "vung": "o3",
+      "diem": 20
+    },
+    {
+      "vatThe": 3,
+      "vung": "o4",
+      "diem": 20
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Bài hát có bốn nốt nhạc màu, nhưng chúng bị xáo trộn! Hãy đưa **mỗi nốt** từ hàng trên xuống **ô cùng màu** trên khuông nhạc ở hàng dưới. Mỗi nốt đúng ô được **20 điểm**.\n\nMỗi lần bấm Chạy, bốn nốt lại **đổi chỗ**. Bốn ô trên khuông thì không đổi. Từ trái sang phải: **đỏ** (cột 0), **vàng** (cột 1), **xanh lá** (cột 2), **xanh dương** (cột 3).\n\n**Số đo**: các cột cách nhau **40 cm**. Xe đứng ở lối giữa, ngay cột 0. Hàng nốt nhạc cách lối giữa **50 cm** về phía trước, khuông nhạc cách **50 cm** về phía sau.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay nhìn chúc xuống: đi tới **24 cm** thì nó thấy rõ màu nốt nhạc, đi thêm **9 cm** thì nốt nằm gọn trong lồng.",
+  "nguyenLi": "**Vị trí là một con số.** Đánh số bốn cột 0, 1, 2, 3 như trên trục số. Đi từ cột *ô* tới cột *n* thì độ dời là **n − ô** cột, mỗi cột 40 cm. Kết quả **dương** là sang phải, **âm** là sang trái, bằng **0** là đứng yên. Khối \"đi tới\" nhận số âm thì xe lùi, nên một công thức 40 × (n − ô) dùng cho mọi trường hợp.\n\n**Cảm biến màu làm việc thế nào?** Nó chiếu ánh sáng trắng rồi đo phần đỏ, lục, lam dội về. Vật đỏ hấp thụ lục và lam, chỉ phản xạ đỏ. Vật vàng phản xạ cả đỏ lẫn lục.\n\n**Đổi màu thành số.** Bốn khối \"nếu\" biến màu đọc được thành số cột đích. Từ đó về sau chương trình chỉ làm toán với con số, không cần nhớ màu nữa. Nhờ vậy 24 cách xáo trộn đều dùng chung một chương trình.\n\nNói với học sinh: bạn đang ở tầng 3 và muốn xuống tầng 1. Lấy 1 − 3 = −2: đi 2 tầng, dấu trừ nghĩa là đi xuống.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 40,
+      "moTa": "Ít nhất hai nốt đúng ô màu (40 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ít nhất hai nốt đúng ô màu"
+    },
+    {
+      "moTa": "Cả bốn nốt đúng ô màu",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 80,
+          "moTa": "Cả bốn nốt đúng ô màu (80 điểm)"
+        }
+      ]
+    },
+    {
+      "moTa": "Cả bốn nốt đúng, có vòng lặp và khối tự tạo, trong 210 giây",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 80,
+          "moTa": "Cả bốn nốt đúng ô màu (80 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "tự tạo",
+          "tenKhoiEn": "your own block"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 210
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm một nốt trước: tới gần, đọc màu, lấy vào lồng, lùi về lối giữa. Giờ xe cần biết điều gì để đi tiếp?",
+    {
+      "noiDung": "Lấy nốt: giơ lồng, đi 24, đọc màu, đi 9, hạ lồng, lùi 33. Đặt nốt: quay phải 180, đi 36, giơ lồng, lùi 36, quay phải 180.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Dùng bốn khối nếu để đặt biến **đích**: đỏ là 0, vàng là 1, xanh lá là 2, xanh dương là 3. Dùng biến **ô** nhớ xe đang ở cột nào.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Khối **tới cột (n)**: quay phải 90, đi **40 × (n − ô)**, quay trái 90, đặt ô = n. Vòng lặp 4 lần: tới cột (cột), lấy nốt, tới cột (đích), đặt nốt, tăng cột thêm 1.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 260
+}

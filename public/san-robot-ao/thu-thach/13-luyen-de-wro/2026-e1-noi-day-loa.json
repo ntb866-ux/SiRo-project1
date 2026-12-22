@@ -1,0 +1,235 @@
+{
+  "tieuDe": "Nối dây loa cho sân khấu",
+  "tieuDeEn": "Wire up the stage speakers",
+  "thuTu": 810,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2026-san-khau",
+  "anhBai": "san/wro-2026-san-khau/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -45,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        70,
+        -45,
+        1.5
+      ],
+      "size": [
+        3,
+        4.6
+      ],
+      "color": "#E11D48",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cuộn dây phải",
+      "tenEn": "right cable"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -70,
+        -45,
+        1.5
+      ],
+      "size": [
+        3,
+        4.6
+      ],
+      "color": "#0EA5E9",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cuộn dây trái",
+      "tenEn": "left cable"
+    },
+    {
+      "type": "box",
+      "position": [
+        66,
+        40,
+        10.0
+      ],
+      "size": [
+        12,
+        10,
+        20
+      ],
+      "color": "#1F2937",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "loa phải",
+      "tenEn": "right speaker"
+    },
+    {
+      "type": "box",
+      "position": [
+        -66,
+        40,
+        10.0
+      ],
+      "size": [
+        12,
+        10,
+        20
+      ],
+      "color": "#1F2937",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "loa trái",
+      "tenEn": "left speaker"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        40,
+        5.0
+      ],
+      "size": [
+        16,
+        10,
+        10
+      ],
+      "color": "#374151",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "ampli",
+      "tenEn": "amplifier"
+    }
+  ],
+  "vung": {
+    "phai": {
+      "x": 35,
+      "y": 40,
+      "rong": 14,
+      "dai": 14,
+      "ten": "ô xám bên phải",
+      "tenEn": "right grey square",
+      "an": true
+    },
+    "trai": {
+      "x": -35,
+      "y": 40,
+      "rong": 14,
+      "dai": 14,
+      "ten": "ô xám bên trái",
+      "tenEn": "left grey square",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": 0,
+      "vung": "phai",
+      "diem": 15
+    },
+    {
+      "vatThe": 1,
+      "vung": "trai",
+      "diem": 15
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Buổi diễn sắp bắt đầu mà loa chưa có dây! Hãy mang **hai cuộn dây** vào hai **ô xám** nằm giữa ampli và loa. Mỗi cuộn đặt đúng ô được **15 điểm**. Đừng đụng vào **loa** và **ampli**.\n\nCuộn **đỏ** nằm bên phải, đặt vào ô xám bên phải. Cuộn **xanh** nằm bên trái, đặt vào ô xám bên trái.\n\n**Số đo** (tính từ chỗ xe đứng): cuộn dây ở ngang xe, cách **70 cm**. Ô xám cách trục giữa sân **35 cm** và cao hơn hàng xe **85 cm**.\n\nXe có **cánh tay mang lồng**, động cơ cổng **C**: quay tới góc **80** là giơ lên, góc **0** là hạ xuống trùm lấy cuộn dây. Tâm lồng ở trước trục bánh xe **17 cm**.\n\nHai bên sân khấu giống nhau như soi gương. Bạn có phải viết hai lần không?",
+  "nguyenLi": "Sân khấu có **trục đối xứng** là đường dọc giữa sân. Phép đối xứng trục giữ nguyên mọi **độ dài** nhưng **đổi chiều quay**: quay phải soi gương thành quay trái. Vì vậy đường đi bên trái có cùng các số xentimét với bên phải, chỉ các góc quay đổi dấu.\n\nDùng một biến **bên** bằng 1 hoặc −1. Khối \"quay phải 90 × bên\" quay phải khi bên = 1. Khi bên = −1, nó quay phải −90°, tức là quay trái 90°. Hết một bên thì nhân biến với −1.\n\n**Vì sao phải trừ 17 cm?** Vị trí xe tính ở trục bánh, còn cuộn dây nằm trong lồng, trước trục 17 cm. Muốn lồng tới 70 cm thì trục chỉ đi 70 − 17 = **53 cm**. Muốn cuộn dây lên cao 85 cm thì trục đi 85 − 17 = **68 cm**.\n\nNgoài đời, dây loa nối thành mạch kín cho **dòng điện** từ ampli chạy qua cuộn dây trong loa. Cuộn dây nằm trong từ trường nên bị lực từ đẩy ra hút vào, làm rung màng loa và phát ra âm thanh.\n\nNói với học sinh: đứng trước gương, bạn giơ tay phải thì người trong gương giơ tay bên kia. Tay giơ cao bằng nhau, chỉ khác bên.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 15,
+      "moTa": "Đặt đúng ít nhất một cuộn dây (15 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đặt đúng ít nhất một cuộn dây"
+    },
+    {
+      "moTa": "Đặt đúng cả hai, loa và ampli còn nguyên chỗ",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 30,
+          "moTa": "Đặt đúng cả hai cuộn dây (30 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Đặt đúng cả hai, chỉ viết một lần cho hai bên (vòng lặp), tối đa 18 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 30,
+          "moTa": "Đặt đúng cả hai cuộn dây (30 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 18
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm bên phải trước. Kể bằng lời: quay sang cuộn dây, tới gần, hạ lồng, kéo về, quay lên, đẩy tới ô xám, giơ lồng.",
+    {
+      "noiDung": "Bên phải: giơ lồng; quay phải 90; đi 53; hạ lồng; lùi 18; quay trái 90; đi 68; giơ lồng; lùi 68. Vì sao lùi 18? Vì 53 − 18 = 35, đúng cột của ô xám.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Về chỗ cũ: quay trái 90, đi 35, quay phải 90. Xe lại đứng y như lúc đầu, nên bên trái chỉ cần đổi chiều mọi góc quay.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đặt biến **bên** = 1. **Lặp 2 lần**: mọi số 90 thay bằng **90 × bên**, cuối vòng lặp đặt bên = −1 × bên.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 120
+}

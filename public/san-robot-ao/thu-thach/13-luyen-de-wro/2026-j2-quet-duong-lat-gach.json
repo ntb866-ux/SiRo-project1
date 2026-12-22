@@ -1,0 +1,1197 @@
+{
+  "tieuDe": "Quét đường lát gạch cổ",
+  "tieuDeEn": "Sweep the old brick road",
+  "thuTu": 870,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Junior 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2026-duong-gach",
+  "anhBai": "san/wro-2026-duong-gach/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -19,
+    "y": -54,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        35,
+        0,
+        3.0
+      ],
+      "size": [
+        2,
+        30,
+        6
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "rào đỏ",
+      "tenEn": "red barrier"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        58,
+        3.0
+      ],
+      "size": [
+        44,
+        2,
+        6
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "rào trắng",
+      "tenEn": "white barrier"
+    },
+    {
+      "type": "box",
+      "position": [
+        -36,
+        20,
+        4.0
+      ],
+      "size": [
+        4,
+        4,
+        8
+      ],
+      "color": "#16A34A",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "chim vẹt đá",
+      "tenEn": "stone parrot"
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -10.5,
+            2.9,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 1",
+          "tenEn": "dirt clump 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            5.0,
+            -17.2,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 2",
+          "tenEn": "dirt clump 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            -19.5,
+            15.2,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 3",
+          "tenEn": "dirt clump 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            -9.6,
+            -10.2,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 4",
+          "tenEn": "dirt clump 4"
+        },
+        {
+          "type": "box",
+          "position": [
+            19.8,
+            -0.2,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 5",
+          "tenEn": "dirt clump 5"
+        },
+        {
+          "type": "box",
+          "position": [
+            5.4,
+            16.5,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 6",
+          "tenEn": "dirt clump 6"
+        },
+        {
+          "type": "box",
+          "position": [
+            10.3,
+            4.8,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 7",
+          "tenEn": "dirt clump 7"
+        },
+        {
+          "type": "box",
+          "position": [
+            -7.9,
+            -18.7,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 8",
+          "tenEn": "dirt clump 8"
+        },
+        {
+          "type": "box",
+          "position": [
+            -4.2,
+            13.6,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 9",
+          "tenEn": "dirt clump 9"
+        },
+        {
+          "type": "box",
+          "position": [
+            15.2,
+            -15.9,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 10",
+          "tenEn": "dirt clump 10"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -1.9,
+            3.5,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 1",
+          "tenEn": "dirt clump 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            17.0,
+            -0.4,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 2",
+          "tenEn": "dirt clump 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.6,
+            1.5,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 3",
+          "tenEn": "dirt clump 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            5.2,
+            13.3,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 4",
+          "tenEn": "dirt clump 4"
+        },
+        {
+          "type": "box",
+          "position": [
+            -16.2,
+            -7.3,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 5",
+          "tenEn": "dirt clump 5"
+        },
+        {
+          "type": "box",
+          "position": [
+            -16.4,
+            14.0,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 6",
+          "tenEn": "dirt clump 6"
+        },
+        {
+          "type": "box",
+          "position": [
+            7.7,
+            -18.2,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 7",
+          "tenEn": "dirt clump 7"
+        },
+        {
+          "type": "box",
+          "position": [
+            19.3,
+            20.5,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 8",
+          "tenEn": "dirt clump 8"
+        },
+        {
+          "type": "box",
+          "position": [
+            -13.7,
+            -19.4,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 9",
+          "tenEn": "dirt clump 9"
+        },
+        {
+          "type": "box",
+          "position": [
+            -1.7,
+            -8.3,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 10",
+          "tenEn": "dirt clump 10"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            9.9,
+            -11.5,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 1",
+          "tenEn": "dirt clump 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -11.8,
+            5.2,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 2",
+          "tenEn": "dirt clump 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            -17.7,
+            12.6,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 3",
+          "tenEn": "dirt clump 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            7.3,
+            1.1,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 4",
+          "tenEn": "dirt clump 4"
+        },
+        {
+          "type": "box",
+          "position": [
+            5.4,
+            20.1,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 5",
+          "tenEn": "dirt clump 5"
+        },
+        {
+          "type": "box",
+          "position": [
+            19.5,
+            -2.8,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 6",
+          "tenEn": "dirt clump 6"
+        },
+        {
+          "type": "box",
+          "position": [
+            13.8,
+            13.0,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 7",
+          "tenEn": "dirt clump 7"
+        },
+        {
+          "type": "box",
+          "position": [
+            18.9,
+            -18.8,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 8",
+          "tenEn": "dirt clump 8"
+        },
+        {
+          "type": "box",
+          "position": [
+            -5.4,
+            14.8,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 9",
+          "tenEn": "dirt clump 9"
+        },
+        {
+          "type": "box",
+          "position": [
+            -18.8,
+            20.7,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 10",
+          "tenEn": "dirt clump 10"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -1.7,
+            16.9,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 1",
+          "tenEn": "dirt clump 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -18.7,
+            -8.1,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 2",
+          "tenEn": "dirt clump 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            18.5,
+            7.9,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 3",
+          "tenEn": "dirt clump 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            15.2,
+            -1.5,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 4",
+          "tenEn": "dirt clump 4"
+        },
+        {
+          "type": "box",
+          "position": [
+            -18.9,
+            17.6,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 5",
+          "tenEn": "dirt clump 5"
+        },
+        {
+          "type": "box",
+          "position": [
+            -14.8,
+            6.9,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 6",
+          "tenEn": "dirt clump 6"
+        },
+        {
+          "type": "box",
+          "position": [
+            4.8,
+            -0.7,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 7",
+          "tenEn": "dirt clump 7"
+        },
+        {
+          "type": "box",
+          "position": [
+            18.5,
+            -12.6,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 8",
+          "tenEn": "dirt clump 8"
+        },
+        {
+          "type": "box",
+          "position": [
+            4.2,
+            -15.2,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 9",
+          "tenEn": "dirt clump 9"
+        },
+        {
+          "type": "box",
+          "position": [
+            15.1,
+            15.4,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#3F2A1D",
+          "physicsOptions": {
+            "mass": 10,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục đất 10",
+          "tenEn": "dirt clump 10"
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "duong": {
+      "x": 0,
+      "y": 0,
+      "rong": 48,
+      "dai": 60,
+      "ten": "đường lát gạch",
+      "tenEn": "brick road",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "vung": "duong",
+      "ngoai": true,
+      "diem": 2
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Con đường lát gạch cổ bị **mười cục đất** phủ lên. Hãy dùng **mũi xe** đẩy hết đất ra khỏi khu gạch (viền hồng). Mỗi cục ra khỏi đường được **2 điểm**.\n\nMỗi lần bấm Chạy, đất rơi ở **chỗ khác**, nên không thể nhắm từng cục. Phải tìm cách đi sao cho quét **hết mặt đường**.\n\nQuanh đường có **rào đỏ** (bên phải), **rào trắng** (phía trên) và **chim vẹt đá** (bên trái). Đừng làm chúng xê dịch.\n\n**Số đo**: đường rộng **48 cm**, dài **60 cm**. Xe đứng dưới mép trái của đường, trục bánh cách mép dưới **24 cm**. Mũi xe ở trước trục bánh **13 cm** và quét được một vệt rộng khoảng **10 cm**.",
+  "nguyenLi": "**Quét phủ kín.** Không biết đất ở đâu thì chia mặt đường thành các **làn** song song rồi đi hết từng làn. Cách này chắc chắn không sót, dù đất rơi thế nào. Máy cắt cỏ và robot hút bụi đời mới cũng chạy như vậy.\n\n**Mấy làn là đủ?** Lấy bề rộng đường chia cho bề rộng vệt quét: 48 : 10 = 4,8. Phải làm tròn **lên** thành **5 làn**, vì 4 làn thì còn một dải chưa quét. Hai làn cách nhau hơi **ít hơn** 10 cm để vệt sau chồng lên vệt trước một chút.\n\n**Đẩy bao xa?** Cục đất chuyển động khi lực đẩy của mũi xe lớn hơn **ma sát** với mặt gạch. Xe dừng thì ma sát làm nó dừng gần như ngay. Vậy mũi xe phải đi quá mép trên một chút, nhưng đừng quá xa kẻo tới rào trắng.\n\nNói với học sinh: lau bảng thì bạn kéo khăn từng vệt sát nhau từ trái sang phải. Quẹt lung tung thì lâu hơn mà vẫn còn sót chữ.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 12,
+      "moTa": "Đẩy ít nhất sáu cục đất ra khỏi đường (12 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đẩy ít nhất sáu cục đất ra khỏi đường"
+    },
+    {
+      "moTa": "Sạch cả mười cục đất (20 điểm)",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 20
+        }
+      ]
+    },
+    {
+      "moTa": "Rào và chim vẹt còn nguyên chỗ, có vòng lặp, tối đa 7 khối",
+      "dieuKien": [
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 7
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Quét một làn trước: đi tới cho mũi xe vượt mép trên, rồi lùi về chỗ cũ. Trục bánh phải đi bao nhiêu xentimét?",
+    {
+      "noiDung": "Trục bánh cách mép dưới 24 cm, đường dài 60 cm, mũi xe nhô 13 cm: 24 + 60 − 13 = **71** cm là mũi vừa tới mép trên. Đi **72** cho chắc.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Sang làn kế tiếp: quay phải 90, đi **9,5**, quay trái 90. Đường rộng 48 cm thì cần mấy làn?",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "**Lặp lại 5 lần** { đi tới 72, lùi 72, quay phải 90, đi tới 9,5, quay trái 90 }.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 150
+}

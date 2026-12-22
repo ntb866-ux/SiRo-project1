@@ -5,6 +5,7 @@
 //   "diemSo": [ { "vatThe": [0, 1], "vung": "kho", "diem": 2 }, { "vatThe": 2, "vung": "kho", "diem": 5 } ]
 //       Mỗi vật có tâm nằm trong vùng thì được chừng đó điểm (số âm là bị trừ). Trong lượt chạy, khung đề
 //       bài hiện tổng điểm. "vatThe" là số thứ tự trong mảng "vatThe" của bài, vật của phiên bản sân nối sau.
+//       Thêm "ngoai": true thì tính ngược lại: vật nằm NGOÀI vùng mới được điểm (bài quét dọn).
 //
 // Điều kiện chấm:
 //   { "loai": "diemToiThieu", "diem": 8 }
@@ -25,7 +26,7 @@
       let v = (bai.vung || {})[d.vung];
       for (let i of [].concat(d.vatThe)) {
         let p = v && SRA.viTriVatThe(i);
-        if (p && SRA.trongVung(v, p.x, p.y)) tong += d.diem;
+        if (p && SRA.trongVung(v, p.x, p.y) != !!d.ngoai) tong += d.diem;
       }
     }
     return tong;

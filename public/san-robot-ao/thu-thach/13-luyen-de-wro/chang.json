@@ -1,0 +1,8 @@
+{
+  "thuTu": 130,
+  "ten": "Chặng 11 · Luyện đề WRO",
+  "tenEn": "Stage 11 · WRO practice",
+  "moTa": "Các bài lấy ý từ đề RoboMission của WRO (World Robot Olympiad) qua từng mùa, nhóm Elementary và Junior. Mỗi bài tách ra một nhiệm vụ để luyện riêng: gom đúng màu, đặt đúng ô, xếp chồng, quét dọn mà không đụng vật khác. Sân, đề và luật chấm là bản tự viết, không phải đề thi chính thức.",
+  "moTaEn": "Lessons inspired by the RoboMission games of WRO (World Robot Olympiad), season by season, Elementary and Junior groups. Each lesson trains one mission: sort by colour, place on target, stack, or sweep without disturbing other objects. Fields, briefs and scoring are our own, not the official rules.",
+  "moKhoaTuanTu": false
+}

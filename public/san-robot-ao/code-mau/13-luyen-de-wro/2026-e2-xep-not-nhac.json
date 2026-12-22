@@ -1,0 +1,216 @@
+{
+  "bai": "13-luyen-de-wro/2026-e2-xep-not-nhac",
+  "tenXe": "Xe xếp nốt nhạc: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa nằm trên mũi, nhìn chúc xuống nên thấy nốt nhạc trước khi lồng trùm lên.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#5e35b1"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "datBien",
+      "ô",
+      0
+    ],
+    [
+      "datBien",
+      "cột",
+      0
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "goi",
+          "tới cột",
+          [
+            "bien",
+            "cột"
+          ]
+        ],
+        [
+          "di",
+          24
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "datBien",
+              "đích",
+              0
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "mau",
+                "GIUA",
+                "YELLOW"
+              ],
+              [
+                [
+                  "datBien",
+                  "đích",
+                  1
+                ]
+              ],
+              [
+                [
+                  "neu",
+                  [
+                    "mau",
+                    "GIUA",
+                    "GREEN"
+                  ],
+                  [
+                    [
+                      "datBien",
+                      "đích",
+                      2
+                    ]
+                  ],
+                  [
+                    [
+                      "datBien",
+                      "đích",
+                      3
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "di",
+          9
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          33
+        ],
+        [
+          "goi",
+          "tới cột",
+          [
+            "bien",
+            "đích"
+          ]
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "di",
+          36
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          36
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "tangBien",
+          "cột",
+          1
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "tới cột",
+      [
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          [
+            "*",
+            40,
+            [
+              "-",
+              [
+                "bien",
+                "n"
+              ],
+              [
+                "bien",
+                "ô"
+              ]
+            ]
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "datBien",
+          "ô",
+          [
+            "bien",
+            "n"
+          ]
+        ]
+      ],
+      [
+        "n"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến \"cột\" là nốt đang lấy, \"đích\" là cột có màu đó, \"ô\" là cột xe đang đứng. Khối \"tới cột\" tính quãng đường bằng 40 × (n − ô), số âm thì xe lùi.",
+  "sao": 3
+}

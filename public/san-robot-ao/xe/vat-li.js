@@ -595,11 +595,38 @@ var SRAXeVatLi = (function() {
       nc.me.body.applyForce(fn, reln); nc.me.body.applyTorque(mn);
       [f, rel, mo, fn, reln, mn].forEach((x) => Ammo.destroy(x));
     }
+    // Vật thép nhẹ đã áp phẳng vào mặt hút thì dính chặt (lực hút lớn gấp nhiều lần trọng lượng). Để bộ giải tự
+    // cân lực hút với phản lực tiếp xúc thì vật rung, trôi ngang và nghiêng tới 25°. Vì vậy từ lúc áp phẳng, vật
+    // được dẫn theo đúng chỗ của nó so với nam châm bằng cách đặt vận tốc trước mỗi bước con. Bị vật khác chặn
+    // lại quá LECH_BUNG cm, hoặc ngắt điện, thì hết dính và trở về mô hình lực.
+    const LECH_BUNG = 0.4, TREO_TOI_DA = 0.1;              // cm; phần lực giữ được dùng để treo vật
+    function danTheo(nc, m, b, pMe, qMe, h) {
+      let g = nc.dinh, qd = Q.lienHop(qMe), pB = viTriVat(b), qB = docQuay(b);
+      if (!g || g.mesh !== m) {
+        nc.dinh = { mesh: m, p: Q.quay(qd, V.tru(pB, pMe)), q: Q.nhan(qd, qB) };
+        return true;
+      }
+      let dp = V.tru(V.cong(pMe, Q.quay(qMe, g.p)), pB);
+      if (V.dai(dp) > LECH_BUNG) { nc.dinh = null; return false; }
+      let dq = Q.nhan(Q.nhan(qMe, g.q), Q.lienHop(qB)), dau = dq[3] < 0 ? -2 : 2;
+      let v = bv(V.nhan(dp, 1 / h)), w = bv([dq[0] * dau / h, dq[1] * dau / h, dq[2] * dau / h]);
+      b.activate(); b.setLinearVelocity(v); b.setAngularVelocity(w);
+      let kl = m.physicsImpostor.mass, f = bv([0, kl * 981, 0]), fn = bv([0, -kl * 981, 0]), o = bv([0, 0, 0]);
+      let rel = bv(V.tru(pB, pMe));
+      b.applyForce(f, o); nc.me.body.applyForce(fn, rel);
+      [v, w, f, fn, o, rel].forEach((x) => Ammo.destroy(x));
+      return true;
+    }
+    // Mặt vật có đang áp phẳng vào mặt hút không (n: hướng hút)
+    function apPhang(b, n) {
+      let qB = docQuay(b);
+      return [[1, 0, 0], [0, 1, 0], [0, 0, 1]].some((t) => Math.abs(V.cham(Q.quay(qB, t), n)) > 0.998);
+    }
     if (this.namCham.length) this.truocBuoc.push(function(h) {
       if (self.thoiGian - lanQuet > 0.25) { quetVatTu(); lanQuet = self.thoiGian; }
       for (let nc of self.namCham) {
         nc.vatHut = [];
-        if (!nc.u) continue;
+        if (!nc.u) { nc.dinh = null; continue; }
         let qMe = docQuay(nc.me.body), pMe = viTriVat(nc.me.body);
         let mat = V.cong(pMe, Q.quay(qMe, V.tru(nc.moTa.vt, nc.me.com))), n = Q.quay(qMe, nc.moTa.huong);
         let F0 = nc.u * nc.u * NC.lucGiu;
@@ -615,6 +642,11 @@ var SRAXeVatLi = (function() {
           let dv = V.tru(mat, q), d = V.dai(dv);
           if (d > NC.tamXa || V.cham(V.nhan(dv, -1), n) < -0.3) continue;      // xa quá, hoặc vật ở sau mặt hút
           let F = F0 * Math.pow(NC.a / (NC.a + d), 4);
+          let daDinh = nc.dinh && nc.dinh.mesh === m;
+          if ((daDinh || (!nc.dinh && d < 0.12 && apPhang(b, n))) && m.physicsImpostor.mass * 981 < TREO_TOI_DA * F0 && danTheo(nc, m, b, pMe, qMe, h)) {
+            nc.vatHut.push({ mesh: m, d: d, F: m.physicsImpostor.mass * 981 });
+            continue;
+          }
           let huong = d > 0.05 ? V.nhan(dv, 1 / d) : V.nhan(n, -1);
           // Lực từ tăng rất nhanh khi khe hở nhỏ: trong một bước con không cho vật lao quá nửa khe hở còn lại
           // (không thì vật đâm vào mặt nam châm rồi bị bật ra). Áp sát thì lực chỉ vừa đủ giữ, tối đa bằng lực giữ thật.

@@ -1,0 +1,138 @@
+{
+  "bai": "13-luyen-de-wro/2026-e1-noi-day-loa",
+  "tenXe": "Xe kéo dây có lồng trên cánh tay",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C nâng hạ. Con quay giúp quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long"
+    },
+    "son": {
+      "khung": "#8e24aa"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      60
+    ],
+    [
+      "datBien",
+      "bên",
+      1
+    ],
+    [
+      "lap",
+      2,
+      [
+        [
+          "phai",
+          [
+            "*",
+            90,
+            [
+              "bien",
+              "bên"
+            ]
+          ]
+        ],
+        [
+          "di",
+          53
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          18
+        ],
+        [
+          "trai",
+          [
+            "*",
+            90,
+            [
+              "bien",
+              "bên"
+            ]
+          ]
+        ],
+        [
+          "di",
+          68
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          68
+        ],
+        [
+          "trai",
+          [
+            "*",
+            90,
+            [
+              "bien",
+              "bên"
+            ]
+          ]
+        ],
+        [
+          "di",
+          35
+        ],
+        [
+          "phai",
+          [
+            "*",
+            90,
+            [
+              "bien",
+              "bên"
+            ]
+          ]
+        ],
+        [
+          "datBien",
+          "bên",
+          [
+            "*",
+            -1,
+            [
+              "bien",
+              "bên"
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Vòng lặp chạy hai lần, mỗi lần một bên. Biến \"bên\" bằng 1 rồi −1 làm mọi góc quay đổi chiều, còn quãng đường giữ nguyên.",
+  "sao": 3
+}
