@@ -2564,6 +2564,76 @@ khi bắt đầu
 
 Hạ bút, vào cửa hầm và đứng 2 giây thả trạm. Rồi lặp cho tới khi thấy ba lô: chạy tới khi vách gần hoặc thấy ba lô, dừng; chưa thấy ba lô thì quay phải, bên phải cũng là vách thì quay sang trái.
 
+### Kiểm tra ba mối hàn bằng cánh tay
+
+`11-nhiem-vu-tham-hiem/11-kiem-tra-ba-moi-han` · sân `duong-ong-dan-khi` · code mẫu đạt **3 sao** · 19 khối
+
+**Xe: Xe kiểm tra ống có cánh tay đo.** mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Cánh tay một đoạn ở mũi, động cơ cổng C nâng hạ, đầu tay mang nam châm điện làm đầu đo. Mắt dò line dưới mũi thấy vạch đen. Con quay giữ xe chạy thẳng cả lúc tới lẫn lúc lùi.
+
+```
+khi bắt đầu
+    quay động cơ C tới 60 độ, tốc độ 50 %
+    lặp lại 3 lần
+        đi tới 6 cm
+        đi tới mãi
+        chờ đến khi (độ sáng giữa < 50)
+        dừng lại
+        kiểm tra
+    lặp lại 3 lần
+        đi lùi 6 cm
+        đi lùi mãi
+        chờ đến khi (độ sáng giữa < 50)
+        dừng lại
+    định nghĩa khối kiểm tra
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        chờ 1 giây
+        quay động cơ C tới 60 độ, tốc độ 50 %
+```
+
+Nâng tay trước khi chạy. Ba lần: ra khỏi vạch cũ, chạy tới vạch kế, dừng, gọi khối "kiểm tra" (hạ tay, đợi 1 giây, nâng tay). Rồi chạy lùi qua ba vạch là về đúng vạch xuất phát.
+
+### Quét siêu âm vẽ bản đồ phòng
+
+`11-nhiem-vu-tham-hiem/67-quet-sieu-am-ve-ban-do-phong` · sân `phong-kin-tam-vach` · code mẫu đạt **3 sao** · 11 khối
+
+**Xe: Xe quét: siêu âm mũi và bút vẽ.** siêu âm trên giá mũi; con quay trên nắp.
+
+Mắt siêu âm trên giá phía mũi nhìn thẳng ra trước. Bút vẽ cắm ngay dưới tâm quay, nên khi xe quay tại chỗ ngòi bút đứng yên và tám tia cùng xuất phát từ một điểm. Con quay trên nắp giúp quay đúng 45°.
+
+```
+khi bắt đầu
+    hạ bút
+    lặp lại 8 lần
+        đặt d = ((khoảng cách + 14) / 2)
+        đi tới d cm
+        đi lùi d cm
+        quay phải 45 độ
+```
+
+Ở mỗi hướng, xe đo khoảng cách, cộng 14 cm để tính từ tâm xe, chia 2 theo tỉ lệ bản đồ rồi cất vào biến d. Đi tới d và lùi d vẽ xong một tia và về lại tâm. Tám lần quay 45° là đủ một vòng.
+
+### Tìm vết nứt trên ba cây cầu
+
+`11-nhiem-vu-tham-hiem/68-tim-vet-nut-cau` · sân `ba-cay-cau` · code mẫu đạt **3 sao** · 8 khối
+
+**Xe: Xe soi mặt cầu.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Một mắt dò line dưới gầm, giữa hai bánh, nên khi mắt thấy vết nứt thì tâm xe đang ở ngay trên vết nứt. Con quay trên nắp giúp xe đi thẳng giữa hai lan can.
+
+```
+khi bắt đầu
+    lặp mãi
+        đi tới mãi
+        chờ đến khi (độ sáng giữa < 25)
+        dừng lại
+        chờ 2 giây
+        đi tới 7 cm
+```
+
+Xe chạy tới khi độ sáng xuống dưới ngưỡng, dừng 2 giây để bơm keo, đi thêm 7 cm cho ra khỏi vết nứt rồi tìm tiếp. Vòng lặp mãi tự kết thúc khi xe vào trạm kĩ thuật, nên không cần biết trước có mấy vết nứt.
+
 ## Chặng 10 · Sân thi robot
 
 ### Dò line cứu hộ: dấu xanh ở ngã tư
