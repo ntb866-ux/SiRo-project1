@@ -113,13 +113,56 @@ Bút vẽ cắm qua lỗ giữa tấm đáy, ngay dưới điểm giữa trục 
 
 ```
 khi bắt đầu
-    but
+    hạ bút
     lặp lại 4 lần
         đi tới 75 cm
         quay phải 90 độ
 ```
 
 Hạ bút rồi lặp 4 lần: đi 75 cm, quay phải 90°. Xe vẽ đúng hình vuông và về ô xuất phát.
+
+### Đưa báo theo đường ngắn nhất
+
+`01-di-chuyen/06-dua-bao-duong-ngan-nhat` · sân `pho-dua-bao` · code mẫu đạt **3 sao** · 10 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    quay trái 90 độ
+    đi tới 80 cm
+    đi lùi 80 cm
+    quay phải 90 độ
+    đi tới 80 cm
+    lặp lại 2 lần
+        quay phải 90 độ
+        đi tới 40 cm
+        quay trái 90 độ
+        đi tới 40 cm
+```
+
+Ghé nhà lẻ loi ở góc dưới trái trước, lùi về (khỏi phải quay đầu), rồi đi lên qua hai nhà. Hai nhà cuối nằm chéo như bậc thang nên lặp lại 2 lần "phải 40, lên 40". Tổng cộng 400 cm.
+
+### Tàu về cảng theo đường thẳng
+
+`01-di-chuyen/07-tau-ve-cang-canh-huyen` · sân `bien-hai-dang` · code mẫu đạt **3 sao** · 5 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    đi tới 100 cm
+    quay phải 90 độ
+    đi tới 75 cm
+    quay phải 127 độ
+    đi tới 125 cm
+```
+
+Hai cạnh góc vuông là 100 và 75 cm nên cạnh huyền dài 125 cm. Góc trong tại phao thứ hai khoảng 53°, góc cần quay là 180° − 53° = 127°.
 
 ## Chặng 2 · Vòng lặp và biến
 
@@ -150,16 +193,42 @@ Bút vẽ cắm ngay dưới điểm giữa trục hai bánh, là tâm quay củ
 
 ```
 khi bắt đầu
-    goi
+    tua-bin
     đi tới 75 cm
-    goi
+    tua-bin
     quay phải 90 độ
     đi tới 100 cm
-    goi
-    dinhNghia
+    tua-bin
+    định nghĩa khối tua-bin
+        hạ bút
+        lặp lại 3 lần
+            đi tới 25 cm
+            đi lùi 25 cm
+            quay phải 120 độ
+        nhấc bút
 ```
 
 Khối "tua-bin" hạ bút, vẽ 3 cánh rồi nhấc bút, trả xe về đúng trục và đúng hướng cũ. Chương trình chính chỉ lo đi từ chỗ này sang chỗ kia và gọi khối đó ba lần.
+
+### Tìm ba lỗi của xe tưới hoa
+
+`02-vong-lap/03-go-loi-xe-tuoi-hoa` · sân `vuon-hoa` · code mẫu đạt **3 sao** · 6 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        quay phải 45 độ
+        đi tới 36 cm
+        quay trái 90 độ
+        đi tới 36 cm
+        quay phải 45 độ
+```
+
+Mỗi vòng lặp đi một chữ V nằm ngang: quay phải 45°, đi 36 cm tới luống hoa bên phải, quay trái 90°, đi 36 cm tới luống bên trái, rồi quay phải 45° để nhìn lại lên trên. Lặp 3 lần là đủ sáu luống.
 
 ## Chặng 2 · Hiệu chỉnh động cơ
 
@@ -247,6 +316,29 @@ Cần 25 cm/s. Chạy thử đo tốc độ rồi chỉnh phần trăm và thờ
 
 > Sao 2 và sao 3 đòi thời gian chạy đúng tới 0,05 giây, mà lệnh "chờ" đếm theo đồng hồ máy tính: máy chậm hay bận thì mỗi lượt lệch vài phần trăm giây. Code mẫu luôn hoàn thành nhiệm vụ, còn số sao thay đổi giữa các lượt (đo được từ 1 đến 3 sao). Đây cũng là một bài học: hẹn giờ không chính xác bằng đếm vòng bánh.
 
+### Chạy theo đồ thị
+
+`03-hieu-chinh/06-chay-theo-do-thi` · sân `do-thi-quang-duong` · code mẫu đạt **3 sao** · 9 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần hai động cơ chạy đúng tốc độ trong đúng thời gian. Con quay trên nắp để xem bảng số đo, chương trình không dùng tới.
+
+```
+khi bắt đầu
+    chạy bánh trái 26 % bánh phải 26 %
+    chờ 4 giây
+    dừng lại
+    chờ 3 giây
+    chạy bánh trái 34 % bánh phải 34 %
+    chờ 2 giây
+    chạy bánh trái -26 % bánh phải -26 %
+    chờ 4 giây
+    dừng lại
+```
+
+Mỗi đoạn của đồ thị thành một cặp "chạy bánh, chờ". Số phần trăm là vận tốc của đoạn đó chia cho 0,58, số giây chờ là bề ngang của đoạn trên trục thời gian.
+
 ## Chặng 2 · Bút vẽ và đa giác
 
 ### Vẽ tam giác đều
@@ -259,7 +351,7 @@ Bút vẽ cắm qua lỗ giữa tấm đáy, ngay dưới điểm giữa trục 
 
 ```
 khi bắt đầu
-    but
+    hạ bút
     lặp lại 3 lần
         đi tới 100 cm
         quay phải 120 độ
@@ -277,7 +369,7 @@ Bút vẽ cắm qua lỗ giữa tấm đáy, ngay dưới điểm giữa trục 
 
 ```
 khi bắt đầu
-    but
+    hạ bút
     lặp lại 6 lần
         đi tới 50 cm
         quay phải 60 độ
@@ -295,7 +387,7 @@ Bút vẽ cắm qua lỗ giữa tấm đáy, ngay dưới điểm giữa trục 
 
 ```
 khi bắt đầu
-    but
+    hạ bút
     lặp lại 5 lần
         đi tới 100 cm
         quay phải 144 độ
@@ -313,7 +405,7 @@ Bút vẽ cắm qua lỗ giữa tấm đáy, ngay dưới điểm giữa trục 
 
 ```
 khi bắt đầu
-    but
+    hạ bút
     đi tới 75 cm
     quay phải 30 độ
     đi tới 75 cm
@@ -338,7 +430,7 @@ Bút vẽ cắm ngay dưới điểm giữa trục hai bánh, là tâm quay củ
 
 ```
 khi bắt đầu
-    but
+    hạ bút
     đặt canh = 10
     lặp lại 10 lần
         đi tới canh cm
@@ -358,13 +450,38 @@ Bút vẽ cắm ngay dưới điểm giữa trục hai bánh, là tâm quay củ
 
 ```
 khi bắt đầu
-    but
+    hạ bút
     chạy bánh trái 60 % bánh phải 45 %
     chờ đến khi (góc quay > 357)
     dừng lại
 ```
 
 Hai bánh chạy 60 % và 45 %, tỉ số 4 : 3 bằng tỉ số bán kính hai vết bánh, nên tâm xe đi trên đường tròn bán kính 40 cm. Con quay báo thân xe quay gần đủ 360° thì dừng.
+
+### Một khối vẽ mọi đa giác
+
+`07-but-ve/07-khoi-ve-da-giac` · sân `luoi-toa-do` · code mẫu đạt **3 sao** · 14 khối
+
+**Xe: Xe vẽ: bút ở tâm quay và con quay.** con quay trên nắp.
+
+Bút vẽ cắm ngay dưới điểm giữa trục hai bánh, là tâm quay của xe, nên khi quay tại chỗ ngòi bút đứng yên và góc của hình vẽ nhọn. Con quay trên nắp mạch chủ giúp đi thẳng, quay đúng góc.
+
+```
+khi bắt đầu
+    đa giác (3; 40)
+    đi tới 60 cm
+    đa giác (4; 30)
+    đi tới 60 cm
+    đa giác (6; 24)
+    định nghĩa khối đa giác (n, canh)
+        hạ bút
+        lặp lại n lần
+            đi tới canh cm
+            quay trái (360 / n) độ
+        nhấc bút
+```
+
+Khối "đa giác" nhận số cạnh n và độ dài cạnh, lặp n lần "đi một cạnh, quay trái 360 : n độ". Chương trình chính gọi khối đó ba lần với ba cặp số, giữa hai lần gọi đi 60 cm khi bút đã nhấc.
 
 ## Chặng 3 · Cảm biến chạm và khoảng cách
 
@@ -543,6 +660,66 @@ khi bắt đầu
 
 Đi từng bước 5 cm. Bên hông trống thì cộng 5 vào biến "khe", gặp xe thì đặt lại về 0. Đủ 25 cm trống liên tục là khe rộng: lùi 4 cm về giữa khe, quay phải rồi tiến vào.
 
+### Dừng đúng giữa phòng
+
+`03-cam-bien-cham-khoang-cach/10-dung-giua-phong` · sân `phong-trong` · code mẫu đạt **3 sao** · 10 khối
+
+**Xe: Xe siêu âm mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Một siêu âm trên giá phía mũi, xe quay tại chỗ để đo hai phía đối nhau. Con quay trên nắp giúp quay đúng 180° và 90°.
+
+```
+khi bắt đầu
+    lặp lại 2 lần
+        đặt a = khoảng cách
+        quay phải 180 độ
+        đi tới ((khoảng cách - a) / 2) cm
+        quay phải 90 độ
+```
+
+Đo vách trước và nhớ vào biến a, quay lưng lại đo vách sau, rồi đi một nửa phần chênh lệch: số âm thì xe lùi. Quay 90° và làm lại cho chiều kia của phòng.
+
+### Đo tốc độ xe đang chạy
+
+`03-cam-bien-cham-khoang-cach/11-sung-ban-toc-do` · sân `tram-do-toc-do` · code mẫu đạt **3 sao** · 12 khối
+
+**Xe: Xe siêu âm mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Một siêu âm trên giá phía mũi nhìn vào đuôi xe đua. Con quay trên nắp giúp quay đúng 90° để đi dọc cây thước.
+
+```
+khi bắt đầu
+    đặt d1 = khoảng cách
+    chờ 2 giây
+    đặt v = ((khoảng cách - d1) / 2)
+    quay phải 90 độ
+    đi tới (v * 6) cm
+```
+
+Đo hai lần cách nhau 2 giây, lấy phần tăng thêm chia 2 ra tốc độ. Trên thước mỗi cm/s dài 6 cm nên đi v × 6 cm.
+
+### Đo chu kì con lắc
+
+`03-cam-bien-cham-khoang-cach/12-do-chu-ki-con-lac` · sân `san-con-lac` · code mẫu đạt **3 sao** · 17 khối
+
+**Xe: Xe siêu âm mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Một siêu âm trên giá phía mũi, nhìn thẳng vào điểm giữa của con lắc. Con quay trên nắp giúp quay đúng 90° để đi dọc cây thước.
+
+```
+khi bắt đầu
+    chờ đến khi (khoảng cách < 60)
+    đặt lại đồng hồ về 0
+    lặp lại 2 lần
+        chờ đến khi (khoảng cách > 60)
+        chờ đến khi (khoảng cách < 60)
+    đặt T = đồng hồ (giây)
+    quay phải 90 độ
+    đi tới (T * 20) cm
+```
+
+Bấm giờ khi quả nặng vừa tới trước mắt. Đợi nó đi khỏi rồi quay lại hai lần, tức là trở lại đúng chỗ và đúng chiều ban đầu. Số giây lúc đó là chu kì, nhân 20 ra số cm trên thước.
+
 ## Chặng 4 · Cảm biến màu
 
 ### Dừng ở vạch đen
@@ -587,7 +764,7 @@ Biến đếm số vạch. Mỗi vạch: chờ ra nền trắng rồi chờ gặ
 
 `03-cam-bien-mau/09-den-giao-thong` · sân `pho-hai-den` · code mẫu đạt **3 sao** · 5 khối
 
-**Xe: Xe một cảm biến màu dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+**Xe: Xe một cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
 
 Một cảm biến màu dưới gầm, giữa hai bánh, nằm đúng trên ô đèn khi xe dừng ở giữa ô. Con quay trên nắp giúp xe đi thẳng giữa làn đường.
 
@@ -605,7 +782,7 @@ khi bắt đầu
 
 `03-cam-bien-mau/03-phan-loai-mau` · sân `o-mau` · code mẫu đạt **3 sao** · 16 khối
 
-**Xe: Xe một cảm biến màu dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+**Xe: Xe một cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
 
 Một cảm biến màu TCS34725 dưới gầm, giữa hai bánh, để khi đọc biển màu thì tâm xe đang ở giữa ô. Cảm biến có đèn LED trắng chiếu xuống sân và chip đo riêng ba kênh đỏ, lục, lam qua kính lọc màu, nên nhận ra được màu thật của ô (khác mắt dò line TCRT5000 chỉ đo ánh sáng hồng ngoại hắt lại). Con quay trên nắp giúp quay đúng 90°.
 
@@ -787,6 +964,57 @@ khi bắt đầu
 ```
 
 Biến "đếm" cho biết đang ở thanh ngang thứ mấy; chuỗi "nếu đếm = …" là bảng lộ trình: 1 thẳng, 2 phải, 3 thẳng, 4 trái, 5 phải. Thanh ngang thứ 6 là vạch đích: vòng lặp kết thúc, xe dừng. Đi thẳng = đi 6 cm (qua khỏi thanh ngang), rẽ = đi 4 cm cho trục bánh vào giữa ngã tư rồi quay 90°.
+
+### Số nhà viết bằng nhị phân
+
+`03-cam-bien-mau/10-so-nha-nhi-phan` · sân `pho-nhi-phan` · code mẫu đạt **3 sao** · 14 khối
+
+**Xe: Xe một cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Một cảm biến màu dưới gầm, giữa hai bánh, nằm đúng trên ô mật mã khi xe dừng ở giữa ô. Con quay trên nắp giúp xe đi thẳng và quay đúng 90°.
+
+```
+khi bắt đầu
+    đặt so = 0
+    lặp lại 3 lần
+        đi tới 25 cm
+        đặt so = (so * 2)
+        nếu mắt giữa thấy BLACK thì
+            thay đổi so thêm 1
+    đi tới 27 cm
+    quay phải 90 độ
+    đi tới (so * 25) cm
+```
+
+Biến "so" bắt đầu bằng 0. Mỗi ô: nhân "so" với 2, gặp ô đen thì cộng thêm 1. Đọc xong ba ô, "so" là số nhà. Các nhà cách nhau 25 cm nên đi so × 25 cm là tới.
+
+### Đọc thẻ lệnh rồi mới đi
+
+`03-cam-bien-mau/11-the-lenh-mau` · sân `ban-the-lenh` · code mẫu đạt **3 sao** · 15 khối
+
+**Xe: Xe một cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Một cảm biến màu dưới gầm, giữa hai bánh, nằm đúng trên thẻ khi xe dừng ở giữa thẻ. Con quay trên nắp giúp xe quay đúng góc.
+
+```
+khi bắt đầu
+    đặt lenh = danh sách trống
+    lặp lại 4 lần
+        đi tới 18 cm
+        nếu mắt giữa thấy RED thì
+            thêm -90 vào cuối danh sách lenh
+        không thì
+            nếu mắt giữa thấy GREEN thì
+                thêm 90 vào cuối danh sách lenh
+            không thì
+                thêm 0 vào cuối danh sách lenh
+    đi tới 36 cm
+    với mỗi buoc trong danh sách lenh
+        quay phải buoc độ
+        đi tới 30 cm
+```
+
+Giai đoạn đọc: mỗi thẻ đổi thành một góc quay (đỏ −90, xanh 90, vàng 0) và thêm vào cuối danh sách. Giai đoạn làm: lấy từng góc trong danh sách ra, quay góc đó rồi đi 30 cm.
 
 ## Chặng 7 · Dò line nâng cao
 
@@ -1480,7 +1708,7 @@ Vòng lặp trong đi hết một hình vuông. Vòng lặp ngoài làm việc �
 
 `08-thu-thach-co-ban/conditions-1-re-theo-mau` · sân `gears-conditions-1` · code mẫu đạt **3 sao** · 4 khối
 
-**Xe: Xe một cảm biến màu dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+**Xe: Xe một cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
 
 Một cảm biến màu TCS34725 dưới gầm, ngay giữa hai bánh, để lúc xuất phát cảm biến nằm đúng giữa ô xanh (nếu có). Cảm biến có đèn LED trắng chiếu xuống sân và đo riêng ba kênh đỏ, lục, lam nên nhận ra màu xanh lá. Con quay trên nắp giúp quay đúng 90°.
 
@@ -1497,7 +1725,7 @@ Nếu cảm biến giữa thấy xanh lá (ô đích ở bên phải) thì quay 
 
 `08-thu-thach-co-ban/conditions-2-do-trai-xanh-phai` · sân `gears-basic-1` · code mẫu đạt **3 sao** · 5 khối
 
-**Xe: Xe một cảm biến màu dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+**Xe: Xe một cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
 
 Một cảm biến màu TCS34725 dưới gầm, giữa hai bánh: xe đứng ở tâm sân là cảm biến nằm ngay trên ô màu, đọc được màu mà không cần nhích xe. Cảm biến có đèn LED trắng và đo riêng ba kênh đỏ, lục, lam nên phân biệt được đỏ với xanh lá (mắt dò line hồng ngoại không làm được). Con quay trên nắp giúp quay đúng 90°.
 
@@ -1516,7 +1744,7 @@ Nếu cảm biến thấy đỏ thì quay trái 90°, không thì (ô xanh) quay
 
 `08-thu-thach-co-ban/conditions-7-ba-mau-ba-huong` · sân `gears-conditions-7` · code mẫu đạt **3 sao** · 7 khối
 
-**Xe: Xe một cảm biến màu dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+**Xe: Xe một cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
 
 Một cảm biến màu TCS34725 dưới gầm, giữa hai bánh, nằm ngay trên ô màu khi xe đứng ở tâm sân. Cảm biến đo riêng ba kênh đỏ, lục, lam nên phân biệt được cả màu vàng. Con quay trên nắp giúp quay đúng 90°.
 
@@ -1560,16 +1788,16 @@ Thanh trượt ở mũi xe mang nam châm điện. Động cơ cổng C quay bá
 
 ```
 khi bắt đầu
-    dongCoToi
+    quay động cơ C tới 720 độ, tốc độ 50 %
     đi tới 60 cm
-    dongCoToi
-    dongCo
-    dongCoToi
+    quay động cơ C tới 360 độ, tốc độ 30 %
+    chạy động cơ D ở 100 %
+    quay động cơ C tới 720 độ, tốc độ 30 %
     đi lùi 45 cm
     quay phải 90 độ
     đi tới 40 cm
-    dongCoToi
-    dungDongCo
+    quay động cơ C tới 360 độ, tốc độ 30 %
+    dừng động cơ D
 ```
 
 Giơ nam châm lên, đi 60 cm cho nó tới ngay trên thùng, hạ xuống, bật nam châm rồi nâng thùng lên. Lùi, quay phải, đi 40 cm tới kho, hạ xuống và ngắt nam châm.
@@ -1587,7 +1815,7 @@ Bốn bánh mecanum, mỗi bánh một motor (A sau trái, B sau phải, C trư�
 ```
 khi bắt đầu
     đi tới 78,3 cm
-    ngang
+    đi ngang sang phải 51 cm
 ```
 
 Đi thẳng lên ngang hàng với khe, rồi đi ngang sang phải vào khe. Thân xe không quay lần nào.
@@ -1602,7 +1830,7 @@ Bốn bánh mecanum, mỗi bánh một motor (A sau trái, B sau phải, C trư�
 
 ```
 khi bắt đầu
-    huong
+    đi theo hướng 45 ° được 247,5 cm
 ```
 
 Một khối đi theo hướng 45° (chéo lên bên phải) được 7 đường chéo ô. Chỉ bánh A và D quay, thân xe giữ hướng nhờ con quay.
@@ -1619,11 +1847,56 @@ Bốn bánh mecanum, mỗi bánh một motor (A sau trái, B sau phải, C trư�
 khi bắt đầu
     đặt hướng = 67,5
     lặp lại 8 lần
-        huong
+        đi theo hướng hướng ° được 45,9 cm
         thay đổi hướng thêm -45
 ```
 
 Đi một hình bát giác quanh sân khấu: 8 đoạn bằng nhau, sau mỗi đoạn hướng đi giảm 45° (quay ngược chiều kim đồng hồ). Thân xe không quay, chỉ hướng đi đổi.
+
+### Nhân viên kho: tìm ô kệ trống
+
+`10-xe-mecanum/04-nhan-vien-kho` · sân `kho-hang` · code mẫu đạt **3 sao** · 12 khối
+
+**Xe: Xe kho hàng: bánh mecanum, siêu âm ở mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Bốn bánh mecanum để đi ngang dọc kệ. Siêu âm trên giá mũi luôn nhìn vào kệ. Con quay giữ thân xe không bị xoay.
+
+```
+khi bắt đầu
+    đi tới mãi
+    chờ đến khi (khoảng cách < 12)
+    dừng lại
+    đi ngang sang phải mãi
+    chờ đến khi (khoảng cách > 25)
+    dừng lại
+    đi ngang sang phải 11 cm
+    đi tới 22 cm
+```
+
+Tới gần kệ thì dừng, đi ngang sang phải tới khi khoảng cách tăng vọt là gặp ô trống. Đi ngang thêm một đoạn cho vào giữa ô rồi tiến vào.
+
+### Vòng ra sau bóng, mắt không rời gôn
+
+`10-xe-mecanum/05-vong-ra-sau-bong` · sân `san-bong` · code mẫu đạt **3 sao** · 14 khối
+
+**Xe: Cầu thủ mecanum: siêu âm ở đuôi, mắt dò line ở mũi.** siêu âm trên giá đuôi; mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Bốn bánh mecanum để đi vòng mà không quay thân. Siêu âm ở giá đuôi đo khoảng cách tới bóng phía sau. Mắt dò line ở mũi thấy vạch sút. Con quay giữ hướng.
+
+```
+khi bắt đầu
+    đặt cách = khoảng cách
+    đi ngang sang phải 22 cm
+    đi lùi (cách + 34) cm
+    đi ngang sang trái 22 cm
+    đặt tốc độ 100 %
+    đi tới mãi
+    chờ đến khi (độ sáng giữa < 30)
+    dừng lại
+    chờ 5 giây
+```
+
+Đo khoảng cách tới bóng và nhớ vào biến, đi hình chữ U ra sau bóng (hai đoạn ngang bằng nhau), rồi tăng tốc đẩy bóng và dừng ở vạch đen cho bóng tự lăn vào gôn.
 
 ## Chặng 9 · Nhiệm vụ thám hiểm và cứu hộ
 
@@ -1755,7 +2028,7 @@ Siêu âm trên giá mũi để thấy vách đá, một mắt dò line dưới 
 
 ```
 khi bắt đầu
-    but
+    hạ bút
     đi tới 50 cm
     chờ 2 giây
     lặp đến khi (độ sáng giữa > 60)
@@ -1776,19 +2049,19 @@ Hạ bút, vào cửa hầm và đứng 2 giây thả trạm. Rồi lặp cho t�
 
 `12-san-thi-robot/01-do-line-cuu-ho` · sân `do-line-cuu-ho` · code mẫu đạt **3 sao** · 29 khối
 
-**Xe: Xe dò line cứu hộ: 2 mắt dò line, 2 cảm biến màu.** mắt dò line dưới mũi (x = -2 cm); mắt dò line dưới mũi (x = 2 cm); mắt dò line dưới gầm (x = -3,5, z = 9 cm); mắt dò line dưới gầm (x = 3,5, z = 9 cm); con quay trên nắp.
+**Xe: Xe dò line cứu hộ: 2 mắt dò line, 2 cảm biến màu.** mắt dò line dưới mũi (x = -2 cm); mắt dò line dưới mũi (x = 2 cm); cảm biến màu dưới gầm (x = -3,5, z = 9 cm); cảm biến màu dưới gầm (x = 3,5, z = 9 cm); con quay trên nắp.
 
 Hai mắt dò line TCRT5000 dưới mũi cách nhau 4 cm, kẹp vạch 2 cm ở giữa. Hai cảm biến màu TCS34725 dưới gầm, cách giữa 3,5 cm về hai bên và lùi sau mắt dò line 3,35 cm: lúc hai mắt dò line cùng gặp vạch ngang của ngã tư thì hai cảm biến màu nằm đúng trên chỗ đặt dấu xanh.
 
 ```
 khi bắt đầu
-    lặp đến khi (mắt undefined thấy RED hoặc mắt undefined thấy RED)
+    lặp đến khi (mắt cổng 7 thấy RED hoặc mắt cổng 8 thấy RED)
         nếu (độ sáng trái < 50) và (độ sáng phải < 50) thì
-            nếu mắt undefined thấy GREEN thì
+            nếu mắt cổng 7 thấy GREEN thì
                 đi tới 12 cm
                 quay trái 90 độ
             không thì
-                nếu mắt undefined thấy GREEN thì
+                nếu mắt cổng 8 thấy GREEN thì
                     đi tới 12 cm
                     quay phải 90 độ
                 không thì
@@ -1952,14 +2225,14 @@ Mỗi cung tròn: đặt góc về 0, cho hai bánh chạy khác tốc độ, đ
 
 `12-san-thi-robot/07-me-cung-vach` · sân `me-cung-vach` · code mẫu đạt **3 sao** · 10 khối
 
-**Xe: Xe dò mê cung vạch: mắt dò line ở mũi, cảm biến màu dưới gầm.** mắt dò line dưới mũi (x = 0 cm); mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+**Xe: Xe dò mê cung vạch: mắt dò line ở mũi, cảm biến màu dưới gầm.** mắt dò line dưới mũi (x = 0 cm); cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
 
 Mắt dò line ở giữa mũi soi nhánh đường trước mặt khi xe đứng trên nút. Cảm biến màu dưới gầm nhận ra ô đỏ. Con quay giúp quay đúng 90° nhiều lần liên tiếp.
 
 ```
 khi bắt đầu
     đặt tốc độ 60 %
-    lặp đến khi mắt undefined thấy RED
+    lặp đến khi mắt cổng 7 thấy RED
         quay trái 90 độ
         lặp đến khi (độ sáng giữa < 50)
             quay phải 90 độ
@@ -2011,7 +2284,7 @@ Mỗi cạnh đường: chạy tới gần cột, đọc màu, né sang bên đ�
 
 `12-san-thi-robot/09-mat-ban` · sân `mat-ban` · code mẫu đạt **3 sao** · 13 khối
 
-**Xe: Xe bàn: mắt dò mép ở mũi, cảm biến màu dưới gầm.** mắt dò line dưới mũi (x = 0 cm); mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+**Xe: Xe bàn: mắt dò mép ở mũi, cảm biến màu dưới gầm.** mắt dò line dưới mũi (x = 0 cm); cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
 
 Mắt dò line ở giữa mũi nằm trước bánh trước nhỏ nên thấy mép bàn khi cả ba bánh còn ở trên bàn. Cảm biến màu dưới gầm nhận ra khu nhà màu đỏ.
 
@@ -2025,7 +2298,7 @@ khi bắt đầu
     quay phải 180 độ
     đặt tốc độ 50 %
     đi tới mãi
-    chờ đến khi mắt undefined thấy RED
+    chờ đến khi mắt cổng 7 thấy RED
     đi tới 10 cm
 ```
 
@@ -2115,7 +2388,7 @@ Cánh tay ở mũi xe mang một cái lồng hình chữ U, động cơ cổng C
 
 ```
 khi bắt đầu
-    dongCoToi
+    quay động cơ C tới 80 độ, tốc độ 50 %
     lặp lại 2 lần
         đặt tốc độ 30 %
         đi tới mãi
@@ -2126,11 +2399,11 @@ khi bắt đầu
         không thì
             đặt hướng = -1
         đi tới 16 cm
-        dongCoToi
+        quay động cơ C tới 0 độ, tốc độ 50 %
         đặt tốc độ 50 %
         quay phải (90 * hướng) độ
         đi tới 65 cm
-        dongCoToi
+        quay động cơ C tới 80 độ, tốc độ 50 %
         đi lùi 65 cm
         quay phải (-90 * hướng) độ
 ```
@@ -2141,7 +2414,7 @@ Thấy nạn nhân thì dừng, nhớ màu vào biến hướng, áp sát rồi 
 
 `12-san-thi-robot/14-doc-bap-benh` · sân `doc-bap-benh` · code mẫu đạt **3 sao** · 11 khối
 
-**Xe: Xe vượt chướng ngại: cảm biến màu dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+**Xe: Xe vượt chướng ngại: cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
 
 Cảm biến màu ở dưới gầm, giữa hai bánh, thấy ô đỏ trên cầu và ở đích. Con quay giữ xe chạy thẳng trên dốc và trên ván.
 
