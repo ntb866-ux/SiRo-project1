@@ -1,0 +1,122 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/09-xe-don-duong",
+  "tenXe": "Xe dọn đường",
+  "giaiThichXe": "Cảm biến màu nhìn ra trước mũi để đọc màu thùng, con quay để quay đúng 90°.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6,
+        "loai": "mauXa"
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          28
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "GREEN"
+          ],
+          [
+            [
+              "trai",
+              90
+            ],
+            [
+              "di",
+              25
+            ],
+            [
+              "phai",
+              90
+            ],
+            [
+              "di",
+              22
+            ],
+            [
+              "phai",
+              90
+            ],
+            [
+              "di",
+              45
+            ],
+            [
+              "lui",
+              20
+            ],
+            [
+              "trai",
+              90
+            ]
+          ],
+          [
+            [
+              "phai",
+              90
+            ],
+            [
+              "di",
+              25
+            ],
+            [
+              "trai",
+              90
+            ],
+            [
+              "di",
+              22
+            ],
+            [
+              "trai",
+              90
+            ],
+            [
+              "di",
+              45
+            ],
+            [
+              "lui",
+              20
+            ],
+            [
+              "phai",
+              90
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "di",
+      40
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp dọn một thùng: tới sát, đọc màu, vòng sang phía đối diện rồi đẩy ngang. Lùi 20 cm là về giữa đường, đúng chỗ thùng vừa đứng, nên vòng sau lặp lại y hệt.",
+  "sao": 3
+}

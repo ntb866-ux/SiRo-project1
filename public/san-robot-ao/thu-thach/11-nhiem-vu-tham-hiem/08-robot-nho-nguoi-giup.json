@@ -1,0 +1,317 @@
+{
+  "tieuDe": "Robot nhờ người giúp",
+  "tieuDeEn": "The robot that asks for help",
+  "thuTu": 8,
+  "san": "hanh-lang-benh-vien",
+  "anhBai": "san/hanh-lang-benh-vien/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "nutBam": true,
+  "soDo": [
+    "khoangCach",
+    "mauGiua"
+  ],
+  "hienTiaDo": true,
+  "viTriBatDau": {
+    "x": 0,
+    "y": -98,
+    "goc": 0
+  },
+  "vung": {
+    "phong": {
+      "x": 0,
+      "y": 92,
+      "rong": 56,
+      "dai": 24,
+      "ten": "tấm thảm xanh dương",
+      "tenEn": "blue mat",
+      "an": true
+    }
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            92,
+            0.05
+          ],
+          "size": [
+            56,
+            24,
+            0.1
+          ],
+          "color": "#1D4ED8",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -40,
+            6.5
+          ],
+          "size": [
+            34,
+            8,
+            13
+          ],
+          "color": "#F97316",
+          "physicsOptions": "fixed",
+          "castShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            25,
+            6.5
+          ],
+          "size": [
+            34,
+            8,
+            13
+          ],
+          "color": "#A16207",
+          "physicsOptions": "fixed",
+          "castShadows": false
+        }
+      ],
+      "nguoiGiup": [
+        1,
+        2
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            92,
+            0.05
+          ],
+          "size": [
+            56,
+            24,
+            0.1
+          ],
+          "color": "#1D4ED8",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -10,
+            6.5
+          ],
+          "size": [
+            34,
+            8,
+            13
+          ],
+          "color": "#F97316",
+          "physicsOptions": "fixed",
+          "castShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            50,
+            6.5
+          ],
+          "size": [
+            34,
+            8,
+            13
+          ],
+          "color": "#A16207",
+          "physicsOptions": "fixed",
+          "castShadows": false
+        }
+      ],
+      "nguoiGiup": [
+        1,
+        2
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            92,
+            0.05
+          ],
+          "size": [
+            56,
+            24,
+            0.1
+          ],
+          "color": "#1D4ED8",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -50,
+            6.5
+          ],
+          "size": [
+            34,
+            8,
+            13
+          ],
+          "color": "#F97316",
+          "physicsOptions": "fixed",
+          "castShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -5,
+            6.5
+          ],
+          "size": [
+            34,
+            8,
+            13
+          ],
+          "color": "#A16207",
+          "physicsOptions": "fixed",
+          "castShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            45,
+            6.5
+          ],
+          "size": [
+            34,
+            8,
+            13
+          ],
+          "color": "#DB2777",
+          "physicsOptions": "fixed",
+          "castShadows": false
+        }
+      ],
+      "nguoiGiup": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            92,
+            0.05
+          ],
+          "size": [
+            56,
+            24,
+            0.1
+          ],
+          "color": "#1D4ED8",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            10,
+            6.5
+          ],
+          "size": [
+            34,
+            8,
+            13
+          ],
+          "color": "#F97316",
+          "physicsOptions": "fixed",
+          "castShadows": false
+        }
+      ],
+      "nguoiGiup": [
+        1
+      ]
+    }
+  ],
+  "deBai": "Robot mang thuốc dọc hành lang bệnh viện tới **tấm thảm xanh dương** trước phòng bệnh. Trên đường có những thùng hàng ai đó để quên, **mỗi lượt một số lượng và vị trí khác**. Robot không đẩy nổi, cũng không có chỗ để lách.\n\nNhưng quanh đó có người sẵn lòng giúp. Hãy viết chương trình: thấy thùng trước mặt thì **dừng lại và đợi**. Người đó dời thùng đi rồi **bấm nút trên xe** để báo \"xong rồi, đi tiếp nhé\".\n\nKhi chạy, **bạn** là người giúp: xe đứng yên trước thùng thì bấm nút tròn trên sân. Xe còn đang chạy thì người ta không dám lại gần.",
+  "nguyenLi": "Mắt siêu âm phát tiếng kêu 40 000 Hz (tai người không nghe được) rồi đo thời gian tiếng vang dội về. Âm đi rồi về nên khoảng cách d = v · t / 2, với v khoảng 340 m/s. Thùng cách 17 cm thì tiếng vang về sau đúng **một phần nghìn giây**.\n\nPhải đặt ngưỡng dừng lớn hơn quãng phanh. Xe có **quán tính**: lệnh dừng phát ra rồi, xe vẫn trượt thêm vài xentimét. Ngưỡng 15 cm chừa đủ chỗ cho việc đó và cho tay người thò vào.\n\nRobot loại này gọi là **cobot**, robot làm việc cạnh người. Mỗi bên làm phần mình giỏi: robot đi mãi không mệt, người nhìn ra vật lạ và nhấc được đồ. Nút bấm là lời nói chung giữa hai bên: robot không đoán, nó đợi người xác nhận.\n\nNói với học sinh: bạn bưng chồng sách cao tới cửa đóng. Bạn không húc vào cửa. Bạn đứng lại, đợi người mở cửa nói \"đi đi\", rồi mới bước tiếp.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "phong",
+      "moTa": "Dừng trên tấm thảm xanh dương"
+    },
+    {
+      "loai": "nguoiGiupDoiHet"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Mang thuốc tới tấm thảm xanh dương"
+    },
+    {
+      "moTa": "Không đụng vào thùng nào",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Đợi nút bấm trong vòng \"lặp lại đến khi\", tối đa 8 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_nut_bam",
+          "tenKhoi": "nút trên xe đang được bấm?"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": "controls_whileUntil",
+          "tenKhoi": "lặp lại đến khi"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 8
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Bạn không biết trước có mấy thùng. Vậy nên lặp một số lần cố định, hay lặp đến khi thấy điều gì?",
+    {
+      "noiDung": "Trong vòng lặp chỉ có một câu hỏi: trước mặt có gì gần hơn 15 cm không? Có thì dừng và đợi bấm nút. Không thì chạy tới.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "**Lặp lại đến khi** (thấy màu xanh dương) { **nếu** khoảng cách < 15 thì { dừng, chờ đến khi nút được bấm } **không thì** { chạy tới mãi } }, rồi dừng.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 120
+}

@@ -34,7 +34,7 @@
   //   Tham số dùng trong khối như một biến: ['bien', tên tham số]
   //   ['dongHo0'] đặt lại đồng hồ, ['dsMoi', tên] danh sách trống, ['dsThem', tên, giá trị] thêm vào cuối, ['moi', biến, tên danh sách, [...]] lặp qua từng mục
   //   ['dongCo', cổng, %] chạy động cơ ở cổng (bật nam châm), ['dongCoToi', cổng, %, độ] quay tới góc, ['dungDongCo', cổng]
-  // Giá trị: số, ['kc'] khoảng cách siêu âm, ['cham'] đang chạm, ['goc'] góc quay,
+  // Giá trị: số, ['kc'] khoảng cách siêu âm, ['cham'] đang chạm, ['nut'] nút trên xe đang được bấm, ['goc'] góc quay,
   //   ['sang', 'GIUA'|'TRAI'|'PHAI'] độ sáng phản xạ, ['mau', vị trí, 'BLACK'|…] thấy màu,
   //   ['dh'] đồng hồ (giây), ['bien', tên], ['<'|'>'|'=', a, b], ['+'|'-'|'*'|'/', a, b], ['va'|'hoac', a, b], ['khong', a]
   function xml(ds) {
@@ -62,6 +62,7 @@
       switch (v[0]) {
         case 'kc': return '<block type="sra_khoang_cach">' + truongCong('khoangCach') + '</block>';
         case 'cham': return '<block type="sra_dang_cham">' + truongCong('cham') + '</block>';
+        case 'nut': return '<block type="sra_nut_bam"></block>';
         case 'goc': return '<block type="sra_goc_quay">' + truongCong('gyro') + '</block>';
         case 'sang': return '<block type="sra_do_sang"><field name="CAM_BIEN">' + (v[1] || 'GIUA') + '</field></block>';
         case 'mau': return '<block type="sra_mau_thay"><field name="CAM_BIEN">' + (v[1] || 'GIUA') + '</field><field name="color">' + v[2] + '</field></block>';

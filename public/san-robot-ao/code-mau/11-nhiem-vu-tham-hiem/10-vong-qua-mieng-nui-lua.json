@@ -1,0 +1,78 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/10-vong-qua-mieng-nui-lua",
+  "tenXe": "Xe khảo sát có la bàn",
+  "giaiThichXe": "Trong bài này con quay (gyro) trên nắp xe đọc hướng tuyệt đối như la bàn, 0 là hướng bắc.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "goi",
+      "quay tới hướng",
+      -45
+    ],
+    [
+      "di",
+      70
+    ],
+    [
+      "goi",
+      "quay tới hướng",
+      45
+    ],
+    [
+      "di",
+      140
+    ],
+    [
+      "goi",
+      "quay tới hướng",
+      -45
+    ],
+    [
+      "di",
+      70
+    ],
+    [
+      "goi",
+      "quay tới hướng",
+      0
+    ],
+    [
+      "dinhNghia",
+      "quay tới hướng",
+      [
+        [
+          "phai",
+          [
+            "-",
+            [
+              "bien",
+              "hướng"
+            ],
+            [
+              "goc"
+            ]
+          ]
+        ]
+      ],
+      [
+        "hướng"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"quay tới hướng\" lấy hướng muốn tới trừ hướng la bàn đang đọc, rồi quay đúng phần chênh đó. Nhờ vậy lúc đầu xe nhìn đi đâu cũng được.",
+  "sao": 3
+}

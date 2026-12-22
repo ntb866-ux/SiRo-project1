@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Cao nguyên núi lửa",
+  "moTaSan": "Đất đỏ bazan với hai miệng núi lửa cũ, sân 200 cm × 240 cm có tường. Hướng bắc ở phía trên. Gốc tọa độ (0, 0) ở tâm sân.",
+  "options": {
+    "imageURL": "san-robot-ao/san/cao-nguyen-nui-lua/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

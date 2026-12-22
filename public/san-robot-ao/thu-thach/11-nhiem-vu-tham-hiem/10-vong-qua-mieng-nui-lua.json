@@ -1,0 +1,182 @@
+{
+  "tieuDe": "Vòng qua hai miệng núi lửa",
+  "tieuDeEn": "Around the two craters",
+  "thuTu": 22,
+  "san": "cao-nguyen-nui-lua",
+  "anhBai": "san/cao-nguyen-nui-lua/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "laBan": true,
+  "soDo": [
+    "gocQuay"
+  ],
+  "viTriBatDau": {
+    "x": 0,
+    "y": -95,
+    "goc": 60
+  },
+  "vung": {
+    "dich": {
+      "x": 0,
+      "y": 103,
+      "rong": 30,
+      "dai": 24,
+      "ten": "trạm quan sát",
+      "tenEn": "observation post",
+      "mau": "xanh"
+    },
+    "ho1a": {
+      "x": 15,
+      "y": -40,
+      "rong": 48.0,
+      "dai": 19.9,
+      "ten": "miệng núi lửa 1",
+      "tenEn": "crater 1",
+      "an": true
+    },
+    "ho1b": {
+      "x": 15,
+      "y": -40,
+      "rong": 36.8,
+      "dai": 36.8,
+      "ten": "miệng núi lửa 1",
+      "tenEn": "crater 1",
+      "an": true
+    },
+    "ho1c": {
+      "x": 15,
+      "y": -40,
+      "rong": 19.9,
+      "dai": 48.0,
+      "ten": "miệng núi lửa 1",
+      "tenEn": "crater 1",
+      "an": true
+    },
+    "ho2a": {
+      "x": -15,
+      "y": 48,
+      "rong": 48.0,
+      "dai": 19.9,
+      "ten": "miệng núi lửa 2",
+      "tenEn": "crater 2",
+      "an": true
+    },
+    "ho2b": {
+      "x": -15,
+      "y": 48,
+      "rong": 36.8,
+      "dai": 36.8,
+      "ten": "miệng núi lửa 2",
+      "tenEn": "crater 2",
+      "an": true
+    },
+    "ho2c": {
+      "x": -15,
+      "y": 48,
+      "rong": 19.9,
+      "dai": 48.0,
+      "ten": "miệng núi lửa 2",
+      "tenEn": "crater 2",
+      "an": true
+    }
+  },
+  "bienThe": [
+    {
+      "viTriBatDau": {
+        "x": 0,
+        "y": -95,
+        "goc": 60
+      }
+    },
+    {
+      "viTriBatDau": {
+        "x": 0,
+        "y": -95,
+        "goc": -110
+      }
+    },
+    {
+      "viTriBatDau": {
+        "x": 0,
+        "y": -95,
+        "goc": 150
+      }
+    },
+    {
+      "viTriBatDau": {
+        "x": 0,
+        "y": -95,
+        "goc": -20
+      }
+    }
+  ],
+  "deBai": "Robot khảo sát được thả dù xuống cao nguyên đất đỏ, phải tới **trạm quan sát** (ô xanh phía trên) mà không rơi vào **hai miệng núi lửa**. Dù xoay lung tung nên **mỗi lượt robot nhìn về một hướng khác nhau**.\n\nXe này có **la bàn**: khối \"góc quay\" luôn cho biết xe đang nhìn về đâu. Bắc (lên trên) là **0**, đông (phải) là **90**, tây (trái) là **−90**.\n\nHãy tạo khối riêng **\"quay tới hướng …\"** rồi dùng nó để đi theo bản đồ:\n\n1. hướng **−45** (tây bắc), đi **70 cm**\n2. hướng **45** (đông bắc), đi **140 cm**\n3. hướng **−45**, đi **70 cm**",
+  "nguyenLi": "\"Quay phải 90 độ\" là góc **tương đối**: kết quả còn tùy xe đang nhìn đi đâu. \"Nhìn về hướng bắc\" là góc **tuyệt đối**: ai làm cũng ra một kết quả. Muốn đổi góc tuyệt đối thành lệnh quay thì lấy hiệu:\n\n**góc cần quay = hướng muốn tới − hướng đang nhìn**\n\nXe nhìn 60°, muốn tới −45°: quay −45 − 60 = −105°, tức là quay trái 105°. Số âm trong khối \"quay phải\" nghĩa là quay trái. Đây cũng là phép tính **sai số** trong mọi bộ điều khiển: đích trừ hiện tại.\n\nKim la bàn chỉ bắc vì Trái Đất là một nam châm khổng lồ, kim nam châm quay cho tới khi nằm dọc theo **từ trường** Trái Đất. Con quay trong xe thì khác: nó chỉ biết mình đã quay bao nhiêu so với lúc bật máy. Điện thoại và máy bay không người lái dùng cả hai và sửa lỗi cho nhau.\n\nNói với học sinh: \"rẽ phải\" chỉ đúng khi hai người đứng cùng chiều. \"Đi về phía mặt trời mọc\" thì ai đứng kiểu gì cũng đi giống nhau.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng ở trạm quan sát"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": [
+        "ho1a",
+        "ho1b",
+        "ho1c",
+        "ho2a",
+        "ho2b",
+        "ho2c"
+      ],
+      "moTa": "Không rơi vào miệng núi lửa"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Tới trạm quan sát an toàn"
+    },
+    {
+      "moTa": "Dừng lại, mặt nhìn về hướng bắc",
+      "dieuKien": [
+        {
+          "loai": "huongCuoi",
+          "goc": 0,
+          "saiSo": 8
+        }
+      ]
+    },
+    {
+      "moTa": "Tạo khối riêng dùng số đo góc quay, tối đa 9 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "khối tự tạo"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_goc_quay",
+          "tenKhoi": "góc quay"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 9
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Xe đang nhìn về hướng 60. Muốn nhìn về hướng 90 thì quay phải bao nhiêu? Muốn nhìn về hướng 0 thì sao?",
+    {
+      "noiDung": "Lấy **hướng muốn tới trừ góc quay** rồi đưa vào khối \"quay phải … độ\". Kết quả âm thì xe tự quay trái. Tạo khối riêng có một ô nhập tên là **hướng**.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Khối \"quay tới hướng (hướng)\": { quay phải (hướng − góc quay) độ }. Chương trình: tới hướng −45, đi 70, tới hướng 45, đi 140, tới hướng −45, đi 70, tới hướng 0.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}

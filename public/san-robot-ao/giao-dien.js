@@ -161,6 +161,8 @@ var sanRobotAo = new function() {
     '#sra-thay_mau#': { en: '%1 sees %2 ?', vi: '%1 thấy %2 ?' },
     '#sra-dang_cham#': { en: '%1 pressed?', vi: '%1 đang bị nhấn?' },
     '#sra-dang_cham_tooltip#': { en: 'True while the bumper of the chosen touch sensor is pressed', vi: 'Đúng khi tấm cản của cảm biến chạm đã chọn đang bị ép vào' },
+    '#sra-nut_bam#': { en: 'button on the car pressed?', vi: 'nút trên xe đang được bấm?' },
+    '#sra-nut_bam_tooltip#': { en: 'True while someone holds down the button on the car. During a run, click the round button on the field or click the car', vi: 'Đúng trong lúc có người nhấn nút trên xe. Khi đang chạy, bấm nút tròn hiện trên sân hoặc bấm thẳng vào chiếc xe' },
     '#sra-goc_quay#': { en: 'heading (degrees) read by %1', vi: 'góc quay (độ) đo bởi %1' },
     '#sra-goc_quay_tooltip#': { en: 'How many degrees the robot has turned. Turning right increases it', vi: 'Robot đã quay được bao nhiêu độ. Quay phải thì số tăng' },
     '#sra-dat_lai_goc#': { en: 'reset heading of %1 to 0', vi: 'đặt lại góc quay của %1 về 0' },
@@ -494,6 +496,10 @@ var sanRobotAo = new function() {
         output: 'Boolean', style: 'sra_cam_bien', tooltip: '#sra-dang_cham_tooltip#',
       },
       {
+        type: 'sra_nut_bam', message0: '#sra-nut_bam#',
+        output: 'Boolean', style: 'sra_cam_bien', tooltip: '#sra-nut_bam_tooltip#',
+      },
+      {
         type: 'sra_goc_quay', message0: '#sra-goc_quay#',
         args0: [{ type: 'field_cam_bien', name: 'CONG', nhom: 'gyro' }],
         output: 'Number', style: 'sra_cam_bien', tooltip: '#sra-goc_quay_tooltip#',
@@ -809,6 +815,7 @@ var sanRobotAo = new function() {
         if (!cb) return [self.thieuCamBien('cham'), Blockly.Python.ORDER_FUNCTION_CALL];
         return uyQuyen(gen, 'touch_state', { port: cb.cong, state: 'PRESSED' })(block);
       },
+      sra_nut_bam: uyQuyen(gen, 'button_state', { button: 'CENTER', state: 'PRESSED' }),
       sra_goc_quay: function(block) {
         let cb = self.camBienDaChon('gyro', block.getFieldValue('CONG'));
         if (!cb) return [self.thieuCamBien('gyro'), Blockly.Python.ORDER_FUNCTION_CALL];
@@ -1047,6 +1054,7 @@ var sanRobotAo = new function() {
         '<block type="sra_khoang_cach"></block>' +
         '<block type="sra_thay_mau"></block>' +
         '<block type="sra_dang_cham"></block>' +
+        '<block type="sra_nut_bam"></block>' +
         '<block type="sra_goc_quay"></block>' +
         '<block type="sra_dat_lai_goc"></block>' +
         '<block type="sra_dong_ho"></block>' +

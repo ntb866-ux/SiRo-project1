@@ -1,0 +1,570 @@
+{
+  "tieuDe": "Xe dọn đường sau bão",
+  "tieuDeEn": "Clearing the road after the storm",
+  "thuTu": 15,
+  "san": "duong-sau-bao",
+  "anhBai": "san/duong-sau-bao/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "mauGiua"
+  ],
+  "viTriBatDau": {
+    "x": 0,
+    "y": -90,
+    "goc": 0
+  },
+  "vung": {
+    "cho1": {
+      "x": 51,
+      "y": -40,
+      "rong": 54,
+      "dai": 40,
+      "ten": "chỗ của thùng thứ nhất",
+      "tenEn": "place of box 1",
+      "an": true
+    },
+    "cho2": {
+      "x": 51,
+      "y": 10,
+      "rong": 54,
+      "dai": 40,
+      "ten": "chỗ của thùng thứ hai",
+      "tenEn": "place of box 2",
+      "an": true
+    },
+    "cho3": {
+      "x": 51,
+      "y": 60,
+      "rong": 54,
+      "dai": 40,
+      "ten": "chỗ của thùng thứ ba",
+      "tenEn": "place of box 3",
+      "an": true
+    },
+    "cuoi": {
+      "x": 0,
+      "y": 100,
+      "rong": 40,
+      "dai": 26,
+      "ten": "cuối đường",
+      "tenEn": "end of the road",
+      "mau": "xanh"
+    }
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -40,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            10,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            60,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        }
+      ],
+      "vung": {
+        "cho1": {
+          "x": 51,
+          "y": -40,
+          "rong": 54,
+          "dai": 40
+        },
+        "cho2": {
+          "x": -51,
+          "y": 10,
+          "rong": 54,
+          "dai": 40
+        },
+        "cho3": {
+          "x": 51,
+          "y": 60,
+          "rong": 54,
+          "dai": 40
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -40,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            10,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            60,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        }
+      ],
+      "vung": {
+        "cho1": {
+          "x": -51,
+          "y": -40,
+          "rong": 54,
+          "dai": 40
+        },
+        "cho2": {
+          "x": 51,
+          "y": 10,
+          "rong": 54,
+          "dai": 40
+        },
+        "cho3": {
+          "x": -51,
+          "y": 60,
+          "rong": 54,
+          "dai": 40
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -40,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            10,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            60,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        }
+      ],
+      "vung": {
+        "cho1": {
+          "x": 51,
+          "y": -40,
+          "rong": 54,
+          "dai": 40
+        },
+        "cho2": {
+          "x": 51,
+          "y": 10,
+          "rong": 54,
+          "dai": 40
+        },
+        "cho3": {
+          "x": -51,
+          "y": 60,
+          "rong": 54,
+          "dai": 40
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -40,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            10,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            60,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        }
+      ],
+      "vung": {
+        "cho1": {
+          "x": -51,
+          "y": -40,
+          "rong": 54,
+          "dai": 40
+        },
+        "cho2": {
+          "x": -51,
+          "y": 10,
+          "rong": 54,
+          "dai": 40
+        },
+        "cho3": {
+          "x": 51,
+          "y": 60,
+          "rong": 54,
+          "dai": 40
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -40,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            10,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            60,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          }
+        }
+      ],
+      "vung": {
+        "cho1": {
+          "x": 51,
+          "y": -40,
+          "rong": 54,
+          "dai": 40
+        },
+        "cho2": {
+          "x": -51,
+          "y": 10,
+          "rong": 54,
+          "dai": 40
+        },
+        "cho3": {
+          "x": -51,
+          "y": 60,
+          "rong": 54,
+          "dai": 40
+        }
+      }
+    }
+  ],
+  "deBai": "Bão thổi **ba chiếc thùng** ra giữa đường, cách nhau **50 cm**. Chiếc đầu tiên cách xe **50 cm**. Vị trí thì biết trước, nhưng **màu thì mỗi lượt một khác**.\n\n- Thùng **xanh lá** là của vườn rau: đẩy sang bên **phải**.\n- Thùng **xanh dương** là của bến cá: đẩy sang bên **trái**.\n\nDọn sạch đường, trả đủ ba thùng về đúng bên rồi dừng ở **ô xanh cuối đường**. Mặt đường rộng 44 cm, thùng phải ra hẳn ngoài mặt đường.",
+  "nguyenLi": "Cảm biến màu chiếu ánh sáng trắng vào thùng rồi đo phần đỏ, lục, lam dội lại. Sơn xanh lá **hấp thụ** phần đỏ và lam, chỉ hắt lại nhiều phần lục. Cảm biến không \"thấy màu\" như ta, nó so ba con số và chọn số lớn nhất. Ở xa, ánh sáng dội về yếu dần nên phải tới gần khoảng 2 đến 4 cm mới đọc chắc.\n\nMuốn thùng sang phải thì lực đẩy phải hướng sang phải, nên xe phải **vòng sang bên trái** thùng rồi mới đẩy. Xe đẩy đúng giữa thùng thì thùng trượt thẳng. Đẩy lệch về một bên thì có thêm **mô-men lực**, thùng vừa trượt vừa xoay. Thùng dừng ngay khi thôi đẩy vì **ma sát trượt** tiêu hết động năng.\n\nHai trường hợp là **ảnh gương** của nhau qua trục đường: đổi mọi chữ trái thành phải là xong.\n\nNói với học sinh: muốn đẩy cái tủ sang phải, bạn phải đứng bên trái tủ. Bạn nhìn nhãn dán trên tủ trước, rồi mới chọn đứng bên nào.",
+  "mucTieu": [
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 0,
+      "vung": "cho1",
+      "moTa": "Thùng thứ nhất về đúng bên"
+    },
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 1,
+      "vung": "cho2",
+      "moTa": "Thùng thứ hai về đúng bên"
+    },
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 2,
+      "vung": "cho3",
+      "moTa": "Thùng thứ ba về đúng bên"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "cuoi",
+      "moTa": "Dừng ở cuối đường"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ba thùng về đúng bên, xe tới cuối đường"
+    },
+    {
+      "moTa": "Không đụng tường, xong trong 100 giây",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 100
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng vòng lặp và khối nếu, tối đa 21 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": "controls_if",
+          "tenKhoi": "nếu … thì"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 21
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm với một thùng trước. Xe phải đứng ở phía nào của thùng để đẩy nó sang phải?",
+    {
+      "noiDung": "Từ chỗ xuất phát đi **28 cm** là mũi xe sát thùng, đọc được màu. Dọn xong hãy đưa xe về **đúng chỗ thùng vừa đứng**, mặt nhìn lên trên. Khi đó thùng kế tiếp lại cách đúng 50 cm.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Trong vòng **lặp 3 lần**: đi tới 28, **nếu** thấy xanh lá thì { trái 90, tới 25, phải 90, tới 22, phải 90, tới 45, lùi 20, trái 90 } **không thì** làm y như vậy nhưng đổi trái với phải. Sau vòng lặp đi tới 40.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 150
+}
