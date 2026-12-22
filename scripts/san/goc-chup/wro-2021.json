@@ -1,0 +1,6 @@
+[
+  {"bai": "13-luyen-de-wro/2021-e1-go-bong-den-hong", "ban": 1, "a": -80, "b": 40, "r": 165, "t": [-14, 6], "xe": {"x": -37.5, "y": 14, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2021-e2-lap-pin-mat-troi", "ban": 1, "a": -90, "b": 38, "r": 195, "t": [-4, -2], "xe": {"x": -50, "y": 0, "goc": 225}},
+  {"bai": "13-luyen-de-wro/2021-j1-xep-xe-vao-bai", "ban": 2, "a": -75, "b": 40, "r": 205, "t": [0, -8], "xe": {"x": 0, "y": -16, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2021-j2-giao-pin-xe-dien", "ban": 0, "a": -80, "b": 42, "r": 178, "t": [-20, 4], "xe": {"x": -12, "y": 0, "goc": 90}}
+]

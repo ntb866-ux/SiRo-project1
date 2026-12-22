@@ -1,0 +1,966 @@
+{
+  "tieuDe": "Xếp xe vào bãi cùng màu",
+  "tieuDeEn": "Park the cars by colour",
+  "thuTu": 360,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Junior 2021. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2021-bai-do",
+  "anhBai": "san/wro-2021-bai-do/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -30,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        -38,
+        4,
+        7.0
+      ],
+      "size": [
+        14,
+        5
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột nhà 1",
+      "tenEn": "pillar 1"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        38,
+        4,
+        7.0
+      ],
+      "size": [
+        14,
+        5
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột nhà 2",
+      "tenEn": "pillar 2"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -38,
+        -68,
+        7.0
+      ],
+      "size": [
+        14,
+        5
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột nhà 3",
+      "tenEn": "pillar 3"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        38,
+        -68,
+        7.0
+      ],
+      "size": [
+        14,
+        5
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột nhà 4",
+      "tenEn": "pillar 4"
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            14,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe đỏ 1",
+          "tenEn": "red car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            62,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe đỏ 2",
+          "tenEn": "red car 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            30,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh lá 1",
+          "tenEn": "green car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            78,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh lá 2",
+          "tenEn": "green car 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            46,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh dương 1",
+          "tenEn": "blue car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            94,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh dương 2",
+          "tenEn": "blue car 2"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            46,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe đỏ 1",
+          "tenEn": "red car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            78,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe đỏ 2",
+          "tenEn": "red car 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            62,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh lá 1",
+          "tenEn": "green car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            94,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh lá 2",
+          "tenEn": "green car 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            14,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh dương 1",
+          "tenEn": "blue car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            30,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh dương 2",
+          "tenEn": "blue car 2"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            30,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe đỏ 1",
+          "tenEn": "red car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            46,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe đỏ 2",
+          "tenEn": "red car 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            14,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh lá 1",
+          "tenEn": "green car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            78,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh lá 2",
+          "tenEn": "green car 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            62,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh dương 1",
+          "tenEn": "blue car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            94,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh dương 2",
+          "tenEn": "blue car 2"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            46,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe đỏ 1",
+          "tenEn": "red car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            62,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe đỏ 2",
+          "tenEn": "red car 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            30,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh lá 1",
+          "tenEn": "green car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            94,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh lá 2",
+          "tenEn": "green car 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            14,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh dương 1",
+          "tenEn": "blue car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            78,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh dương 2",
+          "tenEn": "blue car 2"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            78,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe đỏ 1",
+          "tenEn": "red car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            94,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe đỏ 2",
+          "tenEn": "red car 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            14,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh lá 1",
+          "tenEn": "green car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            30,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh lá 2",
+          "tenEn": "green car 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            46,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh dương 1",
+          "tenEn": "blue car 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            62,
+            1.6
+          ],
+          "size": [
+            4,
+            4.8,
+            3.2
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.3,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "ten": "xe xanh dương 2",
+          "tenEn": "blue car 2"
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "bai1": {
+      "x": 54.0,
+      "y": -30.0,
+      "rong": 34,
+      "dai": 17,
+      "ten": "bãi đỏ",
+      "tenEn": "red car park",
+      "an": true
+    },
+    "bai2": {
+      "x": 0.0,
+      "y": -84.0,
+      "rong": 17,
+      "dai": 34,
+      "ten": "bãi xanh lá",
+      "tenEn": "green car park",
+      "an": true
+    },
+    "bai3": {
+      "x": -54.0,
+      "y": -30.0,
+      "rong": 34,
+      "dai": 17,
+      "ten": "bãi xanh dương",
+      "tenEn": "blue car park",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": [
+        4,
+        5
+      ],
+      "vung": "bai1",
+      "diem": 8
+    },
+    {
+      "vatThe": [
+        6,
+        7
+      ],
+      "vung": "bai2",
+      "diem": 8
+    },
+    {
+      "vatThe": [
+        8,
+        9
+      ],
+      "vung": "bai3",
+      "diem": 8
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Sáu ô tô đang xếp hàng ở cổng bãi đỗ: hai xe **đỏ** (chạy xăng), hai xe **xanh lá** (chạy điện), hai xe **xanh dương** (lai xăng điện). Hãy đưa **từng xe** vào bãi **cùng màu**. Mỗi xe đúng bãi được **8 điểm**. Đừng đụng bốn **cột nhà** màu trắng.\n\nMỗi lần bấm Chạy, thứ tự xe trong hàng lại **khác**. Mỗi bãi có **hai chỗ**: chỗ xa và chỗ gần.\n\n**Số đo** (tính từ tâm vòng xoay, chỗ xe bạn đứng): xe đầu hàng cách **44 cm**, mỗi xe sau xa thêm **16 cm**. Bãi đỏ ở bên phải, bãi xanh lá ở phía sau, bãi xanh dương ở bên trái. Chỗ xa cách tâm **62 cm**, chỗ gần cách **46 cm**.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** thấy rõ khi ô tô cách trục bánh **24 cm**, đi thêm **7 cm** thì ô tô nằm gọn trong lồng.\n\nHãy nghĩ trước: hai xe cùng màu mà đỗ cùng một chỗ thì sao?",
+  "nguyenLi": "**Quãng đường là hàm bậc nhất.** Xe thứ i trong hàng (đếm từ 0) cách tâm 44 + 16 × i. Trục bánh dừng trước nó 24 cm để đọc màu, nên đi **20 + 16 × i**. Kéo ra thì lùi **27 + 16 × i**, vì đã đi thêm 7 cm.\n\n**Mỗi bãi một bộ đếm.** Ba biến *đỏ*, *lá*, *dương* giữ quãng đường tới chỗ trống kế tiếp của từng bãi. Lúc đầu cả ba bằng 62 − 17 = **45**. Đỗ xong một xe thì biến của bãi đó bớt **16**. Phải lấp **chỗ xa trước**, nếu không xe đầu sẽ chặn đường xe sau.\n\n**Trạng thái và lệnh tách riêng.** Các khối \"nếu\" chỉ ghi hai con số *góc* và *xa*. Phần lái xe phía sau dùng chung cho cả ba màu. Thêm một màu thứ tư chỉ cần thêm một nhánh.\n\n**Xe điện có gì khác?** Động cơ xăng chỉ biến khoảng một phần ba năng lượng của nhiên liệu thành chuyển động, còn lại thành nhiệt. Động cơ điện đạt khoảng 90 %. Khi phanh, động cơ điện còn chạy ngược thành máy phát và nạp lại một phần năng lượng cho pin.\n\nNói với học sinh: vào rạp phim hàng ghế cụt một đầu, người vào trước phải ngồi tít bên trong. Ngồi ngay ngoài thì người sau hết lối vào.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 16,
+      "moTa": "Ít nhất hai xe vào đúng bãi (16 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ít nhất hai xe vào đúng bãi"
+    },
+    {
+      "moTa": "Cả sáu xe vào đúng bãi, cột nhà còn nguyên chỗ",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 48,
+          "moTa": "Cả sáu xe vào đúng bãi (48 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Như sao 2, có vòng lặp và biến, trong 200 giây",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 48,
+          "moTa": "Cả sáu xe vào đúng bãi (48 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "a variable"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 200
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm với xe đầu hàng trước: tới gần, đọc màu, kéo về tâm, quay về phía bãi, đẩy vào, lùi ra, quay lại.",
+    {
+      "noiDung": "Lấy xe thứ i: giơ lồng, đi **20 + 16 × i**, đọc màu, đi 7, hạ lồng, lùi **27 + 16 × i**.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Trong mỗi nhánh nếu, đặt biến **góc**: đỏ 90, xanh lá 180, xanh dương 270. Rồi quay phải *góc*, đẩy xe, lùi ra, quay trái *góc*.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Ba biến **đỏ**, **lá**, **dương** bắt đầu bằng 45. Mỗi nhánh đặt *xa* bằng biến của màu đó, rồi tăng biến đó thêm **−16** cho xe sau.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 260
+}

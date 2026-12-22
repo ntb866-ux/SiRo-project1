@@ -1,0 +1,122 @@
+{
+  "bai": "13-luyen-de-wro/2021-e2-lap-pin-mat-troi",
+  "tenXe": "Xe lắp pin: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn vào chỗ trước mũi để tìm mặt trời. Con quay giúp quay đúng từng nấc 45°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#f57c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      60
+    ],
+    [
+      "datBien",
+      "n",
+      0
+    ],
+    [
+      "lapDen",
+      [
+        "mau",
+        "GIUA",
+        "YELLOW"
+      ],
+      [
+        [
+          "phai",
+          45
+        ],
+        [
+          "tangBien",
+          "n",
+          1
+        ]
+      ]
+    ],
+    [
+      "trai",
+      [
+        "+",
+        90,
+        [
+          "*",
+          45,
+          [
+            "bien",
+            "n"
+          ]
+        ]
+      ]
+    ],
+    [
+      "di",
+      19
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      0
+    ],
+    [
+      "di",
+      71
+    ],
+    [
+      "phai",
+      [
+        "+",
+        90,
+        [
+          "*",
+          45,
+          [
+            "bien",
+            "n"
+          ]
+        ]
+      ]
+    ],
+    [
+      "di",
+      20
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "lui",
+      20
+    ]
+  ],
+  "giaiThichCode": "Vòng lặp đến khi quay từng nấc 45° và đếm vào biến n. Xe quay về phía nhà, đẩy tấm pin tới tâm nhà, rồi quay phải 90 + 45 × n để nhìn đúng hướng nắng và đẩy tấm pin ra ô mái.",
+  "sao": 3
+}

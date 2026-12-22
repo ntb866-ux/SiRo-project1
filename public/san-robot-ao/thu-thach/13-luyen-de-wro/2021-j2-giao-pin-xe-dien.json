@@ -1,0 +1,2111 @@
+{
+  "tieuDe": "Giao pin cho xe điện trước",
+  "tieuDeEn": "Batteries for electric cars first",
+  "thuTu": 370,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Junior 2021. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2021-tram-sac",
+  "anhBai": "san/wro-2021-tram-sac/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -87.5,
+    "y": 0,
+    "goc": 90
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -37.5,
+        -40,
+        1.6
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.2
+      ],
+      "color": "#111827",
+      "physicsOptions": {
+        "mass": 12,
+        "friction": 0.3,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "ten": "viên pin 1",
+      "tenEn": "battery 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        -12.5,
+        -40,
+        1.6
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.2
+      ],
+      "color": "#111827",
+      "physicsOptions": {
+        "mass": 12,
+        "friction": 0.3,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "ten": "viên pin 2",
+      "tenEn": "battery 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        12.5,
+        -40,
+        1.6
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.2
+      ],
+      "color": "#111827",
+      "physicsOptions": {
+        "mass": 12,
+        "friction": 0.3,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "ten": "viên pin 3",
+      "tenEn": "battery 3"
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô đỏ ở cột 0",
+          "tenEn": "red car in column 0"
+        },
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#E11D48",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh lá ở cột 1",
+          "tenEn": "green car in column 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#16C016",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh dương ở cột 2",
+          "tenEn": "blue car in column 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#2563EB",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô đỏ ở cột 3",
+          "tenEn": "red car in column 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#E11D48",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh lá ở cột 4",
+          "tenEn": "green car in column 4"
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#16C016",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh dương ở cột 5",
+          "tenEn": "blue car in column 5"
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#2563EB",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o0",
+          "diem": -5
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o1",
+          "diem": 10
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o2",
+          "diem": 4
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o3",
+          "diem": -5
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o4",
+          "diem": 10
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o5",
+          "diem": 4
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh dương ở cột 0",
+          "tenEn": "blue car in column 0"
+        },
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#2563EB",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh dương ở cột 1",
+          "tenEn": "blue car in column 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#2563EB",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô đỏ ở cột 2",
+          "tenEn": "red car in column 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#E11D48",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh lá ở cột 3",
+          "tenEn": "green car in column 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#16C016",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô đỏ ở cột 4",
+          "tenEn": "red car in column 4"
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#E11D48",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh lá ở cột 5",
+          "tenEn": "green car in column 5"
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#16C016",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o0",
+          "diem": 4
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o1",
+          "diem": 4
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o2",
+          "diem": -5
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o3",
+          "diem": 10
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o4",
+          "diem": -5
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o5",
+          "diem": 10
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh lá ở cột 0",
+          "tenEn": "green car in column 0"
+        },
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#16C016",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh dương ở cột 1",
+          "tenEn": "blue car in column 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#2563EB",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô đỏ ở cột 2",
+          "tenEn": "red car in column 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#E11D48",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô đỏ ở cột 3",
+          "tenEn": "red car in column 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#E11D48",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh dương ở cột 4",
+          "tenEn": "blue car in column 4"
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#2563EB",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh lá ở cột 5",
+          "tenEn": "green car in column 5"
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#16C016",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o0",
+          "diem": 10
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o1",
+          "diem": 4
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o2",
+          "diem": -5
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o3",
+          "diem": -5
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o4",
+          "diem": 4
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o5",
+          "diem": 10
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh dương ở cột 0",
+          "tenEn": "blue car in column 0"
+        },
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#2563EB",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô đỏ ở cột 1",
+          "tenEn": "red car in column 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#E11D48",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh lá ở cột 2",
+          "tenEn": "green car in column 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#16C016",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh dương ở cột 3",
+          "tenEn": "blue car in column 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#2563EB",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh lá ở cột 4",
+          "tenEn": "green car in column 4"
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#16C016",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô đỏ ở cột 5",
+          "tenEn": "red car in column 5"
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#E11D48",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o0",
+          "diem": 4
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o1",
+          "diem": -5
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o2",
+          "diem": 10
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o3",
+          "diem": 4
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o4",
+          "diem": 10
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o5",
+          "diem": -5
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh lá ở cột 0",
+          "tenEn": "green car in column 0"
+        },
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -62.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#16C016",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh lá ở cột 1",
+          "tenEn": "green car in column 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#16C016",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô đỏ ở cột 2",
+          "tenEn": "red car in column 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -12.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#E11D48",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh dương ở cột 3",
+          "tenEn": "blue car in column 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#2563EB",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô xanh dương ở cột 4",
+          "tenEn": "blue car in column 4"
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            37.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#2563EB",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            55,
+            3.75
+          ],
+          "size": [
+            11,
+            18,
+            4.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "ô tô đỏ ở cột 5",
+          "tenEn": "red car in column 5"
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            56,
+            7.5
+          ],
+          "size": [
+            9,
+            9,
+            3
+          ],
+          "color": "#1F2937",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            62.5,
+            0,
+            0.05
+          ],
+          "size": [
+            11,
+            11,
+            0.1
+          ],
+          "color": "#E11D48",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o0",
+          "diem": 10
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o1",
+          "diem": 10
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o2",
+          "diem": -5
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o3",
+          "diem": 4
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o4",
+          "diem": 4
+        },
+        {
+          "vatThe": [
+            0,
+            1,
+            2
+          ],
+          "vung": "o5",
+          "diem": -5
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "o0": {
+      "x": -62.5,
+      "y": 34,
+      "rong": 13,
+      "dai": 13,
+      "ten": "ô sạc cột 0",
+      "tenEn": "charging square 0",
+      "an": true
+    },
+    "o1": {
+      "x": -37.5,
+      "y": 34,
+      "rong": 13,
+      "dai": 13,
+      "ten": "ô sạc cột 1",
+      "tenEn": "charging square 1",
+      "an": true
+    },
+    "o2": {
+      "x": -12.5,
+      "y": 34,
+      "rong": 13,
+      "dai": 13,
+      "ten": "ô sạc cột 2",
+      "tenEn": "charging square 2",
+      "an": true
+    },
+    "o3": {
+      "x": 12.5,
+      "y": 34,
+      "rong": 13,
+      "dai": 13,
+      "ten": "ô sạc cột 3",
+      "tenEn": "charging square 3",
+      "an": true
+    },
+    "o4": {
+      "x": 37.5,
+      "y": 34,
+      "rong": 13,
+      "dai": 13,
+      "ten": "ô sạc cột 4",
+      "tenEn": "charging square 4",
+      "an": true
+    },
+    "o5": {
+      "x": 62.5,
+      "y": 34,
+      "rong": 13,
+      "dai": 13,
+      "ten": "ô sạc cột 5",
+      "tenEn": "charging square 5",
+      "an": true
+    }
+  },
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Trạm sạc chỉ còn **ba viên pin** mà có **sáu ô tô** đang đỗ. Hãy giao pin sao cho được nhiều điểm nhất. Đặt một viên pin vào ô sạc trước xe **xanh lá** (chạy điện) được **10 điểm**, trước xe **xanh dương** (lai) được **4 điểm**, trước xe **đỏ** (chạy xăng) bị **trừ 5 điểm**.\n\nLuôn có hai xe mỗi màu, nhưng mỗi lần bấm Chạy chúng lại **đổi chỗ**. Trên lối đi, trước mỗi xe có một **thẻ cùng màu** để cảm biến dưới gầm đọc.\n\nGặp xe nào giao ngay xe đó thì có thể hết pin trước khi tới xe điện cuối cùng. Hãy **đi xem hết một lượt**, ghi vào **danh sách**, rồi mới giao.\n\n**Số đo**: sáu cột đánh số **0 đến 5**, cách nhau **25 cm**. Xe đứng trước cột 0 đúng **25 cm**, nhìn sang phải. Ba viên pin ở cột **1, 2, 3**, cách lối đi **40 cm** về phía dưới. Ô sạc cách lối đi **34 cm** về phía trên.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.",
+  "nguyenLi": "**Thu thập trước, quyết định sau.** Muốn chọn xe đáng giao nhất thì phải biết **đủ cả sáu** xe. Lượt đi đầu ghi mỗi xe thành một con số vào danh sách: 2 là xe điện, 1 là xe lai, 0 là xe xăng. Lượt sau chỉ đọc lại danh sách, không cần cảm biến.\n\n**Xét theo mức ưu tiên.** Vòng lặp ngoài cho *mức* bằng 2 rồi 1. Vòng lặp trong dò danh sách, xe nào đúng mức và còn pin thì giao. Đây là thuật toán **tham lam**: luôn lấy món điểm cao nhất còn lại. Ở bài này nó cho kết quả tốt nhất, vì viên pin nào cũng như nhau và mỗi xe chỉ cần một viên.\n\n**Danh sách đếm từ 0.** Mục đầu tiên có số thứ tự 0, trùng với số cột trên sân, nên mục thứ i chính là xe ở cột i.\n\n**Pin tích trữ năng lượng thế nào?** Khi sạc, ion lithium bị đẩy từ cực dương sang nằm trong cực âm. Khi dùng, chúng tự chạy về, còn electron đi vòng qua dây dẫn làm quay động cơ. Năng lượng (J) = công suất (W) × thời gian (s). Trong ngành điện hay dùng kWh: 1 kWh = 3 600 000 J.\n\nNói với học sinh: bạn có ba vé xem phim mà sáu người muốn đi. Hỏi hết sáu người xem ai thích nhất rồi hãy phát, đừng đưa ngay cho ba người gặp đầu tiên.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 10,
+      "moTa": "Được ít nhất 10 điểm"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Được ít nhất 10 điểm"
+    },
+    {
+      "moTa": "Được điểm cao nhất: hai xe điện và một xe lai có pin (24 điểm)",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 24,
+          "moTa": "Hai xe điện và một xe lai có pin (24 điểm)"
+        }
+      ]
+    },
+    {
+      "moTa": "Được 24 điểm, dùng danh sách và vòng lặp, trong 150 giây",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 24,
+          "moTa": "Hai xe điện và một xe lai có pin (24 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "lists_create_with",
+            "lists_setIndex",
+            "lists_getIndex"
+          ],
+          "tenKhoi": "danh sách",
+          "tenKhoiEn": "a list"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 150
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Nếu xe đi từ trái sang và giao ngay cho mọi xe không đỏ, trường hợp nào thì được ít điểm nhất?",
+    {
+      "noiDung": "Lượt khảo sát: tạo danh sách trống, **lặp 6 lần** { đi 25, nếu thấy xanh lá thì thêm 2, xanh dương thì thêm 1, còn lại thêm 0 }.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lấy pin: tới cột của viên pin, quay phải 90, đi 23, hạ lồng, lùi 23, quay trái 90. Giao: tới cột của ô tô, quay trái 90, đi 17, giơ lồng, lùi 17, quay phải 90. Khối **tới cột (n)**: đi 25 × (n − ô), đặt ô = n.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đặt *mức* = 2, **lặp 2 lần** { với i từ 0 đến 5: nếu mục thứ i bằng *mức* **và** *pin* < 4 thì giao pin tới cột i }, rồi giảm *mức* đi 1. Biến *pin* bắt đầu bằng 1 và tăng sau mỗi lần giao.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 200
+}

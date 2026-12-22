@@ -1,0 +1,223 @@
+{
+  "bai": "13-luyen-de-wro/2021-j1-xep-xe-vao-bai",
+  "tenXe": "Xe kéo ô tô: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn chúc xuống nên thấy màu ô tô trước khi lồng trùm lên.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#455a64"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      60
+    ],
+    [
+      "datBien",
+      "i",
+      0
+    ],
+    [
+      "datBien",
+      "đỏ",
+      45
+    ],
+    [
+      "datBien",
+      "lá",
+      45
+    ],
+    [
+      "datBien",
+      "dương",
+      45
+    ],
+    [
+      "lap",
+      6,
+      [
+        [
+          "di",
+          [
+            "+",
+            20,
+            [
+              "*",
+              16,
+              [
+                "bien",
+                "i"
+              ]
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "datBien",
+              "góc",
+              90
+            ],
+            [
+              "datBien",
+              "xa",
+              [
+                "bien",
+                "đỏ"
+              ]
+            ],
+            [
+              "tangBien",
+              "đỏ",
+              -16
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "mau",
+                "GIUA",
+                "GREEN"
+              ],
+              [
+                [
+                  "datBien",
+                  "góc",
+                  180
+                ],
+                [
+                  "datBien",
+                  "xa",
+                  [
+                    "bien",
+                    "lá"
+                  ]
+                ],
+                [
+                  "tangBien",
+                  "lá",
+                  -16
+                ]
+              ],
+              [
+                [
+                  "datBien",
+                  "góc",
+                  270
+                ],
+                [
+                  "datBien",
+                  "xa",
+                  [
+                    "bien",
+                    "dương"
+                  ]
+                ],
+                [
+                  "tangBien",
+                  "dương",
+                  -16
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "di",
+          7
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          [
+            "+",
+            27,
+            [
+              "*",
+              16,
+              [
+                "bien",
+                "i"
+              ]
+            ]
+          ]
+        ],
+        [
+          "phai",
+          [
+            "bien",
+            "góc"
+          ]
+        ],
+        [
+          "di",
+          [
+            "bien",
+            "xa"
+          ]
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          [
+            "bien",
+            "xa"
+          ]
+        ],
+        [
+          "trai",
+          [
+            "bien",
+            "góc"
+          ]
+        ],
+        [
+          "tangBien",
+          "i",
+          1
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến i là thứ tự ô tô trong hàng. Mỗi nhánh nếu ghi góc quay và quãng đường tới chỗ trống của bãi cùng màu, rồi bớt 16 cm cho xe sau. Phần lái xe dùng chung cho cả ba màu.",
+  "sao": 3
+}
