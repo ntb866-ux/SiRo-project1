@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Nông trại ba màu",
+  "moTaSan": "Ba cột cách nhau 60 cm. Mỗi cột có cây con ở dưới, lối đi ở giữa, ruộng cùng màu ở trên. Từ lối đi lên ruộng có hai đường, đường thẳng và đường vòng bên phải; một trong hai đường bị rào chắn. Ô trắng viền xanh cuối lối đi là đích. Sân 250 cm × 170 cm có tường.",
+  "options": {
+    "imageURL": "san-robot-ao/san/wro-2018-nong-trai/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

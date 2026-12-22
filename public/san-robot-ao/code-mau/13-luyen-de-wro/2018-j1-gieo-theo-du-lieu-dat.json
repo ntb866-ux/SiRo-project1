@@ -1,0 +1,131 @@
+{
+  "bai": "13-luyen-de-wro/2018-j1-gieo-theo-du-lieu-dat",
+  "tenXe": "Xe gieo cây: lồng và mắt dò line dưới gầm",
+  "giaiThichXe": "Mắt dò line đặt đúng giữa hai bánh, nên xe dừng ở đâu là đọc thẻ ở đó. Cánh tay ở mũi mang lồng, động cơ cổng C.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "doLine",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long"
+    },
+    "son": {
+      "khung": "#6d4c41"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      60
+    ],
+    [
+      "dsMoi",
+      "đất"
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "di",
+          17
+        ],
+        [
+          "dsThem",
+          "đất",
+          [
+            "sang",
+            "GIUA"
+          ]
+        ]
+      ]
+    ],
+    [
+      "moi",
+      "thẻ",
+      "đất",
+      [
+        [
+          "di",
+          35
+        ],
+        [
+          "neu",
+          [
+            ">",
+            [
+              "bien",
+              "thẻ"
+            ],
+            50
+          ],
+          [
+            [
+              "trai",
+              90
+            ],
+            [
+              "di",
+              28
+            ],
+            [
+              "dongCoToi",
+              "C",
+              50,
+              0
+            ],
+            [
+              "lui",
+              28
+            ],
+            [
+              "phai",
+              180
+            ],
+            [
+              "di",
+              28
+            ],
+            [
+              "dongCoToi",
+              "C",
+              50,
+              80
+            ],
+            [
+              "lui",
+              28
+            ],
+            [
+              "trai",
+              90
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Vòng lặp đầu đọc bốn thẻ và ghi độ sáng vào danh sách \"đất\". Vòng lặp sau đi qua từng thửa, lấy từng mục trong danh sách theo thứ tự. Mục lớn hơn 50 là đất màu mỡ thì trồng.",
+  "sao": 3
+}

@@ -1,0 +1,623 @@
+{
+  "tieuDe": "Chọn quả chín cho siêu thị",
+  "tieuDeEn": "Pick ripe fruit for the supermarket",
+  "thuTu": 10,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2018. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2018-sieu-thi",
+  "anhBai": "san/wro-2018-sieu-thi/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -90,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -90,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 1 (đỏ)",
+          "tenEn": "ripe fruit 1 (red)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -18,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 2 (đỏ)",
+          "tenEn": "ripe fruit 2 (red)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            54,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 3 (đỏ)",
+          "tenEn": "ripe fruit 3 (red)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -54,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả xanh",
+          "tenEn": "unripe fruit (green)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            18,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả hỏng (xanh dương)",
+          "tenEn": "spoiled fruit (blue)"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -54,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 1 (đỏ)",
+          "tenEn": "ripe fruit 1 (red)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -18,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 2 (đỏ)",
+          "tenEn": "ripe fruit 2 (red)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            54,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 3 (đỏ)",
+          "tenEn": "ripe fruit 3 (red)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -90,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả méo (vàng)",
+          "tenEn": "odd-shaped fruit (yellow)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            18,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả xanh",
+          "tenEn": "unripe fruit (green)"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -90,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 1 (đỏ)",
+          "tenEn": "ripe fruit 1 (red)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -54,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 2 (đỏ)",
+          "tenEn": "ripe fruit 2 (red)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            18,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 3 (đỏ)",
+          "tenEn": "ripe fruit 3 (red)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -18,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả hỏng (xanh dương)",
+          "tenEn": "spoiled fruit (blue)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            54,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả méo (vàng)",
+          "tenEn": "odd-shaped fruit (yellow)"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -54,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 1 (đỏ)",
+          "tenEn": "ripe fruit 1 (red)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            18,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 2 (đỏ)",
+          "tenEn": "ripe fruit 2 (red)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            54,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 3 (đỏ)",
+          "tenEn": "ripe fruit 3 (red)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -90,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả xanh",
+          "tenEn": "unripe fruit (green)"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -18,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả méo (vàng)",
+          "tenEn": "odd-shaped fruit (yellow)"
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "sieuThi": {
+      "x": 0,
+      "y": -53,
+      "rong": 216,
+      "dai": 20,
+      "ten": "siêu thị",
+      "tenEn": "supermarket",
+      "an": true
+    },
+    "dich": {
+      "x": 90,
+      "y": 0,
+      "rong": 20,
+      "dai": 20,
+      "ten": "ô đích",
+      "tenEn": "finish square",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": [
+        0,
+        1,
+        2
+      ],
+      "vung": "sieuThi",
+      "diem": 10
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Kho có **năm quả**, trong đó **ba quả chín màu đỏ** bán được ngay. Hãy đưa các quả đỏ xuống **siêu thị** (dải hồng viền đỏ phía dưới). Mỗi quả được **10 điểm**.\n\nQuả vàng, xanh lá và xanh dương sẽ được dùng vào việc khác, nên hãy **để yên** tại chỗ. Mỗi lần bấm Chạy, các quả lại **đổi chỗ**.\n\n**Số đo**: năm chỗ để quả cách nhau **36 cm**, cách lối đi **50 cm**. Xe đứng ngay dưới chỗ số 1. Làm xong thì xe dừng ở **ô đích** cuối lối đi, cách chỗ số 5 thêm 36 cm.\n\nXe có **cánh tay mang lồng**, động cơ cổng **C**: góc **80** là giơ, góc **0** là hạ. Đi tới **24 cm** thì **cảm biến màu** thấy rõ quả, đi thêm **9 cm** thì quả nằm gọn trong lồng.",
+  "nguyenLi": "**Rẽ nhánh.** Xe làm cùng một việc ở cả năm chỗ: tới gần, nhìn, rồi quyết định. Câu hỏi \"có phải màu đỏ không?\" chỉ có hai câu trả lời, nên khối **nếu … không thì** là đủ. Dù đi nhánh nào, xe cũng phải **trở về lối đi, mũi nhìn lên**, thì vòng lặp sau mới chạy đúng.\n\n**Kiểm tra quãng đường.** Nhánh lấy quả: tới 24 + 9 = 33 cm, lùi 33 cm. Nhánh bỏ qua: tới 24 cm, lùi 24 cm. Cả hai đều có tổng độ dời bằng 0.\n\n**Vì sao màu báo độ chín?** Quả non có nhiều **diệp lục**, chất này phản xạ ánh sáng lục. Khi chín, diệp lục bị phân huỷ và các sắc tố khác lộ ra hoặc được tạo thêm, ví dụ lycopen ở cà chua phản xạ ánh sáng đỏ. Cảm biến đo phần đỏ, lục, lam dội về để nhận ra điều đó. Màu ở bài này là quy ước, ngoài đời có loại quả chín vẫn xanh.\n\nNói với học sinh: bạn đi dọc quầy cà chua. Quả nào đỏ thì bỏ vào giỏ, không đỏ thì đi tiếp.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 20,
+      "moTa": "Ít nhất hai quả chín vào siêu thị (20 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ít nhất hai quả chín vào siêu thị"
+    },
+    {
+      "moTa": "Đủ ba quả chín, các quả khác còn nguyên chỗ",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 30,
+          "moTa": "Cả ba quả chín vào siêu thị (30 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Đủ ba quả chín, dừng ở ô đích, có vòng lặp, tối đa 18 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 30,
+          "moTa": "Cả ba quả chín vào siêu thị (30 điểm)"
+        },
+        {
+          "loai": "dungTrongVung",
+          "vung": "dich"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 18
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Hãy đóng vai xe ở một chỗ để quả. Khi nhìn thấy quả đỏ thì bạn làm gì? Khi quả không đỏ thì sao?",
+    {
+      "noiDung": "Giơ lồng, đi 24, rồi dùng khối **nếu … không thì** với câu hỏi \"thấy màu đỏ\". Nhánh \"không thì\" chỉ cần lùi 24.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Nhánh quả đỏ: đi 9, hạ lồng, lùi 33, quay phải 180, đi 36, giơ lồng, lùi 36, quay phải 180.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Sau khối nếu: quay phải 90, đi 36, quay trái 90 để sang chỗ kế tiếp. Đặt tất cả vào **lặp 5 lần**.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 240
+}

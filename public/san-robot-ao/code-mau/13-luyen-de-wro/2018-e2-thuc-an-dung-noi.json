@@ -1,0 +1,185 @@
+{
+  "bai": "13-luyen-de-wro/2018-e2-thuc-an-dung-noi",
+  "tenXe": "Xe phân loại thức ăn: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng, động cơ cổng C. Cảm biến màu nhìn xa đọc màu món ăn. Con quay giúp quay đúng góc.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#f9a825"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "datBien",
+      "hướng",
+      0
+    ],
+    [
+      "datBien",
+      "kệ",
+      -60
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "goi",
+          "quay tới",
+          [
+            "bien",
+            "kệ"
+          ]
+        ],
+        [
+          "di",
+          24
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "GREEN"
+          ],
+          [
+            [
+              "datBien",
+              "đích",
+              120
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "YELLOW"
+          ],
+          [
+            [
+              "datBien",
+              "đích",
+              180
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "BLUE"
+          ],
+          [
+            [
+              "datBien",
+              "đích",
+              240
+            ]
+          ]
+        ],
+        [
+          "di",
+          9
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          33
+        ],
+        [
+          "goi",
+          "quay tới",
+          [
+            "bien",
+            "đích"
+          ]
+        ],
+        [
+          "di",
+          36
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          36
+        ],
+        [
+          "tangBien",
+          "kệ",
+          60
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "quay tới",
+      [
+        [
+          "phai",
+          [
+            "-",
+            [
+              "bien",
+              "n"
+            ],
+            [
+              "bien",
+              "hướng"
+            ]
+          ]
+        ],
+        [
+          "datBien",
+          "hướng",
+          [
+            "bien",
+            "n"
+          ]
+        ]
+      ],
+      [
+        "n"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến \"kệ\" là hướng của món đang lấy, \"đích\" là hướng của nơi nhận, \"hướng\" là hướng xe đang nhìn. Khối \"quay tới\" quay phải n − hướng độ, số âm thì xe quay trái.",
+  "sao": 3
+}

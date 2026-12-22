@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Trạm phân loại thức ăn",
+  "moTaSan": "Sáu lối toả ra từ giữa sân. Ba lối trên (−60°, 0°, 60°) có thức ăn trên nền tối. Ba lối dưới: phòng ủ chín xanh lá ở 120°, xưởng chế biến vàng ở 180°, bể khí sinh học xanh dương ở 240°. Sân 170 cm × 170 cm có tường.",
+  "options": {
+    "imageURL": "san-robot-ao/san/wro-2018-thuc-an/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}
