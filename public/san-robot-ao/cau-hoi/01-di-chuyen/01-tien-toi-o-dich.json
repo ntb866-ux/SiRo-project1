@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Mỗi ô rộng 25 cm. Robot cần đi thẳng qua 6 ô thì phải ghi bao nhiêu cm?",
+      "dung": "150 cm",
+      "sai": [
+        "31 cm",
+        "125 cm",
+        "175 cm"
+      ],
+      "viSao": "6 × 25 = 150. Đếm số lần sang ô mới, không đếm cả ô đang đứng."
+    },
+    {
+      "hoi": "Vì sao robot đi thẳng khi hai bánh quay cùng chiều, cùng tốc độ?",
+      "dung": "Vì hai bánh lăn được hai đoạn dài bằng nhau",
+      "sai": [
+        "Vì có một bánh lái giữ cho đầu xe không lệch",
+        "Vì robot nhìn thấy ô đích và tự hướng về đó",
+        "Vì bánh xe nặng nên không quay ngang được"
+      ],
+      "viSao": "Hai bên xe tiến lên bằng nhau thì thân xe không xoay. Nếu một bánh lăn ngắn hơn, xe sẽ lệch về phía bánh đó."
+    },
+    {
+      "hoi": "Bánh xe lăn một vòng được 20 cm. Để đi 100 cm, bánh phải quay mấy vòng?",
+      "dung": "5 vòng",
+      "sai": [
+        "4 vòng",
+        "20 vòng",
+        "80 vòng"
+      ],
+      "viSao": "Số vòng = quãng đường ÷ chu vi bánh = 100 ÷ 20 = 5."
+    },
+    {
+      "hoi": "Robot dừng cách ô đích một đoạn, chưa vào ô. Bạn nên sửa gì trước?",
+      "dung": "Tăng số cm trong khối đi tới",
+      "sai": [
+        "Tăng tốc độ của robot",
+        "Thêm một khối quay phải",
+        "Bấm Chạy lại nhiều lần cho tới khi vào"
+      ],
+      "viSao": "Quãng đường do số cm quyết định. Tăng tốc độ chỉ làm robot tới nhanh hơn, không làm nó đi xa hơn. Chạy lại mà không sửa gì thì kết quả vẫn vậy."
+    }
+  ]
+}

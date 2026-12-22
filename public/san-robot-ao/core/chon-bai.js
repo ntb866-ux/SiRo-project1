@@ -3,14 +3,25 @@
 // Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
 //
 // Giáo viên mở mọi bài bị khóa bằng cách thêm ?moKhoa=1 vào địa chỉ trang.
+// Hai cách xem: theo chặng (mục lục) và theo buổi học (lo-trinh/chinh.json). Gửi học sinh liên kết
+// ?xem=buoi để mở thẳng các buổi; cách xem chọn lần cuối được nhớ trên máy.
 
 (function() {
   const moKhoaTatCa = new URLSearchParams(location.search).get('moKhoa') == '1';
+
+  const KHOA_XEM = 'sanRobotAo.cachXem';
+  let xem = new URLSearchParams(location.search).get('xem');
+  if (xem != 'buoi' && xem != 'chang') {
+    try { xem = localStorage.getItem(KHOA_XEM); } catch (e) {}
+    if (xem != 'buoi') xem = 'chang';
+  }
 
   // Chữ cố định của trang theo ngôn ngữ (cùng khoá LANG với trang chính)
   const CHU = {
     tieuDe: ['Chọn bài', 'Choose a lesson'],
     gioiThieu: ['Chọn một bài để bắt đầu. Mỗi bài có 3 sao, tiến độ được lưu ngay trên máy này.', 'Choose a lesson to start. Each lesson has 3 stars, and your progress is saved on this device.'],
+    theoChang: ['Theo chặng', 'By stage'],
+    theoBuoi: ['Theo buổi học', 'By session'],
     dangTai: ['Đang tải danh sách bài…', 'Loading lessons…'],
     xuat: ['Tải tiến độ về máy (.json)', 'Download progress (.json)'],
     xoa: ['Xóa tiến độ trên máy này', 'Clear progress on this device'],
@@ -56,6 +67,58 @@
     });
   }
 
+  // Nội dung thẻ của một bài: số thứ tự, tên, sao, ảnh; khoa = true thì chưa mở được
+  function ruotThe(so, d, td, khoa) {
+    let ch = td.cauHoi;
+    return '<div class="so">' + so + '</div>' +
+      '<div class="chu"><div class="ten">' + an(en && d.tieuDeEn || d.tieuDe) + '</div>' +
+      (khoa ? '<div class="phu">🔒 ' + sraT('Đạt ít nhất 1 sao ở bài trước để mở', 'Earn at least 1 star in the previous lesson to unlock') + '</div>'
+            : '<div class="phu">' + sao(td.sao || 0) + (td.soLanChay ? ' · ' + td.soLanChay + sraT(' lần chạy', td.soLanChay == 1 ? ' run' : ' runs') : '') + '</div>' +
+              (ch ? '<div class="phu">' + sraT('Câu hỏi: đúng ', 'Questions: ') + ch.dung + ' / ' + ch.tong + '</div>' : '')) +
+      '</div>' +
+      (d.anhBai ? '<img class="anh-bai" src="' + an(d.anhBai) + '" alt="" width="84" height="84" loading="lazy">' : '');
+  }
+
+  function theLoi(so, id) {
+    return '<div class="the loi-bai"><div class="so">' + so + '</div><div><b>' + an(id) + '</b><br>' + sraT('Không đọc được tệp bài.', 'Could not read the lesson file.') + '</div></div>';
+  }
+
+  function veTheoBuoi(lt, bai, tienDo) {
+    let soBuoi = 0;
+    let html = '<p class="mo-ta dau-lo-trinh">' + an(en && lt.moTaEn || lt.moTa) + '</p>';
+    lt.chuong.forEach(function(c) {
+      html += '<section class="chang"><div class="dau-chang"><h2>' + an(en && c.tenEn || c.ten) + '</h2></div>';
+      c.buoi.forEach(function(b) {
+        soBuoi++;
+        let the = '', xong = 0, so = 0;
+        let them = function(id, lamThem) {
+          so++;
+          let d = bai[id], td = tienDo[id] || {};
+          if (!d) { the += theLoi(so, id); return; }
+          if (!lamThem && td.sao) xong++;
+          the += '<a class="the' + (td.sao == 3 ? ' du-sao' : '') + '" href="../index.html?baiTap=' + encodeURIComponent(id) + '&amp;loTrinh=1">' +
+            ruotThe(so, d, td, false).replace('<div class="ten">', (lamThem ? '<div class="nhan-them">' + sraT('Làm thêm', 'Extra') + '</div>' : '') + '<div class="ten">') + '</a>';
+        };
+        b.bai.forEach(function(id) { them(id, false); });
+        (b.lamThem || []).forEach(function(id) { them(id, true); });
+        html += '<div class="buoi" id="buoi-' + soBuoi + '"><div class="dau-chang"><h3>' + sraT('Buổi ', 'Session ') + soBuoi + ' · ' + an(en && b.tenEn || b.ten) + '</h3>' +
+          '<span class="xong-buoi">' + xong + ' / ' + b.bai.length + sraT(' bài đạt', ' passed') + '</span></div>' +
+          '<p class="mo-ta">' + an(b.mucTieu) + '</p><div class="luoi">' + the + '</div></div>';
+      });
+      html += '</section>';
+    });
+    if (lt.nguon) html += '<p class="nguon">' + an(en && lt.nguon.tenEn || lt.nguon.ten) + (lt.nguon.link ? ' <a href="' + an(lt.nguon.link) + '" target="_blank" rel="noopener">' + sraT('Xem khóa gốc', 'See the original course') + '</a>' : '') + '</p>';
+    return html;
+  }
+
+  function veNutXem() {
+    document.querySelectorAll('#cachXem button').forEach(function(b) {
+      let dang = b.getAttribute('data-xem') == xem;
+      b.classList.toggle('dang-chon', dang);
+      b.setAttribute('aria-pressed', dang);
+    });
+  }
+
   async function ve() {
     let $ds = document.getElementById('danhSach');
     let danhSach;
@@ -90,17 +153,11 @@
         let truoc = bi > 0 ? (tienDo[c.bai[bi - 1]] || {}).sao || 0 : 1;
         let khoa = c.moKhoaTuanTu && !moKhoaTatCa && truoc < 1;
         if (!d) {
-          the += '<div class="the loi-bai"><div class="so">' + (bi + 1) + '</div><div><b>' + an(id) + '</b><br>' + sraT('Không đọc được tệp bài.', 'Could not read the lesson file.') + '</div></div>';
+          the += theLoi(bi + 1, id);
           return;
         }
         let lop = 'the' + (khoa ? ' khoa' : '') + (n == 3 ? ' du-sao' : '');
-        let noiDung =
-          '<div class="so">' + (bi + 1) + '</div>' +
-          '<div class="chu"><div class="ten">' + an(en && d.tieuDeEn || d.tieuDe) + '</div>' +
-          (khoa ? '<div class="phu">🔒 ' + sraT('Đạt ít nhất 1 sao ở bài trước để mở', 'Earn at least 1 star in the previous lesson to unlock') + '</div>'
-                : '<div class="phu">' + sao(n) + (td.soLanChay ? ' · ' + td.soLanChay + sraT(' lần chạy', td.soLanChay == 1 ? ' run' : ' runs') : '') + '</div>') +
-          '</div>' +
-          (d.anhBai ? '<img class="anh-bai" src="' + an(d.anhBai) + '" alt="" width="84" height="84" loading="lazy">' : '');
+        let noiDung = ruotThe(bi + 1, d, td, khoa);
         if (khoa) the += '<div class="' + lop + '">' + noiDung + '</div>';
         else the += '<a class="' + lop + '" href="../index.html?baiTap=' + encodeURIComponent(id) + '">' + noiDung + '</a>';
       });
@@ -111,9 +168,30 @@
           '<div class="luoi">' + the + '</div>' +
         '</section>';
     });
+    if (xem == 'buoi') {
+      try {
+        html = veTheoBuoi(await SRALoTrinh.doc(''), bai, tienDo);
+      } catch (e) {
+        html = '<p class="loi">' + sraT('Không tải được lộ trình: ', 'Could not load the course: ') + an(e.message) + '</p>';
+      }
+    }
     $ds.innerHTML = html;
     document.getElementById('tongKet').innerHTML = '<span class="to">' + tongSao + '</span> / ' + toiDa + ' ★';
   }
+
+  document.querySelectorAll('#cachXem button').forEach(function(b) {
+    b.addEventListener('click', function() {
+      if (xem == b.getAttribute('data-xem')) return;
+      xem = b.getAttribute('data-xem');
+      try { localStorage.setItem(KHOA_XEM, xem); } catch (e) {}
+      let ts = new URLSearchParams(location.search);
+      ts.set('xem', xem);
+      history.replaceState(null, '', '?' + ts);
+      veNutXem();
+      ve();
+    });
+  });
+  veNutXem();
 
   document.getElementById('nutXuat').addEventListener('click', function() {
     let a = document.createElement('a');

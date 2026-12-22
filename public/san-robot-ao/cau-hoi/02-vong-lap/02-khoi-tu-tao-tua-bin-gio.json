@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao bài này dùng khối tự tạo thay vì một vòng lặp lớn?",
+      "dung": "Vì đoạn đường giữa các tua-bin khác nhau",
+      "sai": [
+        "Vì vòng lặp không vẽ được nét",
+        "Vì ba tua-bin to nhỏ khác nhau",
+        "Vì vòng lặp chỉ lặp được hai lần"
+      ],
+      "viSao": "Vòng lặp làm y nguyên mỗi lượt. Khối tự tạo gọi được ở bất cứ đâu, giữa các lần gọi có thể làm việc khác."
+    },
+    {
+      "hoi": "Vẽ xong một tua-bin, robot đứng lại đúng trục và đúng hướng cũ. Điều đó có lợi gì?",
+      "dung": "Khi gọi khối, không phải tính lại chỗ đứng",
+      "sai": [
+        "Tua-bin quay nhanh hơn",
+        "Robot tiết kiệm được mực và chạy nhanh hơn",
+        "Khối tự tạo mới lưu được"
+      ],
+      "viSao": "Khối trả lại trạng thái ban đầu thì ghép vào đâu cũng được, giống miếng ghép vừa khít."
+    },
+    {
+      "hoi": "Tạo xong khối \"tua-bin\" nhưng quên gọi nó. Khi bấm Chạy thì sao?",
+      "dung": "Không có tua-bin nào được vẽ",
+      "sai": [
+        "Vẽ đúng một tua-bin",
+        "Vẽ đủ ba tua-bin",
+        "Chương trình báo lỗi và khóa lại"
+      ],
+      "viSao": "Định nghĩa khối chỉ là dạy cách làm. Phải gọi thì robot mới làm."
+    },
+    {
+      "hoi": "Muốn mỗi cánh dài 30 cm thay vì 25 cm ở cả ba tua-bin, phải sửa ở đâu?",
+      "dung": "Trong phần định nghĩa khối tua-bin",
+      "sai": [
+        "Ở cả ba chỗ gọi khối tua-bin đó",
+        "Ở khối đi 75 cm",
+        "Ở góc quay 120°"
+      ],
+      "viSao": "Cách vẽ chỉ nằm ở phần định nghĩa. Sửa con dấu một lần, mọi lần đóng dấu đều đổi theo. Nhớ sửa cả khối đi và khối lùi."
+    }
+  ]
+}

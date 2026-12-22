@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Người trên tàu phân biệt nháy ngắn và nháy dài nhờ điều gì?",
+      "dung": "So độ dài của các nháy với nhau",
+      "sai": [
+        "Đếm đúng số giây của từng nháy",
+        "Nhìn màu của đèn",
+        "Nhìn độ sáng mạnh hay yếu"
+      ],
+      "viSao": "Người nhận không biết bạn chọn đơn vị bao lâu. Họ thấy có nháy dài gấp ba nháy kia, nên tỉ lệ 1 : 3 mới là điều quan trọng."
+    },
+    {
+      "hoi": "Bạn đổi một đơn vị thành 0,5 giây. Nháy dài phải sáng bao lâu?",
+      "dung": "1,5 giây",
+      "sai": [
+        "0,5 giây",
+        "1,2 giây",
+        "3 giây"
+      ],
+      "viSao": "Nháy dài bằng 3 đơn vị: 3 × 0,5 = 1,5 giây."
+    },
+    {
+      "hoi": "Trong chữ S, bạn quên khối \"chờ\" giữa ba lần sáng đèn. Tàu sẽ thấy gì?",
+      "dung": "Một nháy dài liền",
+      "sai": [
+        "Ba nháy ngắn như cũ",
+        "Không thấy gì",
+        "Ba nháy dài"
+      ],
+      "viSao": "Đèn sáng nối tiếp nhau thì mắt thấy một lần sáng duy nhất dài gấp ba, đọc thành chữ T. Khoảng tắt cũng là một phần của tin nhắn."
+    },
+    {
+      "hoi": "Khối tự tạo \"phát chữ\" có ô nhập \"dài\". Ô nhập đó giúp được gì?",
+      "dung": "Dùng một khối cho cả S và O, chỉ đổi con số",
+      "sai": [
+        "Làm đèn sáng mạnh hơn",
+        "Làm chương trình chạy nhanh hơn",
+        "Giúp robot tự nhớ bảng mã Morse của mọi chữ"
+      ],
+      "viSao": "S và O có cách phát giống nhau, chỉ khác độ dài mỗi nháy. Phần giống nhau viết một lần, phần khác nhau đưa vào qua ô nhập."
+    }
+  ]
+}

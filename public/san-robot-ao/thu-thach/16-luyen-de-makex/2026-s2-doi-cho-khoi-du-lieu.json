@@ -1,0 +1,253 @@
+{
+  "tieuDe": "Đổi chỗ khối dữ liệu",
+  "tieuDeEn": "Swap the data cubes",
+  "thuTu": 40,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề MakeX Starter 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "makex-2026-doi-khoi",
+  "anhBai": "san/makex-2026-doi-khoi/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -60,
+    "y": -20,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -60,
+        25,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "khối đỏ 1",
+      "tenEn": "red cube 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        -30,
+        25,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "khối đỏ 2",
+      "tenEn": "red cube 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        30,
+        25,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#2563EB",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "khối xanh 1",
+      "tenEn": "blue cube 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        60,
+        25,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#2563EB",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "khối xanh 2",
+      "tenEn": "blue cube 2"
+    }
+  ],
+  "vung": {
+    "o0": {
+      "x": -60,
+      "y": 25,
+      "rong": 10,
+      "dai": 10,
+      "ten": "ô 0",
+      "tenEn": "slot 0",
+      "an": true
+    },
+    "o1": {
+      "x": -30,
+      "y": 25,
+      "rong": 10,
+      "dai": 10,
+      "ten": "ô 1",
+      "tenEn": "slot 1",
+      "an": true
+    },
+    "o2": {
+      "x": 0,
+      "y": 25,
+      "rong": 10,
+      "dai": 10,
+      "ten": "ô 2",
+      "tenEn": "slot 2",
+      "an": true
+    },
+    "o3": {
+      "x": 30,
+      "y": 25,
+      "rong": 10,
+      "dai": 10,
+      "ten": "ô 3",
+      "tenEn": "slot 3",
+      "an": true
+    },
+    "o4": {
+      "x": 60,
+      "y": 25,
+      "rong": 10,
+      "dai": 10,
+      "ten": "ô 4",
+      "tenEn": "slot 4",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": [
+        2,
+        3
+      ],
+      "vung": "o0",
+      "diem": 30
+    },
+    {
+      "vatThe": [
+        2,
+        3
+      ],
+      "vung": "o1",
+      "diem": 30
+    },
+    {
+      "vatThe": [
+        0,
+        1
+      ],
+      "vung": "o3",
+      "diem": 20
+    },
+    {
+      "vatThe": [
+        0,
+        1
+      ],
+      "vung": "o4",
+      "diem": 20
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Dữ liệu bị để lẫn! Hai **khối đỏ** của đội bạn đang nằm trong **kho** của mình (ô 0 và 1). Hai **khối xanh** của mình lại nằm ở **trạm trao đổi** (ô 3 và 4). Hãy **đổi chỗ** chúng.\n\n**Tính điểm**: mỗi khối xanh về kho được **30 điểm**, mỗi khối đỏ sang trạm được **20 điểm**. Khối cùng màu thì ở ô nào trong khu cũng được.\n\n**Mỗi ô chỉ chứa một khối**, và xe chỉ mang được **một khối** mỗi lần. May là **ô 2** đang trống.\n\n**Số đo**: năm ô cách nhau **30 cm**. Xe đứng ở lối đi, ngay cột 0. Đi thẳng **30 cm** thì nam châm ở ngay trên ô. **Động cơ C** nâng hạ nam châm: **850** là cao nhất, **360** là vừa chạm nắp khối trên sàn. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả.\n\nTrước khi lập trình, lấy đồng xu ra thử: cần ít nhất **mấy lần chuyển**?",
+  "nguyenLi": "**Muốn đổi chỗ phải có chỗ tạm.** Hai cốc đầy nước cam và sữa, muốn đổi cho nhau thì cần cốc thứ ba. Trong lập trình cũng vậy: đổi giá trị hai biến a và b phải dùng **biến tạm**. Viết \"a = b\" rồi \"b = a\" thì giá trị cũ của a đã mất.\n\n**Đổi từng cặp tốn 6 lần chuyển**: mỗi cặp 3 lần (ra ô tạm, sang chỗ mới, từ ô tạm về). **Nối hai cặp thành một vòng thì chỉ cần 5**: khối đỏ thứ nhất ra ô tạm, rồi mỗi lần chuyển đều đưa một khối thẳng tới chỗ cuối cùng của nó, vào đúng ô vừa trống.\n\n**Vì sao không thể ít hơn 5?** Bốn khối đều phải rời chỗ, nên cần ít nhất 4 lần. Lần chuyển đầu tiên chỉ có thể vào ô 2, mà ô 2 không phải chỗ cuối cùng của khối nào, nên khối đó phải chuyển thêm lần nữa: 4 + 1 = **5**.\n\n**Khối tự tạo có hai tham số** \"chuyển (từ, đến)\" gói 19 lệnh vào một cái tên. Nhờ vậy ta nghĩ về cách đổi chỗ, không phải về động cơ.\n\nNói với học sinh: trò chơi xếp hình trượt 15 ô cũng chỉ chơi được vì có một ô trống.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 30,
+      "moTa": "Ít nhất một khối xanh về kho (30 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ít nhất một khối xanh về kho"
+    },
+    {
+      "moTa": "Đổi chỗ xong cả bốn khối (100 điểm)",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 100,
+          "moTa": "Hai khối xanh ở kho, hai khối đỏ ở trạm (100 điểm)"
+        }
+      ]
+    },
+    {
+      "moTa": "Đủ 100 điểm, có khối tự tạo, đường đi không quá 1150 cm",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 100,
+          "moTa": "Hai khối xanh ở kho, hai khối đỏ ở trạm (100 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "tự tạo",
+          "tenKhoiEn": "your own block"
+        },
+        {
+          "loai": "quangDuongToiDa",
+          "cm": 1150
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Ô nào đang trống? Chuyển một khối vào đó thì ô nào trống tiếp theo, và khối nào nên vào ô vừa trống?",
+    {
+      "noiDung": "Lấy khối ở trước mặt: C tới 850; đi 30; C tới 360; D 100 %; C tới 850; lùi 30. Đặt: đi 30; C tới 360; dừng D; chờ 0,5; C tới 850; lùi 30.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Tạo khối **chuyển (từ, đến)**. Sang cột n: phải 90, đi 30 × (n − ô), trái 90, đặt ô = n. Đi số âm thì xe lùi.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Năm lần chuyển: **0 → 2, 3 → 0, 1 → 3, 4 → 1, 2 → 4**.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 300
+}

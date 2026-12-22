@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Bánh xe quay 90° thì thân xe có quay 90° không?",
+      "dung": "Không, thân xe quay ít hơn 90°",
+      "sai": [
+        "Có, vì cả hai cùng quay 90°",
+        "Không, thân xe quay nhiều hơn",
+        "Có, nhưng chỉ khi xe chạy chậm"
+      ],
+      "viSao": "Đường kính bánh 6,37 cm, còn vòng tròn hai bánh vạch ra rộng 16 cm. Bánh phải quay nhiều hơn thì mới đi hết cung cần thiết."
+    },
+    {
+      "hoi": "Hai bánh đặt xa nhau hơn. Để thân xe quay đủ 90°, mỗi bánh phải quay thế nào?",
+      "dung": "Nhiều hơn",
+      "sai": [
+        "Ít hơn",
+        "Không đổi",
+        "Chỉ một bánh cần quay"
+      ],
+      "viSao": "Hai bánh xa nhau thì vòng tròn chúng chạy theo to hơn, cung ứng với 90° dài hơn."
+    },
+    {
+      "hoi": "Tính lí thuyết ra 226° góc bánh nhưng thân xe chỉ quay được 87°. Bạn nên làm gì?",
+      "dung": "Đo thử rồi tăng số độ bánh lên một chút",
+      "sai": [
+        "Giữ nguyên 226° vì công thức luôn đúng",
+        "Giảm xuống 220°",
+        "Đổi sang bánh to hơn"
+      ],
+      "viSao": "Bánh trượt một chút khi quay nên thực tế thiếu vài độ. Tính trước, đo thật, rồi chỉnh lại: đó là hiệu chỉnh."
+    },
+    {
+      "hoi": "Xe quay lệch 3° rồi đi thẳng. Đi 60 cm thì trượt ngang khoảng 3 cm. Đi 120 cm thì trượt ngang khoảng bao nhiêu?",
+      "dung": "6 cm",
+      "sai": [
+        "3 cm",
+        "9 cm",
+        "1,5 cm"
+      ],
+      "viSao": "Lệch góc giữ nguyên thì độ lệch ngang tăng theo quãng đường. Đi xa gấp đôi thì lệch gấp đôi."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vòng lặp \"lặp 4 lần { đi 100, quay phải 90 }\" cho robot làm tất cả bao nhiêu động tác?",
+      "dung": "8",
+      "sai": [
+        "2",
+        "4",
+        "6"
+      ],
+      "viSao": "Mỗi lượt có 2 động tác, 4 lượt là 8. Chương trình ngắn đi nhưng robot không làm ít việc hơn."
+    },
+    {
+      "hoi": "Sau 4 lần quay 90°, vì sao robot lại nhìn đúng hướng ban đầu?",
+      "dung": "Vì tổng góc quay là 360°, đúng một vòng",
+      "sai": [
+        "Vì vòng lặp tự đặt lại hướng",
+        "Vì robot đi đủ 400 cm",
+        "Vì bốn lần quay triệt tiêu lẫn nhau"
+      ],
+      "viSao": "4 × 90° = 360°. Các lần quay cùng chiều nên cộng lại, không triệt tiêu."
+    },
+    {
+      "hoi": "Bạn muốn vẽ hình vuông cạnh 60 cm. Phải sửa gì trong chương trình vòng lặp?",
+      "dung": "Chỉ sửa số 100 thành 60 ở một chỗ",
+      "sai": [
+        "Sửa số lần lặp từ 4 thành 6 lần",
+        "Sửa góc quay thành 60",
+        "Thêm bốn khối đi tới 60"
+      ],
+      "viSao": "Đây là cái lợi của vòng lặp: phần lặp lại chỉ viết một lần nên sửa cũng chỉ một lần."
+    },
+    {
+      "hoi": "Kéo nhầm khối \"quay phải 90\" ra ngoài, nằm dưới vòng lặp. Robot sẽ đi thế nào?",
+      "dung": "Đi thẳng 400 cm rồi mới quay một lần",
+      "sai": [
+        "Vẫn đi hình vuông vì đủ các khối",
+        "Quay 4 lần tại chỗ",
+        "Đi 100 cm rồi dừng"
+      ],
+      "viSao": "Trong vòng lặp chỉ còn \"đi 100\", làm 4 lần thành một đường thẳng. Trên sân thật, robot sẽ đụng tường trước khi đi hết."
+    }
+  ]
+}

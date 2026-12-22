@@ -1,0 +1,90 @@
+{
+  "bai": "18-robocup-junior/05-thu-mon-nhin-bong",
+  "tenXe": "Thủ môn mecanum có camera",
+  "giaiThichXe": "Bốn bánh mecanum cho xe trượt ngang mà không quay thân. Camera OV2640 ở giá mũi nhìn thẳng ra sân, tìm vùng màu đỏ trong ảnh.",
+  "xe": {
+    "banh": "mecanum",
+    "sa": [
+      {
+        "gia": "truoc",
+        "loai": "camera",
+        "u": 0,
+        "goc": 0,
+        "cao": 9
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ca8a04"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongHo0"
+    ],
+    [
+      "lapDen",
+      [
+        ">",
+        [
+          "dh"
+        ],
+        20
+      ],
+      [
+        [
+          "datBien",
+          "lực",
+          [
+            "*",
+            8,
+            [
+              "camera",
+              "RED"
+            ]
+          ]
+        ],
+        [
+          "bonBanh",
+          [
+            "-",
+            0,
+            [
+              "bien",
+              "lực"
+            ]
+          ],
+          [
+            "bien",
+            "lực"
+          ],
+          [
+            "bien",
+            "lực"
+          ],
+          [
+            "-",
+            0,
+            [
+              "bien",
+              "lực"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp chụp một ảnh, đổi độ lệch của bóng thành lực, rồi ra lệnh cho bốn bánh trượt ngang. Lệch âm thì bốn bánh tự đổi chiều.",
+  "sao": 3
+}

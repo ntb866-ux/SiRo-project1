@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Cảm biến siêu âm khác công tắc chạm ở điểm nào?",
+      "dung": "Siêu âm cho số đo, công tắc chỉ cho có hoặc không",
+      "sai": [
+        "Siêu âm chỉ cho có hoặc không, công tắc cho số đo",
+        "Siêu âm phải chạm vào vật mới đo được",
+        "Hai loại giống nhau, chỉ khác tên"
+      ],
+      "viSao": "Siêu âm trả lời \"còn bao xa\", công tắc chỉ trả lời \"tới chưa\". Vì vậy một loại là cảm biến tương tự, một loại là cảm biến số."
+    },
+    {
+      "hoi": "Ngưỡng 10 cm nhưng xe đứng ở 8,7 cm. Muốn xe đứng gần 10 cm hơn thì nên đặt ngưỡng bao nhiêu?",
+      "dung": "Khoảng 11,3 cm",
+      "sai": [
+        "Khoảng 8,7 cm",
+        "Khoảng 5 cm",
+        "Khoảng 20 cm"
+      ],
+      "viSao": "Xe trôi thêm chừng 1,3 cm. Ra lệnh dừng sớm hơn đúng từng đó: 10 + 1,3 = 11,3."
+    },
+    {
+      "hoi": "Ba tòa nhà ở ba khoảng cách khác nhau, vì sao vẫn dùng chung một đoạn lệnh lặp 3 lần được?",
+      "dung": "Vì xe dừng theo số đo, không theo số cm định sẵn",
+      "sai": [
+        "Vì ba tòa nhà cao bằng nhau",
+        "Vì robot nhớ khoảng cách từ lượt chạy trước",
+        "Vì vòng lặp tự đổi quãng đường"
+      ],
+      "viSao": "Luật \"chạy tới khi còn 10 cm\" đúng với mọi khoảng cách, nên lặp lại y nguyên được."
+    },
+    {
+      "hoi": "Quên khối \"quay phải 90\" trong vòng lặp thì xe sẽ thế nào sau lần chụp thứ nhất?",
+      "dung": "Vẫn ở chỗ cũ và chụp lại tòa nhà đầu tiên",
+      "sai": [
+        "Tự tìm đường đi tới trước tòa nhà thứ hai",
+        "Đi lùi về chỗ xuất phát",
+        "Chạy vòng quanh tòa nhà"
+      ],
+      "viSao": "Phía trước vẫn gần hơn 10 cm nên điều kiện chờ đúng ngay. Xe hầu như không đi và chụp cùng một chỗ."
+    }
+  ]
+}

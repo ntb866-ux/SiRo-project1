@@ -1,0 +1,204 @@
+{
+  "bai": "18-robocup-junior/01-hai-dau-xanh-quay-dau",
+  "tenXe": "Xe dò line cứu hộ: 2 mắt dò line, 2 cảm biến màu",
+  "giaiThichXe": "Hai mắt dò line ở mũi cách nhau 4 cm, kẹp vạch 2 cm. Hai cảm biến màu dưới gầm nằm lùi về sau, đúng chỗ dấu xanh khi hai mắt gặp ngã tư.",
+  "xe": {
+    "sa": [],
+    "duoi": [
+      {
+        "loai": "doLine",
+        "x": -2
+      },
+      {
+        "loai": "doLine",
+        "x": 2
+      }
+    ],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": -3.5,
+        "z": 9
+      },
+      {
+        "loai": "mau",
+        "x": 3.5,
+        "z": 9
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#b91c1c"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapDen",
+      [
+        "hoac",
+        [
+          "mau",
+          "CONG7",
+          "RED"
+        ],
+        [
+          "mau",
+          "CONG8",
+          "RED"
+        ]
+      ],
+      [
+        [
+          "neu",
+          [
+            "va",
+            [
+              "<",
+              [
+                "sang",
+                "TRAI"
+              ],
+              50
+            ],
+            [
+              "<",
+              [
+                "sang",
+                "PHAI"
+              ],
+              50
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "va",
+                [
+                  "mau",
+                  "CONG7",
+                  "GREEN"
+                ],
+                [
+                  "mau",
+                  "CONG8",
+                  "GREEN"
+                ]
+              ],
+              [
+                [
+                  "phai",
+                  180
+                ]
+              ],
+              [
+                [
+                  "neu",
+                  [
+                    "mau",
+                    "CONG7",
+                    "GREEN"
+                  ],
+                  [
+                    [
+                      "di",
+                      12
+                    ],
+                    [
+                      "trai",
+                      90
+                    ]
+                  ],
+                  [
+                    [
+                      "neu",
+                      [
+                        "mau",
+                        "CONG8",
+                        "GREEN"
+                      ],
+                      [
+                        [
+                          "di",
+                          12
+                        ],
+                        [
+                          "phai",
+                          90
+                        ]
+                      ],
+                      [
+                        [
+                          "di",
+                          10
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "<",
+                [
+                  "sang",
+                  "TRAI"
+                ],
+                50
+              ],
+              [
+                [
+                  "banh",
+                  -12,
+                  25
+                ]
+              ],
+              [
+                [
+                  "neu",
+                  [
+                    "<",
+                    [
+                      "sang",
+                      "PHAI"
+                    ],
+                    50
+                  ],
+                  [
+                    [
+                      "banh",
+                      25,
+                      -12
+                    ]
+                  ],
+                  [
+                    [
+                      "banh",
+                      20,
+                      20
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Dò line bằng hai mắt. Tới ngã tư thì hỏi \"cả hai bên đều có dấu xanh?\" trước tiên. Quay đầu xong xe dò line ngược về ngã tư dưới và đọc dấu dành cho chiều đi xuống.",
+  "sao": 3
+}

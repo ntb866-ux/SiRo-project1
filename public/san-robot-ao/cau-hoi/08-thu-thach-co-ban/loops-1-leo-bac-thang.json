@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Muốn nhét một bậc thang vào vòng lặp, cuối mỗi bậc robot phải thế nào?",
+      "dung": "Nhìn đúng hướng như lúc bắt đầu bậc đó",
+      "sai": [
+        "Trở về đúng chỗ đã xuất phát ban đầu",
+        "Nhìn về phía ô đích",
+        "Dừng lại một giây"
+      ],
+      "viSao": "Lượt sau dùng đúng những lệnh của lượt trước, nên nó phải bắt đầu ở cùng một hướng. Vị trí thì dời đi một bậc."
+    },
+    {
+      "hoi": "Một bậc là \"trái 90, đi 25, phải 90, đi 25\". Sau 5 bậc, robot đã đi lên trên bao nhiêu cm?",
+      "dung": "125 cm",
+      "sai": [
+        "25 cm",
+        "100 cm",
+        "250 cm"
+      ],
+      "viSao": "Mỗi bậc lên 25 cm: 5 × 25 = 125. Tổng đường đi là 250 cm vì còn 125 cm sang trái."
+    },
+    {
+      "hoi": "Bỏ khối \"phải 90\" trong mỗi bậc. Robot sẽ ra sao?",
+      "dung": "Mỗi lượt nó quay thêm sang trái và đi lệch",
+      "sai": [
+        "Vẫn leo đúng cầu thang, chỉ chậm hơn một chút",
+        "Đi thẳng lên trên",
+        "Đứng yên"
+      ],
+      "viSao": "Hướng không trở lại như cũ, nên lượt thứ hai bắt đầu từ một hướng khác và các bước sau đều sai."
+    },
+    {
+      "hoi": "Dãy việc nào hợp với vòng lặp nhất?",
+      "dung": "Tưới 10 chậu cây đặt cách đều nhau",
+      "sai": [
+        "Mặc áo, ăn sáng, rồi đi học",
+        "Mở cửa, bật đèn, rồi ngồi xuống",
+        "Rẽ trái, đi 30 cm, rẽ phải, đi 80 cm"
+      ],
+      "viSao": "Mười lần tưới giống hệt nhau và cách đều. Các dãy còn lại, mỗi bước là một việc khác."
+    }
+  ]
+}

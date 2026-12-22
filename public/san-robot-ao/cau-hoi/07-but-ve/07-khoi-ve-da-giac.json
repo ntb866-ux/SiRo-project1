@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vẽ bát giác đều (8 cạnh), mỗi lần robot quay bao nhiêu độ?",
+      "dung": "45°",
+      "sai": [
+        "60°",
+        "80°",
+        "135°"
+      ],
+      "viSao": "360 : 8 = 45. Góc trong của bát giác là 135°, nhưng robot quay góc ngoài."
+    },
+    {
+      "hoi": "Trong khối \"đa giác (n, cạnh)\", nếu gọi đa giác(4, 30) thì robot vẽ gì?",
+      "dung": "Hình vuông cạnh 30 cm",
+      "sai": [
+        "Bốn đa giác cạnh 30 cm",
+        "Hình 30 cạnh, mỗi cạnh 4 cm",
+        "Tam giác cạnh 30 cm"
+      ],
+      "viSao": "Số thứ nhất là số cạnh, số thứ hai là độ dài cạnh. Đổi chỗ hai số thì ra hình khác hẳn."
+    },
+    {
+      "hoi": "Tăng số cạnh n lên rất lớn và giảm độ dài cạnh, hình vẽ ra trông giống gì?",
+      "dung": "Đường tròn",
+      "sai": [
+        "Đường thẳng",
+        "Ngôi sao",
+        "Hình vuông"
+      ],
+      "viSao": "Góc quay mỗi lần rất nhỏ nên đường gấp khúc trông mượt dần. Archimedes đã dùng cách này để tính số pi."
+    },
+    {
+      "hoi": "Công thức nào có vai trò giống khối \"đa giác\" có tham số?",
+      "dung": "s = v × t, thay số nào vào cũng dùng được",
+      "sai": [
+        "Phép tính 2 + 3 = 5, lúc nào cũng đúng",
+        "Bảng ghi điểm của lớp",
+        "Tên của một con đường"
+      ],
+      "viSao": "Viết quy luật một lần, thay giá trị khác nhau cho từng trường hợp. Đó là ý nghĩa của tham số."
+    }
+  ]
+}

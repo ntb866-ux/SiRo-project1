@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao robot đi được từ điểm 2 về điểm 3 mà không cần quay đầu?",
+      "dung": "Vì điểm 3 nằm ngay phía sau, trên cùng đường thẳng",
+      "sai": [
+        "Vì robot nhớ đường cũ và tự đi ngược lại đường đó",
+        "Vì điểm 3 gần điểm 2 hơn điểm 1",
+        "Vì khối đi lùi tự tìm điểm gần nhất"
+      ],
+      "viSao": "Hai điểm cùng nằm trên hàng 5. Đi lùi đổi chiều chuyển động mà giữ nguyên hướng đầu xe."
+    },
+    {
+      "hoi": "Robot quay nhầm 80° thay vì 90° ở lần quay đầu tiên. Các đoạn đường sau đó thế nào?",
+      "dung": "Đều lệch, và càng đi xa càng lệch nhiều",
+      "sai": [
+        "Chỉ đoạn ngay sau đó bị lệch",
+        "Không lệch, vì robot tự sửa ở điểm kế tiếp",
+        "Robot dừng lại và báo lỗi"
+      ],
+      "viSao": "Robot không nhìn thấy các điểm. Nó tính tiếp từ hướng đang có, nên sai ở đầu thì mọi đoạn sau đều sai."
+    },
+    {
+      "hoi": "Cách nào giúp tìm lỗi nhanh nhất với một chương trình đi qua nhiều điểm?",
+      "dung": "Viết một chặng, thử cho đúng rồi viết chặng sau",
+      "sai": [
+        "Viết hết một lần rồi đoán chỗ sai",
+        "Đổi nhiều con số cùng lúc rồi chạy",
+        "Xóa hết và viết lại từ đầu mỗi khi sai"
+      ],
+      "viSao": "Khi chỉ thêm một chặng mới mà chương trình sai, bạn biết lỗi nằm ở chặng đó."
+    },
+    {
+      "hoi": "Robot đi tới 75 cm rồi lùi 125 cm trên cùng một đường thẳng. Nó dừng ở đâu so với chỗ bắt đầu?",
+      "dung": "Phía sau 50 cm",
+      "sai": [
+        "Phía trước 50 cm",
+        "Phía sau 200 cm",
+        "Đúng chỗ cũ"
+      ],
+      "viSao": "75 − 125 = −50. Số âm nghĩa là ở phía sau chỗ bắt đầu. Quãng đường đã đi là 200 cm, nhưng nó chỉ rời chỗ cũ 50 cm."
+    }
+  ]
+}

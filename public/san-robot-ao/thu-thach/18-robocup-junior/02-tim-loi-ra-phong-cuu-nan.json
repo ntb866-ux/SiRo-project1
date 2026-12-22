@@ -1,0 +1,662 @@
+{
+  "tieuDe": "Tìm lối ra khỏi phòng cứu nạn",
+  "tieuDeEn": "Find the way out of the rescue room",
+  "thuTu": 20,
+  "nguonGoc": "Lấy ý từ luật RoboCupJunior Rescue Line 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "rcj-phong-hai-cua",
+  "anhBai": "san/rcj-phong-hai-cua/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -38.5,
+        60.0,
+        7.0
+      ],
+      "size": [
+        43.0,
+        3,
+        14
+      ],
+      "color": "#E8DCC4",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        38.5,
+        60.0,
+        7.0
+      ],
+      "size": [
+        43.0,
+        3,
+        14
+      ],
+      "color": "#E8DCC4",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        60.0,
+        -38.5,
+        7.0
+      ],
+      "size": [
+        3,
+        43.0,
+        14
+      ],
+      "color": "#E8DCC4",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        60.0,
+        38.5,
+        7.0
+      ],
+      "size": [
+        3,
+        43.0,
+        14
+      ],
+      "color": "#E8DCC4",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -38.5,
+        -60.0,
+        7.0
+      ],
+      "size": [
+        43.0,
+        3,
+        14
+      ],
+      "color": "#E8DCC4",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        38.5,
+        -60.0,
+        7.0
+      ],
+      "size": [
+        43.0,
+        3,
+        14
+      ],
+      "color": "#E8DCC4",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -60.0,
+        -38.5,
+        7.0
+      ],
+      "size": [
+        3,
+        43.0,
+        14
+      ],
+      "color": "#E8DCC4",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -60.0,
+        38.5,
+        7.0
+      ],
+      "size": [
+        3,
+        43.0,
+        14
+      ],
+      "color": "#E8DCC4",
+      "physicsOptions": "fixed"
+    }
+  ],
+  "bienThe": [
+    {
+      "viTriBatDau": {
+        "x": 0,
+        "y": 0,
+        "goc": 0
+      },
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            60,
+            7.0
+          ],
+          "size": [
+            34,
+            3,
+            14
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            55,
+            0,
+            0.05
+          ],
+          "size": [
+            5,
+            34,
+            0.1
+          ],
+          "color": "#111111",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -55,
+            0.05
+          ],
+          "size": [
+            34,
+            5,
+            0.1
+          ],
+          "color": "#F4F6F8",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -60,
+            0,
+            7.0
+          ],
+          "size": [
+            3,
+            34,
+            14
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "vung": {
+        "ra": {
+          "x": 86,
+          "y": 0,
+          "rong": 36,
+          "dai": 36
+        },
+        "vao": {
+          "x": 0,
+          "y": -86,
+          "rong": 36,
+          "dai": 36
+        }
+      }
+    },
+    {
+      "viTriBatDau": {
+        "x": 0,
+        "y": 0,
+        "goc": 0
+      },
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            60,
+            7.0
+          ],
+          "size": [
+            34,
+            3,
+            14
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            55,
+            0,
+            0.05
+          ],
+          "size": [
+            5,
+            34,
+            0.1
+          ],
+          "color": "#F4F6F8",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -60,
+            7.0
+          ],
+          "size": [
+            34,
+            3,
+            14
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -55,
+            0,
+            0.05
+          ],
+          "size": [
+            5,
+            34,
+            0.1
+          ],
+          "color": "#111111",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "ra": {
+          "x": -86,
+          "y": 0,
+          "rong": 36,
+          "dai": 36
+        },
+        "vao": {
+          "x": 86,
+          "y": 0,
+          "rong": 36,
+          "dai": 36
+        }
+      }
+    },
+    {
+      "viTriBatDau": {
+        "x": 0,
+        "y": 0,
+        "goc": 270
+      },
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            55,
+            0.05
+          ],
+          "size": [
+            34,
+            5,
+            0.1
+          ],
+          "color": "#F4F6F8",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60,
+            0,
+            7.0
+          ],
+          "size": [
+            3,
+            34,
+            14
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -55,
+            0.05
+          ],
+          "size": [
+            34,
+            5,
+            0.1
+          ],
+          "color": "#111111",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -60,
+            0,
+            7.0
+          ],
+          "size": [
+            3,
+            34,
+            14
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "vung": {
+        "ra": {
+          "x": 0,
+          "y": -86,
+          "rong": 36,
+          "dai": 36
+        },
+        "vao": {
+          "x": 0,
+          "y": 86,
+          "rong": 36,
+          "dai": 36
+        }
+      }
+    },
+    {
+      "viTriBatDau": {
+        "x": 0,
+        "y": 0,
+        "goc": 180
+      },
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            55,
+            0.05
+          ],
+          "size": [
+            34,
+            5,
+            0.1
+          ],
+          "color": "#111111",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60,
+            0,
+            7.0
+          ],
+          "size": [
+            3,
+            34,
+            14
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -60,
+            7.0
+          ],
+          "size": [
+            34,
+            3,
+            14
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -55,
+            0,
+            0.05
+          ],
+          "size": [
+            5,
+            34,
+            0.1
+          ],
+          "color": "#F4F6F8",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "ra": {
+          "x": 0,
+          "y": 86,
+          "rong": 36,
+          "dai": 36
+        },
+        "vao": {
+          "x": -86,
+          "y": 0,
+          "rong": 36,
+          "dai": 36
+        }
+      }
+    },
+    {
+      "viTriBatDau": {
+        "x": 0,
+        "y": 0,
+        "goc": 90
+      },
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            60,
+            7.0
+          ],
+          "size": [
+            34,
+            3,
+            14
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            60,
+            0,
+            7.0
+          ],
+          "size": [
+            3,
+            34,
+            14
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -55,
+            0.05
+          ],
+          "size": [
+            34,
+            5,
+            0.1
+          ],
+          "color": "#F4F6F8",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -55,
+            0,
+            0.05
+          ],
+          "size": [
+            5,
+            34,
+            0.1
+          ],
+          "color": "#111111",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "ra": {
+          "x": -86,
+          "y": 0,
+          "rong": 36,
+          "dai": 36
+        },
+        "vao": {
+          "x": 0,
+          "y": -86,
+          "rong": 36,
+          "dai": 36
+        }
+      }
+    }
+  ],
+  "vung": {
+    "ra": {
+      "x": 86,
+      "y": 0,
+      "rong": 36,
+      "dai": 36,
+      "ten": "bên ngoài lối ra",
+      "tenEn": "outside the exit",
+      "an": true
+    },
+    "vao": {
+      "x": 0,
+      "y": -86,
+      "rong": 36,
+      "dai": 36,
+      "ten": "bên ngoài lối vào",
+      "tenEn": "outside the entrance",
+      "an": true
+    }
+  },
+  "soDo": [
+    "khoangCach",
+    "doSangGiua"
+  ],
+  "hienTiaDo": true,
+  "deBai": "Robot vừa cứu xong nạn nhân và đang đứng **giữa phòng**. Khói mù mịt, robot không còn nhớ mình vào từ cửa nào.\n\nBốn bức tường đều có ô cửa. Hai cửa đã bị **bịt kín**, hai cửa còn **mở**:\n\n- **Lối vào**: trên sàn có vạch **bạc** sáng loáng. Đừng ra lối này!\n- **Lối ra**: trên sàn có vạch **đen**. Hãy đi qua vạch này ra ngoài.\n\nMỗi lần bấm Chạy, các cửa và hướng của robot lại đổi.\n\n**Số đo**: tường cách giữa phòng **60 cm**, vạch ở cửa cách giữa phòng **55 cm**. Qua cửa mở, siêu âm đo được xa hơn **90 cm**. Xe có **siêu âm** ở mũi và **mắt dò line** dưới mũi, trước trục bánh 12 cm. Sàn phòng màu **xám**, độ sáng khoảng **47**.",
+  "nguyenLi": "**Hai câu hỏi, hai cảm biến.** Siêu âm trả lời \"cửa này có mở không?\" từ xa, khỏi phải đi tới từng cửa. Nhưng nó không biết vạch trên sàn màu gì. Mắt dò line trả lời câu đó, chỉ khi đã tới sát vạch.\n\n**Ba mức sáng, hai ngưỡng.** Vạch đen hấp thụ gần hết ánh sáng: khoảng **10**. Sàn xám dội một nửa: khoảng **47**. Vạch bạc dội gần hết: khoảng **85**. Muốn tách ba mức cần **hai** ngưỡng, đặt vào giữa các mức: 25 và 75.\n\n**Vì sao kim loại sáng?** Trong kim loại có rất nhiều **êlectron tự do**. Ánh sáng tới làm chúng dao động và phát lại ánh sáng gần như nguyên vẹn. Bề mặt nhẵn thì ánh sáng dội theo một hướng, đó là **phản xạ gương**. Giấy trắng cũng dội nhiều nhưng tỏa ra mọi hướng, gọi là **phản xạ khuếch tán**.\n\n**Thử sai có hệ thống.** Gặp vạch bạc thì về đúng giữa phòng rồi thử cửa kế tiếp. Nhờ luôn quay về cùng một chỗ, phép đo ở cửa sau vẫn đúng.\n\nNói với học sinh: lạc trong trung tâm thương mại, bạn đứng ở sảnh giữa, nhìn quanh xem lối nào thông, tới nơi đọc biển. Sai thì quay về sảnh, đừng đi lang thang.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "ra",
+      "moTa": "Ra ngoài qua vạch đen"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ra ngoài qua vạch đen"
+    },
+    {
+      "moTa": "Không đi ra lối vào, không chạm tường",
+      "dieuKien": [
+        {
+          "loai": "khongVaoVung",
+          "vung": "vao"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng siêu âm và mắt dò line, tối đa 13 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_khoang_cach"
+          ],
+          "tenKhoi": "khoảng cách siêu âm",
+          "tenKhoiEn": "ultrasonic distance"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_do_sang"
+          ],
+          "tenKhoi": "độ sáng phản xạ (mắt dò line)",
+          "tenKhoiEn": "reflected light (line sensor)"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 13
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Quay từng góc 90° và xem số đo siêu âm. Cửa bịt đo được bao nhiêu, cửa mở đo được bao nhiêu?",
+    {
+      "noiDung": "**Lặp lại cho đến khi** khoảng cách > 70: quay phải 90. Vậy là xe đang nhìn ra một cửa mở. Chạy tới, **chờ đến khi** độ sáng < 25 **hoặc** > 75 rồi dừng.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Nếu độ sáng > 75 là vạch bạc: lùi 43 về giữa phòng, quay phải 90, tìm tiếp. Đặt tất cả vào **lặp lại cho đến khi** độ sáng < 25. Ra khỏi vòng lặp thì đi tới 42.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}

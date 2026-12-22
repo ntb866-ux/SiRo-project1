@@ -44,3 +44,17 @@ footer a { color: var(--chinh); }
 .nut { font: inherit; font-size: 14px; padding: 8px 12px; border-radius: 8px; border: solid 1px var(--vien); background: var(--the); color: var(--chu); cursor: pointer; text-decoration: none; }
 .nut.nguy-hiem { color: var(--nguy); }
 .nho { margin-top: 12px; }
+
+/* Chọn cách xem và danh sách theo buổi học */
+.cach-xem { max-width: 1100px; margin: 0 auto; padding: 16px 16px 0; display: flex; }
+.cach-xem button { font: inherit; padding: 8px 18px; border: solid 1px var(--vien); background: var(--the); color: var(--chu); cursor: pointer; }
+.cach-xem button:first-child { border-radius: 8px 0 0 8px; }
+.cach-xem button:last-child { border-radius: 0 8px 8px 0; border-left: 0; }
+.cach-xem button.dang-chon { background: #2563eb; border-color: #2563eb; color: #fff; font-weight: 600; }
+.dau-lo-trinh { max-width: 760px; margin-top: 12px; }
+.buoi { margin: 14px 0 22px; scroll-margin-top: 12px; }
+.buoi h3 { margin: 0; font-size: 18px; }
+.xong-buoi { color: var(--phu); font-size: 14px; white-space: nowrap; }
+.nhan-them { color: var(--phu); font-size: 13px; }
+.nguon { color: var(--phu); font-size: 14px; max-width: 760px; margin-top: 28px; }
+.nguon a { color: var(--chinh); }

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Cảm biến phân biệt băng và đá nhờ điều gì?",
+      "dung": "Băng hắt lại nhiều ánh sáng hơn đá sẫm",
+      "sai": [
+        "Băng lạnh hơn đá",
+        "Băng cứng hơn đá",
+        "Băng tự phát sáng, còn đá sẫm thì không"
+      ],
+      "viSao": "Mắt dò line đo độ sáng phản xạ, không đo nhiệt độ. Trên đá số đo khoảng 30, trên băng gần 100."
+    },
+    {
+      "hoi": "Khoan xong mẫu thứ nhất, bỏ khối \"đợi đến khi độ sáng < 40\" thì xe sẽ thế nào?",
+      "dung": "Thấy băng ngay tại chỗ và khoan lại mảng cũ",
+      "sai": [
+        "Chạy thẳng một mạch tới cuối sân rồi dừng",
+        "Bỏ qua mảng băng thứ hai",
+        "Lùi về chỗ xuất phát"
+      ],
+      "viSao": "Xe vẫn đang đứng trên băng nên điều kiện \"độ sáng > 60\" đúng liền. Phải ra khỏi mảng cũ rồi mới tìm mảng mới."
+    },
+    {
+      "hoi": "Vì sao dùng \"lặp 3 lần\" hợp với bài này?",
+      "dung": "Vì biết trước số mẫu, mẫu nào cũng lấy như nhau",
+      "sai": [
+        "Vì ba mảng băng nằm cách nhau những đoạn đều nhau",
+        "Vì xe có ba bánh",
+        "Vì lặp mãi sẽ làm hỏng cảm biến"
+      ],
+      "viSao": "Số lần thì biết là 3. Chỗ của từng mảng không biết trước, phần đó để cảm biến lo."
+    },
+    {
+      "hoi": "Tuyết phủ trắng mặt đất làm vùng đó hấp thụ ánh nắng nhiều hơn hay ít hơn đất sẫm?",
+      "dung": "Ít hơn, vì tuyết phản xạ phần lớn ánh sáng",
+      "sai": [
+        "Nhiều hơn, vì tuyết lạnh nên hút nhiệt",
+        "Như nhau",
+        "Tuyết hấp thụ hết ánh sáng"
+      ],
+      "viSao": "Suất phản chiếu của tuyết cao. Vì vậy khi băng ở hai cực tan bớt, mặt đất và biển sẫm màu lộ ra sẽ hấp thụ thêm nhiệt."
+    }
+  ]
+}

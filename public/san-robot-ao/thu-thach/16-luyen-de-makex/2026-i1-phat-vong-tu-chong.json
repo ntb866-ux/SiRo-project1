@@ -1,0 +1,439 @@
+{
+  "tieuDe": "Phát vòng từ chồng vòng",
+  "tieuDeEn": "Deliver rings from the stack",
+  "thuTu": 10,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề MakeX Inspire 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "makex-2026-chong-vong",
+  "anhBai": "san/makex-2026-chong-vong/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        0,
+        38.5,
+        4.8790000000000004
+      ],
+      "size": [
+        3.2,
+        3.2,
+        1.394
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "vòng đỏ",
+      "tenEn": "red ring"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        38.5,
+        3.485
+      ],
+      "size": [
+        3.2,
+        3.2,
+        1.394
+      ],
+      "color": "#FACC15",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "vòng vàng",
+      "tenEn": "yellow ring"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        38.5,
+        2.0909999999999997
+      ],
+      "size": [
+        3.2,
+        3.2,
+        1.394
+      ],
+      "color": "#2563EB",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "vòng xanh dương",
+      "tenEn": "blue ring"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        38.5,
+        0.697
+      ],
+      "size": [
+        3.2,
+        3.2,
+        1.394
+      ],
+      "color": "#16C016",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "vòng xanh lá",
+      "tenEn": "green ring"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        60.81,
+        60.81,
+        0.75
+      ],
+      "size": [
+        1.5,
+        6
+      ],
+      "color": "#DC2626",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đế trụ",
+      "tenEn": "tower base"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        60.81,
+        60.81,
+        6.0
+      ],
+      "size": [
+        9,
+        3
+      ],
+      "color": "#DC2626",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "trụ đỏ",
+      "tenEn": "red tower"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        60.81,
+        -60.81,
+        0.75
+      ],
+      "size": [
+        1.5,
+        6
+      ],
+      "color": "#FACC15",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đế trụ",
+      "tenEn": "tower base"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        60.81,
+        -60.81,
+        6.0
+      ],
+      "size": [
+        9,
+        3
+      ],
+      "color": "#FACC15",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "trụ vàng",
+      "tenEn": "yellow tower"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -60.81,
+        -60.81,
+        0.75
+      ],
+      "size": [
+        1.5,
+        6
+      ],
+      "color": "#2563EB",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đế trụ",
+      "tenEn": "tower base"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -60.81,
+        -60.81,
+        6.0
+      ],
+      "size": [
+        9,
+        3
+      ],
+      "color": "#2563EB",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "trụ xanh dương",
+      "tenEn": "blue tower"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -60.81,
+        60.81,
+        0.75
+      ],
+      "size": [
+        1.5,
+        6
+      ],
+      "color": "#16C016",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đế trụ",
+      "tenEn": "tower base"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -60.81,
+        60.81,
+        6.0
+      ],
+      "size": [
+        9,
+        3
+      ],
+      "color": "#16C016",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "trụ xanh lá",
+      "tenEn": "green tower"
+    }
+  ],
+  "vung": {
+    "khu1": {
+      "x": 45.96,
+      "y": 45.96,
+      "rong": 25,
+      "dai": 25,
+      "ten": "khu đỏ",
+      "tenEn": "red zone",
+      "an": true
+    },
+    "tam1": {
+      "x": 45.96,
+      "y": 45.96,
+      "rong": 7,
+      "dai": 7,
+      "ten": "ô tâm đỏ",
+      "tenEn": "red centre",
+      "an": true
+    },
+    "khu2": {
+      "x": 45.96,
+      "y": -45.96,
+      "rong": 25,
+      "dai": 25,
+      "ten": "khu vàng",
+      "tenEn": "yellow zone",
+      "an": true
+    },
+    "tam2": {
+      "x": 45.96,
+      "y": -45.96,
+      "rong": 7,
+      "dai": 7,
+      "ten": "ô tâm vàng",
+      "tenEn": "yellow centre",
+      "an": true
+    },
+    "khu3": {
+      "x": -45.96,
+      "y": -45.96,
+      "rong": 25,
+      "dai": 25,
+      "ten": "khu xanh dương",
+      "tenEn": "blue zone",
+      "an": true
+    },
+    "tam3": {
+      "x": -45.96,
+      "y": -45.96,
+      "rong": 7,
+      "dai": 7,
+      "ten": "ô tâm xanh dương",
+      "tenEn": "blue centre",
+      "an": true
+    },
+    "khu4": {
+      "x": -45.96,
+      "y": 45.96,
+      "rong": 25,
+      "dai": 25,
+      "ten": "khu xanh lá",
+      "tenEn": "green zone",
+      "an": true
+    },
+    "tam4": {
+      "x": -45.96,
+      "y": 45.96,
+      "rong": 7,
+      "dai": 7,
+      "ten": "ô tâm xanh lá",
+      "tenEn": "green centre",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": 0,
+      "vung": "khu1",
+      "diem": 10
+    },
+    {
+      "vatThe": 1,
+      "vung": "khu2",
+      "diem": 10
+    },
+    {
+      "vatThe": 2,
+      "vung": "khu3",
+      "diem": 10
+    },
+    {
+      "vatThe": 3,
+      "vung": "khu4",
+      "diem": 10
+    },
+    {
+      "vatThe": 0,
+      "vung": "tam1",
+      "diem": 40
+    },
+    {
+      "vatThe": 1,
+      "vung": "tam2",
+      "diem": 40
+    },
+    {
+      "vatThe": 2,
+      "vung": "tam3",
+      "diem": 40
+    },
+    {
+      "vatThe": 3,
+      "vung": "tam4",
+      "diem": 40
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "quayThan",
+    "thoiGian"
+  ],
+  "deBai": "Robot là người đưa thư. Bốn **vòng thép** nằm **chồng lên nhau** ở phía trước xe. Từ trên xuống dưới: **đỏ, vàng, xanh dương, xanh lá**. Hãy đưa mỗi vòng về **khu cùng màu** ở góc sân.\n\n**Tính điểm**: vòng nằm trong khu đúng màu được **10 điểm**. Vòng nằm trúng **ô nhỏ ở tâm** khu được **50 điểm**.\n\n**Số đo** (xe ở giữa sân): đi thẳng **23 cm** thì nam châm ở ngay trên chồng vòng. Bốn khu nằm ở hướng **45°, 135°, 225°, 315°** tính theo chiều kim đồng hồ từ hướng ban đầu, theo thứ tự đỏ, vàng, xanh dương, xanh lá. Từ giữa sân đi **50 cm** thì nam châm ở ngay trên ô tâm.\n\n**Động cơ C** nâng hạ nam châm, cao nhất là **850**. Khi chồng còn **4 vòng**, nam châm hút được vòng trên cùng ở góc **670**. Bớt một vòng thì phải hạ thấp thêm **200**. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả. Thả vòng xuống sàn ở góc **80**.",
+  "nguyenLi": "**Ngăn xếp: vào sau, ra trước.** Chồng vòng chỉ cho lấy cái trên cùng. Vòng đặt xuống cuối cùng lại được lấy ra đầu tiên. Khoa học máy tính gọi cách cất này là **ngăn xếp** (stack). Nút \"hoàn tác\" cũng là một ngăn xếp: việc làm sau cùng được gỡ ra trước.\n\n**Độ cao giảm đều.** Mỗi vòng dày 1,4 cm. Bánh răng quay 360° thì thanh trượt đi 2,51 cm, nên một vòng ứng với 360 × 1,4 : 2,51 ≈ **200°**. Lượt lấy thứ i, góc động cơ C là **870 − 200 × i**: 670, 470, 270, 70. Đây là hàm bậc nhất có hệ số âm.\n\n**Hướng tăng đều.** Bốn góc sân cách nhau 90°, nên khu thứ i ở hướng **90 × i − 45**.\n\n**Vì sao nam châm không nhấc cả chồng?** Lực hút giảm rất nhanh theo khoảng cách. Vòng thứ hai cách nam châm thêm 1,4 cm nên lực hút lên nó không thắng nổi trọng lượng.\n\nNói với học sinh: chồng đĩa trong bếp. Đĩa rửa xong sau cùng nằm trên cùng, và được lấy ra dùng đầu tiên.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 10,
+      "moTa": "Ít nhất một vòng về đúng khu (10 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ít nhất một vòng về đúng khu"
+    },
+    {
+      "moTa": "Cả bốn vòng trúng ô tâm (200 điểm)",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 200
+        }
+      ]
+    },
+    {
+      "moTa": "Đủ 200 điểm, dùng vòng lặp và biến, tối đa 20 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 200
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "a variable"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 20
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Vòng nào lấy được trước? Kể bằng lời một chuyến: tới chồng, hạ, hút, nâng, lùi, quay, đi, hạ, nhả, nâng, về chỗ cũ.",
+    {
+      "noiDung": "Vòng đỏ: C tới 850; đi 23; C tới **670**; D 100 %; chờ 0,5; C tới 850; lùi 23; phải 45; đi 50; C tới **80**; dừng D; chờ 0,5; C tới 850; lùi 50; trái 45.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Vòng vàng: chỉ đổi hai số. Góc C là 670 − 200 = 470, góc quay là 45 + 90 = 135. Vòng sau nữa thì sao?",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "**Lặp 4 lần** với biến i từ 1: hạ C tới **870 − 200 × i**, quay **90 × i − 45**. Cuối vòng lặp tăng i thêm 1.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 240
+}

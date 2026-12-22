@@ -1,0 +1,329 @@
+{
+  "tieuDe": "Ba mươi giây tự động",
+  "tieuDeEn": "Thirty autonomous seconds",
+  "thuTu": 50,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề MakeX Explorer 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "makex-2026-30-giay",
+  "anhBai": "san/makex-2026-30-giay/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        0.0,
+        21.0,
+        2.0
+      ],
+      "size": [
+        5,
+        5,
+        4
+      ],
+      "color": "#FACC15",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.5,
+        "restitution": 0,
+        "dampLinear": 0.4,
+        "dampAngular": 0.8
+      },
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "ten": "vệ tinh vàng",
+      "tenEn": "yellow satellite"
+    },
+    {
+      "type": "box",
+      "position": [
+        18.19,
+        10.5,
+        2.0
+      ],
+      "size": [
+        5,
+        5,
+        4
+      ],
+      "color": "#16A34A",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.5,
+        "restitution": 0,
+        "dampLinear": 0.4,
+        "dampAngular": 0.8
+      },
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        60,
+        0
+      ],
+      "ten": "vệ tinh xanh lá",
+      "tenEn": "green satellite"
+    },
+    {
+      "type": "box",
+      "position": [
+        18.19,
+        -10.5,
+        2.0
+      ],
+      "size": [
+        5,
+        5,
+        4
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.5,
+        "restitution": 0,
+        "dampLinear": 0.4,
+        "dampAngular": 0.8
+      },
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        120,
+        0
+      ],
+      "ten": "vệ tinh đỏ",
+      "tenEn": "red satellite"
+    },
+    {
+      "type": "box",
+      "position": [
+        0.0,
+        -21.0,
+        2.0
+      ],
+      "size": [
+        5,
+        5,
+        4
+      ],
+      "color": "#2563EB",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.5,
+        "restitution": 0,
+        "dampLinear": 0.4,
+        "dampAngular": 0.8
+      },
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "ten": "vệ tinh xanh dương",
+      "tenEn": "blue satellite"
+    },
+    {
+      "type": "box",
+      "position": [
+        -18.19,
+        -10.5,
+        2.0
+      ],
+      "size": [
+        5,
+        5,
+        4
+      ],
+      "color": "#9333EA",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.5,
+        "restitution": 0,
+        "dampLinear": 0.4,
+        "dampAngular": 0.8
+      },
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        240,
+        0
+      ],
+      "ten": "vệ tinh tím",
+      "tenEn": "purple satellite"
+    },
+    {
+      "type": "box",
+      "position": [
+        -18.19,
+        10.5,
+        2.0
+      ],
+      "size": [
+        5,
+        5,
+        4
+      ],
+      "color": "#F97316",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.5,
+        "restitution": 0,
+        "dampLinear": 0.4,
+        "dampAngular": 0.8
+      },
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        300,
+        0
+      ],
+      "ten": "vệ tinh cam",
+      "tenEn": "orange satellite"
+    }
+  ],
+  "vung": {
+    "v1": {
+      "x": 0.0,
+      "y": 81.0,
+      "rong": 13,
+      "dai": 13,
+      "ten": "quỹ đạo vàng",
+      "tenEn": "yellow orbit",
+      "an": true
+    },
+    "v2": {
+      "x": 35.51,
+      "y": 20.5,
+      "rong": 13,
+      "dai": 13,
+      "ten": "quỹ đạo xanh lá",
+      "tenEn": "green orbit",
+      "an": true
+    },
+    "v3": {
+      "x": 57.16,
+      "y": -33.0,
+      "rong": 13,
+      "dai": 13,
+      "ten": "quỹ đạo đỏ",
+      "tenEn": "red orbit",
+      "an": true
+    },
+    "v4": {
+      "x": 0.0,
+      "y": -46.0,
+      "rong": 13,
+      "dai": 13,
+      "ten": "quỹ đạo xanh dương",
+      "tenEn": "blue orbit",
+      "an": true
+    },
+    "v5": {
+      "x": -87.47,
+      "y": -50.5,
+      "rong": 13,
+      "dai": 13,
+      "ten": "quỹ đạo tím",
+      "tenEn": "purple orbit",
+      "an": true
+    },
+    "v6": {
+      "x": -31.18,
+      "y": 18.0,
+      "rong": 13,
+      "dai": 13,
+      "ten": "quỹ đạo cam",
+      "tenEn": "orange orbit",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": 0,
+      "vung": "v1",
+      "diem": 40
+    },
+    {
+      "vatThe": 1,
+      "vung": "v2",
+      "diem": 20
+    },
+    {
+      "vatThe": 2,
+      "vung": "v3",
+      "diem": 15
+    },
+    {
+      "vatThe": 3,
+      "vung": "v4",
+      "diem": 20
+    },
+    {
+      "vatThe": 4,
+      "vung": "v5",
+      "diem": 30
+    },
+    {
+      "vatThe": 5,
+      "vung": "v6",
+      "diem": 10
+    }
+  ],
+  "ketThucSauGiay": 30,
+  "hienTiaDo": false,
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Trận đấu mở màn bằng phần **tự động**: robot tự chạy, không ai được điều khiển, và đúng **30 giây** là hết giờ. Quanh xe có sáu **vệ tinh**. Đẩy vệ tinh nằm gọn vào **quỹ đạo cùng màu** thì được số điểm ghi trong vòng tròn.\n\n**0°** · vàng: xe đi **65 cm**, được **40 điểm**.\n\n**60°** · xanh lá: xe đi **25 cm**, được **20 điểm**.\n\n**120°** · đỏ: xe đi **50 cm**, được **15 điểm**.\n\n**180°** · xanh dương: xe đi **30 cm**, được **20 điểm**.\n\n**240°** · tím: xe đi **85 cm**, được **30 điểm**.\n\n**300°** · cam: xe đi **20 cm**, được **10 điểm**.\n\nGóc tính theo chiều kim đồng hồ từ hướng xe lúc đầu. Đẩy đúng số xentimét đó thì vệ tinh nằm giữa quỹ đạo. Muốn đẩy cái tiếp theo, xe phải **lùi về giữa sân** rồi quay.\n\n**Không đủ giờ để làm hết.** Bạn chọn vệ tinh nào, và làm theo thứ tự nào?",
+  "nguyenLi": "**Điểm trên giây.** Có giới hạn thời gian thì không so điểm mà so **điểm chia cho thời gian**. Vệ tinh tím được 30 điểm nhưng cả đi lẫn về dài 170 cm. Vệ tinh xanh lá chỉ 20 điểm mà cả đi lẫn về có 50 cm, nên mỗi giây bỏ ra đáng giá hơn.\n\n**Mỗi việc đều có phần thời gian cố định.** Dù đường ngắn, xe vẫn phải tăng tốc, phanh lại, lùi về và quay. Vì thế vệ tinh gần nhất chưa chắc là món hời nhất.\n\n**Việc cuối cùng không cần đường về.** Hết giờ thì xe đứng đâu cũng được. Vì vậy cùng một nhóm vệ tinh, đổi thứ tự là đổi tổng thời gian.\n\n**Bài toán cái túi.** Chọn đồ bỏ vào túi có sức chứa giới hạn sao cho tổng giá trị lớn nhất là một bài toán nổi tiếng của toán và tin học. Ở đây cái túi là 30 giây.\n\nNói với học sinh: còn 10 phút là nộp bài kiểm tra. Bạn làm hai câu dễ mỗi câu 2 điểm trước, hay lao vào câu khó 3 điểm mà có khi không kịp xong?",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 30,
+      "moTa": "Được ít nhất 30 điểm trong 30 giây"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Được ít nhất 30 điểm trong 30 giây"
+    },
+    {
+      "moTa": "Được ít nhất 60 điểm",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 60
+        }
+      ]
+    },
+    {
+      "moTa": "Được ít nhất 80 điểm",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 80
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Chạy thử một vệ tinh rồi xem bảng số đo: đi và về mất bao nhiêu giây? Lập bảng sáu dòng: điểm, thời gian, điểm chia thời gian.",
+    {
+      "noiDung": "Vàng (40 điểm) đáng làm dù ở xa. Đỏ và tím thì xa mà điểm trên giây thấp. Trong ba vệ tinh gần, hai cái nào nhiều điểm hơn?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Vàng, xanh lá, xanh dương là 40 + 20 + 20 = **80 điểm**. Đi 65, lùi 65, phải 60, đi 25, lùi 25, phải 120, đi 30.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 40
+}

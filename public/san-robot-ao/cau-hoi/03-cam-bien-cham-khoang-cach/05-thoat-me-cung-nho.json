@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Theo quy tắc bàn tay phải, tới mỗi ô robot thử hướng nào trước?",
+      "dung": "Bên phải",
+      "sai": [
+        "Phía trước",
+        "Bên trái",
+        "Phía sau"
+      ],
+      "viSao": "Thử phải trước, bị chắn thì tới thẳng, rồi trái, cuối cùng mới quay lại."
+    },
+    {
+      "hoi": "Đứng ở ô, quay phải rồi thấy bị chắn, quay trái 90° thì robot nhìn về đâu so với lúc mới vào ô?",
+      "dung": "Đúng hướng lúc mới vào ô",
+      "sai": [
+        "Sang trái",
+        "Ngược lại phía sau",
+        "Sang phải"
+      ],
+      "viSao": "Phải 90 rồi trái 90 là về hướng cũ, tức là thử đi thẳng. Quay trái thêm lần nữa mới là thử bên trái."
+    },
+    {
+      "hoi": "Quy tắc bàn tay phải có thể thất bại trong mê cung nào?",
+      "dung": "Mê cung có mảng tường đứng riêng ở giữa",
+      "sai": [
+        "Mê cung có rất nhiều ngõ cụt liền nhau",
+        "Mê cung hình chữ nhật",
+        "Mê cung có tường màu sẫm"
+      ],
+      "viSao": "Men theo một \"đảo\" tường thì cứ đi vòng quanh nó mãi. Ngõ cụt thì không sao, robot đi vào rồi đi ra."
+    },
+    {
+      "hoi": "Mỗi ô rộng 50 cm, robot đứng giữa ô. Vì sao ngưỡng 30 cm phân biệt được tường với lối mở?",
+      "dung": "Tường gần hơn 30 cm, lối mở thì xa hơn nhiều",
+      "sai": [
+        "Vì robot dài đúng 30 cm",
+        "Siêu âm không đo được vật nào xa quá 30 cm",
+        "Vì tường dày 30 cm"
+      ],
+      "viSao": "Từ tâm ô ra mép chỉ 25 cm. Nếu trống thì phải tới mép ô kế tiếp mới có tường, tức khoảng 75 cm."
+    }
+  ]
+}

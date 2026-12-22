@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao câu hỏi \"có vật cản không?\" phải đứng trước phần bám vạch?",
+      "dung": "Để xe ưu tiên tránh va chạm trước việc khác",
+      "sai": [
+        "Vì siêu âm chạy chậm hơn mắt dò line",
+        "Vì vật cản luôn ở đầu đường",
+        "Để chương trình có ít khối hơn"
+      ],
+      "viSao": "Khối nếu xét từ trên xuống. Đặt an toàn lên đầu thì dù vạch đang thế nào, thấy vật cản là xe xử lí trước."
+    },
+    {
+      "hoi": "Lúc đi vòng qua khối, vì sao xe không bám vạch được?",
+      "dung": "Vì đã rời đường, dưới gầm không có vạch",
+      "sai": [
+        "Vì mắt dò line bị tắt",
+        "Vì siêu âm làm nhiễu mắt dò line",
+        "Vì xe chạy quá chậm"
+      ],
+      "viSao": "Đoạn này xe đi theo số cm và góc định sẵn. Xong ba cạnh, nó lại dùng mắt giữa để tìm vạch."
+    },
+    {
+      "hoi": "Tới khối, xe quay phải 90° để rời đường. Đi hết cạnh thứ nhất, nó phải quay thế nào để chạy dọc theo khối?",
+      "dung": "Quay trái 90°",
+      "sai": [
+        "Quay phải 90°",
+        "Quay 180°",
+        "Không quay"
+      ],
+      "viSao": "Xe đi vòng theo ba cạnh của hình chữ nhật: ra ngoài, đi dọc, rồi vào lại. Quay trái một lần thì nó lại nhìn cùng hướng với đường."
+    },
+    {
+      "hoi": "Đặt ngưỡng vật cản là 60 cm thay vì 8 cm thì dễ xảy ra lỗi gì?",
+      "dung": "Xe vòng tránh quá sớm khi vật còn ở xa",
+      "sai": [
+        "Xe đâm vào khối vì phát hiện quá muộn",
+        "Xe không bao giờ rẽ",
+        "Mắt dò line không thấy vạch đen"
+      ],
+      "viSao": "Siêu âm thấy mọi vật phía trước, cả tường. Ngưỡng nên đủ xa để kịp dừng, nhưng đủ gần để chỉ khối mới lọt vào."
+    }
+  ]
+}

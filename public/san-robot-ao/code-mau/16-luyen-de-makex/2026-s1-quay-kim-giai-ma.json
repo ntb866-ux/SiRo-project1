@@ -1,0 +1,109 @@
+{
+  "bai": "16-luyen-de-makex/2026-s1-quay-kim-giai-ma",
+  "tenXe": "Xe quay kim có mắt màu dưới gầm",
+  "giaiThichXe": "Cảm biến màu dưới gầm đọc thẻ ngay chỗ xuất phát. Con quay hồi chuyển đo góc xe đã quay, cũng là góc của kim. Mũi phẳng đẩy kim.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#b45309"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      40
+    ],
+    [
+      "neu",
+      [
+        "mau",
+        "GIUA",
+        "RED"
+      ],
+      [
+        [
+          "datBien",
+          "góc",
+          90
+        ]
+      ],
+      [
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "GREEN"
+          ],
+          [
+            [
+              "datBien",
+              "góc",
+              180
+            ]
+          ],
+          [
+            [
+              "datBien",
+              "góc",
+              270
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "di",
+      20
+    ],
+    [
+      "goc0"
+    ],
+    [
+      "banh",
+      34,
+      20
+    ],
+    [
+      "cho",
+      [
+        ">",
+        [
+          "goc"
+        ],
+        [
+          "-",
+          [
+            "bien",
+            "góc"
+          ],
+          5
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "lui",
+      15
+    ]
+  ],
+  "giaiThichCode": "Đọc thẻ và cất góc vào biến. Bánh trái nhanh gấp 1,7 lần bánh phải nên xe chạy đúng vòng tròn 22 cm, chờ con quay đo đủ góc thì dừng và lùi ra.",
+  "sao": 3
+}

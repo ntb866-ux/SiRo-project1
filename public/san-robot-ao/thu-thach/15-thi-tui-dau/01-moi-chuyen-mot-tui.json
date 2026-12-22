@@ -1,0 +1,240 @@
+{
+  "tieuDe": "Mỗi chuyến một túi",
+  "tieuDeEn": "One bag per trip",
+  "thuTu": 10,
+  "nguonGoc": "Lấy ý từ trò chơi mùa 2026–2027 của một giải robot quốc tế cho học sinh THCS. Đề bài, sân và luật chấm tự viết.",
+  "san": "tui-dau-o-san",
+  "anhBai": "san/tui-dau-o-san/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -28,
+    "y": 0,
+    "goc": 180
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -28,
+        -35,
+        1.75
+      ],
+      "size": [
+        4.6,
+        3.4,
+        3.5
+      ],
+      "color": "#E11D48",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "túi đỏ 1",
+      "tenEn": "red bag 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        20.0,
+        -52,
+        3.75
+      ],
+      "size": [
+        4.6,
+        3.4,
+        3.5
+      ],
+      "color": "#E11D48",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "túi đỏ 2",
+      "tenEn": "red bag 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        28.0,
+        -52,
+        3.75
+      ],
+      "size": [
+        4.6,
+        3.4,
+        3.5
+      ],
+      "color": "#E11D48",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "túi đỏ 3",
+      "tenEn": "red bag 3"
+    },
+    {
+      "type": "box",
+      "position": [
+        36.0,
+        -52,
+        3.75
+      ],
+      "size": [
+        4.6,
+        3.4,
+        3.5
+      ],
+      "color": "#E11D48",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "túi đỏ 4",
+      "tenEn": "red bag 4"
+    },
+    {
+      "type": "box",
+      "position": [
+        28,
+        -52,
+        1.0
+      ],
+      "size": [
+        26,
+        7,
+        2
+      ],
+      "color": "#6B7280",
+      "physicsOptions": "fixed",
+      "ten": "giá chờ",
+      "tenEn": "waiting rack"
+    }
+  ],
+  "vung": {
+    "nap": {
+      "x": -28,
+      "y": -35,
+      "rong": 17,
+      "dai": 13,
+      "ten": "vùng nạp",
+      "tenEn": "load zone",
+      "an": true
+    },
+    "san": {
+      "x": 19.25,
+      "y": 0,
+      "rong": 26.5,
+      "dai": 20,
+      "ten": "ô sàn",
+      "tenEn": "floor goal",
+      "an": true
+    }
+  },
+  "napTui": {
+    "vung": "nap",
+    "vatThe": [
+      1,
+      2,
+      3
+    ]
+  },
+  "diemSo": [
+    {
+      "vatThe": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "vung": "san",
+      "diem": 1
+    }
+  ],
+  "ketThucSauGiay": 95,
+  "soDo": [
+    "thoiGian",
+    "quangDuong"
+  ],
+  "deBai": "Luật thi: mỗi chuyến xe chỉ được mang **một túi đậu**. Hãy chở **bốn túi** từ **vùng nạp** (ô xám) sang **ô sàn** (viền đỏ) trong **95 giây**. Mỗi túi nằm trong ô sàn được **1 điểm**. Túi còn dính nam châm thì chưa có điểm.\n\nVùng nạp lúc nào cũng chỉ có **một túi**. Khi xe đã lấy túi và lùi ra xa, **người nạp** mới đặt túi kế tiếp vào đúng chỗ cũ.\n\n**Số đo**: xe đang nhìn xuống vùng nạp, đi tới **20 cm** thì nam châm ở ngay trên túi. Từ chỗ xuất phát, ô sàn ở bên **trái của xe**. Đi về phía đó **42 cm** thì túi nằm sát mép trong cùng của ô.\n\nNam châm ở trước trục bánh xe **15 cm**. **Động cơ C** nâng hạ nam châm: **360°** là chạm nắp túi nằm trên sàn, **850°** là cao nhất. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả. Góc **500°** là đủ cao để túi khỏi quệt sàn.\n\nNếu chuyến nào cũng đi 42 cm thì túi thứ hai sẽ gặp chuyện gì?",
+  "nguyenLi": "**Việc lặp lại có chu kì.** Lấy, chở, nhả, quay về: xe trở lại đúng chỗ cũ, đúng hướng cũ. Thời gian một vòng gọi là **chu kì** T. Số chuyến làm được trong thời gian t là phần nguyên của t : T. Chu kì 20 giây thì 95 giây được 4 chuyến. Muốn thêm điểm, bạn bớt động tác thừa trong **một** vòng, mọi vòng sau đều nhanh theo. Ví dụ: nâng túi lên 500° là đủ, đừng nâng tới 850°.\n\n**Xếp từ trong ra ngoài.** Hai vật không thể ở cùng một chỗ. Túi đầu đặt xa nhất, mỗi túi sau gần hơn **6 cm**: 42, 36, 30, 24. Đây là **dãy số cách đều**, chỉ cần một biến giảm dần là đủ.\n\n**Vì sao phải ngắt điện rồi mới nâng?** Nam châm điện chỉ có từ tính khi có dòng điện chạy trong cuộn dây. Còn điện mà nâng lên thì nó mang túi theo.\n\nNói với học sinh: xếp ghế vào hội trường thì xếp hàng trong cùng trước. Xếp hàng ngoài trước là tự chặn lối của mình.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 2,
+      "moTa": "Ít nhất hai túi nằm trong ô sàn (2 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ít nhất hai túi nằm trong ô sàn"
+    },
+    {
+      "moTa": "Cả bốn túi nằm trong ô sàn",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 4,
+          "moTa": "Cả bốn túi nằm trong ô sàn (4 điểm)"
+        }
+      ]
+    },
+    {
+      "moTa": "Cả bốn túi, có vòng lặp và biến, tối đa 18 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 4,
+          "moTa": "Cả bốn túi nằm trong ô sàn (4 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "a variable"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 18
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm một chuyến trước. Kể bằng lời: tới gần, hạ nam châm, hút, nâng, lùi, quay, chở đi, hạ, nhả, nâng, lùi, quay về.",
+    {
+      "noiDung": "Lúc đầu nam châm ở thấp, phải nâng C lên **500** trước khi đi tới, kẻo húc đổ túi. Lấy túi: đi 20, C tới 360, D 100 %, C tới 500, lùi 20.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đặt túi: quay trái 90, đi 42, C tới 360, dừng D, chờ 0,3 giây, C tới 500, lùi 42, quay phải 90. Xe lại nhìn xuống vùng nạp.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đặt biến **quãng** = 42. **Lặp 4 lần** cả chuyến, thay hai số 42 bằng **quãng**, cuối vòng tăng quãng thêm **−6**.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 110,
+  "tuiPhaiNha": true,
+  "hienTiaDo": false
+}

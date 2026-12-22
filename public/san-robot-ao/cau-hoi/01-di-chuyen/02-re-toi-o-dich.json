@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Hai bánh phải quay thế nào để robot quay phải tại chỗ?",
+      "dung": "Bánh trái lăn tới, bánh phải lăn lùi",
+      "sai": [
+        "Bánh trái lăn lùi, bánh phải lăn tới",
+        "Cả hai bánh cùng lăn tới",
+        "Bánh trái đứng yên, bánh phải lăn tới"
+      ],
+      "viSao": "Bên trái xe tiến, bên phải xe lùi thì đầu xe xoay sang phải, còn điểm giữa hai bánh gần như đứng yên."
+    },
+    {
+      "hoi": "Robot đang nhìn lên trên. Nó quay phải 90° rồi lại quay phải 90° nữa. Giờ nó nhìn về đâu?",
+      "dung": "Xuống dưới",
+      "sai": [
+        "Lên trên",
+        "Sang phải",
+        "Sang trái"
+      ],
+      "viSao": "90° + 90° = 180°, tức nửa vòng, nên robot nhìn ngược lại lúc đầu."
+    },
+    {
+      "hoi": "Chương trình \"đi tới 100, quay phải 90, đi tới 100\" bị đổi thành \"đi tới 100, đi tới 100, quay phải 90\". Robot sẽ ra sao?",
+      "dung": "Đi thẳng 200 cm rồi mới quay, không tới đích",
+      "sai": [
+        "Vẫn tới ô đích vì chương trình có đủ cả ba khối",
+        "Đứng yên vì hai khối đi tới triệt tiêu nhau",
+        "Đi chéo tới ô đích"
+      ],
+      "viSao": "Robot làm đúng thứ tự các khối. Cùng những khối đó mà đổi thứ tự thì ra đường đi khác."
+    },
+    {
+      "hoi": "Để biết robot sẽ đi tới đâu khi gặp khối \"đi tới\", bạn cần biết hai điều gì về nó?",
+      "dung": "Vị trí và hướng nhìn hiện tại",
+      "sai": [
+        "Màu xe và cân nặng",
+        "Tốc độ và số khối đã dùng",
+        "Vị trí và thời gian đã chạy"
+      ],
+      "viSao": "Cùng một chỗ đứng nhưng nhìn hai hướng khác nhau thì \"đi tới 50 cm\" đưa robot tới hai nơi khác nhau."
+    }
+  ]
+}

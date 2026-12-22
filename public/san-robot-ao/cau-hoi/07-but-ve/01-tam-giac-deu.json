@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao robot quay 120° chứ không phải 60° ở mỗi đỉnh tam giác đều?",
+      "dung": "Vì robot quay góc ngoài: 180° − 60° = 120°",
+      "sai": [
+        "Vì bánh xe trượt nên phải quay gấp đôi",
+        "Vì tam giác có góc trong 120°",
+        "Vì cạnh dài 100 cm"
+      ],
+      "viSao": "60° là góc nằm trong hình. Robot đang nhìn dọc theo cạnh cũ, phải xoay phần còn lại của nửa vòng để nhìn theo cạnh mới."
+    },
+    {
+      "hoi": "Robot quay 60° ở mỗi đỉnh và lặp 6 lần thì vẽ ra hình gì?",
+      "dung": "Lục giác đều",
+      "sai": [
+        "Tam giác đều",
+        "Hình vuông",
+        "Ngôi sao"
+      ],
+      "viSao": "6 × 60° = 360°, vừa đủ một vòng, nên hình khép kín có 6 cạnh."
+    },
+    {
+      "hoi": "Đi hết một vòng quanh hình vuông, tam giác hay lục giác, tổng góc quay là bao nhiêu?",
+      "dung": "Luôn 360°",
+      "sai": [
+        "180° với tam giác, 360° với hình vuông",
+        "90° nhân số cạnh",
+        "Tùy độ dài cạnh"
+      ],
+      "viSao": "Về lại đúng hướng ban đầu nghĩa là đã xoay trọn một vòng, dù hình có mấy cạnh."
+    },
+    {
+      "hoi": "Vẽ xong 3 cạnh, vì sao vẫn nên có lần quay thứ ba?",
+      "dung": "Để robot nhìn lại đúng hướng lúc xuất phát",
+      "sai": [
+        "Để nét cuối dài thêm",
+        "Để nhấc bút lên",
+        "Vì thiếu nó thì hình tam giác sẽ bị hở"
+      ],
+      "viSao": "Ba cạnh đã khép kín hình. Lần quay cuối đưa robot về đúng trạng thái ban đầu, để làm việc tiếp theo dễ hơn."
+    }
+  ]
+}
