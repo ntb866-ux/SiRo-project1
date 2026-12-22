@@ -1,8 +1,8 @@
 # Bài xe bánh mecanum (Chặng 8)
 
-Tài liệu cho giáo viên. Ba bài trong thư mục `thu-thach/10-xe-mecanum`, sân **Lưới tọa độ** (200 × 200 cm, ô 25 cm, cột A–H, hàng 1–8), chế độ khối **Cơ bản**. Xe của cả chặng là xe lắp mô-đun **4 bánh mecanum có con quay** (cấu hình trong `code-mau/10-xe-mecanum/*.json`). Bảng khối Cơ bản của xe này có thêm các khối **đi ngang sang phải/trái … cm**, **đi theo hướng … ° được … cm**, **đi ngang … mãi** và **chạy bánh A … B … C … D …**.
+Tài liệu cho giáo viên. Năm bài trong thư mục `thu-thach/10-xe-mecanum`, chế độ khối **Cơ bản**. Bài 1–3 dùng sân **Lưới tọa độ** (200 × 200 cm, ô 25 cm, cột A–H, hàng 1–8), bài 4 dùng sân **Kho hàng**, bài 5 dùng **Sân bóng mini**. Xe của cả chặng là xe lắp mô-đun **4 bánh mecanum có con quay** (cấu hình trong `code-mau/10-xe-mecanum/*.json`). Bảng khối Cơ bản của xe này có thêm các khối **đi ngang sang phải/trái … cm**, **đi theo hướng … ° được … cm**, **đi ngang … mãi** và **chạy bánh A … B … C … D …**.
 
-Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-mecanum.py`. Kiểm tra: `node scripts/code-mau/kiem-tra-code-mau.js 10-xe-mecanum` (code mẫu) và `node scripts/thu-thach/kiem-tra-bai.js 10-xe-mecanum/<bài>` (lời giải đúng và sai trong `scripts/thu-thach/loi-giai/10-xe-mecanum/`).
+Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-mecanum.py` (bài 1–3) và `python3 scripts/san/tao-bai-mecanum-2.py` (bài 4–5). Kiểm tra: `node scripts/code-mau/kiem-tra-code-mau.js 10-xe-mecanum` (code mẫu) và `node scripts/thu-thach/kiem-tra-bai.js 10-xe-mecanum/<bài>` (lời giải đúng và sai trong `scripts/thu-thach/loi-giai/10-xe-mecanum/`).
 
 Dạy sau các bài di chuyển, vòng lặp và con quay: học sinh cần biết khối "đi", "quay", vòng lặp và (bài 3) biến.
 
@@ -97,6 +97,53 @@ Lỗi thường gặp (đã chạy thử):
 Ý vật lí để giảng: **chuyển động tịnh tiến**. Một vật chuyển động tịnh tiến khi thân nó không xoay; mọi điểm trên vật vạch những đường giống hệt nhau. Đường đi không cần thẳng: cabin vòng đu quay đi theo đường tròn mà luôn thẳng đứng. Xe 2 bánh muốn đổi hướng đi phải quay thân; xe mecanum đổi tỉ lệ tốc độ bốn bánh để đổi hướng hợp lực, còn mômen của bốn lực quanh tâm xe vẫn cân bằng nên thân không quay. Nối sang Toán: tổng các lần đổi hướng đi trong một vòng kín là 360° (4 × 90° hoặc 8 × 45°), giống bài vẽ đa giác.
 
 > Nói với học sinh: nhìn cabin đu quay. Nó đi một vòng tròn lớn mà người ngồi trong không bao giờ bị lộn ngược.
+
+## Bài 4. Nhân viên kho: tìm ô kệ trống
+
+Kệ hàng 6 ô (mỗi ô rộng 30 cm, sâu 25 cm), năm ô có kiện hàng, một ô trống. Xe đứng trước ô 1, mũi quay về kệ, siêu âm ở mũi. Mỗi lần chạy, ô trống (3, 4, 5 hoặc 6) và khoảng cách từ xe tới kệ lại đổi.
+
+- 1 sao: xe dừng khi mũi đã vào ô trống.
+- 2 sao: không chạm kệ hay kiện hàng, thân xe lệch tối đa 10° suốt lượt chạy.
+- 3 sao: dùng khối khoảng cách siêu âm, tối đa 10 khối.
+
+Lời giải 8 khối (9–13 s): chạy tới mãi; đợi khoảng cách < 12; dừng; đi ngang sang phải mãi; đợi khoảng cách > 25; dừng; đi ngang sang phải 11 cm; đi tới 22 cm.
+
+Lỗi thường gặp (đã chạy thử):
+
+| Học sinh làm | Kết quả |
+|---|---|
+| Thấy ô trống là tiến vào ngay | 0 sao: xe mới ở mép trái ô, bánh vướng vách kệ |
+| Đo sẵn quãng đi ngang | 0 sao khi ô trống đổi chỗ |
+| Kiểu xe 2 bánh: tới, quay phải, đi, quay trái, vào, với quãng đo sẵn trúng ô trống | 1 sao |
+
+Ý vật lí để giảng: **sự phản xạ âm** và **đo khoảng cách bằng thời gian** (s = v·t ÷ 2). Trước ô trống, âm đi thêm 25 cm tới lưng kệ nên số đo tăng vọt. Xe dừng khi đã lấn vào ô khoảng 3 cm, vì chùm âm có bề rộng (cảm biến nhận tiếng vọng sớm nhất) và vì xe cần một quãng để dừng; do đó phải đi ngang thêm 11 cm mới tới giữa ô. Câu hỏi gợi mở: "Nếu xe chạy nhanh hơn thì con số 11 phải tăng hay giảm?"
+
+> Nói với học sinh: đi ngang như con cua dọc dãy tủ, tay đưa ra trước. Tay đang chạm cửa tủ mà bỗng hụt vào trong là gặp ngăn trống.
+
+## Bài 5. Vòng ra sau bóng, mắt không rời gôn
+
+Xe đứng giữa bóng và gôn, mũi hướng về gôn, bóng sau đuôi. Siêu âm ở đuôi, mắt dò line ở mũi. Mỗi lần chạy, khoảng cách tới bóng lại đổi. Khác bài "Robot đá bóng" (Chặng 10, xe 2 bánh): ở đây thân xe không được quay, và phải **tính** đoạn lùi từ số đo.
+
+- 1 sao: bóng vào gôn.
+- 2 sao: thân xe lệch tối đa 10° suốt lượt chạy, xe không vượt vạch đen.
+- 3 sao: dùng siêu âm và mắt dò line, tối đa 12 khối.
+
+Lời giải 9 khối (≈ 20 s): đặt biến **cách** = khoảng cách; đi ngang phải 22; đi lùi (cách + 34); đi ngang trái 22; đặt tốc độ 100; chạy tới mãi; đợi độ sáng giữa < 30; dừng; đợi 5 giây.
+
+Số 34 gồm: đường kính bóng 11 cm, chiều dài thân xe gần 19 cm và vài xentimét chừa ra.
+
+Lỗi thường gặp (đã chạy thử):
+
+| Học sinh làm | Kết quả |
+|---|---|
+| Lùi thẳng | 0 sao: đẩy bóng ra xa gôn |
+| Chỉ lùi bằng số đo, quên bóng và thân xe | 0 sao: xe chưa ra sau bóng |
+| Lùi một quãng cố định, trúng khoảng cách của lượt đó | 2 sao: chưa dùng siêu âm |
+| Kiểu xe 2 bánh, quay 4 lần | 1 sao: thân xe quay |
+
+Ý vật lí để giảng: **độ dời khác quãng đường** (hai đoạn ngang bằng nhau, ngược chiều nên triệt tiêu), **lực và hướng chuyển động**, **quán tính** (xe dừng, bóng lăn tiếp). Đội LWL Orion ở giải RoboCup Junior 2021 cũng cho robot vòng ra sau bóng, bằng 4 bánh omni.
+
+> Nói với học sinh: bước sang phải 2 bước, lùi 5 bước, bước sang trái 2 bước. Mặt vẫn nhìn về trước, và bạn chỉ như vừa lùi 5 bước.
 
 ## Điều kiện chấm mới `giuHuong`
 

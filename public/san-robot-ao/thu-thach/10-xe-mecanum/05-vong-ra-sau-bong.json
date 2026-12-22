@@ -1,0 +1,268 @@
+{
+  "tieuDe": "Vòng ra sau bóng, mắt không rời gôn",
+  "tieuDeEn": "Get behind the ball, eyes on the goal",
+  "thuTu": 50,
+  "san": "san-bong",
+  "anhBai": "san/san-bong/thumb-mecanum.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "hienTiaDo": true,
+  "viTriBatDau": {
+    "x": 0,
+    "y": -15,
+    "goc": 0
+  },
+  "vung": {
+    "gon": {
+      "x": 0,
+      "y": 100,
+      "rong": 90,
+      "dai": 40,
+      "ten": "gôn",
+      "tenEn": "goal",
+      "an": true
+    },
+    "cam": {
+      "x": 0,
+      "y": 70,
+      "rong": 200,
+      "dai": 100,
+      "ten": "phần sân sau vạch sút",
+      "tenEn": "area past the kick line",
+      "an": true
+    }
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        -47,
+        80,
+        10
+      ],
+      "size": [
+        20,
+        4
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột gôn",
+      "tenEn": "goal post"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        47,
+        80,
+        10
+      ],
+      "size": [
+        20,
+        4
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột gôn",
+      "tenEn": "goal post"
+    }
+  ],
+  "bienThe": [
+    {
+      "viTriBatDau": {
+        "x": 0,
+        "y": -15,
+        "goc": 0
+      },
+      "vatThe": [
+        {
+          "type": "sphere",
+          "position": [
+            0,
+            -52,
+            5.5
+          ],
+          "size": [
+            11,
+            0,
+            0
+          ],
+          "color": "#F97316",
+          "physicsOptions": {
+            "mass": 50,
+            "friction": 0.5,
+            "restitution": 0.2,
+            "dampLinear": 0.25,
+            "dampAngular": 0.25
+          },
+          "ten": "quả bóng",
+          "tenEn": "ball"
+        }
+      ]
+    },
+    {
+      "viTriBatDau": {
+        "x": -14,
+        "y": -10,
+        "goc": 0
+      },
+      "vatThe": [
+        {
+          "type": "sphere",
+          "position": [
+            -14,
+            -58,
+            5.5
+          ],
+          "size": [
+            11,
+            0,
+            0
+          ],
+          "color": "#F97316",
+          "physicsOptions": {
+            "mass": 50,
+            "friction": 0.5,
+            "restitution": 0.2,
+            "dampLinear": 0.25,
+            "dampAngular": 0.25
+          },
+          "ten": "quả bóng",
+          "tenEn": "ball"
+        }
+      ]
+    },
+    {
+      "viTriBatDau": {
+        "x": 14,
+        "y": -18,
+        "goc": 0
+      },
+      "vatThe": [
+        {
+          "type": "sphere",
+          "position": [
+            14,
+            -50,
+            5.5
+          ],
+          "size": [
+            11,
+            0,
+            0
+          ],
+          "color": "#F97316",
+          "physicsOptions": {
+            "mass": 50,
+            "friction": 0.5,
+            "restitution": 0.2,
+            "dampLinear": 0.25,
+            "dampAngular": 0.25
+          },
+          "ten": "quả bóng",
+          "tenEn": "ball"
+        }
+      ]
+    },
+    {
+      "viTriBatDau": {
+        "x": 6,
+        "y": -12,
+        "goc": 0
+      },
+      "vatThe": [
+        {
+          "type": "sphere",
+          "position": [
+            6,
+            -66,
+            5.5
+          ],
+          "size": [
+            11,
+            0,
+            0
+          ],
+          "color": "#F97316",
+          "physicsOptions": {
+            "mass": 50,
+            "friction": 0.5,
+            "restitution": 0.2,
+            "dampLinear": 0.25,
+            "dampAngular": 0.25
+          },
+          "ten": "quả bóng",
+          "tenEn": "ball"
+        }
+      ]
+    }
+  ],
+  "thoiGianToiDa": 90,
+  "deBai": "Cầu thủ robot đứng quay mặt về **gôn**, còn **bóng nằm sau lưng**. Hãy vòng ra sau bóng rồi sút bóng vào gôn.\n\nLuật:\n\n- Mũi xe phải luôn hướng về gôn: thân xe **không được quay** (lệch tối đa 10°) suốt lượt chạy.\n- Điểm giữa xe không được vượt qua **vạch đen**. Bóng phải tự lăn phần đường còn lại vào gôn.\n\nMỗi lần bấm Chạy, khoảng cách từ xe tới bóng lại đổi. Xe có **siêu âm ở đuôi** (nhìn về phía bóng) và **mắt dò line ở mũi** (thấy vạch đen). Bóng có đường kính 11 cm, xe dài gần 19 cm.",
+  "nguyenLi": "**Bóng đi theo hướng của lực đẩy.** Muốn bóng lăn về gôn thì lực phải hướng về gôn, nên xe phải đứng ở phía đối diện: gôn, bóng, xe nằm trên một đường thẳng.\n\n**Độ dời.** Xe đi sang phải, đi lùi, rồi đi sang trái một đoạn bằng đoạn đầu. Hai đoạn ngang bằng nhau, ngược chiều nên **triệt tiêu**. Tổng độ dời chỉ còn đoạn lùi: xe nằm đúng trên đường thẳng cũ, nhưng ở phía sau bóng. Quãng đường đi được thì dài hơn độ dời nhiều.\n\n**Tính đoạn lùi.** Siêu âm đo từ đuôi xe tới mặt gần của bóng. Xe phải lùi hết khoảng đó, qua cả bóng (11 cm), rồi thêm chiều dài thân xe để mũi xe nằm sau bóng, và chừa vài xentimét. Vậy đoạn lùi = số đo + một hằng số.\n\n**Quán tính.** Xe dừng ở vạch nhưng bóng không gắn vào xe, nên bóng giữ vận tốc và lăn tiếp, chậm dần vì lực cản.\n\nNói với học sinh: bạn bước sang phải 2 bước, lùi 5 bước, bước sang trái 2 bước. Mặt bạn vẫn nhìn về trước, và bạn chỉ như vừa lùi 5 bước.",
+  "mucTieu": [
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": [
+        2
+      ],
+      "vung": "gon",
+      "moTa": "Bóng nằm trong gôn"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Bóng vào gôn"
+    },
+    {
+      "moTa": "Thân xe không quay quá 10°, xe không vượt vạch đen",
+      "dieuKien": [
+        {
+          "loai": "giuHuong",
+          "goc": 0,
+          "saiSo": 10
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": "cam",
+          "moTa": "Xe không vượt vạch đen"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng siêu âm và mắt dò line, tối đa 12 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_khoang_cach",
+          "tenKhoi": "khoảng cách siêu âm",
+          "tenKhoiEn": "ultrasonic distance"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_do_sang",
+          "tenKhoi": "độ sáng phản xạ (mắt dò line)",
+          "tenKhoiEn": "reflected light (line sensor)"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 12
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Vẽ ra giấy: gôn, xe, bóng trên một đường thẳng. Xe phải tới phía dưới bóng mà không quay đầu và không chạm bóng. Đường đi giống chữ U.",
+    {
+      "noiDung": "Đo **trước khi** đi: đặt biến **cách** = khoảng cách siêu âm (vì đi ngang rồi thì siêu âm không còn thấy bóng). Sau đó: đi ngang phải 22, đi lùi (cách + 34), đi ngang trái 22.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Sút: đặt tốc độ 100, **chạy tới mãi**, **đợi đến khi** độ sáng giữa < 30, **dừng**. Thêm **đợi 5 giây** ở cuối để bóng lăn tới gôn trước khi chấm.",
+      "moSauLanThu": 2
+    }
+  ]
+}
