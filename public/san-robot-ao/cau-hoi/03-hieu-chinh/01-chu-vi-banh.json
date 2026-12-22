@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Bánh xe có chu vi 20 cm. Bánh quay 3,5 vòng thì xe đi được bao xa?",
+      "dung": "70 cm",
+      "sai": [
+        "23,5 cm",
+        "60 cm",
+        "65 cm"
+      ],
+      "viSao": "3,5 × 20 = 70 cm. Số vòng không cần là số nguyên."
+    },
+    {
+      "hoi": "Vì sao một vòng bánh đưa xe đi đúng một chu vi bánh?",
+      "dung": "Vì bánh lăn không trượt, trải hết vành xuống sàn",
+      "sai": [
+        "Vì đường kính bánh luôn bằng quãng đường đi",
+        "Vì động cơ được cài sẵn cho mỗi vòng 20 cm",
+        "Vì xe nặng nên không đi xa hơn được"
+      ],
+      "viSao": "Giống lăn cái bánh có chấm sơn: hai vết sơn liên tiếp trên bàn cách nhau đúng một vòng tròn của bánh."
+    },
+    {
+      "hoi": "Trên sàn trơn, bánh quay đủ 5 vòng nhưng xe chỉ đi được 90 cm thay vì 100 cm. Điều gì đã xảy ra?",
+      "dung": "Bánh bị trượt, có lúc quay mà không đẩy xe",
+      "sai": [
+        "Chu vi bánh đã nhỏ lại",
+        "Động cơ đếm thừa số vòng so với bánh thật",
+        "Xe tự lùi lại 10 cm khi dừng"
+      ],
+      "viSao": "Bộ đếm chỉ biết bánh đã quay, không biết xe đã đi. Khi bánh trượt, hai con số đó không còn khớp nhau."
+    },
+    {
+      "hoi": "Thay bằng bánh có đường kính gấp đôi. Muốn đi 100 cm, số vòng cần quay sẽ ra sao?",
+      "dung": "Giảm một nửa",
+      "sai": [
+        "Tăng gấp đôi",
+        "Không đổi",
+        "Giảm còn một phần tư"
+      ],
+      "viSao": "Đường kính gấp đôi thì chu vi gấp đôi, mỗi vòng đi xa gấp đôi, nên chỉ cần nửa số vòng."
+    }
+  ]
+}

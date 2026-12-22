@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao sau khi thấy đen phải chờ thấy trắng lại rồi mới đếm tiếp?",
+      "dung": "Để một vạch không bị đếm nhiều lần",
+      "sai": [
+        "Để robot nghỉ cho đỡ nóng",
+        "Vì cảm biến chỉ đếm được màu trắng",
+        "Để robot chạy chậm lại"
+      ],
+      "viSao": "Robot đi qua vạch mất khoảng 0,1 giây, trong lúc đó chương trình đã hỏi cảm biến nhiều lần. Mỗi vạch chỉ được đếm một lần, lúc vừa vào."
+    },
+    {
+      "hoi": "Biến \"số vạch\" dùng để làm gì?",
+      "dung": "Nhớ đã qua bao nhiêu vạch",
+      "sai": [
+        "Đo độ rộng của vạch",
+        "Đặt tốc độ cho robot",
+        "Đổi màu của vạch"
+      ],
+      "viSao": "Biến là ô nhớ có tên. Mỗi lần gặp vạch mới, chương trình tăng số trong ô đó thêm 1."
+    },
+    {
+      "hoi": "Quên đặt \"số vạch = 0\" ở đầu, và biến đang giữ số 2. Robot sẽ dừng ở vạch nào khi điều kiện dừng là số vạch = 4?",
+      "dung": "Vạch thứ hai",
+      "sai": [
+        "Vạch thứ tư",
+        "Vạch thứ sáu",
+        "Không dừng"
+      ],
+      "viSao": "Đếm bắt đầu từ 2, qua hai vạch là thành 4. Vì vậy luôn đặt giá trị ban đầu cho biến đếm."
+    },
+    {
+      "hoi": "Máy nào cũng đếm theo cách \"đếm lúc chuyển trạng thái\"?",
+      "dung": "Cổng đếm khách đi qua tia sáng ở cửa hàng",
+      "sai": [
+        "Nhiệt kế đo nhiệt độ phòng suốt cả ngày",
+        "Cân đo khối lượng",
+        "Đồng hồ treo tường"
+      ],
+      "viSao": "Mỗi người đi qua làm tia sáng bị che rồi sáng lại, tính là một lượt, dù người đó đứng chắn lâu hay mau."
+    }
+  ]
+}

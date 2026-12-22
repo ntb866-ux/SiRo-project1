@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao không ghi sẵn góc nâng tay?",
+      "dung": "Vì mỗi lượt các hộp treo cao thấp khác nhau",
+      "sai": [
+        "Vì động cơ không quay theo góc được",
+        "Vì tay máy quá ngắn",
+        "Vì công tắc chỉ hoạt động khi góc bằng 0"
+      ],
+      "viSao": "Góc ghi sẵn chỉ đúng với một độ cao. Nâng đến khi công tắc bị nhấn thì hộp ở đâu cũng đúng."
+    },
+    {
+      "hoi": "Khi con lăn bị đẩy vào, mạch điện trong công tắc thay đổi thế nào?",
+      "dung": "Từ hở thành kín",
+      "sai": [
+        "Từ kín thành hở",
+        "Không thay đổi",
+        "Dòng điện đổi chiều"
+      ],
+      "viSao": "Hai lá kim loại chạm nhau, dòng điện chạy qua được, bộ điều khiển đọc là \"đang bị nhấn\"."
+    },
+    {
+      "hoi": "Cho tay nâng thật nhanh thì điều gì dễ xảy ra?",
+      "dung": "Tay ép mạnh vào hộp trước khi kịp dừng",
+      "sai": [
+        "Công tắc không cảm nhận được gì",
+        "Tay dừng thấp hơn đáy hộp",
+        "Đèn sáng hơn"
+      ],
+      "viSao": "Từ lúc công tắc đóng tới lúc động cơ dừng có một khoảng trễ. Tay càng nhanh thì trong khoảng đó nó đi thêm càng nhiều."
+    },
+    {
+      "hoi": "Việc nào cũng làm theo phản hồi, giống tay dò trong bài?",
+      "dung": "Rót nước đến khi gần đầy ly thì dừng",
+      "sai": [
+        "Rót nước đúng 5 giây rồi dừng",
+        "Đi đúng 10 bước rồi dừng",
+        "Đọc thuộc lòng một bài thơ"
+      ],
+      "viSao": "Bạn nhìn mực nước rồi mới quyết định dừng. Các việc kia làm theo số định sẵn, không cần nhìn kết quả."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Có ba màu, vì sao chỉ cần hỏi hai câu?",
+      "dung": "Không đỏ, không xanh lá thì chắc chắn là vàng",
+      "sai": [
+        "Vì cảm biến màu không đọc được ô màu vàng",
+        "Vì hai màu trùng nhau",
+        "Vì màu vàng không xuất hiện"
+      ],
+      "viSao": "Ba trường hợp loại trừ nhau. Loại được hai thì chỉ còn một."
+    },
+    {
+      "hoi": "Bài có 5 màu, mỗi màu một hướng. Hỏi lần lượt từng câu có hoặc không thì cần nhiều nhất mấy câu?",
+      "dung": "4",
+      "sai": [
+        "5",
+        "2",
+        "10"
+      ],
+      "viSao": "Trường hợp cuối cùng không cần hỏi: 5 − 1 = 4."
+    },
+    {
+      "hoi": "Vì sao mắt dò line hồng ngoại không phân biệt được ô vàng với ô trắng?",
+      "dung": "Vì cả hai ô đều hắt lại nhiều hồng ngoại",
+      "sai": [
+        "Vì ô vàng quá nhỏ",
+        "Vì nó chỉ thấy màu đỏ",
+        "Vì ô trắng không hắt lại chút ánh sáng nào"
+      ],
+      "viSao": "Nó cho một con số sáng hay tối. Muốn biết màu thì phải đo riêng phần đỏ, lục, lam."
+    },
+    {
+      "hoi": "Gặp ô vàng, chương trình \"nếu đỏ thì trái 90; nếu xanh lá thì phải 90; đi tới 25\" sẽ làm gì?",
+      "dung": "Bỏ qua cả hai khối nếu rồi đi thẳng 25 cm",
+      "sai": [
+        "Quay trái rồi quay phải",
+        "Đứng yên vì không có lệnh cho màu vàng",
+        "Quay phải rồi đi 25 cm"
+      ],
+      "viSao": "Hai điều kiện đều sai nên không quay. Khối đi nằm ngoài khối nếu, lúc nào cũng chạy."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Không biết trước có mấy thùng trên hành lang. Vòng lặp nên dừng theo điều gì?",
+      "dung": "Khi thấy tấm thảm xanh dương",
+      "sai": [
+        "Khi đã bấm nút đúng 3 lần",
+        "Khi hết 5 lượt lặp",
+        "Khi gặp thùng đầu tiên"
+      ],
+      "viSao": "Dấu hiệu tới nơi là tấm thảm. Có 0 hay 5 thùng thì chương trình vẫn đúng."
+    },
+    {
+      "hoi": "Vì sao ngưỡng dừng phải lớn hơn quãng xe trượt thêm khi phanh?",
+      "dung": "Để xe dừng hẳn trước khi chạm thùng",
+      "sai": [
+        "Để siêu âm đo khoảng cách chính xác hơn",
+        "Để xe chạy nhanh hơn",
+        "Để người giúp thấy được nút"
+      ],
+      "viSao": "Sau lệnh dừng xe vẫn đi thêm vài cm vì quán tính. Ngưỡng nhỏ hơn quãng đó thì xe đụng thùng."
+    },
+    {
+      "hoi": "Robot đợi người bấm nút thay vì tự đi khi thấy đường trống. Điều đó có lợi gì?",
+      "dung": "Chắc chắn tay người đã rời khỏi đường đi",
+      "sai": [
+        "Tiết kiệm được cảm biến",
+        "Robot tới nơi sớm hơn và ít tốn pin hơn",
+        "Không cần viết chương trình"
+      ],
+      "viSao": "Thùng vừa nhấc lên thì siêu âm đã thấy trống, nhưng người có thể còn ở đó. Nút bấm là lời xác nhận an toàn."
+    },
+    {
+      "hoi": "Tiếng vang về sau 2 phần nghìn giây. Âm đi 340 m/s. Vật cách bao xa?",
+      "dung": "34 cm",
+      "sai": [
+        "68 cm",
+        "17 cm",
+        "340 cm"
+      ],
+      "viSao": "Âm đi được 340 × 0,002 = 0,68 m cho cả đi lẫn về, nên vật cách 0,34 m = 34 cm."
+    }
+  ]
+}

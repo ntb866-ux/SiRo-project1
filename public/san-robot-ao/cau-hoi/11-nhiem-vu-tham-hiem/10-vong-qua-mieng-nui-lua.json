@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe đang nhìn hướng 60°, muốn nhìn hướng 90°. Phải quay thế nào?",
+      "dung": "Quay phải 30°",
+      "sai": [
+        "Quay phải 90°",
+        "Quay trái 30°",
+        "Quay phải 150°"
+      ],
+      "viSao": "Góc cần quay = hướng muốn tới − hướng đang nhìn = 90 − 60 = 30."
+    },
+    {
+      "hoi": "Phép trừ ra −105. Khối \"quay phải −105 độ\" làm xe quay thế nào?",
+      "dung": "Quay trái 105°",
+      "sai": [
+        "Quay phải 105°",
+        "Đứng yên vì góc không được âm",
+        "Quay phải 255° mới dừng"
+      ],
+      "viSao": "Dấu âm nghĩa là chiều ngược lại: quay phải số âm chính là quay trái."
+    },
+    {
+      "hoi": "Mỗi lượt xe bắt đầu ở một hướng khác nhau. Vì sao chương trình \"quay phải 90\" không dùng chung được?",
+      "dung": "Vì góc đó tính từ hướng xe đang nhìn",
+      "sai": [
+        "Vì 90° là góc quá lớn",
+        "Vì la bàn bị hỏng khi ở miệng núi lửa",
+        "Vì khối quay phải chỉ dùng được một lần"
+      ],
+      "viSao": "\"Quay phải\" tính từ hướng hiện tại. Muốn ai cũng ra cùng một hướng thì phải nói theo hướng tuyệt đối, như bắc hay đông."
+    },
+    {
+      "hoi": "Câu chỉ đường nào dùng hướng tuyệt đối?",
+      "dung": "Đi về phía mặt trời mọc",
+      "sai": [
+        "Rẽ phải ở ngã tư",
+        "Quay lưng lại rồi đi thẳng",
+        "Nhìn sang bên trái bạn"
+      ],
+      "viSao": "Phía mặt trời mọc giống nhau với mọi người. Phải, trái, sau lưng thì tùy người đó đang đứng quay về đâu."
+    }
+  ]
+}

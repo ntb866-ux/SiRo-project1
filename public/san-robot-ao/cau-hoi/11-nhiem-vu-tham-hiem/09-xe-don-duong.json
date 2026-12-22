@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Muốn đẩy thùng sang phải, xe phải đứng ở bên nào của thùng?",
+      "dung": "Bên trái",
+      "sai": [
+        "Bên phải",
+        "Phía trước",
+        "Bên nào cũng được"
+      ],
+      "viSao": "Lực đẩy hướng từ xe vào thùng. Xe ở bên trái thì lực hướng sang phải."
+    },
+    {
+      "hoi": "Xe đẩy lệch khỏi giữa thùng thì thùng chuyển động thế nào?",
+      "dung": "Vừa trượt vừa xoay",
+      "sai": [
+        "Trượt thẳng như thường",
+        "Đứng yên",
+        "Lật úp ngay"
+      ],
+      "viSao": "Lực đặt lệch tâm gây thêm tác dụng làm quay, giống khi bạn đẩy cánh cửa ở mép."
+    },
+    {
+      "hoi": "Dọn xong một thùng, vì sao phải đưa xe về đúng chỗ thùng vừa đứng, nhìn lên trên?",
+      "dung": "Để thùng kế tiếp lại cách xe đúng 50 cm",
+      "sai": [
+        "Để kiểm tra thùng đã sạch chưa",
+        "Để cảm biến màu nguội lại",
+        "Để xe luôn đi được đường ngắn nhất"
+      ],
+      "viSao": "Mỗi lượt lặp phải bắt đầu ở cùng một tình huống. Xe đứng lệch thì con số 28 cm không còn đúng."
+    },
+    {
+      "hoi": "Thôi đẩy thì thùng dừng lại gần như ngay. Nguyên nhân là gì?",
+      "dung": "Ma sát giữa thùng và mặt đường",
+      "sai": [
+        "Trọng lực kéo thùng về phía xe",
+        "Thùng hết pin",
+        "Không khí ép từ phía trước"
+      ],
+      "viSao": "Ma sát trượt ngược chiều chuyển động, nó lấy hết động năng của thùng. Trên băng trơn, thùng sẽ trượt xa hơn nhiều."
+    }
+  ]
+}

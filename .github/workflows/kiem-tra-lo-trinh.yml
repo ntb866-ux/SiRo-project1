@@ -1,0 +1,22 @@
+name: Kiểm tra lộ trình và câu hỏi
+
+on:
+  pull_request:
+    paths:
+      - 'public/san-robot-ao/lo-trinh/**'
+      - 'public/san-robot-ao/cau-hoi/**'
+      - 'public/san-robot-ao/thu-thach/**'
+      - 'scripts/thu-thach/kiem-tra-lo-trinh.js'
+
+permissions:
+  contents: read
+
+jobs:
+  lo-trinh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/thu-thach/kiem-tra-lo-trinh.js

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Mắt trái thấy đen, mắt giữa và mắt phải thấy trắng. Vạch đang ở đâu so với xe?",
+      "dung": "Lệch sang trái, xe cần rẽ trái",
+      "sai": [
+        "Lệch sang phải, xe cần rẽ phải",
+        "Ở giữa, xe đi thẳng",
+        "Xe đã mất vạch"
+      ],
+      "viSao": "Mắt nào thấy đen thì vạch nằm dưới mắt đó. Rẽ về phía vạch để đưa nó về giữa."
+    },
+    {
+      "hoi": "Vạch rộng 2 cm. Đặt ba mắt cách nhau 8 cm thì gặp khó khăn gì?",
+      "dung": "Vạch lọt giữa hai mắt mà không mắt nào thấy",
+      "sai": [
+        "Cả ba mắt lúc nào cũng thấy đen cùng một lúc",
+        "Xe đi nhanh quá",
+        "Mắt giữa không còn cần nữa"
+      ],
+      "viSao": "Khoảng hở giữa hai mắt lớn hơn bề rộng vạch thì có vùng mù. Cách 3 cm thì luôn có ít nhất một mắt thấy vạch."
+    },
+    {
+      "hoi": "Ở góc vuông, vì sao cho bánh trái lùi, bánh phải tới lại dễ qua hơn?",
+      "dung": "Vì xe xoay gần như tại chỗ, không văng ra",
+      "sai": [
+        "Vì xe chạy nhanh hơn",
+        "Vì bánh lùi giúp hãm đèn cảm biến",
+        "Vì vạch tự cong theo xe"
+      ],
+      "viSao": "Hai bánh ngược chiều tạo vòng quay rất nhỏ. Nếu cả hai bánh cùng tới thì xe đi một cung rộng và lướt qua chỗ rẽ."
+    },
+    {
+      "hoi": "Ba trường hợp trái, phải, giữa được viết bằng hai khối nếu lồng nhau. Trường hợp đi thẳng nằm ở đâu?",
+      "dung": "Trong \"không thì\" của khối nếu bên trong",
+      "sai": [
+        "Trong \"thì\" của khối nếu bên ngoài",
+        "Trước vòng lặp",
+        "Sau vòng lặp"
+      ],
+      "viSao": "Không phải trái, cũng không phải phải, thì còn lại là đi thẳng."
+    }
+  ]
+}

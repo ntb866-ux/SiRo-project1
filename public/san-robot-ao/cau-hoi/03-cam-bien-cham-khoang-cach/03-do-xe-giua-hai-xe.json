@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Phía trước hở 25 cm, phía sau hở 3 cm. Robot phải tiến lên bao nhiêu để đứng chính giữa?",
+      "dung": "11 cm",
+      "sai": [
+        "12,5 cm",
+        "14 cm",
+        "22 cm"
+      ],
+      "viSao": "(25 − 3) ÷ 2 = 11. Khi đó phía trước còn 14, phía sau cũng 14."
+    },
+    {
+      "hoi": "Vì sao chỉ tiến lên một nửa phần chênh lệch, không phải cả phần chênh?",
+      "dung": "Vì tiến 1 cm thì trước hẹp 1, sau rộng thêm 1",
+      "sai": [
+        "Vì robot chạy chậm hơn dự tính",
+        "Vì cảm biến chỉ đo được một nửa khoảng trống",
+        "Vì hai xe cùng di chuyển"
+      ],
+      "viSao": "Độ chênh giảm 2 cm sau mỗi cm robot đi, nên chỉ cần đi nửa phần chênh."
+    },
+    {
+      "hoi": "Vì sao bài này đo một lần lúc đứng yên là đủ, không cần \"chờ đến khi\"?",
+      "dung": "Vì đo xong là tính ngay được quãng đường",
+      "sai": [
+        "Vì cảm biến chỉ đo được một lần",
+        "Vì xe xanh luôn đỗ ở cùng một chỗ",
+        "Vì robot không được phép dừng"
+      ],
+      "viSao": "Số đo đưa vào phép tính cho ra số cm chính xác. \"Chờ đến khi\" dùng khi vừa chạy vừa canh một dấu hiệu."
+    },
+    {
+      "hoi": "Cảm biến lắp lùi sau mũi xe 2 cm. Số đo so với khoảng hở thật thì thế nào?",
+      "dung": "Lớn hơn 2 cm",
+      "sai": [
+        "Nhỏ hơn 2 cm",
+        "Bằng nhau",
+        "Lớn gấp đôi"
+      ],
+      "viSao": "Cảm biến đo từ mặt của nó, nên tính cả 2 cm từ cảm biến ra tới mũi xe. Muốn chính xác thì trừ đi 2."
+    }
+  ]
+}

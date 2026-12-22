@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Nếu có 8 bạn ngồi cách đều quanh robot, mỗi lần robot phải quay bao nhiêu độ?",
+      "dung": "45°",
+      "sai": [
+        "8°",
+        "72°",
+        "90°"
+      ],
+      "viSao": "Một vòng là 360°. 360 : 8 = 45."
+    },
+    {
+      "hoi": "Các bạn ngồi lùi ra xa robot gấp đôi, vẫn cách đều nhau. Góc quay mỗi lần thay đổi thế nào?",
+      "dung": "Không đổi",
+      "sai": [
+        "Tăng gấp đôi",
+        "Giảm một nửa",
+        "Tăng gấp bốn"
+      ],
+      "viSao": "Góc ở tâm chỉ phụ thuộc số bạn. Giống cắt bánh tròn cho 5 người: bánh to hay nhỏ, mỗi miếng vẫn là góc 72°."
+    },
+    {
+      "hoi": "Mỗi lần quay robot đều thiếu 2°. Sau 5 lần quay thì nó lệch bao nhiêu?",
+      "dung": "10°",
+      "sai": [
+        "2°",
+        "5°",
+        "0°, vì các lần sau tự bù lại"
+      ],
+      "viSao": "Sai số cộng dồn: 5 × 2° = 10°. Robot không tự biết là mình đã lệch."
+    },
+    {
+      "hoi": "Đặt khối \"chờ 1 giây\" ra ngoài, phía sau vòng lặp 5 lần, thì robot sẽ làm gì?",
+      "dung": "Quay và kêu đủ 5 lần, xong hết mới chờ 1 giây",
+      "sai": [
+        "Vẫn quay, kêu rồi chờ 1 giây ở từng bạn như cũ",
+        "Chờ tổng cộng 5 giây ở cuối",
+        "Không kêu bíp nữa"
+      ],
+      "viSao": "Chỉ những khối nằm trong vòng lặp mới được làm lại. Khối đặt sau vòng lặp chạy đúng một lần."
+    }
+  ]
+}

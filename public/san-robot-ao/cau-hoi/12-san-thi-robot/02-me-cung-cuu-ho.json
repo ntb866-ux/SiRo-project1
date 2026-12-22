@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao siêu âm ở mũi không phát hiện được cái hố?",
+      "dung": "Hố ở dưới sàn, phía trước không có gì dội âm lại",
+      "sai": [
+        "Hố có màu đen nên hút âm thanh",
+        "Siêu âm chỉ đo được những bức tường màu trắng",
+        "Hố ở quá gần"
+      ],
+      "viSao": "Siêu âm nhìn ngang phía trước. Muốn thấy mặt sàn thì cần cảm biến nhìn xuống."
+    },
+    {
+      "hoi": "Biến bo_qua_phai dùng để nhớ điều gì?",
+      "dung": "Vừa gặp hố bên phải, lượt sau đừng rẽ vào nữa",
+      "sai": [
+        "Số ô đã đi qua",
+        "Màu của ô hiện tại",
+        "Khoảng cách đo được tới bức tường ở bên phải"
+      ],
+      "viSao": "Chương trình không tự nhớ việc đã xảy ra. Ghi vào biến thì lượt lặp sau mới biết để làm khác đi."
+    },
+    {
+      "hoi": "Khối \"nếu\" nằm trong nhánh \"không thì\" của một khối \"nếu\" khác. Khi nào nó được hỏi tới?",
+      "dung": "Chỉ khi điều kiện của khối ngoài sai",
+      "sai": [
+        "Luôn luôn được hỏi",
+        "Chỉ khi điều kiện của khối ngoài đúng",
+        "Không bao giờ"
+      ],
+      "viSao": "Trong bài, có hố thì lùi lại, khỏi cần hỏi ô xanh dương. Không có hố mới đi tiếp và hỏi câu thứ hai."
+    },
+    {
+      "hoi": "Làm bài nhiều phần như thế này, bước đầu tiên nên làm là gì?",
+      "dung": "Cho xe đi được đường không có hố trước đã",
+      "sai": [
+        "Viết đủ 15 khối rồi mới chạy lần đầu",
+        "Chỉnh tốc độ cao nhất",
+        "Làm phần ô xanh dương trước vì nó ngắn"
+      ],
+      "viSao": "Có phần nền chạy đúng thì mỗi lần thêm một phần mới, bạn biết ngay lỗi do phần nào."
+    }
+  ]
+}

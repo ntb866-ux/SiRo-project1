@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Tốc độ = (khoảng cách − 20) × 4. Khi khoảng cách là 30 cm thì tốc độ là bao nhiêu phần trăm?",
+      "dung": "40 %",
+      "sai": [
+        "10 %",
+        "30 %",
+        "120 %"
+      ],
+      "viSao": "(30 − 20) × 4 = 40."
+    },
+    {
+      "hoi": "Vẫn công thức đó, khoảng cách còn 15 cm thì xe làm gì?",
+      "dung": "Chạy lùi 20 %",
+      "sai": [
+        "Chạy tới 20 %",
+        "Đứng yên",
+        "Chạy tới 60 %"
+      ],
+      "viSao": "(15 − 20) × 4 = −20. Tốc độ âm là chạy lùi, xe tự nới khoảng cách ra."
+    },
+    {
+      "hoi": "So với kiểu \"gần thì dừng, xa thì chạy\", cách này có gì hơn?",
+      "dung": "Xe thay đổi tốc độ từ từ nên chạy êm",
+      "sai": [
+        "Xe luôn chạy với tốc độ cao nhất",
+        "Không cần cảm biến khoảng cách",
+        "Xe không bao giờ phải dừng"
+      ],
+      "viSao": "Lệch nhiều thì sửa nhiều, lệch ít thì sửa ít. Kiểu bật tắt chỉ có hai mức nên xe giật cục."
+    },
+    {
+      "hoi": "Tăng hệ số 4 lên rất lớn, ví dụ 50, thì xe dễ gặp chuyện gì?",
+      "dung": "Giật tới giật lui quanh mức 20 cm",
+      "sai": [
+        "Chạy êm hơn hẳn",
+        "Đứng yên mãi",
+        "Bị tụt lại phía sau ngày càng xa"
+      ],
+      "viSao": "Chỉ lệch 1 cm đã đòi tốc độ 50 %, xe phản ứng quá tay, vọt qua rồi lại lùi, giống lò xo quá cứng."
+    }
+  ]
+}

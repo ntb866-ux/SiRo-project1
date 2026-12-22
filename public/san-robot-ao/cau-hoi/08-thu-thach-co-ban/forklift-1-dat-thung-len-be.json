@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Quay 360° thì thùng lên khoảng 2,5 cm. Muốn lên khoảng 5 cm thì quay bao nhiêu độ?",
+      "dung": "720°",
+      "sai": [
+        "360°",
+        "540°",
+        "1800°"
+      ],
+      "viSao": "Độ cao tỉ lệ thuận với góc quay. Cao gấp đôi thì quay gấp đôi."
+    },
+    {
+      "hoi": "Vì sao phải nâng thùng cao hơn mặt bệ trước khi tới gần bệ?",
+      "dung": "Để thùng không húc vào thành bệ",
+      "sai": [
+        "Để nam châm hút thùng mạnh hơn",
+        "Để xe đi nhanh hơn",
+        "Để thùng nguội bớt"
+      ],
+      "viSao": "Thùng thấp hơn mặt bệ thì khi xe tiến tới, cạnh thùng va vào thành bệ và bị gạt rơi."
+    },
+    {
+      "hoi": "Tắt nam châm xong, vì sao nên nâng tay lên rồi mới lùi xe?",
+      "dung": "Để nam châm không kéo thùng theo xe",
+      "sai": [
+        "Để tiết kiệm pin",
+        "Để thùng dính chặt vào bệ",
+        "Vì xe không lùi được khi tay ở thấp"
+      ],
+      "viSao": "Nam châm còn tựa trên nắp thùng. Lùi ngay thì ma sát kéo thùng trượt khỏi bệ."
+    },
+    {
+      "hoi": "Thùng ở trên bệ cao có gì nhiều hơn khi ở trên sàn?",
+      "dung": "Thế năng",
+      "sai": [
+        "Khối lượng",
+        "Từ tính",
+        "Số khối lệnh"
+      ],
+      "viSao": "Xe tốn công để nâng thùng lên, công đó chuyển thành thế năng của thùng. Khối lượng thì không đổi."
+    }
+  ]
+}

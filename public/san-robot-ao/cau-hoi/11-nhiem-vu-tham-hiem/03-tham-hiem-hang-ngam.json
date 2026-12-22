@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao phải thả trạm tiếp sóng ở cửa hầm?",
+      "dung": "Vì đất đá chặn sóng, vào sâu là mất liên lạc",
+      "sai": [
+        "Vì sóng vô tuyến cần ánh sáng",
+        "Vì trạm có đèn, giúp soi sáng cả hang ngầm",
+        "Vì robot chạy bằng sóng của trạm"
+      ],
+      "viSao": "Trạm ở cửa hầm vừa bắt được sóng bên ngoài vừa nói chuyện được với xe ở gần, như một người chuyển lời."
+    },
+    {
+      "hoi": "Trong hang tối, siêu âm vẫn đo được vì sao?",
+      "dung": "Vì nó dùng tiếng vọng, không cần ánh sáng",
+      "sai": [
+        "Vì nó có đèn rất mạnh",
+        "Vì vách đá tự phát sáng",
+        "Vì nó nhớ bản đồ hang từ lần chạy trước"
+      ],
+      "viSao": "Dơi bay đêm cũng theo cách này. Mắt dò line cũng dùng được vì nó tự mang đèn hồng ngoại."
+    },
+    {
+      "hoi": "Khi chạy, xe chờ \"khoảng cách < 12 hoặc độ sáng > 60\". Bỏ vế \"độ sáng > 60\" thì có thể xảy ra chuyện gì?",
+      "dung": "Xe chạy qua ba lô rồi mới dừng ở vách",
+      "sai": [
+        "Xe dừng ngay tại chỗ từ lúc xuất phát",
+        "Xe không dừng khi gặp vách",
+        "Xe luôn rẽ trái"
+      ],
+      "viSao": "Lúc đó xe chỉ còn canh vách đá. Ba lô nằm giữa đường nên không được để ý tới."
+    },
+    {
+      "hoi": "Cách làm nào giống các kĩ sư nhất khi nhiệm vụ có ba phần?",
+      "dung": "Làm phần 1 cho chạy đúng rồi mới thêm phần 2",
+      "sai": [
+        "Viết cả ba phần rồi chạy một lần duy nhất",
+        "Bỏ phần khó, chỉ làm phần dễ",
+        "Làm phần 3 trước vì được nhiều điểm hơn"
+      ],
+      "viSao": "Chia nhỏ và thử từng phần giúp tìm lỗi nhanh. Mỗi vòng thử lại làm chương trình tốt hơn một chút."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Mỗi ô có 3 màu có thể có. Ba ô liên tiếp tạo ra bao nhiêu trường hợp?",
+      "dung": "27",
+      "sai": [
+        "6",
+        "9",
+        "12"
+      ],
+      "viSao": "3 × 3 × 3 = 27. Viết riêng từng trường hợp thì quá dài, nên ta viết luật cho một ô rồi lặp."
+    },
+    {
+      "hoi": "Robot đang nhìn xuống dưới và gặp ô đỏ (rẽ trái). Nhìn từ trên xuống, nó sẽ quay về phía nào của sân?",
+      "dung": "Bên phải sân",
+      "sai": [
+        "Bên trái sân",
+        "Phía trên sân",
+        "Vẫn nhìn xuống dưới"
+      ],
+      "viSao": "Trái, phải tính theo robot. Khi robot nhìn xuống, tay trái của nó ở phía bên phải sân."
+    },
+    {
+      "hoi": "Vì sao phải đọc màu trước khi đi sang ô kế tiếp, không đọc cả ba ô từ đầu?",
+      "dung": "Vì cảm biến chỉ thấy ô ngay dưới robot",
+      "sai": [
+        "Vì ba ô luôn cùng màu",
+        "Vì đọc nhiều sẽ hết pin",
+        "Vì màu chỉ hiện ra khi robot đang chạy"
+      ],
+      "viSao": "Robot phải tới nơi mới biết. Mỗi lượt lặp đọc lại một lần ở chỗ mới."
+    },
+    {
+      "hoi": "Đặt khối \"đi tới 25\" lên trước hai khối nếu trong vòng lặp thì sai ở đâu?",
+      "dung": "Robot rời ô thứ nhất trước khi làm theo màu",
+      "sai": [
+        "Robot đi quá nhanh",
+        "Robot đọc màu của cùng một ô tới hai lần",
+        "Không sai gì cả"
+      ],
+      "viSao": "Đang đứng trên ô màu thứ nhất, phải đọc rồi quay trước, sau đó mới đi. Đi trước là bỏ qua biển báo đầu tiên."
+    }
+  ]
+}
