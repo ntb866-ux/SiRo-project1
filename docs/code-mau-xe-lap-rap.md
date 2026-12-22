@@ -2421,6 +2421,31 @@ khi bắt đầu
 
 ## Chặng 9 · Nhiệm vụ thám hiểm và cứu hộ
 
+### Xe thang nghe nút bấm
+
+`11-nhiem-vu-tham-hiem/07-xe-thang-nghe-nut-bam` · sân `pho-den-duong` · code mẫu đạt **3 sao** · 13 khối
+
+**Xe: Xe thang.** con quay trên nắp.
+
+Cánh tay một đốt làm thang, motor ở cổng C. Con quay giữ cho xe chạy thẳng. Nút bấm có sẵn trên bộ điều khiển.
+
+```
+khi bắt đầu
+    đợi bấm
+    quay động cơ C tới 60 độ, tốc độ 50 %
+    đợi bấm
+    đi tới mãi
+    đợi bấm
+    dừng lại
+    đợi bấm
+    quay động cơ C tới 0 độ, tốc độ 50 %
+    định nghĩa khối đợi bấm
+        chờ đến khi không nút trên xe đang được bấm
+        chờ đến khi nút trên xe đang được bấm
+```
+
+Khối "đợi bấm" chờ nút thả ra rồi mới chờ bấm, nên mỗi lần bấm chỉ được tính một lần. Bốn việc xen giữa bốn lần đợi.
+
 ### Robot hút bụi
 
 `11-nhiem-vu-tham-hiem/04-robot-hut-bui` · sân `phong-khach` · code mẫu đạt **3 sao** · 17 khối
@@ -2470,6 +2495,27 @@ khi bắt đầu
 
 Lặp 3 lần: chạy tới khi siêu âm đo dưới 10 cm, dừng, đứng 2 giây chụp ảnh, quay phải nhìn sang tòa kế tiếp.
 
+### Robot nhờ người giúp
+
+`11-nhiem-vu-tham-hiem/08-robot-nho-nguoi-giup` · sân `hanh-lang-benh-vien` · code mẫu đạt **3 sao** · 10 khối
+
+**Xe: Xe mang thuốc.** siêu âm trên giá mũi; cảm biến màu dưới gầm (x = 0, z = 4 cm); con quay trên nắp.
+
+Siêu âm ở mũi để thấy thùng, cảm biến màu dưới gầm để thấy tấm thảm xanh dương, con quay giữ hướng.
+
+```
+khi bắt đầu
+    lặp đến khi mắt giữa thấy BLUE
+        nếu (khoảng cách < 15) thì
+            dừng lại
+            chờ đến khi nút trên xe đang được bấm
+        không thì
+            đi tới mãi
+    dừng lại
+```
+
+Vòng lặp hỏi liên tục: đã tới thảm xanh chưa, trước mặt có vật gì gần không. Có thì dừng và đợi người bấm nút, không thì chạy tiếp.
+
 ### Thu mẫu băng trên sao Hỏa
 
 `11-nhiem-vu-tham-hiem/01-thu-mau-bang-sao-hoa` · sân `sao-hoa` · code mẫu đạt **3 sao** · 10 khối
@@ -2489,6 +2535,41 @@ khi bắt đầu
 ```
 
 Lặp 3 lần: chạy tới, chờ ra khỏi chỗ sáng (lần đầu xe đang trên đất nên qua ngay), chờ gặp băng, dừng và khoan 2 giây.
+
+### Xe dọn đường sau bão
+
+`11-nhiem-vu-tham-hiem/09-xe-don-duong` · sân `duong-sau-bao` · code mẫu đạt **3 sao** · 21 khối
+
+**Xe: Xe dọn đường.** siêu âm trên giá mũi; con quay trên nắp.
+
+Cảm biến màu nhìn ra trước mũi để đọc màu thùng, con quay để quay đúng 90°.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        đi tới 28 cm
+        nếu mắt giữa thấy GREEN thì
+            quay trái 90 độ
+            đi tới 25 cm
+            quay phải 90 độ
+            đi tới 22 cm
+            quay phải 90 độ
+            đi tới 45 cm
+            đi lùi 20 cm
+            quay trái 90 độ
+        không thì
+            quay phải 90 độ
+            đi tới 25 cm
+            quay trái 90 độ
+            đi tới 22 cm
+            quay trái 90 độ
+            đi tới 45 cm
+            đi lùi 20 cm
+            quay phải 90 độ
+    đi tới 40 cm
+```
+
+Mỗi vòng lặp dọn một thùng: tới sát, đọc màu, vòng sang phía đối diện rồi đẩy ngang. Lùi 20 cm là về giữa đường, đúng chỗ thùng vừa đứng, nên vòng sau lặp lại y hệt.
 
 ### Đường vòng sau sạt lở
 
@@ -2515,6 +2596,29 @@ khi bắt đầu
 ```
 
 Tới ngã rẽ 1, lặp 2 lần: phía trước gần hơn 40 cm (đất đá chắn) thì đi đường vòng sang phải rồi về đường chính ở ngã rẽ kế tiếp, không thì đi thẳng 65 cm.
+
+### Vòng qua hai miệng núi lửa
+
+`11-nhiem-vu-tham-hiem/10-vong-qua-mieng-nui-lua` · sân `cao-nguyen-nui-lua` · code mẫu đạt **3 sao** · 11 khối
+
+**Xe: Xe khảo sát có la bàn.** con quay trên nắp.
+
+Trong bài này con quay (gyro) trên nắp xe đọc hướng tuyệt đối như la bàn, 0 là hướng bắc.
+
+```
+khi bắt đầu
+    quay tới hướng (-45)
+    đi tới 70 cm
+    quay tới hướng (45)
+    đi tới 140 cm
+    quay tới hướng (-45)
+    đi tới 70 cm
+    quay tới hướng (0)
+    định nghĩa khối quay tới hướng (hướng)
+        quay phải (hướng - góc quay) độ
+```
+
+Khối "quay tới hướng" lấy hướng muốn tới trừ hướng la bàn đang đọc, rồi quay đúng phần chênh đó. Nhờ vậy lúc đầu xe nhìn đi đâu cũng được.
 
 ### Một vòng đường đua
 
