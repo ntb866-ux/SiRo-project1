@@ -1,0 +1,74 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/67-quet-sieu-am-ve-ban-do-phong",
+  "tenXe": "Xe quét: siêu âm mũi và bút vẽ",
+  "giaiThichXe": "Mắt siêu âm trên giá phía mũi nhìn thẳng ra trước. Bút vẽ cắm ngay dưới tâm quay, nên khi xe quay tại chỗ ngòi bút đứng yên và tám tia cùng xuất phát từ một điểm. Con quay trên nắp giúp quay đúng 45°.",
+  "xe": {
+    "but": true,
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#00695c"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "but"
+    ],
+    [
+      "lap",
+      8,
+      [
+        [
+          "datBien",
+          "d",
+          [
+            "/",
+            [
+              "+",
+              [
+                "kc"
+              ],
+              14
+            ],
+            2
+          ]
+        ],
+        [
+          "di",
+          [
+            "bien",
+            "d"
+          ]
+        ],
+        [
+          "lui",
+          [
+            "bien",
+            "d"
+          ]
+        ],
+        [
+          "phai",
+          45
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Ở mỗi hướng, xe đo khoảng cách, cộng 14 cm để tính từ tâm xe, chia 2 theo tỉ lệ bản đồ rồi cất vào biến d. Đi tới d và lùi d vẽ xong một tia và về lại tâm. Tám lần quay 45° là đủ một vòng.",
+  "sao": 3
+}

@@ -66,9 +66,11 @@ SRA.netVe = new function() {
     return net.filter(n => n.length > 1);
   };
 
-  // Các nét của một hình mẫu trong bài (đã tính sẵn và lưu lại)
+  // Các nét của một hình mẫu trong bài (đã tính sẵn và lưu lại).
+  // Phiên bản sân (bienThe) có hình mẫu cùng tên thì dùng hình của phiên bản đang chạy.
   this.netMau = function(bai, ten) {
-    let m = (bai.hinhMau || {})[ten];
+    let bt = (SRA.soBienThe != null && bai.bienThe && bai.bienThe[SRA.soBienThe]) || {};
+    let m = (bt.hinhMau || {})[ten] || (bai.hinhMau || {})[ten];
     if (!m) return null;
     if (!m._net) {
       m._net = m.net || self.netTuBuoc(m.buoc, m.batDau || bai.viTriBatDau || {});
