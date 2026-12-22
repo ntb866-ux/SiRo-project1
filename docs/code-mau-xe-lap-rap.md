@@ -1476,3 +1476,123 @@ khi bắt đầu
 
 Hạ bút, vào cửa hầm và đứng 2 giây thả trạm. Rồi lặp cho tới khi thấy ba lô: chạy tới khi vách gần hoặc thấy ba lô, dừng; chưa thấy ba lô thì quay phải, bên phải cũng là vách thì quay sang trái.
 
+## Chặng 10 · Sân thi robot
+
+### Dò line cứu hộ: dấu xanh ở ngã tư
+
+`12-san-thi-robot/01-do-line-cuu-ho` · sân `do-line-cuu-ho` · code mẫu đạt **3 sao** · 29 khối
+
+**Xe: Xe dò line cứu hộ: 2 mắt dò line, 2 cảm biến màu.** mắt dò line dưới mũi (x = -2 cm); mắt dò line dưới mũi (x = 2 cm); mắt dò line dưới gầm (x = -3,5, z = 9 cm); mắt dò line dưới gầm (x = 3,5, z = 9 cm); con quay trên nắp.
+
+Hai mắt dò line TCRT5000 dưới mũi cách nhau 4 cm, kẹp vạch 2 cm ở giữa. Hai cảm biến màu TCS34725 dưới gầm, cách giữa 3,5 cm về hai bên và lùi sau mắt dò line 3,35 cm: lúc hai mắt dò line cùng gặp vạch ngang của ngã tư thì hai cảm biến màu nằm đúng trên chỗ đặt dấu xanh.
+
+```
+khi bắt đầu
+    lặp đến khi (mắt undefined thấy RED hoặc mắt undefined thấy RED)
+        nếu (độ sáng trái < 50) và (độ sáng phải < 50) thì
+            nếu mắt undefined thấy GREEN thì
+                đi tới 12 cm
+                quay trái 90 độ
+            không thì
+                nếu mắt undefined thấy GREEN thì
+                    đi tới 12 cm
+                    quay phải 90 độ
+                không thì
+                    đi tới 10 cm
+        không thì
+            nếu (độ sáng trái < 50) thì
+                chạy bánh trái -12 % bánh phải 25 %
+            không thì
+                nếu (độ sáng phải < 50) thì
+                    chạy bánh trái 25 % bánh phải -12 %
+                không thì
+                    chạy bánh trái 20 % bánh phải 20 %
+    dừng lại
+```
+
+Dò line hai mắt kẹp vạch. Hai mắt cùng thấy đen là gặp ngã tư: đọc ngay hai cảm biến màu, bên nào thấy xanh lá thì đi tới giữa ngã tư rồi quay về bên đó, không có dấu thì đi thẳng qua. Thấy đỏ thì thoát vòng lặp và dừng.
+
+### Mê cung cứu hộ
+
+`12-san-thi-robot/02-me-cung-cuu-ho` · sân `me-cung-cuu-ho` · code mẫu đạt **3 sao** · 22 khối
+
+**Xe: Xe cứu hộ: siêu âm mũi, cảm biến màu dưới mũi.** siêu âm trên giá mũi; mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Siêu âm trên giá phía mũi để thấy tường. Cảm biến màu TCS34725 giữa thanh dưới mũi nhìn mặt sàn trước bánh xe: đi nửa ô là nó đã nhìn sang ô kế tiếp, nên thấy ô hố trước khi bánh xe tới. Con quay để quay đúng 90°.
+
+```
+khi bắt đầu
+    đặt bo_qua_phai = 0
+    lặp đến khi mắt giữa thấy GREEN
+        nếu (bo_qua_phai = 0) thì
+            quay phải 90 độ
+        đặt bo_qua_phai = 0
+        lặp đến khi (khoảng cách > 25)
+            quay trái 90 độ
+        đi tới 15 cm
+        nếu mắt giữa thấy BLACK thì
+            đi lùi 15 cm
+            quay trái 90 độ
+            đặt bo_qua_phai = 1
+        không thì
+            đi tới 25 cm
+            nếu mắt giữa thấy BLUE thì
+                chờ 5 giây
+```
+
+Bàn tay phải theo từng ô: thử rẽ phải, bị chặn thì quay trái tới khi phía trước thông, đi nửa ô nhìn ô kế tiếp. Ô kế là hố thì lùi về, quay trái và nhớ (biến bo_qua_phai) không rẽ phải ở lượt sau. Không thì đi hết ô; ô xanh dương thì dừng 5 giây. Thấy xanh lá (lối ra) thì thoát vòng lặp.
+
+### Võ đài sumo
+
+`12-san-thi-robot/03-vo-dai-sumo` · sân `vo-dai-sumo` · code mẫu đạt **3 sao** · 12 khối
+
+**Xe: Xe sumo: siêu âm mũi, mắt dò line dưới mũi.** siêu âm trên giá mũi; mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Siêu âm trên giá phía mũi, đặt thấp (5,6 cm) để thấy đối thủ thấp. Một mắt dò line giữa thanh dưới mũi nhìn mặt võ đài: gặp viền trắng là mũi xe đã ra tới mép.
+
+```
+khi bắt đầu
+    đặt tốc độ 30 %
+    lặp lại 2 lần
+        quay phải mãi
+        chờ đến khi (khoảng cách < 50)
+        đi tới mãi
+        chờ đến khi (độ sáng giữa > 60)
+        đi tới 6 cm
+        đi lùi 25 cm
+```
+
+Quay sang phải tới khi siêu âm thấy vật gần hơn 50 cm (đối thủ), lao tới đẩy cho tới khi mắt dưới mũi gặp viền trắng, đẩy thêm 6 cm cho đối thủ qua hẳn mép, rồi lùi vào giữa võ đài. Làm hai lần, vì lần đầu có thể đẩy sượt.
+
+### Thảm nhiệm vụ: phân loại kiện hàng
+
+`12-san-thi-robot/04-tham-phan-loai` · sân `tham-phan-loai` · code mẫu đạt **3 sao** · 18 khối
+
+**Xe: Xe giao hàng có cảm biến màu nhìn xa.** siêu âm trên giá mũi; con quay trên nắp.
+
+Cảm biến màu nhìn xa (TCS34725 có thấu kính) trên giá phía mũi, nhìn thẳng ra trước để đọc màu mặt kiện hàng. Con quay giúp quay đúng 90° khi đi vòng.
+
+```
+khi bắt đầu
+    đi tới 35 cm
+    nếu mắt giữa thấy RED thì
+        quay phải 90 độ
+        đi tới 25 cm
+        quay trái 90 độ
+        đi tới 25 cm
+        quay trái 90 độ
+        đi tới 75 cm
+    không thì
+        nếu mắt giữa thấy GREEN thì
+            đi tới 75 cm
+        không thì
+            quay trái 90 độ
+            đi tới 25 cm
+            quay phải 90 độ
+            đi tới 25 cm
+            quay phải 90 độ
+            đi tới 75 cm
+```
+
+Đi tới đọc màu. Đỏ: vòng sang phải kiện hàng, quay mặt sang trái, đẩy vào vùng đỏ. Xanh lá: đẩy thẳng lên. Còn lại (xanh dương): vòng sang trái, đẩy sang phải.
+
