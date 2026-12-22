@@ -1,0 +1,334 @@
+{
+  "tieuDe": "Bật ba trạm bơm nước",
+  "tieuDeEn": "Switch on three water pumps",
+  "thuTu": 440,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2022. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2022-tram-bom",
+  "anhBai": "san/wro-2022-tram-bom/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -40,
+    "y": -14,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -40,
+        26,
+        5.0
+      ],
+      "size": [
+        6,
+        6,
+        10
+      ],
+      "color": "#FFFFFF",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "trụ bơm 1",
+      "tenEn": "pump switch 1",
+      "castShadows": false,
+      "receiveShadows": false,
+      "imageType": "all",
+      "imageURL": "san-robot-ao/san/wro-2022-tram-bom/tru.png"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        26,
+        5.0
+      ],
+      "size": [
+        6,
+        6,
+        10
+      ],
+      "color": "#FFFFFF",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "trụ bơm 2",
+      "tenEn": "pump switch 2",
+      "castShadows": false,
+      "receiveShadows": false,
+      "imageType": "all",
+      "imageURL": "san-robot-ao/san/wro-2022-tram-bom/tru.png"
+    },
+    {
+      "type": "box",
+      "position": [
+        40,
+        26,
+        5.0
+      ],
+      "size": [
+        6,
+        6,
+        10
+      ],
+      "color": "#FFFFFF",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "trụ bơm 3",
+      "tenEn": "pump switch 3",
+      "castShadows": false,
+      "receiveShadows": false,
+      "imageType": "all",
+      "imageURL": "san-robot-ao/san/wro-2022-tram-bom/tru.png"
+    },
+    {
+      "type": "box",
+      "position": [
+        -40,
+        46,
+        2.5
+      ],
+      "size": [
+        24,
+        1.5,
+        5
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "hàng rào 1",
+      "tenEn": "fence 1",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        46,
+        2.5
+      ],
+      "size": [
+        24,
+        1.5,
+        5
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "hàng rào 2",
+      "tenEn": "fence 2",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        40,
+        46,
+        2.5
+      ],
+      "size": [
+        24,
+        1.5,
+        5
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "hàng rào 3",
+      "tenEn": "fence 3",
+      "castShadows": false,
+      "receiveShadows": false
+    }
+  ],
+  "vung": {
+    "be1": {
+      "x": -40,
+      "y": 35.5,
+      "rong": 12,
+      "dai": 8,
+      "ten": "bệ 1",
+      "tenEn": "base 1",
+      "an": true
+    },
+    "be2": {
+      "x": 0,
+      "y": 35.5,
+      "rong": 12,
+      "dai": 8,
+      "ten": "bệ 2",
+      "tenEn": "base 2",
+      "an": true
+    },
+    "be3": {
+      "x": 40,
+      "y": 35.5,
+      "rong": 12,
+      "dai": 8,
+      "ten": "bệ 3",
+      "tenEn": "base 3",
+      "an": true
+    }
+  },
+  "hienTiaDo": false,
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Vườn hết nước vì ba trạm bơm đang tắt. Mỗi trạm có một **trụ công tắc** màu đen, mặt **xanh lá** quay về phía xe. Hãy **đẩy đổ** trụ ra phía sau để mặt xanh lá ngửa lên trên, máy bơm sẽ chạy.\n\nTrụ phải **lật** nằm xuống bệ, không phải trượt đi. Đừng đẩy nó đụng vào **hàng rào trắng** phía sau.\n\n**Số đo**: trụ cao **10 cm**, đáy vuông cạnh **6 cm**. Ba trụ cách nhau **40 cm**. Từ chỗ xe đứng tới tâm trụ là **40 cm**.\n\nTrước mũi xe có một **đầu đẩy** nâng hạ bằng **động cơ C**: góc **0** là thấp nhất (gần sàn), góc **850** là cao nhất (khoảng 7 cm). Hãy thử đẩy thấp và đẩy cao, xem trụ làm gì khác nhau.",
+  "nguyenLi": "**Trượt hay lật?** Khi đẩy, có hai việc tranh nhau. Muốn **trượt**, lực đẩy phải thắng ma sát: F = μP. Muốn **lật** quanh cạnh đáy phía sau, **mô-men** của lực đẩy phải thắng mô-men của trọng lực: F × h = P × 3 (3 cm là nửa đáy). Việc nào cần lực nhỏ hơn thì xảy ra trước.\n\nSuy ra trụ lật khi độ cao đẩy **h > 3 : μ**. Với hệ số ma sát μ khoảng 0,8 thì h phải hơn khoảng **3,8 cm**. Đẩy ở 7 cm thì trụ lật, đẩy sát sàn thì trụ chỉ trượt.\n\n**Khi nào nó tự đổ nốt?** Lúc nghiêng, trọng tâm bị nâng lên dần. Khi trọng tâm vượt qua phía trên cạnh đáy, trọng lực đổi vai: đang giữ trụ đứng thì quay sang kéo nó đổ. Từ đó không cần đẩy nữa.\n\nKhung bài chấm \"đã lật\" bằng đúng ý đó: nó đo xem tâm trụ có vồng lên ít nhất 0,5 cm trước khi nằm xuống không. Trụ trượt thì tâm không lên cao.\n\nNói với học sinh: muốn đẩy đổ một chồng sách thì đẩy ở quyển trên cùng. Đẩy quyển dưới cùng thì cả chồng chỉ trượt trên bàn.",
+  "mucTieu": [
+    {
+      "loai": "vatTheNhacCao",
+      "vatThe": 0,
+      "cao": 0.5,
+      "moTa": "Trụ 1 đã lật qua cạnh đáy"
+    },
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 0,
+      "vung": "be1",
+      "moTa": "Trụ 1 nằm trên bệ"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Lật được trụ bơm số 1"
+    },
+    {
+      "moTa": "Lật đủ ba trụ, hàng rào còn nguyên chỗ",
+      "dieuKien": [
+        {
+          "loai": "vatTheNhacCao",
+          "vatThe": 0,
+          "cao": 0.5,
+          "moTa": "Trụ 1 đã lật qua cạnh đáy"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 0,
+          "vung": "be1",
+          "moTa": "Trụ 1 nằm trên bệ"
+        },
+        {
+          "loai": "vatTheNhacCao",
+          "vatThe": 1,
+          "cao": 0.5,
+          "moTa": "Trụ 2 đã lật qua cạnh đáy"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 1,
+          "vung": "be2",
+          "moTa": "Trụ 2 nằm trên bệ"
+        },
+        {
+          "loai": "vatTheNhacCao",
+          "vatThe": 2,
+          "cao": 0.5,
+          "moTa": "Trụ 3 đã lật qua cạnh đáy"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 2,
+          "vung": "be3",
+          "moTa": "Trụ 3 nằm trên bệ"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Lật đủ ba trụ, có vòng lặp, tối đa 8 khối",
+      "dieuKien": [
+        {
+          "loai": "vatTheNhacCao",
+          "vatThe": 0,
+          "cao": 0.5,
+          "moTa": "Trụ 1 đã lật qua cạnh đáy"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 0,
+          "vung": "be1",
+          "moTa": "Trụ 1 nằm trên bệ"
+        },
+        {
+          "loai": "vatTheNhacCao",
+          "vatThe": 1,
+          "cao": 0.5,
+          "moTa": "Trụ 2 đã lật qua cạnh đáy"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 1,
+          "vung": "be2",
+          "moTa": "Trụ 2 nằm trên bệ"
+        },
+        {
+          "loai": "vatTheNhacCao",
+          "vatThe": 2,
+          "cao": 0.5,
+          "moTa": "Trụ 3 đã lật qua cạnh đáy"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 2,
+          "vung": "be3",
+          "moTa": "Trụ 3 nằm trên bệ"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 8
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Để góc C bằng 0 rồi đẩy thử một trụ. Nó đổ hay chỉ trượt? Bạn sẽ đẩy một cái tủ cao ở chỗ nào để nó đổ?",
+    {
+      "noiDung": "Quay động cơ C tới **850** trước khi đi. Đầu đẩy nằm trước trục bánh khoảng 16 cm, nên đi hơn 21 cm mới chạm trụ.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đẩy một trụ: đi tới **28**, lùi 28. Sang trụ kế: quay phải 90, đi 40, quay trái 90.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "C tới 850; **lặp 3 lần** { đi tới 28, lùi 28, quay phải 90, đi 40, quay trái 90 }.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 100
+}

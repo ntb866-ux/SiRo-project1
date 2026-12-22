@@ -1,0 +1,205 @@
+{
+  "bai": "13-luyen-de-wro/2022-j1-danh-dau-nguoi-len-ban-do",
+  "tenXe": "Xe trinh sát có siêu âm bên trái và lồng",
+  "giaiThichXe": "Siêu âm gắn bên trái nhìn vào phòng khi xe chạy dọc hành lang. Cánh tay ở mũi mang lồng để kéo thẻ. Con quay giữ hướng.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "trai",
+        "u": 1.5,
+        "goc": 0,
+        "cao": 9
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long"
+    },
+    "son": {
+      "khung": "#c62828"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "datBien",
+      "x",
+      0
+    ],
+    [
+      "dsMoi",
+      "người"
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "neu",
+          [
+            "<",
+            [
+              "kc"
+            ],
+            45
+          ],
+          [
+            [
+              "dsThem",
+              "người",
+              [
+                "bien",
+                "x"
+              ]
+            ]
+          ]
+        ],
+        [
+          "goi",
+          "tới",
+          [
+            "+",
+            [
+              "bien",
+              "x"
+            ],
+            40
+          ]
+        ]
+      ]
+    ],
+    [
+      "datBien",
+      "thẻ",
+      90
+    ],
+    [
+      "moi",
+      "p",
+      "người",
+      [
+        [
+          "goi",
+          "tới",
+          [
+            "bien",
+            "thẻ"
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          33
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          33
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "goi",
+          "tới",
+          [
+            "/",
+            [
+              "bien",
+              "p"
+            ],
+            2
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          33
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          33
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "tangBien",
+          "thẻ",
+          25
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "tới",
+      [
+        [
+          "di",
+          [
+            "-",
+            [
+              "bien",
+              "nơi"
+            ],
+            [
+              "bien",
+              "x"
+            ]
+          ]
+        ],
+        [
+          "datBien",
+          "x",
+          [
+            "bien",
+            "nơi"
+          ]
+        ]
+      ],
+      [
+        "nơi"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Phần một đi qua bốn phòng và ghi x của phòng có người vào danh sách. Phần hai lấy từng mục p ra, kéo một thẻ tới ô p : 2 trên bản đồ. Biến \"thẻ\" tăng 25 để lần sau lấy thẻ thứ hai.",
+  "sao": 3
+}

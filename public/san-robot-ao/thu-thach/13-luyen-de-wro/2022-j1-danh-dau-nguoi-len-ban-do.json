@@ -1,0 +1,601 @@
+{
+  "tieuDe": "Đánh dấu người bị nạn lên bản đồ",
+  "tieuDeEn": "Mark the trapped people on the map",
+  "thuTu": 460,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Junior 2022. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2022-ban-do-cuu-nan",
+  "anhBai": "san/wro-2022-ban-do-cuu-nan/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -60,
+    "y": 0,
+    "goc": 90
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        30,
+        -50,
+        1.5
+      ],
+      "size": [
+        3,
+        4.6
+      ],
+      "color": "#F59E0B",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "thẻ thứ nhất",
+      "tenEn": "first tag"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        55,
+        -50,
+        1.5
+      ],
+      "size": [
+        3,
+        4.6
+      ],
+      "color": "#F59E0B",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "thẻ thứ hai",
+      "tenEn": "second tag"
+    },
+    {
+      "type": "box",
+      "position": [
+        -80,
+        43,
+        4.5
+      ],
+      "size": [
+        1.5,
+        42,
+        9
+      ],
+      "color": "#64748B",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -40,
+        43,
+        4.5
+      ],
+      "size": [
+        1.5,
+        42,
+        9
+      ],
+      "color": "#64748B",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        43,
+        4.5
+      ],
+      "size": [
+        1.5,
+        42,
+        9
+      ],
+      "color": "#64748B",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        40,
+        43,
+        4.5
+      ],
+      "size": [
+        1.5,
+        42,
+        9
+      ],
+      "color": "#64748B",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        80,
+        43,
+        4.5
+      ],
+      "size": [
+        1.5,
+        42,
+        9
+      ],
+      "color": "#64748B",
+      "physicsOptions": "fixed"
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            42,
+            6.5
+          ],
+          "size": [
+            13,
+            6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "người ở phòng 0",
+          "tenEn": "person in room 0"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            42,
+            14.5
+          ],
+          "size": [
+            3,
+            4.800000000000001
+          ],
+          "color": "#FCD9B6",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đầu",
+          "tenEn": "head"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            42,
+            5.5
+          ],
+          "size": [
+            11,
+            5
+          ],
+          "color": "#DB2777",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "người ở phòng 2",
+          "tenEn": "person in room 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            42,
+            12.5
+          ],
+          "size": [
+            3,
+            4.0
+          ],
+          "color": "#FCD9B6",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đầu",
+          "tenEn": "head"
+        }
+      ],
+      "vung": {
+        "a": {
+          "x": -60,
+          "y": -50
+        },
+        "b": {
+          "x": -20,
+          "y": -50
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            42,
+            6.5
+          ],
+          "size": [
+            13,
+            6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "người ở phòng 1",
+          "tenEn": "person in room 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            42,
+            14.5
+          ],
+          "size": [
+            3,
+            4.800000000000001
+          ],
+          "color": "#FCD9B6",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đầu",
+          "tenEn": "head"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            42,
+            5.5
+          ],
+          "size": [
+            11,
+            5
+          ],
+          "color": "#DB2777",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "người ở phòng 3",
+          "tenEn": "person in room 3"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            42,
+            12.5
+          ],
+          "size": [
+            3,
+            4.0
+          ],
+          "color": "#FCD9B6",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đầu",
+          "tenEn": "head"
+        }
+      ],
+      "vung": {
+        "a": {
+          "x": -40,
+          "y": -50
+        },
+        "b": {
+          "x": 0,
+          "y": -50
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            42,
+            6.5
+          ],
+          "size": [
+            13,
+            6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "người ở phòng 0",
+          "tenEn": "person in room 0"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            42,
+            14.5
+          ],
+          "size": [
+            3,
+            4.800000000000001
+          ],
+          "color": "#FCD9B6",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đầu",
+          "tenEn": "head"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            42,
+            5.5
+          ],
+          "size": [
+            11,
+            5
+          ],
+          "color": "#DB2777",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "người ở phòng 1",
+          "tenEn": "person in room 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            42,
+            12.5
+          ],
+          "size": [
+            3,
+            4.0
+          ],
+          "color": "#FCD9B6",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đầu",
+          "tenEn": "head"
+        }
+      ],
+      "vung": {
+        "a": {
+          "x": -60,
+          "y": -50
+        },
+        "b": {
+          "x": -40,
+          "y": -50
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            42,
+            6.5
+          ],
+          "size": [
+            13,
+            6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "người ở phòng 2",
+          "tenEn": "person in room 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            42,
+            14.5
+          ],
+          "size": [
+            3,
+            4.800000000000001
+          ],
+          "color": "#FCD9B6",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đầu",
+          "tenEn": "head"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            42,
+            5.5
+          ],
+          "size": [
+            11,
+            5
+          ],
+          "color": "#DB2777",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "người ở phòng 3",
+          "tenEn": "person in room 3"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            42,
+            12.5
+          ],
+          "size": [
+            3,
+            4.0
+          ],
+          "color": "#FCD9B6",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "đầu",
+          "tenEn": "head"
+        }
+      ],
+      "vung": {
+        "a": {
+          "x": -20,
+          "y": -50
+        },
+        "b": {
+          "x": 0,
+          "y": -50
+        }
+      }
+    }
+  ],
+  "vung": {
+    "a": {
+      "x": -60,
+      "y": -50,
+      "rong": 17,
+      "dai": 17,
+      "ten": "ô bản đồ của người thứ nhất",
+      "tenEn": "first person on the map",
+      "an": true
+    },
+    "b": {
+      "x": -40,
+      "y": -50,
+      "rong": 17,
+      "dai": 17,
+      "ten": "ô bản đồ của người thứ hai",
+      "tenEn": "second person on the map",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": [
+        0,
+        1
+      ],
+      "vung": "a",
+      "diem": 19
+    },
+    {
+      "vatThe": [
+        0,
+        1
+      ],
+      "vung": "b",
+      "diem": 19
+    }
+  ],
+  "hienTiaDo": true,
+  "soDo": [
+    "khoangCach",
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Nhà máy gặp nạn, có **hai người** kẹt trong bốn phòng. Đội cứu hộ ở ngoài cần biết họ ở phòng nào. Hãy tìm hai người, rồi đặt **hai thẻ vàng** vào đúng ô trên **bản đồ**. Mỗi thẻ đúng ô được **19 điểm**.\n\nMỗi lần bấm Chạy, hai người lại ở **phòng khác**.\n\n**Số đo**: gọi chỗ xe xuất phát là **x = 0**, mũi xe hướng theo chiều x tăng. Phòng 0, 1, 2, 3 ở **x = 0, 40, 80, 120**. Bản đồ vẽ theo **tỉ lệ 1 : 2**, nên các ô của nó ở **x = 0, 20, 40, 60**. Hai thẻ vàng ở **x = 90** và **x = 115**. Hàng bản đồ và thẻ cách hành lang **50 cm** về bên phải xe.\n\n**Siêu âm** gắn bên trái xe, nhìn thẳng vào phòng. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.",
+  "nguyenLi": "**Tỉ lệ bản đồ là phép nhân.** Tỉ lệ 1 : 2 nghĩa là 1 cm trên bản đồ ứng với 2 cm ngoài thật. Người ở x = 80 thì thẻ đặt ở 80 : 2 = 40. Một phép chia dùng cho mọi phòng, không cần bốn khối \"nếu\". Hai đại lượng này **tỉ lệ thuận**.\n\n**Siêu âm nhận ra người thế nào?** Phòng trống thì sóng bay tới tận tường sau, số đo khoảng 60 cm. Có người thì sóng dội về sớm, số đo khoảng 30 cm. Chọn ngưỡng ở giữa, 45 cm, là chắc nhất.\n\n**Ghi trước, làm sau.** Xe đi hết bốn phòng và ghi vị trí có người vào một **danh sách**. Sau đó vòng lặp lấy từng mục ra để đặt thẻ. Tách \"đo\" khỏi \"hành động\" làm chương trình dễ sửa, và có ba người thì cũng không phải viết lại.\n\n**Độ dời có dấu.** Khối \"tới\" đi một đoạn nơi − x. Kết quả âm thì xe lùi, nên không cần quay đầu.\n\nNói với học sinh: bạn vẽ sơ đồ lớp trên giấy, 1 cm trên giấy là 1 m ngoài lớp. Bàn cách cửa 4 m thì chấm bút cách cửa 4 cm.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 19,
+      "moTa": "Đánh dấu đúng ít nhất một người (19 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đánh dấu đúng ít nhất một người"
+    },
+    {
+      "moTa": "Đánh dấu đúng cả hai người",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 38,
+          "moTa": "Đánh dấu đúng cả hai người (38 điểm)"
+        }
+      ]
+    },
+    {
+      "moTa": "Đúng cả hai, có vòng lặp và danh sách, trong 120 giây",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 38,
+          "moTa": "Đánh dấu đúng cả hai người (38 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "lists_create_with",
+            "lists_setIndex"
+          ],
+          "tenKhoi": "danh sách",
+          "tenKhoiEn": "a list"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 120
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Chạy xe dọc hành lang và nhìn số đo siêu âm. Trước phòng có người và phòng trống, số đo khác nhau bao nhiêu?",
+    {
+      "noiDung": "Tạo **danh sách trống**. Lặp 4 lần: nếu khoảng cách < 45 thì thêm x vào danh sách, rồi đi tiếp 40 và tăng x thêm 40.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lấy thẻ: tới x = 90, quay phải 90, đi 33, hạ lồng, lùi 33, quay trái 90. Đặt thẻ cũng vậy nhưng ở cột **p : 2** và giơ lồng ở cuối.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Khối **tới (nơi)**: đi **nơi − x**, đặt x = nơi. **Với mỗi p trong danh sách**: tới (thẻ), lấy, tới (p : 2), đặt, tăng thẻ thêm 25.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 180
+}

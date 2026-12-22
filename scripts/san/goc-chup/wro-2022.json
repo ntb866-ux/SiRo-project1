@@ -1,0 +1,8 @@
+[
+  {"bai": "13-luyen-de-wro/2022-e1-dua-bo-rua-ra-co", "a": -70, "b": 36, "r": 128, "t": [-8, -4], "xe": {"x": -30, "y": -26, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2022-e2-chi-cat-co-cao", "ban": 0, "a": -62, "b": 48, "r": 112, "t": [-20, 8], "xe": {"x": -30, "y": -10, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2022-e3-cho-co-dai-tiet-kiem-pin", "a": -55, "b": 42, "r": 195, "t": [-8, 0], "xe": {"x": -60, "y": 0, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2022-e4-bat-ba-tram-bom", "a": -62, "b": 48, "r": 122, "t": [0, 10], "xe": {"x": 0, "y": -14, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2022-j1-danh-dau-nguoi-len-ban-do", "ban": 0, "a": -60, "b": 40, "r": 185, "t": [-2, -2], "xe": {"x": -20, "y": 0, "goc": 90}},
+  {"bai": "13-luyen-de-wro/2022-j2-dap-lua-dung-phong", "ban": 0, "a": -62, "b": 42, "r": 168, "t": [-4, 8], "xe": {"x": -20, "y": 0, "goc": 0}}
+]

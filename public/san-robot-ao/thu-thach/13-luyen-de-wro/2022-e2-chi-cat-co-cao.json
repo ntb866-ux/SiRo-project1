@@ -1,0 +1,1070 @@
+{
+  "tieuDe": "Chỉ cắt cỏ cao",
+  "tieuDeEn": "Cut only the tall grass",
+  "thuTu": 420,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2022. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2022-bai-co-cao",
+  "anhBai": "san/wro-2022-bai-co-cao/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -60,
+    "y": -10,
+    "goc": 0
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -60,
+            30,
+            7.5
+          ],
+          "size": [
+            2.4,
+            2.4,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "ngọn cỏ ở luống 1",
+          "tenEn": "grass top in bed 1",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            30,
+            7.5
+          ],
+          "size": [
+            2.4,
+            2.4,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "ngọn cỏ ở luống 3",
+          "tenEn": "grass top in bed 3",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            30,
+            7.5
+          ],
+          "size": [
+            2.4,
+            2.4,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "ngọn cỏ ở luống 4",
+          "tenEn": "grass top in bed 4",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -30,
+            30,
+            4.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            2.5
+          ],
+          "color": "#EC4899",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "bông hoa ở luống 2",
+          "tenEn": "flower in bed 2",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60,
+            30,
+            4.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            2.5
+          ],
+          "color": "#EC4899",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "bông hoa ở luống 5",
+          "tenEn": "flower in bed 5",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -60,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 1",
+          "tenEn": "stump 1",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -30,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 2",
+          "tenEn": "stump 2",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 3",
+          "tenEn": "stump 3",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 4",
+          "tenEn": "stump 4",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 5",
+          "tenEn": "stump 5",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "c1": {
+          "x": -60,
+          "y": 30
+        },
+        "c2": {
+          "x": 0,
+          "y": 30
+        },
+        "c3": {
+          "x": 30,
+          "y": 30
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -30,
+            30,
+            7.5
+          ],
+          "size": [
+            2.4,
+            2.4,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "ngọn cỏ ở luống 2",
+          "tenEn": "grass top in bed 2",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            30,
+            7.5
+          ],
+          "size": [
+            2.4,
+            2.4,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "ngọn cỏ ở luống 3",
+          "tenEn": "grass top in bed 3",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60,
+            30,
+            7.5
+          ],
+          "size": [
+            2.4,
+            2.4,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "ngọn cỏ ở luống 5",
+          "tenEn": "grass top in bed 5",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -60,
+            30,
+            4.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            2.5
+          ],
+          "color": "#EC4899",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "bông hoa ở luống 1",
+          "tenEn": "flower in bed 1",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            30,
+            4.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            2.5
+          ],
+          "color": "#EC4899",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "bông hoa ở luống 4",
+          "tenEn": "flower in bed 4",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -60,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 1",
+          "tenEn": "stump 1",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -30,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 2",
+          "tenEn": "stump 2",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 3",
+          "tenEn": "stump 3",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 4",
+          "tenEn": "stump 4",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 5",
+          "tenEn": "stump 5",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "c1": {
+          "x": -30,
+          "y": 30
+        },
+        "c2": {
+          "x": 0,
+          "y": 30
+        },
+        "c3": {
+          "x": 60,
+          "y": 30
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -60,
+            30,
+            7.5
+          ],
+          "size": [
+            2.4,
+            2.4,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "ngọn cỏ ở luống 1",
+          "tenEn": "grass top in bed 1",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -30,
+            30,
+            7.5
+          ],
+          "size": [
+            2.4,
+            2.4,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "ngọn cỏ ở luống 2",
+          "tenEn": "grass top in bed 2",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60,
+            30,
+            7.5
+          ],
+          "size": [
+            2.4,
+            2.4,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "ngọn cỏ ở luống 5",
+          "tenEn": "grass top in bed 5",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            30,
+            4.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            2.5
+          ],
+          "color": "#EC4899",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "bông hoa ở luống 3",
+          "tenEn": "flower in bed 3",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            30,
+            4.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            2.5
+          ],
+          "color": "#EC4899",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "bông hoa ở luống 4",
+          "tenEn": "flower in bed 4",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -60,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 1",
+          "tenEn": "stump 1",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -30,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 2",
+          "tenEn": "stump 2",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 3",
+          "tenEn": "stump 3",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 4",
+          "tenEn": "stump 4",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 5",
+          "tenEn": "stump 5",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "c1": {
+          "x": -60,
+          "y": 30
+        },
+        "c2": {
+          "x": -30,
+          "y": 30
+        },
+        "c3": {
+          "x": 60,
+          "y": 30
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -30,
+            30,
+            7.5
+          ],
+          "size": [
+            2.4,
+            2.4,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "ngọn cỏ ở luống 2",
+          "tenEn": "grass top in bed 2",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            30,
+            7.5
+          ],
+          "size": [
+            2.4,
+            2.4,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "ngọn cỏ ở luống 4",
+          "tenEn": "grass top in bed 4",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60,
+            30,
+            7.5
+          ],
+          "size": [
+            2.4,
+            2.4,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "ngọn cỏ ở luống 5",
+          "tenEn": "grass top in bed 5",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -60,
+            30,
+            4.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            2.5
+          ],
+          "color": "#EC4899",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "bông hoa ở luống 1",
+          "tenEn": "flower in bed 1",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            30,
+            4.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            2.5
+          ],
+          "color": "#EC4899",
+          "physicsOptions": {
+            "mass": 12,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "ten": "bông hoa ở luống 3",
+          "tenEn": "flower in bed 3",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -60,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 1",
+          "tenEn": "stump 1",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -30,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 2",
+          "tenEn": "stump 2",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 3",
+          "tenEn": "stump 3",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 4",
+          "tenEn": "stump 4",
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60,
+            30,
+            1.75
+          ],
+          "size": [
+            2.4,
+            2.4,
+            3.5
+          ],
+          "color": "#4D7C0F",
+          "physicsOptions": "fixed",
+          "ten": "gốc 5",
+          "tenEn": "stump 5",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "c1": {
+          "x": -30,
+          "y": 30
+        },
+        "c2": {
+          "x": 30,
+          "y": 30
+        },
+        "c3": {
+          "x": 60,
+          "y": 30
+        }
+      }
+    }
+  ],
+  "vung": {
+    "c1": {
+      "x": -60,
+      "y": 30,
+      "rong": 4,
+      "dai": 5,
+      "ten": "gốc cỏ 1",
+      "tenEn": "grass stump 1",
+      "an": true
+    },
+    "c2": {
+      "x": -30,
+      "y": 30,
+      "rong": 4,
+      "dai": 5,
+      "ten": "gốc cỏ 2",
+      "tenEn": "grass stump 2",
+      "an": true
+    },
+    "c3": {
+      "x": 0,
+      "y": 30,
+      "rong": 4,
+      "dai": 5,
+      "ten": "gốc cỏ 3",
+      "tenEn": "grass stump 3",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": 0,
+      "vung": "c1",
+      "ngoai": true,
+      "diem": 7
+    },
+    {
+      "vatThe": 1,
+      "vung": "c2",
+      "ngoai": true,
+      "diem": 7
+    },
+    {
+      "vatThe": 2,
+      "vung": "c3",
+      "ngoai": true,
+      "diem": 7
+    }
+  ],
+  "hienTiaDo": true,
+  "soDo": [
+    "khoangCach",
+    "thoiGian"
+  ],
+  "deBai": "Năm luống cây, **ba luống có cỏ mọc cao**, **hai luống có hoa thấp**. Hãy cắt ngọn cỏ rơi khỏi gốc, và **đừng đụng vào hoa**. Mỗi ngọn cỏ rơi khỏi gốc được **7 điểm**.\n\nMỗi lần bấm Chạy, cỏ và hoa **đổi chỗ**, nên xe phải tự nhận ra.\n\n**Số đo**: gốc nào cũng cao **3,5 cm**. Cỏ cao tới **11,5 cm**, hoa chỉ cao tới **6 cm**. Các luống cách nhau **30 cm**, xe đứng cách hàng luống **40 cm**.\n\nXe có **cảm biến siêu âm** gắn ở độ cao **10,6 cm** và **lưỡi cắt** trước mũi. **Động cơ C** nâng lưỡi: góc 0° thì đáy lưỡi cách sàn **1 cm**, cứ quay **360°** lưỡi lên thêm **2,51 cm**. Lưỡi phải cao hơn gốc cây. Nên quay C tới góc nào?",
+  "nguyenLi": "**Cảm biến cao thì chỉ thấy vật cao.** Siêu âm phát ra một chùm sóng gần như nằm ngang, gặp vật thì dội về. Thời gian đi và về nhân với tốc độ âm thanh (khoảng 343 m/s) rồi chia đôi là khoảng cách. Ở độ cao 10,6 cm, chùm sóng gặp ngọn cỏ 11,5 cm nên dội về sớm. Nó bay qua phía trên bông hoa 6 cm và tới tận tường sau, nên số đo lớn hẳn. So sánh số đo với 40 cm là biết có cỏ hay không.\n\n**Tính độ cao lưỡi cắt.** Đáy lưỡi cao h = 1 + 2,51 × góc : 360. Muốn h khoảng 4,5 cm, cao hơn gốc 1 cm, thì góc = (4,5 − 1) : 2,51 × 360 ≈ **500°**.\n\n**Vì sao ngọn rơi mà gốc đứng yên?** Lưỡi chỉ đẩy vào ngọn. Lực đẩy lớn hơn **ma sát** giữa ngọn và gốc nên ngọn trượt đi. Khi trọng tâm của ngọn ra ngoài mặt gốc, trọng lực làm nó đổ xuống.\n\nNói với học sinh: bạn giơ tay ngang trán rồi đi qua lớp. Tay chạm người lớn, còn em bé thì chui lọt bên dưới.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 14,
+      "moTa": "Cắt ít nhất hai ngọn cỏ (14 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Cắt ít nhất hai ngọn cỏ"
+    },
+    {
+      "moTa": "Cắt đủ ba ngọn cỏ, hai bông hoa còn nguyên",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 21,
+          "moTa": "Cắt đủ ba ngọn cỏ cao (21 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            3,
+            4
+          ],
+          "moTa": "Hai bông hoa còn nguyên trên gốc"
+        }
+      ]
+    },
+    {
+      "moTa": "Cắt đủ, hoa còn nguyên, có vòng lặp và khối nếu, tối đa 12 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 21,
+          "moTa": "Cắt đủ ba ngọn cỏ cao (21 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            3,
+            4
+          ],
+          "moTa": "Hai bông hoa còn nguyên trên gốc"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_if"
+          ],
+          "tenKhoi": "nếu",
+          "tenKhoiEn": "if"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 12
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Bật \"Hiện tia đo\" và kéo xe tới trước từng luống. Số đo trước cỏ và trước hoa khác nhau thế nào?",
+    {
+      "noiDung": "Lưỡi cao hơn gốc 3,5 cm một chút: quay động cơ C tới khoảng **500**. Cắt một luống: đi tới 27, lùi 27.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "**Nếu** khoảng cách < 40 thì mới đi tới 27 và lùi 27. Sang luống kế tiếp: quay phải 90, đi 30, quay trái 90.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "C tới 500; **lặp 5 lần** { **nếu** khoảng cách < 40 { đi 27, lùi 27 }, quay phải 90, đi 30, quay trái 90 }.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 120
+}
