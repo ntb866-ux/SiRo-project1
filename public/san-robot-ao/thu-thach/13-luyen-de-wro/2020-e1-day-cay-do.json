@@ -1,0 +1,290 @@
+{
+  "tieuDe": "Đẩy cây đổ khỏi phố",
+  "tieuDeEn": "Clear the fallen tree",
+  "thuTu": 210,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2020. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2020-cay-do",
+  "anhBai": "san/wro-2020-cay-do/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -78,
+    "y": -36,
+    "goc": 90
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        -88,
+        60,
+        12.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_oak.glb",
+      "modelScale": 15,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -30,
+        61,
+        12.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        40,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_default.glb",
+      "modelScale": 15,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        30,
+        61,
+        12.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        80,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 15,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        88,
+        60,
+        12.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        20,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_oak.glb",
+      "modelScale": 15,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -8,
+            0,
+            3.5
+          ],
+          "size": [
+            26,
+            6,
+            7
+          ],
+          "color": "#7B5136",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.4
+          },
+          "ten": "cây đổ",
+          "tenEn": "fallen tree"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            36,
+            0,
+            3.5
+          ],
+          "size": [
+            38,
+            6,
+            7
+          ],
+          "color": "#7B5136",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.4
+          },
+          "ten": "cây đổ",
+          "tenEn": "fallen tree"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            12,
+            0,
+            3.5
+          ],
+          "size": [
+            32,
+            6,
+            7
+          ],
+          "color": "#7B5136",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.4
+          },
+          "ten": "cây đổ",
+          "tenEn": "fallen tree"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            44,
+            0,
+            3.5
+          ],
+          "size": [
+            24,
+            6,
+            7
+          ],
+          "color": "#7B5136",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.4
+          },
+          "ten": "cây đổ",
+          "tenEn": "fallen tree"
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "bai": {
+      "x": 0,
+      "y": 34,
+      "rong": 190,
+      "dai": 34,
+      "ten": "bãi cỏ",
+      "tenEn": "meadow",
+      "an": true
+    },
+    "viaHe": {
+      "x": 0,
+      "y": -36,
+      "rong": 210,
+      "dai": 18,
+      "ten": "vỉa hè",
+      "tenEn": "pavement",
+      "an": true
+    }
+  },
+  "hienTiaDo": true,
+  "soDo": [
+    "khoangCach",
+    "vongTrai",
+    "thoiGian"
+  ],
+  "deBai": "Cơn bão vừa qua làm một **thân cây đổ** nằm chắn giữa phố, xe cứu thương không đi được. Hãy đẩy thân cây sang **bãi cỏ** ở bên kia phố rồi lùi về **vỉa hè**.\n\nMỗi lần bấm Chạy, cây nằm ở **chỗ khác** và **dài ngắn khác nhau**, từ 24 đến 38 cm. Đẩy vào gần một đầu thì cây chỉ xoay đi mà không qua được phố. Phải đẩy vào **giữa thân cây**.\n\n**Cảm biến laze** gắn bên **trái** xe, trước trục bánh **6 cm**, nhìn sang phố. Chỗ trống thì số đo lớn hơn **45 cm**, ngang thân cây thì số đo khoảng **28 cm**.\n\n**Số đo**: xe chạy dọc vỉa hè, cách giữa phố **36 cm**. Mũi xe ở trước trục bánh **13 cm**. Bánh xe quay một vòng thì xe đi **20 cm**. Đừng đụng vào bốn cây còn đứng.",
+  "nguyenLi": "**Vì sao phải đẩy vào giữa?** Thân cây đều từ đầu tới cuối nên **trọng tâm** nằm ở chính giữa. Lực đẩy có đường tác dụng đi qua trọng tâm thì vật chỉ **tịnh tiến**. Đẩy lệch thì lực tạo ra **mô-men** quanh trọng tâm: mô-men = lực × khoảng cách từ trọng tâm tới đường tác dụng của lực. Có mô-men thì cây quay và trượt khỏi mũi xe.\n\n**Tìm điểm giữa mà không biết chiều dài.** Ghi số vòng bánh lúc laze bắt đầu thấy cây (đầu) và lúc hết thấy cây (cuối). Điểm giữa là **trung bình cộng**: (đầu + cuối) : 2. Lấy số vòng bánh hiện tại trừ đi điểm giữa, nhân với 20 cm, ta được quãng đường phải lùi để laze đứng ngang giữa cây.\n\n**Vì sao bớt 6 cm?** Laze ở trước trục bánh 6 cm, mà xe lại quay quanh điểm giữa hai bánh. Vì vậy lùi ít hơn 6 cm thì trục bánh mới ngang giữa thân cây.\n\nNói với học sinh: đặt cây thước trên bàn rồi lấy một ngón tay đẩy. Đẩy ở giữa thì thước đi thẳng, đẩy ở một đầu thì thước xoay.",
+  "mucTieu": [
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 4,
+      "vung": "bai",
+      "moTa": "Thân cây nằm trên bãi cỏ"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đẩy thân cây sang bãi cỏ"
+    },
+    {
+      "moTa": "Xe lùi về vỉa hè, không đụng cây đứng",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "viaHe"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng biến để tìm điểm giữa, tối đa 12 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "a variable"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 12
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Cho xe chạy dọc vỉa hè và nhìn số đo của laze. Số đo đổi thế nào khi xe tới đầu cây, rồi khi qua khỏi cây?",
+    {
+      "noiDung": "Chạy; chờ đến khi khoảng cách < 45 thì ghi số vòng bánh vào biến **đầu**; chờ đến khi khoảng cách > 45 thì ghi vào biến **cuối**; dừng.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Điểm giữa là (đầu + cuối) : 2 vòng. Xe đã đi quá điểm đó (số vòng hiện tại − điểm giữa) vòng, mỗi vòng 20 cm.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Lùi **20 × (số vòng bánh − (đầu + cuối) : 2) − 6**, quay trái 90, đi tới **54**, lùi **54**.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 90
+}

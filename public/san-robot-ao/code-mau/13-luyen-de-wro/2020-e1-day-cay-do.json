@@ -1,0 +1,123 @@
+{
+  "bai": "13-luyen-de-wro/2020-e1-day-cay-do",
+  "tenXe": "Xe dọn cây có laze bên trái",
+  "giaiThichXe": "Laze gắn ở giá bên trái, nhìn vuông góc với đường chạy nên thấy rõ hai đầu thân cây. Mũi xe phẳng để đẩy. Con quay giữ xe chạy thẳng và quay đúng 90°.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "trai",
+        "loai": "laze",
+        "u": 6,
+        "goc": 0,
+        "cao": 5
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      40
+    ],
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        45
+      ]
+    ],
+    [
+      "datBien",
+      "đầu",
+      [
+        "vongBanh",
+        "TRAI"
+      ]
+    ],
+    [
+      "cho",
+      [
+        ">",
+        [
+          "kc"
+        ],
+        45
+      ]
+    ],
+    [
+      "datBien",
+      "cuối",
+      [
+        "vongBanh",
+        "TRAI"
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "lui",
+      [
+        "-",
+        [
+          "*",
+          20,
+          [
+            "-",
+            [
+              "vongBanh",
+              "TRAI"
+            ],
+            [
+              "/",
+              [
+                "+",
+                [
+                  "bien",
+                  "đầu"
+                ],
+                [
+                  "bien",
+                  "cuối"
+                ]
+              ],
+              2
+            ]
+          ]
+        ],
+        6
+      ]
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      54
+    ],
+    [
+      "lui",
+      54
+    ]
+  ],
+  "giaiThichCode": "Xe chạy ngang qua thân cây và ghi số vòng bánh ở hai đầu cây. Trung bình cộng của hai số là điểm giữa. Xe lùi về đúng điểm đó, quay trái, đẩy cây qua phố rồi lùi về.",
+  "sao": 3
+}
