@@ -3698,6 +3698,171 @@ khi bắt đầu
 
 Biến "vòng" là độ lệch sang phải: 30 khi đường thẳng có rào, 0 khi không. Mọi cột dùng chung một chuỗi lệnh. Cuối vòng lặp, xe đi 60 − vòng để tới đúng cột kế tiếp.
 
+### Đón khách áo trắng về nhà
+
+`13-luyen-de-wro/2019-e1-don-khach-ve-nha` · sân `wro-2019-pho-bon-tram` · code mẫu đạt **3 sao** · 34 khối
+
+**Xe: Taxi có lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu trên mũi nhìn chúc xuống, thấy màu áo trước khi lồng trùm lên.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đặt khách = 0
+    đặt trạm = 1
+    lặp lại 4 lần
+        quay phải 90 độ
+        đi tới 40 cm
+        quay trái 90 độ
+        đi tới 24 cm
+        nếu mắt giữa thấy WHITE thì
+            đi tới 9 cm
+            quay động cơ C tới 0 độ, tốc độ 50 %
+            đi lùi 33 cm
+            quay trái 90 độ
+            đi tới (((40 * trạm) + 15) - (15 * khách)) cm
+            quay động cơ C tới 80 độ, tốc độ 50 %
+            đi lùi (((40 * trạm) + 15) - (15 * khách)) cm
+            quay phải 90 độ
+            thay đổi khách thêm 1
+        không thì
+            đi lùi 24 cm
+        thay đổi trạm thêm 1
+```
+
+Vòng lặp ghé lần lượt bốn trạm. Khối "nếu" chỉ chở người áo trắng. Biến "trạm" cho biết quãng đường về nhà, biến "khách" chừa chỗ cho người sau.
+
+### Lấy viên pin nào?
+
+`13-luyen-de-wro/2019-e2-lay-vien-pin-nao` · sân `wro-2019-tram-sac` · code mẫu đạt **3 sao** · 19 khối
+
+**Xe: Xe chở pin có lồng.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C nâng hạ. Con quay giúp rẽ đúng 90° ở từng góc phố.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 60 %
+    đi tới 45 cm
+    quay phải 90 độ
+    đi tới 45 cm
+    quay trái 90 độ
+    đi tới 28 cm
+    quay động cơ C tới 0 độ, tốc độ 50 %
+    đi tới 107 cm
+    quay trái 90 độ
+    đi tới 28 cm
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi lùi 28 cm
+    quay trái 90 độ
+    đi tới 135 cm
+    quay phải 90 độ
+    đi tới 45 cm
+    quay trái 90 độ
+    đi tới 45 cm
+```
+
+Xe lấy pin B vì nó nằm sẵn trên đường tới trạm sạc. Lúc về, xe đi lại đúng các đoạn phố đó theo thứ tự ngược.
+
+### Thu bóng đèn cũ
+
+`13-luyen-de-wro/2019-j1-thu-bong-den-cu` · sân `wro-2019-ngoi-nha-bon-phong` · code mẫu đạt **3 sao** · 42 khối
+
+**Xe: Xe thu gom có lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu trên mũi nhìn chúc xuống sàn phòng: thấy đen là có bóng đèn cũ.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 60 %
+    đặt bên = 1
+    lặp lại 2 lần
+        quay phải (90 * bên) độ
+        đi tới 55 cm
+        quay trái (90 * bên) độ
+        đi tới 27 cm
+        nếu mắt giữa thấy BLACK thì
+            đi tới 6 cm
+            quay động cơ C tới 0 độ, tốc độ 50 %
+            đi lùi 33 cm
+        không thì
+            đi lùi 27 cm
+            quay phải 180 độ
+            đi tới 33 cm
+            quay động cơ C tới 0 độ, tốc độ 50 %
+            đi lùi 33 cm
+            quay phải 180 độ
+        quay trái (90 * bên) độ
+        đi tới 55 cm
+        quay phải (90 * bên) độ
+        đi tới (34 + (6 * bên)) cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi (34 + (6 * bên)) cm
+        đặt bên = (-1 * bên)
+```
+
+Mỗi vòng lặp lo một bên nhà. Phòng trên không có bóng thì xe sang thẳng phòng dưới mà không hỏi lại. Biến "bên" đổi dấu để quay ngược chiều ở bên kia.
+
+### Lắp đèn thông minh
+
+`13-luyen-de-wro/2019-j2-lap-den-thong-minh` · sân `wro-2019-lap-den` · code mẫu đạt **3 sao** · 54 khối
+
+**Xe: Xe lắp đèn: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu trên mũi nhìn chúc xuống nên thấy màu đèn trước khi lồng trùm lên.
+
+```
+khi bắt đầu
+    đặt X = danh sách trống
+    thêm -70 vào cuối danh sách X
+    thêm -20 vào cuối danh sách X
+    thêm 25 vào cuối danh sách X
+    thêm 75 vào cuối danh sách X
+    đặt Y = danh sách trống
+    thêm 55 vào cuối danh sách Y
+    thêm 80 vào cuối danh sách Y
+    thêm 60 vào cuối danh sách Y
+    thêm 40 vào cuối danh sách Y
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đặt đang ở = 0
+    đặt ngăn = -40
+    lặp lại 3 lần
+        tới x (ngăn)
+        quay phải 180 độ
+        đi tới 24 cm
+        nếu mắt giữa thấy RED thì
+            đặt phòng = 0
+        không thì
+            nếu mắt giữa thấy YELLOW thì
+                đặt phòng = 1
+            không thì
+                nếu mắt giữa thấy GREEN thì
+                    đặt phòng = 2
+                không thì
+                    đặt phòng = 3
+        đi tới 9 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 33 cm
+        quay phải 180 độ
+        tới x (mục số phòng của danh sách X)
+        đi tới (mục số phòng của danh sách Y - 17) cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi (mục số phòng của danh sách Y - 17) cm
+        thay đổi ngăn thêm 40
+    định nghĩa khối tới x (a)
+        quay phải 90 độ
+        đi tới (a - đang ở) cm
+        quay trái 90 độ
+        đặt đang ở = a
+```
+
+Hai danh sách X, Y là bảng địa chỉ của bốn phòng. Màu đèn đổi thành số phòng, số phòng tra ra tọa độ. Khối "tới x" đi một đoạn bằng x mới trừ x cũ.
+
 ### Đẩy cây đổ khỏi phố
 
 `13-luyen-de-wro/2020-e1-day-cay-do` · sân `wro-2020-cay-do` · code mẫu đạt **3 sao** · 25 khối
@@ -4728,4 +4893,171 @@ khi bắt đầu
 ```
 
 Mỗi vòng lặp quét một làn rồi dịch sang phải 9,5 cm. Năm làn phủ hết 48 cm bề rộng đường.
+
+## Chặng 16 · Luyện đề RoboCupJunior
+
+### Hai dấu xanh: quay đầu!
+
+`18-robocup-junior/01-hai-dau-xanh-quay-dau` · sân `rcj-duong-cut` · code mẫu đạt **3 sao** · 34 khối
+
+**Xe: Xe dò line cứu hộ: 2 mắt dò line, 2 cảm biến màu.** mắt dò line dưới mũi (x = -2 cm); mắt dò line dưới mũi (x = 2 cm); cảm biến màu dưới gầm (x = -3,5, z = 9 cm); cảm biến màu dưới gầm (x = 3,5, z = 9 cm); con quay trên nắp.
+
+Hai mắt dò line ở mũi cách nhau 4 cm, kẹp vạch 2 cm. Hai cảm biến màu dưới gầm nằm lùi về sau, đúng chỗ dấu xanh khi hai mắt gặp ngã tư.
+
+```
+khi bắt đầu
+    lặp đến khi (mắt cổng 7 thấy RED hoặc mắt cổng 8 thấy RED)
+        nếu (độ sáng trái < 50) và (độ sáng phải < 50) thì
+            nếu mắt cổng 7 thấy GREEN và mắt cổng 8 thấy GREEN thì
+                quay phải 180 độ
+            không thì
+                nếu mắt cổng 7 thấy GREEN thì
+                    đi tới 12 cm
+                    quay trái 90 độ
+                không thì
+                    nếu mắt cổng 8 thấy GREEN thì
+                        đi tới 12 cm
+                        quay phải 90 độ
+                    không thì
+                        đi tới 10 cm
+        không thì
+            nếu (độ sáng trái < 50) thì
+                chạy bánh trái -12 % bánh phải 25 %
+            không thì
+                nếu (độ sáng phải < 50) thì
+                    chạy bánh trái 25 % bánh phải -12 %
+                không thì
+                    chạy bánh trái 20 % bánh phải 20 %
+    dừng lại
+```
+
+Dò line bằng hai mắt. Tới ngã tư thì hỏi "cả hai bên đều có dấu xanh?" trước tiên. Quay đầu xong xe dò line ngược về ngã tư dưới và đọc dấu dành cho chiều đi xuống.
+
+### Tìm lối ra khỏi phòng cứu nạn
+
+`18-robocup-junior/02-tim-loi-ra-phong-cuu-nan` · sân `rcj-phong-hai-cua` · code mẫu đạt **3 sao** · 21 khối
+
+**Xe: Xe thoát hiểm: siêu âm và mắt dò line.** siêu âm trên giá mũi; mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Siêu âm ở mũi nhìn xem cửa nào mở. Mắt dò line dưới mũi đọc vạch trên sàn. Con quay giúp quay đúng 90°.
+
+```
+khi bắt đầu
+    lặp đến khi (độ sáng giữa < 25)
+        lặp đến khi (khoảng cách > 70)
+            quay phải 90 độ
+        đi tới mãi
+        chờ đến khi ((độ sáng giữa < 25) hoặc (độ sáng giữa > 75))
+        dừng lại
+        nếu (độ sáng giữa > 75) thì
+            đi lùi 43 cm
+            quay phải 90 độ
+    đi tới 42 cm
+```
+
+Vòng lặp trong quay tới khi thấy cửa mở. Xe chạy tới vạch: vạch bạc thì lùi về giữa phòng và thử cửa khác, vạch đen thì thoát vòng lặp ngoài và đi ra.
+
+### Bia năm vòng màu
+
+`18-robocup-junior/03-bia-nam-vong-mau` · sân `rcj-bia-nam-vong` · code mẫu đạt **3 sao** · 20 khối
+
+**Xe: Xe đọc bia: cảm biến màu ở mũi.** mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Một cảm biến màu TCS34725 giữa thanh dưới mũi, trước trục bánh 12 cm, nhìn thẳng xuống sàn. Con quay giữ xe đi thẳng qua tâm bia.
+
+```
+khi bắt đầu
+    đặt tổng = 0
+    lặp lại 5 lần
+        đi tới 6 cm
+        nếu mắt giữa thấy BLACK thì
+            thay đổi tổng thêm -2
+        nếu mắt giữa thấy RED thì
+            thay đổi tổng thêm -1
+        nếu mắt giữa thấy GREEN thì
+            thay đổi tổng thêm 1
+        nếu mắt giữa thấy BLUE thì
+            thay đổi tổng thêm 2
+    quay phải 90 độ
+    đi tới (50 + (35 * tổng)) cm
+```
+
+Năm lần đi 6 cm là năm lần đọc màu. Bốn khối "nếu" cộng dồn vào biến tổng. Quãng đường tới trạm tính bằng một công thức.
+
+### Khám phá mê cung rồi về nhà
+
+`18-robocup-junior/04-kham-pha-roi-ve-nha` · sân `rcj-me-cung-3x3` · code mẫu đạt **3 sao** · 16 khối
+
+**Xe: Xe khám phá: siêu âm và cảm biến màu ở mũi.** siêu âm trên giá mũi; mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Siêu âm ở giá mũi thấy tường. Cảm biến màu dưới mũi nhìn sàn. Con quay để quay đúng 90° suốt 16 ô.
+
+```
+khi bắt đầu
+    đi một ô
+    lặp đến khi mắt giữa thấy YELLOW
+        đi một ô
+    định nghĩa khối đi một ô
+        quay phải 90 độ
+        lặp đến khi (khoảng cách > 25)
+            quay trái 90 độ
+        đi tới 40 cm
+        nếu mắt giữa thấy RED thì
+            sáng đèn báo 5 giây
+        nếu mắt giữa thấy GREEN thì
+            sáng đèn báo 2 giây
+```
+
+Khối "đi một ô" theo luật bàn tay phải và báo nạn nhân. Bước đầu gọi riêng để rời ô vàng, sau đó lặp cho đến khi gặp lại ô vàng.
+
+### Thủ môn không rời mắt khỏi bóng
+
+`18-robocup-junior/05-thu-mon-nhin-bong` · sân `rcj-san-thu-mon` · code mẫu đạt **3 sao** · 15 khối
+
+**Xe: Thủ môn mecanum có camera.** siêu âm trên giá mũi; con quay trên nắp.
+
+Bốn bánh mecanum cho xe trượt ngang mà không quay thân. Camera OV2640 ở giá mũi nhìn thẳng ra sân, tìm vùng màu đỏ trong ảnh.
+
+```
+khi bắt đầu
+    đặt lại đồng hồ về 0
+    lặp đến khi (đồng hồ (giây) > 20)
+        đặt lực = (8 * vị trí màu RED trong ảnh camera)
+        chạy bánh A (0 - lực) % B lực % C lực % D (0 - lực) %
+    dừng lại
+```
+
+Mỗi vòng lặp chụp một ảnh, đổi độ lệch của bóng thành lực, rồi ra lệnh cho bốn bánh trượt ngang. Lệch âm thì bốn bánh tự đổi chiều.
+
+### Song vũ đúng nhịp
+
+`18-robocup-junior/06-song-vu-dung-nhip` · sân `rcj-san-khau` · code mẫu đạt **3 sao** · 20 khối
+
+**Xe: Xe vũ công.** con quay trên nắp.
+
+Xe gọn có con quay để xoay đúng một vòng và đi thẳng. Đèn báo trên nắp dùng để đếm mở màn.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        sáng đèn báo 0,4 giây
+        chờ 0,4 giây
+    đặt nhịp = 0
+    đặt lại đồng hồ về 0
+    lặp lại 3 lần
+        đặt tốc độ 18 %
+        đi tới 40 cm
+        chờ nhịp
+        đặt tốc độ 50 %
+        quay phải 360 độ
+        chờ nhịp
+        đặt tốc độ 18 %
+        đi lùi 40 cm
+        chờ nhịp
+    định nghĩa khối chờ nhịp
+        thay đổi nhịp thêm 5
+        chờ đến khi (đồng hồ (giây) > nhịp)
+```
+
+Ba nháy đèn mở màn, rồi đặt đồng hồ về 0. Sau mỗi động tác, khối "chờ nhịp" đợi đồng hồ tới mốc 5 giây kế tiếp, nên chậm hay nhanh một chút ở động tác này không lan sang động tác sau.
 
