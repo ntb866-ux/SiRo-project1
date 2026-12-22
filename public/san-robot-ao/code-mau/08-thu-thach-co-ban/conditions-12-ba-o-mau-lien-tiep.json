@@ -1,0 +1,68 @@
+{
+  "bai": "08-thu-thach-co-ban/conditions-12-ba-o-mau-lien-tiep",
+  "tenXe": "Xe một cảm biến màu dưới gầm",
+  "giaiThichXe": "Cảm biến màu dưới gầm, giữa hai bánh, nên khi xe đứng giữa ô thì cảm biến cũng nằm giữa ô. Xe quay tại chỗ, cảm biến vẫn ở trên ô màu.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#5d4037"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      3,
+      [
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "trai",
+              90
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "GREEN"
+          ],
+          [
+            [
+              "phai",
+              90
+            ]
+          ]
+        ],
+        [
+          "di",
+          25
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi lượt lặp xe đọc màu của ô đang đứng, quay theo luật rồi đi 25 cm sang ô kế. Ba lượt là qua hết ba ô màu và tới ô lam.",
+  "sao": 3
+}

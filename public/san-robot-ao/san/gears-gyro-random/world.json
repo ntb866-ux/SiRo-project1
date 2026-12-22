@@ -1,0 +1,18 @@
+{
+  "worldName": "custom",
+  "tenSan": "Đài quan sát giữa vực",
+  "moTaSan": "Một đài vuông 50 cm treo trên vực. Bài dựng thêm một cây cầu hẹp theo hướng ngẫu nhiên. Gốc tọa độ (0, 0) ở tâm đài.",
+  "options": {
+    "imageURL": "san-robot-ao/san/gears-gyro-random/o-san.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": false,
+    "groundFriction": 1,
+    "groundRestitution": 0,
+    "timer": "none",
+    "startPos": "center",
+    "objects": []
+  }
+}
