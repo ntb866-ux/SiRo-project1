@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Thảm nhiệm vụ phân loại",
+  "moTaSan": "Sân 200 cm × 200 cm. Ô xuất phát ở giữa cạnh dưới, kiện hàng đặt ở giữa thảm. Ba vùng giao hàng: đỏ bên trái, xanh lá phía trên, xanh dương bên phải.",
+  "options": {
+    "imageURL": "san-robot-ao/san/tham-phan-loai/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

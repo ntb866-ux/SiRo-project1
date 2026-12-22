@@ -1,0 +1,112 @@
+{
+  "bai": "12-san-thi-robot/04-tham-phan-loai",
+  "tenXe": "Xe giao hàng có cảm biến màu nhìn xa",
+  "giaiThichXe": "Cảm biến màu nhìn xa (TCS34725 có thấu kính) trên giá phía mũi, nhìn thẳng ra trước để đọc màu mặt kiện hàng. Con quay giúp quay đúng 90° khi đi vòng.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "loai": "mauXa",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#7c3aed"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "di",
+      35
+    ],
+    [
+      "neu",
+      [
+        "mau",
+        "GIUA",
+        "RED"
+      ],
+      [
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          25
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          25
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          75
+        ]
+      ],
+      [
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "GREEN"
+          ],
+          [
+            [
+              "di",
+              75
+            ]
+          ],
+          [
+            [
+              "trai",
+              90
+            ],
+            [
+              "di",
+              25
+            ],
+            [
+              "phai",
+              90
+            ],
+            [
+              "di",
+              25
+            ],
+            [
+              "phai",
+              90
+            ],
+            [
+              "di",
+              75
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Đi tới đọc màu. Đỏ: vòng sang phải kiện hàng, quay mặt sang trái, đẩy vào vùng đỏ. Xanh lá: đẩy thẳng lên. Còn lại (xanh dương): vòng sang trái, đẩy sang phải.",
+  "sao": 3
+}

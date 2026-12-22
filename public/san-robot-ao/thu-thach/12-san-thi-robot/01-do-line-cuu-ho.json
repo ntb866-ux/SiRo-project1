@@ -1,0 +1,344 @@
+{
+  "tieuDe": "Dò line cứu hộ: dấu xanh ở ngã tư",
+  "tieuDeEn": "Rescue line: green markers at crossings",
+  "thuTu": 10,
+  "san": "do-line-cuu-ho",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -86,
+    "goc": 0
+  },
+  "vung": {
+    "lanDung": {
+      "x": 0,
+      "y": 0,
+      "rong": 24,
+      "dai": 30,
+      "ten": "làn phải đi",
+      "tenEn": "the lane to take",
+      "an": true
+    },
+    "lanSai1": {
+      "x": -60,
+      "y": 0,
+      "rong": 24,
+      "dai": 30,
+      "ten": "làn sai",
+      "tenEn": "wrong lane",
+      "an": true
+    },
+    "lanSai2": {
+      "x": 60,
+      "y": 0,
+      "rong": 24,
+      "dai": 30,
+      "ten": "làn sai",
+      "tenEn": "wrong lane",
+      "an": true
+    },
+    "dich": {
+      "x": 0,
+      "y": 66,
+      "rong": 30,
+      "dai": 22,
+      "ten": "dải đỏ về đích",
+      "tenEn": "red finish strip",
+      "an": true
+    }
+  },
+  "bienThe": [
+    {
+      "vatThe": [],
+      "vung": {
+        "lanDung": {
+          "x": 0,
+          "y": 0,
+          "rong": 24,
+          "dai": 30
+        },
+        "lanSai1": {
+          "x": -60,
+          "y": 0,
+          "rong": 24,
+          "dai": 30
+        },
+        "lanSai2": {
+          "x": 60,
+          "y": 0,
+          "rong": 24,
+          "dai": 30
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -3.5,
+            -43.5,
+            0.1
+          ],
+          "size": [
+            3,
+            4,
+            0.2
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -3.5,
+            43.5,
+            0.1
+          ],
+          "size": [
+            4,
+            3,
+            0.2
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "lanDung": {
+          "x": -60,
+          "y": 0,
+          "rong": 24,
+          "dai": 30
+        },
+        "lanSai1": {
+          "x": 0,
+          "y": 0,
+          "rong": 24,
+          "dai": 30
+        },
+        "lanSai2": {
+          "x": 60,
+          "y": 0,
+          "rong": 24,
+          "dai": 30
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            3.5,
+            -43.5,
+            0.1
+          ],
+          "size": [
+            3,
+            4,
+            0.2
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            3.5,
+            43.5,
+            0.1
+          ],
+          "size": [
+            4,
+            3,
+            0.2
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "lanDung": {
+          "x": 60,
+          "y": 0,
+          "rong": 24,
+          "dai": 30
+        },
+        "lanSai1": {
+          "x": -60,
+          "y": 0,
+          "rong": 24,
+          "dai": 30
+        },
+        "lanSai2": {
+          "x": 0,
+          "y": 0,
+          "rong": 24,
+          "dai": 30
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -3.5,
+            -36.5,
+            0.1
+          ],
+          "size": [
+            3,
+            4,
+            0.2
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            3.5,
+            -36.5,
+            0.1
+          ],
+          "size": [
+            3,
+            4,
+            0.2
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            3.5,
+            43.5,
+            0.1
+          ],
+          "size": [
+            3,
+            4,
+            0.2
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "lanDung": {
+          "x": 0,
+          "y": 0,
+          "rong": 24,
+          "dai": 30
+        },
+        "lanSai1": {
+          "x": -60,
+          "y": 0,
+          "rong": 24,
+          "dai": 30
+        },
+        "lanSai2": {
+          "x": 60,
+          "y": 0,
+          "rong": 24,
+          "dai": 30
+        }
+      }
+    }
+  ],
+  "soDo": [
+    "doSangTrai",
+    "doSangPhai"
+  ],
+  "nguong": 50,
+  "thoiGianToiDa": 120,
+  "deBai": "Trong các cuộc thi robot cứu hộ, robot dò theo vạch đen để vào vùng thảm họa. Đường đi có **ngã tư**, có chỗ **vạch bị đứt**, và trước ngã tư có thể có **dấu xanh** cho biết phải rẽ hướng nào.\n\nLuật của sân này:\n\n- Dấu xanh là ô vuông nhỏ màu xanh lá nằm sát vạch, **ngay trước ngã tư**. Dấu ở **bên trái** vạch: rẽ trái. Dấu ở **bên phải**: rẽ phải. **Không có dấu**: đi thẳng.\n- Dấu nằm **sau** ngã tư (xe đã đi qua ngã tư mới gặp) là dấu dành cho xe đi chiều ngược lại: **bỏ qua**.\n- Vạch đứt dài 10 cm: cứ đi thẳng sẽ gặp lại vạch.\n- **Dải đỏ** cắt ngang vạch là đích: thấy đỏ thì dừng.\n\nMỗi lần bấm Chạy, dấu xanh nằm ở chỗ khác. Xe có **2 mắt dò line** dưới mũi (cách nhau 4 cm, kẹp vạch ở giữa) và **2 cảm biến màu** dưới gầm, hai bên vạch, ngay sau mắt dò line.",
+  "nguyenLi": "**Hai loại cảm biến, hai việc.** Mắt dò line TCRT5000 chỉ đo **hồng ngoại** hắt lại: vạch đen hắt ít (số đo dưới 20), nền trắng hắt nhiều (trên 85). Mực xanh lá trong suốt với hồng ngoại nên mắt dò line thấy dấu xanh **sáng như nền trắng**, không bị nhầm thành vạch. Cảm biến màu TCS34725 có đèn trắng và ba kính lọc đỏ, lục, lam nên phân biệt được **xanh lá** và **đỏ**.\n\n**Nhận ra ngã tư.** Vạch rộng 2 cm, hai mắt cách nhau 4 cm nên khi xe bám vạch, hai mắt không bao giờ cùng thấy đen. Chỉ khi gặp vạch ngang của ngã tư thì **cả hai** mới cùng đen: đó là lúc đọc dấu xanh. Cảm biến màu đặt ngay sau mắt dò line, nên lúc này chúng đang nằm đúng trên chỗ đặt dấu. Đọc dấu **đúng lúc gặp ngã tư** (không đọc trước, không đọc sau) thì dấu nằm sau ngã tư tự nhiên bị bỏ qua.\n\n**Vạch đứt.** Ở chỗ đứt, cả hai mắt cùng thấy trắng, chương trình cho xe đi thẳng. Vì đoạn vạch trước chỗ đứt dài và thẳng, xe đã thẳng hướng nên đi thẳng 10 cm là gặp lại vạch.\n\nNói với học sinh: bạn đi theo vạch kẻ đường, đến ngã tư thì nhìn biển chỉ hướng **đặt trước ngã tư** theo chiều bạn đi. Biển ở bên kia ngã tư là cho người đi chiều ngược lại.",
+  "mucTieu": [
+    {
+      "loai": "denVung",
+      "vung": "lanDung",
+      "moTa": "Đi đúng làn theo dấu xanh"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng ở dải đỏ về đích"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đi đúng làn theo dấu xanh, dừng ở dải đỏ"
+    },
+    {
+      "moTa": "Không lạc sang làn sai, xong trong 60 giây",
+      "dieuKien": [
+        {
+          "loai": "khongVaoVung",
+          "vung": [
+            "lanSai1",
+            "lanSai2"
+          ],
+          "moTa": "Không lạc sang làn sai"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 60
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng cả mắt dò line và cảm biến màu, tối đa 20 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_do_sang",
+          "tenKhoi": "độ sáng phản xạ (mắt dò line)",
+          "tenKhoiEn": "reflected light (line sensor)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_mau_thay",
+            "sra_thay_mau"
+          ],
+          "tenKhoi": "cảm biến màu",
+          "tenKhoiEn": "colour sensor"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 20
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Bắt đầu bằng dò line 2 mắt trong **lặp lại cho đến khi** thấy đỏ: mắt trái thấy đen (độ sáng < 50) thì rẽ trái, mắt phải thấy đen thì rẽ phải, không thì đi thẳng.",
+    {
+      "noiDung": "Thêm một nhánh **trước** hai nhánh kia: **nếu** mắt trái **và** mắt phải cùng < 50 thì đang ở ngã tư. Lúc đó **nếu** cảm biến màu bên trái thấy xanh lá thì đi 12 cm rồi quay trái 90; **nếu không, nếu** bên phải thấy xanh lá thì đi 12 cm rồi quay phải 90; **nếu không** thì đi thẳng 10 cm cho qua hẳn ngã tư.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 15 khối: lặp cho đến khi (màu trái thấy đỏ hoặc màu phải thấy đỏ) { nếu trái < 50 và phải < 50 thì [nếu màu trái thấy xanh lá thì [đi 12; trái 90] không thì nếu màu phải thấy xanh lá thì [đi 12; phải 90] không thì [đi 10]] không thì nếu trái < 50 thì [chạy bánh −12, 25] không thì nếu phải < 50 thì [chạy bánh 25, −12] không thì [chạy bánh 20, 20] }; dừng.",
+      "moSauLanThu": 2
+    }
+  ]
+}

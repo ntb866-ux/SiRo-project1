@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Võ đài sumo robot",
+  "moTaSan": "Sân 200 cm × 200 cm. Giữa sân là võ đài tròn đường kính 120 cm: mặt đen, viền trắng rộng 5 cm. Hai vạch nâu ở giữa là chỗ hai robot đứng chờ hiệu lệnh.",
+  "options": {
+    "imageURL": "san-robot-ao/san/vo-dai-sumo/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

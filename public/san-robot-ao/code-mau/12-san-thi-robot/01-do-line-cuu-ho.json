@@ -1,0 +1,180 @@
+{
+  "bai": "12-san-thi-robot/01-do-line-cuu-ho",
+  "tenXe": "Xe dò line cứu hộ: 2 mắt dò line, 2 cảm biến màu",
+  "giaiThichXe": "Hai mắt dò line TCRT5000 dưới mũi cách nhau 4 cm, kẹp vạch 2 cm ở giữa. Hai cảm biến màu TCS34725 dưới gầm, cách giữa 3,5 cm về hai bên và lùi sau mắt dò line 3,35 cm: lúc hai mắt dò line cùng gặp vạch ngang của ngã tư thì hai cảm biến màu nằm đúng trên chỗ đặt dấu xanh.",
+  "xe": {
+    "sa": [],
+    "duoi": [
+      {
+        "loai": "doLine",
+        "x": -2
+      },
+      {
+        "loai": "doLine",
+        "x": 2
+      }
+    ],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": -3.5,
+        "z": 9
+      },
+      {
+        "loai": "mau",
+        "x": 3.5,
+        "z": 9
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#15803d"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapDen",
+      [
+        "hoac",
+        [
+          "mau",
+          "CONG7",
+          "RED"
+        ],
+        [
+          "mau",
+          "CONG8",
+          "RED"
+        ]
+      ],
+      [
+        [
+          "neu",
+          [
+            "va",
+            [
+              "<",
+              [
+                "sang",
+                "TRAI"
+              ],
+              50
+            ],
+            [
+              "<",
+              [
+                "sang",
+                "PHAI"
+              ],
+              50
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "mau",
+                "CONG7",
+                "GREEN"
+              ],
+              [
+                [
+                  "di",
+                  12
+                ],
+                [
+                  "trai",
+                  90
+                ]
+              ],
+              [
+                [
+                  "neu",
+                  [
+                    "mau",
+                    "CONG8",
+                    "GREEN"
+                  ],
+                  [
+                    [
+                      "di",
+                      12
+                    ],
+                    [
+                      "phai",
+                      90
+                    ]
+                  ],
+                  [
+                    [
+                      "di",
+                      10
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "<",
+                [
+                  "sang",
+                  "TRAI"
+                ],
+                50
+              ],
+              [
+                [
+                  "banh",
+                  -12,
+                  25
+                ]
+              ],
+              [
+                [
+                  "neu",
+                  [
+                    "<",
+                    [
+                      "sang",
+                      "PHAI"
+                    ],
+                    50
+                  ],
+                  [
+                    [
+                      "banh",
+                      25,
+                      -12
+                    ]
+                  ],
+                  [
+                    [
+                      "banh",
+                      20,
+                      20
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Dò line hai mắt kẹp vạch. Hai mắt cùng thấy đen là gặp ngã tư: đọc ngay hai cảm biến màu, bên nào thấy xanh lá thì đi tới giữa ngã tư rồi quay về bên đó, không có dấu thì đi thẳng qua. Thấy đỏ thì thoát vòng lặp và dừng.",
+  "sao": 3
+}
