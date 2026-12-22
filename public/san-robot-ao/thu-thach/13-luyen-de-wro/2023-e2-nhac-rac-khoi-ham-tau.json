@@ -1,0 +1,354 @@
+{
+  "tieuDe": "Nhấc rác khỏi hầm tàu",
+  "tieuDeEn": "Lift the waste out of the ship's hold",
+  "thuTu": 520,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2023. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2023-cang-tai-che",
+  "anhBai": "san/wro-2023-cang-tai-che/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -50,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -50,
+        45,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#16A34A",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "rác xanh lá",
+      "tenEn": "green waste"
+    },
+    {
+      "type": "box",
+      "position": [
+        10,
+        45,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#EAB308",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "rác vàng",
+      "tenEn": "yellow waste"
+    },
+    {
+      "type": "box",
+      "position": [
+        -50,
+        -32,
+        2.0
+      ],
+      "size": [
+        20,
+        3,
+        4
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.5,
+        "restitution": 0
+      },
+      "ten": "hàng rào xanh lá",
+      "tenEn": "green fence"
+    },
+    {
+      "type": "box",
+      "position": [
+        10,
+        -32,
+        2.0
+      ],
+      "size": [
+        20,
+        3,
+        4
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.5,
+        "restitution": 0
+      },
+      "ten": "hàng rào vàng",
+      "tenEn": "yellow fence"
+    },
+    {
+      "type": "box",
+      "position": [
+        -52.7,
+        45,
+        0.6
+      ],
+      "size": [
+        0.6,
+        6,
+        1.2
+      ],
+      "color": "#334155",
+      "physicsOptions": "fixed",
+      "castShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -47.3,
+        45,
+        0.6
+      ],
+      "size": [
+        0.6,
+        6,
+        1.2
+      ],
+      "color": "#334155",
+      "physicsOptions": "fixed",
+      "castShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -50,
+        42.3,
+        0.6
+      ],
+      "size": [
+        4.8,
+        0.6,
+        1.2
+      ],
+      "color": "#334155",
+      "physicsOptions": "fixed",
+      "castShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -50,
+        47.7,
+        0.6
+      ],
+      "size": [
+        4.8,
+        0.6,
+        1.2
+      ],
+      "color": "#334155",
+      "physicsOptions": "fixed",
+      "castShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        7.3,
+        45,
+        0.6
+      ],
+      "size": [
+        0.6,
+        6,
+        1.2
+      ],
+      "color": "#334155",
+      "physicsOptions": "fixed",
+      "castShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        12.7,
+        45,
+        0.6
+      ],
+      "size": [
+        0.6,
+        6,
+        1.2
+      ],
+      "color": "#334155",
+      "physicsOptions": "fixed",
+      "castShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        10,
+        42.3,
+        0.6
+      ],
+      "size": [
+        4.8,
+        0.6,
+        1.2
+      ],
+      "color": "#334155",
+      "physicsOptions": "fixed",
+      "castShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        10,
+        47.7,
+        0.6
+      ],
+      "size": [
+        4.8,
+        0.6,
+        1.2
+      ],
+      "color": "#334155",
+      "physicsOptions": "fixed",
+      "castShadows": false
+    }
+  ],
+  "vung": {
+    "k1": {
+      "x": -50,
+      "y": -45,
+      "rong": 14,
+      "dai": 14,
+      "ten": "khu tái chế xanh lá",
+      "tenEn": "green recycling area",
+      "an": true
+    },
+    "k2": {
+      "x": 10,
+      "y": -45,
+      "rong": 14,
+      "dai": 14,
+      "ten": "khu tái chế vàng",
+      "tenEn": "yellow recycling area",
+      "an": true
+    }
+  },
+  "hienTiaDo": false,
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Hai con tàu về cảng, mỗi tàu chở một **khối rác** trong **hầm tàu**. Hãy đưa khối **xanh lá** vào khu tái chế xanh lá, khối **vàng** vào khu tái chế vàng.\n\nHầm tàu có **thành cao 1,2 cm**. Kéo ngang thì khối rác vấp vào thành và lật nghiêng, nên phải **nhấc thẳng lên** ít nhất **3 cm** rồi mới lùi ra. Khu tái chế có **hàng rào** chắn phía trên, phải **đi vòng** vào từ bên phải. Đừng đụng đổ hàng rào.\n\n**Số đo** (từ chỗ xe đứng): khối rác ở phía trước **45 cm**, khu tái chế ở phía sau **45 cm**, cùng một cột. Lối đi vòng ở bên phải cột **30 cm**. Tàu thứ hai và khu tái chế của nó giống hệt, dời sang phải **60 cm**.\n\nNam châm ở trước trục bánh **15 cm**. **Động cơ C** nâng hạ nam châm: **360°** là chạm nắp khối rác trên sàn, **850°** là cao nhất. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả.",
+  "nguyenLi": "**Vì sao phải nhấc?** Kéo ngang thì thành hầm chặn phần dưới của khối, còn nam châm kéo phần trên. Hai lực ngược chiều đặt ở hai độ cao khác nhau tạo ra **moment** làm khối lật nghiêng, dễ tuột khỏi nam châm. Nhấc lên cao hơn thành thì không còn gì cản. Động cơ C quay từ 360° tới 850° là 490°, mỗi vòng 360° lên 2,51 cm, vậy khối rác lên 490 : 360 × 2,51 ≈ **3,4 cm**, cao hơn thành hầm 1,2 cm.\n\n**Đi vòng không phải là đi phí.** Đường thẳng ngắn nhất từ tàu tới khu tái chế bị rào chắn. Xe đi ba cạnh của hình chữ nhật: sang phải 30, xuống 45, rồi vào từ bên phải. Robot trong kho hàng cũng tìm đường vòng quanh kệ như vậy.\n\n**Dời hình.** Tàu thứ hai cùng khu của nó là hình thứ nhất **dời sang phải 60 cm**. Phép dời giữ nguyên mọi độ dài và góc quay. Nếu cuối mỗi lượt xe đứng đúng chỗ bắt đầu nhưng dời 60 cm, vẫn nhìn lên, thì chạy lại y nguyên là xong tàu thứ hai.\n\nNói với học sinh: lấy quả trứng ra khỏi vỉ, bạn không kéo ngang mà nhấc thẳng lên. Muốn vào nhà có cổng đóng thì đi vòng sang cửa bên.",
+  "mucTieu": [
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 0,
+      "vung": "k1",
+      "moTa": "Rác xanh lá nằm trong khu xanh lá"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đưa rác xanh lá vào đúng khu"
+    },
+    {
+      "moTa": "Cả hai khối đúng khu, đã nhấc cao ít nhất 3 cm, hàng rào còn nguyên chỗ",
+      "dieuKien": [
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 0,
+          "vung": "k1",
+          "moTa": "Rác xanh lá nằm trong khu xanh lá"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 1,
+          "vung": "k2",
+          "moTa": "Rác vàng nằm trong khu vàng"
+        },
+        {
+          "loai": "vatTheNhacCao",
+          "vatThe": 0,
+          "cao": 3
+        },
+        {
+          "loai": "vatTheNhacCao",
+          "vatThe": 1,
+          "cao": 3
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Cả hai khối đúng khu, có vòng lặp và khối tự tạo",
+      "dieuKien": [
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 0,
+          "vung": "k1",
+          "moTa": "Rác xanh lá nằm trong khu xanh lá"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 1,
+          "vung": "k2",
+          "moTa": "Rác vàng nằm trong khu vàng"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "tự tạo",
+          "tenKhoiEn": "your own block"
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm con tàu bên trái trước. Lấy: nâng nam châm, đi tới, hạ, hút, nâng, lùi. Nam châm nhô ra trước 15 cm thì phải đi bao nhiêu để tới 45 cm?",
+    {
+      "noiDung": "Lấy rác: đi **30**, C tới 360, D 100 %, C tới 850, lùi 30. Đi vòng: phải 90, đi 30, phải 90, đi 45, phải 90. Giờ xe nhìn thẳng vào khu tái chế.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đặt rác: đi **15**, C tới 360, dừng D, chờ 0,5 giây, C tới 850, lùi 15. Muốn sang tàu thứ hai: phải 90, đi 45, phải 90, đi 30, trái 90.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Tạo hai khối riêng **lấy rác** và **đặt rác**, rồi **lặp 2 lần** cả đường đi. Lệnh nâng C tới 850 lúc đầu để ngoài vòng lặp.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 150
+}

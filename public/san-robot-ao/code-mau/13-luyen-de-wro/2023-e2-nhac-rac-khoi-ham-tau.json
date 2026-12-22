@@ -1,0 +1,157 @@
+{
+  "bai": "13-luyen-de-wro/2023-e2-nhac-rac-khoi-ham-tau",
+  "tenXe": "Xe cẩu rác có nam châm điện",
+  "giaiThichXe": "Thanh trượt ở mũi mang nam châm điện, động cơ C đưa lên xuống, cổng D cấp điện cho nam châm. Con quay giúp quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#15803d"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      60,
+      850
+    ],
+    [
+      "toc",
+      60
+    ],
+    [
+      "lap",
+      2,
+      [
+        [
+          "goi",
+          "lấy rác"
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          30
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          45
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "goi",
+          "đặt rác"
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          45
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          30
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "lấy rác",
+      [
+        [
+          "di",
+          30
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          360
+        ],
+        [
+          "dongCo",
+          "D",
+          100
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "lui",
+          30
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "đặt rác",
+      [
+        [
+          "di",
+          15
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          360
+        ],
+        [
+          "dungDongCo",
+          "D"
+        ],
+        [
+          "nghi",
+          0.5
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "lui",
+          15
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Hai khối tự tạo lo việc lấy và đặt. Vòng lặp lo đường đi: vòng sang phải, xuống dưới, vào khu tái chế, rồi đi lên tới cột tàu kế tiếp. Mỗi lượt kết thúc ở chỗ cách chỗ đầu đúng 60 cm nên lặp lại được.",
+  "sao": 3
+}

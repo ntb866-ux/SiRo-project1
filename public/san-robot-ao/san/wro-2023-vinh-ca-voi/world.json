@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Vịnh cá voi",
+  "moTaSan": "Vịnh biển 230 cm × 130 cm có tường. Ô trắng là chỗ xuất phát, bên trái nó là vùng ngắm cá voi viền xanh đậm. Bốn vòng tròn trắng cách nhau 35 cm nằm phía trên lối đi.",
+  "options": {
+    "imageURL": "san-robot-ao/san/wro-2023-vinh-ca-voi/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "tieuDe": "Dò cá voi bằng tiếng vọng",
+  "tieuDeEn": "Find the whale by its echo",
+  "thuTu": 510,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2023. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2023-vinh-ca-voi",
+  "anhBai": "san/wro-2023-vinh-ca-voi/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -60,
+    "y": -15,
+    "goc": 90
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        -7.5,
+        -48,
+        3.0
+      ],
+      "size": [
+        6,
+        5
+      ],
+      "color": "#F472B6",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "san hô 1",
+      "tenEn": "coral 1"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        27.5,
+        -48,
+        3.0
+      ],
+      "size": [
+        6,
+        5
+      ],
+      "color": "#FB923C",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "san hô 2",
+      "tenEn": "coral 2"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        62.5,
+        -48,
+        3.0
+      ],
+      "size": [
+        6,
+        5
+      ],
+      "color": "#A78BFA",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "san hô 3",
+      "tenEn": "coral 3"
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            45,
+            22,
+            2.0
+          ],
+          "size": [
+            4,
+            4.8
+          ],
+          "color": "#1E293B",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cá voi",
+          "tenEn": "whale"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -25,
+            22,
+            2.0
+          ],
+          "size": [
+            4,
+            4.8
+          ],
+          "color": "#1E293B",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cá voi",
+          "tenEn": "whale"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            80,
+            22,
+            2.0
+          ],
+          "size": [
+            4,
+            4.8
+          ],
+          "color": "#1E293B",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cá voi",
+          "tenEn": "whale"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            10,
+            22,
+            2.0
+          ],
+          "size": [
+            4,
+            4.8
+          ],
+          "color": "#1E293B",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cá voi",
+          "tenEn": "whale"
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "ngam": {
+      "x": -97,
+      "y": -15,
+      "rong": 21,
+      "dai": 21,
+      "ten": "vùng ngắm cá voi",
+      "tenEn": "whale watching area",
+      "an": true
+    },
+    "nha": {
+      "x": -60,
+      "y": -15,
+      "rong": 20,
+      "dai": 20,
+      "ten": "ô trắng xuất phát",
+      "tenEn": "white start square",
+      "an": true
+    }
+  },
+  "hienTiaDo": true,
+  "soDo": [
+    "khoangCach",
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Một chú **cá voi** lạc vào vịnh và nằm ở **một trong bốn vòng tròn trắng**. Mỗi lần bấm Chạy, nó lại ở vòng khác. Hãy tìm cá voi rồi đưa nó về **vùng ngắm cá voi** (ô viền xanh đậm bên trái ô xuất phát). Đừng làm đổ **san hô**.\n\nXe nhìn sang **phải**. **Cảm biến siêu âm** gắn ở hông **trái**, nên khi chạy dọc lối đi nó luôn nhìn về phía các vòng tròn. Ngang vòng có cá voi, nó đọc khoảng **30 cm**. Ngang vòng trống, nó thấy tường phía xa và đọc khoảng **74 cm**.\n\n**Số đo**: vòng 1 cách chỗ xuất phát **35 cm**, các vòng cách nhau **35 cm**. Tâm vòng tròn cách lối đi **37 cm**.\n\nXe có **cánh tay mang lồng**, động cơ cổng **C**: **80** là giơ, **0** là hạ. Tâm lồng ở trước trục bánh **17 cm**. Khi xe đã quay mặt về bên trái ở ô xuất phát, đi thêm **20 cm** là cá voi nằm giữa vùng ngắm.",
+  "nguyenLi": "**Tiếng vọng đo khoảng cách.** Cảm biến phát ra một tiếng siêu âm rồi đợi tiếng dội lại. Âm đi tới vật và quay về nên quãng đường gấp đôi khoảng cách: d = v × t : 2. Trong không khí âm đi khoảng 340 m/s, nên vật cách 30 cm thì tiếng vọng về sau chưa tới 0,002 giây.\n\n**Nhiều loài cá voi cũng làm vậy.** Cá voi có răng, cá heo phát tiếng lách cách rồi nghe tiếng dội để tìm mồi trong nước tối. Trong nước biển âm đi khoảng 1500 m/s, nhanh hơn trong không khí hơn 4 lần.\n\n**Đếm để nhớ đường về.** Xe không biết trước cá voi ở đâu, nên dùng vòng lặp **cho đến khi** nghe thấy vật ở gần. Mỗi lần đi 35 cm thì biến **n** tăng 1. Tìm thấy rồi, quãng đường về ô xuất phát là 35 × n. Không đếm thì tìm được cá voi mà lại quên đường về.\n\nNói với học sinh: bạn bịt mắt đi dọc hành lang, vừa đi vừa gõ tường, tới chỗ nghe tiếng khác thì dừng. Muốn quay lại đúng chỗ cũ, bạn phải đếm bước chân lúc đi.",
+  "mucTieu": [
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 3,
+      "vung": "ngam",
+      "moTa": "Cá voi nằm trong vùng ngắm"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đưa cá voi vào vùng ngắm"
+    },
+    {
+      "moTa": "San hô còn nguyên, xe thả cá voi rồi lùi về ô trắng",
+      "dieuKien": [
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "loai": "dungTrongVung",
+          "vung": "nha"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng cảm biến khoảng cách và biến, tối đa 16 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_khoang_cach"
+          ],
+          "tenKhoi": "khoảng cách",
+          "tenKhoiEn": "distance"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "a variable"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 16
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Giả sử cá voi luôn ở vòng 1. Kể bằng lời: giơ lồng, đi 35, quay trái, tới gần, hạ lồng, kéo về lối đi, quay trái, đi về.",
+    {
+      "noiDung": "Tới gần: lối đi cách tâm vòng 37 cm, lồng ở trước trục bánh 17 cm, nên đi 37 − 17 = **20 cm**. Hạ lồng rồi lùi đúng 20 cm.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Chưa biết vòng nào thì dùng **lặp lại cho đến khi** khoảng cách **< 45**: mỗi lần đi 35. Bạn cần nhớ điều gì để biết đường về?",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đặt biến **n** = 0, mỗi lần đi 35 thì tăng n thêm 1. Lúc về đi **20 + 35 × n**, giơ lồng, rồi lùi 20.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 120
+}

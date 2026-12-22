@@ -1,0 +1,78 @@
+{
+  "bai": "13-luyen-de-wro/2023-j2-xoay-gian-pin",
+  "tenXe": "Xe đẩy cần mũi phẳng",
+  "giaiThichXe": "Mũi xe phẳng đẩy vào cần cam của giàn pin. Con quay giữ cho xe đi thẳng và quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#7c3aed"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      40
+    ],
+    [
+      "datBien",
+      "r",
+      8
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          [
+            "+",
+            26,
+            [
+              "bien",
+              "r"
+            ]
+          ]
+        ],
+        [
+          "lui",
+          [
+            "+",
+            26,
+            [
+              "bien",
+              "r"
+            ]
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          50
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "tangBien",
+          "r",
+          4
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến r là khoảng cách từ trục tới mép mũi xe, cũng là đoạn phải đẩy. Mỗi giàn xa thêm 4 cm nên cuối vòng lặp r tăng 4.",
+  "sao": 3
+}

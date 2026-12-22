@@ -1,0 +1,6 @@
+[
+  {"bai": "13-luyen-de-wro/2023-e1-do-ca-voi", "ban": 1, "a": -90, "b": 36, "r": 150, "t": [-52, -4], "xe": {"x": -25, "y": -13, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2023-e2-nhac-rac-khoi-ham-tau", "a": -90, "b": 38, "r": 175, "t": [-10, 2], "xe": {"x": -50, "y": 17, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2023-j1-keo-cap-quang", "ban": 0, "a": -90, "b": 36, "r": 178, "t": [-22, 4], "xe": {"x": -44, "y": 0, "goc": 90}},
+  {"bai": "13-luyen-de-wro/2023-j2-xoay-gian-pin", "a": -90, "b": 40, "r": 140, "t": [-10, 22], "xe": {"x": -50, "y": 25, "goc": 0}}
+]
