@@ -34,9 +34,25 @@ window.SRA = SRA;
     let bai = SRA.baiHienTai ? SRA.baiHienTai() : SRA.bai;
     let vt = (bai.vatThe || [])[i];
     if (!vt) return null;
-    let soSan = ((SRA.san && SRA.san.options && SRA.san.options.objects) || []).length;
-    return babylon.scene.getMeshByID('worldBaseObject_' + vt.type + (soSan + i));
+    let truoc = ((SRA.san && SRA.san.options && SRA.san.options.objects) || []).concat(bai.vatThe.slice(0, i));
+    let dich = khoiChinh(vt, truoc.reduce((n, o) => n + soChiSo(o), 0));
+    return babylon.scene.getMeshByID('worldBaseObject_' + dich.loai + dich.so);
   };
+
+  // Vật ghép (compound, hinge) dùng nhiều số thứ tự: chính nó một số, mỗi vật con bên trong thêm số của mình.
+  function soChiSo(o) {
+    if (o.type != 'compound' && o.type != 'hinge') return 1;
+    return (o.objects || []).reduce((n, c) => n + soChiSo(c), 1);
+  }
+
+  // Khối đại diện cho vật (để đo vị trí): vật ghép có bản lề thì lấy phần quay được quanh bản lề,
+  // không thì lấy khối đầu tiên. so: số thứ tự của vật o.
+  function khoiChinh(o, so) {
+    if (o.type != 'compound' && o.type != 'hinge') return { loai: o.type, so: so };
+    let con = o.objects || [], k = Math.max(0, con.findIndex((c) => c.type == 'hinge'));
+    if (!con.length) return { loai: o.type, so: so };
+    return khoiChinh(con[k], con.slice(0, k).reduce((n, c) => n + soChiSo(c), so + 1));
+  }
 
   function sanTreo() {
     let bai = SRA.bai;

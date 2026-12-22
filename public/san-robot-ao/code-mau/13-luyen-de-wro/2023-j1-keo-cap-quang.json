@@ -1,0 +1,205 @@
+{
+  "bai": "13-luyen-de-wro/2023-j1-keo-cap-quang",
+  "tenXe": "Xe kéo cáp: lồng và cảm biến màu dưới gầm",
+  "giaiThichXe": "Cảm biến màu ở dưới gầm nhìn xuống lối đi để đọc biển. Cánh tay ở mũi mang lồng, động cơ cổng C, để kéo cuộn cáp và máy chủ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 4
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long"
+    },
+    "son": {
+      "khung": "#ca8a04"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "datBien",
+      "i",
+      0
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "tangBien",
+          "i",
+          1
+        ],
+        [
+          "di",
+          32
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "YELLOW"
+          ],
+          [
+            [
+              "datBien",
+              "cáp",
+              [
+                "bien",
+                "i"
+              ]
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "BLUE"
+          ],
+          [
+            [
+              "datBien",
+              "máy",
+              [
+                "bien",
+                "i"
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "lui",
+      128
+    ],
+    [
+      "goi",
+      "chở",
+      -90,
+      [
+        "bien",
+        "cáp"
+      ]
+    ],
+    [
+      "goi",
+      "chở",
+      90,
+      [
+        "bien",
+        "máy"
+      ]
+    ],
+    [
+      "dinhNghia",
+      "chở",
+      [
+        [
+          "phai",
+          [
+            "bien",
+            "góc"
+          ]
+        ],
+        [
+          "di",
+          23
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          23
+        ],
+        [
+          "trai",
+          [
+            "bien",
+            "góc"
+          ]
+        ],
+        [
+          "di",
+          [
+            "*",
+            32,
+            [
+              "bien",
+              "trạm"
+            ]
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          28
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          28
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "lui",
+          [
+            "*",
+            32,
+            [
+              "bien",
+              "trạm"
+            ]
+          ]
+        ]
+      ],
+      [
+        "góc",
+        "trạm"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Phần đầu đi qua bốn biển và nhớ số trạm vào \"cáp\" và \"máy\". Khối \"chở\" nhận góc quay về phía kho và số trạm, tự lấy hàng, đưa tới trạm rồi trở về chỗ xuất phát.",
+  "sao": 3
+}

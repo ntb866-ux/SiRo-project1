@@ -1,0 +1,473 @@
+{
+  "tieuDe": "Xoay giàn pin đón nắng",
+  "tieuDeEn": "Turn the solar panels to the Sun",
+  "thuTu": 570,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Junior 2023. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2023-gian-pin",
+  "anhBai": "san/wro-2023-gian-pin/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -50,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "compound",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "ten": "giàn pin 1",
+      "tenEn": "solar panel 1",
+      "objects": [
+        {
+          "type": "cylinder",
+          "position": [
+            -63,
+            40,
+            0.5
+          ],
+          "size": [
+            1,
+            5
+          ],
+          "color": "#475569",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 0.5,
+            "restitution": 0
+          }
+        },
+        {
+          "type": "hinge",
+          "position": [
+            0,
+            0,
+            3
+          ],
+          "size": [
+            2,
+            1,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "hide": true,
+          "physicsOptions": false,
+          "objects": [
+            {
+              "type": "compound",
+              "objects": [
+                {
+                  "type": "box",
+                  "position": [
+                    12.0,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    26,
+                    2,
+                    3.4
+                  ],
+                  "color": "#EA580C",
+                  "physicsOptions": {
+                    "mass": 60,
+                    "friction": 0.2,
+                    "restitution": 0,
+                    "dampLinear": 0.95,
+                    "dampAngular": 0.95
+                  }
+                },
+                {
+                  "type": "box",
+                  "position": [
+                    -12.0,
+                    0,
+                    6.4
+                  ],
+                  "size": [
+                    22,
+                    0.8,
+                    9
+                  ],
+                  "color": "#1E3A8A",
+                  "physicsOptions": false
+                },
+                {
+                  "type": "box",
+                  "position": [
+                    -12.0,
+                    0,
+                    6.4
+                  ],
+                  "size": [
+                    20.6,
+                    0.9,
+                    7.6
+                  ],
+                  "color": "#3B82F6",
+                  "physicsOptions": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "compound",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "ten": "giàn pin 2",
+      "tenEn": "solar panel 2",
+      "objects": [
+        {
+          "type": "cylinder",
+          "position": [
+            -17,
+            40,
+            0.5
+          ],
+          "size": [
+            1,
+            5
+          ],
+          "color": "#475569",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 0.5,
+            "restitution": 0
+          }
+        },
+        {
+          "type": "hinge",
+          "position": [
+            0,
+            0,
+            3
+          ],
+          "size": [
+            2,
+            1,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "hide": true,
+          "physicsOptions": false,
+          "objects": [
+            {
+              "type": "compound",
+              "objects": [
+                {
+                  "type": "box",
+                  "position": [
+                    12.0,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    26,
+                    2,
+                    3.4
+                  ],
+                  "color": "#EA580C",
+                  "physicsOptions": {
+                    "mass": 60,
+                    "friction": 0.2,
+                    "restitution": 0,
+                    "dampLinear": 0.95,
+                    "dampAngular": 0.95
+                  }
+                },
+                {
+                  "type": "box",
+                  "position": [
+                    -12.0,
+                    0,
+                    6.4
+                  ],
+                  "size": [
+                    22,
+                    0.8,
+                    9
+                  ],
+                  "color": "#1E3A8A",
+                  "physicsOptions": false
+                },
+                {
+                  "type": "box",
+                  "position": [
+                    -12.0,
+                    0,
+                    6.4
+                  ],
+                  "size": [
+                    20.6,
+                    0.9,
+                    7.6
+                  ],
+                  "color": "#3B82F6",
+                  "physicsOptions": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "compound",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "ten": "giàn pin 3",
+      "tenEn": "solar panel 3",
+      "objects": [
+        {
+          "type": "cylinder",
+          "position": [
+            29,
+            40,
+            0.5
+          ],
+          "size": [
+            1,
+            5
+          ],
+          "color": "#475569",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 0.5,
+            "restitution": 0
+          }
+        },
+        {
+          "type": "hinge",
+          "position": [
+            0,
+            0,
+            3
+          ],
+          "size": [
+            2,
+            1,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "hide": true,
+          "physicsOptions": false,
+          "objects": [
+            {
+              "type": "compound",
+              "objects": [
+                {
+                  "type": "box",
+                  "position": [
+                    12.0,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    26,
+                    2,
+                    3.4
+                  ],
+                  "color": "#EA580C",
+                  "physicsOptions": {
+                    "mass": 60,
+                    "friction": 0.2,
+                    "restitution": 0,
+                    "dampLinear": 0.95,
+                    "dampAngular": 0.95
+                  }
+                },
+                {
+                  "type": "box",
+                  "position": [
+                    -12.0,
+                    0,
+                    6.4
+                  ],
+                  "size": [
+                    22,
+                    0.8,
+                    9
+                  ],
+                  "color": "#1E3A8A",
+                  "physicsOptions": false
+                },
+                {
+                  "type": "box",
+                  "position": [
+                    -12.0,
+                    0,
+                    6.4
+                  ],
+                  "size": [
+                    20.6,
+                    0.9,
+                    7.6
+                  ],
+                  "color": "#3B82F6",
+                  "physicsOptions": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "g1": {
+      "x": -54.51,
+      "y": 48.49,
+      "rong": 2.6,
+      "dai": 2.6,
+      "ten": "hướng đón nắng 1",
+      "tenEn": "sunny direction 1",
+      "an": true
+    },
+    "g2": {
+      "x": -8.51,
+      "y": 48.49,
+      "rong": 2.6,
+      "dai": 2.6,
+      "ten": "hướng đón nắng 2",
+      "tenEn": "sunny direction 2",
+      "an": true
+    },
+    "g3": {
+      "x": 37.49,
+      "y": 48.49,
+      "rong": 2.6,
+      "dai": 2.6,
+      "ten": "hướng đón nắng 3",
+      "tenEn": "sunny direction 3",
+      "an": true
+    }
+  },
+  "hienTiaDo": false,
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Buổi sáng, Mặt Trời ở góc **trên bên trái** sân. Ba **giàn pin** đang đứng sai hướng. Hãy đẩy **cần cam** để mỗi giàn xoay đúng **45°**, nằm dọc theo **vạch cam** vẽ trên sân. Khi đó tia nắng (vạch vàng) chiếu vuông góc vào mặt pin.\n\nMỗi giàn quay quanh một trục đứng ở đầu trái của cần. Xe đẩy cần từ phía dưới lên bằng **mũi phẳng**.\n\n**Số đo**: ba ô trắng cách nhau **50 cm**, xe bắt đầu ở ô 1. Từ ô trắng đi tới **26 cm** thì mũi xe **vừa chạm** cần. Mỗi giàn có vạch đỏ ghi khoảng cách từ **trục** tới **mép trái của mũi xe**: giàn 1 là **8 cm**, giàn 2 là **12 cm**, giàn 3 là **16 cm**.\n\nChạm rồi thì phải đẩy thêm bao nhiêu để cần xoay 45°? Đẩy thiếu hay đẩy quá đều lệch hướng nắng, mỗi giàn chỉ được lệch tối đa **8°**. Xoay xong nhớ lùi xe ra.",
+  "nguyenLi": "**Tam giác vuông cân.** Trục, chỗ cần lúc đầu và mép mũi xe tạo thành một tam giác vuông. Cạnh nằm ngang là khoảng cách *r* từ trục tới mép mũi xe, cạnh đứng là đoạn đẩy *d*. Góc 45° thì tam giác vuông **cân**, nên **d = r**. Giàn 1 đẩy 8 cm, giàn 2 đẩy 12 cm, giàn 3 đẩy 16 cm. Tổng quát: tan(góc) = d : r.\n\n**Ba tam giác đồng dạng.** Đẩy càng xa trục thì phải đẩy càng dài mới được cùng một góc. Bù lại, **lực** cần dùng nhỏ hơn: moment lực bằng lực nhân cánh tay đòn. Vì vậy tay nắm cửa luôn ở xa bản lề.\n\n**Vì sao ba giàn xoay cùng một góc?** Mặt Trời ở rất xa nên các tia nắng tới sân coi như **song song**.\n\n**Vì sao phải vuông góc với nắng?** Cùng một tấm pin, quay nghiêng đi góc θ so với hướng đón thẳng thì phần nắng hứng được chỉ còn cos θ. Lệch 45° thì còn khoảng 71 %, lệch 60° còn một nửa.\n\nNói với học sinh: cầm quyển vở hứng mưa. Giơ mặt vở thẳng về phía mưa bay tới thì ướt nhiều nhất, quay cạnh vở về phía mưa thì gần như không ướt.",
+  "mucTieu": [
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 0,
+      "vung": "g1",
+      "moTa": "Giàn pin 1 xoay đúng 45° về phía Mặt Trời"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Xoay đúng giàn pin 1"
+    },
+    {
+      "moTa": "Xoay đúng cả ba giàn pin",
+      "dieuKien": [
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 0,
+          "vung": "g1",
+          "moTa": "Giàn pin 1 xoay đúng 45° về phía Mặt Trời"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 1,
+          "vung": "g2",
+          "moTa": "Giàn pin 2 xoay đúng 45° về phía Mặt Trời"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 2,
+          "vung": "g3",
+          "moTa": "Giàn pin 3 xoay đúng 45° về phía Mặt Trời"
+        }
+      ]
+    },
+    {
+      "moTa": "Cả ba giàn đúng, dùng vòng lặp và biến, tối đa 9 khối",
+      "dieuKien": [
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 0,
+          "vung": "g1",
+          "moTa": "Giàn pin 1 xoay đúng 45° về phía Mặt Trời"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 1,
+          "vung": "g2",
+          "moTa": "Giàn pin 2 xoay đúng 45° về phía Mặt Trời"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 2,
+          "vung": "g3",
+          "moTa": "Giàn pin 3 xoay đúng 45° về phía Mặt Trời"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "a variable"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 9
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Vẽ ra giấy giàn 1: trục, cần nằm ngang, cần sau khi xoay 45°. Mũi xe chạm cần ở đâu? Đó là tam giác gì?",
+    {
+      "noiDung": "Tam giác vuông có góc 45° là tam giác vuông cân, nên đoạn đẩy bằng khoảng cách tới trục. Giàn 1: đi 26 + 8 = **34**, rồi lùi 34.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Sang ô kế tiếp: quay phải 90, đi 50, quay trái 90. Giàn 2 đi 26 + 12, giàn 3 đi 26 + 16. Con số nào thay đổi, mỗi lần thêm bao nhiêu?",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đặt biến **r** = 8. **Lặp 3 lần** { đi 26 + r; lùi 26 + r; phải 90; đi 50; trái 90; tăng r thêm 4 }.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 120
+}

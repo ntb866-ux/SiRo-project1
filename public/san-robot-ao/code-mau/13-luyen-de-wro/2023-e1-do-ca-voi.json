@@ -1,0 +1,120 @@
+{
+  "bai": "13-luyen-de-wro/2023-e1-do-ca-voi",
+  "tenXe": "Xe dò cá voi: siêu âm bên hông và lồng",
+  "giaiThichXe": "Cảm biến siêu âm bắt ở giá bên trái, nhìn ngang ra hông xe nên quét được các vòng tròn khi xe chạy dọc lối đi. Cánh tay ở mũi mang lồng, động cơ cổng C.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "trai",
+        "loai": "sieuAm",
+        "u": 0,
+        "goc": 0,
+        "cao": 5
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long"
+    },
+    "son": {
+      "khung": "#0369a1"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      60
+    ],
+    [
+      "datBien",
+      "n",
+      0
+    ],
+    [
+      "lapDen",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        45
+      ],
+      [
+        [
+          "di",
+          35
+        ],
+        [
+          "tangBien",
+          "n",
+          1
+        ]
+      ]
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      20
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      0
+    ],
+    [
+      "lui",
+      20
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      [
+        "+",
+        20,
+        [
+          "*",
+          35,
+          [
+            "bien",
+            "n"
+          ]
+        ]
+      ]
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "lui",
+      20
+    ]
+  ],
+  "giaiThichCode": "Vòng lặp đi từng đoạn 35 cm tới khi siêu âm thấy vật gần hơn 45 cm, biến n đếm số đoạn. Xe quay trái, hạ lồng trùm cá voi, kéo về lối đi, rồi dùng n để tính quãng đường về vùng ngắm.",
+  "sao": 3
+}
