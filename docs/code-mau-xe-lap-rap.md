@@ -3698,6 +3698,139 @@ khi bắt đầu
 
 Biến "vòng" là độ lệch sang phải: 30 khi đường thẳng có rào, 0 khi không. Mọi cột dùng chung một chuỗi lệnh. Cuối vòng lặp, xe đi 60 − vòng để tới đúng cột kế tiếp.
 
+### Dò cá voi bằng tiếng vọng
+
+`13-luyen-de-wro/2023-e1-do-ca-voi` · sân `wro-2023-vinh-ca-voi` · code mẫu đạt **3 sao** · 19 khối
+
+**Xe: Xe dò cá voi: siêu âm bên hông và lồng.** siêu âm trên giá trái; con quay trên nắp.
+
+Cảm biến siêu âm bắt ở giá bên trái, nhìn ngang ra hông xe nên quét được các vòng tròn khi xe chạy dọc lối đi. Cánh tay ở mũi mang lồng, động cơ cổng C.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 60 %
+    đặt n = 0
+    lặp đến khi (khoảng cách < 45)
+        đi tới 35 cm
+        thay đổi n thêm 1
+    quay trái 90 độ
+    đi tới 20 cm
+    quay động cơ C tới 0 độ, tốc độ 50 %
+    đi lùi 20 cm
+    quay trái 90 độ
+    đi tới (20 + (35 * n)) cm
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi lùi 20 cm
+```
+
+Vòng lặp đi từng đoạn 35 cm tới khi siêu âm thấy vật gần hơn 45 cm, biến n đếm số đoạn. Xe quay trái, hạ lồng trùm cá voi, kéo về lối đi, rồi dùng n để tính quãng đường về vùng ngắm.
+
+### Nhấc rác khỏi hầm tàu
+
+`13-luyen-de-wro/2023-e2-nhac-rac-khoi-ham-tau` · sân `wro-2023-cang-tai-che` · code mẫu đạt **3 sao** · 26 khối
+
+**Xe: Xe cẩu rác có nam châm điện.** con quay trên nắp.
+
+Thanh trượt ở mũi mang nam châm điện, động cơ C đưa lên xuống, cổng D cấp điện cho nam châm. Con quay giúp quay đúng 90°.
+
+```
+khi bắt đầu
+    quay động cơ C tới 850 độ, tốc độ 60 %
+    đặt tốc độ 60 %
+    lặp lại 2 lần
+        lấy rác
+        quay phải 90 độ
+        đi tới 30 cm
+        quay phải 90 độ
+        đi tới 45 cm
+        quay phải 90 độ
+        đặt rác
+        quay phải 90 độ
+        đi tới 45 cm
+        quay phải 90 độ
+        đi tới 30 cm
+        quay trái 90 độ
+    định nghĩa khối lấy rác
+        đi tới 30 cm
+        quay động cơ C tới 360 độ, tốc độ 60 %
+        chạy động cơ D ở 100 %
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi lùi 30 cm
+    định nghĩa khối đặt rác
+        đi tới 15 cm
+        quay động cơ C tới 360 độ, tốc độ 60 %
+        dừng động cơ D
+        chờ 0,5 giây
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi lùi 15 cm
+```
+
+Hai khối tự tạo lo việc lấy và đặt. Vòng lặp lo đường đi: vòng sang phải, xuống dưới, vào khu tái chế, rồi đi lên tới cột tàu kế tiếp. Mỗi lượt kết thúc ở chỗ cách chỗ đầu đúng 60 cm nên lặp lại được.
+
+### Kéo cáp quang dưới biển
+
+`13-luyen-de-wro/2023-j1-keo-cap-quang` · sân `wro-2023-cap-quang` · code mẫu đạt **3 sao** · 37 khối
+
+**Xe: Xe kéo cáp: lồng và cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 4 cm); con quay trên nắp.
+
+Cảm biến màu ở dưới gầm nhìn xuống lối đi để đọc biển. Cánh tay ở mũi mang lồng, động cơ cổng C, để kéo cuộn cáp và máy chủ.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đặt i = 0
+    lặp lại 4 lần
+        thay đổi i thêm 1
+        đi tới 32 cm
+        nếu mắt giữa thấy YELLOW thì
+            đặt cáp = i
+        nếu mắt giữa thấy BLUE thì
+            đặt máy = i
+    đi lùi 128 cm
+    chở (-90; cáp)
+    chở (90; máy)
+    định nghĩa khối chở (góc, trạm)
+        quay phải góc độ
+        đi tới 23 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 23 cm
+        quay trái góc độ
+        đi tới (32 * trạm) cm
+        quay trái 90 độ
+        đi tới 28 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 28 cm
+        quay phải 90 độ
+        đi lùi (32 * trạm) cm
+```
+
+Phần đầu đi qua bốn biển và nhớ số trạm vào "cáp" và "máy". Khối "chở" nhận góc quay về phía kho và số trạm, tự lấy hàng, đưa tới trạm rồi trở về chỗ xuất phát.
+
+### Xoay giàn pin đón nắng
+
+`13-luyen-de-wro/2023-j2-xoay-gian-pin` · sân `wro-2023-gian-pin` · code mẫu đạt **3 sao** · 13 khối
+
+**Xe: Xe đẩy cần mũi phẳng.** con quay trên nắp.
+
+Mũi xe phẳng đẩy vào cần cam của giàn pin. Con quay giữ cho xe đi thẳng và quay đúng 90°.
+
+```
+khi bắt đầu
+    đặt tốc độ 40 %
+    đặt r = 8
+    lặp lại 3 lần
+        đi tới (26 + r) cm
+        đi lùi (26 + r) cm
+        quay phải 90 độ
+        đi tới 50 cm
+        quay trái 90 độ
+        thay đổi r thêm 4
+```
+
+Biến r là khoảng cách từ trục tới mép mũi xe, cũng là đoạn phải đẩy. Mỗi giàn xa thêm 4 cm nên cuối vòng lặp r tăng 4.
+
 ### Thu hoạch cà chua
 
 `13-luyen-de-wro/2024-e1-thu-hoach-ca-chua` · sân `wro-2024-vuon-ca-chua` · code mẫu đạt **3 sao** · 20 khối
