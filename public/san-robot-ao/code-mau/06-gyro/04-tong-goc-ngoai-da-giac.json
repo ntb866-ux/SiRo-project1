@@ -1,0 +1,73 @@
+{
+  "bai": "06-gyro/04-tong-goc-ngoai-da-giac",
+  "tenXe": "Xe một mắt dưới gầm và con quay",
+  "giaiThichXe": "Một mắt dò line dưới gầm, trước trục bánh 5 cm, để bám mép vạch. Mắt gần trục bánh thì xe bẻ góc sát đỉnh hơn mắt ở mũi. Con quay trên nắp để cộng dồn góc đã quay.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "doLine",
+        "x": 0,
+        "z": 5
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "goc0"
+    ],
+    [
+      "lapDen",
+      [
+        ">",
+        [
+          "goc"
+        ],
+        350
+      ],
+      [
+        [
+          "neu",
+          [
+            "<",
+            [
+              "sang",
+              "GIUA"
+            ],
+            50
+          ],
+          [
+            [
+              "banh",
+              10,
+              35
+            ]
+          ],
+          [
+            [
+              "banh",
+              35,
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Xe bám mép trái của vạch: thấy đen thì lái trái, thấy trắng thì lái phải. Ở đỉnh, mắt ra khỏi vạch nên xe quay phải tới khi gặp cạnh kế tiếp. Vòng lặp dừng khi con quay báo thân xe đã quay hơn 350°, tức là đã qua đủ các đỉnh, dù hình có mấy cạnh.",
+  "sao": 3
+}
