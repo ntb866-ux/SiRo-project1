@@ -339,6 +339,40 @@ khi bắt đầu
 
 Mỗi đoạn của đồ thị thành một cặp "chạy bánh, chờ". Số phần trăm là vận tốc của đoạn đó chia cho 0,58, số giây chờ là bề ngang của đoạn trên trục thời gian.
 
+### Hai xe gặp nhau
+
+`03-hieu-chinh/07-hai-xe-gap-nhau` · sân `duong-hai-xe` · code mẫu đạt **3 sao** · 3 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    chạy bánh trái 17 % bánh phải 17 %
+    chờ 8 giây
+    dừng lại
+```
+
+Taxi cần 8 giây để tới trạm. Robot đi 80 cm trong 8 giây thì tốc độ là 10 cm/s, chia cho 0,58 được khoảng 17 %. Chạy đều 17 % trong 8 giây rồi dừng.
+
+### Thuyền qua sông có dòng chảy
+
+`03-hieu-chinh/08-thuyen-qua-song` · sân `song-co-dong-chay` · code mẫu đạt **3 sao** · 3 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    đặt tốc độ 26 %
+    quay trái 37 độ
+    đi tới 160 cm
+```
+
+Chếch mũi 37° ngược dòng thì phần vận tốc 15 × sin 37° = 9 cm/s vừa khử dòng nước, còn 15 × cos 37° = 12 cm/s đưa thuyền thẳng sang bờ kia. Đi 150 cm so với nước để qua sông, thêm 10 cm ở hai đầu bến.
+
 ## Chặng 2 · Bút vẽ và đa giác
 
 ### Vẽ tam giác đều
