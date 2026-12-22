@@ -1,0 +1,136 @@
+{
+  "bai": "12-san-thi-robot/02-me-cung-cuu-ho",
+  "tenXe": "Xe cứu hộ: siêu âm mũi, cảm biến màu dưới mũi",
+  "giaiThichXe": "Siêu âm trên giá phía mũi để thấy tường. Cảm biến màu TCS34725 giữa thanh dưới mũi nhìn mặt sàn trước bánh xe: đi nửa ô là nó đã nhìn sang ô kế tiếp, nên thấy ô hố trước khi bánh xe tới. Con quay để quay đúng 90°.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [
+      {
+        "loai": "mau",
+        "x": 0
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#0f766e"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "datBien",
+      "bo_qua_phai",
+      0
+    ],
+    [
+      "lapDen",
+      [
+        "mau",
+        "GIUA",
+        "GREEN"
+      ],
+      [
+        [
+          "neu",
+          [
+            "=",
+            [
+              "bien",
+              "bo_qua_phai"
+            ],
+            0
+          ],
+          [
+            [
+              "phai",
+              90
+            ]
+          ]
+        ],
+        [
+          "datBien",
+          "bo_qua_phai",
+          0
+        ],
+        [
+          "lapDen",
+          [
+            ">",
+            [
+              "kc"
+            ],
+            25
+          ],
+          [
+            [
+              "trai",
+              90
+            ]
+          ]
+        ],
+        [
+          "di",
+          15
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "BLACK"
+          ],
+          [
+            [
+              "lui",
+              15
+            ],
+            [
+              "trai",
+              90
+            ],
+            [
+              "datBien",
+              "bo_qua_phai",
+              1
+            ]
+          ],
+          [
+            [
+              "di",
+              25
+            ],
+            [
+              "neu",
+              [
+                "mau",
+                "GIUA",
+                "BLUE"
+              ],
+              [
+                [
+                  "nghi",
+                  5
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Bàn tay phải theo từng ô: thử rẽ phải, bị chặn thì quay trái tới khi phía trước thông, đi nửa ô nhìn ô kế tiếp. Ô kế là hố thì lùi về, quay trái và nhớ (biến bo_qua_phai) không rẽ phải ở lượt sau. Không thì đi hết ô; ô xanh dương thì dừng 5 giây. Thấy xanh lá (lối ra) thì thoát vòng lặp.",
+  "sao": 3
+}

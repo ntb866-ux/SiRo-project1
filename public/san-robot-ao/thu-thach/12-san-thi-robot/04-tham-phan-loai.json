@@ -1,0 +1,206 @@
+{
+  "tieuDe": "Thảm nhiệm vụ: phân loại kiện hàng",
+  "tieuDeEn": "Mission mat: sort the parcel",
+  "thuTu": 40,
+  "san": "tham-phan-loai",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -80,
+    "goc": 0
+  },
+  "vung": {
+    "dich": {
+      "x": -72,
+      "y": -20,
+      "rong": 44,
+      "dai": 44,
+      "ten": "vùng cùng màu",
+      "tenEn": "zone of the same colour",
+      "an": true
+    }
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -20,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "kiện hàng",
+          "tenEn": "parcel"
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -72,
+          "y": -20,
+          "rong": 44,
+          "dai": 44,
+          "ten": "vùng đỏ",
+          "tenEn": "red zone"
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -20,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#16A34A",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "kiện hàng",
+          "tenEn": "parcel"
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 0,
+          "y": 62,
+          "rong": 44,
+          "dai": 44,
+          "ten": "vùng xanh lá",
+          "tenEn": "green zone"
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -20,
+            4.0
+          ],
+          "size": [
+            8,
+            8,
+            8
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 80,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "kiện hàng",
+          "tenEn": "parcel"
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 72,
+          "y": -20,
+          "rong": 44,
+          "dai": 44,
+          "ten": "vùng xanh dương",
+          "tenEn": "blue zone"
+        }
+      }
+    }
+  ],
+  "thoiGianToiDa": 60,
+  "deBai": "Ở nhiều cuộc thi robot, sân là một **tấm thảm in** có các vùng màu, trên thảm đặt những vật mà robot phải **mang hay đẩy về đúng chỗ** trong thời gian giới hạn. Vị trí vật biết trước, nhưng **màu của vật bốc thăm ngay trước lượt thi**, nên robot phải tự nhìn và tự quyết định.\n\nGiữa thảm có một **kiện hàng** hình lập phương cạnh 8 cm, màu đỏ, xanh lá hoặc xanh dương (mỗi lần bấm Chạy một màu). Hãy cho xe **đọc màu kiện hàng** rồi **đẩy nó vào vùng cùng màu**: đỏ bên trái, xanh lá phía trên, xanh dương bên phải.\n\nSố đo: xe xuất phát ở tâm ô xuất phát (cách mép dưới sân 20 cm), mũi chỉ lên. Kiện hàng cách điểm giữa hai bánh của xe 60 cm về phía trước. Tâm vùng đỏ và vùng xanh dương cách tâm kiện hàng 72 cm sang trái, sang phải; tâm vùng xanh lá cách 82 cm lên trên. Xe có **cảm biến màu nhìn xa** gắn ở giá phía mũi, nhìn thẳng ra trước.",
+  "nguyenLi": "**Cảm biến màu nhìn màu thế nào?** Cảm biến có một đèn LED trắng chiếu ra và một chip đo ánh sáng hắt về qua **ba kính lọc**: đỏ, lục, lam (R, G, B). Vật màu đỏ hắt mạnh ánh sáng đỏ và hấp thụ gần hết lục, lam, nên kênh R lớn nhất. Vật xanh lá thì kênh G lớn nhất, xanh dương thì kênh B. Mắt người cũng có ba loại tế bào hình nón nhạy với ba vùng màu này.\n\n**Rẽ nhánh nhiều hướng.** Có ba khả năng, nên dùng khối **nếu … thì … nếu không, nếu … thì … nếu không** (lồng hai khối \"nếu\"): đỏ thì làm việc A, không đỏ mà xanh lá thì làm việc B, còn lại (xanh dương) làm việc C. Không cần hỏi \"có phải xanh dương không\" vì chỉ còn một khả năng.\n\n**Đẩy vật cho thẳng.** Muốn kiện hàng đi sang trái, xe phải đứng **bên phải** nó và đẩy sang trái: lực đẩy nằm trên đường nối xe với tâm vật thì vật trượt thẳng, lệch sang một bên thì vật bị xoay và trượt khỏi mũi xe. Vì vậy xe phải **đi vòng** ra sau kiện hàng trước khi đẩy.\n\nNói với học sinh: bạn đẩy một hộp sữa trên bàn bằng một ngón tay. Đẩy đúng giữa thì hộp đi thẳng, đẩy lệch sang góc thì hộp xoay.",
+  "mucTieu": [
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 0,
+      "vung": "dich",
+      "moTa": "Kiện hàng nằm trong vùng cùng màu"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Kiện hàng nằm trong vùng cùng màu"
+    },
+    {
+      "moTa": "Không chạm tường, xong trong 30 giây",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 30
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng cảm biến màu và khối \"nếu … thì … không thì\", tối đa 20 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_mau_thay",
+            "sra_thay_mau"
+          ],
+          "tenKhoi": "cảm biến màu",
+          "tenKhoiEn": "colour sensor"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": "controls_if",
+          "tenKhoi": "\"nếu … thì … không thì\"",
+          "tenKhoiEn": "\"if … then … else\""
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 20
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm trường hợp **xanh lá** trước (dễ nhất): đi tới đọc màu, rồi đẩy thẳng lên. Sau đó mới làm trường hợp đỏ.",
+    {
+      "noiDung": "Đi tới 35 cm (mũi xe còn cách kiện hàng vài cm). **Nếu** thấy màu đỏ **thì** đi vòng sang phải kiện hàng rồi đẩy sang trái: quay phải 90, đi 25, quay trái 90, đi 25, quay trái 90, đi 75. **Nếu không**, **nếu** thấy xanh lá **thì** đi tới 75 cm. **Nếu không** (xanh dương) làm giống trường hợp đỏ nhưng đổi trái thành phải.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 16 khối: đi 35; nếu thấy đỏ thì [phải 90, đi 25, trái 90, đi 25, trái 90, đi 75] không thì [nếu thấy xanh lá thì [đi 75] không thì [trái 90, đi 25, phải 90, đi 25, phải 90, đi 75]].",
+      "moSauLanThu": 2
+    }
+  ]
+}

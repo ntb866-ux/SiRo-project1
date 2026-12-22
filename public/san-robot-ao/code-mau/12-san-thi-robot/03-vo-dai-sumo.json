@@ -1,0 +1,82 @@
+{
+  "bai": "12-san-thi-robot/03-vo-dai-sumo",
+  "tenXe": "Xe sumo: siêu âm mũi, mắt dò line dưới mũi",
+  "giaiThichXe": "Siêu âm trên giá phía mũi, đặt thấp (5,6 cm) để thấy đối thủ thấp. Một mắt dò line giữa thanh dưới mũi nhìn mặt võ đài: gặp viền trắng là mũi xe đã ra tới mép.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [
+      {
+        "loai": "doLine",
+        "x": 0
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1e3a8a"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      30
+    ],
+    [
+      "lap",
+      2,
+      [
+        [
+          "xoay",
+          "PHAI"
+        ],
+        [
+          "cho",
+          [
+            "<",
+            [
+              "kc"
+            ],
+            50
+          ]
+        ],
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            ">",
+            [
+              "sang",
+              "GIUA"
+            ],
+            60
+          ]
+        ],
+        [
+          "di",
+          6
+        ],
+        [
+          "lui",
+          25
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Quay sang phải tới khi siêu âm thấy vật gần hơn 50 cm (đối thủ), lao tới đẩy cho tới khi mắt dưới mũi gặp viền trắng, đẩy thêm 6 cm cho đối thủ qua hẳn mép, rồi lùi vào giữa võ đài. Làm hai lần, vì lần đầu có thể đẩy sượt.",
+  "sao": 3
+}

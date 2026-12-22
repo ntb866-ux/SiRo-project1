@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Mê cung cứu hộ 5 × 5",
+  "moTaSan": "Sân 200 cm × 200 cm lát 5 × 5 ô gạch, mỗi ô 40 cm. Ô xuất phát màu bạc ở góc dưới trái. Tường mê cung, ô hố, ô xanh dương và lối ra đổi theo từng nhiệm vụ.",
+  "options": {
+    "imageURL": "san-robot-ao/san/me-cung-cuu-ho/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}
