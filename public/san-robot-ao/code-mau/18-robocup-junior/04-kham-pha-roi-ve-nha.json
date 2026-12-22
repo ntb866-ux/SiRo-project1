@@ -1,0 +1,112 @@
+{
+  "bai": "18-robocup-junior/04-kham-pha-roi-ve-nha",
+  "tenXe": "Xe khám phá: siêu âm và cảm biến màu ở mũi",
+  "giaiThichXe": "Siêu âm ở giá mũi thấy tường. Cảm biến màu dưới mũi nhìn sàn. Con quay để quay đúng 90° suốt 16 ô.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [
+      {
+        "loai": "mau",
+        "x": 0
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#0f766e"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "goi",
+      "đi một ô"
+    ],
+    [
+      "lapDen",
+      [
+        "mau",
+        "GIUA",
+        "YELLOW"
+      ],
+      [
+        [
+          "goi",
+          "đi một ô"
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "đi một ô",
+      [
+        [
+          "phai",
+          90
+        ],
+        [
+          "lapDen",
+          [
+            ">",
+            [
+              "kc"
+            ],
+            25
+          ],
+          [
+            [
+              "trai",
+              90
+            ]
+          ]
+        ],
+        [
+          "di",
+          40
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "nhayDen",
+              5
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "GREEN"
+          ],
+          [
+            [
+              "nhayDen",
+              2
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"đi một ô\" theo luật bàn tay phải và báo nạn nhân. Bước đầu gọi riêng để rời ô vàng, sau đó lặp cho đến khi gặp lại ô vàng.",
+  "sao": 3
+}
