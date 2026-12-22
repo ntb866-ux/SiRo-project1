@@ -1,0 +1,121 @@
+{
+  "bai": "02-vong-lap/04-gieo-xuc-xac-20-lan",
+  "tenXe": "Xe vẽ: bút ở tâm quay và con quay",
+  "giaiThichXe": "Bút vẽ cắm ngay dưới điểm giữa trục hai bánh, là tâm quay của xe, nên khi quay tại chỗ ngòi bút đứng yên và góc của hình vẽ nhọn. Con quay trên nắp mạch chủ giúp đi thẳng, quay đúng góc.",
+  "xe": {
+    "but": true,
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#c62828"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dsLap",
+      "dem",
+      6,
+      0
+    ],
+    [
+      "lap",
+      20,
+      [
+        [
+          "datBien",
+          "mat",
+          [
+            "ngauNhien",
+            1,
+            6
+          ]
+        ],
+        [
+          "dsDat",
+          "dem",
+          [
+            "-",
+            [
+              "bien",
+              "mat"
+            ],
+            1
+          ],
+          [
+            "+",
+            [
+              "dsLay",
+              "dem",
+              [
+                "-",
+                [
+                  "bien",
+                  "mat"
+                ],
+                1
+              ]
+            ],
+            1
+          ]
+        ]
+      ]
+    ],
+    [
+      "moi",
+      "n",
+      "dem",
+      [
+        [
+          "but"
+        ],
+        [
+          "di",
+          [
+            "*",
+            [
+              "bien",
+              "n"
+            ],
+            6
+          ]
+        ],
+        [
+          "nhacBut"
+        ],
+        [
+          "lui",
+          [
+            "*",
+            [
+              "bien",
+              "n"
+            ],
+            6
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          28
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Danh sách \"dem\" có sáu ô, lúc đầu đều là 0. Mỗi lần gieo, ô của mặt vừa ra được cộng 1. Danh sách đánh số từ 0 nên ô của mặt 1 là ô số 0, vì vậy có phép trừ 1. Gieo xong, robot lấy từng ô ra, vẽ một cột cao 6 cm cho mỗi lần đếm, rồi lùi về chân cột và sang cột kế tiếp.",
+  "sao": 3
+}
