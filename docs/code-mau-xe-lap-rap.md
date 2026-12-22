@@ -2056,3 +2056,136 @@ khi bắt đầu
 
 Chạy ngang tới khi siêu âm bên trái thấy lon, đi thêm một chút cho thẳng hàng, quay trái, đẩy lon tới vạch gôn, lùi về đường cũ và quay lại hướng chạy. Làm 3 lần.
 
+### Đường đua hai vạch biên
+
+`12-san-thi-robot/11-duong-dua-hai-vach` · sân `duong-dua-hai-vach` · code mẫu đạt **3 sao** · 13 khối
+
+**Xe: Xe đua: hai mắt dò line hai bên mũi, siêu âm phía trước.** siêu âm trên giá mũi; mắt dò line dưới mũi (x = -3 cm); mắt dò line dưới mũi (x = 3 cm); con quay trên nắp.
+
+Hai mắt dò line đặt xa nhau hết mức ở mũi để canh hai vạch biên. Siêu âm ở giá mũi thấy hộp trắng ở cuối đường.
+
+```
+khi bắt đầu
+    lặp đến khi (khoảng cách < 12)
+        nếu (độ sáng trái < 50) thì
+            chạy bánh trái 40 % bánh phải -15 %
+        không thì
+            nếu (độ sáng phải < 50) thì
+                chạy bánh trái -15 % bánh phải 40 %
+            không thì
+                chạy bánh trái 45 % bánh phải 45 %
+    dừng lại
+```
+
+Mắt bên nào thấy vạch đen thì lái về bên kia, không thấy vạch thì chạy thẳng. Siêu âm thấy hộp gần hơn 12 cm thì dừng.
+
+### Robot chữa cháy
+
+`12-san-thi-robot/12-chua-chay` · sân `nha-bon-phong` · code mẫu đạt **3 sao** · 18 khối
+
+**Xe: Xe chữa cháy: siêu âm ở mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Siêu âm ở giá mũi đo xem phòng sâu bao nhiêu. Con quay giúp quay đúng 90° và 180° trong hành lang hẹp.
+
+```
+khi bắt đầu
+    đi tới 60 cm
+    quay trái 90 độ
+    lặp đến khi (khoảng cách < 80)
+        quay phải 180 độ
+        nếu (khoảng cách > 80) thì
+            quay trái 90 độ
+            đi tới 60 cm
+            quay trái 90 độ
+    đi tới mãi
+    chờ đến khi (khoảng cách < 12)
+    dừng lại
+    chờ 2 giây
+```
+
+Đứng ở cửa đo độ sâu của phòng. Chưa thấy vật gần hơn 80 cm thì nhìn sang phòng đối diện, rồi đi tới hàng cửa kế tiếp. Thấy nến thì chạy vào, dừng cách 12 cm và đứng yên 2 giây.
+
+### Phòng cứu nạn nhân
+
+`12-san-thi-robot/13-cuu-nan-nhan` · sân `phong-cuu-nan` · code mẫu đạt **3 sao** · 25 khối
+
+**Xe: Xe cứu hộ có lồng trên cánh tay.** con quay trên nắp.
+
+Cánh tay ở mũi xe mang một cái lồng hình chữ U, động cơ cổng C nâng hạ. Cảm biến màu nhìn xa nằm ngay trên mũi, nhìn chúc xuống để thấy nạn nhân.
+
+```
+khi bắt đầu
+    dongCoToi
+    lặp lại 2 lần
+        đặt tốc độ 30 %
+        đi tới mãi
+        chờ đến khi (mắt giữa thấy RED hoặc mắt giữa thấy GREEN)
+        dừng lại
+        nếu mắt giữa thấy RED thì
+            đặt hướng = 1
+        không thì
+            đặt hướng = -1
+        đi tới 16 cm
+        dongCoToi
+        đặt tốc độ 50 %
+        quay phải (90 * hướng) độ
+        đi tới 65 cm
+        dongCoToi
+        đi lùi 65 cm
+        quay phải (-90 * hướng) độ
+```
+
+Thấy nạn nhân thì dừng, nhớ màu vào biến hướng, áp sát rồi hạ lồng. Quay về phía khu đúng, kéo tới nơi, giơ lồng, lùi về giữa sân và tìm người thứ hai.
+
+### Dốc và bập bênh
+
+`12-san-thi-robot/14-doc-bap-benh` · sân `doc-bap-benh` · code mẫu đạt **3 sao** · 11 khối
+
+**Xe: Xe vượt chướng ngại: cảm biến màu dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Cảm biến màu ở dưới gầm, giữa hai bánh, thấy ô đỏ trên cầu và ở đích. Con quay giữ xe chạy thẳng trên dốc và trên ván.
+
+```
+khi bắt đầu
+    đặt tốc độ 50 %
+    đi tới mãi
+    chờ đến khi mắt giữa thấy RED
+    dừng lại
+    quay phải 90 độ
+    đi tới 15 cm
+    đi tới mãi
+    chờ đến khi mắt giữa thấy RED
+    dừng lại
+```
+
+Chạy tới khi thấy ô đỏ trên cầu thì dừng và quay phải. Đi 15 cm để ra khỏi ô cũ, rồi chạy qua bập bênh tới ô đỏ ở đích.
+
+### Robot đá bóng
+
+`12-san-thi-robot/15-da-bong` · sân `san-bong` · code mẫu đạt **3 sao** · 19 khối
+
+**Xe: Xe đá bóng: siêu âm và mắt dò line ở mũi.** siêu âm trên giá mũi; mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Siêu âm ở giá mũi tìm bóng. Mắt dò line ở mũi thấy vạch sút màu đen. Mũi xe phẳng để đẩy bóng.
+
+```
+khi bắt đầu
+    đi tới mãi
+    chờ đến khi (khoảng cách < 12)
+    dừng lại
+    quay phải 90 độ
+    đi tới 25 cm
+    quay trái 90 độ
+    đi tới 60 cm
+    quay trái 90 độ
+    đi tới 25 cm
+    quay trái 90 độ
+    đặt tốc độ 100 %
+    đi tới mãi
+    chờ đến khi (độ sáng giữa < 30)
+    dừng lại
+    chờ 5 giây
+```
+
+Tới gần bóng thì dừng, đi vòng ra phía sau, quay mũi về gôn, tăng tốc rồi dừng ở vạch đen cho bóng tự lăn vào gôn.
+
