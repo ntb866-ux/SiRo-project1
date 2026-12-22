@@ -1,0 +1,1927 @@
+{
+  "tieuDe": "Đọc mã phố, dọn tuyết và rải sỏi",
+  "tieuDeEn": "Read the code, clear or grit the street",
+  "thuTu": 260,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Junior 2020. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2020-ma-pho",
+  "anhBai": "san/wro-2020-ma-pho/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -100,
+    "y": -50,
+    "goc": 90
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -40,
+        9,
+        2.0
+      ],
+      "size": [
+        2,
+        40,
+        4
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "rào 1",
+      "tenEn": "barrier 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        9,
+        2.0
+      ],
+      "size": [
+        2,
+        40,
+        4
+      ],
+      "color": "#FACC15",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "rào 2",
+      "tenEn": "barrier 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        40,
+        9,
+        2.0
+      ],
+      "size": [
+        2,
+        40,
+        4
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "rào 3",
+      "tenEn": "barrier 3"
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -60.6,
+            -20,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -59.9,
+            -8,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -60.3,
+            4,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -59.8,
+            16,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -59.7,
+            28,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -22.3,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#1D4ED8",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            -17.7,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#1D4ED8",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            17.7,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#64748B",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            22.3,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#64748B",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            59.0,
+            -20,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            58.8,
+            -8,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            60.8,
+            4,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            59.4,
+            16,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            59.4,
+            28,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            -50,
+            0.05
+          ],
+          "size": [
+            8.4,
+            8.4,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            -50,
+            0.05
+          ],
+          "size": [
+            8.4,
+            8.4,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "vung": "kho",
+          "diem": 2
+        },
+        {
+          "vatThe": [
+            8,
+            9
+          ],
+          "vung": "p2d2",
+          "diem": 5
+        },
+        {
+          "vatThe": [
+            10,
+            11
+          ],
+          "vung": "p3d1",
+          "diem": 5
+        },
+        {
+          "vatThe": [
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "vung": "kho",
+          "diem": 2
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -62.3,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#64748B",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            -57.7,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#64748B",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            -20.7,
+            -20,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -18.9,
+            -8,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -20.9,
+            4,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -19.5,
+            16,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -21.0,
+            28,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            19.4,
+            -20,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            21.2,
+            -8,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            19.3,
+            4,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            20.3,
+            16,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            19.9,
+            28,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            57.7,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#64748B",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            62.3,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#64748B",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            -77.5,
+            -50,
+            0.05
+          ],
+          "size": [
+            8.4,
+            8.4,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -67.5,
+            -50,
+            0.05
+          ],
+          "size": [
+            8.4,
+            8.4,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            52.5,
+            -50,
+            0.05
+          ],
+          "size": [
+            8.4,
+            8.4,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": [
+            3,
+            4
+          ],
+          "vung": "p1d3",
+          "diem": 5
+        },
+        {
+          "vatThe": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "vung": "kho",
+          "diem": 2
+        },
+        {
+          "vatThe": [
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "vung": "kho",
+          "diem": 2
+        },
+        {
+          "vatThe": [
+            15,
+            16
+          ],
+          "vung": "p4d1",
+          "diem": 5
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -62.3,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#64748B",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            -57.7,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#64748B",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            -22.3,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#64748B",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            -17.7,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#64748B",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            17.7,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#1D4ED8",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            22.3,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#1D4ED8",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            59.9,
+            -20,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            60.4,
+            -8,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            60.4,
+            4,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            59.1,
+            16,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            58.8,
+            28,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -67.5,
+            -50,
+            0.05
+          ],
+          "size": [
+            8.4,
+            8.4,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -37.5,
+            -50,
+            0.05
+          ],
+          "size": [
+            8.4,
+            8.4,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -27.5,
+            -50,
+            0.05
+          ],
+          "size": [
+            8.4,
+            8.4,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            2.5,
+            -50,
+            0.05
+          ],
+          "size": [
+            8.4,
+            8.4,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": [
+            3,
+            4
+          ],
+          "vung": "p1d1",
+          "diem": 5
+        },
+        {
+          "vatThe": [
+            5,
+            6
+          ],
+          "vung": "p2d3",
+          "diem": 5
+        },
+        {
+          "vatThe": [
+            7,
+            8
+          ],
+          "vung": "p3d2",
+          "diem": 5
+        },
+        {
+          "vatThe": [
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "vung": "kho",
+          "diem": 2
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -62.3,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#1D4ED8",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            -57.7,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#1D4ED8",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            -20.8,
+            -20,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -19.5,
+            -8,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -19.7,
+            4,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -20.1,
+            16,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            -20.7,
+            28,
+            1.3
+          ],
+          "size": [
+            3,
+            3,
+            2.6
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": {
+            "mass": 8,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cục tuyết",
+          "tenEn": "snow lump"
+        },
+        {
+          "type": "box",
+          "position": [
+            17.7,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#64748B",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            22.3,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#64748B",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            57.7,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#64748B",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            62.3,
+            -31,
+            1.5
+          ],
+          "size": [
+            3.6,
+            3.6,
+            3
+          ],
+          "color": "#64748B",
+          "physicsOptions": {
+            "mass": 16,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hộp sỏi",
+          "tenEn": "box of gravel"
+        },
+        {
+          "type": "box",
+          "position": [
+            -77.5,
+            -50,
+            0.05
+          ],
+          "size": [
+            8.4,
+            8.4,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            2.5,
+            -50,
+            0.05
+          ],
+          "size": [
+            8.4,
+            8.4,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            12.5,
+            -50,
+            0.05
+          ],
+          "size": [
+            8.4,
+            8.4,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            52.5,
+            -50,
+            0.05
+          ],
+          "size": [
+            8.4,
+            8.4,
+            0.1
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": [
+            3,
+            4
+          ],
+          "vung": "p1d2",
+          "diem": 5
+        },
+        {
+          "vatThe": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "vung": "kho",
+          "diem": 2
+        },
+        {
+          "vatThe": [
+            10,
+            11
+          ],
+          "vung": "p3d3",
+          "diem": 5
+        },
+        {
+          "vatThe": [
+            12,
+            13
+          ],
+          "vung": "p4d1",
+          "diem": 5
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "kho": {
+      "x": 0,
+      "y": 56,
+      "rong": 157,
+      "dai": 31,
+      "ten": "kho tuyết",
+      "tenEn": "snow depot",
+      "an": true
+    },
+    "p1d1": {
+      "x": -60,
+      "y": -13.0,
+      "rong": 24,
+      "dai": 22,
+      "ten": "phố 1 đoạn 1",
+      "tenEn": "street 1 section 1",
+      "an": true
+    },
+    "p1d2": {
+      "x": -60,
+      "y": 9.0,
+      "rong": 24,
+      "dai": 22,
+      "ten": "phố 1 đoạn 2",
+      "tenEn": "street 1 section 2",
+      "an": true
+    },
+    "p1d3": {
+      "x": -60,
+      "y": 31.0,
+      "rong": 24,
+      "dai": 22,
+      "ten": "phố 1 đoạn 3",
+      "tenEn": "street 1 section 3",
+      "an": true
+    },
+    "p2d1": {
+      "x": -20,
+      "y": -13.0,
+      "rong": 24,
+      "dai": 22,
+      "ten": "phố 2 đoạn 1",
+      "tenEn": "street 2 section 1",
+      "an": true
+    },
+    "p2d2": {
+      "x": -20,
+      "y": 9.0,
+      "rong": 24,
+      "dai": 22,
+      "ten": "phố 2 đoạn 2",
+      "tenEn": "street 2 section 2",
+      "an": true
+    },
+    "p2d3": {
+      "x": -20,
+      "y": 31.0,
+      "rong": 24,
+      "dai": 22,
+      "ten": "phố 2 đoạn 3",
+      "tenEn": "street 2 section 3",
+      "an": true
+    },
+    "p3d1": {
+      "x": 20,
+      "y": -13.0,
+      "rong": 24,
+      "dai": 22,
+      "ten": "phố 3 đoạn 1",
+      "tenEn": "street 3 section 1",
+      "an": true
+    },
+    "p3d2": {
+      "x": 20,
+      "y": 9.0,
+      "rong": 24,
+      "dai": 22,
+      "ten": "phố 3 đoạn 2",
+      "tenEn": "street 3 section 2",
+      "an": true
+    },
+    "p3d3": {
+      "x": 20,
+      "y": 31.0,
+      "rong": 24,
+      "dai": 22,
+      "ten": "phố 3 đoạn 3",
+      "tenEn": "street 3 section 3",
+      "an": true
+    },
+    "p4d1": {
+      "x": 60,
+      "y": -13.0,
+      "rong": 24,
+      "dai": 22,
+      "ten": "phố 4 đoạn 1",
+      "tenEn": "street 4 section 1",
+      "an": true
+    },
+    "p4d2": {
+      "x": 60,
+      "y": 9.0,
+      "rong": 24,
+      "dai": 22,
+      "ten": "phố 4 đoạn 2",
+      "tenEn": "street 4 section 2",
+      "an": true
+    },
+    "p4d3": {
+      "x": 60,
+      "y": 31.0,
+      "rong": 24,
+      "dai": 22,
+      "ten": "phố 4 đoạn 3",
+      "tenEn": "street 4 section 3",
+      "an": true
+    }
+  },
+  "hienTiaDo": false,
+  "soDo": [
+    "doSangGiua",
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Bão tuyết vừa đi qua. Trước mỗi con phố có **hai ô gạch mã**. Ô **đen** là **0**, ô **trắng** là **1**. Đọc theo chiều xe chạy, hai ô ghép thành một **số nhị phân** có hai chữ số:\n\n**00** (số 0): phố có tuyết, đẩy hết tuyết lên **kho tuyết** viền đỏ ở cuối phố. **01, 10, 11** (số 1, 2, 3): phố trơn, đẩy **hai hộp sỏi** ở đầu phố tới đúng **đoạn 1, 2 hoặc 3**.\n\nMỗi phố làm xong được **10 điểm**. Mã đổi sau mỗi lần bấm Chạy. Đừng làm xê dịch ba **thanh rào** giữa các phố.\n\n**Số đo**: hai phố cạnh nhau cách **40 cm**. Xe đứng trước phố đầu tiên **40 cm**. Đi **10 cm** thì cảm biến màu dưới mũi nằm trên ô thứ nhất, thêm **10 cm** là ô thứ hai, thêm **20 cm** là ngay trước phố.\n\nMỗi đoạn phố dài **22 cm**. Từ làn xe đẩy lên **22 cm** thì hộp sỏi vào giữa đoạn 1. Đẩy lên **88 cm** thì tuyết vào kho.",
+  "nguyenLi": "**Số nhị phân** chỉ có hai chữ số 0 và 1, hợp với những thứ có hai trạng thái như đen và trắng. Chữ số bên trái có giá trị gấp đôi chữ số bên phải: 10 trong hệ nhị phân là 1 × 2 + 0 = **2**.\n\n**Đọc từng chữ số.** Bắt đầu với mã = 0. Mỗi ô: nhân mã với 2, nếu ô trắng thì cộng 1. Gặp trắng rồi đen: 0 × 2 + 1 = 1, rồi 1 × 2 + 0 = 2. Cách này đọc được mã dài bao nhiêu ô cũng được, chỉ cần đổi số lần lặp.\n\n**Từ số thành quãng đường.** Mỗi đoạn dài 22 cm nên quãng đẩy là **22 × mã**. Kho tuyết nằm sau đoạn 3, giống như \"đoạn 4\", nên mã 0 đổi thành 4: 22 × 4 = 88 cm.\n\n**Vì sao rải sỏi?** Băng có hệ số ma sát rất nhỏ nên bánh xe dễ trượt. Hạt sỏi cứng và nhám, ấn xuống mặt băng làm tăng **ma sát**, nhờ đó lốp bám được. Ô trắng và ô đen phân biệt được vì ô trắng phản xạ nhiều ánh sáng hơn.\n\nNói với học sinh: hai bàn tay, tay trái đáng 2 điểm, tay phải đáng 1 điểm. Giơ hay không giơ từng tay thì báo được bốn số: 0, 1, 2, 3.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 20,
+      "moTa": "Được ít nhất 20 điểm"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Được ít nhất 20 điểm"
+    },
+    {
+      "moTa": "Xong cả bốn phố, ba thanh rào còn nguyên chỗ",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 40,
+          "moTa": "Xong cả bốn phố (40 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Xong cả bốn phố, có vòng lặp và biến, tối đa 17 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 40,
+          "moTa": "Xong cả bốn phố (40 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "a variable"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 17
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Hai ô gạch có mấy cách ghép đen trắng? Viết ra giấy từng cách, kèm con số và quãng đường phải đẩy.",
+    {
+      "noiDung": "Đọc mã: đặt mã = 0. **Lặp 2 lần**: đi 10; đặt mã = 2 × mã; nếu độ sáng > 50 thì tăng mã thêm 1. Sau đó đi 20 để tới trước phố.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đẩy: quay trái 90, đi tới **22 × mã**, lùi **22 × mã**, quay phải 90. Mã bằng 1, 2, 3 đều dùng chung công thức này.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Mã 0 thì đẩy 88 cm, tức là 22 × 4. Vậy **nếu mã = 0 thì đặt mã = 4** trước khi quay trái. Bọc tất cả trong **lặp lại 4 lần**.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 200
+}

@@ -1,0 +1,125 @@
+{
+  "bai": "13-luyen-de-wro/2020-j2-keo-xe-mac-ket",
+  "tenXe": "Xe cứu hộ: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U để kéo xe, động cơ cổng C. Cảm biến màu nhìn xa trên mũi nhìn chúc xuống mặt đường phía trước để tìm xe đỏ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#f9a825"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      60
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "datBien",
+          "bước",
+          0
+        ],
+        [
+          "lapDen",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "di",
+              20
+            ],
+            [
+              "tangBien",
+              "bước",
+              1
+            ]
+          ]
+        ],
+        [
+          "di",
+          9
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          [
+            "+",
+            9,
+            [
+              "*",
+              20,
+              [
+                "bien",
+                "bước"
+              ]
+            ]
+          ]
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "di",
+          16
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          16
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          40
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến \"bước\" đếm số lần đi 20 cm cho tới khi thấy xe đỏ. Lúc kéo về, robot lùi đúng 20 × bước + 9 nên luôn về lại làn xe. Ba phố dùng chung một vòng lặp.",
+  "sao": 3
+}

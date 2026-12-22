@@ -1,0 +1,264 @@
+{
+  "bai": "13-luyen-de-wro/2020-e2-giao-hang-cuu-tro",
+  "tenXe": "Xe giao hàng: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa trên mũi nhìn chúc xuống nên thấy món hàng trước khi lồng trùm lên.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#c62828"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "datBien",
+      "x",
+      -60
+    ],
+    [
+      "datBien",
+      "cột",
+      -60
+    ],
+    [
+      "datBien",
+      "bệnh viện",
+      -60
+    ],
+    [
+      "datBien",
+      "trường học",
+      -10
+    ],
+    [
+      "datBien",
+      "nhà ở",
+      40
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "goi",
+          "tới",
+          [
+            "bien",
+            "cột"
+          ]
+        ],
+        [
+          "di",
+          24
+        ],
+        [
+          "datBien",
+          "đích",
+          999
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "datBien",
+              "đích",
+              [
+                "bien",
+                "bệnh viện"
+              ]
+            ],
+            [
+              "tangBien",
+              "bệnh viện",
+              20
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "BLUE"
+          ],
+          [
+            [
+              "datBien",
+              "đích",
+              [
+                "bien",
+                "trường học"
+              ]
+            ],
+            [
+              "tangBien",
+              "trường học",
+              20
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "YELLOW"
+          ],
+          [
+            [
+              "datBien",
+              "đích",
+              [
+                "bien",
+                "nhà ở"
+              ]
+            ],
+            [
+              "tangBien",
+              "nhà ở",
+              20
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "<",
+            [
+              "bien",
+              "đích"
+            ],
+            999
+          ],
+          [
+            [
+              "di",
+              9
+            ],
+            [
+              "dongCoToi",
+              "C",
+              50,
+              0
+            ],
+            [
+              "lui",
+              33
+            ],
+            [
+              "goi",
+              "tới",
+              [
+                "bien",
+                "đích"
+              ]
+            ],
+            [
+              "phai",
+              180
+            ],
+            [
+              "di",
+              33
+            ],
+            [
+              "dongCoToi",
+              "C",
+              50,
+              80
+            ],
+            [
+              "lui",
+              33
+            ],
+            [
+              "phai",
+              180
+            ]
+          ],
+          [
+            [
+              "lui",
+              24
+            ]
+          ]
+        ],
+        [
+          "tangBien",
+          "cột",
+          40
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "tới",
+      [
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          [
+            "-",
+            [
+              "bien",
+              "n"
+            ],
+            [
+              "bien",
+              "x"
+            ]
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "datBien",
+          "x",
+          [
+            "bien",
+            "n"
+          ]
+        ]
+      ],
+      [
+        "n"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến \"x\" là chỗ xe đang đứng, \"cột\" là món đang xét. Mỗi khu có một biến giữ tọa độ chỗ trống kế tiếp. Biến \"đích\" bằng 999 nghĩa là không giao món này.",
+  "sao": 3
+}

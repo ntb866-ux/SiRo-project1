@@ -1,0 +1,136 @@
+{
+  "bai": "13-luyen-de-wro/2020-j1-doc-ma-don-tuyet",
+  "tenXe": "Xe ủi tuyết có cảm biến màu dưới mũi",
+  "giaiThichXe": "Mũi xe phẳng để đẩy tuyết và sỏi. Cảm biến màu dưới mũi nhìn xuống đọc hai ô gạch mã. Con quay giữ xe đi thẳng và quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [
+      {
+        "loai": "mau",
+        "x": 0
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      60
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "datBien",
+          "mã",
+          0
+        ],
+        [
+          "lap",
+          2,
+          [
+            [
+              "di",
+              10
+            ],
+            [
+              "datBien",
+              "mã",
+              [
+                "*",
+                2,
+                [
+                  "bien",
+                  "mã"
+                ]
+              ]
+            ],
+            [
+              "neu",
+              [
+                ">",
+                [
+                  "sang",
+                  "GIUA"
+                ],
+                50
+              ],
+              [
+                [
+                  "tangBien",
+                  "mã",
+                  1
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "di",
+          20
+        ],
+        [
+          "neu",
+          [
+            "=",
+            [
+              "bien",
+              "mã"
+            ],
+            0
+          ],
+          [
+            [
+              "datBien",
+              "mã",
+              4
+            ]
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          [
+            "*",
+            22,
+            [
+              "bien",
+              "mã"
+            ]
+          ]
+        ],
+        [
+          "lui",
+          [
+            "*",
+            22,
+            [
+              "bien",
+              "mã"
+            ]
+          ]
+        ],
+        [
+          "phai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Vòng lặp trong đọc hai ô gạch thành số từ 0 đến 3. Mã 0 đổi thành 4 vì kho tuyết ở sau đoạn 3. Quãng đẩy luôn là 22 × mã.",
+  "sao": 3
+}

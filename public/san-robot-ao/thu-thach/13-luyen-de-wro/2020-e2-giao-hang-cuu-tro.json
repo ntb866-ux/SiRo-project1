@@ -1,0 +1,586 @@
+{
+  "tieuDe": "Giao hàng cứu trợ",
+  "tieuDeEn": "Deliver emergency supplies",
+  "thuTu": 220,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2020. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2020-cuu-tro",
+  "anhBai": "san/wro-2020-cuu-tro/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -60,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -20,
+            50,
+            1.9
+          ],
+          "size": [
+            5,
+            5,
+            3.8
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "máy phát điện",
+          "tenEn": "generator"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thùng thuốc",
+          "tenEn": "medicine box"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bình nước",
+          "tenEn": "water tank"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thùng thuốc",
+          "tenEn": "medicine box"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 1,
+          "vung": "khu1",
+          "diem": 20
+        },
+        {
+          "vatThe": 2,
+          "vung": "khu2",
+          "diem": 20
+        },
+        {
+          "vatThe": 3,
+          "vung": "khu1",
+          "diem": 20
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            20,
+            50,
+            1.9
+          ],
+          "size": [
+            5,
+            5,
+            3.8
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "máy phát điện",
+          "tenEn": "generator"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "pin dự trữ",
+          "tenEn": "spare battery"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "pin dự trữ",
+          "tenEn": "spare battery"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bình nước",
+          "tenEn": "water tank"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 1,
+          "vung": "khu3",
+          "diem": 20
+        },
+        {
+          "vatThe": 2,
+          "vung": "khu3",
+          "diem": 20
+        },
+        {
+          "vatThe": 3,
+          "vung": "khu2",
+          "diem": 20
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -60,
+            50,
+            1.9
+          ],
+          "size": [
+            5,
+            5,
+            3.8
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "máy phát điện",
+          "tenEn": "generator"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bình nước",
+          "tenEn": "water tank"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thùng thuốc",
+          "tenEn": "medicine box"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "pin dự trữ",
+          "tenEn": "spare battery"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 1,
+          "vung": "khu2",
+          "diem": 20
+        },
+        {
+          "vatThe": 2,
+          "vung": "khu1",
+          "diem": 20
+        },
+        {
+          "vatThe": 3,
+          "vung": "khu3",
+          "diem": 20
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            60,
+            50,
+            1.9
+          ],
+          "size": [
+            5,
+            5,
+            3.8
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 100,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "ten": "máy phát điện",
+          "tenEn": "generator"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bình nước",
+          "tenEn": "water tank"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thùng thuốc",
+          "tenEn": "medicine box"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            50,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bình nước",
+          "tenEn": "water tank"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 1,
+          "vung": "khu2",
+          "diem": 20
+        },
+        {
+          "vatThe": 2,
+          "vung": "khu1",
+          "diem": 20
+        },
+        {
+          "vatThe": 3,
+          "vung": "khu2",
+          "diem": 20
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "khu1": {
+      "x": -50.0,
+      "y": -50,
+      "rong": 39,
+      "dai": 21,
+      "ten": "bệnh viện",
+      "tenEn": "hospital",
+      "an": true
+    },
+    "khu2": {
+      "x": 0.0,
+      "y": -50,
+      "rong": 39,
+      "dai": 21,
+      "ten": "trường học",
+      "tenEn": "school",
+      "an": true
+    },
+    "khu3": {
+      "x": 50.0,
+      "y": -50,
+      "rong": 39,
+      "dai": 21,
+      "ten": "khu nhà ở",
+      "tenEn": "homes",
+      "an": true
+    }
+  },
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Sau cơn bão, ba khu trong làng cần hàng gấp. Trong kho có **ba món hàng** và một **máy phát điện** hỏng. Hãy giao mỗi món tới đúng khu, mỗi món **20 điểm**:\n\n**Đỏ** là thùng thuốc, giao cho **bệnh viện**. **Xanh dương** là bình nước, giao cho **trường học**. **Vàng** là pin dự trữ, giao cho **khu nhà ở**. **Xanh lá** là máy phát điện, **để yên tại chỗ**.\n\nMỗi lần bấm Chạy, hàng trong kho lại khác, và có khi **hai món cùng loại**. Mỗi khu có **hai chỗ**, chỗ thứ hai ở bên phải chỗ thứ nhất **20 cm**.\n\n**Số đo** theo trục ngang, gốc 0 ở giữa sân: bốn cột hàng ở **−60, −20, 20, 60**. Chỗ thứ nhất của bệnh viện ở **−60**, của trường học ở **−10**, của khu nhà ở ở **40**. Xe đứng ở giữa phố, vị trí **−60**. Kho và các khu đều cách giữa phố **50 cm**.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Đi tới **24 cm** thì **cảm biến màu** thấy rõ món hàng, đi thêm **9 cm** thì món hàng nằm gọn trong lồng.",
+  "nguyenLi": "**Vị trí là tọa độ.** Lối giữa phố giống một **trục số**. Đi từ tọa độ x tới tọa độ n thì độ dời là **n − x**: dương là sang phải, âm là sang trái. Nhờ vậy một khối *tới (n)* đưa xe đến bất kì chỗ nào.\n\n**Biến nhớ chỗ trống kế tiếp.** Mỗi khu có một biến giữ tọa độ của chỗ còn trống. Giao xong một món thì cộng thêm 20. Món thứ hai cùng loại tự động vào chỗ bên cạnh, không đè lên món thứ nhất. Kho hàng thật cũng quản lí ngăn chứa như vậy.\n\n**Giá trị báo hiệu.** Trước khi đọc màu, đặt đích = 999, một tọa độ không có trên sân. Nếu sau ba khối \"nếu\" mà đích vẫn là 999 thì món này không thuộc khu nào, đó là máy phát điện. Xe chỉ việc lùi ra.\n\n**Màu và ánh sáng.** Vật đỏ phản xạ ánh sáng đỏ và hấp thụ phần còn lại. Cảm biến đo ba phần đỏ, lục, lam dội về rồi so để gọi tên màu.\n\nNói với học sinh: bạn xếp vở lên kệ của ba lớp. Đặt xong một quyển thì dán mũi tên sang ô kế bên, quyển sau cứ theo mũi tên mà đặt.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 40,
+      "moTa": "Giao đúng ít nhất hai món (40 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Giao đúng ít nhất hai món hàng"
+    },
+    {
+      "moTa": "Giao đúng cả ba món, máy phát điện còn nguyên chỗ",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 60,
+          "moTa": "Cả ba món hàng đúng khu (60 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": 0
+        }
+      ]
+    },
+    {
+      "moTa": "Như sao 2, có vòng lặp và khối tự tạo, trong 210 giây",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 60,
+          "moTa": "Cả ba món hàng đúng khu (60 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": 0
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "tự tạo",
+          "tenKhoiEn": "your own block"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 210
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Với mỗi món hàng, xe phải trả lời hai câu hỏi: món này của khu nào, và khu đó còn trống chỗ nào?",
+    {
+      "noiDung": "Khối **tới (n)**: quay phải 90, đi tới **n − x**, quay trái 90, đặt x = n. Lấy hàng: đi 24, đọc màu, đi 9, hạ lồng, lùi 33.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Ba biến **bệnh viện** = −60, **trường học** = −10, **nhà ở** = 40. Thấy màu đỏ thì đặt đích = bệnh viện rồi tăng bệnh viện thêm 20. Hai màu kia cũng vậy.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đặt đích = 999 trước khi đọc màu. Nếu đích < 999: lấy hàng, tới (đích), phải 180, đi 33, giơ lồng, lùi 33, phải 180. Không thì lùi 24. Lặp 4 lần, mỗi lần tăng cột thêm 40.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 260
+}

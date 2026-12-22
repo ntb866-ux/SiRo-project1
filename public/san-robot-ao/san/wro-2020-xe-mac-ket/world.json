@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Ba con phố và bãi đỗ xe",
+  "moTaSan": "Ba con phố dọc cách nhau 40 cm, mỗi phố có ba chỗ xe có thể mắc kẹt, cách nhau 20 cm. Làn xe ở giữa, ba ô đỗ xe chữ P ở phía dưới, thẳng hàng với ba phố. Sân 200 cm × 160 cm có tường.",
+  "options": {
+    "imageURL": "san-robot-ao/san/wro-2020-xe-mac-ket/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}
