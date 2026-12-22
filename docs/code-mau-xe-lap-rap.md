@@ -140,6 +140,27 @@ khi bắt đầu
 
 Vòng lặp 4 lần, mỗi lần đi 100 cm rồi quay phải 90°: 3 khối thay cho 8 khối.
 
+### Ba tua-bin gió
+
+`02-vong-lap/02-khoi-tu-tao-tua-bin-gio` · sân `canh-dong-gio` · code mẫu đạt **3 sao** · 12 khối
+
+**Xe: Xe vẽ: bút ở tâm quay và con quay.** con quay trên nắp.
+
+Bút vẽ cắm ngay dưới điểm giữa trục hai bánh, là tâm quay của xe, nên khi quay tại chỗ ngòi bút đứng yên và góc của hình vẽ nhọn. Con quay trên nắp mạch chủ giúp đi thẳng, quay đúng góc.
+
+```
+khi bắt đầu
+    goi
+    đi tới 75 cm
+    goi
+    quay phải 90 độ
+    đi tới 100 cm
+    goi
+    dinhNghia
+```
+
+Khối "tua-bin" hạ bút, vẽ 3 cánh rồi nhấc bút, trả xe về đúng trục và đúng hướng cũ. Chương trình chính chỉ lo đi từ chỗ này sang chỗ kia và gọi khối đó ba lần.
+
 ## Chặng 2 · Hiệu chỉnh động cơ
 
 ### Một vòng bánh đi bao xa?
@@ -307,6 +328,44 @@ khi bắt đầu
 
 Hạ bút, đi lên tường trái, quay 30° vẽ mái trái, quay 120° vẽ mái phải, quay 30° đi xuống tường phải, quay 90° vẽ nền, quay 90° về hướng xuất phát.
 
+### Vẽ xoắn ốc vuông
+
+`07-but-ve/05-xoan-oc-vuong` · sân `luoi-toa-do` · code mẫu đạt **3 sao** · 7 khối
+
+**Xe: Xe vẽ: bút ở tâm quay và con quay.** con quay trên nắp.
+
+Bút vẽ cắm ngay dưới điểm giữa trục hai bánh, là tâm quay của xe, nên khi quay tại chỗ ngòi bút đứng yên và góc của hình vẽ nhọn. Con quay trên nắp mạch chủ giúp đi thẳng, quay đúng góc.
+
+```
+khi bắt đầu
+    but
+    đặt canh = 10
+    lặp lại 10 lần
+        đi tới canh cm
+        quay phải 90 độ
+        thay đổi canh thêm 10
+```
+
+Biến "canh" giữ độ dài của cạnh sắp vẽ. Mỗi vòng lặp đi đúng độ dài đó, quay phải 90° rồi tăng biến thêm 10 cho cạnh sau.
+
+### Vẽ đường tròn bán kính 40 cm
+
+`07-but-ve/06-duong-tron-ban-kinh-40` · sân `luoi-toa-do` · code mẫu đạt **3 sao** · 6 khối
+
+**Xe: Xe vẽ: bút ở tâm quay và con quay.** con quay trên nắp.
+
+Bút vẽ cắm ngay dưới điểm giữa trục hai bánh, là tâm quay của xe, nên khi quay tại chỗ ngòi bút đứng yên và góc của hình vẽ nhọn. Con quay trên nắp mạch chủ giúp đi thẳng, quay đúng góc.
+
+```
+khi bắt đầu
+    but
+    chạy bánh trái 60 % bánh phải 45 %
+    chờ đến khi (góc quay > 357)
+    dừng lại
+```
+
+Hai bánh chạy 60 % và 45 %, tỉ số 4 : 3 bằng tỉ số bán kính hai vết bánh, nên tâm xe đi trên đường tròn bán kính 40 cm. Con quay báo thân xe quay gần đủ 360° thì dừng.
+
 ## Chặng 3 · Cảm biến chạm và khoảng cách
 
 ### Chạm tường thì dừng
@@ -421,6 +480,69 @@ khi bắt đầu
 
 Quy tắc bàn tay phải: mỗi ô, quay phải trước; còn tường trước mặt thì quay trái cho tới khi trống; đi 40 cm sang ô kế. Tới được lối ra (2 sao) nhưng đi cả các ngõ cụt nên chưa phải đường ngắn nhất.
 
+### Tìm hướng trống nhất
+
+`03-cam-bien-cham-khoang-cach/07-huong-trong-nhat` · sân `phong-khoi` · code mẫu đạt **3 sao** · 17 khối
+
+**Xe: Xe siêu âm mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Một siêu âm trên giá phía mũi, xe quay tại chỗ để nhìn bốn phía. Con quay trên nắp vừa giúp quay đúng 90°, vừa cho biết góc của phía đang nhìn.
+
+```
+khi bắt đầu
+    đặt xaNhat = 0
+    đặt huong = 0
+    lặp lại 4 lần
+        nếu (khoảng cách > xaNhat) thì
+            đặt xaNhat = khoảng cách
+            đặt huong = góc quay
+        quay phải 90 độ
+    quay phải huong độ
+    đi tới (xaNhat - 10) cm
+```
+
+Mỗi phía: nếu số đo lớn hơn số lớn nhất đã nhớ thì nhớ số mới và góc của phía đó. Quay đủ 4 lần, xe về hướng cũ, quay tới góc đã nhớ rồi đi gần hết khoảng cách đã đo, chừa lại 10 cm.
+
+### Xe bám đuôi giữ khoảng cách
+
+`03-cam-bien-cham-khoang-cach/08-xe-bam-duoi` · sân `duong-cao-toc` · code mẫu đạt **3 sao** · 12 khối
+
+**Xe: Xe siêu âm mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Một siêu âm trên giá phía mũi nhìn vào đuôi xe trước. Con quay trên nắp cho biết xe đang lệch hướng bao nhiêu độ để tự chỉnh thẳng lại.
+
+```
+khi bắt đầu
+    lặp mãi
+        chạy bánh trái (((khoảng cách - 20) * 4) - góc quay) % bánh phải (((khoảng cách - 20) * 4) + góc quay) %
+```
+
+Mỗi vòng lặp đọc khoảng cách, lấy phần dư so với 20 cm nhân 4 làm tốc độ (%) cho cả hai bánh. Xa thì nhanh, gần thì chậm, gần quá thì số âm nên xe lùi. Phần trừ và cộng góc quay giữ xe chạy thẳng: xe lệch sang phải thì bánh trái chậm lại, bánh phải nhanh lên.
+
+### Tìm khe đỗ đủ rộng
+
+`03-cam-bien-cham-khoang-cach/09-khe-do-du-dai` · sân `bai-xe-doc` · code mẫu đạt **3 sao** · 13 khối
+
+**Xe: Xe siêu âm bên hông.** siêu âm trên giá phải; con quay trên nắp.
+
+Một siêu âm trên giá bên phải, nhìn vuông góc với đường chạy để quét dãy xe đỗ. Con quay trên nắp giữ xe chạy song song dãy xe và quay vào khe đúng 90°.
+
+```
+khi bắt đầu
+    đặt khe = 0
+    lặp đến khi (khe >= 25)
+        đi tới 5 cm
+        nếu (khoảng cách > 30) thì
+            thay đổi khe thêm 5
+        không thì
+            đặt khe = 0
+    đi lùi 4 cm
+    quay phải 90 độ
+    đi tới 30 cm
+```
+
+Đi từng bước 5 cm. Bên hông trống thì cộng 5 vào biến "khe", gặp xe thì đặt lại về 0. Đủ 25 cm trống liên tục là khe rộng: lùi 4 cm về giữa khe, quay phải rồi tiến vào.
+
 ## Chặng 4 · Cảm biến màu
 
 ### Dừng ở vạch đen
@@ -460,6 +582,24 @@ khi bắt đầu
 ```
 
 Biến đếm số vạch. Mỗi vạch: chờ ra nền trắng rồi chờ gặp đen, cộng 1. Đủ 4 thì dừng.
+
+### Qua hai ngã tư có đèn
+
+`03-cam-bien-mau/09-den-giao-thong` · sân `pho-hai-den` · code mẫu đạt **3 sao** · 5 khối
+
+**Xe: Xe một cảm biến màu dưới gầm.** mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Một cảm biến màu dưới gầm, giữa hai bánh, nằm đúng trên ô đèn khi xe dừng ở giữa ô. Con quay trên nắp giúp xe đi thẳng giữa làn đường.
+
+```
+khi bắt đầu
+    đi tới 40 cm
+    lặp lại 2 lần
+        chờ đến khi mắt giữa thấy GREEN
+        đi tới 70 cm
+```
+
+Đi 40 cm tới ô đèn thứ nhất. Sau đó hai lần: chờ tới khi ô dưới xe thành màu xanh lá rồi đi 70 cm. Lần thứ nhất đưa xe qua ngã tư tới ô đèn thứ hai, lần thứ hai đưa xe tới điểm đến.
 
 ### Phân loại màu: đỏ rẽ trái, xanh rẽ phải
 
@@ -1208,6 +1348,23 @@ khi bắt đầu
 
 Quay phải để nhìn dọc cầu, đi 2 phiến (50 cm); quay trái để nhìn lên, đi 2 phiến; quay phải lần nữa, đi 2 phiến tới phiến đá xanh. 6 khối, mỗi khối là một bước.
 
+### Lách qua quái vật tuần tra
+
+`08-thu-thach-co-ban/dungeon-3-quai-vat-tuan-tra` · sân `gears-dungeon-3` · code mẫu đạt **3 sao** · 7 khối
+
+**Xe: Xe siêu âm mũi.** siêu âm trên giá mũi; con quay trên nắp.
+
+Một siêu âm trên giá phía mũi nhìn thẳng ra trước. Từ ô xuất phát, nó thấy quái vật khi quái vật đứng giữa đường. Con quay trên nắp giúp xe đi thẳng.
+
+```
+khi bắt đầu
+    chờ đến khi (khoảng cách < 40)
+    chờ đến khi (khoảng cách > 40)
+    đi tới 100 cm
+```
+
+Chờ tới khi thấy quái vật chắn trước mặt, rồi chờ tới khi nó vừa đi khỏi. Lúc đó đường còn trống khoảng 5 giây, đủ để đi hết 100 cm.
+
 ### Hầm ngục: ô vàng mở cổng
 
 `08-thu-thach-co-ban/dungeon-4-o-vang-mo-cong` · sân `gears-dungeon-4` · code mẫu đạt **3 sao** · 7 khối
@@ -1300,6 +1457,25 @@ khi bắt đầu
 
 Mỗi cạnh là đi 50 cm rồi quay phải 90°. Lặp 4 lần thì xe đi hết vòng vuông, qua cả ba đồng xu và về đúng ô xuất phát, đúng hướng ban đầu.
 
+### Sáu đồng xu trên hình số 8
+
+`08-thu-thach-co-ban/loops-5b-hinh-so-8` · sân `gears-loops-5b` · code mẫu đạt **3 sao** · 5 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối "đi … cm" và "quay … độ" tự sửa hướng, tháo các cảm biến khác cho nhẹ.
+
+```
+khi bắt đầu
+    lặp lại 2 lần
+        lặp lại 4 lần
+            đi tới 50 cm
+            quay phải 90 độ
+        quay phải 180 độ
+```
+
+Vòng lặp trong đi hết một hình vuông. Vòng lặp ngoài làm việc đó hai lần, giữa hai lần quay 180° để hình vuông thứ hai nằm ở phía đối diện.
+
 ### Nhìn màu rồi chọn đường
 
 `08-thu-thach-co-ban/conditions-1-re-theo-mau` · sân `gears-conditions-1` · code mẫu đạt **3 sao** · 4 khối
@@ -1373,6 +1549,30 @@ khi bắt đầu
 ```
 
 Vẽ lại hầm ngục thành lưới ô, bỏ qua quái vật, cổng và đèn: lên 1 ô (30 cm), rẽ trái, sang 2 ô (60 cm) để vòng qua ô nứt, rẽ phải, lên 2 ô (60 cm) vào hộp xanh. Năm khối, đường ngắn nhất.
+
+### Xe nâng nam châm
+
+`08-thu-thach-co-ban/forklift-0-xe-nang-nam-cham` · sân `ben-cang` · code mẫu đạt **3 sao** · 10 khối
+
+**Xe: Xe nâng có nam châm điện.** con quay trên nắp.
+
+Thanh trượt ở mũi xe mang nam châm điện. Động cơ cổng C quay bánh răng đưa nam châm lên xuống, cổng D cấp điện cho nam châm. Con quay trên nắp giúp đi thẳng và quay đúng 90°.
+
+```
+khi bắt đầu
+    dongCoToi
+    đi tới 60 cm
+    dongCoToi
+    dongCo
+    dongCoToi
+    đi lùi 45 cm
+    quay phải 90 độ
+    đi tới 40 cm
+    dongCoToi
+    dungDongCo
+```
+
+Giơ nam châm lên, đi 60 cm cho nó tới ngay trên thùng, hạ xuống, bật nam châm rồi nâng thùng lên. Lùi, quay phải, đi 40 cm tới kho, hạ xuống và ngắt nam châm.
 
 ## Chặng 8 · Xe bánh mecanum
 
