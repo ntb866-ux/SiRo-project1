@@ -3846,6 +3846,160 @@ khi bắt đầu
 
 Khối "giao cây" nhận quãng đường làm tham số, gọi ba lần với ba con số. Giao xong cả ba chậu, xe mới vòng sang phải đẩy cửa trượt đóng lại.
 
+### Đưa vệ tinh lên quỹ đạo
+
+`13-luyen-de-wro/2025-e1-ve-tinh-len-quy-dao` · sân `wro-2025-quy-dao` · code mẫu đạt **3 sao** · 35 khối
+
+**Xe: Xe phóng vệ tinh: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa thấy vệ tinh trước khi lồng trùm lên.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    lặp lại 5 lần
+        đi tới 14 cm
+        đặt bậc = 0
+        nếu mắt giữa thấy RED thì
+            đặt bậc = 1
+        nếu mắt giữa thấy YELLOW thì
+            đặt bậc = 2
+        nếu mắt giữa thấy GREEN thì
+            đặt bậc = 3
+        nếu mắt giữa thấy BLUE thì
+            đặt bậc = 4
+        đặt đẩy = (22 * bậc)
+        nếu (bậc > 0) thì
+            đi tới 9 cm
+            quay động cơ C tới 0 độ, tốc độ 50 %
+            đi tới đẩy cm
+            quay động cơ C tới 80 độ, tốc độ 50 %
+            đi lùi đẩy cm
+            đi lùi 9 cm
+        đi lùi 14 cm
+        quay phải 90 độ
+        đi tới 25 cm
+        quay trái 90 độ
+```
+
+Biến "bậc" là số thứ tự quỹ đạo, bằng 0 khi chỗ đỗ trống. Quãng đẩy tính bằng 22 × bậc. Lùi đúng quãng vừa đẩy thì xe về lại hàng.
+
+### Dọn rác vũ trụ
+
+`13-luyen-de-wro/2025-e2-don-rac-vu-tru` · sân `wro-2025-rac-vu-tru` · code mẫu đạt **3 sao** · 18 khối
+
+**Xe: Xe dọn rác có lồng trên cánh tay.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C nâng hạ. Con quay giúp quay đúng hướng của từng mảnh rác.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 60 %
+    lấy rác (40; 70)
+    lấy rác (120; 55)
+    lấy rác (-90; 80)
+    định nghĩa khối lấy rác (góc, xa)
+        quay phải góc độ
+        đi tới (xa - 17) cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi (xa - 21) cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 4 cm
+        quay trái góc độ
+```
+
+Khối "lấy rác" nhận góc và khoảng cách. Góc −90 nghĩa là quay trái 90°. Sau mỗi lần gọi, xe về giữa trạm và nhìn lại hướng ban đầu.
+
+### Đưa mẫu đá Sao Hỏa về phòng thí nghiệm
+
+`13-luyen-de-wro/2025-j1-mau-da-sao-hoa` · sân `wro-2025-phong-thi-nghiem` · code mẫu đạt **3 sao** · 65 khối
+
+**Xe: Xe lấy mẫu: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa thấy mẫu đá trước khi lồng trùm lên.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đặt x = -30
+    đặt bên = 1
+    lặp lại 3 lần
+        lặp lại 2 lần
+            đi tới 14 cm
+            đặt ngang = 0
+            nếu mắt giữa thấy RED thì
+                đặt ngang = -1
+                đặt dọc = 1
+            nếu mắt giữa thấy YELLOW thì
+                đặt ngang = 1
+                đặt dọc = 1
+            nếu mắt giữa thấy GREEN thì
+                đặt ngang = -1
+                đặt dọc = -1
+            nếu mắt giữa thấy BLUE thì
+                đặt ngang = 1
+                đặt dọc = -1
+            nếu (ngang = 0) thì
+                đi lùi 14 cm
+            không thì
+                đi tới 9 cm
+                quay động cơ C tới 0 độ, tốc độ 50 %
+                đi lùi 23 cm
+                giao mẫu
+            quay phải 180 độ
+            đặt bên = (-1 * bên)
+        quay phải 90 độ
+        đi tới 30 cm
+        quay trái 90 độ
+        thay đổi x thêm 30
+    định nghĩa khối giao mẫu ()
+        quay phải (90 * bên) độ
+        đi tới ((75 * ngang) - x) cm
+        quay trái (90 * dọc) độ
+        đi tới 23 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 23 cm
+        quay phải (90 * dọc) độ
+        đi lùi ((75 * ngang) - x) cm
+        quay trái (90 * bên) độ
+```
+
+Màu đổi thành hai số "ngang" và "dọc". Khối "giao mẫu" dùng hai số đó để tính quãng đường và chiều quay, rồi quay về chỗ cũ. Biến "bên" cho biết xe đang nhìn lên hay nhìn xuống.
+
+### Chở nước cho nhà kính Sao Hỏa
+
+`13-luyen-de-wro/2025-j2-cho-nuoc-sao-hoa` · sân `wro-2025-tram-nuoc` · code mẫu đạt **3 sao** · 20 khối
+
+**Xe: Xe chở nước: nam châm điện và siêu âm.** siêu âm trên giá mũi; con quay trên nắp.
+
+Thanh trượt ở mũi mang nam châm điện, động cơ C đưa lên xuống, cổng D cấp điện cho nam châm. Siêu âm ở phía trên nhìn thấy thùng nước dưới chân tháp.
+
+```
+khi bắt đầu
+    quay động cơ C tới 590 độ, tốc độ 60 %
+    đặt tốc độ 60 %
+    lặp lại 2 lần
+        quay phải 90 độ
+        đặt xa = khoảng cách
+        đi tới xa cm
+        quay động cơ C tới 360 độ, tốc độ 60 %
+        chạy động cơ D ở 100 %
+        quay động cơ C tới 590 độ, tốc độ 60 %
+        đi lùi xa cm
+        quay phải 90 độ
+        đi tới 30 cm
+        quay động cơ C tới 370 độ, tốc độ 60 %
+        dừng động cơ D
+        chờ 0,5 giây
+        quay động cơ C tới 590 độ, tốc độ 60 %
+        đi lùi 30 cm
+```
+
+Mỗi vòng lặp chở một thùng: quay về phía tháp, đo và cất vào biến "xa", tới lấy, lùi đúng "xa", quay về phía bể, đặt. Hai vòng lặp quay đủ 360°.
+
 ### Nối dây loa cho sân khấu
 
 `13-luyen-de-wro/2026-e1-noi-day-loa` · sân `wro-2026-san-khau` · code mẫu đạt **3 sao** · 26 khối
