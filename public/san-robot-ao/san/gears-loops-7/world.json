@@ -1,0 +1,379 @@
+{
+  "worldName": "custom",
+  "tenSan": "Hai khung vuông",
+  "moTaSan": "Các ô 25 cm treo trên vực: ba cạnh của khung vuông 100 cm nối với ba cạnh của khung vuông 50 cm. Gốc tọa độ (0, 0) ở ô xuất phát.",
+  "options": {
+    "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+    "groundType": "box",
+    "imageScale": 1,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": false,
+    "groundFriction": 1,
+    "groundRestitution": 0,
+    "timer": "none",
+    "startPos": "center",
+    "objects": [
+      {
+        "type": "box",
+        "position": [
+          0,
+          25,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          50,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          75,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          100,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -25,
+          100,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -50,
+          100,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -75,
+          100,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -100,
+          100,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -100,
+          75,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -100,
+          50,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -100,
+          25,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -100,
+          0,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -100,
+          -25,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -100,
+          -50,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -125,
+          -50,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -150,
+          -50,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -150,
+          -25,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          -150,
+          0,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-loops-7/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      }
+    ]
+  }
+}
