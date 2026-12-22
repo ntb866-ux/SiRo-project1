@@ -1,0 +1,808 @@
+{
+  "tieuDe": "Dựng hai công viên mới",
+  "tieuDeEn": "Build two new parks",
+  "thuTu": 660,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Junior 2024. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2024-hai-cong-vien",
+  "anhBai": "san/wro-2024-hai-cong-vien/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -90,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -90,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hồ nước 1",
+          "tenEn": "lake 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hồ nước 2",
+          "tenEn": "lake 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 1",
+          "tenEn": "tree 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -30,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 2",
+          "tenEn": "tree 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            30,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 3",
+          "tenEn": "tree 3"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 4",
+          "tenEn": "tree 4"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -30,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hồ nước 1",
+          "tenEn": "lake 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hồ nước 2",
+          "tenEn": "lake 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -90,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 1",
+          "tenEn": "tree 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 2",
+          "tenEn": "tree 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 3",
+          "tenEn": "tree 3"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            30,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 4",
+          "tenEn": "tree 4"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hồ nước 1",
+          "tenEn": "lake 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -30,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hồ nước 2",
+          "tenEn": "lake 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -90,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 1",
+          "tenEn": "tree 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 2",
+          "tenEn": "tree 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            30,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 3",
+          "tenEn": "tree 3"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 4",
+          "tenEn": "tree 4"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hồ nước 1",
+          "tenEn": "lake 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            30,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "hồ nước 2",
+          "tenEn": "lake 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -90,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 1",
+          "tenEn": "tree 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 2",
+          "tenEn": "tree 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -30,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 3",
+          "tenEn": "tree 3"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            42,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây 4",
+          "tenEn": "tree 4"
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "cay0": {
+      "x": -90,
+      "y": -42,
+      "rong": 18,
+      "dai": 18,
+      "ten": "ô cây 0",
+      "tenEn": "tree square 0",
+      "an": true
+    },
+    "ho1": {
+      "x": -60,
+      "y": -42,
+      "rong": 18,
+      "dai": 18,
+      "ten": "ô hồ 1",
+      "tenEn": "lake square 1",
+      "an": true
+    },
+    "cay2": {
+      "x": -30,
+      "y": -42,
+      "rong": 18,
+      "dai": 18,
+      "ten": "ô cây 2",
+      "tenEn": "tree square 2",
+      "an": true
+    },
+    "cay3": {
+      "x": 0,
+      "y": -42,
+      "rong": 18,
+      "dai": 18,
+      "ten": "ô cây 3",
+      "tenEn": "tree square 3",
+      "an": true
+    },
+    "ho4": {
+      "x": 30,
+      "y": -42,
+      "rong": 18,
+      "dai": 18,
+      "ten": "ô hồ 4",
+      "tenEn": "lake square 4",
+      "an": true
+    },
+    "cay5": {
+      "x": 60,
+      "y": -42,
+      "rong": 18,
+      "dai": 18,
+      "ten": "ô cây 5",
+      "tenEn": "tree square 5",
+      "an": true
+    },
+    "tram": {
+      "x": 90,
+      "y": 0,
+      "rong": 20,
+      "dai": 20,
+      "ten": "trạm ở cuối lối đi",
+      "tenEn": "station at the end of the aisle",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": [
+        0,
+        1
+      ],
+      "vung": "ho1",
+      "diem": 8
+    },
+    {
+      "vatThe": [
+        0,
+        1
+      ],
+      "vung": "ho4",
+      "diem": 8
+    },
+    {
+      "vatThe": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "vung": "cay0",
+      "diem": 8
+    },
+    {
+      "vatThe": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "vung": "cay2",
+      "diem": 8
+    },
+    {
+      "vatThe": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "vung": "cay3",
+      "diem": 8
+    },
+    {
+      "vatThe": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "vung": "cay5",
+      "diem": 8
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Thành phố xây hai công viên **A** và **B**. Mỗi công viên cần **một hồ nước** và **hai cây xanh**. Sáu bộ phận đang xếp lẫn lộn ở hàng trên: **hai hồ** (xanh dương) và **bốn cây** (xanh lá). Mỗi lần bấm Chạy, chúng lại **đổi chỗ**.\n\nỞ hàng dưới, hồ đặt vào **ô xanh dương** (cột **1** và **4**), cây đặt vào **ô xanh lá** (cột **0, 2, 3, 5**). Mỗi bộ phận đúng ô được **8 điểm**. Hồ nào vào ô hồ nào cũng được, nhưng mỗi ô chỉ chứa **một** bộ phận.\n\n**Số đo**: sáu cột đánh số 0 đến 5, cách nhau **30 cm**. Xe đứng ở lối giữa, ngay cột 0. Hàng trên cách lối giữa **42 cm** về phía trước, hàng dưới cách **42 cm** về phía sau.\n\nXe có **cánh tay mang lồng** (động cơ cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Đi tới **16 cm** thì **cảm biến màu** nhìn rõ, đi thêm **9 cm** thì vật nằm trong lồng.\n\nThấy một cái cây, làm sao xe biết ô cây nào **còn trống**?",
+  "nguyenLi": "**Màu chưa đủ để quyết định.** Bốn cái cây giống hệt nhau nhưng phải vào bốn ô khác nhau. Xe cần thêm **trí nhớ**: đã trồng mấy cây rồi? Biến đếm **số cây** giữ thông tin đó. Cùng thấy màu xanh lá mà mỗi lần làm một khác, vì *trạng thái* bên trong đã khác. Máy bán nước tự động cũng vậy: nó nhớ đã nhận bao nhiêu tiền.\n\n**Danh sách là bảng tra.** Các ô cây 0, 2, 3, 5 không cách đều nên khó viết thành công thức. Ghi chúng vào danh sách, mục đầu tiên là **số 0**. Cây thứ mấy thì lấy mục thứ mấy. Trong toán học đó là một **hàm số cho bằng bảng**.\n\n**Quay bốn lần cùng chiều.** Lấy vật xong, xe quay phải 90° để đi ngang, quay phải 90° để đặt, rồi quay phải 90° hai lần nữa để về. Tổng là **360°**, xe lại nhìn lên. Độ dời là **30 × (chỗ − cột)**. Số âm thì xe tự lùi. Lúc về, xe nhìn sang trái nên cùng công thức đó đưa nó tới cột mới.\n\n**Vì sao thành phố cần hồ và cây?** Nước có **nhiệt dung riêng** lớn, nóng lên chậm. Lá cây thoát hơi nước, mà nước bay hơi thì **thu nhiệt**. Bê tông không làm được hai việc đó, nên khu ít cây nóng hơn hẳn: đó là hiệu ứng **đảo nhiệt đô thị**.\n\nNói với học sinh: người soát vé rạp phim có danh sách ghế trống. Khách tới thì đưa ghế đầu tiên còn trống, rồi gạch ghế đó đi.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 24,
+      "moTa": "Đặt đúng ít nhất ba bộ phận (24 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đặt đúng ít nhất ba bộ phận"
+    },
+    {
+      "moTa": "Đủ cả hai công viên",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 48,
+          "moTa": "Cả sáu bộ phận đúng ô (48 điểm)"
+        }
+      ]
+    },
+    {
+      "moTa": "Đủ cả hai công viên, có vòng lặp và biến đếm, xe về trạm ở cuối lối đi",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 48,
+          "moTa": "Cả sáu bộ phận đúng ô (48 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "math_change"
+          ],
+          "tenKhoi": "tăng biến",
+          "tenKhoiEn": "change variable"
+        },
+        {
+          "loai": "dungTrongVung",
+          "vung": "tram"
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Thử xếp bằng tay sáu tờ giấy màu. Gặp tờ xanh lá thứ ba, bạn đặt vào ô nào? Bạn đã phải nhớ điều gì?",
+    {
+      "noiDung": "Làm hai danh sách: **ô hồ** gồm 1, 4 và **ô cây** gồm 0, 2, 3, 5. Làm hai biến đếm **số hồ** và **số cây**, đều bắt đầu từ 0.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đi 16 rồi nhìn màu. Thấy xanh dương: **chỗ** = mục thứ *số hồ* của danh sách ô hồ, rồi tăng số hồ thêm 1. Không thì làm tương tự với cây.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đi 9, hạ lồng, lùi 25, quay phải 90, đi **30 × (chỗ − cột)**, quay phải 90, đi 25, giơ lồng, lùi 25. Tăng cột thêm 1, quay phải 90, đi **30 × (chỗ − cột)**, quay phải 90. Lặp 6 lần.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 300
+}

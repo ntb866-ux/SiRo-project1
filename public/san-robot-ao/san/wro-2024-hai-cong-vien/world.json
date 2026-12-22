@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Hai công viên mới",
+  "moTaSan": "Hàng trên có sáu bộ phận công viên: hai hồ nước màu xanh dương, bốn cây màu xanh lá. Hàng dưới là công viên A (cột 0, 1, 2) và công viên B (cột 3, 4, 5), mỗi công viên có ô hồ ở giữa, hai ô cây hai bên. Các cột cách nhau 30 cm. Sân 220 cm × 150 cm có tường.",
+  "options": {
+    "imageURL": "san-robot-ao/san/wro-2024-hai-cong-vien/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

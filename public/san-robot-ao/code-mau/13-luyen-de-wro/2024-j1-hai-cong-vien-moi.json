@@ -1,0 +1,234 @@
+{
+  "bai": "13-luyen-de-wro/2024-j1-hai-cong-vien-moi",
+  "tenXe": "Xe dựng công viên: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa phân biệt hồ với cây. Con quay giúp bốn lần quay 90° khép đúng một vòng.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#2e7d32"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "dsMoi",
+      "ô hồ"
+    ],
+    [
+      "dsThem",
+      "ô hồ",
+      1
+    ],
+    [
+      "dsThem",
+      "ô hồ",
+      4
+    ],
+    [
+      "dsMoi",
+      "ô cây"
+    ],
+    [
+      "dsThem",
+      "ô cây",
+      0
+    ],
+    [
+      "dsThem",
+      "ô cây",
+      2
+    ],
+    [
+      "dsThem",
+      "ô cây",
+      3
+    ],
+    [
+      "dsThem",
+      "ô cây",
+      5
+    ],
+    [
+      "datBien",
+      "cột",
+      0
+    ],
+    [
+      "datBien",
+      "số hồ",
+      0
+    ],
+    [
+      "datBien",
+      "số cây",
+      0
+    ],
+    [
+      "lap",
+      6,
+      [
+        [
+          "di",
+          16
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "BLUE"
+          ],
+          [
+            [
+              "datBien",
+              "chỗ",
+              [
+                "dsLay",
+                "ô hồ",
+                [
+                  "bien",
+                  "số hồ"
+                ]
+              ]
+            ],
+            [
+              "tangBien",
+              "số hồ",
+              1
+            ]
+          ],
+          [
+            [
+              "datBien",
+              "chỗ",
+              [
+                "dsLay",
+                "ô cây",
+                [
+                  "bien",
+                  "số cây"
+                ]
+              ]
+            ],
+            [
+              "tangBien",
+              "số cây",
+              1
+            ]
+          ]
+        ],
+        [
+          "di",
+          9
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          25
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          [
+            "*",
+            30,
+            [
+              "-",
+              [
+                "bien",
+                "chỗ"
+              ],
+              [
+                "bien",
+                "cột"
+              ]
+            ]
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          25
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          25
+        ],
+        [
+          "tangBien",
+          "cột",
+          1
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          [
+            "*",
+            30,
+            [
+              "-",
+              [
+                "bien",
+                "chỗ"
+              ],
+              [
+                "bien",
+                "cột"
+              ]
+            ]
+          ]
+        ],
+        [
+          "phai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Hai danh sách ghi các ô dành cho hồ và cho cây. Hai biến đếm cho biết lấy mục thứ mấy, nên hai vật cùng loại không bao giờ vào chung một ô.",
+  "sao": 3
+}

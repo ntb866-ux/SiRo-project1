@@ -1,0 +1,6 @@
+[
+  {"bai": "13-luyen-de-wro/2024-e1-thu-hoach-ca-chua", "ban": 0, "a": -90, "b": 38, "r": 265, "t": [0, -6], "xe": {"x": -40, "y": 8, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2024-e2-tuoi-rau-khat-nuoc", "ban": 0, "a": -84, "b": 38, "r": 260, "t": [-4, 2], "xe": {"x": -12, "y": 18, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2024-j1-hai-cong-vien-moi", "ban": 2, "a": -90, "b": 38, "r": 245, "t": [-14, -2], "xe": {"x": -30, "y": 4, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2024-j2-phu-xanh-khu-nha", "a": -75, "b": 42, "r": 250, "t": [2, 0], "xe": {"x": 20, "y": -55, "goc": 0}}
+]

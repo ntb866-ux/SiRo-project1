@@ -1,0 +1,352 @@
+{
+  "tieuDe": "Phủ xanh khu nhà",
+  "tieuDeEn": "Greening the houses",
+  "thuTu": 670,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Junior 2024. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2024-khu-nha",
+  "anhBai": "san/wro-2024-khu-nha/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -70,
+    "y": -55,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -70,
+        -35,
+        2.0
+      ],
+      "size": [
+        5.5,
+        5.5,
+        4
+      ],
+      "color": "#22A045",
+      "physicsOptions": {
+        "mass": 25,
+        "friction": 0.5,
+        "restitution": 0,
+        "dampLinear": 0.4,
+        "dampAngular": 0.8
+      },
+      "ten": "chậu cây 1",
+      "tenEn": "plant pot 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        -25,
+        -35,
+        2.0
+      ],
+      "size": [
+        5.5,
+        5.5,
+        4
+      ],
+      "color": "#22A045",
+      "physicsOptions": {
+        "mass": 25,
+        "friction": 0.5,
+        "restitution": 0,
+        "dampLinear": 0.4,
+        "dampAngular": 0.8
+      },
+      "ten": "chậu cây 2",
+      "tenEn": "plant pot 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        20,
+        -35,
+        2.0
+      ],
+      "size": [
+        5.5,
+        5.5,
+        4
+      ],
+      "color": "#22A045",
+      "physicsOptions": {
+        "mass": 25,
+        "friction": 0.5,
+        "restitution": 0,
+        "dampLinear": 0.4,
+        "dampAngular": 0.8
+      },
+      "ten": "chậu cây 3",
+      "tenEn": "plant pot 3"
+    },
+    {
+      "type": "box",
+      "position": [
+        47,
+        36,
+        3.5
+      ],
+      "size": [
+        26,
+        4,
+        7
+      ],
+      "color": "#F97316",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.4,
+        "dampAngular": 0.9
+      },
+      "ten": "cửa trượt",
+      "tenEn": "sliding door"
+    },
+    {
+      "type": "box",
+      "position": [
+        -70,
+        20,
+        11.0
+      ],
+      "size": [
+        20,
+        12,
+        22
+      ],
+      "color": "#D8B08C",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "chung cư 1",
+      "tenEn": "apartment block 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        -25,
+        40,
+        13.0
+      ],
+      "size": [
+        20,
+        12,
+        26
+      ],
+      "color": "#9DB4C0",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "chung cư 2",
+      "tenEn": "apartment block 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        -47.5,
+        -8,
+        2.5
+      ],
+      "size": [
+        2,
+        20,
+        5
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "hàng rào",
+      "tenEn": "fence"
+    },
+    {
+      "type": "box",
+      "position": [
+        7,
+        50,
+        5.0
+      ],
+      "size": [
+        2,
+        23,
+        10
+      ],
+      "color": "#F3E3C8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        33,
+        50,
+        5.0
+      ],
+      "size": [
+        2,
+        23,
+        10
+      ],
+      "color": "#F3E3C8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        20,
+        62.5,
+        5.0
+      ],
+      "size": [
+        28,
+        2,
+        10
+      ],
+      "color": "#F3E3C8",
+      "physicsOptions": "fixed"
+    }
+  ],
+  "vung": {
+    "san1": {
+      "x": -70,
+      "y": 0,
+      "rong": 18,
+      "dai": 18,
+      "ten": "sân chung cư 1",
+      "tenEn": "yard 1",
+      "an": true
+    },
+    "san2": {
+      "x": -25,
+      "y": 20,
+      "rong": 18,
+      "dai": 18,
+      "ten": "sân chung cư 2",
+      "tenEn": "yard 2",
+      "an": true
+    },
+    "nha": {
+      "x": 20,
+      "y": 50,
+      "rong": 24,
+      "dai": 23,
+      "ten": "trong nhà",
+      "tenEn": "inside the house",
+      "an": true
+    },
+    "khung": {
+      "x": 20,
+      "y": 36,
+      "rong": 9,
+      "dai": 6,
+      "ten": "khung cửa",
+      "tenEn": "doorway",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": 0,
+      "vung": "san1",
+      "diem": 10
+    },
+    {
+      "vatThe": 1,
+      "vung": "san2",
+      "diem": 10
+    },
+    {
+      "vatThe": 2,
+      "vung": "nha",
+      "diem": 10
+    },
+    {
+      "vatThe": 3,
+      "vung": "khung",
+      "diem": 10
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Ba ngôi nhà đang chờ **chậu cây xanh**. Hãy đẩy chậu 1 và chậu 2 vào **sân xám** trước hai chung cư, đẩy chậu 3 vào **trong nhà**. Sau đó **đóng cửa trượt** (màu cam) lại để giữ mát. Mỗi việc được **10 điểm**.\n\nĐừng làm xê dịch hai **chung cư** và **hàng rào** trắng.\n\n**Số đo**: ba cột cách nhau **45 cm**, xe đứng dưới cột 1. Tâm ba chậu cách trục bánh xe **20 cm**. Tính từ trục bánh xe lên tới tâm chỗ đặt: sân 1 là **55 cm**, sân 2 là **75 cm**, trong nhà là **104 cm**. Mũi xe ở trước trục bánh **13 cm**, nửa bề dày chậu khoảng **2,5 cm**.\n\n**Cửa trượt** dài **26 cm**, nằm bên phải lối vào. Đẩy vào **đầu bên phải** của cửa, theo hướng sang trái, cửa trượt **26 cm** là kín. Cửa cao hơn hàng xe **91 cm**. Đầu phải của cửa cách cột 3 là **40 cm**.\n\nViệc nào phải làm sau cùng? Vì sao?",
+  "nguyenLi": "**Khối có tham số.** Giao ba chậu là một việc làm ba lần, chỉ khác quãng đường. Khối *giao cây (quãng)* nhận con số đó từ ngoài vào, giống hàm f(x): cùng một quy tắc, x khác nhau thì kết quả khác nhau. Quãng = khoảng cách tới chỗ đặt − 13 − 2,5: được khoảng **40**, **60** và **89** cm.\n\n**Thứ tự quan trọng.** Đóng cửa trước thì chậu không vào được. Việc \"cây ở trong nhà\" là **điều kiện cần** của việc \"đóng cửa\". Kĩ sư vẽ các mối phụ thuộc như vậy thành sơ đồ trước khi lên lịch thi công.\n\n**Đẩy đúng trục.** Mũi xe đẩy vào đầu cửa, đường của lực đi qua **trọng tâm** nên cửa trượt thẳng. Đẩy lệch thì lực có cánh tay đòn, sinh ra **mômen** làm cửa xoay ngang. Đẩy chậu cây cũng vậy: mũi xe phải chạm đúng giữa chậu.\n\n**Cây làm mát nhà thế nào?** Tán lá che nắng, và lá **thoát hơi nước**. Mỗi gam nước bay hơi lấy đi khoảng **2400 J** nhiệt từ lá và không khí. Đóng cửa thì chặn **đối lưu**, không khí nóng bên ngoài không tràn vào.\n\nNói với học sinh: cất đồ ăn vào tủ lạnh rồi mới đóng cửa tủ. Không ai làm ngược lại, và cũng không ai quên bước đóng cửa.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 20,
+      "moTa": "Làm xong ít nhất hai việc (20 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Làm xong ít nhất hai việc"
+    },
+    {
+      "moTa": "Xong cả bốn việc, chung cư và hàng rào còn nguyên",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 40,
+          "moTa": "Ba chậu đúng chỗ, cửa đã đóng (40 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Xong cả bốn việc, có khối tự tạo, tối đa 17 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 40,
+          "moTa": "Ba chậu đúng chỗ, cửa đã đóng (40 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "tự tạo",
+          "tenKhoiEn": "your own block"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 17
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Giao chậu 1 trước: đi tới, lùi về, sang cột kế. Ba lần giao giống nhau ở đâu, khác nhau ở con số nào?",
+    {
+      "noiDung": "Sân 1 cách 55 cm. Chậu nằm trước mũi xe nên xe chỉ đi 55 − 13 − 2,5 ≈ **40**. Tính tương tự cho 75 và 104.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Khối **giao cây (quãng)**: đi quãng, lùi quãng, quay phải 90, đi 45, quay trái 90. Gọi ba lần với 40, 60, 89. Sau đó xe ở bên phải cột 3, cách **45 cm**.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đóng cửa: xe phải vòng ra bên phải cửa. Quay phải 90, đi 13, quay trái 90, đi 91, quay trái 90, rồi đi **31**. Mũi xe đi 5 cm thì chạm cửa, đẩy thêm 26 cm là kín.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 150
+}

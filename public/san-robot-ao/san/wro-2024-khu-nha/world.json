@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Khu nhà cần cây xanh",
+  "moTaSan": "Ba chậu cây ở hàng dưới, mỗi chậu thẳng cột với một ngôi nhà. Hai chung cư có sân xám phía trước. Ngôi nhà thứ ba có cửa trượt đang mở, cửa nằm bên phải lối vào. Sân 200 cm × 170 cm có tường.",
+  "options": {
+    "imageURL": "san-robot-ao/san/wro-2024-khu-nha/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

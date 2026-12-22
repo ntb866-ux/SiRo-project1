@@ -1,0 +1,882 @@
+{
+  "tieuDe": "Thu hoạch cà chua",
+  "tieuDeEn": "Tomato harvest",
+  "thuTu": 610,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2024. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2024-vuon-ca-chua",
+  "anhBai": "san/wro-2024-vuon-ca-chua/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -80,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -60,
+        49,
+        2.5
+      ],
+      "size": [
+        2,
+        14,
+        5
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "hàng rào 1",
+      "tenEn": "fence 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        -20,
+        49,
+        2.5
+      ],
+      "size": [
+        2,
+        14,
+        5
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "hàng rào 2",
+      "tenEn": "fence 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        20,
+        49,
+        2.5
+      ],
+      "size": [
+        2,
+        14,
+        5
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "hàng rào 3",
+      "tenEn": "fence 3"
+    },
+    {
+      "type": "model",
+      "position": [
+        -90,
+        80,
+        6.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/crops_cornStageD.glb",
+      "modelScale": 16,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -70,
+        80,
+        6.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/crops_cornStageD.glb",
+      "modelScale": 16,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -50,
+        80,
+        6.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/crops_cornStageD.glb",
+      "modelScale": 16,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -30,
+        80,
+        6.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/crops_cornStageD.glb",
+      "modelScale": 16,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -10,
+        80,
+        6.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/crops_cornStageD.glb",
+      "modelScale": 16,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        10,
+        80,
+        6.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/crops_cornStageD.glb",
+      "modelScale": 16,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        30,
+        80,
+        6.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/crops_cornStageD.glb",
+      "modelScale": 16,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        50,
+        80,
+        6.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/crops_cornStageD.glb",
+      "modelScale": 16,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        70,
+        80,
+        6.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/crops_cornStageD.glb",
+      "modelScale": 16,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -80,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 1",
+          "tenEn": "ripe tomato 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 2",
+          "tenEn": "ripe tomato 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -40,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả hỏng 1",
+          "tenEn": "spoiled tomato 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            40,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả hỏng 2",
+          "tenEn": "spoiled tomato 2"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -40,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 1",
+          "tenEn": "ripe tomato 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 2",
+          "tenEn": "ripe tomato 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -80,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả hỏng 1",
+          "tenEn": "spoiled tomato 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            40,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả hỏng 2",
+          "tenEn": "spoiled tomato 2"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -80,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 1",
+          "tenEn": "ripe tomato 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -40,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 2",
+          "tenEn": "ripe tomato 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả hỏng 1",
+          "tenEn": "spoiled tomato 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            40,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả hỏng 2",
+          "tenEn": "spoiled tomato 2"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -40,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 1",
+          "tenEn": "ripe tomato 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            40,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 2",
+          "tenEn": "ripe tomato 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -80,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả hỏng 1",
+          "tenEn": "spoiled tomato 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả hỏng 2",
+          "tenEn": "spoiled tomato 2"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 1",
+          "tenEn": "ripe tomato 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            40,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả chín 2",
+          "tenEn": "ripe tomato 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -80,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả hỏng 1",
+          "tenEn": "spoiled tomato 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -40,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "quả hỏng 2",
+          "tenEn": "spoiled tomato 2"
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "cho": {
+      "x": -20,
+      "y": -38,
+      "rong": 158,
+      "dai": 20,
+      "ten": "chợ (dải đỏ)",
+      "tenEn": "market (red strip)",
+      "an": true
+    },
+    "u": {
+      "x": -20,
+      "y": -70,
+      "rong": 158,
+      "dai": 20,
+      "ten": "hố ủ phân (dải nâu)",
+      "tenEn": "compost (brown strip)",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": [
+        12,
+        13
+      ],
+      "vung": "cho",
+      "diem": 10
+    },
+    {
+      "vatThe": [
+        14,
+        15
+      ],
+      "vung": "u",
+      "diem": 10
+    },
+    {
+      "vatThe": [
+        12,
+        13
+      ],
+      "vung": "u",
+      "diem": -5
+    },
+    {
+      "vatThe": [
+        14,
+        15
+      ],
+      "vung": "cho",
+      "diem": -5
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Vườn cà chua đến ngày hái! Quả **đỏ** đã chín, hãy mang ra **chợ** (dải đỏ). Quả **vàng** bị hỏng, hãy bỏ vào **hố ủ phân** (dải nâu) để làm phân bón.\n\nMỗi quả đúng chỗ được **10 điểm**, nhầm chỗ bị **trừ 5 điểm**. Mỗi lần bấm Chạy, các quả lại **đổi chỗ**, nên xe phải tự nhìn màu.\n\n**Số đo**: bốn cột cách nhau **40 cm**. Xe đứng ở lối đi, ngay cột đầu tiên. Hàng quả ở phía trước, cách xe **45 cm**. Phía sau, chợ cách lối đi **38 cm**, hố ủ phân cách **70 cm**.\n\nXe có **cánh tay mang lồng** (động cơ cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** nhìn rõ quả khi xe đi tới **19 cm**. Đi thêm **9 cm** thì quả nằm gọn trong lồng.",
+  "nguyenLi": "**Một câu hỏi, hai con đường.** Khối \"nếu … không thì\" hỏi: có thấy màu đỏ không? Có thì đi quãng ngắn, không thì đi quãng dài. Mọi việc khác giống hệt nhau, nên chỉ **một con số** cần thay đổi. Cất con số đó vào biến **xa** rồi dùng hai lần: lúc đi và lúc lùi về.\n\n**Vì sao trừ 17?** Quả nằm trong lồng, trước trục bánh 17 cm. Muốn quả tới chợ cách 38 cm thì xe chỉ đi 38 − 17 = **21 cm**. Tới hố ủ phân: 70 − 17 = **53 cm**.\n\n**Cảm biến màu** chiếu ánh sáng trắng rồi đo phần dội về. Vỏ cà chua chín có chất **lycopene**, hấp thụ ánh sáng lục và lam, chỉ phản xạ ánh sáng đỏ. Quả vàng phản xạ cả đỏ lẫn lục, nên cảm biến phân biệt được.\n\n**Quả hỏng có vô ích không?** Trong hố ủ, vi khuẩn và nấm **phân huỷ** quả thành chất khoáng cho cây. Chúng toả nhiệt khi làm việc, nên giữa đống ủ có thể nóng 50–60 °C.\n\nNói với học sinh: phân loại rác cũng vậy. Cầm một món lên, bạn hỏi đúng một câu \"có tái chế được không?\", rồi mới chọn thùng.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 20,
+      "moTa": "Được ít nhất 20 điểm"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Được ít nhất 20 điểm"
+    },
+    {
+      "moTa": "Cả bốn quả đúng chỗ, hàng rào còn nguyên",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 40,
+          "moTa": "Cả bốn quả đúng chỗ (40 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Cả bốn quả đúng chỗ, có vòng lặp, tối đa 18 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 40,
+          "moTa": "Cả bốn quả đúng chỗ (40 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 18
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm một quả trước. Mang quả đỏ và mang quả vàng khác nhau ở đúng một chỗ, đó là chỗ nào?",
+    {
+      "noiDung": "Lấy quả: giơ lồng, đi 19, nhìn màu, đi 9, hạ lồng, lùi 28. Rồi quay phải 180 để nhìn về phía chợ.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Nhìn màu xong thì ghi nhớ: **nếu** thấy đỏ, đặt **xa** = 21, **không thì** đặt **xa** = 53. Sau đó đi **xa**, giơ lồng, lùi **xa**.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Sang cột kế: quay trái 90, đi 40, quay trái 90. Xe lại nhìn về hàng quả. **Lặp 4 lần** tất cả các bước.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 240
+}
