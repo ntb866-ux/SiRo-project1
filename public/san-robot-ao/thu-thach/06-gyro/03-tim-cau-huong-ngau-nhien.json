@@ -1,0 +1,532 @@
+{
+  "tieuDe": "Tìm cây cầu bị giấu hướng",
+  "tieuDeEn": "Find the hidden bridge",
+  "thuTu": 30,
+  "nguonGoc": "Chuyển từ thử thách GEARS \"Gyro: Random Direction\" (GPL v3).",
+  "san": "gears-gyro-random",
+  "anhBai": "san/gears-gyro-random/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "khoangCach",
+    "quayThan"
+  ],
+  "hienTiaDo": true,
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "dayVuc": -15,
+  "khungNhin": {
+    "x": 0,
+    "y": 0,
+    "rong": 270,
+    "dai": 270
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            67.61,
+            18.12,
+            -5.15
+          ],
+          "size": [
+            36,
+            110,
+            10
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            75,
+            0
+          ],
+          "color": "#B08D57",
+          "physicsOptions": {
+            "friction": 1
+          },
+          "receiveShadows": true,
+          "castShadows": false
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            86.93,
+            23.29,
+            -0.08
+          ],
+          "size": [
+            0.1,
+            24
+          ],
+          "color": "#22C55E",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            113.98,
+            30.54,
+            5
+          ],
+          "size": [
+            60,
+            6,
+            20
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            75,
+            0
+          ],
+          "color": "#C62828",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 86.93,
+          "y": 23.29
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            65.78,
+            -23.94,
+            -5.15
+          ],
+          "size": [
+            36,
+            110,
+            10
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            110,
+            0
+          ],
+          "color": "#B08D57",
+          "physicsOptions": {
+            "friction": 1
+          },
+          "receiveShadows": true,
+          "castShadows": false
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            84.57,
+            -30.78,
+            -0.08
+          ],
+          "size": [
+            0.1,
+            24
+          ],
+          "color": "#22C55E",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            110.88,
+            -40.36,
+            5
+          ],
+          "size": [
+            60,
+            6,
+            20
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            110,
+            0
+          ],
+          "color": "#C62828",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 84.57,
+          "y": -30.78
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            40.15,
+            -57.34,
+            -5.15
+          ],
+          "size": [
+            36,
+            110,
+            10
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            145,
+            0
+          ],
+          "color": "#B08D57",
+          "physicsOptions": {
+            "friction": 1
+          },
+          "receiveShadows": true,
+          "castShadows": false
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            51.62,
+            -73.72,
+            -0.08
+          ],
+          "size": [
+            0.1,
+            24
+          ],
+          "color": "#22C55E",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            67.68,
+            -96.66,
+            5
+          ],
+          "size": [
+            60,
+            6,
+            20
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            145,
+            0
+          ],
+          "color": "#C62828",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 51.62,
+          "y": -73.72
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -23.94,
+            -65.78,
+            -5.15
+          ],
+          "size": [
+            36,
+            110,
+            10
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            200,
+            0
+          ],
+          "color": "#B08D57",
+          "physicsOptions": {
+            "friction": 1
+          },
+          "receiveShadows": true,
+          "castShadows": false
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -30.78,
+            -84.57,
+            -0.08
+          ],
+          "size": [
+            0.1,
+            24
+          ],
+          "color": "#22C55E",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -40.36,
+            -110.88,
+            5
+          ],
+          "size": [
+            60,
+            6,
+            20
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            200,
+            0
+          ],
+          "color": "#C62828",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -30.78,
+          "y": -84.57
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -57.34,
+            -40.15,
+            -5.15
+          ],
+          "size": [
+            36,
+            110,
+            10
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            235,
+            0
+          ],
+          "color": "#B08D57",
+          "physicsOptions": {
+            "friction": 1
+          },
+          "receiveShadows": true,
+          "castShadows": false
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -73.72,
+            -51.62,
+            -0.08
+          ],
+          "size": [
+            0.1,
+            24
+          ],
+          "color": "#22C55E",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -96.66,
+            -67.68,
+            5
+          ],
+          "size": [
+            60,
+            6,
+            20
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            235,
+            0
+          ],
+          "color": "#C62828",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -73.72,
+          "y": -51.62
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -65.78,
+            23.94,
+            -5.15
+          ],
+          "size": [
+            36,
+            110,
+            10
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            290,
+            0
+          ],
+          "color": "#B08D57",
+          "physicsOptions": {
+            "friction": 1
+          },
+          "receiveShadows": true,
+          "castShadows": false
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -84.57,
+            30.78,
+            -0.08
+          ],
+          "size": [
+            0.1,
+            24
+          ],
+          "color": "#22C55E",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -110.88,
+            40.36,
+            5
+          ],
+          "size": [
+            60,
+            6,
+            20
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            290,
+            0
+          ],
+          "color": "#C62828",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -84.57,
+          "y": 30.78
+        }
+      }
+    }
+  ],
+  "vung": {
+    "dich": {
+      "x": 0,
+      "y": 90,
+      "rong": 24,
+      "dai": 24,
+      "ten": "vòng tròn xanh cuối cầu",
+      "tenEn": "green circle at the end of the bridge",
+      "an": true
+    }
+  },
+  "deBai": "Robot đứng giữa một cái đài treo trên vực. Có **một cây cầu hẹp** dẫn ra ngoài, cuối cầu có một **bức tường đỏ** rộng **60 cm**. Mỗi lần bấm Chạy, cầu nằm ở một **hướng khác**, không bao giờ nằm ngay trước mặt robot.\n\nHãy cho robot quay tìm bức tường bằng **cảm biến khoảng cách**, ngắm cho **thật chính giữa** tường, rồi đi tới **90 cm** để dừng trong vòng tròn xanh.\n\nCầu chỉ rộng **36 cm**. Dừng quay ngay khi vừa thấy tường thì mũi robot mới chỉ vào **mép** tường, robot sẽ đi lệch và rơi.",
+  "nguyenLi": "Bức tường rộng nên robot \"thấy\" nó trong cả một khoảng góc. Từ tâm đài, tường ở xa 115 cm và rộng 60 cm, mép tường lệch khỏi tâm tường một góc α với tan α = 30 : 115, tức khoảng 15°. Chùm siêu âm lại tỏa rộng như ánh đèn pin nên robot còn thấy mép tường sớm hơn vài độ nữa.\n\nBức tường và chùm tia đều **đối xứng**, nên góc lúc bắt đầu thấy (a) và góc lúc vừa hết thấy (b) nằm cách đều hai bên hướng của tâm tường. Hướng cần tìm là **trung bình cộng** (a + b) : 2, tức đường phân giác của góc quét. Con quay cho biết a và b. Đang ở góc b, robot chỉ cần quay ngược lại một nửa góc quét: (b − a) : 2.\n\nVì sao phải ngắm chuẩn? Lệch α độ thì sau quãng đường d robot lệch ngang d·sin α. Đi 90 cm mà lệch 15° là lệch hơn 23 cm, trong khi từ giữa cầu ra mép chỉ có 18 cm.\n\nNói với học sinh: nhắm mắt và quơ tay tìm cái tủ. Bạn ghi nhớ lúc tay vừa chạm tủ và lúc tay vừa rời tủ, giữa hai chỗ đó chính là tâm tủ.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng trong vòng tròn xanh ở cuối cầu"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Qua cầu và dừng trong vòng tròn xanh"
+    },
+    {
+      "moTa": "Dùng góc quay của con quay, không chạm tường",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_goc_quay",
+          "tenKhoi": "góc quay đo bởi con quay"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 8 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 8
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Bật \"Hiện tia đo\" và cho robot quay chậm. Lúc cảm biến vừa thấy tường, mũi robot đã chỉ đúng vào tường chưa?",
+    {
+      "noiDung": "Quay chậm sang phải. **Chờ đến khi** khoảng cách < 150 thì ghi góc quay vào biến **a**. Tiếp tục **chờ đến khi** khoảng cách > 150 thì dừng. Tâm tường nằm giữa hai góc đó.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 8 khối: đặt tốc độ 15; xoay phải; chờ khoảng cách < 150; đặt a = góc quay; chờ khoảng cách > 150; dừng; **quay trái (góc quay − a) : 2**; đi tới 90.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}

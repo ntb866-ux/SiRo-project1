@@ -1,0 +1,56 @@
+{
+  "bai": "08-thu-thach-co-ban/loops-7-hai-khung-vuong",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#c2185b"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          100
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          50
+        ],
+        [
+          "phai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Vòng lặp đầu đi ba cạnh 100 cm và rẽ trái. Lần rẽ cuối bị thừa nên có một khối quay phải bù lại. Vòng lặp sau đi ba cạnh 50 cm và rẽ phải, kết thúc trên ô xanh.",
+  "sao": 3
+}
