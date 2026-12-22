@@ -65,6 +65,8 @@
     .then(() => napScript('cam-bien.js'))
     .then(() => napScript('net-ve.js'))
     .then(() => napScript('vat-li-san.js'))
+    .then(() => napScript('dong-nuoc.js'))
+    .then(() => napScript('gap-nhau.js'))
     .then(() => napScript('bay-roi.js'))
     .then(() => napScript('code-mau.js'))
     .then(() => napScript('chia-vung.js'))
