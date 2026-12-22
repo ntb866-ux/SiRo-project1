@@ -1,0 +1,270 @@
+{
+  "tieuDe": "Quay kim giải mã",
+  "tieuDeEn": "Turn the decoder pointer",
+  "thuTu": 30,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề MakeX Starter 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "makex-2026-kim-giai-ma",
+  "anhBai": "san/makex-2026-kim-giai-ma/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -29.46,
+    "y": 3.99,
+    "goc": 50
+  },
+  "vatThe": [
+    {
+      "type": "compound",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "ten": "kim giải mã",
+      "tenEn": "decoder pointer",
+      "objects": [
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            0,
+            0.5
+          ],
+          "size": [
+            1,
+            5
+          ],
+          "color": "#475569",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 0.5,
+            "restitution": 0
+          }
+        },
+        {
+          "type": "hinge",
+          "position": [
+            0,
+            0,
+            3
+          ],
+          "size": [
+            2,
+            1,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "hide": true,
+          "physicsOptions": false,
+          "objects": [
+            {
+              "type": "compound",
+              "objects": [
+                {
+                  "type": "box",
+                  "position": [
+                    0,
+                    12.0,
+                    0
+                  ],
+                  "size": [
+                    2,
+                    26,
+                    3.4
+                  ],
+                  "color": "#EA580C",
+                  "physicsOptions": {
+                    "mass": 60,
+                    "friction": 0.2,
+                    "restitution": 0,
+                    "dampLinear": 0.95,
+                    "dampAngular": 0.99999
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -29.46,
+            3.99,
+            0.05
+          ],
+          "size": [
+            8,
+            8,
+            0.1
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thẻ đỏ",
+          "tenEn": "red tag"
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 12.0,
+          "y": 0.0
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -29.46,
+            3.99,
+            0.05
+          ],
+          "size": [
+            8,
+            8,
+            0.1
+          ],
+          "color": "#16C016",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thẻ xanh lá",
+          "tenEn": "green tag"
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 0.0,
+          "y": -12.0
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -29.46,
+            3.99,
+            0.05
+          ],
+          "size": [
+            8,
+            8,
+            0.1
+          ],
+          "color": "#2563EB",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "thẻ xanh dương",
+          "tenEn": "blue tag"
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -12.0,
+          "y": -0.0
+        }
+      }
+    }
+  ],
+  "vung": {
+    "dich": {
+      "x": 12.0,
+      "y": 0.0,
+      "rong": 5,
+      "dai": 5,
+      "ten": "góc ghi trên thẻ",
+      "tenEn": "angle on the tag",
+      "an": true
+    }
+  },
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "quayThan",
+    "thoiGian"
+  ],
+  "deBai": "Trạm thu tín hiệu có một **kim cam** quay quanh trục ở tâm sân, lúc đầu chỉ **0°** (hướng lên trên). Xe đang đứng trên một **thẻ màu**. Hãy đọc thẻ rồi đẩy kim quay **theo chiều kim đồng hồ** tới đúng góc:\n\n**đỏ** là **90°**, **xanh lá** là **180°**, **xanh dương** là **270°**. Mỗi lần bấm Chạy, thẻ lại **đổi màu**.\n\n**Số đo**: đi thẳng **20 cm** thì mũi xe **vừa chạm** kim. Lúc đó xe nằm trên **vòng tròn vàng** bán kính **22 cm** và hướng xe **tiếp xúc** với vòng tròn. Chạy tiếp theo vòng tròn thì mũi xe đẩy kim quay theo.\n\nHai bánh xe cách nhau **11,4 cm**, xe chạy vòng về bên phải. Bánh nào phải chạy nhanh hơn, và nhanh gấp mấy lần?\n\nKim chỉ được lệch khoảng **10°**. Đẩy xong nhớ **lùi xe ra** để không chạm kim.",
+  "nguyenLi": "**Hai bánh đi hai vòng tròn đồng tâm.** Xe chạy trên vòng bán kính 22 cm. Bánh trái ở phía ngoài đi vòng bán kính 22 + 5,7 = 27,7 cm. Bánh phải ở phía trong đi vòng bán kính 22 − 5,7 = 16,3 cm. Hai bánh đi hết vòng trong cùng thời gian, nên tốc độ tỉ lệ với bán kính: 27,7 : 16,3 = **1,7**. Đặt bánh trái 34 %, bánh phải 20 % là đúng tỉ số đó.\n\n**Xe quay bao nhiêu, kim quay bấy nhiêu.** Trên đường tròn, hướng xe luôn vuông góc với bán kính (**tiếp tuyến**). Bán kính quay 90° thì hướng xe cũng quay 90°. Vì vậy con quay hồi chuyển trên xe đo được luôn góc của kim, dù xe không nhìn thấy kim.\n\n**Quán tính.** Ra lệnh dừng rồi, kim và xe còn trôi thêm một chút. Muốn dừng ở 90° thì ra lệnh sớm vài độ.\n\n**Độ dài cung** xe đi: π × 22 × góc : 180. Góc 90° là 34,6 cm, góc 270° là 103,7 cm.\n\nNói với học sinh: hai bạn nắm tay đi vòng quanh cột cờ. Bạn phía ngoài phải bước nhanh hơn thì hai người mới thẳng hàng.",
+  "mucTieu": [
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 0,
+      "vung": "dich",
+      "moTa": "Kim chỉ đúng góc ghi trên thẻ"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Kim chỉ đúng góc ghi trên thẻ"
+    },
+    {
+      "moTa": "Kim chỉ đúng góc, xe không chạm tường, xong trong 45 giây",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 45
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng khối đọc góc quay và biến, tối đa 14 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_goc_quay"
+          ],
+          "tenKhoi": "góc quay",
+          "tenKhoiEn": "heading angle"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "a variable"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 14
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Có hai việc: đổi màu thẻ thành một góc, rồi quay kim tới góc đó. Làm việc thứ hai trước với góc 90°.",
+    {
+      "noiDung": "Đi 20, đặt lại góc quay về 0, cho bánh trái chạy **34 %**, bánh phải **20 %**. Xe chạy vòng và đẩy kim. Khi nào thì dừng?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Dùng khối **chờ đến khi góc quay > góc − 5**, rồi dừng, rồi lùi 15.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đầu chương trình: nếu thấy đỏ thì đặt **góc** = 90; không thì nếu thấy xanh lá, đặt góc = 180; không thì góc = 270.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 90
+}
