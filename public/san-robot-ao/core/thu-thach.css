@@ -155,3 +155,16 @@ body.sra-dang-chia .panels > .panel { pointer-events: none; }
 #sraKhung .sra-code-mau.dang-dung { background: #ecfdf3; border-left: solid 4px var(--sra-dat); }
 #sraKhung .sra-code-mau details { background: #fff; margin-top: 6px; }
 body.sra-xe-mau #sraKhung .sra-chon-robot { display: none; }
+
+/* Nút trên xe, bấm được lúc chương trình đang chạy (core/nut-bam.js) */
+.sra-nut-tren-xe {
+  position: absolute; right: 12px; bottom: 56px; z-index: 6;
+  display: flex; align-items: center; gap: 10px; padding: 8px 18px 8px 8px;
+  border: solid 1px var(--sra-vien); border-radius: 999px; background: #fff; color: var(--sra-chinh);
+  font: inherit; font-size: 15px; font-weight: bold; cursor: pointer; touch-action: none; user-select: none;
+}
+.sra-nut-tren-xe[hidden] { display: none; }
+.sra-nut-tren-xe .mat { width: 34px; height: 34px; border-radius: 50%; background: var(--sra-chinh); }
+.sra-nut-tren-xe:disabled { color: var(--sra-phu); cursor: default; }
+.sra-nut-tren-xe:disabled .mat { background: var(--sra-vien); }
+.sra-nut-tren-xe.nhan .mat { background: var(--sra-dat); transform: scale(0.85); }

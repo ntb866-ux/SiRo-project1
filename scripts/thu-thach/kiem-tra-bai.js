@@ -237,7 +237,7 @@ function xml(ds) {
       for (const bt of ds) lan.push({ ...ca, bt });
     }
     for (const ca of lan) {
-      await page.evaluate((bt) => { SRA.bienTheCoDinh = bt; }, ca.bt);
+      await page.evaluate(([bt, kb]) => { SRA.bienTheCoDinh = bt; SRA.nutBam.kichBan = kb; }, [ca.bt, ca.bamNut || null]);
       await page.evaluate((x) => {
         blockly.workspace.clear();
         blockly.loadXmlText(x);

@@ -36,7 +36,7 @@
   //   ['dongCo', cổng, %] chạy động cơ ở cổng (bật nam châm), ['dongCoToi', cổng, %, độ] quay tới góc, ['dungDongCo', cổng]
   //   ['dsChen', tên, giá trị] chèn vào đầu danh sách, ['dsLap', tên, số mục, giá trị] danh sách gồm nhiều mục giống nhau,
   //   ['dsDat', tên, vị trí, giá trị] thay mục ở vị trí đó (mục đầu tiên là số 0)
-  // Giá trị: số, ['ngauNhien', từ, đến] số nguyên ngẫu nhiên, ['dsLay', tên, vị trí] mục của danh sách, ['kc'] khoảng cách siêu âm, ['cham'] đang chạm, ['goc'] góc quay,
+  // Giá trị: số, ['ngauNhien', từ, đến] số nguyên ngẫu nhiên, ['dsLay', tên, vị trí] mục của danh sách, ['kc'] khoảng cách siêu âm, ['cham'] đang chạm, ['nut'] nút trên xe đang được bấm, ['goc'] góc quay,
   //   ['sang', 'GIUA'|'TRAI'|'PHAI'] độ sáng phản xạ, ['mau', vị trí, 'BLACK'|…] thấy màu,
   //   ['dh'] đồng hồ (giây), ['bien', tên], ['<'|'>'|'=', a, b], ['+'|'-'|'*'|'/', a, b], ['va'|'hoac', a, b], ['khong', a]
   function xml(ds) {
@@ -64,6 +64,7 @@
       switch (v[0]) {
         case 'kc': return '<block type="sra_khoang_cach">' + truongCong('khoangCach') + '</block>';
         case 'cham': return '<block type="sra_dang_cham">' + truongCong('cham') + '</block>';
+        case 'nut': return '<block type="sra_nut_bam"></block>';
         case 'goc': return '<block type="sra_goc_quay">' + truongCong('gyro') + '</block>';
         case 'sang': return '<block type="sra_do_sang"><field name="CAM_BIEN">' + (v[1] || 'GIUA') + '</field></block>';
         case 'mau': return '<block type="sra_mau_thay"><field name="CAM_BIEN">' + (v[1] || 'GIUA') + '</field><field name="color">' + v[2] + '</field></block>';

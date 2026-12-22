@@ -1,0 +1,98 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/07-xe-thang-nghe-nut-bam",
+  "tenXe": "Xe thang",
+  "giaiThichXe": "Cánh tay một đốt làm thang, motor ở cổng C. Con quay giữ cho xe chạy thẳng. Nút bấm có sẵn trên bộ điều khiển.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": null
+    },
+    "son": {
+      "khung": "#f9a825"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "goi",
+      "đợi bấm"
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      60
+    ],
+    [
+      "goi",
+      "đợi bấm"
+    ],
+    [
+      "chay"
+    ],
+    [
+      "goi",
+      "đợi bấm"
+    ],
+    [
+      "dung"
+    ],
+    [
+      "goi",
+      "đợi bấm"
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      0
+    ],
+    [
+      "dinhNghia",
+      "đợi bấm",
+      [
+        [
+          "cho",
+          [
+            "khong",
+            [
+              "nut"
+            ]
+          ]
+        ],
+        [
+          "cho",
+          [
+            "nut"
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"đợi bấm\" chờ nút thả ra rồi mới chờ bấm, nên mỗi lần bấm chỉ được tính một lần. Bốn việc xen giữa bốn lần đợi.",
+  "bamNut": [
+    {
+      "dungYen": 1
+    },
+    {
+      "dungYen": 1.5
+    },
+    {
+      "vung": "den"
+    },
+    {
+      "dungYen": 1
+    }
+  ],
+  "sao": 3
+}

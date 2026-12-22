@@ -2,7 +2,7 @@
   "thuTu": 110,
   "ten": "Chặng 9 · Nhiệm vụ thám hiểm và cứu hộ",
   "tenEn": "Stage 9 · Exploration and rescue missions",
-  "moTa": "Sáu nhiệm vụ có cốt truyện: robot hút bụi, khảo sát tòa nhà sập, lấy mẫu băng trên sao Hỏa, tìm đường vòng khi đường sạt lở, chạy một vòng đường đua, tự lái trong hang ngầm tìm ba lô cứu hộ. Bài cuối ghép mọi thứ đã học: vòng lặp, rẽ nhánh, hai cảm biến và bút vẽ.",
-  "moTaEn": "Six story missions: robot vacuum, inspect collapsed buildings, collect ice on Mars, detour around a landslide, one lap of a track, drive alone through a cave to find a rescue backpack. The last one combines everything: loops, decisions, two sensors and the pen.",
+  "moTa": "Các nhiệm vụ có cốt truyện: xe thang nghe nút bấm, robot hút bụi, khảo sát tòa nhà sập, lấy mẫu băng trên sao Hỏa, tìm đường vòng khi đường sạt lở, robot nhờ người giúp, dọn đường sau bão, đi theo la bàn, chạy một vòng đường đua, tự lái trong hang ngầm tìm ba lô cứu hộ. Bài cuối ghép mọi thứ đã học: vòng lặp, rẽ nhánh, hai cảm biến và bút vẽ.",
+  "moTaEn": "Story missions: a ladder truck that listens to a button, robot vacuum, inspect collapsed buildings, collect ice on Mars, detour around a landslide, a robot that asks for help, clear the road after a storm, steer by compass, one lap of a track, drive alone through a cave to find a rescue backpack. The last one combines everything: loops, decisions, two sensors and the pen.",
   "moKhoaTuanTu": false
 }

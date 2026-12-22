@@ -1,0 +1,83 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/08-robot-nho-nguoi-giup",
+  "tenXe": "Xe mang thuốc",
+  "giaiThichXe": "Siêu âm ở mũi để thấy thùng, cảm biến màu dưới gầm để thấy tấm thảm xanh dương, con quay giữ hướng.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "loai": "sieuAm",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 4
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#00897b"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapDen",
+      [
+        "mau",
+        "GIUA",
+        "BLUE"
+      ],
+      [
+        [
+          "neu",
+          [
+            "<",
+            [
+              "kc"
+            ],
+            15
+          ],
+          [
+            [
+              "dung"
+            ],
+            [
+              "cho",
+              [
+                "nut"
+              ]
+            ]
+          ],
+          [
+            [
+              "chay"
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Vòng lặp hỏi liên tục: đã tới thảm xanh chưa, trước mặt có vật gì gần không. Có thì dừng và đợi người bấm nút, không thì chạy tiếp.",
+  "bamNut": [
+    {
+      "dungYen": 1,
+      "lapLai": true
+    }
+  ],
+  "sao": 3
+}

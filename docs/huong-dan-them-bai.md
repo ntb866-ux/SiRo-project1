@@ -64,6 +64,9 @@ Bài mẫu đầy đủ: [`thu-thach/01-di-chuyen/01-tien-toi-o-dich.json`](../p
 | `dongNuoc`, `hienVecto` | không | Dòng nước đẩy xe: `"dongNuoc": [{ "vung": "song", "vx": 9, "vy": 0 }]` (cm/s). Trong vùng đó xe bị mang theo, còn khối "đi tới … cm" vẫn đo quãng đường so với nước. `hienVecto: true` vẽ ba mũi tên vận tốc trên xe. Dòng số đo thêm: `tocDoNuoc`, `tocDoDong`, `tocDoBo`. Xem [`core/dong-nuoc.js`](../public/san-robot-ao/core/dong-nuoc.js) và bài `03-hieu-chinh/08-thuyen-qua-song`. |
 | `ketThucSauGiay` | không | Lượt chạy tự kết thúc và được chấm sau chừng đó giây, dùng cho bài có khối "lặp mãi" không có đích. |
 | `den` | không | Đèn giao thông: `[{ "vatThe": [0, 2], "vung": "quaDuong1", "xanhLuc": [4, 9] }]`. Các vật thể đỏ, tới giây `xanhLuc` thì chuyển xanh (mảng hai số: chọn ngẫu nhiên). Chấm bằng `khongVuotDenDo`. Xem bài `03-cam-bien-mau/09-den-giao-thong`. |
+| `nutBam` | không | `true`: luôn hiện nút tròn "Bấm nút" trên sân khi chạy. Không ghi thì nút chỉ hiện khi chương trình có khối đọc nút (`sra_nut_bam`). Code mẫu và lời giải của bài cần người bấm thì ghi `bamNut`, kịch bản để máy bấm hộ. Xem [`core/nut-bam.js`](../public/san-robot-ao/core/nut-bam.js), bài `11-nhiem-vu-tham-hiem/07-…`. |
+| `nguoiGiup` | không | Số thứ tự các vật thể mà "người giúp" nhấc đi khi nút được bấm lúc xe đứng yên trước vật, ví dụ `[1, 2]`. Mỗi `bienThe` ghi đè được. Xem bài `11-nhiem-vu-tham-hiem/08-…`. |
+| `laBan` | không | `true`: khối "góc quay" đọc hướng tuyệt đối (0 là lên trên, 90 bên phải) dù xe xuất phát theo hướng nào, và không đặt lại về 0 được. Xem bài `11-nhiem-vu-tham-hiem/10-…`. |
 | `sieuAmThayHop` | không | `true`: siêu âm thấy hộp bao của các mô hình (xe hơi…) thay cho vỏ cong của chúng, vì vỏ cong làm lệch tiếng vọng. |
 | `anhBai` | nên có | Ảnh nhỏ hiện trên trang chọn bài, đường dẫn tính từ `san-robot-ao/`, ví dụ `san/gears-loops-5/thumb.png`. Ảnh phải là **xe lắp mô-đun trên sân của chính bài đó**: ghi góc chụp vào một tệp riêng `scripts/san/goc-chup/<tên>.json` rồi chạy `node scripts/san/chup-thumb-bai.js <bài>`. |
 
@@ -100,6 +103,9 @@ Các loại điều kiện (`loai`) có sẵn, dùng được cả trong `mucTie
 | `baoSatVat` | `vatThe`, `saiSo`, `phanTram` | Theo chiều y, tâm robot cách vật chuyển động không quá `saiSo` cm trong ít nhất `phanTram` % thời gian vật đi. |
 | `gapNhau` | `vatThe`, `saiSo` | Lúc bánh robot ngừng quay lần cuối, vật chuyển động (`chuyenDong`, chạy dọc trục y ở làn bên cạnh) đang ngang robot, lệch không quá `saiSo` cm. Mã: `core/gap-nhau.js`. |
 | `khongVuotDenDo` | | Robot không vào vùng sau đèn (`den`) khi đèn còn đỏ. |
+| `nguoiGiupDoiHet` | | Mọi vật trong `nguoiGiup` đã được người dời đi. Mã: `core/nut-bam.js`. |
+| `soLanBamToiDa` | `lan` | Nút trên xe được bấm không quá `lan` lần. |
+| `moiLanBamMotViec` | `viec` | Sau lần bấm thứ k xe làm đúng việc thứ k trong danh sách (`nangTay`, `haTay`, `chay`, `dung`), không làm thêm việc khác. Dùng trong `sao`. |
 | `vatTheNhacCao` | `vatThe`, `cao` | Có lúc vật thể được nhấc lên ít nhất `cao` cm so với lúc đầu. Dùng trong `sao`. |
 | `quangDuongToiDa` | `cm` | Tổng quãng đường robot đã đi không quá `cm`. Dùng khi chấm đường đi ngắn. Mã: `core/so-do-chuyen-dong.js`. |
 | `giuHuong` | `saiSo` (mặc định 10), `goc` (không bắt buộc) | Suốt lượt chạy (mọi khung hình), thân xe lệch khỏi hướng `goc` (không ghi thì hướng lúc xuất phát) không quá `saiSo` độ. Quay đi rồi quay về vẫn không đạt. Dùng cho bài xe mecanum (đi ngang, đi chéo mà không quay thân). Mã: `core/giu-huong.js`. |

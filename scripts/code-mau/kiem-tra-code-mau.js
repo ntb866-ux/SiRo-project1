@@ -3,6 +3,7 @@
 // thì chạy trên mọi phiên bản, phiên bản nào cũng phải đạt đúng số sao đó. "sao" là mảng (ví dụ [1, 2, 3])
 // khi số sao thay đổi giữa các lượt (bài chấm theo thời gian), mỗi lượt chỉ cần đạt một trong các số đó.
 // Bài có quá nhiều phiên bản (mê cung ngẫu nhiên) ghi "thuBan" trong tệp code mẫu: chỉ thử các phiên bản đó.
+// Bài cần người bấm nút trên xe: "bamNut" trong tệp code mẫu là kịch bản để máy bấm hộ (xem core/nut-bam.js).
 // Cần: web server phục vụ thư mục public ở cổng 1337 (cd public && python3 -m http.server 1337)
 //       và Playwright.
 // Chạy: node scripts/code-mau/kiem-tra-code-mau.js [phần mã bài ...]
@@ -51,7 +52,7 @@ function dsMau() {
     const ds = mau.thuBan || (tt.soBT ? [...Array(tt.soBT).keys()] : [null]);
     for (const bt of ds) {
       soLuot++;
-      await page.evaluate((bt) => { SRA.bienTheCoDinh = bt; }, bt);
+      await page.evaluate(([bt, kb]) => { SRA.bienTheCoDinh = bt; SRA.nutBam.kichBan = kb; }, [bt, mau.bamNut || null]);
       await page.evaluate((thu) => {
         blockly.workspace.clear();
         blockly.loadXmlText(thu ? SRACodeMau.xml(JSON.parse(thu)) : SRA.codeMau.xml());
