@@ -1,0 +1,666 @@
+{
+  "tieuDe": "Tay dò công tắc trên cao",
+  "tieuDeEn": "Feel for the switch above",
+  "thuTu": 700,
+  "san": "nha-may-den",
+  "anhBai": "san/nha-may-den/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -20,
+    "y": -80,
+    "goc": 0
+  },
+  "vung": {
+    "cuoi": {
+      "x": -20,
+      "y": 55,
+      "rong": 24,
+      "dai": 24,
+      "ten": "trước hộp đèn thứ ba",
+      "tenEn": "in front of the third box",
+      "an": true
+    }
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -2,
+            -35,
+            9.5
+          ],
+          "size": [
+            9,
+            14,
+            3
+          ],
+          "color": "#475569",
+          "physicsOptions": "fixed",
+          "ten": "hộp đèn 1",
+          "tenEn": "light box 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            10,
+            12.0
+          ],
+          "size": [
+            9,
+            14,
+            3
+          ],
+          "color": "#475569",
+          "physicsOptions": "fixed",
+          "ten": "hộp đèn 2",
+          "tenEn": "light box 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            55,
+            10.5
+          ],
+          "size": [
+            9,
+            14,
+            3
+          ],
+          "color": "#475569",
+          "physicsOptions": "fixed",
+          "ten": "hộp đèn 3",
+          "tenEn": "light box 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            -35,
+            5.5
+          ],
+          "size": [
+            5,
+            14,
+            11
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.0,
+            -35,
+            10.0
+          ],
+          "size": [
+            17.5,
+            3,
+            2
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            10,
+            6.75
+          ],
+          "size": [
+            5,
+            14,
+            13.5
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.0,
+            10,
+            12.5
+          ],
+          "size": [
+            17.5,
+            3,
+            2
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            55,
+            6.0
+          ],
+          "size": [
+            5,
+            14,
+            12
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.0,
+            55,
+            11.0
+          ],
+          "size": [
+            17.5,
+            3,
+            2
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -2,
+            -35,
+            12.0
+          ],
+          "size": [
+            9,
+            14,
+            3
+          ],
+          "color": "#475569",
+          "physicsOptions": "fixed",
+          "ten": "hộp đèn 1",
+          "tenEn": "light box 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            10,
+            9.5
+          ],
+          "size": [
+            9,
+            14,
+            3
+          ],
+          "color": "#475569",
+          "physicsOptions": "fixed",
+          "ten": "hộp đèn 2",
+          "tenEn": "light box 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            55,
+            12.5
+          ],
+          "size": [
+            9,
+            14,
+            3
+          ],
+          "color": "#475569",
+          "physicsOptions": "fixed",
+          "ten": "hộp đèn 3",
+          "tenEn": "light box 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            -35,
+            6.75
+          ],
+          "size": [
+            5,
+            14,
+            13.5
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.0,
+            -35,
+            12.5
+          ],
+          "size": [
+            17.5,
+            3,
+            2
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            10,
+            5.5
+          ],
+          "size": [
+            5,
+            14,
+            11
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.0,
+            10,
+            10.0
+          ],
+          "size": [
+            17.5,
+            3,
+            2
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            55,
+            7.0
+          ],
+          "size": [
+            5,
+            14,
+            14
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.0,
+            55,
+            13.0
+          ],
+          "size": [
+            17.5,
+            3,
+            2
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -2,
+            -35,
+            10.5
+          ],
+          "size": [
+            9,
+            14,
+            3
+          ],
+          "color": "#475569",
+          "physicsOptions": "fixed",
+          "ten": "hộp đèn 1",
+          "tenEn": "light box 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            10,
+            12.5
+          ],
+          "size": [
+            9,
+            14,
+            3
+          ],
+          "color": "#475569",
+          "physicsOptions": "fixed",
+          "ten": "hộp đèn 2",
+          "tenEn": "light box 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            55,
+            10.0
+          ],
+          "size": [
+            9,
+            14,
+            3
+          ],
+          "color": "#475569",
+          "physicsOptions": "fixed",
+          "ten": "hộp đèn 3",
+          "tenEn": "light box 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            -35,
+            6.0
+          ],
+          "size": [
+            5,
+            14,
+            12
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.0,
+            -35,
+            11.0
+          ],
+          "size": [
+            17.5,
+            3,
+            2
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            10,
+            7.0
+          ],
+          "size": [
+            5,
+            14,
+            14
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.0,
+            10,
+            13.0
+          ],
+          "size": [
+            17.5,
+            3,
+            2
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            55,
+            5.75
+          ],
+          "size": [
+            5,
+            14,
+            11.5
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.0,
+            55,
+            10.5
+          ],
+          "size": [
+            17.5,
+            3,
+            2
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -2,
+            -35,
+            12.5
+          ],
+          "size": [
+            9,
+            14,
+            3
+          ],
+          "color": "#475569",
+          "physicsOptions": "fixed",
+          "ten": "hộp đèn 1",
+          "tenEn": "light box 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            10,
+            11.0
+          ],
+          "size": [
+            9,
+            14,
+            3
+          ],
+          "color": "#475569",
+          "physicsOptions": "fixed",
+          "ten": "hộp đèn 2",
+          "tenEn": "light box 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            55,
+            11.5
+          ],
+          "size": [
+            9,
+            14,
+            3
+          ],
+          "color": "#475569",
+          "physicsOptions": "fixed",
+          "ten": "hộp đèn 3",
+          "tenEn": "light box 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            -35,
+            7.0
+          ],
+          "size": [
+            5,
+            14,
+            14
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.0,
+            -35,
+            13.0
+          ],
+          "size": [
+            17.5,
+            3,
+            2
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            10,
+            6.25
+          ],
+          "size": [
+            5,
+            14,
+            12.5
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.0,
+            10,
+            11.5
+          ],
+          "size": [
+            17.5,
+            3,
+            2
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            55,
+            6.5
+          ],
+          "size": [
+            5,
+            14,
+            13
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            12.0,
+            55,
+            12.0
+          ],
+          "size": [
+            17.5,
+            3,
+            2
+          ],
+          "color": "#94A3B8",
+          "physicsOptions": "fixed"
+        }
+      ]
+    }
+  ],
+  "deBai": "Nhà máy có **ba hộp đèn** treo bên phải hành lang, cách nhau **45 cm**. Hộp đầu tiên cách xe **45 cm**. Muốn bật đèn thì đẩy tay từ dưới lên **chạm đáy hộp**.\n\nMỗi lượt, các hộp treo **cao thấp khác nhau** nên không thể ghi sẵn góc nâng tay. May là đầu cánh tay có một **công tắc chạm**: nó bị nhấn đúng lúc tay đụng hộp.\n\nVới mỗi hộp: chạy tới ngang hộp, **quay phải 90**, nâng tay từ từ (động cơ **C**, 30 %) **đến khi công tắc bị nhấn** thì dừng tay, hạ tay về **0 độ**, rồi quay trái 90 để đi tiếp.",
+  "nguyenLi": "Lệnh \"nâng tay tới 40 độ\" là làm theo **số nhớ sẵn**. Hộp thấp hơn thì tay đẩy cong giá, hộp cao hơn thì tay chưa tới. Lệnh \"nâng **đến khi** công tắc bị nhấn\" là làm theo **phản hồi**: tay tự tìm ra độ cao, dù hộp treo ở đâu.\n\nBên trong công tắc hành trình là hai lá kim loại. Bình thường chúng hở nhau, mạch **hở**, không có dòng điện. Con lăn bị đẩy vào thì hai lá chạm nhau, mạch **kín**, bộ điều khiển đọc được tín hiệu \"đang bị nhấn\".\n\nĐầu tay chuyển động trên **cung tròn** quanh khớp vai. Tay dài 7 cm nâng góc α thì đầu tay lên cao thêm 7 × sin α. Lúc α nhỏ, tay nâng thêm vài độ là lên cao thấy rõ. Lúc gần thẳng đứng, nâng thêm nhiều độ mà hầu như không cao hơn.\n\nVì sao phải nâng chậm? Từ lúc công tắc đóng tới lúc động cơ dừng có một khoảng trễ. Quay càng nhanh thì trong khoảng đó tay ép vào hộp càng mạnh. Thang máy, máy in 3D, cửa cuốn đều dùng công tắc hành trình để biết đã chạm mốc.\n\nNói với học sinh: bạn vào phòng tối, giơ tay sờ dọc tường tìm công tắc đèn. Bạn không biết nó cao bao nhiêu, nhưng đụng tới là biết ngay.",
+  "mucTieu": [
+    {
+      "loai": "batDenBangTay",
+      "vatThe": [
+        0,
+        1,
+        2
+      ],
+      "moTa": "Bật sáng đủ ba hộp đèn"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Bật sáng ba hộp đèn"
+    },
+    {
+      "moTa": "Công tắc bị nhấn thì tay dừng ngay, xe không đụng giá đèn",
+      "dieuKien": [
+        {
+          "loai": "khongEpCongTac",
+          "giay": 0.6
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng vòng lặp, tối đa 8 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 8
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Khối \"quay động cơ tới góc\" cần biết trước góc. Ở đây có biết không? Khối nào cho động cơ chạy mãi rồi bạn tự ra lệnh dừng?",
+    {
+      "noiDung": "**Chạy động cơ C ở 30 %**, **chờ đến khi** cảm biến chạm đang bị nhấn, **dừng động cơ C**. Rồi quay động cơ C tới góc 0.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "**Lặp lại 3 lần** { đi tới 45; quay phải 90; chạy động cơ C 30 %; chờ đến khi bị nhấn; dừng động cơ C; động cơ C tới 0; quay trái 90 }.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 120
+}

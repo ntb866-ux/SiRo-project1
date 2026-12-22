@@ -1,0 +1,324 @@
+{
+  "tieuDe": "Đi tuần quanh kho",
+  "tieuDeEn": "Night patrol around the warehouse",
+  "thuTu": 610,
+  "san": "kho-hang-dem",
+  "anhBai": "san/kho-hang-dem/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "khoangCach",
+    "quangDuong"
+  ],
+  "hienTiaDo": true,
+  "viTriBatDau": {
+    "x": -45,
+    "y": -45,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        0,
+        0,
+        7.0
+      ],
+      "size": [
+        52,
+        52,
+        14
+      ],
+      "color": "#CBD5E1",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        0,
+        15.5
+      ],
+      "size": [
+        56,
+        56,
+        3
+      ],
+      "color": "#475569",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        0,
+        19.5
+      ],
+      "size": [
+        30,
+        30,
+        5
+      ],
+      "color": "#64748B",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        -26.2,
+        5.0
+      ],
+      "size": [
+        16,
+        1,
+        10
+      ],
+      "color": "#334155",
+      "physicsOptions": false
+    }
+  ],
+  "vung": {
+    "truocVat": {
+      "x": 0,
+      "y": 0,
+      "rong": 26,
+      "dai": 26,
+      "ten": "chỗ ngay trước vật lạ",
+      "tenEn": "spot right before the object",
+      "an": true
+    }
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            10.0,
+            45.0,
+            6.5
+          ],
+          "size": [
+            14,
+            14,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "vung": {
+        "truocVat": {
+          "x": -27.0,
+          "y": 45.0
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            45.0,
+            -17.0,
+            6.5
+          ],
+          "size": [
+            14,
+            14,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "vung": {
+        "truocVat": {
+          "x": 45.0,
+          "y": 20.0
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -5.0,
+            -45.0,
+            6.5
+          ],
+          "size": [
+            14,
+            14,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "vung": {
+        "truocVat": {
+          "x": 32.0,
+          "y": -45.0
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -45.0,
+            15.0,
+            6.5
+          ],
+          "size": [
+            14,
+            14,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "vung": {
+        "truocVat": {
+          "x": -45.0,
+          "y": -22.0
+        }
+      },
+      "chuyenDong": [
+        {
+          "vatThe": 4,
+          "diem": [
+            [
+              0,
+              -107.0,
+              15.0,
+              0
+            ],
+            [
+              24,
+              -107.0,
+              15.0,
+              0
+            ],
+            [
+              28,
+              -45.0,
+              15.0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            17.0,
+            45.0,
+            6.5
+          ],
+          "size": [
+            14,
+            14,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "vung": {
+        "truocVat": {
+          "x": -20.0,
+          "y": 45.0
+        }
+      },
+      "chuyenDong": [
+        {
+          "vatThe": 4,
+          "diem": [
+            [
+              0,
+              17.0,
+              107.0,
+              0
+            ],
+            [
+              32,
+              17.0,
+              107.0,
+              0
+            ],
+            [
+              36,
+              17.0,
+              45.0,
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "deBai": "Robot làm **bảo vệ ban đêm**. Nó đi vòng quanh nhà kho theo đường vàng, một hình vuông cạnh **90 cm**, hết vòng này tới vòng khác.\n\nBất cứ lúc nào, một **thùng đỏ** lạ có thể xuất hiện trên đường tuần tra. Có khi nó nằm sẵn, có khi robot đi hết một vòng rồi nó mới hiện ra. Thấy thùng ở gần phía trước thì robot **dừng ngay**, không được đụng vào.\n\nBạn không biết trước robot sẽ đi bao nhiêu vòng. Vậy vòng lặp phải dừng nhờ **điều gì**?",
+  "nguyenLi": "Có ba kiểu lặp. **Lặp n lần** dùng khi biết trước số lần. **Lặp mãi** dùng khi không bao giờ dừng. **Lặp đến khi** dùng khi biết **dấu hiệu dừng** mà không biết lúc nào nó tới. Bảo vệ đi tuần là kiểu thứ ba.\n\nDấu hiệu phải được hỏi thường xuyên. Nếu trong vòng lặp là \"đi 90 rồi quay\", robot chỉ nhìn đường **một lần mỗi cạnh** và sẽ húc vào thùng ở giữa cạnh. Chia cạnh thành sáu bước **15 cm** thì mỗi cạnh nó nhìn sáu lần. Trong kĩ thuật, việc hỏi cảm biến đều đặn gọi là **lấy mẫu**, và phải lấy mẫu nhanh hơn sự việc xảy ra.\n\nSiêu âm đo thời gian tiếng vang đi về. Vật cách 25 cm thì âm đi 50 cm, mất 0,5 : 340 ≈ 1,5 phần nghìn giây. So với một bước đi gần một giây thì coi như tức thì.\n\nNói với học sinh: bạn chơi nhạc và ghế, đi vòng quanh ghế không biết bao nhiêu vòng. Bạn vừa đi vừa lắng nghe. Nhạc tắt là dừng, chứ không đợi đi hết vòng.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "truocVat",
+      "moTa": "Dừng ngay trước thùng đỏ"
+    },
+    {
+      "loai": "khongChamTuong",
+      "moTa": "Không đụng thùng, nhà kho hay tường"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Phát hiện thùng lạ và dừng ngay trước nó"
+    },
+    {
+      "moTa": "Mũi xe còn cách thùng từ 6 đến 27 cm",
+      "dieuKien": [
+        {
+          "loai": "khoangCachCuoi",
+          "tu": 6,
+          "den": 27
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng \"lặp lại đến khi\", tối đa 7 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "controls_whileUntil",
+          "tenKhoi": "lặp lại đến khi",
+          "tenKhoiEn": "repeat until"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 7
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Nếu robot đi một mạch 90 cm, lúc nó đang ở giữa cạnh thì ai canh chừng phía trước?",
+    {
+      "noiDung": "Đi từng bước 15 cm. Dùng biến **bước** để đếm. Đủ **6** bước là tới góc: quay phải 90 và đếm lại từ 0.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "**Lặp lại đến khi** khoảng cách < 25 { **nếu** bước = 6 thì { quay phải 90, đặt bước = 0 }, đi tới 15, tăng bước thêm 1 }. Nhớ đặt bước = 0 trước vòng lặp.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 200
+}

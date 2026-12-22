@@ -1,0 +1,237 @@
+{
+  "tieuDe": "Giao hàng lên ba bệ",
+  "tieuDeEn": "Three deliveries, three platforms",
+  "thuTu": 720,
+  "san": "kho-ba-be",
+  "anhBai": "san/kho-ba-be/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -70,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -35,
+        -70,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#C62828",
+      "magnetic": true,
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "ten": "thùng 1",
+      "tenEn": "crate 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        -35,
+        -20,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#1565C0",
+      "magnetic": true,
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "ten": "thùng 2",
+      "tenEn": "crate 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        -35,
+        30,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#2E7D32",
+      "magnetic": true,
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "ten": "thùng 3",
+      "tenEn": "crate 3"
+    },
+    {
+      "type": "box",
+      "position": [
+        36,
+        -70,
+        0.21
+      ],
+      "size": [
+        5.6,
+        14,
+        0.42
+      ],
+      "color": "#F9A825",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        36,
+        -20,
+        0.49
+      ],
+      "size": [
+        5.6,
+        14,
+        0.98
+      ],
+      "color": "#F9A825",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        36,
+        30,
+        0.77
+      ],
+      "size": [
+        5.6,
+        14,
+        1.54
+      ],
+      "color": "#F9A825",
+      "physicsOptions": "fixed"
+    }
+  ],
+  "vung": {
+    "be1": {
+      "x": 36,
+      "y": -70,
+      "rong": 5.6,
+      "dai": 14,
+      "ten": "bệ 1",
+      "tenEn": "platform 1",
+      "an": true
+    },
+    "be2": {
+      "x": 36,
+      "y": -20,
+      "rong": 5.6,
+      "dai": 14,
+      "ten": "bệ 2",
+      "tenEn": "platform 2",
+      "an": true
+    },
+    "be3": {
+      "x": 36,
+      "y": 30,
+      "rong": 5.6,
+      "dai": 14,
+      "ten": "bệ 3",
+      "tenEn": "platform 3",
+      "an": true
+    },
+    "bai": {
+      "x": 0,
+      "y": 80,
+      "rong": 25,
+      "dai": 25,
+      "ten": "bãi đỗ (ô xanh)",
+      "tenEn": "parking square (green)",
+      "mau": "xanh"
+    }
+  },
+  "deBai": "Kho có **ba thùng thép** ở bên trái lối đi. Mỗi thùng phải giao sang **bệ vàng** đối diện ở bên phải. Ba bệ **cao thấp khác nhau**. Giao xong cả ba thì về đỗ ở **ô xanh**.\n\nCác hàng cách nhau **50 cm**, robot đang đứng ở hàng thứ nhất. Ở mỗi hàng, đi từ giữa lối **20 cm** sang trái thì nam châm ở ngay trên thùng, đi **20 cm** sang phải thì ở ngay trên bệ.\n\n**Động cơ C** nâng hạ nam châm: **360°** là chạm nắp thùng nằm trên sàn, **850°** là cao nhất. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả. Số ghi cạnh mỗi bệ là góc C để thùng vừa chạm bệ: **430, 510, 590**.\n\nBa lần giao giống nhau, chỉ khác **một con số**. Bạn viết ba lần, hay viết một lần?",
+  "nguyenLi": "Đây là cấu trúc **khối có tham số**. Phần giống nhau nằm trong khối \"giao hàng\", phần khác nhau (độ cao bệ) đưa vào từ ngoài. Giống công thức trong vật lí: P = m·g viết một lần, đổi m thì dùng cho mọi vật.\n\nSố 430, 510, 590 từ đâu ra? Bánh răng đường kính 0,8 cm quay một vòng 360° thì thanh trượt lên 3,14 × 0,8 ≈ 2,5 cm. Mỗi **80°** ứng với gần **0,56 cm**. Bệ sau cao hơn bệ trước chừng đó nên số tăng đều 80, độ cao **tỉ lệ thuận** với góc quay.\n\nNhấc thùng 30 g lên 3,4 cm cần công A = P·h ≈ 0,3 N × 0,034 m ≈ **0,01 J**. Đặt lên bệ càng cao thì thùng giữ lại càng nhiều **thế năng**. Phải nâng quá mép bệ **trước khi** tới gần, vì lực đẩy ngang vào thành bệ chỉ làm thùng rơi.\n\nNói với học sinh: mẹ nhờ bạn cất ba hộp sữa lên ba ngăn tủ. Việc cất hộp nào cũng vậy, chỉ khác \"ngăn mấy\". Mẹ chỉ cần nói tên ngăn, không dạy lại cách cất.",
+  "mucTieu": [
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 0,
+      "vung": "be1",
+      "moTa": "Thùng 1 nằm trên bệ 1"
+    },
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 1,
+      "vung": "be2",
+      "moTa": "Thùng 2 nằm trên bệ 2"
+    },
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 2,
+      "vung": "be3",
+      "moTa": "Thùng 3 nằm trên bệ 3"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Giao đủ ba thùng lên ba bệ"
+    },
+    {
+      "moTa": "Về đỗ ở ô xanh, xe không chạm bệ",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "bai"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Viết việc giao hàng một lần thành khối tự tạo, tối đa 20 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "tự tạo",
+          "tenKhoiEn": "your own block"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 20
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm cho hàng thứ nhất trước. Kể lại bằng lời: sang trái lấy, nâng cao, sang phải, hạ xuống, nhả, nâng lên, về giữa.",
+    {
+      "noiDung": "Lấy hàng: trái 90, đi 20, C tới 360, D 100 %, C tới 850, lùi 20. Sang bệ: quay phải **180**, đi 20, C tới **430**, dừng D, C tới 850, lùi 20, trái 90.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Gom cả đoạn đó thành khối **giao hàng** có tham số **độ**, thay số 430 bằng **độ**. Trước khi đi lấy thùng đầu tiên, nhớ nâng C lên 850 cho nam châm khỏi húc thùng.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Chương trình chính 7 khối: C tới 850, giao hàng (430), đi 50, giao hàng (510), đi 50, giao hàng (590), đi 50.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 200
+}

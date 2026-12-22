@@ -1,0 +1,77 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/18-den-hieu-morse",
+  "tenXe": "Xe có đèn báo",
+  "giaiThichXe": "Con quay giúp đi thẳng ra mỏm đất. Đèn báo nằm trên nắp mạch chủ, sáng kèm tiếng bíp.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#d84315"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "di",
+      60
+    ],
+    [
+      "goi",
+      "phát chữ",
+      0.4
+    ],
+    [
+      "nghi",
+      0.8
+    ],
+    [
+      "goi",
+      "phát chữ",
+      1.2
+    ],
+    [
+      "nghi",
+      0.8
+    ],
+    [
+      "goi",
+      "phát chữ",
+      0.4
+    ],
+    [
+      "dinhNghia",
+      "phát chữ",
+      [
+        [
+          "lap",
+          3,
+          [
+            [
+              "nhayDen",
+              [
+                "bien",
+                "dài"
+              ]
+            ],
+            [
+              "nghi",
+              0.4
+            ]
+          ]
+        ]
+      ],
+      [
+        "dài"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"phát chữ\" phát ba nháy, tham số \"dài\" cho biết mỗi nháy sáng bao lâu: 0,4 giây là chữ S, 1,2 giây là chữ O. Giữa hai chữ chờ thêm 0,8 giây để đủ 3 đơn vị.",
+  "sao": 3
+}

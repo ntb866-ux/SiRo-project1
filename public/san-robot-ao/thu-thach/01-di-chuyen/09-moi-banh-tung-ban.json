@@ -1,0 +1,214 @@
+{
+  "tieuDe": "Mời bánh từng bạn",
+  "tieuDeEn": "Snack time for every friend",
+  "thuTu": 45,
+  "san": "san-choi-tron",
+  "anhBai": "san/san-choi-tron/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "quayThan"
+  ],
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        47.6,
+        15.5,
+        6.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        252,
+        0
+      ],
+      "modelURL": "models/Quaternius - Cute Monsters/Panda.glb",
+      "modelScale": 8,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false,
+      "modelAnimation": "Idle",
+      "ten": "gấu trúc",
+      "tenEn": "the panda",
+      "tuSang": 1
+    },
+    {
+      "type": "model",
+      "position": [
+        29.4,
+        -40.5,
+        6.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        324,
+        0
+      ],
+      "modelURL": "models/Quaternius - Cute Monsters/Chicken.glb",
+      "modelScale": 8,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false,
+      "modelAnimation": "Idle",
+      "ten": "gà",
+      "tenEn": "the chicken",
+      "tuSang": 1
+    },
+    {
+      "type": "model",
+      "position": [
+        -29.4,
+        -40.5,
+        6.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        396,
+        0
+      ],
+      "modelURL": "models/Quaternius - Cute Monsters/Pig.glb",
+      "modelScale": 8,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false,
+      "modelAnimation": "Idle",
+      "ten": "heo",
+      "tenEn": "the pig",
+      "tuSang": 1
+    },
+    {
+      "type": "model",
+      "position": [
+        -47.6,
+        15.5,
+        6.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        468,
+        0
+      ],
+      "modelURL": "models/Quaternius - Cute Monsters/Penguin.glb",
+      "modelScale": 8,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false,
+      "modelAnimation": "Idle",
+      "ten": "cánh cụt",
+      "tenEn": "the penguin",
+      "tuSang": 1
+    },
+    {
+      "type": "model",
+      "position": [
+        -0.0,
+        50.0,
+        6.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        540,
+        0
+      ],
+      "modelURL": "models/Quaternius - Cute Monsters/Deer.glb",
+      "modelScale": 8,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false,
+      "modelAnimation": "Idle",
+      "ten": "nai",
+      "tenEn": "the deer",
+      "tuSang": 1
+    }
+  ],
+  "vung": {
+    "giua": {
+      "x": 0,
+      "y": 0,
+      "rong": 30,
+      "dai": 30,
+      "ten": "giữa vòng tròn",
+      "tenEn": "middle of the circle",
+      "an": true
+    }
+  },
+  "deBai": "Giờ ăn nhẹ! **Năm bạn** ngồi thành vòng tròn, **cách đều nhau**. Robot đứng giữa vòng, đang nhìn về phía bạn **nai**.\n\nHãy cho robot **quay phải** lần lượt tới từng bạn: gấu trúc, gà, heo, cánh cụt, rồi nai. Nhìn đúng bạn nào thì kêu **bíp** và đứng yên **1 giây** cho bạn đó lấy bánh. Robot chỉ quay tại chỗ, không đi đâu cả.\n\nTrước khi lập trình, hãy tính: giữa hai bạn ngồi cạnh nhau là **bao nhiêu độ**?",
+  "nguyenLi": "Quay hết một vòng là **360°**. Năm bạn ngồi cách đều chia vòng đó thành năm góc bằng nhau, mỗi **góc ở tâm** là 360° : 5 = **72°**. Góc này không phụ thuộc vòng tròn to hay nhỏ: ngồi gần hay ngồi xa, robot vẫn quay 72°.\n\nHai bánh quay ngược chiều nhau cùng tốc độ thì điểm giữa hai bánh đứng yên, nên robot xoay tại chỗ. Con quay (gyro) đo **vận tốc góc** rất nhiều lần mỗi giây và cộng dồn lại thành góc đã quay.\n\nSai số cũng cộng dồn. Mỗi lần quay thiếu 2° thì sau năm lần đã thiếu 10°. Vì vậy bạn cuối cùng là bạn cho biết robot quay chuẩn tới đâu.\n\nNói với học sinh: cắt cái bánh sinh nhật tròn cho năm bạn, miếng nào cũng bằng nhau. Mỗi lần quay, robot đi qua đúng một miếng bánh.",
+  "mucTieu": [
+    {
+      "loai": "nhinTungVat",
+      "vatThe": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "saiSo": 14,
+      "giay": 0.5,
+      "maxLech": 15,
+      "moTa": "Quay mặt mời đủ năm bạn theo thứ tự"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Mời đủ năm bạn"
+    },
+    {
+      "moTa": "Nhìn thẳng từng bạn, lệch không quá 6°, đủ 1 giây",
+      "dieuKien": [
+        {
+          "loai": "nhinTungVat",
+          "vatThe": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "saiSo": 6,
+          "giay": 0.9
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng vòng lặp, tối đa 4 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 4
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Robot nhìn hết một vòng là bao nhiêu độ? Vòng đó chia cho mấy bạn?",
+    {
+      "noiDung": "360 : 5 = **72**. Với một bạn, robot làm ba việc: quay, kêu bíp, đợi. Với bạn kế tiếp có gì khác không?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "**Lặp lại 5 lần** { quay phải 72, bíp, chờ 1 giây }.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}

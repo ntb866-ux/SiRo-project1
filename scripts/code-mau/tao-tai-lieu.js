@@ -21,6 +21,9 @@ function gt(v) {
     case 'sang': return 'độ sáng ' + viTri(v[1] || 'GIUA');
     case 'mau': return 'mắt ' + viTri(v[1] || 'GIUA') + ' thấy ' + v[2];
     case 'dh': return 'đồng hồ (giây)';
+    case 'vongBanh': return 'số vòng bánh ' + (v[1] == 'PHAI' ? 'phải' : 'trái') + ' đã lăn';
+    case 'sangPhong': return 'độ sáng phòng';
+    case 'camera': return 'vị trí màu ' + v[1] + ' trong ảnh camera';
     case 'ngauNhien': return 'số ngẫu nhiên từ ' + gt(v[1]) + ' đến ' + gt(v[2]);
     case 'dsLay': return 'mục số ' + gt(v[2]) + ' của danh sách ' + v[1];
     case 'bien': return v[1];
@@ -49,6 +52,7 @@ function dong(ds, lui) {
       case 'nghi': r.push(t + 'chờ ' + gt(l[1]) + ' giây'); break;
       case 'cho': r.push(t + 'chờ đến khi ' + gt(l[1])); break;
       case 'bip': r.push(t + 'bíp'); break;
+      case 'nhayDen': r.push(t + 'sáng đèn báo ' + gt(l[1]) + ' giây'); break;
       case 'but': r.push(t + 'hạ bút'); break;
       case 'nhacBut': r.push(t + 'nhấc bút'); break;
       case 'ngang': r.push(t + 'đi ngang ' + HUONG[l[1] || 'PHAI'] + ' ' + gt(l[2]) + ' cm'); break;

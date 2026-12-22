@@ -756,5 +756,10 @@ var $builtinmodule = function(name) {
 
   }, 'Plotter', []);
 
+  // Sân Robot Ảo: số đo do trang tính sẵn (độ sáng phòng, camera, vòng bánh) và đèn báo. Xem san-robot-ao/core/tin-hieu.js
+  mod.sraDoc = new Sk.builtin.func(function(ten, thamSo) {
+    return Sk.ffi.remapToPy(SRA.docAo(Sk.ffi.remapToJs(ten), Sk.ffi.remapToJs(thamSo)));
+  });
+
   return mod;
 };

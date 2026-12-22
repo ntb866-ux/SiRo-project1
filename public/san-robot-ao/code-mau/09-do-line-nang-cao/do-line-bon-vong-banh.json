@@ -1,0 +1,103 @@
+{
+  "bai": "09-do-line-nang-cao/do-line-bon-vong-banh",
+  "tenXe": "Xe dò line hai mắt",
+  "giaiThichXe": "Hai mắt dò line dưới gầm nằm hai bên vạch, cách nhau 6 cm, nên vạch 3 cm lọt giữa hai mắt khi xe đi đúng. Bộ đếm vòng có sẵn trong động cơ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "doLine",
+        "x": -3,
+        "z": 7
+      },
+      {
+        "loai": "doLine",
+        "x": 3,
+        "z": 7
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#d32f2f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapDen",
+      [
+        ">",
+        [
+          "+",
+          [
+            "vongBanh",
+            "TRAI"
+          ],
+          [
+            "vongBanh",
+            "PHAI"
+          ]
+        ],
+        8
+      ],
+      [
+        [
+          "neu",
+          [
+            "<",
+            [
+              "sang",
+              "TRAI"
+            ],
+            50
+          ],
+          [
+            [
+              "banh",
+              0,
+              35
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "<",
+                [
+                  "sang",
+                  "PHAI"
+                ],
+                50
+              ],
+              [
+                [
+                  "banh",
+                  35,
+                  0
+                ]
+              ],
+              [
+                [
+                  "banh",
+                  30,
+                  30
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Mắt nào thấy đen thì lái về phía đó. Vòng lặp dừng khi tổng số vòng của hai bánh vượt 8, tức là trung bình mỗi bánh 4 vòng, bằng 80 cm của điểm giữa xe.",
+  "sao": 3
+}

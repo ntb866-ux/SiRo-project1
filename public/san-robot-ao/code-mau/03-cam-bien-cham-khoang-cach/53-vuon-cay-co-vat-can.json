@@ -1,0 +1,142 @@
+{
+  "bai": "03-cam-bien-cham-khoang-cach/53-vuon-cay-co-vat-can",
+  "tenXe": "Xe vườn cây có siêu âm",
+  "giaiThichXe": "Siêu âm ở mũi nhìn dọc lối đi để thấy thùng hàng. Con quay giữ cho mỗi lần quay đúng 90°, vì đường vòng tránh có bốn lần quay.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6,
+        "loai": "sieuAm"
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#558b2f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      2,
+      [
+        [
+          "goi",
+          "đi dọc lối"
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          50
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "goi",
+          "đi dọc lối"
+        ],
+        [
+          "trai",
+          150
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "đi dọc lối",
+      [
+        [
+          "datBien",
+          "bước",
+          0
+        ],
+        [
+          "lapDen",
+          [
+            ">",
+            [
+              "bien",
+              "bước"
+            ],
+            6
+          ],
+          [
+            [
+              "neu",
+              [
+                "<",
+                [
+                  "kc"
+                ],
+                25
+              ],
+              [
+                [
+                  "trai",
+                  90
+                ],
+                [
+                  "di",
+                  20
+                ],
+                [
+                  "phai",
+                  90
+                ],
+                [
+                  "di",
+                  60
+                ],
+                [
+                  "phai",
+                  90
+                ],
+                [
+                  "di",
+                  20
+                ],
+                [
+                  "trai",
+                  90
+                ],
+                [
+                  "tangBien",
+                  "bước",
+                  3
+                ]
+              ],
+              [
+                [
+                  "di",
+                  20
+                ],
+                [
+                  "tangBien",
+                  "bước",
+                  1
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"đi dọc lối\" đi bảy bước 20 cm. Trước mỗi bước nó đo khoảng cách. Thấy thùng gần hơn 25 cm thì đi vòng ba cạnh hình chữ nhật và tính là 3 bước. Chương trình chính là đường đi quanh hai hàng cây như bài trước.",
+  "sao": 3
+}

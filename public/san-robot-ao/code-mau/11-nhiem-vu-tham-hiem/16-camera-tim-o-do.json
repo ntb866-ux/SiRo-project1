@@ -1,0 +1,80 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/16-camera-tim-o-do",
+  "tenXe": "Xe có camera bên hông",
+  "giaiThichXe": "Camera OV2640 gắn bên hông trái, ngay trên trục bánh, nên khi biển ở giữa ảnh thì trục bánh cũng ngang tâm ô. Siêu âm ở mũi đo khoảng cách tới tường cuối ô. Con quay giữ xe chạy thẳng.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6,
+        "loai": "sieuAm"
+      },
+      {
+        "gia": "trai",
+        "loai": "camera",
+        "u": 0,
+        "goc": 0,
+        "cao": 9
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      30
+    ],
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "camera",
+          "GREEN"
+        ],
+        2
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        13
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Biển xanh hiện ở mép phải của ảnh rồi trôi dần vào giữa. Số đo xuống dưới 2 thì xe đứng ngang ô trống. Quay trái, chạy vào tới khi siêu âm báo còn 13 cm.",
+  "sao": 3
+}

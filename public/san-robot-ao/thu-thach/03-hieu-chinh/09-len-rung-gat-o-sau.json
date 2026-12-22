@@ -1,0 +1,357 @@
+{
+  "tieuDe": "Len rừng gạt ổ sâu",
+  "tieuDeEn": "Weave through the forest",
+  "thuTu": 610,
+  "san": "rung-len-loi",
+  "anhBai": "san/rung-len-loi/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "vongTrai",
+    "vongPhai",
+    "quayThan"
+  ],
+  "viTriBatDau": {
+    "x": 0,
+    "y": -100,
+    "goc": 270
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        -25,
+        -75,
+        1
+      ],
+      "size": [
+        2,
+        6
+      ],
+      "color": "#7C2D12",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "ổ sâu 1",
+      "tenEn": "nest 1"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        25,
+        -25,
+        1
+      ],
+      "size": [
+        2,
+        6
+      ],
+      "color": "#7C2D12",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "ổ sâu 2",
+      "tenEn": "nest 2"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -25,
+        25,
+        1
+      ],
+      "size": [
+        2,
+        6
+      ],
+      "color": "#7C2D12",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "ổ sâu 3",
+      "tenEn": "nest 3"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        25,
+        75,
+        1
+      ],
+      "size": [
+        2,
+        6
+      ],
+      "color": "#7C2D12",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "ổ sâu 4",
+      "tenEn": "nest 4"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        -75,
+        7.0
+      ],
+      "size": [
+        5,
+        5,
+        14
+      ],
+      "color": "#6D4C41",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        -25,
+        7.0
+      ],
+      "size": [
+        5,
+        5,
+        14
+      ],
+      "color": "#6D4C41",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        25,
+        7.0
+      ],
+      "size": [
+        5,
+        5,
+        14
+      ],
+      "color": "#6D4C41",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        75,
+        7.0
+      ],
+      "size": [
+        5,
+        5,
+        14
+      ],
+      "color": "#6D4C41",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "model",
+      "position": [
+        0,
+        -75,
+        12.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_default.glb",
+      "modelScale": 15,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        0,
+        -25,
+        12.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        40,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_default.glb",
+      "modelScale": 15,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        0,
+        25,
+        12.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        80,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_default.glb",
+      "modelScale": 15,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        0,
+        75,
+        12.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        120,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_default.glb",
+      "modelScale": 15,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "vung": {
+    "o1": {
+      "x": -25,
+      "y": -75,
+      "rong": 14,
+      "dai": 14,
+      "ten": "ổ sâu 1",
+      "tenEn": "nest 1",
+      "an": true
+    },
+    "o2": {
+      "x": 25,
+      "y": -25,
+      "rong": 14,
+      "dai": 14,
+      "ten": "ổ sâu 2",
+      "tenEn": "nest 2",
+      "an": true
+    },
+    "o3": {
+      "x": -25,
+      "y": 25,
+      "rong": 14,
+      "dai": 14,
+      "ten": "ổ sâu 3",
+      "tenEn": "nest 3",
+      "an": true
+    },
+    "o4": {
+      "x": 25,
+      "y": 75,
+      "rong": 14,
+      "dai": 14,
+      "ten": "ổ sâu 4",
+      "tenEn": "nest 4",
+      "an": true
+    },
+    "cua": {
+      "x": 0,
+      "y": 100,
+      "rong": 26,
+      "dai": 24,
+      "ten": "bìa rừng (ô xanh)",
+      "tenEn": "forest edge (green)",
+      "mau": "xanh"
+    }
+  },
+  "vatPham": [
+    {
+      "vung": "o1",
+      "vatThe": 0
+    },
+    {
+      "vung": "o2",
+      "vatThe": 1
+    },
+    {
+      "vung": "o3",
+      "vatThe": 2
+    },
+    {
+      "vung": "o4",
+      "vatThe": 3
+    }
+  ],
+  "deBai": "Bốn cây trong rừng, mỗi cây có một **ổ sâu** (cục nâu) nằm bên cạnh. Robot phải len lỏi giữa các cây theo lối mòn, **cán qua cả bốn ổ sâu** từ dưới lên rồi dừng ở **bìa rừng** (ô xanh). Nhớ đừng đụng vào cây.\n\nQuanh mỗi cây, lối mòn là **nửa đường tròn bán kính 25 cm**: cây thứ nhất vòng bên trái, cây thứ hai vòng bên phải, rồi lại trái, rồi lại phải.\n\nBánh xe lăn một vòng được **20 cm**. Hai bánh cách nhau **11,4 cm**. Hãy tính: đi hết nửa đường tròn, bánh **phía ngoài** lăn mấy vòng, bánh **phía trong** lăn mấy vòng? Rồi dùng khối **quay bánh trái … bánh phải … vòng**.",
+  "nguyenLi": "Khi xe vòng quanh một tâm, hai bánh vẽ hai nửa đường tròn **đồng tâm** nhưng khác bán kính. Điểm giữa hai bánh cách cây 25 cm, nên bánh ngoài cách cây 25 + 5,7 = **30,7 cm**, bánh trong cách 25 − 5,7 = **19,3 cm**.\n\nNửa chu vi là π·r. Bánh ngoài đi 3,14 × 30,7 ≈ 96,4 cm, tức 96,4 : 20 ≈ **4,8 vòng**. Bánh trong đi 3,14 × 19,3 ≈ 60,6 cm, tức khoảng **3,0 vòng**. Hai bánh phải đi hết quãng của mình **trong cùng một thời gian**, nên bánh ngoài quay nhanh hơn.\n\nXe ô tô thật cũng vậy: lúc vào cua, bánh ngoài phải lăn nhiều hơn bánh trong. Bộ **vi sai** giữa hai bánh cho phép chúng quay khác tốc độ, nếu không thì lốp sẽ bị kéo lê.\n\nNói với học sinh: hai bạn nắm tay nhau đi vòng quanh cột cờ. Bạn ở ngoài phải bước nhiều hơn, bạn ở trong bước ít hơn, mà cả hai vẫn đi ngang hàng nhau.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "o1",
+        "o2",
+        "o3",
+        "o4"
+      ],
+      "theoThuTu": true,
+      "moTa": "Cán qua bốn ổ sâu theo thứ tự"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "cua",
+      "moTa": "Dừng ở bìa rừng"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Gạt hết bốn ổ sâu, ra tới bìa rừng"
+    },
+    {
+      "moTa": "Không đụng cây nào",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong",
+          "moTa": "Không đụng cây hay tường"
+        }
+      ]
+    },
+    {
+      "moTa": "Đi bằng cung tròn, dùng vòng lặp, tối đa 3 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 3
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Vòng bên trái cây thứ nhất, bánh nào ở phía ngoài? Bánh đó đi quãng đường dài hơn hay ngắn hơn?",
+    {
+      "noiDung": "Nửa đường tròn dài 3,14 × bán kính. Bánh ngoài: 3,14 × 30,7 : 20. Bánh trong: 3,14 × 19,3 : 20.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lặp lại 2 lần { quay bánh trái **4,82** bánh phải **3,03** vòng; quay bánh trái **3,03** bánh phải **4,82** vòng }.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}

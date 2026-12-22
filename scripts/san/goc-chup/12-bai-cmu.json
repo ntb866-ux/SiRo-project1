@@ -1,0 +1,14 @@
+[
+  {"bai": "01-di-chuyen/09-moi-banh-tung-ban", "a": -75, "b": 42, "r": 170, "t": [0, -4], "xe": {"x": 0, "y": 0, "goc": 144}},
+  {"bai": "03-hieu-chinh/09-len-rung-gat-o-sau", "a": -60, "b": 48, "r": 185, "t": [0, -48], "xe": {"x": -25, "y": -66, "goc": 0}},
+  {"bai": "03-cam-bien-cham-khoang-cach/53-vuon-cay-co-vat-can", "ban": 0, "a": -110, "b": 45, "r": 190, "t": [-66, 8], "xe": {"x": -80, "y": -16, "goc": 0}},
+  {"bai": "03-cam-bien-cham-khoang-cach/54-di-tuan-quanh-kho", "ban": 0, "a": -110, "b": 45, "r": 200, "t": [0, 22], "xe": {"x": -28, "y": 45, "goc": 90}},
+  {"bai": "11-nhiem-vu-tham-hiem/12-tay-do-cong-tac-tren-cao", "ban": 0, "a": -110, "b": 32, "r": 135, "t": [-6, -10], "xe": {"x": -20, "y": -35, "goc": 90}},
+  {"bai": "11-nhiem-vu-tham-hiem/13-tap-the-duc-qua-guong", "a": -65, "b": 38, "r": 165, "t": [0, 18], "xe": {"x": 0, "y": -20, "goc": 45}, "cho": 2},
+  {"bai": "11-nhiem-vu-tham-hiem/14-giao-hang-ba-be", "a": -70, "b": 42, "r": 190, "t": [0, -22], "xe": {"x": 0, "y": -70, "goc": 0}},
+  {"bai": "11-nhiem-vu-tham-hiem/15-mang-thuoc-qua-me-cung", "a": -80, "b": 50, "r": 245, "t": [0, -4], "xe": {"x": 25, "y": -67, "goc": 90}},
+  {"bai": "09-do-line-nang-cao/do-line-bon-vong-banh", "ban": 0, "a": -80, "b": 45, "r": 165, "t": [0, -4], "xe": {"x": -29, "y": 30, "goc": 44}},
+  {"bai": "11-nhiem-vu-tham-hiem/16-camera-tim-o-do", "ban": 1, "a": -95, "b": 38, "r": 225, "t": [0, 8], "xe": {"x": -20, "y": -38, "goc": 90}},
+  {"bai": "11-nhiem-vu-tham-hiem/17-hut-bui-ban-dem", "ban": 0, "a": -65, "b": 45, "r": 205, "t": [0, -4], "xe": {"x": -46, "y": -32, "goc": 0}},
+  {"bai": "11-nhiem-vu-tham-hiem/18-den-hieu-morse", "a": -80, "b": 42, "r": 180, "t": [0, 0], "xe": {"x": 0, "y": 6, "goc": 0}}
+]

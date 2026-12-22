@@ -1,0 +1,221 @@
+{
+  "tieuDe": "Mang thuốc qua mê cung",
+  "tieuDeEn": "Carry the medicine through the maze",
+  "thuTu": 730,
+  "san": "me-cung-benh-vien",
+  "anhBai": "san/me-cung-benh-vien/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "soDo": [
+    "quangDuong",
+    "quayThan"
+  ],
+  "viTriBatDau": {
+    "x": -67.5,
+    "y": -67.5,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -67.5,
+        -22.5,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#DC2626",
+      "magnetic": true,
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "ten": "hộp thuốc",
+      "tenEn": "medicine box"
+    },
+    {
+      "type": "box",
+      "position": [
+        -45.0,
+        -22.5,
+        4.5
+      ],
+      "size": [
+        2,
+        47,
+        9
+      ],
+      "color": "#5C8AA8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -45.0,
+        22.5,
+        4.5
+      ],
+      "size": [
+        2,
+        47,
+        9
+      ],
+      "color": "#5C8AA8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -22.5,
+        -45.0,
+        4.5
+      ],
+      "size": [
+        47,
+        2,
+        9
+      ],
+      "color": "#5C8AA8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        0.0,
+        22.5,
+        4.5
+      ],
+      "size": [
+        2,
+        47,
+        9
+      ],
+      "color": "#5C8AA8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        22.5,
+        -45.0,
+        4.5
+      ],
+      "size": [
+        47,
+        2,
+        9
+      ],
+      "color": "#5C8AA8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        22.5,
+        0.0,
+        4.5
+      ],
+      "size": [
+        47,
+        2,
+        9
+      ],
+      "color": "#5C8AA8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        45.0,
+        22.5,
+        4.5
+      ],
+      "size": [
+        2,
+        47,
+        9
+      ],
+      "color": "#5C8AA8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        45.0,
+        67.5,
+        4.5
+      ],
+      "size": [
+        2,
+        47,
+        9
+      ],
+      "color": "#5C8AA8",
+      "physicsOptions": "fixed"
+    }
+  ],
+  "vung": {
+    "capCuu": {
+      "x": 67.5,
+      "y": 67.5,
+      "rong": 24,
+      "dai": 24,
+      "ten": "phòng cấp cứu (dấu cộng đỏ)",
+      "tenEn": "emergency room (red cross)",
+      "an": true
+    }
+  },
+  "deBai": "Robot đứng ở góc dưới bên trái của bệnh viện. **Hộp thuốc đỏ** ở ngay ô phía trên. Hãy lấy hộp thuốc, mang qua mê cung và đặt vào **phòng cấp cứu** có dấu cộng đỏ ở góc trên bên phải.\n\nMỗi ô rộng **45 cm**. Đi tới **30 cm** thì nam châm ở ngay trên hộp thuốc. **Động cơ C**: 360° là chạm nắp hộp, **600°** là nhấc hộp lên khỏi sàn. **Động cơ D**: chạy 100 % là hút, dừng là nhả. Nhớ nâng C lên 600° trước khi đi lấy hộp.\n\nBệnh nhân đang chờ nên đường **càng ngắn càng tốt**. Hãy vẽ mê cung ra giấy và tìm **hai đường** khác nhau trước khi chọn.",
+  "nguyenLi": "Đường ngay trước mặt trông tự nhiên nhất: lấy thuốc rồi đi tiếp. Nhưng nó vòng vèo qua mười ô, khoảng **435 cm**. **Lùi lại** chỗ xuất phát rồi đi dọc hành lang dưới chỉ khoảng **315 cm**. Muốn biết đường nào ngắn phải **đếm hết** cả hai, không đoán theo cảm giác.\n\nMáy tính tìm đường ngắn nhất bằng **tìm kiếm theo chiều rộng**: ghi số 0 vào ô đích, số 1 vào các ô cạnh nó, số 2 vào các ô kế tiếp, loang dần như vết dầu. Ô xuất phát mang số nào thì đó là số bước ít nhất.\n\nMang đồ thì phải nghĩ tới **tầm vươn**. Hộp thuốc nằm trước trục bánh 15 cm. Khi robot quay tại chỗ, hộp quét một vòng tròn bán kính hơn 15 cm, vì vậy phải quay ở **giữa ô**. Cũng vì hộp ở phía trước, robot phải dừng sớm hơn tâm phòng 15 cm.\n\nNói với học sinh: bạn bưng khay cơm đi giữa các dãy bàn. Bạn chọn lối ít phải lách, và lúc xoay người thì nhớ rằng cái khay cũng xoay theo.",
+  "mucTieu": [
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 0,
+      "vung": "capCuu",
+      "moTa": "Hộp thuốc nằm trong phòng cấp cứu"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đưa được hộp thuốc tới phòng cấp cứu"
+    },
+    {
+      "moTa": "Không chạm tường",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Đi đường ngắn nhất: không quá 350 cm",
+      "dieuKien": [
+        {
+          "loai": "quangDuongToiDa",
+          "cm": 350
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Lấy hộp thuốc xong, robot có bắt buộc phải đi tiếp lên trên không?",
+    {
+      "noiDung": "Lấy hộp: C tới 600, đi 30, C tới 360, D 100 %, C tới 600. Sau đó **lùi 30** là về lại tâm ô xuất phát.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Hành lang dưới dài ba ô, tức 3 × 45 = 135 cm. Đoạn đi lên cũng ba ô, nhưng hộp nằm trước xe 15 cm nên chỉ đi 135 − 15 = **120** cm.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Cả bài: C 600, đi 30, C 360, D 100 %, C 600, lùi 30, phải 90, đi 135, trái 90, đi 120, C 360, dừng D, C 600.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 120
+}
