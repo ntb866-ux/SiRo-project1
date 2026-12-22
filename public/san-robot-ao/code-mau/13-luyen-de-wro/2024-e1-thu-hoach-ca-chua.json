@@ -1,0 +1,122 @@
+{
+  "bai": "13-luyen-de-wro/2024-e1-thu-hoach-ca-chua",
+  "tenXe": "Xe hái cà chua: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu ở mũi nhìn chúc xuống, thấy quả trước khi lồng trùm lên.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#c62828"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "di",
+          19
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "datBien",
+              "xa",
+              21
+            ]
+          ],
+          [
+            [
+              "datBien",
+              "xa",
+              53
+            ]
+          ]
+        ],
+        [
+          "di",
+          9
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          28
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "di",
+          [
+            "bien",
+            "xa"
+          ]
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          [
+            "bien",
+            "xa"
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          40
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp xử lí một cột. Khối \"nếu\" chỉ chọn giá trị của biến \"xa\" (21 hoặc 53), các lệnh đi, thả, lùi về dùng chung.",
+  "sao": 3
+}

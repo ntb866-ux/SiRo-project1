@@ -1,0 +1,142 @@
+{
+  "bai": "13-luyen-de-wro/2024-e2-tuoi-rau-khat-nuoc",
+  "tenXe": "Xe tưới rau: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U để kéo giọt nước, động cơ cổng C. Cảm biến màu nhìn xa phân biệt cây rau với cục đất. Mũi xe phẳng để đẩy đất.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#0277bd"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "lap",
+      5,
+      [
+        [
+          "di",
+          30
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "GREEN"
+          ],
+          [
+            [
+              "goi",
+              "tưới"
+            ]
+          ],
+          [
+            [
+              "goi",
+              "xới"
+            ]
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          34
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "tưới",
+      [
+        [
+          "lui",
+          30
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "di",
+          23
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          23
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "di",
+          26
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          26
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "xới",
+      [
+        [
+          "di",
+          25
+        ],
+        [
+          "lui",
+          55
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"tưới\" quay ra sau lấy giọt nước rồi đặt trước cây. Khối \"xới\" chỉ đẩy tới rồi lùi. Cả hai kết thúc ở lối đi nên chương trình chính dùng chung lệnh sang cột.",
+  "sao": 3
+}

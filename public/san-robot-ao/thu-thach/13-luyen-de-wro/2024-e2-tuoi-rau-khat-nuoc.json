@@ -1,0 +1,1520 @@
+{
+  "tieuDe": "Tưới rau, xới đất",
+  "tieuDeEn": "Water the plants, clear the soil",
+  "thuTu": 620,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2024. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2024-luong-rau",
+  "anhBai": "san/wro-2024-luong-rau/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -80,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -80,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 1",
+          "tenEn": "vegetable 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -12,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 2",
+          "tenEn": "vegetable 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            22,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 3",
+          "tenEn": "vegetable 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            -46,
+            56,
+            1.7
+          ],
+          "size": [
+            4.4,
+            4.4,
+            3.4
+          ],
+          "color": "#9A6236",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "ten": "cục đất 1",
+          "tenEn": "dirt clod 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            56,
+            56,
+            1.7
+          ],
+          "size": [
+            4.4,
+            4.4,
+            3.4
+          ],
+          "color": "#9A6236",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "ten": "cục đất 2",
+          "tenEn": "dirt clod 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -80,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 1",
+          "tenEn": "water drop 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -46,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 2",
+          "tenEn": "water drop 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -12,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 3",
+          "tenEn": "water drop 3"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            22,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 4",
+          "tenEn": "water drop 4"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            56,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 5",
+          "tenEn": "water drop 5"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 5,
+          "vung": "luong1",
+          "diem": 10
+        },
+        {
+          "vatThe": 6,
+          "vung": "luong2",
+          "diem": -5
+        },
+        {
+          "vatThe": 7,
+          "vung": "luong3",
+          "diem": 10
+        },
+        {
+          "vatThe": 8,
+          "vung": "luong4",
+          "diem": 10
+        },
+        {
+          "vatThe": 9,
+          "vung": "luong5",
+          "diem": -5
+        },
+        {
+          "vatThe": 3,
+          "vung": "luong2",
+          "ngoai": true,
+          "diem": 5
+        },
+        {
+          "vatThe": 4,
+          "vung": "luong5",
+          "ngoai": true,
+          "diem": 5
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -46,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 1",
+          "tenEn": "vegetable 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -12,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 2",
+          "tenEn": "vegetable 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            56,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 3",
+          "tenEn": "vegetable 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            -80,
+            56,
+            1.7
+          ],
+          "size": [
+            4.4,
+            4.4,
+            3.4
+          ],
+          "color": "#9A6236",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "ten": "cục đất 1",
+          "tenEn": "dirt clod 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            56,
+            1.7
+          ],
+          "size": [
+            4.4,
+            4.4,
+            3.4
+          ],
+          "color": "#9A6236",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "ten": "cục đất 2",
+          "tenEn": "dirt clod 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -80,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 1",
+          "tenEn": "water drop 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -46,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 2",
+          "tenEn": "water drop 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -12,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 3",
+          "tenEn": "water drop 3"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            22,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 4",
+          "tenEn": "water drop 4"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            56,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 5",
+          "tenEn": "water drop 5"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 5,
+          "vung": "luong1",
+          "diem": -5
+        },
+        {
+          "vatThe": 6,
+          "vung": "luong2",
+          "diem": 10
+        },
+        {
+          "vatThe": 7,
+          "vung": "luong3",
+          "diem": 10
+        },
+        {
+          "vatThe": 8,
+          "vung": "luong4",
+          "diem": -5
+        },
+        {
+          "vatThe": 9,
+          "vung": "luong5",
+          "diem": 10
+        },
+        {
+          "vatThe": 3,
+          "vung": "luong1",
+          "ngoai": true,
+          "diem": 5
+        },
+        {
+          "vatThe": 4,
+          "vung": "luong4",
+          "ngoai": true,
+          "diem": 5
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -80,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 1",
+          "tenEn": "vegetable 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -46,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 2",
+          "tenEn": "vegetable 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            56,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 3",
+          "tenEn": "vegetable 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            -12,
+            56,
+            1.7
+          ],
+          "size": [
+            4.4,
+            4.4,
+            3.4
+          ],
+          "color": "#9A6236",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "ten": "cục đất 1",
+          "tenEn": "dirt clod 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            56,
+            1.7
+          ],
+          "size": [
+            4.4,
+            4.4,
+            3.4
+          ],
+          "color": "#9A6236",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "ten": "cục đất 2",
+          "tenEn": "dirt clod 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -80,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 1",
+          "tenEn": "water drop 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -46,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 2",
+          "tenEn": "water drop 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -12,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 3",
+          "tenEn": "water drop 3"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            22,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 4",
+          "tenEn": "water drop 4"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            56,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 5",
+          "tenEn": "water drop 5"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 5,
+          "vung": "luong1",
+          "diem": 10
+        },
+        {
+          "vatThe": 6,
+          "vung": "luong2",
+          "diem": 10
+        },
+        {
+          "vatThe": 7,
+          "vung": "luong3",
+          "diem": -5
+        },
+        {
+          "vatThe": 8,
+          "vung": "luong4",
+          "diem": -5
+        },
+        {
+          "vatThe": 9,
+          "vung": "luong5",
+          "diem": 10
+        },
+        {
+          "vatThe": 3,
+          "vung": "luong3",
+          "ngoai": true,
+          "diem": 5
+        },
+        {
+          "vatThe": 4,
+          "vung": "luong4",
+          "ngoai": true,
+          "diem": 5
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -46,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 1",
+          "tenEn": "vegetable 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            22,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 2",
+          "tenEn": "vegetable 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            56,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 3",
+          "tenEn": "vegetable 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            -80,
+            56,
+            1.7
+          ],
+          "size": [
+            4.4,
+            4.4,
+            3.4
+          ],
+          "color": "#9A6236",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "ten": "cục đất 1",
+          "tenEn": "dirt clod 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -12,
+            56,
+            1.7
+          ],
+          "size": [
+            4.4,
+            4.4,
+            3.4
+          ],
+          "color": "#9A6236",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "ten": "cục đất 2",
+          "tenEn": "dirt clod 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -80,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 1",
+          "tenEn": "water drop 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -46,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 2",
+          "tenEn": "water drop 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -12,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 3",
+          "tenEn": "water drop 3"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            22,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 4",
+          "tenEn": "water drop 4"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            56,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 5",
+          "tenEn": "water drop 5"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 5,
+          "vung": "luong1",
+          "diem": -5
+        },
+        {
+          "vatThe": 6,
+          "vung": "luong2",
+          "diem": 10
+        },
+        {
+          "vatThe": 7,
+          "vung": "luong3",
+          "diem": -5
+        },
+        {
+          "vatThe": 8,
+          "vung": "luong4",
+          "diem": 10
+        },
+        {
+          "vatThe": 9,
+          "vung": "luong5",
+          "diem": 10
+        },
+        {
+          "vatThe": 3,
+          "vung": "luong1",
+          "ngoai": true,
+          "diem": 5
+        },
+        {
+          "vatThe": 4,
+          "vung": "luong3",
+          "ngoai": true,
+          "diem": 5
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -80,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 1",
+          "tenEn": "vegetable 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -12,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 2",
+          "tenEn": "vegetable 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            56,
+            56,
+            2.0
+          ],
+          "size": [
+            4,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 60,
+            "friction": 0.8,
+            "restitution": 0
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây rau 3",
+          "tenEn": "vegetable 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            -46,
+            56,
+            1.7
+          ],
+          "size": [
+            4.4,
+            4.4,
+            3.4
+          ],
+          "color": "#9A6236",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "ten": "cục đất 1",
+          "tenEn": "dirt clod 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            22,
+            56,
+            1.7
+          ],
+          "size": [
+            4.4,
+            4.4,
+            3.4
+          ],
+          "color": "#9A6236",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.6,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.6
+          },
+          "ten": "cục đất 2",
+          "tenEn": "dirt clod 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -80,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 1",
+          "tenEn": "water drop 1"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -46,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 2",
+          "tenEn": "water drop 2"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -12,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 3",
+          "tenEn": "water drop 3"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            22,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 4",
+          "tenEn": "water drop 4"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            56,
+            -40,
+            1.5
+          ],
+          "size": [
+            3,
+            4.6
+          ],
+          "color": "#38BDF8",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "giọt nước 5",
+          "tenEn": "water drop 5"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 5,
+          "vung": "luong1",
+          "diem": 10
+        },
+        {
+          "vatThe": 6,
+          "vung": "luong2",
+          "diem": -5
+        },
+        {
+          "vatThe": 7,
+          "vung": "luong3",
+          "diem": 10
+        },
+        {
+          "vatThe": 8,
+          "vung": "luong4",
+          "diem": -5
+        },
+        {
+          "vatThe": 9,
+          "vung": "luong5",
+          "diem": 10
+        },
+        {
+          "vatThe": 3,
+          "vung": "luong2",
+          "ngoai": true,
+          "diem": 5
+        },
+        {
+          "vatThe": 4,
+          "vung": "luong4",
+          "ngoai": true,
+          "diem": 5
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "luong1": {
+      "x": -80,
+      "y": 50,
+      "rong": 24,
+      "dai": 32,
+      "ten": "luống 1",
+      "tenEn": "bed 1",
+      "an": true
+    },
+    "luong2": {
+      "x": -46,
+      "y": 50,
+      "rong": 24,
+      "dai": 32,
+      "ten": "luống 2",
+      "tenEn": "bed 2",
+      "an": true
+    },
+    "luong3": {
+      "x": -12,
+      "y": 50,
+      "rong": 24,
+      "dai": 32,
+      "ten": "luống 3",
+      "tenEn": "bed 3",
+      "an": true
+    },
+    "luong4": {
+      "x": 22,
+      "y": 50,
+      "rong": 24,
+      "dai": 32,
+      "ten": "luống 4",
+      "tenEn": "bed 4",
+      "an": true
+    },
+    "luong5": {
+      "x": 56,
+      "y": 50,
+      "rong": 24,
+      "dai": 32,
+      "ten": "luống 5",
+      "tenEn": "bed 5",
+      "an": true
+    }
+  },
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Khu vườn có **năm luống**. Ba luống có **cây rau** (xanh lá) đang khát nước, hai luống bị **cục đất cứng** (nâu) chiếm chỗ. Mỗi lần bấm Chạy, chúng lại **đổi chỗ**.\n\nLuống có **rau**: mang **giọt nước** ở cùng cột vào luống, đặt trước cây (**10 điểm**).\nLuống có **đất**: đẩy cục đất ra khỏi luống, về phía trên (**5 điểm**).\nTưới vào luống **không có rau** là lãng phí nước, bị **trừ 5 điểm**. Đừng làm đổ cây rau.\n\n**Số đo**: các cột cách nhau **34 cm**. Cây rau hoặc cục đất cách lối đi **56 cm** về phía trước. Luống bắt đầu ở **34 cm** và kết thúc ở **66 cm**. Giọt nước cách lối đi **40 cm** về phía sau.\n\nXe có **cánh tay mang lồng** (động cơ cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**, mũi xe trước trục bánh **13 cm**. **Cảm biến màu** nhìn rõ khi xe đi tới **30 cm**.",
+  "nguyenLi": "**Chia việc lớn thành việc nhỏ.** Chăm một luống có hai việc khác hẳn nhau. Đặt cho mỗi việc một cái tên bằng **khối tự tạo**: *tưới* và *xới*. Chương trình chính đọc lên nghe như lời nói: nếu thấy màu xanh lá thì tưới, không thì xới. Khi có lỗi, bạn biết ngay phải sửa ở khối nào.\n\n**Xong việc phải về chỗ cũ.** Cả hai khối đều kết thúc ở lối đi, mặt nhìn lên. Nhờ vậy lệnh sang luống kế tiếp dùng được cho cả hai trường hợp.\n\n**Vì sao cây cần nước?** Rễ hút nước, nước theo thân lên lá rồi **bay hơi** qua các lỗ khí. Nước bay hơi lấy bớt nhiệt nên lá không bị nóng. Lá còn dùng nước, khí cacbonic và ánh sáng để **quang hợp**. Thiếu nước, tế bào mềm đi và cây héo.\n\n**Tưới đúng chỗ cần** là ý chính của nông nghiệp thông minh. Ngoài đồng, cảm biến đo độ ẩm của đất, chỗ nào khô thì van mới mở.\n\nNói với học sinh: mẹ dặn \"rửa bát\" là bạn hiểu cả chuỗi việc: tráng, xoa xà phòng, rửa sạch, úp lên. \"Rửa bát\" chính là một khối tự tạo.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 25,
+      "moTa": "Được ít nhất 25 điểm"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Được ít nhất 25 điểm"
+    },
+    {
+      "moTa": "Đủ 40 điểm, ba cây rau còn nguyên chỗ",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 40,
+          "moTa": "Tưới đủ ba cây, đẩy hết hai cục đất (40 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Đủ 40 điểm, có vòng lặp và ít nhất hai khối tự tạo",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 40,
+          "moTa": "Tưới đủ ba cây, đẩy hết hai cục đất (40 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "tự tạo",
+          "tenKhoiEn": "your own block",
+          "toiThieu": 2
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Có hai loại luống, mỗi loại một việc. Viết riêng từng việc ra giấy trước. Xe cần biết điều gì để chọn việc?",
+    {
+      "noiDung": "Đi tới 30 rồi nhìn màu. Việc **xới**: đi thêm 25 cho cục đất ra khỏi luống, rồi lùi 55 về lối đi.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Việc **tưới**: lùi 30, quay phải 180, đi 23, hạ lồng, lùi 23, quay phải 180, đi 26, giơ lồng, lùi 26. Vì sao đi 23? Vì giọt nước cách 40 cm, lồng ở trước trục 17 cm.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Tạo hai khối **tưới** và **xới**. **Lặp 5 lần**: đi 30, **nếu** thấy xanh lá thì tưới, **không thì** xới; quay phải 90, đi 34, quay trái 90.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 260
+}

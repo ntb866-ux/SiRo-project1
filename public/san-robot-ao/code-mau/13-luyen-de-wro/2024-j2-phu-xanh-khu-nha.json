@@ -1,0 +1,102 @@
+{
+  "bai": "13-luyen-de-wro/2024-j2-phu-xanh-khu-nha",
+  "tenXe": "Xe đẩy chậu cây mũi phẳng",
+  "giaiThichXe": "Không cần cánh tay, chỉ dùng thanh ngang ở mũi để đẩy chậu và đẩy cửa. Con quay giữ cho xe đi thẳng, đẩy đúng giữa vật.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      60
+    ],
+    [
+      "goi",
+      "giao cây",
+      40
+    ],
+    [
+      "goi",
+      "giao cây",
+      60
+    ],
+    [
+      "goi",
+      "giao cây",
+      89
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      13
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      91
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      31
+    ],
+    [
+      "dinhNghia",
+      "giao cây",
+      [
+        [
+          "di",
+          [
+            "bien",
+            "quãng"
+          ]
+        ],
+        [
+          "lui",
+          [
+            "bien",
+            "quãng"
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          45
+        ],
+        [
+          "trai",
+          90
+        ]
+      ],
+      [
+        "quãng"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"giao cây\" nhận quãng đường làm tham số, gọi ba lần với ba con số. Giao xong cả ba chậu, xe mới vòng sang phải đẩy cửa trượt đóng lại.",
+  "sao": 3
+}
