@@ -3556,6 +3556,154 @@ Khối "lấy" đi tới kiện hàng, hạ lồng, kéo về cột xe chạy r�
 
 ## Chặng 11 · Luyện đề WRO
 
+### Thu hoạch cà chua
+
+`13-luyen-de-wro/2024-e1-thu-hoach-ca-chua` · sân `wro-2024-vuon-ca-chua` · code mẫu đạt **3 sao** · 20 khối
+
+**Xe: Xe hái cà chua: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu ở mũi nhìn chúc xuống, thấy quả trước khi lồng trùm lên.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    lặp lại 4 lần
+        đi tới 19 cm
+        nếu mắt giữa thấy RED thì
+            đặt xa = 21
+        không thì
+            đặt xa = 53
+        đi tới 9 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 28 cm
+        quay phải 180 độ
+        đi tới xa cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi xa cm
+        quay trái 90 độ
+        đi tới 40 cm
+        quay trái 90 độ
+```
+
+Mỗi vòng lặp xử lí một cột. Khối "nếu" chỉ chọn giá trị của biến "xa" (21 hoặc 53), các lệnh đi, thả, lùi về dùng chung.
+
+### Tưới rau, xới đất
+
+`13-luyen-de-wro/2024-e2-tuoi-rau-khat-nuoc` · sân `wro-2024-luong-rau` · code mẫu đạt **3 sao** · 22 khối
+
+**Xe: Xe tưới rau: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U để kéo giọt nước, động cơ cổng C. Cảm biến màu nhìn xa phân biệt cây rau với cục đất. Mũi xe phẳng để đẩy đất.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    lặp lại 5 lần
+        đi tới 30 cm
+        nếu mắt giữa thấy GREEN thì
+            tưới
+        không thì
+            xới
+        quay phải 90 độ
+        đi tới 34 cm
+        quay trái 90 độ
+    định nghĩa khối tưới
+        đi lùi 30 cm
+        quay phải 180 độ
+        đi tới 23 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 23 cm
+        quay phải 180 độ
+        đi tới 26 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 26 cm
+    định nghĩa khối xới
+        đi tới 25 cm
+        đi lùi 55 cm
+```
+
+Khối "tưới" quay ra sau lấy giọt nước rồi đặt trước cây. Khối "xới" chỉ đẩy tới rồi lùi. Cả hai kết thúc ở lối đi nên chương trình chính dùng chung lệnh sang cột.
+
+### Dựng hai công viên mới
+
+`13-luyen-de-wro/2024-j1-hai-cong-vien-moi` · sân `wro-2024-hai-cong-vien` · code mẫu đạt **3 sao** · 46 khối
+
+**Xe: Xe dựng công viên: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa phân biệt hồ với cây. Con quay giúp bốn lần quay 90° khép đúng một vòng.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đặt ô hồ = danh sách trống
+    thêm 1 vào cuối danh sách ô hồ
+    thêm 4 vào cuối danh sách ô hồ
+    đặt ô cây = danh sách trống
+    thêm 0 vào cuối danh sách ô cây
+    thêm 2 vào cuối danh sách ô cây
+    thêm 3 vào cuối danh sách ô cây
+    thêm 5 vào cuối danh sách ô cây
+    đặt cột = 0
+    đặt số hồ = 0
+    đặt số cây = 0
+    lặp lại 6 lần
+        đi tới 16 cm
+        nếu mắt giữa thấy BLUE thì
+            đặt chỗ = mục số số hồ của danh sách ô hồ
+            thay đổi số hồ thêm 1
+        không thì
+            đặt chỗ = mục số số cây của danh sách ô cây
+            thay đổi số cây thêm 1
+        đi tới 9 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 25 cm
+        quay phải 90 độ
+        đi tới (30 * (chỗ - cột)) cm
+        quay phải 90 độ
+        đi tới 25 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 25 cm
+        thay đổi cột thêm 1
+        quay phải 90 độ
+        đi tới (30 * (chỗ - cột)) cm
+        quay phải 90 độ
+```
+
+Hai danh sách ghi các ô dành cho hồ và cho cây. Hai biến đếm cho biết lấy mục thứ mấy, nên hai vật cùng loại không bao giờ vào chung một ô.
+
+### Phủ xanh khu nhà
+
+`13-luyen-de-wro/2024-j2-phu-xanh-khu-nha` · sân `wro-2024-khu-nha` · code mẫu đạt **3 sao** · 17 khối
+
+**Xe: Xe đẩy chậu cây mũi phẳng.** con quay trên nắp.
+
+Không cần cánh tay, chỉ dùng thanh ngang ở mũi để đẩy chậu và đẩy cửa. Con quay giữ cho xe đi thẳng, đẩy đúng giữa vật.
+
+```
+khi bắt đầu
+    đặt tốc độ 60 %
+    giao cây (40)
+    giao cây (60)
+    giao cây (89)
+    quay phải 90 độ
+    đi tới 13 cm
+    quay trái 90 độ
+    đi tới 91 cm
+    quay trái 90 độ
+    đi tới 31 cm
+    định nghĩa khối giao cây (quãng)
+        đi tới quãng cm
+        đi lùi quãng cm
+        quay phải 90 độ
+        đi tới 45 cm
+        quay trái 90 độ
+```
+
+Khối "giao cây" nhận quãng đường làm tham số, gọi ba lần với ba con số. Giao xong cả ba chậu, xe mới vòng sang phải đẩy cửa trượt đóng lại.
+
 ### Nối dây loa cho sân khấu
 
 `13-luyen-de-wro/2026-e1-noi-day-loa` · sân `wro-2026-san-khau` · code mẫu đạt **3 sao** · 26 khối
