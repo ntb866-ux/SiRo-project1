@@ -1050,6 +1050,27 @@ khi bắt đầu
 
 Giai đoạn đọc: mỗi thẻ đổi thành một góc quay (đỏ −90, xanh 90, vàng 0) và thêm vào cuối danh sách. Giai đoạn làm: lấy từng góc trong danh sách ra, quay góc đó rồi đi 30 cm.
 
+### Đo bề rộng con sông
+
+`03-cam-bien-mau/12-do-be-rong-con-song` · sân `bo-song` · code mẫu đạt **3 sao** · 12 khối
+
+**Xe: Xe mắt màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Một cảm biến màu dưới gầm, đúng giữa hai bánh, nên quãng đường xe đi cũng là quãng đường mắt đi. Con quay trên nắp giúp xe đi thẳng và quay đúng 90°.
+
+```
+khi bắt đầu
+    đặt d = 15
+    lặp đến khi mắt giữa thấy BLACK
+        đi tới 1 cm
+        thay đổi d thêm 1
+    đi lùi (d - 15) cm
+    quay phải 90 độ
+    đi tới (d * 3) cm
+```
+
+Biến d là khoảng cách từ mép nước, lúc đầu là 15. Đi từng bước 1 cm và cộng vào d cho tới khi gặp bóng cọc. Lùi về chỗ cũ, quay phải rồi đi d × 3 cm dọc cây thước, vì tam giác trên sông lớn gấp 3 lần tam giác trên bờ.
+
 ## Chặng 7 · Dò line nâng cao
 
 ### Vạch đứt: qua các khoảng hở
@@ -1511,6 +1532,27 @@ khi bắt đầu
 ```
 
 Xe quay chậm sang phải, ghi góc a khi vừa thấy tường và dừng khi vừa hết thấy. Quay ngược lại nửa góc quét thì mũi xe chỉ đúng tâm tường, rồi xe đi 90 cm trên cầu.
+
+### Tia sáng gặp gương
+
+`06-gyro/03-tia-sang-gap-guong` · sân `ban-quang-hoc` · code mẫu đạt **3 sao** · 10 khối
+
+**Xe: Xe mắt màu dưới mũi.** mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Một cảm biến màu dưới mũi xe quét thành vòng cung khi xe quay tại chỗ, nên bắt gặp tia đỏ. Con quay trên nắp đo góc đã quay.
+
+```
+khi bắt đầu
+    đặt tốc độ 15 %
+    quay phải mãi
+    chờ đến khi mắt giữa thấy RED
+    dừng lại
+    đặt tốc độ 50 %
+    quay trái (góc quay * 2) độ
+    đi tới 100 cm
+```
+
+Quay phải thật chậm từ pháp tuyến tới tia đỏ: góc đã quay là góc tới i. Quay trái 2 × i, nghĩa là về pháp tuyến rồi thêm đúng một góc i nữa sang phía bên kia, rồi đi 100 cm.
 
 ## Chặng 6 · Thử thách cơ bản
 
