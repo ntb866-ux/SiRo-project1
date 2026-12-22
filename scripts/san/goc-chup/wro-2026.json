@@ -1,0 +1,6 @@
+[
+  {"bai": "13-luyen-de-wro/2026-e1-noi-day-loa", "a": -90, "b": 38, "r": 205, "t": [0, 0], "xe": {"x": 35, "y": -18, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2026-e2-xep-not-nhac", "ban": 0, "a": -90, "b": 36, "r": 205, "t": [0, -2], "xe": {"x": -20, "y": 4, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2026-j1-dung-lai-thap-co", "a": -75, "b": 42, "r": 150, "t": [0, -2], "xe": {"x": 0, "y": 0, "goc": 60}},
+  {"bai": "13-luyen-de-wro/2026-j2-quet-duong-lat-gach", "ban": 1, "a": -80, "b": 42, "r": 175, "t": [2, -2], "xe": {"x": 0, "y": -46, "goc": 0}}
+]

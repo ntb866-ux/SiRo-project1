@@ -1,0 +1,54 @@
+{
+  "bai": "13-luyen-de-wro/2026-j2-quet-duong-lat-gach",
+  "tenXe": "Xe quét mũi phẳng",
+  "giaiThichXe": "Không cần cánh tay hay cảm biến khoảng cách, chỉ dùng thanh ngang ở mũi để đẩy đất. Con quay giữ cho các làn song song.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#00897b"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      60
+    ],
+    [
+      "lap",
+      5,
+      [
+        [
+          "di",
+          72
+        ],
+        [
+          "lui",
+          72
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          9.5
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp quét một làn rồi dịch sang phải 9,5 cm. Năm làn phủ hết 48 cm bề rộng đường.",
+  "sao": 3
+}

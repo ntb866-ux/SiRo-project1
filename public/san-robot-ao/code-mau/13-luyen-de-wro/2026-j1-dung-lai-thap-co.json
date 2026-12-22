@@ -1,0 +1,122 @@
+{
+  "bai": "13-luyen-de-wro/2026-j1-dung-lai-thap-co",
+  "tenXe": "Xe dựng tháp có nam châm điện",
+  "giaiThichXe": "Thanh trượt ở mũi mang nam châm điện, động cơ C đưa lên xuống, cổng D cấp điện cho nam châm. Con quay giúp quay đúng 60° và 180°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#c2410c"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      60,
+      850
+    ],
+    [
+      "datBien",
+      "i",
+      1
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "phai",
+          60
+        ],
+        [
+          "di",
+          30
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          360
+        ],
+        [
+          "dongCo",
+          "D",
+          100
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "lui",
+          30
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "di",
+          30
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          [
+            "+",
+            360,
+            [
+              "*",
+              60,
+              [
+                "bien",
+                "i"
+              ]
+            ]
+          ]
+        ],
+        [
+          "dungDongCo",
+          "D"
+        ],
+        [
+          "nghi",
+          0.5
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "lui",
+          30
+        ],
+        [
+          "tangBien",
+          "i",
+          1
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp dựng một tháp: quay 60° tới đỉnh, lấy, quay nửa vòng tới đế, đặt. Biến i là số tháp, cũng là số bậc của đế, nên góc đặt là 360 + 60 × i.",
+  "sao": 3
+}

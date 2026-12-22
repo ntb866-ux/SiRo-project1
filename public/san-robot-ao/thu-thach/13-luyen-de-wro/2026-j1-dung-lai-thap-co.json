@@ -1,0 +1,530 @@
+{
+  "tieuDe": "Dựng lại ba tháp cổ",
+  "tieuDeEn": "Rebuild three ancient towers",
+  "thuTu": 860,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Junior 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2026-thap-co",
+  "anhBai": "san/wro-2026-thap-co/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        38.97,
+        22.5,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#EAB308",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        60,
+        0
+      ],
+      "ten": "đỉnh tháp 1 (vàng)",
+      "tenEn": "tower top 1 (yellow)"
+    },
+    {
+      "type": "box",
+      "position": [
+        -38.97,
+        22.5,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        300,
+        0
+      ],
+      "ten": "đỉnh tháp 2 (đỏ)",
+      "tenEn": "tower top 2 (red)"
+    },
+    {
+      "type": "box",
+      "position": [
+        0.0,
+        -45.0,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#2563EB",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "ten": "đỉnh tháp 3 (xanh)",
+      "tenEn": "tower top 3 (blue)"
+    },
+    {
+      "type": "box",
+      "position": [
+        -38.97,
+        -22.5,
+        0.21
+      ],
+      "size": [
+        6,
+        5.6,
+        0.42
+      ],
+      "color": "#D6C08E",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.9,
+        "restitution": 0
+      },
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        240,
+        0
+      ],
+      "ten": "đế tháp 1",
+      "tenEn": "tower base 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        38.97,
+        -22.5,
+        0.42
+      ],
+      "size": [
+        6,
+        5.6,
+        0.84
+      ],
+      "color": "#D6C08E",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.9,
+        "restitution": 0
+      },
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        120,
+        0
+      ],
+      "ten": "đế tháp 2",
+      "tenEn": "tower base 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        0.0,
+        45.0,
+        0.63
+      ],
+      "size": [
+        6,
+        5.6,
+        1.26
+      ],
+      "color": "#D6C08E",
+      "physicsOptions": {
+        "mass": 100,
+        "friction": 0.9,
+        "restitution": 0
+      },
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "ten": "đế tháp 3",
+      "tenEn": "tower base 3"
+    },
+    {
+      "type": "box",
+      "position": [
+        29.0,
+        50.23,
+        1.0
+      ],
+      "size": [
+        8,
+        8,
+        2
+      ],
+      "color": "#9CA3AF",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        29.0,
+        50.23,
+        8.0
+      ],
+      "size": [
+        12,
+        5.5
+      ],
+      "color": "#D6D3C8",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột đá cổ",
+      "tenEn": "old column"
+    },
+    {
+      "type": "box",
+      "position": [
+        58.0,
+        0.0,
+        1.0
+      ],
+      "size": [
+        8,
+        8,
+        2
+      ],
+      "color": "#9CA3AF",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        58.0,
+        0.0,
+        5.0
+      ],
+      "size": [
+        6,
+        5.5
+      ],
+      "color": "#D6D3C8",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột đá cổ",
+      "tenEn": "old column"
+    },
+    {
+      "type": "box",
+      "position": [
+        29.0,
+        -50.23,
+        1.0
+      ],
+      "size": [
+        8,
+        8,
+        2
+      ],
+      "color": "#9CA3AF",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        29.0,
+        -50.23,
+        6.5
+      ],
+      "size": [
+        9,
+        5.5
+      ],
+      "color": "#D6D3C8",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột đá cổ",
+      "tenEn": "old column"
+    },
+    {
+      "type": "box",
+      "position": [
+        -29.0,
+        -50.23,
+        1.0
+      ],
+      "size": [
+        8,
+        8,
+        2
+      ],
+      "color": "#9CA3AF",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -29.0,
+        -50.23,
+        4.5
+      ],
+      "size": [
+        5,
+        5.5
+      ],
+      "color": "#D6D3C8",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột đá cổ",
+      "tenEn": "old column"
+    },
+    {
+      "type": "box",
+      "position": [
+        -58.0,
+        -0.0,
+        1.0
+      ],
+      "size": [
+        8,
+        8,
+        2
+      ],
+      "color": "#9CA3AF",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -58.0,
+        -0.0,
+        7.0
+      ],
+      "size": [
+        10,
+        5.5
+      ],
+      "color": "#D6D3C8",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột đá cổ",
+      "tenEn": "old column"
+    },
+    {
+      "type": "box",
+      "position": [
+        -29.0,
+        50.23,
+        1.0
+      ],
+      "size": [
+        8,
+        8,
+        2
+      ],
+      "color": "#9CA3AF",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -29.0,
+        50.23,
+        5.5
+      ],
+      "size": [
+        7,
+        5.5
+      ],
+      "color": "#D6D3C8",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột đá cổ",
+      "tenEn": "old column"
+    }
+  ],
+  "vung": {
+    "giua": {
+      "x": 0,
+      "y": 0,
+      "rong": 20,
+      "dai": 20,
+      "ten": "giữa sân",
+      "tenEn": "centre",
+      "an": true
+    }
+  },
+  "hienTiaDo": false,
+  "soDo": [
+    "quayThan",
+    "thoiGian"
+  ],
+  "deBai": "Ba ngọn tháp cổ bị gãy: **đỉnh tháp** văng ra xa, chỉ còn **đế tháp** ở chỗ cũ. Hãy đặt đỉnh số **1, 2, 3** lên đúng đế số **1, 2, 3**. Đỉnh phải đứng thẳng, và đừng làm xê dịch đế.\n\nSáu lối đi toả ra từ giữa sân, hai lối cạnh nhau lệch **60°**. Đỉnh số nào nằm **đối diện** đế số đó. Xe đứng giữa sân, nhìn lên đế số 3. Quay phải 60° là nhìn thấy đỉnh số 1.\n\nTừ giữa sân đi thẳng **30 cm** thì nam châm ở ngay trên đỉnh hoặc ngay trên đế. **Động cơ C** nâng hạ nam châm: quay **360°** thì lên **2,51 cm**, cao nhất là **850°**. Ở góc **360°**, nam châm chạm nắp đỉnh tháp đang nằm trên sàn. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả.\n\nĐế 1 có **1 bậc**, đế 2 có **2 bậc**, đế 3 có **3 bậc**, mỗi bậc cao **0,42 cm**. Trước khi lập trình, hãy tính: đặt lên từng đế thì động cơ C dừng ở góc nào?",
+  "nguyenLi": "**Mỗi bậc thêm một góc bằng nhau.** Bánh răng quay 360° thì thanh trượt lên 2,51 cm, bằng chu vi bánh răng. Lên thêm một bậc 0,42 cm cần 360 × 0,42 : 2,51 ≈ **60°**. Vậy ba lần đặt dừng ở 420°, 480°, 540°. Đây là **hàm bậc nhất** của số tháp i: góc = 360 + 60 × i.\n\n**Đường đi lặp lại nhờ đối xứng.** Đỉnh và đế cùng số **đối xứng qua tâm sân**, nên lấy xong chỉ cần quay nửa vòng 180°. Mỗi lượt xe quay 60 + 180 = 240°. Sau ba lượt là 720°, đúng hai vòng, xe lại nhìn hướng ban đầu.\n\n**Vì sao tháp đứng vững?** Trọng lực đặt ở **trọng tâm**. Khi đường thẳng đứng qua trọng tâm còn rơi vào trong mặt tựa thì vật không đổ. Đặt lệch ra mép đế thì trọng tâm ra ngoài mặt tựa và đỉnh tháp lật xuống.\n\n**Nhả trước, nhấc lên sau.** Nam châm điện mất gần hết từ tính khi ngắt dòng. Còn điện mà nâng lên thì nó kéo đỉnh tháp theo.\n\nNói với học sinh: bạn đặt cốc nước lên bậc thang. Bậc cao hơn thì tay giơ cao hơn đúng một bậc, và phải đặt vào giữa bậc thì cốc mới không rơi.",
+  "mucTieu": [
+    {
+      "loai": "thapDung",
+      "vatThe": [
+        3,
+        0
+      ],
+      "saiSo": 3,
+      "moTa": "Đỉnh 1 đứng trên đế 1"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Dựng xong tháp số 1"
+    },
+    {
+      "moTa": "Dựng đủ ba tháp, đế không xê dịch, xe về giữa sân, không chạm cột đá",
+      "dieuKien": [
+        {
+          "loai": "thapDung",
+          "vatThe": [
+            3,
+            0
+          ],
+          "saiSo": 3,
+          "moTa": "Đỉnh 1 đứng trên đế 1"
+        },
+        {
+          "loai": "thapDung",
+          "vatThe": [
+            4,
+            1
+          ],
+          "saiSo": 3,
+          "moTa": "Đỉnh 2 đứng trên đế 2"
+        },
+        {
+          "loai": "thapDung",
+          "vatThe": [
+            5,
+            2
+          ],
+          "saiSo": 3,
+          "moTa": "Đỉnh 3 đứng trên đế 3"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "loai": "dungTrongVung",
+          "vung": "giua"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Dựng đủ ba tháp, dùng vòng lặp và biến, tối đa 18 khối",
+      "dieuKien": [
+        {
+          "loai": "thapDung",
+          "vatThe": [
+            3,
+            0
+          ],
+          "saiSo": 3,
+          "moTa": "Đỉnh 1 đứng trên đế 1"
+        },
+        {
+          "loai": "thapDung",
+          "vatThe": [
+            4,
+            1
+          ],
+          "saiSo": 3,
+          "moTa": "Đỉnh 2 đứng trên đế 2"
+        },
+        {
+          "loai": "thapDung",
+          "vatThe": [
+            5,
+            2
+          ],
+          "saiSo": 3,
+          "moTa": "Đỉnh 3 đứng trên đế 3"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "a variable"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 18
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm tháp số 1 trước. Kể bằng lời: quay tới đỉnh, đi, hạ, hút, nâng, lùi, quay tới đế, đi, hạ, nhả, nâng, lùi.",
+    {
+      "noiDung": "Trước hết nâng C lên **850** cho nam châm khỏi húc đỉnh tháp. Lấy: phải 60, đi 30, C tới 360, D 100 %, C tới 850, lùi 30.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đặt tháp 1: phải 180, đi 30, C tới **420** (360 + một bậc 60), dừng D, chờ 0,5 giây, C tới 850, lùi 30. Giờ quay phải 60 thì xe nhìn thấy gì?",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "**Lặp 3 lần** với biến i từ 1: các lệnh giống hệt nhau, chỉ có góc đặt là **360 + 60 × i**. Cuối vòng lặp tăng i thêm 1.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 180
+}
