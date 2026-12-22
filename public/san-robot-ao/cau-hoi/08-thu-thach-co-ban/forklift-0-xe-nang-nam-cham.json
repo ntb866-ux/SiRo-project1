@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao phải hạ nam châm chạm nắp thùng rồi mới nâng được?",
+      "dung": "Vì lực hút giảm rất nhanh khi có khe hở",
+      "sai": [
+        "Vì nam châm chỉ chạy khi nằm thấp",
+        "Vì thùng cần thời gian để nhiễm điện",
+        "Vì động cơ không nâng nổi nam châm"
+      ],
+      "viSao": "Chỉ hở 1 cm thì lực hút còn khoảng một phần trăm so với lúc áp sát, không đủ nhấc thùng."
+    },
+    {
+      "hoi": "Nam châm điện khác nam châm dán tủ lạnh ở điểm nào giúp thả được thùng?",
+      "dung": "Ngắt dòng điện thì nó gần như hết hút",
+      "sai": [
+        "Nó hút được cả gỗ và nhựa",
+        "Nó luôn mạnh hơn mọi nam châm khác",
+        "Nó tự nhả khi thùng quá nặng"
+      ],
+      "viSao": "Từ tính sinh ra do dòng điện chạy trong cuộn dây. Có dòng thì hút, ngắt dòng thì thả."
+    },
+    {
+      "hoi": "Nam châm nằm trước trục bánh 15 cm, thùng cách trục bánh 90 cm. Xe phải đi tới bao nhiêu để nam châm ở ngay trên thùng?",
+      "dung": "75 cm",
+      "sai": [
+        "90 cm",
+        "105 cm",
+        "60 cm"
+      ],
+      "viSao": "90 − 15 = 75. Tay với đã ở phía trước sẵn 15 cm nên xe đi ít hơn từng đó."
+    },
+    {
+      "hoi": "Vì sao nhấc hẳn thùng lên rồi chở lại đỡ tốn sức kéo hơn kéo lê?",
+      "dung": "Vì không còn ma sát trượt giữa thùng và sàn",
+      "sai": [
+        "Vì thùng nhẹ đi khi được đưa lên trên cao",
+        "Vì nam châm hút luôn cả sàn",
+        "Vì xe chạy nhanh hơn khi chở nặng"
+      ],
+      "viSao": "Kéo lê thì phải thắng ma sát suốt quãng đường. Nhấc lên chỉ tốn công nâng một lần, còn trọng lượng thùng không đổi."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao chỉ ở vạch xuất phát cả mắt trái lẫn mắt phải mới cùng thấy đen?",
+      "dung": "Vì đường rộng 2 cm, hai mắt cách nhau 6 cm",
+      "sai": [
+        "Vì vạch xuất phát đen đậm hơn",
+        "Vì xe chạy chậm lại khi tới gần vạch đó",
+        "Vì mắt giữa tắt ở vạch xuất phát"
+      ],
+      "viSao": "Đường hẹp không thể nằm dưới cả hai mắt cùng lúc. Chỉ thanh ngang rộng mới che được cả hai."
+    },
+    {
+      "hoi": "Điều kiện dừng phải nối hai câu hỏi bằng từ nào?",
+      "dung": "Và",
+      "sai": [
+        "Hoặc",
+        "Không phải",
+        "Nối bằng từ nào cũng được"
+      ],
+      "viSao": "Dùng \"hoặc\" thì xe dừng ngay ở khúc cua đầu tiên, vì lúc đó một mắt đã thấy đen."
+    },
+    {
+      "hoi": "Vì sao xe được đặt ngay sau vạch xuất phát mà không đặt trên vạch?",
+      "dung": "Đứng trên vạch thì điều kiện dừng đúng ngay",
+      "sai": [
+        "Để đường ngắn hơn",
+        "Vì vạch đen trơn, làm bánh xe dễ bị trượt",
+        "Để mắt giữa thấy màu trắng"
+      ],
+      "viSao": "Vòng lặp hỏi điều kiện dừng ngay từ đầu. Hai mắt cùng thấy đen là xe dừng mà chưa chạy vòng nào."
+    },
+    {
+      "hoi": "Việc nào hoạt động theo vòng phản hồi giống dò line?",
+      "dung": "Máy điều hòa đo nhiệt độ phòng rồi tự chỉnh",
+      "sai": [
+        "Đèn hành lang bật sáng đúng 10 phút rồi tắt",
+        "Máy hát phát hết một bài",
+        "Pháo hoa bắn theo giờ đã hẹn"
+      ],
+      "viSao": "Máy điều hòa đo kết quả rồi dùng nó để quyết định bước sau. Ba thứ kia chạy theo lịch, không nhìn kết quả."
+    }
+  ]
+}

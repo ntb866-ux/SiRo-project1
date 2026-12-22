@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Cảm biến siêu âm đo khoảng cách bằng cách nào?",
+      "dung": "Đo thời gian từ lúc phát âm tới lúc nghe vọng",
+      "sai": [
+        "Đo độ sáng của tường",
+        "Đếm số vòng bánh xe",
+        "Chụp ảnh rồi so kích thước bức tường trong ảnh"
+      ],
+      "viSao": "Âm đi tới vật rồi dội về. Tiếng vọng về càng muộn thì vật càng xa."
+    },
+    {
+      "hoi": "Trong công thức khoảng cách = vận tốc âm × thời gian ÷ 2, vì sao phải chia 2?",
+      "dung": "Vì âm đi tới tường rồi còn phải quay về",
+      "sai": [
+        "Vì có hai mắt cảm biến",
+        "Vì robot có hai bánh",
+        "Vì âm lúc về chỉ nhanh bằng nửa lúc đi"
+      ],
+      "viSao": "Thời gian đo được là cho cả đường đi và đường về, tức gấp đôi khoảng cách."
+    },
+    {
+      "hoi": "Đặt \"chờ đến khi khoảng cách < 20\" nhưng robot dừng ở 17 cm. Vì sao?",
+      "dung": "Robot còn trôi thêm một đoạn sau lệnh dừng",
+      "sai": [
+        "Cảm biến siêu âm luôn đo thiếu đúng 3 cm",
+        "Tường tiến lại gần robot",
+        "Khối so sánh bị đặt ngược"
+      ],
+      "viSao": "Vật đang chuyển động không dừng ngay được. Chạy chậm hơn hoặc ra lệnh dừng sớm hơn thì sẽ gần 20 cm hơn."
+    },
+    {
+      "hoi": "Viết nhầm thành \"chờ đến khi khoảng cách > 20\" khi robot đang cách tường 80 cm. Chuyện gì xảy ra?",
+      "dung": "Điều kiện đúng ngay, robot dừng gần như tại chỗ",
+      "sai": [
+        "Robot chạy tới sát tường rồi đâm thẳng vào",
+        "Robot dừng đúng 20 cm",
+        "Robot chạy lùi ra xa"
+      ],
+      "viSao": "80 lớn hơn 20 nên điều kiện đã đúng từ đầu. Dấu so sánh sai thì chương trình trả lời một câu hỏi khác."
+    }
+  ]
+}

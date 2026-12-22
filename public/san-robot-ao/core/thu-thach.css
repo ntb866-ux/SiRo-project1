@@ -168,3 +168,26 @@ body.sra-xe-mau #sraKhung .sra-chon-robot { display: none; }
 .sra-nut-tren-xe:disabled { color: var(--sra-phu); cursor: default; }
 .sra-nut-tren-xe:disabled .mat { background: var(--sra-vien); }
 .sra-nut-tren-xe.nhan .mat { background: var(--sra-dat); transform: scale(0.85); }
+
+/* Câu hỏi củng cố (core/cau-hoi.js) */
+.sra-hop-cau-hoi { width: min(560px, calc(100vw - 32px)); font-size: 16px; line-height: 1.5; }
+.sra-ch-dau { display: flex; justify-content: space-between; align-items: center; color: #6b7280; font-size: 14px; }
+.sra-ch-dong { border: 0; background: none; font: inherit; font-size: 18px; color: #6b7280; padding: 6px 10px; margin-right: -10px; cursor: pointer; }
+.sra-ch-hoi { font-size: 18px; font-weight: bold; margin: 6px 0 14px; }
+.sra-ch-chon { display: grid; gap: 8px; }
+.sra-ch-chon button {
+  font: inherit; text-align: left; padding: 10px 14px; min-height: 44px; cursor: pointer;
+  background: #fff; color: #1f2937; border: solid 1px #9ca3af; border-radius: 8px;
+}
+.sra-ch-chon button:not(:disabled):hover { border-color: var(--sra-chinh); }
+.sra-hop-cau-hoi button:focus-visible { outline: solid 3px var(--sra-chinh); outline-offset: 2px; }
+.sra-ch-chon button:disabled { cursor: default; color: #6b7280; border-color: #d1d5db; }
+.sra-ch-chon button.dung { background: #ecfdf3; border-color: var(--sra-dat); color: #14532d; font-weight: bold; }
+.sra-ch-chon button.dung::before { content: '✓ '; }
+.sra-ch-chon button.sai { background: #fef2f2; border-color: var(--sra-chua); color: #7f1d1d; }
+.sra-ch-chon button.sai::before { content: '✗ '; }
+.sra-ch-bao { margin: 12px 0; }
+.sra-ch-bao.sai { color: var(--sra-chua); }
+.sra-ch-ket { text-align: center; margin: 8px 0 18px; }
+.sra-ch-ve { text-align: center; margin: 12px 0 0; }
+.sra-ch-ve button { border: 0; background: none; font: inherit; font-size: 14px; color: var(--sra-chinh); text-decoration: underline; cursor: pointer; padding: 6px; }

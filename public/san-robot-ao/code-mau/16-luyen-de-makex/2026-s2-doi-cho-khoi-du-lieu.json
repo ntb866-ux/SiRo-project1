@@ -1,0 +1,204 @@
+{
+  "bai": "16-luyen-de-makex/2026-s2-doi-cho-khoi-du-lieu",
+  "tenXe": "Xe chuyển khối có nam châm điện",
+  "giaiThichXe": "Thanh trượt ở mũi mang nam châm điện, động cơ C đưa lên xuống, cổng D cấp điện cho nam châm. Con quay giúp quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#1d4ed8"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      70
+    ],
+    [
+      "dongCoToi",
+      "C",
+      60,
+      850
+    ],
+    [
+      "datBien",
+      "ô",
+      0
+    ],
+    [
+      "goi",
+      "chuyển",
+      0,
+      2
+    ],
+    [
+      "goi",
+      "chuyển",
+      3,
+      0
+    ],
+    [
+      "goi",
+      "chuyển",
+      1,
+      3
+    ],
+    [
+      "goi",
+      "chuyển",
+      4,
+      1
+    ],
+    [
+      "goi",
+      "chuyển",
+      2,
+      4
+    ],
+    [
+      "dinhNghia",
+      "chuyển",
+      [
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          [
+            "*",
+            30,
+            [
+              "-",
+              [
+                "bien",
+                "từ"
+              ],
+              [
+                "bien",
+                "ô"
+              ]
+            ]
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "datBien",
+          "ô",
+          [
+            "bien",
+            "từ"
+          ]
+        ],
+        [
+          "di",
+          30
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          360
+        ],
+        [
+          "dongCo",
+          "D",
+          100
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "lui",
+          30
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          [
+            "*",
+            30,
+            [
+              "-",
+              [
+                "bien",
+                "đến"
+              ],
+              [
+                "bien",
+                "ô"
+              ]
+            ]
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "datBien",
+          "ô",
+          [
+            "bien",
+            "đến"
+          ]
+        ],
+        [
+          "di",
+          30
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          360
+        ],
+        [
+          "dungDongCo",
+          "D"
+        ],
+        [
+          "nghi",
+          0.5
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "lui",
+          30
+        ]
+      ],
+      [
+        "từ",
+        "đến"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"chuyển (từ, đến)\" lấy khối ở ô \"từ\", đặt vào ô \"đến\". Khối đỏ đầu tiên ra ô tạm số 2, sau đó mỗi lần chuyển lấp đúng ô vừa trống.",
+  "sao": 3
+}

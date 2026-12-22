@@ -1,0 +1,112 @@
+{
+  "bai": "18-robocup-junior/06-song-vu-dung-nhip",
+  "tenXe": "Xe vũ công",
+  "giaiThichXe": "Xe gọn có con quay để xoay đúng một vòng và đi thẳng. Đèn báo trên nắp dùng để đếm mở màn.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#db2777"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      3,
+      [
+        [
+          "nhayDen",
+          0.4
+        ],
+        [
+          "nghi",
+          0.4
+        ]
+      ]
+    ],
+    [
+      "datBien",
+      "nhịp",
+      0
+    ],
+    [
+      "dongHo0"
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "toc",
+          18
+        ],
+        [
+          "di",
+          40
+        ],
+        [
+          "goi",
+          "chờ nhịp"
+        ],
+        [
+          "toc",
+          50
+        ],
+        [
+          "phai",
+          360
+        ],
+        [
+          "goi",
+          "chờ nhịp"
+        ],
+        [
+          "toc",
+          18
+        ],
+        [
+          "lui",
+          40
+        ],
+        [
+          "goi",
+          "chờ nhịp"
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "chờ nhịp",
+      [
+        [
+          "tangBien",
+          "nhịp",
+          5
+        ],
+        [
+          "cho",
+          [
+            ">",
+            [
+              "dh"
+            ],
+            [
+              "bien",
+              "nhịp"
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Ba nháy đèn mở màn, rồi đặt đồng hồ về 0. Sau mỗi động tác, khối \"chờ nhịp\" đợi đồng hồ tới mốc 5 giây kế tiếp, nên chậm hay nhanh một chút ở động tác này không lan sang động tác sau.",
+  "sao": 3
+}

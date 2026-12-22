@@ -1,0 +1,56 @@
+{
+  "bai": "16-luyen-de-makex/2026-x1-ba-muoi-giay-tu-dong",
+  "tenXe": "Xe đẩy vệ tinh mũi phẳng",
+  "giaiThichXe": "Mũi xe phẳng đẩy vệ tinh đi thẳng. Con quay giúp quay đúng 60° và 120°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#334155"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "di",
+      65
+    ],
+    [
+      "lui",
+      65
+    ],
+    [
+      "phai",
+      60
+    ],
+    [
+      "di",
+      25
+    ],
+    [
+      "lui",
+      25
+    ],
+    [
+      "phai",
+      120
+    ],
+    [
+      "di",
+      30
+    ],
+    [
+      "lui",
+      30
+    ]
+  ],
+  "giaiThichCode": "Ba vệ tinh có điểm trên giây cao nhất là vàng, xanh lá, xanh dương, tổng 80 điểm. Hướng của chúng là 0°, 60°, 180° nên xe chỉ quay về một phía.",
+  "sao": 3
+}

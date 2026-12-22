@@ -1,0 +1,179 @@
+{
+  "bai": "15-thi-tui-dau/03-dung-mau-dung-thap",
+  "tenXe": "Xe nhìn màu có nam châm điện",
+  "giaiThichXe": "Thanh trượt ở mũi mang nam châm điện: động cơ C đưa lên xuống, cổng D cấp điện. Túi đậu có miếng sắt mỏng bên trong nên nam châm hút được. Cảm biến màu ở đầu cần nhìn thẳng xuống túi.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham",
+      "mau": true
+    },
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      100
+    ],
+    [
+      "dongCoToi",
+      "C",
+      100,
+      420
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          18
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "datBien",
+              "góc",
+              120
+            ],
+            [
+              "datBien",
+              "cao",
+              700
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "mau",
+                "GIUA",
+                "BLUE"
+              ],
+              [
+                [
+                  "datBien",
+                  "góc",
+                  240
+                ],
+                [
+                  "datBien",
+                  "cao",
+                  700
+                ]
+              ],
+              [
+                [
+                  "datBien",
+                  "góc",
+                  180
+                ],
+                [
+                  "datBien",
+                  "cao",
+                  815
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "di",
+          2
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          360
+        ],
+        [
+          "dongCo",
+          "D",
+          100
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          850
+        ],
+        [
+          "lui",
+          20
+        ],
+        [
+          "phai",
+          [
+            "bien",
+            "góc"
+          ]
+        ],
+        [
+          "di",
+          20
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          [
+            "bien",
+            "cao"
+          ]
+        ],
+        [
+          "dungDongCo",
+          "D"
+        ],
+        [
+          "nghi",
+          0.3
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          850
+        ],
+        [
+          "lui",
+          20
+        ],
+        [
+          "trai",
+          [
+            "bien",
+            "góc"
+          ]
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          420
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Hai khối \"nếu\" đổi màu túi thành hai con số: góc quay và độ cao. Phần lấy, chở, đặt và quay về dùng chung cho mọi màu.",
+  "sao": 3
+}

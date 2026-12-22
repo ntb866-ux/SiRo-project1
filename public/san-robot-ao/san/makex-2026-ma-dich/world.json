@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Trạm giải mã",
+  "moTaSan": "Hàng trên có thẻ khóa ở cột 0 và ba gói tin ở cột 1, 2, 3. Hàng dưới là bốn hộp thư đánh số 0, 1, 2, 3. Các cột cách nhau 40 cm, lối đi ở giữa. Sân 200 cm × 160 cm có tường.",
+  "options": {
+    "imageURL": "san-robot-ao/san/makex-2026-ma-dich/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Bạn nên làm gì trước khi kéo khối đầu tiên?",
+      "dung": "Vẽ đường đi, chia thành đoạn thẳng và góc quay",
+      "sai": [
+        "Đặt tốc độ cao nhất",
+        "Kéo sẵn thật nhiều khối đi tới rồi xóa bớt dần",
+        "Chạy thử chương trình trống"
+      ],
+      "viSao": "Lập kế hoạch bằng lời hoặc hình vẽ trước giúp bạn biết cần mấy đoạn, mấy lần quay. Viết khối chỉ còn là dịch kế hoạch đó sang lệnh."
+    },
+    {
+      "hoi": "Đường đi có 4 đoạn thẳng nối nhau bằng các góc vuông. Robot cần quay mấy lần?",
+      "dung": "3 lần",
+      "sai": [
+        "4 lần",
+        "5 lần",
+        "2 lần"
+      ],
+      "viSao": "Mỗi lần quay nằm giữa hai đoạn. 4 đoạn có 3 chỗ nối."
+    },
+    {
+      "hoi": "Robot quay trái 90° hai lần, giữa hai lần có đi 50 cm. So với lúc đầu, giờ nó nhìn về đâu?",
+      "dung": "Ngược lại hướng ban đầu",
+      "sai": [
+        "Đúng hướng ban đầu",
+        "Sang trái so với ban đầu",
+        "Sang phải so với ban đầu"
+      ],
+      "viSao": "90° + 90° = 180°. Đi thẳng ở giữa không làm đổi hướng."
+    },
+    {
+      "hoi": "Các tấm đá rộng 25 cm, không có tường. Vì sao robot dễ rơi hơn ở cuối đường?",
+      "dung": "Vì sai số nhỏ của mỗi lần đi, quay đã cộng dồn",
+      "sai": [
+        "Vì pin yếu dần nên bánh quay chậm ở đoạn cuối",
+        "Vì tấm đá cuối nhỏ hơn",
+        "Vì robot chạy càng lâu càng nặng"
+      ],
+      "viSao": "Mỗi bước lệch một chút, các bước sau bắt đầu từ chỗ đã lệch. Đường càng dài thì lệch càng nhiều."
+    }
+  ]
+}

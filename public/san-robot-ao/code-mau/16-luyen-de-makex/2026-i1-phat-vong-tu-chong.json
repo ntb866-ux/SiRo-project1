@@ -1,0 +1,148 @@
+{
+  "bai": "16-luyen-de-makex/2026-i1-phat-vong-tu-chong",
+  "tenXe": "Xe đưa thư có nam châm điện",
+  "giaiThichXe": "Thanh trượt ở mũi mang nam châm điện, động cơ C đưa lên xuống, cổng D cấp điện cho nam châm. Con quay giúp quay đúng hướng từng góc sân.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#0f766e"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      60,
+      850
+    ],
+    [
+      "datBien",
+      "i",
+      1
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "di",
+          23
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          [
+            "-",
+            870,
+            [
+              "*",
+              200,
+              [
+                "bien",
+                "i"
+              ]
+            ]
+          ]
+        ],
+        [
+          "dongCo",
+          "D",
+          100
+        ],
+        [
+          "nghi",
+          0.5
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "lui",
+          23
+        ],
+        [
+          "phai",
+          [
+            "-",
+            [
+              "*",
+              90,
+              [
+                "bien",
+                "i"
+              ]
+            ],
+            45
+          ]
+        ],
+        [
+          "di",
+          50
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          80
+        ],
+        [
+          "dungDongCo",
+          "D"
+        ],
+        [
+          "nghi",
+          0.5
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "lui",
+          50
+        ],
+        [
+          "trai",
+          [
+            "-",
+            [
+              "*",
+              90,
+              [
+                "bien",
+                "i"
+              ]
+            ],
+            45
+          ]
+        ],
+        [
+          "tangBien",
+          "i",
+          1
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến i là lượt lấy. Mỗi lượt chồng thấp đi một vòng nên góc C giảm 200, còn khu phát nằm xa thêm 90° nên góc quay tăng 90.",
+  "sao": 3
+}

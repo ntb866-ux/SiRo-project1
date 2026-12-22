@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao \"chờ 5 giây\" ở đèn đỏ là cách làm không chắc chắn?",
+      "dung": "Vì mỗi lượt đèn xanh ở một thời điểm khác",
+      "sai": [
+        "Vì robot không đếm được giây",
+        "Vì 5 giây là quá ngắn với mọi loại đèn",
+        "Vì khối chờ làm tắt cảm biến"
+      ],
+      "viSao": "Đợi theo giây thì khi đúng khi sai. Đợi đến khi thấy xanh thì lúc nào cũng đúng."
+    },
+    {
+      "hoi": "Robot tới nơi khi đèn đã xanh sẵn. Khối \"chờ đến khi thấy xanh lá\" sẽ làm gì?",
+      "dung": "Cho chạy tiếp ngay",
+      "sai": [
+        "Đợi đèn đỏ rồi xanh lại",
+        "Đợi đúng một giây",
+        "Dừng chương trình"
+      ],
+      "viSao": "Khối này hỏi điều kiện. Câu trả lời đang là \"đúng\" thì không có gì phải chờ."
+    },
+    {
+      "hoi": "Ô xanh lá trông có màu xanh lá vì nó làm gì với ánh sáng trắng?",
+      "dung": "Hắt lại chủ yếu phần ánh sáng lục",
+      "sai": [
+        "Hấp thụ hết phần ánh sáng lục",
+        "Tự phát ra ánh sáng lục",
+        "Hắt lại đều mọi màu"
+      ],
+      "viSao": "Phần đỏ và lam bị hấp thụ, phần lục dội về cảm biến. Hắt lại đều mọi màu thì ta thấy trắng."
+    },
+    {
+      "hoi": "Robot dừng khi cảm biến chưa nằm trên ô đèn. Chuyện gì xảy ra ở khối chờ?",
+      "dung": "Nó chờ mãi vì cảm biến không nhìn thấy ô đèn",
+      "sai": [
+        "Nó vẫn thấy đèn từ xa",
+        "Nó tự đi tới thêm cho đúng ô",
+        "Nó coi như đèn đã xanh và cho xe chạy luôn"
+      ],
+      "viSao": "Cảm biến dưới gầm chỉ đọc mặt sân ngay bên dưới. Đặt robot đúng chỗ là việc của quãng đường đi trước đó."
+    }
+  ]
+}

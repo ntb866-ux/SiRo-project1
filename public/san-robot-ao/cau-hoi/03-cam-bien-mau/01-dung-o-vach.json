@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Độ sáng phản xạ trên nền trắng và vạch đen khác nhau thế nào?",
+      "dung": "Trắng cho số cao, đen cho số thấp",
+      "sai": [
+        "Trắng cho số thấp, đen cho số cao",
+        "Hai chỗ như nhau",
+        "Chỉ vạch đen mới có số đo"
+      ],
+      "viSao": "Mặt trắng hắt lại gần hết ánh sáng, mặt đen hấp thụ gần hết."
+    },
+    {
+      "hoi": "Nền đo được 90, vạch đo được 10. Ngưỡng nào an toàn nhất?",
+      "dung": "50",
+      "sai": [
+        "5",
+        "12",
+        "95"
+      ],
+      "viSao": "Ngưỡng nên nằm giữa hai nhóm số, để số đo dao động một chút cũng không bị nhận nhầm."
+    },
+    {
+      "hoi": "Đặt ngưỡng là 5, trong khi vạch đen đo được 10. Robot sẽ thế nào?",
+      "dung": "Chạy qua vạch mà không dừng",
+      "sai": [
+        "Dừng ngay lúc xuất phát",
+        "Dừng đúng trên vạch",
+        "Dừng trước vạch 5 cm"
+      ],
+      "viSao": "Số đo không bao giờ xuống dưới 5 nên điều kiện không đúng lần nào."
+    },
+    {
+      "hoi": "Trời nắng, vì sao mặc áo đen thấy nóng hơn áo trắng?",
+      "dung": "Áo đen hấp thụ nhiều ánh sáng hơn",
+      "sai": [
+        "Áo đen phản xạ nhiều ánh sáng hơn",
+        "Áo đen dày hơn áo trắng",
+        "Áo trắng tự phát ra hơi lạnh"
+      ],
+      "viSao": "Cùng nguyên lí với vạch đen trên sân: màu tối giữ lại phần lớn ánh sáng chiếu tới, năng lượng đó làm áo nóng lên."
+    }
+  ]
+}

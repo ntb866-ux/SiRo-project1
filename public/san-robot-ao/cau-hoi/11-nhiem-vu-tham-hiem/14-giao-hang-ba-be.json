@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Ba lần giao hàng khác nhau ở điều gì?",
+      "dung": "Độ cao của bệ, tức góc hạ của động cơ C",
+      "sai": [
+        "Thứ tự các bước",
+        "Cách bật và tắt nam châm",
+        "Quãng đường sang trái và sang phải"
+      ],
+      "viSao": "Mọi bước đều như nhau, chỉ một con số thay đổi: 430, 510 hoặc 590."
+    },
+    {
+      "hoi": "Vì vậy nên viết chương trình thế nào cho gọn và dễ sửa?",
+      "dung": "Tạo khối \"giao hàng\" có ô nhập độ cao, gọi ba lần",
+      "sai": [
+        "Chép cả đoạn ba lần rồi sửa từng con số ở mỗi đoạn",
+        "Lặp 3 lần với cùng một con số",
+        "Viết ba chương trình riêng"
+      ],
+      "viSao": "Khối có tham số viết phần giống nhau một lần. Lặp 3 lần với một con số thì cả ba lần đều hạ ở cùng độ cao, sai ở hai bệ."
+    },
+    {
+      "hoi": "Số của ba bệ là 430, 510, 590. Nếu có bệ thứ tư cao đều thêm như vậy, số đó là bao nhiêu?",
+      "dung": "670",
+      "sai": [
+        "600",
+        "650",
+        "690"
+      ],
+      "viSao": "Mỗi bệ cao hơn thì tăng thêm 80: 590 + 80 = 670."
+    },
+    {
+      "hoi": "Chương trình giao đúng bệ 1 nhưng ở bệ 2 thùng bị húc vào thành bệ. Kiểm tra gì trước?",
+      "dung": "Thùng đã được nâng cao hơn mặt bệ 2 chưa",
+      "sai": [
+        "Pin của nam châm còn không",
+        "Màu của bệ 2",
+        "Ô xanh ở cuối đường có đúng chỗ không"
+      ],
+      "viSao": "Bệ 2 cao hơn bệ 1. Nếu độ nâng chỉ vừa đủ cho bệ 1 thì tới bệ 2 thùng sẽ va vào thành."
+    }
+  ]
+}

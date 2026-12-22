@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Cảm biến vừa chạm mép ô, vì sao phải đi thêm khoảng 13 cm mới rẽ?",
+      "dung": "Để điểm giữa hai bánh tới đúng giữa ô",
+      "sai": [
+        "Để cảm biến kịp đọc màu thêm lần nữa",
+        "Để robot tăng tốc",
+        "Để ra khỏi ô màu"
+      ],
+      "viSao": "Cảm biến ở trước trục bánh 3 cm, mép ô cách tâm ô 10 cm: 10 + 3 = 13. Robot quay quanh điểm giữa hai bánh nên điểm đó phải ở giữa ô."
+    },
+    {
+      "hoi": "Rẽ xong, vì sao phải đi ra khỏi ô rồi mới chờ ô tiếp theo?",
+      "dung": "Vì còn trên ô màu thì điều kiện đúng ngay",
+      "sai": [
+        "Vì ô màu làm bánh xe trơn",
+        "Vì cảm biến cần được tắt đi rồi bật lại",
+        "Vì robot phải quay về chỗ cũ"
+      ],
+      "viSao": "Nếu không ra khỏi ô, robot tưởng đã tới biển báo thứ hai và rẽ thêm lần nữa ngay tại chỗ."
+    },
+    {
+      "hoi": "Điều kiện \"thấy đỏ hoặc thấy xanh lá\" đúng khi nào?",
+      "dung": "Khi thấy ít nhất một trong hai màu",
+      "sai": [
+        "Chỉ khi thấy cả hai màu cùng lúc",
+        "Khi không thấy màu nào",
+        "Khi thấy màu vàng"
+      ],
+      "viSao": "\"Hoặc\" chỉ cần một vế đúng. \"Và\" mới cần cả hai vế cùng đúng, mà một ô thì không thể vừa đỏ vừa xanh."
+    },
+    {
+      "hoi": "Ô rộng 30 cm thay vì 20 cm, cảm biến vẫn ở trước trục bánh 3 cm. Từ lúc chạm mép, phải đi thêm bao nhiêu để tới giữa ô?",
+      "dung": "18 cm",
+      "sai": [
+        "13 cm",
+        "15 cm",
+        "33 cm"
+      ],
+      "viSao": "Nửa ô là 15 cm, cộng thêm 3 cm từ cảm biến tới trục bánh là 18."
+    }
+  ]
+}

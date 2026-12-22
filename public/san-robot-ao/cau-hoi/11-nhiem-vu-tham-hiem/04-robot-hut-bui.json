@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Robot hút bụi biết hết làn nhờ đâu?",
+      "dung": "Tấm cản chạm vật, công tắc bên trong đóng lại",
+      "sai": [
+        "Nó đếm đủ số cm của căn phòng",
+        "Nó nhìn thấy tường từ xa bằng máy ảnh ở mũi",
+        "Nó nhớ bản đồ phòng"
+      ],
+      "viSao": "Mỗi ngày ghế một chỗ khác nên không đo trước được. Công tắc báo đúng lúc robot chạm."
+    },
+    {
+      "hoi": "Vì sao sau khi chạm phải lùi vài cm rồi mới quay?",
+      "dung": "Để thân xe có chỗ xoay, không cạ vào ghế",
+      "sai": [
+        "Để công tắc đếm lại số lần chạm từ đầu",
+        "Để hút sạch bụi hơn",
+        "Để bánh xe nguội bớt"
+      ],
+      "viSao": "Khi quay tại chỗ, mũi xe quét một vòng tròn. Đang áp sát tường mà quay thì mũi xe bị vướng."
+    },
+    {
+      "hoi": "Làn đi lên thì cuối làn quay phải. Làn đi xuống thì cuối làn quay về bên nào để tiếp tục sang làn kế bên phải sân?",
+      "dung": "Quay trái",
+      "sai": [
+        "Quay phải",
+        "Quay 180° tại chỗ",
+        "Không cần quay"
+      ],
+      "viSao": "Lúc đi xuống, bên phải sân lại là bên trái của robot. Trái, phải luôn tính theo robot."
+    },
+    {
+      "hoi": "Tấm cản ép vào ghế một lực. Ghế tác dụng lại tấm cản thế nào?",
+      "dung": "Một lực mạnh bằng như vậy, ngược chiều",
+      "sai": [
+        "Một lực nhỏ hơn vì ghế đứng yên",
+        "Không có lực nào",
+        "Một lực cùng chiều với xe"
+      ],
+      "viSao": "Lực luôn đi thành cặp. Chính lực ghế ép ngược lại làm công tắc đóng."
+    }
+  ]
+}

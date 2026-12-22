@@ -12,7 +12,7 @@
   }
 
   const GOC = 'san-robot-ao/core/';
-  const PB = '?v=1';
+  const PB = '?v=2';
 
   let css = document.createElement('link');
   css.rel = 'stylesheet';
@@ -60,6 +60,7 @@
     .then(() => napScript('records.js'))
     .then(() => napScript('giao-dien.js'))
     .then(() => napScript('danh-sach.js'))
+    .then(() => napScript('lo-trinh.js'))
     .then(() => napScript('challenge-engine.js'))
     .then(() => napScript('so-do-chuyen-dong.js'))
     .then(() => napScript('cam-bien.js'))
@@ -70,6 +71,7 @@
     .then(() => napScript('gap-nhau.js'))
     .then(() => napScript('bay-roi.js'))
     .then(() => napScript('code-mau.js'))
+    .then(() => napScript('cau-hoi.js'))
     .then(() => napScript('phanh.js'))
     .then(() => napScript('chia-vung.js'))
     .then(() => napScript('dung-lai-trong-vung.js'))
@@ -83,6 +85,7 @@
     .then(() => napScript('vat-chuyen-dong.js'))
     .then(() => napScript('nut-bam.js'))
     .then(() => napScript('diem-so.js'))
+    .then(() => napScript('nap-tui.js'))
     .then(() => napScript('tin-hieu.js'))
     .then(() => napScript('tu-the.js'))
     .then(choSanSang)
