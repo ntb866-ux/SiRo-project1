@@ -1717,6 +1717,54 @@ khi bắt đầu
 
 Quay phải thật chậm từ pháp tuyến tới tia đỏ: góc đã quay là góc tới i. Quay trái 2 × i, nghĩa là về pháp tuyến rồi thêm đúng một góc i nữa sang phía bên kia, rồi đi 100 cm.
 
+### Đo góc của ngã rẽ lạ
+
+`06-gyro/03-do-goc-nga-re-la` · sân `nga-re-la` · code mẫu đạt **3 sao** · 24 khối
+
+**Xe: Xe một mắt dưới mũi và con quay.** mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Mắt dò line dưới mũi nằm trước tâm quay 12 cm, nên khi xe quay tại chỗ, mắt quét một cung tròn và cắt qua vạch đen. Con quay trên nắp cho biết lúc đó xe đã quay bao nhiêu độ.
+
+```
+khi bắt đầu
+    đặt lại góc quay
+    đi tới 40 cm
+    đặt tốc độ 8 %
+    quay phải mãi
+    chờ đến khi (độ sáng giữa < 50)
+    đặt a = góc quay
+    chờ đến khi (độ sáng giữa > 50)
+    đặt b = góc quay
+    dừng lại
+    quay trái góc quay độ
+    đi tới 55 cm
+    quay phải ((a + b) / 2) độ
+    đi tới 70 cm
+```
+
+Xe quay chậm và ghi hai góc: a lúc mắt vừa chạm vạch đen, b lúc mắt vừa rời vạch. Trung bình cộng của a và b là góc của chính giữa vạch. Xe quay trái đúng bằng góc quay hiện tại để nhìn lại dọc đường vàng, đi tới ngã rẽ thứ hai rồi quay góc vừa đo.
+
+### Đi hết một vòng đa giác
+
+`06-gyro/04-tong-goc-ngoai-da-giac` · sân `vong-da-giac` · code mẫu đạt **3 sao** · 10 khối
+
+**Xe: Xe một mắt dưới gầm và con quay.** mắt dò line dưới gầm (x = 0, z = 5 cm); con quay trên nắp.
+
+Một mắt dò line dưới gầm, trước trục bánh 5 cm, để bám mép vạch. Mắt gần trục bánh thì xe bẻ góc sát đỉnh hơn mắt ở mũi. Con quay trên nắp để cộng dồn góc đã quay.
+
+```
+khi bắt đầu
+    đặt lại góc quay
+    lặp đến khi (góc quay > 350)
+        nếu (độ sáng giữa < 50) thì
+            chạy bánh trái 10 % bánh phải 35 %
+        không thì
+            chạy bánh trái 35 % bánh phải 0 %
+    dừng lại
+```
+
+Xe bám mép trái của vạch: thấy đen thì lái trái, thấy trắng thì lái phải. Ở đỉnh, mắt ra khỏi vạch nên xe quay phải tới khi gặp cạnh kế tiếp. Vòng lặp dừng khi con quay báo thân xe đã quay hơn 350°, tức là đã qua đủ các đỉnh, dù hình có mấy cạnh.
+
 ## Chặng 6 · Thử thách cơ bản
 
 ### Tiến vào ô xanh
