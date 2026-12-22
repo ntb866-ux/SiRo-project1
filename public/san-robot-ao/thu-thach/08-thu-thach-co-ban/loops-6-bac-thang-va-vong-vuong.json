@@ -1,0 +1,191 @@
+{
+  "tieuDe": "Leo bậc thang rồi đi một vòng",
+  "tieuDeEn": "Climb the stairs, then go around",
+  "thuTu": 69,
+  "nguonGoc": "Chuyển từ thử thách GEARS \"Loops: Repeat 6\" (GPL v3).",
+  "san": "gears-loops-6",
+  "anhBai": "san/gears-loops-6/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "dayVuc": -15,
+  "khungNhin": {
+    "x": 62.5,
+    "y": 75,
+    "rong": 175,
+    "dai": 185
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        75,
+        125,
+        10
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/coin.gltf.glb",
+      "modelScale": 20,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        125,
+        150,
+        10
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/coin.gltf.glb",
+      "modelScale": 20,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        100,
+        100,
+        10
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/coin.gltf.glb",
+      "modelScale": 20,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "vatPham": [
+    {
+      "vung": "xu1",
+      "vatThe": 0
+    },
+    {
+      "vung": "xu2",
+      "vatThe": 1
+    },
+    {
+      "vung": "xu3",
+      "vatThe": 2
+    }
+  ],
+  "vung": {
+    "xu1": {
+      "x": 75,
+      "y": 125,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đồng xu 1",
+      "tenEn": "coin 1",
+      "an": true
+    },
+    "xu2": {
+      "x": 125,
+      "y": 150,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đồng xu 2",
+      "tenEn": "coin 2",
+      "an": true
+    },
+    "xu3": {
+      "x": 100,
+      "y": 100,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đồng xu 3",
+      "tenEn": "coin 3",
+      "an": true
+    },
+    "nha": {
+      "x": 75,
+      "y": 100,
+      "rong": 25,
+      "dai": 25,
+      "ten": "ô nghỉ (ô lam)",
+      "tenEn": "rest tile (blue)",
+      "mau": "lam"
+    }
+  },
+  "deBai": "Con đường treo trên vực có hai phần: **ba bậc thang**, rồi tới một **vòng vuông** có ba đồng xu. Mỗi ô rộng **25 cm**. Robot đứng ở ô đầu, mặt hướng **lên trên**.\n\nHãy leo hết bậc thang, đi quanh vòng vuông để **nhặt đủ ba đồng xu**, rồi dừng ở **ô lam** để lấy thêm sao.\n\nHai phần đường có hai kiểu lặp khác nhau. Bạn có viết được với **9 khối** không?",
+  "nguyenLi": "Một vòng lặp chỉ mô tả được **một** kiểu lặp lại. Đường đi có hai đoạn với hai quy luật khác nhau nên cần **hai vòng lặp nối tiếp**: vòng thứ nhất chạy xong hết rồi vòng thứ hai mới bắt đầu. Cách ghép này khác với vòng lặp lồng nhau. Nối tiếp thì số lần chạy **cộng** lại (3 + 4), lồng nhau thì số lần chạy **nhân** lên.\n\nMuốn lặp được, mỗi lượt phải kết thúc ở trạng thái giống lúc bắt đầu. Một bậc thang gồm quay phải 90° rồi quay trái 90°, tổng góc quay bằng 0 nên robot vẫn nhìn lên trên. Một cạnh hình vuông quay 90°, sau 4 cạnh là 360° nên robot cũng về hướng cũ.\n\nNói với học sinh: tập thể dục có hai bài, bài một nhảy 3 lần, bài hai vươn vai 4 lần. Bạn làm xong hẳn bài một rồi mới sang bài hai.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "xu1",
+        "xu2",
+        "xu3"
+      ],
+      "theoThuTu": false,
+      "moTa": "Nhặt đủ ba đồng xu"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Nhặt đủ ba đồng xu, không rơi"
+    },
+    {
+      "moTa": "Dừng ở ô lam",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "nha"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng hai khối lặp lại, tối đa 9 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại",
+          "toiThieu": 2
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 9
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Che phần vòng vuông lại. Riêng bậc thang thì những lệnh nào lặp lại, mấy lần?",
+    {
+      "noiDung": "Một bậc: đi 25, phải 90, đi 25, trái 90. Lặp 3 lần. Từ chân vòng vuông, đi thêm 25 cm nữa là tới ô lam, một góc của vòng.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 9 khối: **lặp 3 lần** { đi 25, phải 90, đi 25, trái 90 }; đi 25; **lặp 4 lần** { đi 50, phải 90 }.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 120
+}

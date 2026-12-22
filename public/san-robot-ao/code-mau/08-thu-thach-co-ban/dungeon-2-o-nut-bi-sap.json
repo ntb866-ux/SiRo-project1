@@ -1,0 +1,64 @@
+{
+  "bai": "08-thu-thach-co-ban/dungeon-2-o-nut-bi-sap",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#00838f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      25
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      50
+    ]
+  ],
+  "giaiThichCode": "Xe đi 25 cm sang phải rồi rẽ xuống đường vòng, qua ba cạnh dài 50 cm bao quanh ô nứt, trở lại hành lang ở phía bên kia và đi 50 cm tới ô xanh.",
+  "sao": 3
+}

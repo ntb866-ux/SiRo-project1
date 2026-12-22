@@ -1,0 +1,78 @@
+{
+  "bai": "08-thu-thach-co-ban/abstraction-5-dich-doi-cho",
+  "tenXe": "Xe một cảm biến màu dưới gầm",
+  "giaiThichXe": "Cảm biến màu dưới gầm đọc ô màu ở ngã ba để biết cửa ra ở phía nào. Con quay giúp xe đi thẳng trên các phiến đá hẹp.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      75
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      75
+    ],
+    [
+      "neu",
+      [
+        "mau",
+        "GIUA",
+        "GREEN"
+      ],
+      [
+        [
+          "phai",
+          90
+        ]
+      ],
+      [
+        [
+          "trai",
+          90
+        ]
+      ]
+    ],
+    [
+      "di",
+      25
+    ]
+  ],
+  "giaiThichCode": "Xe đi hết cột bên phải nên chắc chắn giẫm lên ô vàng, dù ô đó ở trên hay ở dưới. Qua cổng tới ô màu, xe hỏi màu một lần để rẽ lên hay rẽ xuống, rồi đi 25 cm.",
+  "sao": 3
+}

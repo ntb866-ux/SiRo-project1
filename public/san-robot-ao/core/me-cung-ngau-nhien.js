@@ -9,6 +9,10 @@
 //
 // Mê cung "hoàn hảo": giữa hai ô bất kì có đúng một đường đi, không có vòng lặp, không có ô bị bịt kín
 // (đồ thị các ô là một cây khung, số lối thông = số ô − 1). Dựng bằng cách đi ngẫu nhiên rồi quay lui.
+// Mê cung "có vòng kín" (map "Maze: Imperfect"): thêm "loiThem": 5 (đập thêm 5 bức tường trong), "batDau": [2, 2],
+// "loiRa": [4, 4] (ô xuất phát, ô đích; robot nhìn lên trên). Khung chỉ nhận mê cung mà quy tắc bàn tay phải đi vòng
+// mãi không ra, còn thuật toán Pledge (cộng góc quay) ra được sau không quá "soBuoc" ô (mặc định 30).
+//
 // Sân phẳng phải rộng đúng cot × o, dài đúng hang × o (cm), gốc tọa độ ở tâm. Ô (c, r): c đếm từ trái,
 // r đếm từ dưới lên. Tường bao là tường của sân.
 
@@ -26,7 +30,51 @@
 
   // Lối thông của mê cung số `so`: phai[r][c] ô (c, r) thông sang (c+1, r); tren[r][c] thông lên (c, r+1)
   SRA.dungMeCung = function(mc, so) {
-    let rnd = ngauNhien(so);
+    if (!mc.loiThem) return dungCay(mc, ngauNhien(so));
+    // Thử lần lượt nhiều mê cung từ cùng một mã số tới khi có cái đủ điều kiện (luôn ra cùng kết quả)
+    let rnd = ngauNhien(so), loi;
+    for (let i = 0; i < 2000; i++) {
+      loi = dapTuong(mc, dungCay(mc, rnd), rnd);
+      let b = diThu(mc, loi, true);
+      if (!diThu(mc, loi, false) && b && b <= (mc.soBuoc || 30)) break;
+    }
+    return loi;
+  };
+
+  // Mở thêm mc.loiThem lối qua tường trong
+  function dapTuong(mc, loi, rnd) {
+    let kin = [];
+    for (let r = 0; r < mc.hang; r++) for (let c = 0; c < mc.cot; c++) {
+      if (c < mc.cot - 1 && !loi.phai[r][c]) kin.push([loi.phai, r, c]);
+      if (r < mc.hang - 1 && !loi.tren[r][c]) kin.push([loi.tren, r, c]);
+    }
+    for (let i = 0; i < mc.loiThem && kin.length; i++) {
+      let [bang, r, c] = kin.splice(Math.floor(rnd() * kin.length), 1)[0];
+      bang[r][c] = true;
+    }
+    return loi;
+  }
+
+  // Đi thử trên lưới ô: men tường phải, hoặc Pledge (chỉ thử bên phải khi tổng góc quay khác 0).
+  // Trả về số ô đã đi khi tới lối ra, 0 nếu không ra được.
+  function diThu(mc, loi, pledge) {
+    const DX = [0, 1, 0, -1], DY = [1, 0, -1, 0];
+    let [c, r] = mc.batDau || [0, 0], [cx, rx] = mc.loiRa || [mc.cot - 1, mc.hang - 1];
+    let h = 0, tong = 0;
+    let trong = () => h == 0 ? r < mc.hang - 1 && loi.tren[r][c] : h == 1 ? c < mc.cot - 1 && loi.phai[r][c]
+      : h == 2 ? r > 0 && loi.tren[r - 1][c] : c > 0 && loi.phai[r][c - 1];
+    for (let buoc = 1; buoc <= 4 * mc.cot * mc.hang; buoc++) {
+      if (!pledge || tong != 0) { h = (h + 1) % 4; tong++; }
+      while (!trong()) { h = (h + 3) % 4; tong--; }
+      c += DX[h];
+      r += DY[h];
+      if (c == cx && r == rx) return buoc;
+    }
+    return 0;
+  }
+
+  // Mê cung hoàn hảo: cây khung của lưới ô
+  function dungCay(mc, rnd) {
     let bang = () => Array.from({ length: mc.hang }, () => Array(mc.cot).fill(false));
     let phai = bang(), tren = bang(), daToi = bang();
     let ngan = [[0, 0]];
@@ -42,7 +90,7 @@
       ngan.push([x, y]);
     }
     return { phai: phai, tren: tren };
-  };
+  }
 
   // Tường trong, gộp các đoạn thẳng hàng liền nhau thành một khối
   function dungTuong(mc, loi) {

@@ -1,0 +1,348 @@
+{
+  "tieuDe": "Hầm ngục: đích và nút đổi chỗ",
+  "tieuDeEn": "Dungeon: the goal and the button move",
+  "thuTu": 95,
+  "nguonGoc": "Chuyển từ thử thách GEARS \"Abstraction: Dungeon 5\" (GPL v3).",
+  "san": "gears-abstraction-5",
+  "anhBai": "san/gears-abstraction-5/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "mauGiua"
+  ],
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "dayVuc": -15,
+  "khungNhin": {
+    "x": -12,
+    "y": 37.5,
+    "rong": 215,
+    "dai": 170
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -25,
+        25,
+        -5
+      ],
+      "size": [
+        25,
+        25,
+        10
+      ],
+      "imageType": "top",
+      "color": "#C49678",
+      "imageURL": "san-robot-ao/san/gears-abstraction-5/o-nut.png",
+      "physicsOptions": {
+        "friction": 1
+      },
+      "receiveShadows": true,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -10,
+        75,
+        12.7
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/door_gate.gltf.glb",
+      "modelScale": 10,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        40,
+        -24
+      ],
+      "size": [
+        330,
+        300,
+        1
+      ],
+      "color": "#2F86C6",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -115,
+        110,
+        -10.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        120,
+        0
+      ],
+      "modelURL": "models/Quaternius - Animals/Whale.glb",
+      "modelScale": 10,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        115,
+        120,
+        5.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        -35,
+        0
+      ],
+      "modelURL": "models/Quaternius - Ships/BoatWSail.glb",
+      "modelScale": 10,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "bayRoi": [
+    {
+      "vung": "oNut",
+      "vatThe": 0
+    }
+  ],
+  "cong": [
+    {
+      "vung": "nut",
+      "vatThe": 1,
+      "thongBao": "Cạch! Cổng đã mở.",
+      "thongBaoEn": "Click! The gate is open."
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -25,
+            75,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#2E9E44",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "nut": {
+          "x": 50,
+          "y": 0
+        },
+        "dich": {
+          "x": -25,
+          "y": 100
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -25,
+            75,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "nut": {
+          "x": 50,
+          "y": 75
+        },
+        "dich": {
+          "x": -25,
+          "y": 50
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -25,
+            75,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#2E9E44",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "nut": {
+          "x": 50,
+          "y": 75
+        },
+        "dich": {
+          "x": -25,
+          "y": 100
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -25,
+            75,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "nut": {
+          "x": 50,
+          "y": 0
+        },
+        "dich": {
+          "x": -25,
+          "y": 50
+        }
+      }
+    }
+  ],
+  "vung": {
+    "dich": {
+      "x": -25,
+      "y": 100,
+      "rong": 25,
+      "dai": 25,
+      "ten": "cửa ra (ô xanh trong suốt)",
+      "tenEn": "exit (see-through green tile)",
+      "mau": "xanh"
+    },
+    "nut": {
+      "x": 50,
+      "y": 0,
+      "rong": 25,
+      "dai": 25,
+      "ten": "ô vàng",
+      "tenEn": "yellow tile",
+      "mau": "vang"
+    },
+    "oNut": {
+      "x": -25,
+      "y": 25,
+      "rong": 25,
+      "dai": 25,
+      "ten": "ô nứt",
+      "tenEn": "cracked tile",
+      "an": true
+    }
+  },
+  "deBai": "Các phiến đá **25 cm** nổi trên biển, nhiều phiến chẳng dẫn tới đâu. Robot nhìn **lên trên**. Có hai thứ **đổi chỗ** sau mỗi lần bấm Chạy:\n\n**Ô vàng** mở cổng nằm ở góc dưới hoặc góc trên của cột bên phải.\n\n**Cửa ra** nằm ngay trên hoặc ngay dưới một **ô màu** ở bên trái, sau cánh cổng. Ô màu **xanh lá**: cửa ra ở **phía trên**. Ô màu **đỏ**: cửa ra ở **phía dưới**.\n\nLối tắt bên trái có một **ô nứt** sẽ sập. Hãy viết **một** chương trình tới được cửa ra trong mọi trường hợp.",
+  "nguyenLi": "Đây là bài về **trừu tượng hóa**: giữ lại điều quan trọng, bỏ qua chi tiết không ảnh hưởng tới lời giải. Có 2 × 2 = 4 trường hợp, nhưng hãy xét từng thứ thay đổi.\n\nVị trí ô vàng thay đổi, nhưng con đường tới cổng **đi qua cả hai chỗ** nó có thể nằm. Dù ở đâu robot cũng sẽ giẫm lên, nên chương trình **không cần biết** nó ở đâu. Vị trí cửa ra thì khác: tới ngã ba robot buộc phải chọn, nên phải **hỏi cảm biến màu** một lần. Bốn trường hợp rút lại còn một câu hỏi.\n\nCon cá voi, chiếc thuyền và các phiến đá thừa không ảnh hưởng gì, robot không cần quan tâm.\n\nNói với học sinh: bạn đi học qua một dãy phố có hai cửa hàng bánh, hôm nay chỉ một tiệm mở cửa. Đường nào cũng đi ngang cả hai tiệm thì bạn khỏi cần hỏi trước tiệm nào mở.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng ở cửa ra"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": "oNut",
+      "moTa": "Không đi vào ô nứt"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Tới được cửa ra"
+    },
+    {
+      "moTa": "Dùng cảm biến màu, không đụng cổng",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_do_sang",
+            "sra_mau_thay",
+            "sra_thay_mau"
+          ],
+          "tenKhoi": "cảm biến màu"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 10 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 10
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Vẽ hai chỗ ô vàng có thể nằm. Có con đường nào đi qua **cả hai** chỗ không?",
+    {
+      "noiDung": "Đi sang phải 50, lên 75, sang trái 75: robot đã qua cả hai chỗ của ô vàng, cổng đã mở, và đang đứng trên ô màu.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 10 khối: phải 90, đi 50, trái 90, đi 75, trái 90, đi 75, **nếu** thấy xanh lá **thì** phải 90 **không thì** trái 90, đi 25.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}

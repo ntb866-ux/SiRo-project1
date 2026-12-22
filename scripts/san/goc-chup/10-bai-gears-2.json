@@ -1,0 +1,12 @@
+[
+  {"bai": "08-thu-thach-co-ban/dungeon-2-o-nut-bi-sap", "a": -90, "b": 35, "r": 175, "t": [62, -22]},
+  {"bai": "08-thu-thach-co-ban/dungeon-5-ba-cam-bay", "ban": 2, "a": -80, "b": 35, "r": 185, "t": [38, 58]},
+  {"bai": "08-thu-thach-co-ban/loops-6-bac-thang-va-vong-vuong", "a": -75, "b": 38, "r": 235, "t": [52, 66]},
+  {"bai": "08-thu-thach-co-ban/loops-7-hai-khung-vuong", "a": -90, "b": 35, "r": 250, "t": [-75, 20]},
+  {"bai": "08-thu-thach-co-ban/conditions-9b-mau-chi-huong-lam-thi-dung", "ban": 0, "a": -85, "b": 38, "r": 160, "t": [-38, 2]},
+  {"bai": "08-thu-thach-co-ban/conditions-12-ba-o-mau-lien-tiep", "ban": 8, "a": -80, "b": 38, "r": 150, "t": [14, -20]},
+  {"bai": "08-thu-thach-co-ban/abstraction-5-dich-doi-cho", "ban": 0, "a": -85, "b": 38, "r": 250, "t": [-8, 42]},
+  {"bai": "08-thu-thach-co-ban/forklift-1-dat-thung-len-be", "a": -65, "b": 30, "r": 165, "t": [24, 20]},
+  {"bai": "08-thu-thach-co-ban/maze-imperfect-me-cung-vong-kin", "ban": 20, "a": -80, "b": 28, "r": 235, "t": [4, 0]},
+  {"bai": "06-gyro/03-tim-cau-huong-ngau-nhien", "ban": 0, "a": -80, "b": 42, "r": 200, "t": [50, 8]}
+]
