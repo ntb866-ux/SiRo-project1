@@ -1,0 +1,279 @@
+{
+  "bai": "16-luyen-de-makex/2026-i2-giai-ma-dia-chi",
+  "tenXe": "Xe đưa thư: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa nằm trên mũi, nhìn chúc xuống nên thấy thẻ khóa và gói tin trước khi lồng trùm lên.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#4338ca"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "datBien",
+      "ô",
+      0
+    ],
+    [
+      "datBien",
+      "cột",
+      1
+    ],
+    [
+      "di",
+      24
+    ],
+    [
+      "goi",
+      "đọc số"
+    ],
+    [
+      "datBien",
+      "khóa",
+      [
+        "bien",
+        "số"
+      ]
+    ],
+    [
+      "lui",
+      24
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "goi",
+          "tới cột",
+          [
+            "bien",
+            "cột"
+          ]
+        ],
+        [
+          "di",
+          24
+        ],
+        [
+          "goi",
+          "đọc số"
+        ],
+        [
+          "di",
+          9
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          33
+        ],
+        [
+          "datBien",
+          "hộp",
+          [
+            "-",
+            [
+              "bien",
+              "số"
+            ],
+            [
+              "bien",
+              "khóa"
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "<",
+            [
+              "bien",
+              "hộp"
+            ],
+            0
+          ],
+          [
+            [
+              "tangBien",
+              "hộp",
+              4
+            ]
+          ]
+        ],
+        [
+          "goi",
+          "tới cột",
+          [
+            "bien",
+            "hộp"
+          ]
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "di",
+          36
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          36
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "tangBien",
+          "cột",
+          1
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "đọc số",
+      [
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "datBien",
+              "số",
+              0
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "mau",
+                "GIUA",
+                "YELLOW"
+              ],
+              [
+                [
+                  "datBien",
+                  "số",
+                  1
+                ]
+              ],
+              [
+                [
+                  "neu",
+                  [
+                    "mau",
+                    "GIUA",
+                    "GREEN"
+                  ],
+                  [
+                    [
+                      "datBien",
+                      "số",
+                      2
+                    ]
+                  ],
+                  [
+                    [
+                      "datBien",
+                      "số",
+                      3
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "tới cột",
+      [
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          [
+            "*",
+            40,
+            [
+              "-",
+              [
+                "bien",
+                "n"
+              ],
+              [
+                "bien",
+                "ô"
+              ]
+            ]
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "datBien",
+          "ô",
+          [
+            "bien",
+            "n"
+          ]
+        ]
+      ],
+      [
+        "n"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"đọc số\" đổi màu thành số từ 0 đến 3. Đọc thẻ khóa một lần, rồi với mỗi gói lấy số của gói trừ khóa, âm thì cộng 4, ra số hộp thư.",
+  "sao": 3
+}
