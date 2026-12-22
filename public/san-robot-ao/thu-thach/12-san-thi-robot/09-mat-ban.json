@@ -1,0 +1,231 @@
+{
+  "tieuDe": "Mặt bàn không thành",
+  "tieuDeEn": "Table with no edge",
+  "thuTu": 90,
+  "san": "mat-ban",
+  "anhBai": "san/mat-ban/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -104,
+    "y": 0,
+    "goc": 90
+  },
+  "vung": {
+    "nha": {
+      "x": -99,
+      "y": 0,
+      "rong": 42,
+      "dai": 60,
+      "ten": "khu nhà màu đỏ",
+      "tenEn": "red home area",
+      "an": true
+    }
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "viTriBatDau": {
+        "x": -104,
+        "y": 0,
+        "goc": 90
+      },
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            0,
+            6.0
+          ],
+          "size": [
+            12,
+            7
+          ],
+          "color": "#EA7317",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.5
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "lon",
+          "tenEn": "can"
+        }
+      ]
+    },
+    {
+      "viTriBatDau": {
+        "x": -94,
+        "y": 0,
+        "goc": 90
+      },
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            75,
+            0,
+            6.0
+          ],
+          "size": [
+            12,
+            7
+          ],
+          "color": "#EA7317",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.5
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "lon",
+          "tenEn": "can"
+        }
+      ]
+    },
+    {
+      "viTriBatDau": {
+        "x": -99,
+        "y": 0,
+        "goc": 90
+      },
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            45,
+            0,
+            6.0
+          ],
+          "size": [
+            12,
+            7
+          ],
+          "color": "#EA7317",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.5
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "lon",
+          "tenEn": "can"
+        }
+      ]
+    },
+    {
+      "viTriBatDau": {
+        "x": -89,
+        "y": 0,
+        "goc": 90
+      },
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            85,
+            0,
+            6.0
+          ],
+          "size": [
+            12,
+            7
+          ],
+          "color": "#EA7317",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.5
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "lon",
+          "tenEn": "can"
+        }
+      ]
+    }
+  ],
+  "dayVuc": -8,
+  "khungNhin": {
+    "x": 0,
+    "y": 0,
+    "rong": 250,
+    "dai": 150
+  },
+  "soDo": [
+    "doSangGiua"
+  ],
+  "nguong": 40,
+  "thoiGianToiDa": 120,
+  "deBai": "Xe đang ở trên một **mặt bàn cao, mép bàn không có thành chắn**. Trên bàn có một cái **lon**.\n\nHãy cho xe **đẩy lon rơi khỏi mép bàn phía xa**, dừng kịp trước khi xe rơi theo, rồi **quay về khu nhà màu đỏ**.\n\nBàn dài 240 cm, rộng 80 cm. Mỗi lần bấm Chạy, chỗ xe xuất phát và chỗ đặt lon lại đổi, nên đo sẵn quãng đường sẽ rất nguy hiểm. Xe có một **mắt dò line** ở mũi nhìn xuống mặt bàn và một **cảm biến màu** dưới gầm (cổng 7).",
+  "nguyenLi": "**Thấy \"không có gì\".** Mắt dò line chiếu hồng ngoại xuống và đo phần hắt lại. Mặt bàn ở gần nên hắt nhiều (số đo trên 80). Ra khỏi mép, ánh sáng đi xuống sâu và gần như không quay về, số đo tụt về gần 0. Số đo tụt nghĩa là trước mũi xe hết bàn.\n\n**Quãng đường dừng.** Từ lúc thấy mép tới lúc xe đứng yên, xe vẫn đi thêm một đoạn: đoạn đi trong lúc máy chưa kịp phản ứng cộng với đoạn phanh. Đoạn phanh tỉ lệ với **bình phương** tốc độ: chạy nhanh gấp đôi thì phanh dài gấp bốn. Mắt chỉ nằm trước bánh trước nhỏ khoảng 2 cm, nên phải chạy chậm.\n\n**Vì sao lon rơi mà xe không rơi?** Một vật đổ khỏi mép bàn khi trọng tâm của nó ra ngoài mép. Lon nằm trước mũi xe nên trọng tâm của lon ra ngoài trước, còn trọng tâm của xe vẫn ở trên bàn.\n\nNói với học sinh: đi trong phòng tối gần cầu thang, bạn đưa chân ra dò trước. Hết sàn thì rụt chân lại. Đi càng nhanh càng khó rụt kịp.",
+  "mucTieu": [
+    {
+      "loai": "vatTheRaKhoiVong",
+      "vatThe": 0,
+      "tam": [
+        0,
+        0
+      ],
+      "banKinh": 119,
+      "moTa": "Đẩy lon rơi khỏi mép bàn phía xa"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "nha",
+      "moTa": "Xe về khu nhà màu đỏ, không rơi khỏi bàn"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Lon rơi, xe về nhà an toàn"
+    },
+    {
+      "moTa": "Xong trong 60 giây",
+      "dieuKien": [
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 60
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng mắt dò line để thấy mép bàn, tối đa 11 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_do_sang",
+          "tenKhoi": "độ sáng phản xạ (mắt dò line)",
+          "tenKhoiEn": "reflected light (line sensor)"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 11
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Xem bảng số đo: mắt giữa trên mặt bàn đọc khoảng bao nhiêu? Ngoài mép bàn sẽ gần 0. Chọn một ngưỡng ở giữa.",
+    {
+      "noiDung": "Chạy chậm: **đặt tốc độ 20 %**, **chạy tới mãi**, **đợi đến khi** độ sáng < 40, **dừng**. Lon đã rơi, mũi xe đang ở sát mép. Lùi lại 20 cm trước khi quay.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 10 khối: đặt tốc độ 20; chạy tới mãi; đợi đến khi độ sáng giữa < 40; dừng; lùi 20; quay phải 180; đặt tốc độ 50; chạy tới mãi; đợi đến khi cảm biến cổng 7 thấy màu đỏ; đi tới 10.",
+      "moSauLanThu": 2
+    }
+  ]
+}

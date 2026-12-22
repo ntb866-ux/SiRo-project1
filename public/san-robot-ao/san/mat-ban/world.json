@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Mặt bàn không thành",
+  "moTaSan": "Mặt bàn gỗ dài 240 cm, rộng 80 cm, mép bàn không có thành chắn: ra khỏi mép là rơi. Khu nhà màu đỏ dài 42 cm ở đầu bên trái.",
+  "options": {
+    "imageURL": "san-robot-ao/san/mat-ban/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": false,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

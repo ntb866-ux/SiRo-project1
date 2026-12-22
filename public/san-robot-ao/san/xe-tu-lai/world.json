@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Đường xe tự lái",
+  "moTaSan": "Sân 300 cm × 300 cm. Đường chạy hình vuông rộng 100 cm bao quanh khối tường đen 100 × 100 cm ở giữa. Giữa mỗi cạnh có một cột màu đỏ hoặc xanh lá, chỗ đứng và màu đổi theo từng phiên bản.",
+  "options": {
+    "imageURL": "san-robot-ao/san/xe-tu-lai/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}
