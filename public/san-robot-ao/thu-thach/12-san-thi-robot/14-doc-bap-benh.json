@@ -1,0 +1,721 @@
+{
+  "tieuDe": "Dốc và bập bênh",
+  "tieuDeEn": "Ramp and seesaw",
+  "thuTu": 140,
+  "san": "doc-bap-benh",
+  "anhBai": "san/doc-bap-benh/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -120,
+    "y": -96,
+    "goc": 0
+  },
+  "vung": {
+    "cau": {
+      "x": -120,
+      "y": 25,
+      "rong": 40,
+      "dai": 40,
+      "ten": "sàn cầu",
+      "tenEn": "bridge deck",
+      "an": true
+    },
+    "vanTrai": {
+      "x": -10,
+      "y": 25,
+      "rong": 24,
+      "dai": 36,
+      "ten": "nửa đầu bập bênh",
+      "tenEn": "first half of the seesaw",
+      "an": true
+    },
+    "vanPhai": {
+      "x": 42,
+      "y": 25,
+      "rong": 24,
+      "dai": 36,
+      "ten": "nửa sau bập bênh",
+      "tenEn": "second half of the seesaw",
+      "an": true
+    },
+    "dich": {
+      "x": 124,
+      "y": 25,
+      "rong": 40,
+      "dai": 50,
+      "ten": "ô đích",
+      "tenEn": "finish box",
+      "an": true
+    }
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "viTriBatDau": {
+        "x": -120,
+        "y": -96,
+        "goc": 0
+      },
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -120.0,
+            -29.516451040195797,
+            3.503726924179339
+          ],
+          "size": [
+            40,
+            65.64407238500063,
+            1
+          ],
+          "rotation": [
+            -7,
+            0,
+            0
+          ],
+          "color": "#C9CED6",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "receiveShadows": true,
+          "castShadows": true
+        },
+        {
+          "type": "box",
+          "position": [
+            -120,
+            25,
+            4.0
+          ],
+          "size": [
+            44,
+            44,
+            8
+          ],
+          "color": "#DADFE5",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          }
+        },
+        {
+          "type": "box",
+          "position": [
+            -120,
+            30,
+            8.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -75.40169681036264,
+            25.0,
+            3.5075961234938955
+          ],
+          "size": [
+            46.07016386514907,
+            40,
+            1
+          ],
+          "rotation": [
+            0,
+            0,
+            -10
+          ],
+          "color": "#C9CED6",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "receiveShadows": true,
+          "castShadows": true
+        },
+        {
+          "type": "compound",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "objects": [
+            {
+              "type": "box",
+              "position": [
+                18,
+                25,
+                2.4
+              ],
+              "size": [
+                5,
+                30,
+                4.8
+              ],
+              "color": "#5B6472",
+              "physicsOptions": {
+                "mass": 0,
+                "friction": 1,
+                "restitution": 0
+              }
+            },
+            {
+              "type": "hinge",
+              "position": [
+                0,
+                0,
+                3.6
+              ],
+              "size": [
+                40,
+                1,
+                0
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "hide": true,
+              "physicsOptions": false,
+              "objects": [
+                {
+                  "type": "box",
+                  "position": [
+                    -3,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    -90,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    90,
+                    40,
+                    1
+                  ],
+                  "color": "#E3B778",
+                  "physicsOptions": {
+                    "mass": 400,
+                    "friction": 1,
+                    "restitution": 0,
+                    "dampLinear": 0.1,
+                    "dampAngular": 0.5
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            -35.52572125201867,
+            25.0,
+            0.15615582970243125
+          ],
+          "size": [
+            8.310189187949561,
+            40,
+            1
+          ],
+          "rotation": [
+            0,
+            0,
+            9
+          ],
+          "color": "#C9CED6",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "receiveShadows": true,
+          "castShadows": true
+        }
+      ]
+    },
+    {
+      "viTriBatDau": {
+        "x": -120,
+        "y": -86,
+        "goc": 0
+      },
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -120.0,
+            -22.17678882618006,
+            3.506155829702431
+          ],
+          "size": [
+            40,
+            51.139625771997295,
+            1
+          ],
+          "rotation": [
+            -9,
+            0,
+            0
+          ],
+          "color": "#C9CED6",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "receiveShadows": true,
+          "castShadows": true
+        },
+        {
+          "type": "box",
+          "position": [
+            -120,
+            25,
+            4.0
+          ],
+          "size": [
+            44,
+            44,
+            8
+          ],
+          "color": "#DADFE5",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          }
+        },
+        {
+          "type": "box",
+          "position": [
+            -120,
+            30,
+            8.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -75.40169681036264,
+            25.0,
+            3.5075961234938955
+          ],
+          "size": [
+            46.07016386514907,
+            40,
+            1
+          ],
+          "rotation": [
+            0,
+            0,
+            -10
+          ],
+          "color": "#C9CED6",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "receiveShadows": true,
+          "castShadows": true
+        },
+        {
+          "type": "compound",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "objects": [
+            {
+              "type": "box",
+              "position": [
+                18,
+                25,
+                2.4
+              ],
+              "size": [
+                5,
+                30,
+                4.8
+              ],
+              "color": "#5B6472",
+              "physicsOptions": {
+                "mass": 0,
+                "friction": 1,
+                "restitution": 0
+              }
+            },
+            {
+              "type": "hinge",
+              "position": [
+                0,
+                0,
+                3.6
+              ],
+              "size": [
+                40,
+                1,
+                0
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "hide": true,
+              "physicsOptions": false,
+              "objects": [
+                {
+                  "type": "box",
+                  "position": [
+                    -3,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    -90,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    90,
+                    40,
+                    1
+                  ],
+                  "color": "#E3B778",
+                  "physicsOptions": {
+                    "mass": 400,
+                    "friction": 1,
+                    "restitution": 0,
+                    "dampLinear": 0.1,
+                    "dampAngular": 0.5
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            -35.52572125201867,
+            25.0,
+            0.15615582970243125
+          ],
+          "size": [
+            8.310189187949561,
+            40,
+            1
+          ],
+          "rotation": [
+            0,
+            0,
+            9
+          ],
+          "color": "#C9CED6",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "receiveShadows": true,
+          "castShadows": true
+        }
+      ]
+    },
+    {
+      "viTriBatDau": {
+        "x": -120,
+        "y": -102,
+        "goc": 0
+      },
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -120.0,
+            -17.482811566192975,
+            3.509186408276168
+          ],
+          "size": [
+            40,
+            41.92674451334279,
+            1
+          ],
+          "rotation": [
+            -11,
+            0,
+            0
+          ],
+          "color": "#C9CED6",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "receiveShadows": true,
+          "castShadows": true
+        },
+        {
+          "type": "box",
+          "position": [
+            -120,
+            25,
+            4.0
+          ],
+          "size": [
+            44,
+            44,
+            8
+          ],
+          "color": "#DADFE5",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          }
+        },
+        {
+          "type": "box",
+          "position": [
+            -120,
+            30,
+            8.05
+          ],
+          "size": [
+            14,
+            14,
+            0.1
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -75.40169681036264,
+            25.0,
+            3.5075961234938955
+          ],
+          "size": [
+            46.07016386514907,
+            40,
+            1
+          ],
+          "rotation": [
+            0,
+            0,
+            -10
+          ],
+          "color": "#C9CED6",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "receiveShadows": true,
+          "castShadows": true
+        },
+        {
+          "type": "compound",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "objects": [
+            {
+              "type": "box",
+              "position": [
+                18,
+                25,
+                2.4
+              ],
+              "size": [
+                5,
+                30,
+                4.8
+              ],
+              "color": "#5B6472",
+              "physicsOptions": {
+                "mass": 0,
+                "friction": 1,
+                "restitution": 0
+              }
+            },
+            {
+              "type": "hinge",
+              "position": [
+                0,
+                0,
+                3.6
+              ],
+              "size": [
+                40,
+                1,
+                0
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "hide": true,
+              "physicsOptions": false,
+              "objects": [
+                {
+                  "type": "box",
+                  "position": [
+                    -3,
+                    0,
+                    0
+                  ],
+                  "rotation": [
+                    -90,
+                    0,
+                    0
+                  ],
+                  "size": [
+                    90,
+                    40,
+                    1
+                  ],
+                  "color": "#E3B778",
+                  "physicsOptions": {
+                    "mass": 400,
+                    "friction": 1,
+                    "restitution": 0,
+                    "dampLinear": 0.1,
+                    "dampAngular": 0.5
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            -35.52572125201867,
+            25.0,
+            0.15615582970243125
+          ],
+          "size": [
+            8.310189187949561,
+            40,
+            1
+          ],
+          "rotation": [
+            0,
+            0,
+            9
+          ],
+          "color": "#C9CED6",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 1,
+            "restitution": 0
+          },
+          "receiveShadows": true,
+          "castShadows": true
+        }
+      ]
+    }
+  ],
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "thoiGianToiDa": 120,
+  "deBai": "Vượt chướng ngại: leo **dốc** lên sàn cầu, **rẽ phải** trên sàn, xuống dốc bên kia, chạy qua tấm ván **bập bênh** rồi dừng ở **ô đích** màu xanh.\n\nCầu và ván không có lan can, lệch hướng là rơi. Mỗi lần bấm Chạy, độ dốc và chỗ xuất phát lại đổi.\n\nGiữa sàn cầu có một **ô vuông đỏ**, ở ô đích cũng vậy. **Cảm biến màu** nằm dưới gầm, ngay giữa hai bánh, nên thấy đỏ là lúc xe đứng đúng chỗ.\n\nSố đo: sàn cầu cao 8 cm, dốc lên từ 7 đến 11 độ.",
+  "nguyenLi": "**Lực kéo khi lên dốc.** Trọng lực P của xe tách thành hai phần: một phần ép xe vào mặt dốc (P·cos α), một phần kéo xe tụt xuống dọc theo dốc (P·sin α). Động cơ phải thắng phần kéo tụt đó. Dốc 7° thì phần này bằng 12 % trọng lượng, dốc 11° thì 19 %.\n\n**Ma sát giữ bánh không trượt.** Bánh chỉ đẩy được xe khi ma sát đủ lớn. Dốc càng đứng thì lực ép càng nhỏ, bánh càng dễ trượt.\n\n**Bập bênh là đòn bẩy.** Trước khi tới trục, trọng lượng xe đè đầu ván bên này xuống. Vừa qua trục, mô-men đổi chiều nên ván lật sang bên kia. Chạy quá nhanh thì xe lao khỏi ván khi ván chưa kịp hạ.\n\n**Vì sao phải dùng ô đỏ?** Chỗ xuất phát đổi, độ dốc cũng đổi, nên quãng đường bánh lăn tới giữa sàn cầu mỗi lần một khác.\n\nNói với học sinh: đẩy xe đạp lên dốc nặng hơn đẩy trên đường bằng, vì dốc luôn muốn kéo xe tụt lại. Đi qua bập bênh thì tới giữa ván phải đi chậm.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "cau",
+        "vanTrai",
+        "vanPhai"
+      ],
+      "theoThuTu": true,
+      "moTa": "Qua cầu rồi qua bập bênh"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Qua cầu, qua bập bênh, dừng ở ô đích"
+    },
+    {
+      "moTa": "Xong trong 60 giây",
+      "dieuKien": [
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 60
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng cảm biến màu, tối đa 11 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_mau_thay",
+            "sra_thay_mau"
+          ],
+          "tenKhoi": "cảm biến màu",
+          "tenKhoiEn": "colour sensor"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 11
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Chia làm hai chặng: từ chỗ xuất phát tới ô đỏ trên cầu, và từ cầu tới ô đỏ ở đích. Hai chặng giống nhau ở chỗ nào?",
+    {
+      "noiDung": "**Chạy tới mãi**, **đợi đến khi** cảm biến màu thấy đỏ, **dừng**. Đang ở giữa sàn cầu thì **quay phải 90**.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Quay xong xe vẫn đứng trên ô đỏ cũ, nên phải **đi tới 15** để ra khỏi ô rồi mới chạy tới mãi và đợi thấy đỏ lần thứ hai. Tốc độ 50 là vừa.",
+      "moSauLanThu": 2
+    }
+  ]
+}

@@ -1,0 +1,777 @@
+{
+  "tieuDe": "Robot chữa cháy",
+  "tieuDeEn": "Firefighting robot",
+  "thuTu": 120,
+  "san": "nha-bon-phong",
+  "anhBai": "san/nha-bon-phong/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -95,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -20,
+        -87.5,
+        7.0
+      ],
+      "size": [
+        2,
+        65,
+        14
+      ],
+      "color": "#8D6E63",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "tường nhà",
+      "tenEn": "house wall"
+    },
+    {
+      "type": "box",
+      "position": [
+        -20,
+        -5.0,
+        7.0
+      ],
+      "size": [
+        2,
+        20,
+        14
+      ],
+      "color": "#8D6E63",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "tường nhà",
+      "tenEn": "house wall"
+    },
+    {
+      "type": "box",
+      "position": [
+        -20,
+        82.5,
+        7.0
+      ],
+      "size": [
+        2,
+        75,
+        14
+      ],
+      "color": "#8D6E63",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "tường nhà",
+      "tenEn": "house wall"
+    },
+    {
+      "type": "box",
+      "position": [
+        -70.0,
+        -5.0,
+        7.0
+      ],
+      "size": [
+        100,
+        2,
+        14
+      ],
+      "color": "#8D6E63",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "tường nhà",
+      "tenEn": "house wall"
+    },
+    {
+      "type": "box",
+      "position": [
+        20,
+        -87.5,
+        7.0
+      ],
+      "size": [
+        2,
+        65,
+        14
+      ],
+      "color": "#8D6E63",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "tường nhà",
+      "tenEn": "house wall"
+    },
+    {
+      "type": "box",
+      "position": [
+        20,
+        -5.0,
+        7.0
+      ],
+      "size": [
+        2,
+        20,
+        14
+      ],
+      "color": "#8D6E63",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "tường nhà",
+      "tenEn": "house wall"
+    },
+    {
+      "type": "box",
+      "position": [
+        20,
+        82.5,
+        7.0
+      ],
+      "size": [
+        2,
+        75,
+        14
+      ],
+      "color": "#8D6E63",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "tường nhà",
+      "tenEn": "house wall"
+    },
+    {
+      "type": "box",
+      "position": [
+        70.0,
+        -5.0,
+        7.0
+      ],
+      "size": [
+        100,
+        2,
+        14
+      ],
+      "color": "#8D6E63",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "tường nhà",
+      "tenEn": "house wall"
+    }
+  ],
+  "vung": {
+    "nen": {
+      "x": -70,
+      "y": -35,
+      "rong": 60,
+      "dai": 60,
+      "ten": "vòng trắng quanh nến",
+      "tenEn": "white circle around the candle",
+      "an": true
+    },
+    "nham1": {
+      "x": -75,
+      "y": 25,
+      "rong": 80,
+      "dai": 90,
+      "ten": "phòng không có nến",
+      "tenEn": "room without the candle",
+      "an": true
+    },
+    "nham2": {
+      "x": 75,
+      "y": -35,
+      "rong": 80,
+      "dai": 90,
+      "ten": "phòng không có nến",
+      "tenEn": "room without the candle",
+      "an": true
+    },
+    "nham3": {
+      "x": 75,
+      "y": 25,
+      "rong": 80,
+      "dai": 90,
+      "ten": "phòng không có nến",
+      "tenEn": "room without the candle",
+      "an": true
+    }
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -70,
+            -35,
+            0.05
+          ],
+          "size": [
+            0.1,
+            60
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": true,
+          "ten": "vòng trắng",
+          "tenEn": "white circle"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -70,
+            -35,
+            8.0
+          ],
+          "size": [
+            16,
+            5
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây nến",
+          "tenEn": "candle"
+        },
+        {
+          "type": "sphere",
+          "position": [
+            -70,
+            -35,
+            17.5
+          ],
+          "size": [
+            4,
+            0,
+            0
+          ],
+          "color": "#FBBF24",
+          "physicsOptions": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "nen": {
+          "x": -70,
+          "y": -35,
+          "rong": 60,
+          "dai": 60
+        },
+        "nham1": {
+          "x": -75,
+          "y": 25,
+          "rong": 80,
+          "dai": 90
+        },
+        "nham2": {
+          "x": 75,
+          "y": -35,
+          "rong": 80,
+          "dai": 90
+        },
+        "nham3": {
+          "x": 75,
+          "y": 25,
+          "rong": 80,
+          "dai": 90
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            64,
+            -33,
+            0.05
+          ],
+          "size": [
+            0.1,
+            60
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": true,
+          "ten": "vòng trắng",
+          "tenEn": "white circle"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            64,
+            -33,
+            8.0
+          ],
+          "size": [
+            16,
+            5
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây nến",
+          "tenEn": "candle"
+        },
+        {
+          "type": "sphere",
+          "position": [
+            64,
+            -33,
+            17.5
+          ],
+          "size": [
+            4,
+            0,
+            0
+          ],
+          "color": "#FBBF24",
+          "physicsOptions": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "nen": {
+          "x": 64,
+          "y": -33,
+          "rong": 60,
+          "dai": 60
+        },
+        "nham1": {
+          "x": -75,
+          "y": -35,
+          "rong": 80,
+          "dai": 90
+        },
+        "nham2": {
+          "x": -75,
+          "y": 25,
+          "rong": 80,
+          "dai": 90
+        },
+        "nham3": {
+          "x": 75,
+          "y": 25,
+          "rong": 80,
+          "dai": 90
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -76,
+            23,
+            0.05
+          ],
+          "size": [
+            0.1,
+            60
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": true,
+          "ten": "vòng trắng",
+          "tenEn": "white circle"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -76,
+            23,
+            8.0
+          ],
+          "size": [
+            16,
+            5
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây nến",
+          "tenEn": "candle"
+        },
+        {
+          "type": "sphere",
+          "position": [
+            -76,
+            23,
+            17.5
+          ],
+          "size": [
+            4,
+            0,
+            0
+          ],
+          "color": "#FBBF24",
+          "physicsOptions": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "nen": {
+          "x": -76,
+          "y": 23,
+          "rong": 60,
+          "dai": 60
+        },
+        "nham1": {
+          "x": -75,
+          "y": -35,
+          "rong": 80,
+          "dai": 90
+        },
+        "nham2": {
+          "x": 75,
+          "y": -35,
+          "rong": 80,
+          "dai": 90
+        },
+        "nham3": {
+          "x": 75,
+          "y": 25,
+          "rong": 80,
+          "dai": 90
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            70,
+            25,
+            0.05
+          ],
+          "size": [
+            0.1,
+            60
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": true,
+          "ten": "vòng trắng",
+          "tenEn": "white circle"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            70,
+            25,
+            8.0
+          ],
+          "size": [
+            16,
+            5
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây nến",
+          "tenEn": "candle"
+        },
+        {
+          "type": "sphere",
+          "position": [
+            70,
+            25,
+            17.5
+          ],
+          "size": [
+            4,
+            0,
+            0
+          ],
+          "color": "#FBBF24",
+          "physicsOptions": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "nen": {
+          "x": 70,
+          "y": 25,
+          "rong": 60,
+          "dai": 60
+        },
+        "nham1": {
+          "x": -75,
+          "y": -35,
+          "rong": 80,
+          "dai": 90
+        },
+        "nham2": {
+          "x": -75,
+          "y": 25,
+          "rong": 80,
+          "dai": 90
+        },
+        "nham3": {
+          "x": 75,
+          "y": -35,
+          "rong": 80,
+          "dai": 90
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -64,
+            27,
+            0.05
+          ],
+          "size": [
+            0.1,
+            60
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": true,
+          "ten": "vòng trắng",
+          "tenEn": "white circle"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -64,
+            27,
+            8.0
+          ],
+          "size": [
+            16,
+            5
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây nến",
+          "tenEn": "candle"
+        },
+        {
+          "type": "sphere",
+          "position": [
+            -64,
+            27,
+            17.5
+          ],
+          "size": [
+            4,
+            0,
+            0
+          ],
+          "color": "#FBBF24",
+          "physicsOptions": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "nen": {
+          "x": -64,
+          "y": 27,
+          "rong": 60,
+          "dai": 60
+        },
+        "nham1": {
+          "x": -75,
+          "y": -35,
+          "rong": 80,
+          "dai": 90
+        },
+        "nham2": {
+          "x": 75,
+          "y": -35,
+          "rong": 80,
+          "dai": 90
+        },
+        "nham3": {
+          "x": 75,
+          "y": 25,
+          "rong": 80,
+          "dai": 90
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            78,
+            -36,
+            0.05
+          ],
+          "size": [
+            0.1,
+            60
+          ],
+          "color": "#FFFFFF",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": true,
+          "ten": "vòng trắng",
+          "tenEn": "white circle"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            78,
+            -36,
+            8.0
+          ],
+          "size": [
+            16,
+            5
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cây nến",
+          "tenEn": "candle"
+        },
+        {
+          "type": "sphere",
+          "position": [
+            78,
+            -36,
+            17.5
+          ],
+          "size": [
+            4,
+            0,
+            0
+          ],
+          "color": "#FBBF24",
+          "physicsOptions": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "nen": {
+          "x": 78,
+          "y": -36,
+          "rong": 60,
+          "dai": 60
+        },
+        "nham1": {
+          "x": -75,
+          "y": -35,
+          "rong": 80,
+          "dai": 90
+        },
+        "nham2": {
+          "x": -75,
+          "y": 25,
+          "rong": 80,
+          "dai": 90
+        },
+        "nham3": {
+          "x": 75,
+          "y": 25,
+          "rong": 80,
+          "dai": 90
+        }
+      }
+    }
+  ],
+  "hienTiaDo": false,
+  "thoiGianToiDa": 150,
+  "deBai": "Một trong bốn phòng đang có **cây nến** cháy. Hãy cho xe tìm đúng phòng, chạy vào **vòng tròn trắng** quanh cây nến và **đứng yên 2 giây** để quạt tắt lửa. Đừng chạm vào nến.\n\nMỗi lần bấm Chạy, nến ở một phòng khác.\n\nSố đo: xe xuất phát giữa hành lang, mũi chỉ lên. Đi tới **60 cm** là đứng giữa hai cửa đầu tiên, đi thêm **60 cm** nữa là đứng giữa hai cửa sau. Phòng trống thì từ giữa hành lang đo tới tường cuối phòng khoảng 100 cm. Xe có **siêu âm** ở mũi.",
+  "nguyenLi": "**Tìm bằng cách đo chỗ khác thường.** Biết trước phòng trống sâu bao nhiêu thì chỉ cần đứng ở cửa đo một lần: số đo ngắn hơn hẳn nghĩa là có vật đứng trong phòng. Không cần vào từng phòng.\n\n**Lính cứu hoả thật** và robot chữa cháy thật còn dùng cảm biến hồng ngoại. Lửa nóng phát rất nhiều hồng ngoại. Cường độ nhận được giảm theo **bình phương khoảng cách**: xa gấp đôi thì yếu đi bốn lần. Trên sân ảo, nến là một cái cột nên ta tìm bằng siêu âm.\n\n**Vì sao quạt tắt được lửa?** Lửa cần chất cháy, khí oxi và nhiệt. Gió thổi hơi nến đang cháy ra xa bấc và làm nguội, thiếu một trong ba thứ là lửa tắt.\n\nNói với học sinh: tìm bạn chơi trốn tìm, bạn chỉ cần đứng ở cửa ngó vào từng phòng, không phải đi hết phòng.",
+  "mucTieu": [
+    {
+      "loai": "dungLaiTrongCacVung",
+      "vung": [
+        "nen"
+      ],
+      "giay": 1.5,
+      "moTa": "Đứng yên 2 giây trong vòng trắng quanh nến"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Dập được nến"
+    },
+    {
+      "moTa": "Không chạm tường, không chạm nến, không vào nhầm phòng",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": [
+            "nham1",
+            "nham2",
+            "nham3"
+          ],
+          "moTa": "Không vào nhầm phòng"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng siêu âm và vòng lặp, tối đa 16 khối, trong 60 giây",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_khoang_cach",
+          "tenKhoi": "khoảng cách siêu âm",
+          "tenKhoiEn": "ultrasonic distance"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat",
+            "controls_whileUntil",
+            "sra_lap_mai"
+          ],
+          "tenKhoi": "lặp lại",
+          "tenKhoiEn": "a loop"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 16
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 60
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Đi 60 cm rồi quay trái 90, xem khoảng cách là bao nhiêu khi phòng có nến và khi phòng trống. Chọn một ngưỡng ở giữa.",
+    {
+      "noiDung": "Ngưỡng 80 cm là vừa. Nhìn phòng bên trái, chưa thấy nến thì quay phải 180 để nhìn phòng bên phải. Vẫn chưa thấy thì quay trái 90, đi tới 60, quay trái 90 để nhìn phòng bên trái kế tiếp.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Khung chương trình: đi 60; trái 90; **lặp lại cho đến khi** (khoảng cách < 80) { phải 180; **nếu** khoảng cách > 80 thì { trái 90; đi 60; trái 90 } }. Ra khỏi vòng lặp là đang nhìn thẳng vào nến: chạy tới cho đến khi khoảng cách < 12, dừng, nghỉ 2 giây.",
+      "moSauLanThu": 2
+    }
+  ]
+}

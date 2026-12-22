@@ -1,0 +1,172 @@
+{
+  "tieuDe": "Đường đua hai vạch biên",
+  "tieuDeEn": "Race between two edge lines",
+  "thuTu": 110,
+  "san": "duong-dua-hai-vach",
+  "anhBai": "san/duong-dua-hai-vach/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -60,
+    "y": -100,
+    "goc": 0
+  },
+  "vung": {
+    "moc1": {
+      "x": -60,
+      "y": 20,
+      "rong": 28,
+      "dai": 28,
+      "ten": "mốc 1",
+      "tenEn": "checkpoint 1",
+      "an": true
+    },
+    "moc2": {
+      "x": -15,
+      "y": 85,
+      "rong": 28,
+      "dai": 28,
+      "ten": "mốc 2",
+      "tenEn": "checkpoint 2",
+      "an": true
+    },
+    "moc3": {
+      "x": 30,
+      "y": 50,
+      "rong": 28,
+      "dai": 28,
+      "ten": "mốc 3",
+      "tenEn": "checkpoint 3",
+      "an": true
+    },
+    "moc4": {
+      "x": 65,
+      "y": 15,
+      "rong": 28,
+      "dai": 28,
+      "ten": "mốc 4",
+      "tenEn": "checkpoint 4",
+      "an": true
+    },
+    "moc5": {
+      "x": 100,
+      "y": -18,
+      "rong": 28,
+      "dai": 28,
+      "ten": "mốc 5",
+      "tenEn": "checkpoint 5",
+      "an": true
+    },
+    "moc6": {
+      "x": 20,
+      "y": -50,
+      "rong": 28,
+      "dai": 28,
+      "ten": "mốc 6",
+      "tenEn": "checkpoint 6",
+      "an": true
+    },
+    "dich": {
+      "x": -94,
+      "y": -50,
+      "rong": 34,
+      "dai": 24,
+      "ten": "chỗ dừng trước hộp",
+      "tenEn": "stop area before the box",
+      "an": true
+    }
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -121,
+        -50,
+        7.0
+      ],
+      "size": [
+        8,
+        24,
+        14
+      ],
+      "color": "#F5F5F0",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "hộp cuối đường",
+      "tenEn": "box at the end"
+    }
+  ],
+  "hienTiaDo": false,
+  "thoiGianToiDa": 120,
+  "deBai": "Lái xe chạy **giữa hai vạch đen** từ vạch xuất phát màu xanh tới cuối đường, rồi dừng trước **hộp trắng**, không chạm hộp.\n\nLần này không bám theo vạch mà phải **tránh vạch**: vạch là mép đường. Có một chỗ đường tự cắt nhau, ở đó không có vạch, xe cứ đi thẳng qua.\n\nSố đo: đường rộng 20 cm. Xe có hai **mắt dò line** ở mũi, mỗi mắt lệch 3 cm sang một bên, và **siêu âm** nhìn về trước.",
+  "nguyenLi": "**Phản hồi khi chạm giới hạn.** Ở giữa đường cả hai mắt thấy trắng, xe không cần sửa gì. Mắt trái thấy đen nghĩa là xe lệch sang trái, phải lái sang phải, và ngược lại. Đường không cho biết xe lệch bao nhiêu, chỉ cho biết đã lệch **quá mức**. Vì vậy xe đi hơi lượn qua lại giữa hai vạch.\n\n**Vì sao phải lái gắt?** Khi mắt thấy vạch, mũi xe chỉ còn cách mép đường một chút. Bánh phía trong phải quay chậm hẳn, thậm chí quay lùi, để xe đổi hướng kịp.\n\n**Chỗ đường cắt nhau.** Không có vạch thì cả hai mắt thấy trắng, chương trình tự hiểu là \"đi thẳng\". Không cần viết thêm gì.\n\nNói với học sinh: đi xe đạp trên làn đường của mình. Thấy sắp cán vạch bên nào thì lái về phía kia. Đang ở giữa làn thì cứ đi thẳng.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "moc1",
+        "moc2",
+        "moc3",
+        "moc4",
+        "moc5",
+        "moc6"
+      ],
+      "theoThuTu": true,
+      "moTa": "Chạy hết đường, không đi tắt"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Chạy hết đường, dừng trước hộp"
+    },
+    {
+      "moTa": "Không chạm hộp, xong trong 60 giây",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 60
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng mắt dò line và siêu âm, xong trong 40 giây",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_do_sang",
+          "tenKhoi": "độ sáng phản xạ (mắt dò line)",
+          "tenKhoiEn": "reflected light (line sensor)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_khoang_cach",
+          "tenKhoi": "khoảng cách siêu âm",
+          "tenKhoiEn": "ultrasonic distance"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 40
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Có ba trường hợp: mắt trái thấy đen, mắt phải thấy đen, cả hai thấy trắng. Mỗi trường hợp cho hai bánh chạy thế nào?",
+    {
+      "noiDung": "**Lặp lại cho đến khi** khoảng cách < 12: **nếu** sáng trái < 50 thì lái sang phải (bánh trái nhanh, bánh phải quay lùi); **không thì nếu** sáng phải < 50 thì lái sang trái; **không thì** hai bánh chạy bằng nhau.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Số đã thử: chạy thẳng 45, 45; lái sang phải 40, -15; lái sang trái -15, 40. Sau vòng lặp nhớ **dừng**.",
+      "moSauLanThu": 2
+    }
+  ]
+}

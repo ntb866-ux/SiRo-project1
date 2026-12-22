@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Sân bóng mini",
+  "moTaSan": "Sân 200 cm × 240 cm. Gôn trống rộng 90 cm ở phía trên, hai cột gôn màu trắng. Vạch đen ngang sân là vạch sút, xe không được vượt qua.",
+  "options": {
+    "imageURL": "san-robot-ao/san/san-bong/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

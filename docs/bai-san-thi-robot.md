@@ -1,8 +1,8 @@
 # Sân thi robot (Chặng 10)
 
-Tài liệu cho giáo viên. Mười bài trong thư mục `thu-thach/12-san-thi-robot`, chế độ khối **Cơ bản**, dành cho học sinh khá giỏi muốn luyện thi. Mỗi bài dựng theo **tinh thần thể lệ** của một loại cuộc thi robot phổ biến cho học sinh. Bản vẽ sân, hình ảnh, tên gọi và nhãn hiệu của các cuộc thi đều có bản quyền và không có giấy phép mở, nên ở đây **không chép** sân nào: bố cục, kích thước, màu và luật chấm là thiết kế riêng của Sân Robot Ảo. Chỉ giữ những quy tắc hình học chung, ai cũng dùng được (vạch đen trên nền trắng, dấu màu vuông nhỏ, lưới ô vuông, vòng tròn có viền trắng).
+Tài liệu cho giáo viên. Mười lăm bài trong thư mục `thu-thach/12-san-thi-robot`, chế độ khối **Cơ bản** (riêng bài 13 để **Nâng cao**), dành cho học sinh khá giỏi muốn luyện thi. Mỗi bài dựng theo **tinh thần thể lệ** của một loại cuộc thi robot phổ biến cho học sinh. Bản vẽ sân, hình ảnh, tên gọi và nhãn hiệu của các cuộc thi đều có bản quyền và không có giấy phép mở, nên ở đây **không chép** sân nào: bố cục, kích thước, màu và luật chấm là thiết kế riêng của Sân Robot Ảo. Chỉ giữ những quy tắc hình học chung, ai cũng dùng được (vạch đen trên nền trắng, dấu màu vuông nhỏ, lưới ô vuông, vòng tròn có viền trắng).
 
-Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-thi.py` (bài 1–5) và `python3 scripts/san/tao-bai-san-thi-2.py` (bài 6–10). Kiểm tra code mẫu trên mọi phiên bản sân: `node scripts/code-mau/kiem-tra-code-mau.js 12-san-thi-robot` (cần `python3 -m http.server 1337` trong `public/`).
+Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-thi.py` (bài 1–5), `python3 scripts/san/tao-bai-san-thi-2.py` (bài 6–10) và `python3 scripts/san/tao-bai-san-thi-3.py` (bài 11–15; lệnh này sinh lại cả 15 bài). Kiểm tra code mẫu trên mọi phiên bản sân: `node scripts/code-mau/kiem-tra-code-mau.js 12-san-thi-robot` (cần `python3 -m http.server 1337` trong `public/`).
 
 | Bài | Cảm hứng từ loại cuộc thi | Ý lập trình | Cảm biến | Ý khoa học | Phiên bản sân |
 |---|---|---|---|---|---|
@@ -16,8 +16,13 @@ Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-t
 | 8. Xe tự lái né cột màu | xe tự lái thu nhỏ | lặp 4 lần, nếu … không thì | siêu âm + cảm biến màu nhìn xa | cảm nhận, quyết định, hành động; tiếng vang | 6 |
 | 9. Mặt bàn không thành | robot trên mặt bàn | đợi đến khi, chọn tốc độ | mắt dò line + cảm biến màu dưới gầm | phản xạ hồng ngoại; quãng đường dừng; trọng tâm | 4 |
 | 10. Gom lon vào gôn | dọn lon, đưa vật vào gôn | lặp 3 lần, đợi đến khi | siêu âm nhìn sang bên + mắt dò line | quét có hệ thống; chùm siêu âm; đẩy qua trọng tâm | 4 |
+| 11. Đường đua hai vạch biên | xe tự lái chạy trong làn đường | lặp đến khi, nếu … không thì nếu | 2 mắt dò line đặt xa nhau + siêu âm | điều khiển có vùng chết; độ trễ | 1 |
+| 12. Robot chữa cháy | robot chữa cháy trong nhà bốn phòng | lặp đến khi, nếu | siêu âm | cảm biến tìm lửa và 1/r²; ba yếu tố của sự cháy | 6 |
+| 13. Phòng cứu nạn nhân | phòng cứu nạn sau phần dò line | lặp 2 lần, biến ±1, và / hoặc | cảm biến màu nhìn xa + cánh tay mang lồng | chuyển động tròn; lực hướng tâm | 4 |
+| 14. Dốc và bập bênh | đường dò line có chướng ngại | đợi đến khi | cảm biến màu dưới gầm | mặt phẳng nghiêng; mô-men lực | 3 |
+| 15. Robot đá bóng | robot đá bóng, bài sút gôn trống | tuần tự, đợi đến khi | siêu âm + mắt dò line | quán tính; lực cản | 4 |
 
-Ở các bài 1–4 và 7–10, mỗi lần bấm Chạy, sân chọn ngẫu nhiên một phiên bản, nên học sinh không đo sẵn quãng đường được mà phải dùng cảm biến. Dạy sau các chặng cảm biến màu, cảm biến khoảng cách, vòng lặp và chặng 9 (Nhiệm vụ thám hiểm). Thứ tự gợi ý khi dạy: 9, 3, 4, 6, 10, 1, 7, 5, 8, 2 (từ chương trình ngắn, một cảm biến tới chương trình dài, nhiều cảm biến).
+Ở các bài 1–4, 7–10 và 12–15, mỗi lần bấm Chạy, sân chọn ngẫu nhiên một phiên bản, nên học sinh không đo sẵn quãng đường được mà phải dùng cảm biến. Dạy sau các chặng cảm biến màu, cảm biến khoảng cách, vòng lặp và chặng 9 (Nhiệm vụ thám hiểm). Thứ tự gợi ý khi dạy: 9, 14, 3, 4, 12, 15, 6, 10, 11, 1, 7, 5, 13, 8, 2 (từ chương trình ngắn, một cảm biến tới chương trình dài, nhiều cảm biến).
 
 Các loại cuộc thi tham khảo (đọc luật gốc để biết thêm, không dùng hình của họ trong lớp nếu chưa xin phép): cứu hộ dò line và mê cung cứu hộ của RoboCup Junior Rescue, thảm nhiệm vụ của WRO RoboMission (ở Việt Nam là thể thức Robotacon), sumo robot và dò line tốc độ (luật chung của nhiều giải). Trang chính thức: [RoboCup Junior Rescue](https://junior.robocup.org/rcj-rescue-line/), [WRO](https://wro-association.org/).
 
@@ -370,6 +375,151 @@ Từ nguyên: *gôn* mượn từ tiếng Anh *goal*, có mặt trong tiếng Vi
 
 **Mở rộng.** Nếu không biết trước có mấy lon thì lặp đến khi nào? (Gợi ý: đến khi chạy hết sân; có thể đếm bằng quãng đường hoặc thêm một siêu âm ở mũi.)
 
+## Bài 11. Đường đua hai vạch biên
+
+**Đề.** Đường trắng rộng 20 cm, mỗi mép có vạch đen 4 cm. Xe chạy giữa hai vạch, đi thẳng qua chỗ đường tự cắt nhau, dừng trước hộp trắng. Không có phiên bản khác.
+
+**Chấm sao.** 1 sao: qua sáu mốc ẩn theo thứ tự và dừng trước hộp. 2 sao: không chạm hộp, trong 60 giây. 3 sao: dùng mắt dò line và siêu âm, trong 40 giây.
+
+**Code mẫu (7 khối, 3 sao, khoảng 27 giây; 8/8 lượt trên bản vẽ cuối):**
+
+```
+lặp lại cho đến khi khoảng cách < 12
+  nếu sáng trái < 50: chạy bánh 40, −15
+  không thì nếu sáng phải < 50: chạy bánh −15, 40
+  không thì: chạy bánh 45, 45
+dừng
+```
+
+**Nguyên lí cho giáo viên.** Bài dò line thường cho xe bám theo vạch: số đo cho biết xe lệch bao nhiêu. Ở đây vạch là **giới hạn**, và cảm biến chỉ báo khi đã chạm giới hạn. Kiểu điều khiển này gọi là điều khiển bật/tắt có **vùng chết**: trong vùng giữa hai vạch, chương trình không sửa gì. Bình nóng lạnh cũng làm vậy: nguội quá thì bật, nóng quá thì tắt, ở giữa thì để yên.
+
+Mỗi vòng lặp đọc ba số đo, mất khoảng 0,075 giây. Ở tốc độ 45 % xe đi được chừng 2 cm trong thời gian đó. Vạch phải rộng hơn quãng này, nếu không mắt có thể nhảy qua vạch mà không thấy. Bản vẽ đầu dùng vạch 2 cm và xe bị lạc đúng vì lí do này, nên sân dùng vạch 4 cm.
+
+**Lời giải khác đã thử:**
+
+- Bẻ lái quá nhẹ (45 / 25): xe vượt vạch, lạc ra ngoài từ khúc cua sau mốc 3.
+- Lái ngược bên (thấy vạch trái lại rẽ trái): xe chạy lung tung, không tới đích.
+- Nhanh hơn (chạy 70 / 70, bẻ lái 60 / −20): vẫn 3 sao, khoảng 18 giây. Đây là hướng cho nhóm muốn đua.
+
+Từ nguyên: *biên* là chữ Hán 邊, "bờ, mép", cũng có trong "biên giới", "đường biên". Tiếng Anh *border* cùng gốc với *board*, vốn chỉ tấm ván ở mép thuyền.
+
+> Nói với học sinh: đi xe đạp trên làn đường của mình. Sắp cán vạch bên nào thì lái về phía kia, đang ở giữa thì cứ đi thẳng.
+
+**Mở rộng.** Tăng dần tốc độ cho tới khi xe lạc. Tính xem trong một vòng lặp xe đã đi được bao nhiêu.
+
+## Bài 12. Robot chữa cháy
+
+**Đề.** Ngôi nhà 240 × 240 cm có hành lang rộng 40 cm và bốn phòng. Nến (cột đỏ cao 16 cm) đứng giữa vòng tròn trắng trong một phòng. Xe phải tìm đúng phòng, vào vòng trắng, đứng yên 2 giây. Sáu phiên bản: đủ bốn phòng, vị trí nến trong phòng xê dịch vài cm.
+
+**Chấm sao.** 1 sao: đứng yên ít nhất 1,5 giây trong vòng trắng. 2 sao: không chạm tường hay nến, không vào nhầm phòng. 3 sao: dùng siêu âm và vòng lặp, tối đa 16 khối, trong 60 giây.
+
+**Code mẫu (12 khối, 3 sao trên cả 6 phiên bản, 11–26 giây tuỳ phòng; 12/12 lượt):**
+
+```
+đi 60; quay trái 90
+lặp lại cho đến khi khoảng cách < 80
+  quay phải 180
+  nếu khoảng cách > 80: quay trái 90; đi 60; quay trái 90
+chạy tới mãi; đợi đến khi khoảng cách < 12; dừng
+nghỉ 2 giây
+```
+
+**Số đo:** đứng giữa hành lang, phòng trống đo khoảng 100 cm, phòng có nến đo 48–62 cm. Ngưỡng 80 nằm giữa.
+
+**Nguyên lí cho giáo viên.** Cuộc thi thật dùng cảm biến hồng ngoại hoặc tử ngoại để tìm lửa. Ngọn nến gần như một nguồn điểm nên cường độ nhận được giảm theo 1/r². Ở đây chưa có cảm biến lửa, nên bài đổi thành tìm vật bằng siêu âm; nên nói rõ điều này với học sinh. Ba yếu tố của sự cháy (chất cháy, oxi, nhiệt) có trong KHTN 6 và KHTN 8: quạt thổi tan hơi nến và làm nguội bấc.
+
+Từ nguyên: *hoả* 火 trong "cứu hoả", "hoả hoạn" là chữ tượng hình vẽ ngọn lửa. Tiếng Anh *fire* cùng gốc với tiếng Hy Lạp *pŷr*, gốc của *pyromania* và *pyrotechnics* (pháo hoa). "Cứu hoả" nghĩa đen là "cứu khỏi lửa", tiếng Trung nay hay dùng 消防 (tiêu phòng: dập tắt và phòng ngừa).
+
+> Nói với học sinh: chơi trốn tìm, bạn chỉ cần đứng ở cửa ngó vào từng phòng, không phải đi hết phòng.
+
+**Mở rộng.** Cho xe quay về ô xuất phát sau khi dập lửa. Xe phải nhớ đã đi mấy lần 60 cm: cần một biến đếm.
+
+## Bài 13. Phòng cứu nạn nhân
+
+**Đề.** Hai nạn nhân (khối tròn thấp, xanh lá hoặc đỏ) nằm trên đường giữa sân 220 × 220 cm. Xanh lá đưa về khu bên trái, đỏ về khu bên phải. Bốn phiên bản đổi màu và chỗ nằm. Bài để chế độ khối **Nâng cao** vì cần khối "động cơ … quay tới góc".
+
+**Chấm sao.** 1 sao: nạn nhân thứ nhất đúng khu. 2 sao: cả hai đúng khu. 3 sao: thêm vòng lặp và cảm biến màu, trong 120 giây.
+
+**Xe:** cánh tay một đoạn ở mũi (động cơ cổng C) mang lồng hình chữ U, cảm biến màu nhìn xa trên mũi, con quay.
+
+**Code mẫu (17 khối, 3 sao trên cả 4 phiên bản, 44–45 giây; 16/16 lượt):**
+
+```
+động cơ C quay tới góc 80                       ← giơ lồng
+lặp lại 2 lần
+  đặt tốc độ 30; chạy tới mãi
+  đợi đến khi (thấy đỏ hoặc thấy xanh lá); dừng
+  nếu thấy đỏ: đặt hướng = 1, không thì: đặt hướng = −1
+  đi 16                                          ← áp sát
+  động cơ C quay tới góc 0                       ← hạ lồng
+  đặt tốc độ 50; quay phải 90 × hướng; đi 65
+  động cơ C quay tới góc 80; lùi 65; quay phải −90 × hướng
+```
+
+**Vì sao phải đi thêm 16 cm.** Màu đỏ được thấy từ xa hơn màu xanh lá, nên chỗ dừng lần đầu không cố định. Đi tới khi nạn nhân chạm mũi xe thì lần nào họ cũng nằm đúng một chỗ dưới lồng. Hạ lồng khi còn ở xa thì thanh lồng đè lên nạn nhân và xe bị kẹt.
+
+**Lời giải sai để so sánh:**
+
+- Không nhìn màu, lúc nào cũng rẽ trái: nạn nhân đỏ vào nhầm khu, 0 sao.
+- Rẽ trái mà không hạ lồng: nạn nhân ở lại giữa sân, 0 sao.
+
+**Nguyên lí cho giáo viên.** Khi xe quay, nạn nhân cách tâm quay khoảng 17 cm và chuyển động tròn. Thanh lồng và ma sát sàn tạo ra lực hướng tâm giữ nó trên đường tròn. Đẩy bằng mũi phẳng thì không có gì chặn phía ngoài nên vật văng ra theo hướng tiếp tuyến. Dùng 1 và −1 để chỉ hướng là cách dùng số có dấu rất gần với toán lớp 6.
+
+Từ nguyên: việc phân loại nạn nhân tiếng Anh gọi là *triage*, từ tiếng Pháp *trier*, "chọn, sàng lọc", ban đầu dùng cho việc phân loại len và cà phê. Bác sĩ quân y Dominique-Jean Larrey thời Napoléon thường được coi là người mở đầu việc chữa thương binh theo mức độ nặng nhẹ thay vì theo cấp bậc. *Nạn nhân* là Hán Việt 難人, "người gặp nạn".
+
+> Nói với học sinh: úp cái cốc lên viên bi rồi kéo cốc đi. Viên bi phải đi theo, kể cả khi bạn rẽ ngang.
+
+## Bài 14. Dốc và bập bênh
+
+**Đề.** Xe leo dốc lên sàn cầu cao 8 cm, rẽ phải, xuống dốc 10°, qua tấm ván bập bênh dài 90 cm, dừng ở ô đích. Ba phiên bản: dốc lên 7°, 9°, 11° và chỗ xuất phát khác nhau. Ô đỏ trên sàn cầu và ở đích để cảm biến màu nhận ra.
+
+**Chấm sao.** 1 sao: qua cầu, qua hai nửa tấm ván theo thứ tự, dừng ở ô đích. 2 sao: trong 60 giây. 3 sao: dùng cảm biến màu, tối đa 11 khối.
+
+**Code mẫu (9 khối, 3 sao trên cả 3 phiên bản, 18–20 giây; 9/9 lượt):**
+
+```
+đặt tốc độ 50
+chạy tới mãi; đợi đến khi thấy đỏ; dừng; quay phải 90
+đi 15                                            ← ra khỏi ô đỏ cũ
+chạy tới mãi; đợi đến khi thấy đỏ; dừng
+```
+
+**Số đã thử:** tốc độ 25, 50 và 75 % đều được 3 sao (38, 19 và 14 giây). Ở 10 % xe mất hơn 90 giây, có lượt hết giờ khi chưa tới ván. Ở 100 % có lượt xe chạy vọt qua ô đỏ ở đích mà không dừng, vì cảm biến không kịp đọc. Đo sẵn quãng đường (đi 122, phải 90, đi 240) thì dừng hụt 20–45 cm: bánh trượt một ít trên dốc và chỗ xuất phát mỗi lần một khác.
+
+**Nguyên lí cho giáo viên.** Phân tích trọng lực trên mặt nghiêng góc α: thành phần dọc dốc P·sin α, thành phần ép vuông góc P·cos α. Xe leo được khi lực kéo của bánh lớn hơn P·sin α, và lực kéo không vượt quá ma sát nghỉ cực đại μ·N. Bỏ qua chuyện bi tự do đỡ một phần trọng lượng thì điều kiện là tan α < μ.
+
+Tấm bập bênh quay quanh trục khi tổng mô-men đổi dấu. Mô-men của xe là trọng lượng nhân khoảng cách tới trục, nên ván lật gần như ngay khi trọng tâm xe đi qua trục. Ván được làm lệch 3 cm để lúc đầu luôn chúi về phía xe tới.
+
+Giả lập bài này tính lực thật: trọng lực, ma sát, động cơ. Khe giữa sân và mũi xe thấp nên dốc trên khoảng 12° dễ cạ mũi, vì vậy bài dừng ở 11°.
+
+Từ nguyên: *bập bênh* là từ láy tượng hình của tiếng Việt, gợi cảnh nhấp nhô lên xuống. Tiếng Anh *seesaw* cũng là từ láy, từ *saw* (cái cưa), theo nhịp kéo qua kéo lại của hai người thợ xẻ. Tiếng Pháp gọi là *bascule*, tiếng Trung là 跷跷板 (kiễu kiễu bản, "tấm ván nhổng lên").
+
+> Nói với học sinh: đẩy xe đạp lên dốc nặng hơn đẩy trên đường bằng, vì dốc luôn muốn kéo xe tụt lại.
+
+## Bài 15. Robot đá bóng
+
+**Đề.** Xe đứng giữa bóng và gôn, mũi quay về phía bóng. Phải vòng ra sau bóng rồi sút vào gôn trống rộng 90 cm. Xe không được vượt vạch đen, bóng tự lăn 60 cm còn lại. Bốn phiên bản đổi chỗ xe và bóng.
+
+**Chấm sao.** 1 sao: bóng trong gôn. 2 sao: điểm giữa hai bánh xe không vượt vạch đen. 3 sao: thêm siêu âm và mắt dò line, trong 45 giây.
+
+**Code mẫu (15 khối, 3 sao trên cả 4 phiên bản, 29–30 giây; 16/16 lượt):**
+
+```
+chạy tới mãi; đợi đến khi khoảng cách < 12; dừng
+phải 90; đi 25; trái 90; đi 60; trái 90; đi 25; trái 90
+đặt tốc độ 100; chạy tới mãi
+đợi đến khi độ sáng giữa < 30; dừng
+nghỉ 5 giây                                      ← chờ bóng lăn tới gôn
+```
+
+**Bóng lăn được bao xa tuỳ tốc độ sút:** với tốc độ 40, 60 và 100 % bóng đều vào gôn. Ở 20 % bóng dừng giữa đường. Đẩy thẳng ngay từ đầu thì bóng lăn ra xa gôn.
+
+**Nguyên lí cho giáo viên.** Xe dừng ở vạch nhưng bóng giữ vận tốc theo quán tính (định luật I Newton). Trong giả lập, lực cản tỉ lệ với vận tốc, nên quãng đường lăn gần như tỉ lệ thuận với vận tốc lúc rời xe. Bóng thật trên cỏ chịu ma sát lăn gần như không đổi, quãng đường khi đó tỉ lệ với bình phương vận tốc. Đây là chỗ hay để bàn với học sinh giỏi về việc mô hình khác thực tế ra sao.
+
+Từ nguyên: *quán tính* là Hán Việt 慣性: quán = quen, tính = tính chất, "tính quen giữ nguyên". Tiếng Anh *inertia* từ tiếng Latin *iners*, "lười, không hoạt động" (in- "không" + ars "tài khéo"). Kepler là người đưa từ này vào vật lí để chỉ sự ì của vật chất. Cùng một hiện tượng, tiếng Hán nhìn là "thói quen", tiếng Latin nhìn là "lười".
+
+> Nói với học sinh: muốn sút về phía gôn, bạn phải chạy ra sau quả bóng. Chân dừng lại rồi mà bóng vẫn lăn.
+
 ## Gợi ý xếp buổi học
 
 - Buổi 1 (45 phút): bài 3 (sumo) rồi bài 4 (thảm nhiệm vụ). Hai bài ngắn, nhấn mạnh vật lí: ma sát, trọng tâm, cảm biến màu.
@@ -380,3 +530,7 @@ Từ nguyên: *gôn* mượn từ tiếng Anh *goal*, có mặt trong tiếng Vi
 - Buổi 6 (45 phút): bài 6 (ba cột). Tính tỉ số tốc độ trên giấy trước, chạy thử một cung, đo lại rồi mới ghép cả đường.
 - Buổi 7 (60 phút): bài 7 (mê cung vạch) rồi so sánh với bài 2: cùng là mê cung, một bài hỏi "có tường không", bài kia hỏi "có đường không".
 - Buổi 8 (60 phút): bài 8 (xe tự lái). Làm xong một cạnh đường rồi mới đặt vào vòng lặp.
+- Buổi 9 (45 phút): bài 14 (dốc và bập bênh) rồi bài 12 (chữa cháy). Bài 14 chương trình ngắn, dành thời gian cho phân tích lực trên mặt nghiêng.
+- Buổi 10 (45 phút): bài 15 (đá bóng). Mỗi nhóm thử một tốc độ sút, đo quãng đường bóng lăn, vẽ đồ thị chung của cả lớp.
+- Buổi 11 (45 phút): bài 11 (hai vạch biên), so sánh với bài 5: một bài bám vạch, một bài tránh vạch.
+- Buổi 12 (60 phút): bài 13 (cứu nạn nhân). Cho học sinh đóng vai xe, dùng rổ nhựa làm lồng, đi từng bước theo chương trình trước khi lập trình.
