@@ -1,0 +1,429 @@
+{
+  "tieuDe": "Hầm ngục ba cạm bẫy",
+  "tieuDeEn": "Dungeon of three traps",
+  "thuTu": 56,
+  "nguonGoc": "Chuyển từ thử thách GEARS \"Dungeon 5\" (GPL v3).",
+  "san": "gears-dungeon-5",
+  "anhBai": "san/gears-dungeon-5/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "soDo": [
+    "khoangCach"
+  ],
+  "hienTiaDo": true,
+  "dayVuc": -15,
+  "khungNhin": {
+    "x": 37.5,
+    "y": 62.5,
+    "rong": 175,
+    "dai": 160
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        0,
+        50,
+        -5
+      ],
+      "size": [
+        25,
+        25,
+        10
+      ],
+      "imageType": "top",
+      "color": "#C49678",
+      "imageURL": "san-robot-ao/san/gears-dungeon-5/o-nut.png",
+      "physicsOptions": {
+        "friction": 1
+      },
+      "receiveShadows": true,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        60,
+        50,
+        12.7
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/door_gate.gltf.glb",
+      "modelScale": 10,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        50,
+        37.5,
+        7.5
+      ],
+      "size": [
+        25,
+        1,
+        15
+      ],
+      "color": "#78909C",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "model",
+      "position": [
+        25,
+        125,
+        6.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "modelURL": "models/Quaternius - Cute Monsters/Ghost.glb",
+      "modelScale": 5,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false,
+      "modelAnimation": "Walk"
+    }
+  ],
+  "bayRoi": [
+    {
+      "vung": "oNut",
+      "vatThe": 0
+    }
+  ],
+  "cong": [
+    {
+      "vung": "nut",
+      "vatThe": 1,
+      "thongBao": "Cạch! Ô vàng đã được nhấn, cổng đã mở.",
+      "thongBaoEn": "Click! The yellow tile is pressed and the gate opens."
+    }
+  ],
+  "chuyenDong": [
+    {
+      "vatThe": 3,
+      "diem": [
+        [
+          0,
+          25,
+          125,
+          180
+        ],
+        [
+          2,
+          25,
+          125,
+          180
+        ],
+        [
+          3,
+          25,
+          75,
+          180
+        ],
+        [
+          4,
+          25,
+          75,
+          0
+        ],
+        [
+          5,
+          25,
+          125,
+          0
+        ],
+        [
+          6,
+          25,
+          125,
+          180
+        ]
+      ],
+      "lap": true,
+      "lechPha": 0
+    }
+  ],
+  "bienThe": [
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 3,
+          "diem": [
+            [
+              0,
+              25,
+              125,
+              180
+            ],
+            [
+              2,
+              25,
+              125,
+              180
+            ],
+            [
+              3,
+              25,
+              75,
+              180
+            ],
+            [
+              4,
+              25,
+              75,
+              0
+            ],
+            [
+              5,
+              25,
+              125,
+              0
+            ],
+            [
+              6,
+              25,
+              125,
+              180
+            ]
+          ],
+          "lap": true,
+          "lechPha": 0
+        }
+      ]
+    },
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 3,
+          "diem": [
+            [
+              0,
+              25,
+              125,
+              180
+            ],
+            [
+              2,
+              25,
+              125,
+              180
+            ],
+            [
+              3,
+              25,
+              75,
+              180
+            ],
+            [
+              4,
+              25,
+              75,
+              0
+            ],
+            [
+              5,
+              25,
+              125,
+              0
+            ],
+            [
+              6,
+              25,
+              125,
+              180
+            ]
+          ],
+          "lap": true,
+          "lechPha": 1.5
+        }
+      ]
+    },
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 3,
+          "diem": [
+            [
+              0,
+              25,
+              125,
+              180
+            ],
+            [
+              2,
+              25,
+              125,
+              180
+            ],
+            [
+              3,
+              25,
+              75,
+              180
+            ],
+            [
+              4,
+              25,
+              75,
+              0
+            ],
+            [
+              5,
+              25,
+              125,
+              0
+            ],
+            [
+              6,
+              25,
+              125,
+              180
+            ]
+          ],
+          "lap": true,
+          "lechPha": 3
+        }
+      ]
+    },
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 3,
+          "diem": [
+            [
+              0,
+              25,
+              125,
+              180
+            ],
+            [
+              2,
+              25,
+              125,
+              180
+            ],
+            [
+              3,
+              25,
+              75,
+              180
+            ],
+            [
+              4,
+              25,
+              75,
+              0
+            ],
+            [
+              5,
+              25,
+              125,
+              0
+            ],
+            [
+              6,
+              25,
+              125,
+              180
+            ]
+          ],
+          "lap": true,
+          "lechPha": 4.5
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "dich": {
+      "x": -25,
+      "y": 75,
+      "rong": 25,
+      "dai": 25,
+      "ten": "cửa ra (ô xanh)",
+      "tenEn": "exit (green tile)",
+      "mau": "xanh"
+    },
+    "nut": {
+      "x": 100,
+      "y": 50,
+      "rong": 25,
+      "dai": 25,
+      "ten": "ô vàng",
+      "tenEn": "yellow tile",
+      "mau": "vang"
+    },
+    "oNut": {
+      "x": 0,
+      "y": 50,
+      "rong": 25,
+      "dai": 25,
+      "ten": "ô nứt",
+      "tenEn": "cracked tile",
+      "an": true
+    }
+  },
+  "deBai": "Căn hầm này gộp cả ba cạm bẫy bạn đã gặp. Mỗi phiến đá rộng **25 cm**, robot bắt đầu với mặt hướng **lên trên**, cửa ra là **ô xanh** ở góc trên bên trái.\n\n**Ô nứt** ngay trước mặt sẽ sập khi robot bước vào, nên không đi đường tắt được.\n\n**Cổng sắt** chặn đường vòng. Cổng chỉ mở khi robot vào **ô vàng**.\n\n**Quái vật ma** cứ **6 giây** lại lao xuống chắn hành lang trên cùng một lần. Mỗi lần bấm Chạy nó ở một chỗ khác trong lượt tuần tra, nên hãy dùng cảm biến khoảng cách.\n\nĐưa robot tới ô xanh mà không rơi và không đụng quái vật.",
+  "nguyenLi": "Bài toán lớn được **chia nhỏ** thành ba bài toán con, mỗi bài đã có lời giải: chọn đường tránh ô sập, kích hoạt công tắc trước khi qua cổng, và chờ đúng lúc quái vật vừa rời đi. Điều cần để ý là **thứ tự** và **chỗ nối** giữa các phần: phần sau bắt đầu đúng ở vị trí và hướng mà phần trước để lại.\n\nQuái vật chuyển động **tuần hoàn** với chu kì 6 s, hành lang bị chắn khoảng 2 s và trống khoảng 4 s. Robot cần khoảng 3 s để băng qua. Vì vậy phải bắt đúng thời điểm trạng thái đổi từ \"bị chắn\" sang \"trống\": chờ thấy quái vật, rồi chờ nó đi khỏi.\n\nNói với học sinh: nấu một bữa cơm là nhiều món nhỏ ghép lại. Bạn làm xong và nếm thử từng món rồi mới dọn lên, chứ không đợi xong hết mới biết món nào hỏng.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng trên ô xanh"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": "oNut",
+      "moTa": "Không đi vào ô nứt"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Mở cổng và tới được ô xanh"
+    },
+    {
+      "moTa": "Không đụng tường, cổng hay quái vật",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 14 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 14
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Chia đường đi thành ba chặng: tới ô vàng, quay lại qua cổng, băng qua hành lang của quái vật. Viết và chạy thử từng chặng.",
+    {
+      "noiDung": "Tới ô vàng: đi 25, phải, đi 75, trái, đi 25, phải, đi 25. Từ ô vàng **đi lùi 50 cm** thì qua cổng mà không cần quay đầu.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Sau khi lùi: quay trái, đi 25, quay trái. Lúc này robot nhìn dọc hành lang. **Chờ đến khi** khoảng cách < 25, **chờ đến khi** khoảng cách > 25, rồi đi 75. Cả bài là 14 khối.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}

@@ -1,0 +1,154 @@
+{
+  "tieuDe": "Hai xe gặp nhau",
+  "tieuDeEn": "Two cars meet",
+  "thuTu": 530,
+  "san": "duong-hai-xe",
+  "anhBai": "san/duong-hai-xe/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "thoiGian",
+    "tien",
+    "tocDo"
+  ],
+  "viTriBatDau": {
+    "x": -13,
+    "y": -100,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        13,
+        100,
+        6.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Cars/taxi.glb",
+      "modelScale": 9,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        46,
+        -20,
+        6.0
+      ],
+      "size": [
+        16,
+        26,
+        12
+      ],
+      "color": "#EFE3CF",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        46,
+        -20,
+        13.0
+      ],
+      "size": [
+        20,
+        30,
+        2
+      ],
+      "color": "#B5483A",
+      "physicsOptions": false
+    }
+  ],
+  "chuyenDong": [
+    {
+      "vatThe": 0,
+      "diem": [
+        [
+          0,
+          13,
+          100,
+          180
+        ],
+        [
+          13.333,
+          13,
+          -100,
+          180
+        ]
+      ]
+    }
+  ],
+  "chuyenDongTheoXe": true,
+  "vung": {
+    "tram": {
+      "x": -13,
+      "y": -20,
+      "rong": 20,
+      "dai": 20,
+      "ten": "trạm giao hàng",
+      "tenEn": "delivery stop",
+      "mau": "xanh"
+    }
+  },
+  "deBai": "Robot phải trao một gói hàng cho **xe taxi**. Hai xe ở hai đầu đường, cách nhau **200 cm**, và chạy **ngược chiều** nhau trên hai làn. Ngay khi robot lăn bánh, taxi cũng khởi hành, chạy đều **15 cm/s** và không dừng lại.\n\nMuốn trao hàng, robot phải **dừng đúng lúc hai xe ngang nhau**. Chọn tốc độ cho robot, rồi **tính** xem sau **mấy giây** hai xe gặp nhau.\n\nThử thách thêm: hãy gặp nhau ngay tại **trạm** (ô xanh), cách chỗ robot xuất phát **80 cm**. Khi đó robot phải chạy tốc độ nào?\n\nDùng ba khối: **chạy bánh trái … % bánh phải … %**, **chờ … giây**, **dừng**. Với xe này, **1 %** cho tốc độ khoảng **0,58 cm/s**.",
+  "nguyenLi": "Vật chuyển động thẳng đều có **phương trình chuyển động** x = x₀ + v·t. Chọn gốc tọa độ ở chỗ robot, chiều dương hướng về phía taxi:\n\nRobot: x₁ = v·t. Taxi: x₂ = 200 − 15·t, có dấu trừ vì taxi chạy ngược chiều dương.\n\nGặp nhau nghĩa là **cùng một chỗ, cùng một lúc**: x₁ = x₂, suy ra t = 200 : (v + 15). Hai xe chạy ngược chiều nên khoảng cách giữa chúng giảm nhanh bằng **tổng hai tốc độ**.\n\nMuốn gặp ở trạm thì đi ngược lại: taxi phải đi 200 − 80 = 120 cm, mất 120 : 15 = **8 s**. Robot có đúng 8 s để đi 80 cm, nên v = 80 : 8 = **10 cm/s**, tức là 10 : 0,58 ≈ **17 %**. Trên đồ thị x theo t, đây là chỗ hai đường thẳng cắt nhau.\n\nKhối \"đi tới … cm\" không hợp ở bài này: nó phanh từ từ ở vài xentimét cuối để dừng đúng chỗ, nên chuyển động không còn đều và robot tới trễ hơn một giây.\n\nNói với học sinh: bạn và một người bạn ở hai đầu sân trường đi lại gần nhau. Mỗi giây bạn đi 1 bước, bạn kia đi 2 bước, thì mỗi giây hai người gần nhau thêm 3 bước. Đếm xem sân dài mấy lần 3 bước là biết sau mấy giây thì gặp.",
+  "mucTieu": [
+    {
+      "loai": "gapNhau",
+      "vatThe": 0,
+      "saiSo": 10
+    },
+    {
+      "loai": "khongChamTuong",
+      "moTa": "Không đụng taxi hay tường"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Dừng đúng lúc hai xe ngang nhau (lệch không quá 10 cm)"
+    },
+    {
+      "moTa": "Gặp nhau tại trạm xanh",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "tram"
+        }
+      ]
+    },
+    {
+      "moTa": "Chính xác: lệch không quá 5 cm, tối đa 3 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "gapNhau",
+          "vatThe": 0,
+          "saiSo": 5
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 3
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Sau 1 giây, robot đi được bao nhiêu và taxi đi được bao nhiêu? Khoảng cách 200 cm giảm đi mấy xentimét?",
+    {
+      "noiDung": "Lập bảng t, x₁ = v·t, x₂ = 200 − 15·t cho từng giây. Gặp nhau ở dòng có x₁ = x₂. Với trạm: taxi mất mấy giây để tới đó?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Taxi tới trạm sau 120 : 15 = 8 giây. Robot đi 80 cm trong 8 giây là 10 cm/s, tức 17 %. Lời giải 3 khối: **chạy bánh trái 17 % bánh phải 17 %**, **chờ 8 giây**, **dừng**.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}

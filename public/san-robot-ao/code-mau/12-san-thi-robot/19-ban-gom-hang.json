@@ -1,0 +1,126 @@
+{
+  "bai": "12-san-thi-robot/19-ban-gom-hang",
+  "tenXe": "Xe gom hàng có lồng trên cánh tay",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng, động cơ cổng C nâng hạ. Hạ lồng trùm lên kiện hàng rồi lùi thì kiện hàng bị kéo theo.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      100,
+      80
+    ],
+    [
+      "toc",
+      80
+    ],
+    [
+      "goi",
+      "lấy",
+      48
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      45
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "goi",
+      "lấy",
+      148
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      90
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "goi",
+      "lấy",
+      118
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "lui",
+      135
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "dinhNghia",
+      "lấy",
+      [
+        [
+          "di",
+          [
+            "bien",
+            "xa"
+          ]
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          0
+        ],
+        [
+          "lui",
+          [
+            "bien",
+            "xa"
+          ]
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          80
+        ]
+      ],
+      [
+        "xa"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"lấy\" đi tới kiện hàng, hạ lồng, kéo về cột xe chạy rồi giơ lồng. Chương trình lấy kiện 2, 4 và 5 điểm, bỏ kiện 1 điểm vì tốn giờ mà ít điểm, rồi lùi về nhà.",
+  "sao": 3
+}

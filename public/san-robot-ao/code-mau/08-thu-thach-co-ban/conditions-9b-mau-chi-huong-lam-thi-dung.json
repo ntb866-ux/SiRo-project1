@@ -1,0 +1,76 @@
+{
+  "bai": "08-thu-thach-co-ban/conditions-9b-mau-chi-huong-lam-thi-dung",
+  "tenXe": "Xe một cảm biến màu dưới gầm",
+  "giaiThichXe": "Cảm biến màu nằm dưới gầm, ngay giữa hai bánh, nên đọc được ô màu lúc xuất phát và biết đúng lúc tâm xe tới mép ô lam. Con quay trên nắp giúp quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#00695c"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "neu",
+      [
+        "mau",
+        "GIUA",
+        "RED"
+      ],
+      [
+        [
+          "trai",
+          90
+        ]
+      ]
+    ],
+    [
+      "neu",
+      [
+        "mau",
+        "GIUA",
+        "GREEN"
+      ],
+      [
+        [
+          "phai",
+          90
+        ]
+      ]
+    ],
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "mau",
+        "GIUA",
+        "BLUE"
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "di",
+      10
+    ]
+  ],
+  "giaiThichCode": "Hai khối nếu chọn hướng theo màu dưới xe. Xe chạy cho tới khi cảm biến thấy ô lam thì dừng, lúc đó tâm xe vừa qua mép ô, nên đi thêm 10 cm để đứng giữa ô.",
+  "sao": 3
+}

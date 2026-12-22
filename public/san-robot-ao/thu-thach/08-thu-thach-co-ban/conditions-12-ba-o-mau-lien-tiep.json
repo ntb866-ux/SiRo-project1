@@ -1,0 +1,688 @@
+{
+  "tieuDe": "Ba ô màu liên tiếp",
+  "tieuDeEn": "Three colour squares in a row",
+  "thuTu": 87,
+  "nguonGoc": "Chuyển từ thử thách GEARS \"Condition: Color 12\" (GPL v3).",
+  "san": "gears-luoi-200",
+  "anhBai": "san/gears-luoi-200/thumb-12.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "mauGiua"
+  ],
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -25,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -25,
+            -25,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#F2C200",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -25,
+          "y": -50
+        },
+        "giuaDich": {
+          "x": -25,
+          "y": -50
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -25,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#F2C200",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -50,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -50,
+          "y": -25
+        },
+        "giuaDich": {
+          "x": -50,
+          "y": -25
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -25,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#2E9E44",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -25,
+            25,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#2E9E44",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 0,
+          "y": 25
+        },
+        "giuaDich": {
+          "x": 0,
+          "y": 25
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#F2C200",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            25,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -25,
+            25,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -25,
+          "y": 0
+        },
+        "giuaDich": {
+          "x": -25,
+          "y": 0
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#F2C200",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            25,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#F2C200",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            50,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#F2C200",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 0,
+          "y": 75
+        },
+        "giuaDich": {
+          "x": 0,
+          "y": 75
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#F2C200",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            25,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#2E9E44",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            25,
+            25,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#2E9E44",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 25,
+          "y": 0
+        },
+        "giuaDich": {
+          "x": 25,
+          "y": 0
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#2E9E44",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            25,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            25,
+            25,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#2E9E44",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 50,
+          "y": 25
+        },
+        "giuaDich": {
+          "x": 50,
+          "y": 25
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#2E9E44",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            25,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#F2C200",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            50,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#D32F2F",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 50,
+          "y": 25
+        },
+        "giuaDich": {
+          "x": 50,
+          "y": 25
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#2E9E44",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            25,
+            0,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#2E9E44",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            25,
+            -25,
+            0.05
+          ],
+          "size": [
+            23.5,
+            23.5,
+            0.1
+          ],
+          "color": "#F2C200",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 25,
+          "y": -50
+        },
+        "giuaDich": {
+          "x": 25,
+          "y": -50
+        }
+      }
+    }
+  ],
+  "vung": {
+    "dich": {
+      "x": -25,
+      "y": -50,
+      "rong": 25,
+      "dai": 25,
+      "ten": "ô lam (đích)",
+      "tenEn": "blue square (goal)",
+      "mau": "lam"
+    },
+    "giuaDich": {
+      "x": -25,
+      "y": -50,
+      "rong": 14,
+      "dai": 14,
+      "ten": "giữa ô lam",
+      "tenEn": "centre of the blue square",
+      "an": true
+    }
+  },
+  "deBai": "Trên sân có **ba ô màu** nằm kề nhau, robot đứng trên ô thứ nhất. Ở mỗi ô, màu cho biết hướng đi tiếp **so với hướng robot đang nhìn**: **đỏ** rẽ trái, **xanh lá** rẽ phải, **vàng** đi thẳng. Ô kế tiếp luôn cách **25 cm**.\n\nĐi theo đúng ba ô màu, robot sẽ tới **ô lam**. Mỗi lần bấm Chạy, các màu đổi khác, có 9 trường hợp.\n\nHãy viết **một** chương trình đúng cho mọi trường hợp. Bạn làm được với **6 khối** không?",
+  "nguyenLi": "Mỗi ô có 3 màu, ba ô liên tiếp có tới 3 × 3 × 3 = **27 trường hợp**. Nếu viết riêng từng trường hợp thì chương trình rất dài. Nhưng luật ở ô nào cũng **như nhau**: đọc màu, quay, đi 25 cm. Viết luật một lần rồi **lặp 3 lần** là đủ cho cả 27 trường hợp, vì mỗi lượt lặp đọc lại cảm biến nên có thể quay khác nhau.\n\nHướng quay tính theo **hệ quy chiếu gắn với robot**, không theo sân. Hai lần rẽ trái liên tiếp làm robot quay 180°, nhìn ngược lại lúc đầu. Vì vậy đừng nghĩ \"đỏ là sang bên trái sân\", mà là \"đỏ là sang bên trái **của robot**\".\n\nNói với học sinh: trò tìm kho báu. Tới mỗi trạm bạn mở một mảnh giấy ghi rẽ trái, rẽ phải hay đi thẳng. Trạm nào cũng làm y như nhau: đọc, quay, đi.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng trong ô lam"
+    },
+    {
+      "loai": "dungKhoi",
+      "khoi": [
+        "sra_do_sang",
+        "sra_mau_thay",
+        "sra_thay_mau"
+      ],
+      "tenKhoi": "cảm biến màu",
+      "moTa": "Dùng cảm biến màu để quyết định"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Theo đúng ba ô màu tới ô lam"
+    },
+    {
+      "moTa": "Dừng gần giữa ô lam (lệch tối đa 7 cm)",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "giuaDich"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng vòng lặp hoặc khối tự tạo, tối đa 6 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat",
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "lặp lại hoặc khối tự tạo"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 6
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Chỉ nghĩ về một ô màu thôi: robot làm gì ở ô đó? Ô thứ hai có luật nào khác không?",
+    {
+      "noiDung": "Ở mỗi ô: nếu đỏ thì quay trái 90, nếu xanh lá thì quay phải 90, rồi đi tới 25 cm. Cảm biến đọc xong mới quay.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 6 khối: **lặp 3 lần** { nếu đỏ { trái 90 }; nếu xanh lá { phải 90 }; đi tới 25 cm }.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 40
+}

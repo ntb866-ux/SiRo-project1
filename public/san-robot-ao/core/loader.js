@@ -65,6 +65,8 @@
     .then(() => napScript('cam-bien.js'))
     .then(() => napScript('net-ve.js'))
     .then(() => napScript('vat-li-san.js'))
+    .then(() => napScript('dong-nuoc.js'))
+    .then(() => napScript('gap-nhau.js'))
     .then(() => napScript('bay-roi.js'))
     .then(() => napScript('code-mau.js'))
     .then(() => napScript('chia-vung.js'))
@@ -74,6 +76,7 @@
     .then(() => napScript('cong-va-vat-pham.js'))
     .then(() => napScript('me-cung-ngau-nhien.js'))
     .then(() => napScript('vat-chuyen-dong.js'))
+    .then(() => napScript('diem-so.js'))
     .then(choSanSang)
     .then(() => SRA.napBai(id))
     .catch(function(e) {
