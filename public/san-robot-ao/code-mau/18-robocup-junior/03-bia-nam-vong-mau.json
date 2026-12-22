@@ -1,0 +1,123 @@
+{
+  "bai": "18-robocup-junior/03-bia-nam-vong-mau",
+  "tenXe": "Xe đọc bia: cảm biến màu ở mũi",
+  "giaiThichXe": "Một cảm biến màu TCS34725 giữa thanh dưới mũi, trước trục bánh 12 cm, nhìn thẳng xuống sàn. Con quay giữ xe đi thẳng qua tâm bia.",
+  "xe": {
+    "sa": [],
+    "duoi": [
+      {
+        "loai": "mau",
+        "x": 0
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#7c3aed"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "datBien",
+      "tổng",
+      0
+    ],
+    [
+      "lap",
+      5,
+      [
+        [
+          "di",
+          6
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "BLACK"
+          ],
+          [
+            [
+              "tangBien",
+              "tổng",
+              -2
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "tangBien",
+              "tổng",
+              -1
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "GREEN"
+          ],
+          [
+            [
+              "tangBien",
+              "tổng",
+              1
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "BLUE"
+          ],
+          [
+            [
+              "tangBien",
+              "tổng",
+              2
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      [
+        "+",
+        50,
+        [
+          "*",
+          35,
+          [
+            "bien",
+            "tổng"
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Năm lần đi 6 cm là năm lần đọc màu. Bốn khối \"nếu\" cộng dồn vào biến tổng. Quãng đường tới trạm tính bằng một công thức.",
+  "sao": 3
+}

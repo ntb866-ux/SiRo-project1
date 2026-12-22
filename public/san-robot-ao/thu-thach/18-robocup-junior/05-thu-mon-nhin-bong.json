@@ -1,0 +1,573 @@
+{
+  "tieuDe": "Thủ môn không rời mắt khỏi bóng",
+  "tieuDeEn": "The goalkeeper that never loses the ball",
+  "thuTu": 50,
+  "nguonGoc": "Lấy ý từ luật RoboCupJunior Soccer 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "rcj-san-thu-mon",
+  "anhBai": "san/rcj-san-thu-mon/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": -62,
+    "y": 0,
+    "goc": 90
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        -82,
+        -38,
+        8.0
+      ],
+      "size": [
+        16,
+        3
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột gôn",
+      "tenEn": "goal post"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -82,
+        38,
+        8.0
+      ],
+      "size": [
+        16,
+        3
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột gôn",
+      "tenEn": "goal post"
+    },
+    {
+      "type": "sphere",
+      "position": [
+        24,
+        25,
+        5.5
+      ],
+      "size": [
+        11,
+        0,
+        0
+      ],
+      "color": "#DC2626",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "quả bóng",
+      "tenEn": "ball"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        38,
+        25,
+        7.0
+      ],
+      "size": [
+        14,
+        15
+      ],
+      "color": "#1E3A8A",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "tiền đạo đối phương",
+      "tenEn": "opposing striker"
+    }
+  ],
+  "bienThe": [
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 2,
+          "diem": [
+            [
+              0,
+              24,
+              25,
+              0
+            ],
+            [
+              2.5,
+              24,
+              25,
+              0
+            ],
+            [
+              6,
+              24,
+              -28,
+              0
+            ],
+            [
+              8,
+              24,
+              -28,
+              0
+            ],
+            [
+              12,
+              24,
+              30,
+              0
+            ],
+            [
+              15,
+              24,
+              -5,
+              0
+            ],
+            [
+              18,
+              24,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 3,
+          "diem": [
+            [
+              0,
+              38,
+              25,
+              0
+            ],
+            [
+              2.5,
+              38,
+              25,
+              0
+            ],
+            [
+              6,
+              38,
+              -28,
+              0
+            ],
+            [
+              8,
+              38,
+              -28,
+              0
+            ],
+            [
+              12,
+              38,
+              30,
+              0
+            ],
+            [
+              15,
+              38,
+              -5,
+              0
+            ],
+            [
+              18,
+              38,
+              -5,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 2,
+          "diem": [
+            [
+              0,
+              24,
+              -25,
+              0
+            ],
+            [
+              2.5,
+              24,
+              -25,
+              0
+            ],
+            [
+              5,
+              24,
+              10,
+              0
+            ],
+            [
+              7,
+              24,
+              10,
+              0
+            ],
+            [
+              11,
+              24,
+              -32,
+              0
+            ],
+            [
+              15,
+              24,
+              28,
+              0
+            ],
+            [
+              18,
+              24,
+              28,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 3,
+          "diem": [
+            [
+              0,
+              38,
+              -25,
+              0
+            ],
+            [
+              2.5,
+              38,
+              -25,
+              0
+            ],
+            [
+              5,
+              38,
+              10,
+              0
+            ],
+            [
+              7,
+              38,
+              10,
+              0
+            ],
+            [
+              11,
+              38,
+              -32,
+              0
+            ],
+            [
+              15,
+              38,
+              28,
+              0
+            ],
+            [
+              18,
+              38,
+              28,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "chuyenDong": [
+        {
+          "vatThe": 2,
+          "diem": [
+            [
+              0,
+              24,
+              28,
+              0
+            ],
+            [
+              2.5,
+              24,
+              28,
+              0
+            ],
+            [
+              5,
+              24,
+              0,
+              0
+            ],
+            [
+              8,
+              24,
+              34,
+              0
+            ],
+            [
+              13,
+              24,
+              -34,
+              0
+            ],
+            [
+              16,
+              24,
+              0,
+              0
+            ],
+            [
+              18,
+              24,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 3,
+          "diem": [
+            [
+              0,
+              38,
+              28,
+              0
+            ],
+            [
+              2.5,
+              38,
+              28,
+              0
+            ],
+            [
+              5,
+              38,
+              0,
+              0
+            ],
+            [
+              8,
+              38,
+              34,
+              0
+            ],
+            [
+              13,
+              38,
+              -34,
+              0
+            ],
+            [
+              16,
+              38,
+              0,
+              0
+            ],
+            [
+              18,
+              38,
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "chuyenDong": [
+    {
+      "vatThe": 2,
+      "diem": [
+        [
+          0,
+          24,
+          25,
+          0
+        ],
+        [
+          2.5,
+          24,
+          25,
+          0
+        ],
+        [
+          6,
+          24,
+          -28,
+          0
+        ],
+        [
+          8,
+          24,
+          -28,
+          0
+        ],
+        [
+          12,
+          24,
+          30,
+          0
+        ],
+        [
+          15,
+          24,
+          -5,
+          0
+        ],
+        [
+          18,
+          24,
+          -5,
+          0
+        ]
+      ]
+    },
+    {
+      "vatThe": 3,
+      "diem": [
+        [
+          0,
+          38,
+          25,
+          0
+        ],
+        [
+          2.5,
+          38,
+          25,
+          0
+        ],
+        [
+          6,
+          38,
+          -28,
+          0
+        ],
+        [
+          8,
+          38,
+          -28,
+          0
+        ],
+        [
+          12,
+          38,
+          30,
+          0
+        ],
+        [
+          15,
+          38,
+          -5,
+          0
+        ],
+        [
+          18,
+          38,
+          -5,
+          0
+        ]
+      ]
+    }
+  ],
+  "chuyenDongTheoXe": true,
+  "vung": {
+    "ngoai1": {
+      "x": -62,
+      "y": 68,
+      "rong": 60,
+      "dai": 20,
+      "ten": "ngoài khung thành (trái)",
+      "tenEn": "outside the goal (left)",
+      "an": true
+    },
+    "ngoai2": {
+      "x": -62,
+      "y": -68,
+      "rong": 60,
+      "dai": 20,
+      "ten": "ngoài khung thành (phải)",
+      "tenEn": "outside the goal (right)",
+      "an": true
+    }
+  },
+  "soDo": [
+    "cameraDo",
+    "thoiGian"
+  ],
+  "deBai": "Robot là **thủ môn**, đứng trước khung thành vàng, mặt nhìn ra sân. Tiền đạo đối phương dẫn **quả bóng đỏ** chạy qua chạy lại suốt **18 giây**. Hãy cho thủ môn **trượt ngang theo bóng**, luôn đứng **ngay trước bóng**.\n\nBóng nằm lệch lúc đầu, và chỉ bắt đầu lăn khi thủ môn nhúc nhích. Mỗi lần bấm Chạy, đường bóng lại đổi.\n\nXe có **bánh mecanum** nên đi ngang được mà không quay thân. **Camera** ở mũi, khối \"camera: vị trí ngang của màu đỏ\" cho biết bóng ở đâu trong ảnh: **số âm** là bên trái, **0** là chính giữa, **số dương** là bên phải.\n\n**Số đo**: khối chạy 4 bánh. Muốn trượt sang **phải** thì A và D quay lùi, B và C quay tới, cùng một tốc độ. Đổi dấu cả bốn thì trượt sang trái.",
+  "nguyenLi": "**Lệch bao nhiêu, chạy bấy nhiêu.** Lấy độ lệch của bóng trong ảnh nhân với một hệ số (ví dụ 8) thành tốc độ trượt ngang. Bóng lệch nhiều thì chạy nhanh, gần giữa thì chậm lại, đúng giữa thì đứng yên. Đó là **điều khiển tỉ lệ**. Dấu của độ lệch tự chọn chiều, không cần khối \"nếu\".\n\n**Phản hồi âm.** Xe trượt làm bóng trở về giữa ảnh, độ lệch giảm, tốc độ giảm theo. Kết quả quay lại làm **bớt** chính nguyên nhân sinh ra nó. Hệ số quá nhỏ thì đuổi không kịp, quá lớn thì xe lắc qua lắc lại.\n\n**Vì sao xe trượt ngang được?** Con lăn trên bánh mecanum nghiêng 45°. Lực ở mỗi bánh vì thế chéo 45°, gồm một phần dọc và một phần ngang. Khi A, D lùi và B, C tới, bốn phần dọc **khử nhau**, bốn phần ngang **cộng lại**.\n\n**Luôn có một chút trễ.** Bóng chạy đều thì thủ môn phải lệch một chút mới có tốc độ để chạy theo. Vì thế chấm điểm cho phép lệch vài xentimét.\n\nNói với học sinh: cầm chổi dựng đứng trên lòng bàn tay. Chổi nghiêng nhiều thì tay chạy nhanh, nghiêng ít thì nhích nhẹ.",
+  "mucTieu": [
+    {
+      "loai": "baoSatVat",
+      "vatThe": 2,
+      "saiSo": 14,
+      "phanTram": 70,
+      "quanh": "quả bóng",
+      "quanhEn": "the ball",
+      "moTa": "Đứng trước bóng (lệch không quá 14 cm) ít nhất 70 % thời gian"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Theo được bóng ít nhất 70 % thời gian"
+    },
+    {
+      "moTa": "Theo sát hơn: lệch không quá 9 cm trong 85 % thời gian",
+      "dieuKien": [
+        {
+          "loai": "baoSatVat",
+          "vatThe": 2,
+          "saiSo": 9,
+          "phanTram": 85,
+          "quanh": "quả bóng",
+          "quanhEn": "the ball",
+          "moTa": "Theo sát bóng hơn"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng camera, thân xe lệch không quá 12°, tối đa 10 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_camera_lech"
+          ],
+          "tenKhoi": "camera: vị trí ngang của màu",
+          "tenKhoiEn": "camera: sideways position"
+        },
+        {
+          "loai": "giuHuong",
+          "goc": 90,
+          "saiSo": 12
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 10
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Xem dòng \"Màu đỏ trong ảnh\" ở bảng số đo. Khi bóng ở bên trái, con số đó âm hay dương?",
+    {
+      "noiDung": "Cách dễ: **lặp lại cho đến khi** đồng hồ > 20 { **nếu** camera > 5 thì đi ngang mãi sang phải, **không thì nếu** camera < −5 thì đi ngang mãi sang trái, **không thì** dừng }.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Mượt hơn: đặt **lực** = 8 × camera, rồi chạy 4 bánh: A = 0 − lực, B = lực, C = lực, D = 0 − lực. Lặp liên tục tới khi đồng hồ > 20.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 40
+}

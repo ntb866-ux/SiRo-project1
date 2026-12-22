@@ -1,0 +1,401 @@
+{
+  "tieuDe": "Hai dấu xanh: quay đầu!",
+  "tieuDeEn": "Two green markers: turn around!",
+  "thuTu": 10,
+  "nguonGoc": "Lấy ý từ luật RoboCupJunior Rescue Line 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "rcj-duong-cut",
+  "anhBai": "san/rcj-duong-cut/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -86,
+    "goc": 0
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -3.5,
+            36.5,
+            0.05
+          ],
+          "size": [
+            3,
+            4,
+            0.1
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            3.5,
+            36.5,
+            0.05
+          ],
+          "size": [
+            3,
+            4,
+            0.1
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -3.5,
+            -30.5,
+            0.05
+          ],
+          "size": [
+            3,
+            4,
+            0.1
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -62,
+          "y": -34,
+          "rong": 24,
+          "dai": 30
+        },
+        "nham": {
+          "x": 62,
+          "y": -34,
+          "rong": 24,
+          "dai": 30
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -3.5,
+            36.5,
+            0.05
+          ],
+          "size": [
+            3,
+            4,
+            0.1
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            3.5,
+            36.5,
+            0.05
+          ],
+          "size": [
+            3,
+            4,
+            0.1
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            3.5,
+            -30.5,
+            0.05
+          ],
+          "size": [
+            3,
+            4,
+            0.1
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 62,
+          "y": -34,
+          "rong": 24,
+          "dai": 30
+        },
+        "nham": {
+          "x": -62,
+          "y": -34,
+          "rong": 24,
+          "dai": 30
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            3.5,
+            -37.5,
+            0.05
+          ],
+          "size": [
+            3,
+            4,
+            0.1
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -3.5,
+            36.5,
+            0.05
+          ],
+          "size": [
+            3,
+            4,
+            0.1
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            3.5,
+            36.5,
+            0.05
+          ],
+          "size": [
+            3,
+            4,
+            0.1
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 62,
+          "y": -34,
+          "rong": 24,
+          "dai": 30
+        },
+        "nham": {
+          "x": -62,
+          "y": -34,
+          "rong": 24,
+          "dai": 30
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -3.5,
+            -37.5,
+            0.05
+          ],
+          "size": [
+            3,
+            4,
+            0.1
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            3.5,
+            -30.5,
+            0.05
+          ],
+          "size": [
+            3,
+            4,
+            0.1
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -3.5,
+            36.5,
+            0.05
+          ],
+          "size": [
+            3,
+            4,
+            0.1
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            3.5,
+            36.5,
+            0.05
+          ],
+          "size": [
+            3,
+            4,
+            0.1
+          ],
+          "color": "#28BE50",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -62,
+          "y": -34,
+          "rong": 24,
+          "dai": 30
+        },
+        "nham": {
+          "x": 62,
+          "y": -34,
+          "rong": 24,
+          "dai": 30
+        }
+      }
+    }
+  ],
+  "vung": {
+    "dich": {
+      "x": -62,
+      "y": -34,
+      "rong": 24,
+      "dai": 30,
+      "ten": "dải đỏ đúng",
+      "tenEn": "correct red strip",
+      "an": true
+    },
+    "nham": {
+      "x": 62,
+      "y": -34,
+      "rong": 24,
+      "dai": 30,
+      "ten": "dải đỏ sai",
+      "tenEn": "wrong red strip",
+      "an": true
+    }
+  },
+  "soDo": [
+    "doSangTrai",
+    "doSangPhai"
+  ],
+  "nguong": 50,
+  "deBai": "Robot cứu hộ dò theo vạch đen vào khu nhà sập. Trước mỗi ngã tư có thể có **dấu xanh lá** nằm sát vạch:\n\n- Một dấu **bên trái**: rẽ trái. Một dấu **bên phải**: rẽ phải.\n- **Không có dấu**: đi thẳng.\n- **Hai dấu, cả hai bên**: phía trước là **đường cụt**, phải **quay đầu** 180°.\n\nDấu nằm **sau** ngã tư là của xe đi chiều ngược lại, bỏ qua. Nhưng coi chừng: quay đầu xong, bạn chính là xe đi chiều ngược lại!\n\nCó **hai dải đỏ**, chỉ một dải là đúng. Mỗi lần bấm Chạy, các dấu lại đổi chỗ. Thấy đỏ thì dừng.\n\nXe có **2 mắt dò line** ở mũi (kẹp vạch ở giữa) và **2 cảm biến màu** dưới gầm: cổng **7** bên trái, cổng **8** bên phải.",
+  "nguyenLi": "**Hỏi câu nào trước?** Khi có hai dấu, câu \"bên trái có dấu không?\" cũng trả lời **có**. Nếu hỏi câu đó trước, xe rẽ trái và không bao giờ biết còn dấu thứ hai. Vì vậy trường hợp **đặc biệt nhất** (cả hai bên) phải hỏi **đầu tiên**, rồi mới tới từng bên.\n\nTrong toán học, tập \"có cả hai dấu\" nằm **bên trong** tập \"có dấu bên trái\". Muốn tách tập nhỏ ra thì phải lọc nó trước tập lớn.\n\n**Bốn khả năng, hai cảm biến.** Mỗi bên có dấu hoặc không: 2 × 2 = **4** trường hợp, đủ cho bốn lệnh thẳng, trái, phải, quay đầu. Hai cảm biến mang **2 bit** thông tin.\n\n**Vì sao mắt dò line không thấy dấu xanh?** Nó đo ánh sáng **hồng ngoại** dội lên. Mực xanh dội hồng ngoại gần như giấy trắng. Cảm biến màu chiếu ánh sáng trắng rồi so ba phần đỏ, lục, lam nên mới nhận ra.\n\nNói với học sinh: bác sĩ hỏi \"có sốt và phát ban không?\" trước khi hỏi \"có sốt không?\". Hỏi ngược lại thì ai sốt cũng nhận cùng một loại thuốc.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng ở dải đỏ đúng"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Dừng ở dải đỏ đúng"
+    },
+    {
+      "moTa": "Không lạc sang dải đỏ sai, xong trong 60 giây",
+      "dieuKien": [
+        {
+          "loai": "khongVaoVung",
+          "vung": "nham"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 60
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng mắt dò line và cảm biến màu, tối đa 20 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_do_sang"
+          ],
+          "tenKhoi": "độ sáng phản xạ (mắt dò line)",
+          "tenKhoiEn": "reflected light (line sensor)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_mau_thay",
+            "sra_thay_mau"
+          ],
+          "tenKhoi": "cảm biến màu",
+          "tenKhoiEn": "colour sensor"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 20
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm bài \"Dò line cứu hộ\" ở Chặng 10 trước. Bài này chỉ thêm **một** trường hợp vào chỗ đọc dấu.",
+    {
+      "noiDung": "Hai mắt dò line **cùng** thấy đen là đang ở ngã tư. Lúc đó hỏi theo thứ tự: cả hai bên có dấu? Chỉ bên trái? Chỉ bên phải?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "**Nếu** cổng 7 thấy xanh lá **và** cổng 8 thấy xanh lá: quay phải 180. **Không thì nếu** cổng 7 thấy xanh lá: đi 12, quay trái 90. **Không thì nếu** cổng 8 thấy xanh lá: đi 12, quay phải 90. **Không thì** đi 10.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 120
+}

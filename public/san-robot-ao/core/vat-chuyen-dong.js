@@ -31,6 +31,7 @@
 //   { "loai": "baoSatVat", "vatThe": 0, "saiSo": 6, "phanTram": 90 }
 //       Tính theo chiều y, tâm robot cách vật thể không quá saiSo (cm) trong ít nhất phanTram % thời gian
 //       vật thể đi hết lượt của nó (kể từ lúc robot lăn bánh).
+//       "quanh", "quanhEn": tên vật trong lời chấm (mặc định "đồ thị", "the graph").
 //   { "loai": "duoiKip", "khe": 12 }
 //       Trong lượt chạy có lúc khe hở giữa mũi robot và vật chuyển động đầu tiên không quá `khe` cm.
 //   { "loai": "vatTheNhacCao", "vatThe": 0, "cao": 2 }
@@ -230,7 +231,7 @@
     kiemTra: function(dk) {
       let ds = baoSat[dk.vatThe] || [];
       let pt = Math.floor(100 * ds.filter((m) => m[0] <= dk.saiSo).reduce((s, m) => s + m[1], 0) + 0.5);
-      return { dat: pt >= dk.phanTram, lyDo: sraT('Robot nằm trong khoảng ' + dk.saiSo + ' cm quanh đồ thị ' + pt + ' % thời gian (cần ' + dk.phanTram + ' %).', 'The robot was within ' + dk.saiSo + ' cm of the graph for ' + pt + ' % of the time (needs ' + dk.phanTram + ' %).') };
+      return { dat: pt >= dk.phanTram, lyDo: sraT('Robot nằm trong khoảng ' + dk.saiSo + ' cm quanh ' + (dk.quanh || 'đồ thị') + ' ' + pt + ' % thời gian (cần ' + dk.phanTram + ' %).', 'The robot was within ' + dk.saiSo + ' cm of ' + (dk.quanhEn || 'the graph') + ' for ' + pt + ' % of the time (needs ' + dk.phanTram + ' %).') };
     }
   };
 

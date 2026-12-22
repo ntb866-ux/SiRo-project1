@@ -1,0 +1,546 @@
+{
+  "tieuDe": "Khám phá mê cung rồi về nhà",
+  "tieuDeEn": "Explore the maze, then come home",
+  "thuTu": 40,
+  "nguonGoc": "Lấy ý từ luật RoboCupJunior Rescue Maze Entry 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "rcj-me-cung-3x3",
+  "anhBai": "san/rcj-me-cung-3x3/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -40,
+    "y": -40,
+    "goc": 0
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -40,
+            0.05
+          ],
+          "size": [
+            34,
+            34,
+            0.1
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -40,
+            40,
+            0.05
+          ],
+          "size": [
+            34,
+            34,
+            0.1
+          ],
+          "color": "#16A34A",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            40,
+            0.05
+          ],
+          "size": [
+            34,
+            34,
+            0.1
+          ],
+          "color": "#16A34A",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -20.0,
+            -40,
+            7.0
+          ],
+          "size": [
+            3,
+            43,
+            14
+          ],
+          "color": "#78716C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -20.0,
+            40,
+            7.0
+          ],
+          "size": [
+            3,
+            43,
+            14
+          ],
+          "color": "#78716C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            20.0,
+            -40,
+            7.0
+          ],
+          "size": [
+            3,
+            43,
+            14
+          ],
+          "color": "#78716C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            20.0,
+            7.0
+          ],
+          "size": [
+            43,
+            3,
+            14
+          ],
+          "color": "#78716C",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "vung": {
+        "do": {
+          "x": 0,
+          "y": -40
+        },
+        "xanh1": {
+          "x": -40,
+          "y": 40
+        },
+        "xanh2": {
+          "x": 0,
+          "y": 40
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -40,
+            40,
+            0.05
+          ],
+          "size": [
+            34,
+            34,
+            0.1
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40,
+            0,
+            0.05
+          ],
+          "size": [
+            34,
+            34,
+            0.1
+          ],
+          "color": "#16A34A",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40,
+            40,
+            0.05
+          ],
+          "size": [
+            34,
+            34,
+            0.1
+          ],
+          "color": "#16A34A",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -40,
+            -20.0,
+            7.0
+          ],
+          "size": [
+            43,
+            3,
+            14
+          ],
+          "color": "#78716C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -20.0,
+            40,
+            7.0
+          ],
+          "size": [
+            3,
+            43,
+            14
+          ],
+          "color": "#78716C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            20.0,
+            0,
+            7.0
+          ],
+          "size": [
+            3,
+            43,
+            14
+          ],
+          "color": "#78716C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            40,
+            20.0,
+            7.0
+          ],
+          "size": [
+            43,
+            3,
+            14
+          ],
+          "color": "#78716C",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "vung": {
+        "do": {
+          "x": -40,
+          "y": 40
+        },
+        "xanh1": {
+          "x": 40,
+          "y": 0
+        },
+        "xanh2": {
+          "x": 40,
+          "y": 40
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            40,
+            0,
+            0.05
+          ],
+          "size": [
+            34,
+            34,
+            0.1
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40,
+            -40,
+            0.05
+          ],
+          "size": [
+            34,
+            34,
+            0.1
+          ],
+          "color": "#16A34A",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -40,
+            40,
+            0.05
+          ],
+          "size": [
+            34,
+            34,
+            0.1
+          ],
+          "color": "#16A34A",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -20.0,
+            -40,
+            7.0
+          ],
+          "size": [
+            3,
+            43,
+            14
+          ],
+          "color": "#78716C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -40,
+            20.0,
+            7.0
+          ],
+          "size": [
+            43,
+            3,
+            14
+          ],
+          "color": "#78716C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            20.0,
+            0,
+            7.0
+          ],
+          "size": [
+            3,
+            43,
+            14
+          ],
+          "color": "#78716C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            40,
+            -20.0,
+            7.0
+          ],
+          "size": [
+            43,
+            3,
+            14
+          ],
+          "color": "#78716C",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "vung": {
+        "do": {
+          "x": 40,
+          "y": 0
+        },
+        "xanh1": {
+          "x": 40,
+          "y": -40
+        },
+        "xanh2": {
+          "x": -40,
+          "y": 40
+        }
+      }
+    }
+  ],
+  "vung": {
+    "do": {
+      "x": 0,
+      "y": 0,
+      "rong": 26,
+      "dai": 26,
+      "ten": "nạn nhân đỏ",
+      "tenEn": "red victim",
+      "an": true
+    },
+    "xanh1": {
+      "x": 0,
+      "y": 40,
+      "rong": 26,
+      "dai": 26,
+      "ten": "nạn nhân xanh 1",
+      "tenEn": "green victim 1",
+      "an": true
+    },
+    "xanh2": {
+      "x": 40,
+      "y": 0,
+      "rong": 26,
+      "dai": 26,
+      "ten": "nạn nhân xanh 2",
+      "tenEn": "green victim 2",
+      "an": true
+    },
+    "nha": {
+      "x": -40,
+      "y": -40,
+      "rong": 30,
+      "dai": 30,
+      "ten": "ô xuất phát",
+      "tenEn": "start tile",
+      "an": true
+    }
+  },
+  "hienTiaDo": true,
+  "soDo": [
+    "khoangCach",
+    "mauGiua"
+  ],
+  "deBai": "Trong mê cung **chín ô** có **ba nạn nhân**. Chưa ai biết họ nằm ở đâu, nên robot phải **đi khắp mê cung**, báo tin từng người, rồi **về lại ô xuất phát** (ô vàng).\n\n- Ô **đỏ**: nạn nhân bị nặng. Đứng yên, sáng đèn báo **5 giây**.\n- Ô **xanh lá**: nạn nhân bị nhẹ. Đứng yên, sáng đèn báo **2 giây**.\n\nMỗi lần bấm Chạy là một mê cung khác. Không có vạch nào cho biết đã đi hết mê cung. Làm sao robot **biết chắc** mình không bỏ sót ai?\n\n**Số đo**: mỗi ô **40 cm**. Đứng giữa ô, siêu âm đo tường ngay trước mặt khoảng **6 cm**, lối mở thì hơn **40 cm**. **Cảm biến màu** ở mũi, trước trục bánh 12 cm.",
+  "nguyenLi": "**Tay phải lần theo tường.** Ở mỗi ô: thử rẽ phải, không được thì thẳng, rồi trái, cuối cùng mới quay lại. Bốn bức tường ngoài và mọi vách trong đều **dính liền nhau**, nên tay phải sẽ lướt qua **toàn bộ** mặt tường rồi trở lại đúng chỗ bắt đầu.\n\n**Mê cung là một cái cây.** Coi mỗi ô là một điểm, mỗi lối đi là một đoạn nối. Mê cung không có vòng kín gọi là **cây**: 9 điểm thì có đúng 8 đoạn. Đi hết cây và về gốc thì mỗi đoạn đi **hai lần**: 2 × 8 = **16** ô. Tin học gọi cách đi này là **duyệt theo chiều sâu**.\n\n**Vì sao gặp lại ô vàng là xong?** Ô xuất phát chỉ có **một** lối. Muốn về tới đó thì phải đi hết mọi nhánh phía trong. Nếu ô xuất phát có hai lối, robot có thể về nhà khi mới đi một nửa.\n\n**Bước đầu tiên phải tách riêng.** Lúc bắt đầu, cảm biến đã thấy màu vàng. Nếu vào vòng lặp ngay, robot tưởng đã về nhà và đứng im.\n\nNói với học sinh: vào viện bảo tàng, bạn đặt tay phải lên tường và không nhấc ra. Đi mãi sẽ qua hết các phòng rồi về lại cửa chính.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "nha",
+      "moTa": "Về dừng ở ô xuất phát"
+    },
+    {
+      "loai": "denVung",
+      "vung": "do",
+      "moTa": "Tới được ô nạn nhân đỏ"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Tới ô nạn nhân đỏ rồi về ô xuất phát"
+    },
+    {
+      "moTa": "Báo đủ cả ba nạn nhân, đúng thời gian, không chạm tường",
+      "dieuKien": [
+        {
+          "loai": "dungLaiTrongCacVung",
+          "vung": [
+            "do"
+          ],
+          "giay": 4.6,
+          "moTa": "Dừng 5 giây ở nạn nhân đỏ"
+        },
+        {
+          "loai": "dungLaiTrongCacVung",
+          "vung": [
+            "xanh1",
+            "xanh2"
+          ],
+          "giay": 1.7,
+          "moTa": "Dừng 2 giây ở hai nạn nhân xanh"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Báo đủ cả ba nạn nhân, dùng khối tự tạo và khối đèn báo",
+      "dieuKien": [
+        {
+          "loai": "dungLaiTrongCacVung",
+          "vung": [
+            "do"
+          ],
+          "giay": 4.6,
+          "moTa": "Dừng 5 giây ở nạn nhân đỏ"
+        },
+        {
+          "loai": "dungLaiTrongCacVung",
+          "vung": [
+            "xanh1",
+            "xanh2"
+          ],
+          "giay": 1.7,
+          "moTa": "Dừng 2 giây ở hai nạn nhân xanh"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "tự tạo",
+          "tenKhoiEn": "your own block"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_nhay_den"
+          ],
+          "tenKhoi": "sáng đèn báo",
+          "tenKhoiEn": "signal lamp"
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Vẽ một mê cung nhỏ ra giấy, đặt bút ở ô xuất phát và luôn đi sát tường bên phải. Bút đi qua mấy ô thì về nhà?",
+    {
+      "noiDung": "Tạo khối **đi một ô**: quay phải 90; **lặp lại cho đến khi** khoảng cách > 25 { quay trái 90 }; đi tới 40.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Cuối khối đó, xem màu: thấy đỏ thì sáng đèn báo 5 giây, thấy xanh lá thì sáng 2 giây.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Chương trình chính: **đi một ô**, rồi **lặp lại cho đến khi** thấy vàng { **đi một ô** }.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 260
+}

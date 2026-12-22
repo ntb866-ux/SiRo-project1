@@ -1,0 +1,118 @@
+{
+  "bai": "18-robocup-junior/02-tim-loi-ra-phong-cuu-nan",
+  "tenXe": "Xe thoát hiểm: siêu âm và mắt dò line",
+  "giaiThichXe": "Siêu âm ở mũi nhìn xem cửa nào mở. Mắt dò line dưới mũi đọc vạch trên sàn. Con quay giúp quay đúng 90°.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [
+      {
+        "loai": "doLine",
+        "x": 0
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ea580c"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapDen",
+      [
+        "<",
+        [
+          "sang",
+          "GIUA"
+        ],
+        25
+      ],
+      [
+        [
+          "lapDen",
+          [
+            ">",
+            [
+              "kc"
+            ],
+            70
+          ],
+          [
+            [
+              "phai",
+              90
+            ]
+          ]
+        ],
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "hoac",
+            [
+              "<",
+              [
+                "sang",
+                "GIUA"
+              ],
+              25
+            ],
+            [
+              ">",
+              [
+                "sang",
+                "GIUA"
+              ],
+              75
+            ]
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "neu",
+          [
+            ">",
+            [
+              "sang",
+              "GIUA"
+            ],
+            75
+          ],
+          [
+            [
+              "lui",
+              43
+            ],
+            [
+              "phai",
+              90
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "di",
+      42
+    ]
+  ],
+  "giaiThichCode": "Vòng lặp trong quay tới khi thấy cửa mở. Xe chạy tới vạch: vạch bạc thì lùi về giữa phòng và thử cửa khác, vạch đen thì thoát vòng lặp ngoài và đi ra.",
+  "sao": 3
+}

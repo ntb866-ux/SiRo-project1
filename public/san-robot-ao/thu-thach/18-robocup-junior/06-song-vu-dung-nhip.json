@@ -1,0 +1,246 @@
+{
+  "tieuDe": "Song vũ đúng nhịp",
+  "tieuDeEn": "A duet in time",
+  "thuTu": 60,
+  "nguonGoc": "Lấy ý từ luật RoboCupJunior OnStage 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "rcj-san-khau",
+  "anhBai": "san/rcj-san-khau/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 34,
+    "y": -30,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        -34,
+        -30,
+        7.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Quaternius - Cute Monsters/Panda.glb",
+      "modelScale": 8,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false,
+      "modelAnimation": "Walk",
+      "tuSang": 1,
+      "ten": "gấu trúc",
+      "tenEn": "panda"
+    }
+  ],
+  "chuyenDong": [
+    {
+      "vatThe": 0,
+      "diem": [
+        [
+          0,
+          -34,
+          -30,
+          0
+        ],
+        [
+          5,
+          -34,
+          10,
+          0
+        ],
+        [
+          10,
+          -34,
+          10,
+          360
+        ],
+        [
+          15,
+          -34,
+          -30,
+          360
+        ],
+        [
+          20,
+          -34,
+          10,
+          360
+        ],
+        [
+          25,
+          -34,
+          10,
+          720
+        ],
+        [
+          30,
+          -34,
+          -30,
+          720
+        ],
+        [
+          35,
+          -34,
+          10,
+          720
+        ],
+        [
+          40,
+          -34,
+          10,
+          1080
+        ],
+        [
+          45,
+          -34,
+          -30,
+          1080
+        ]
+      ]
+    }
+  ],
+  "chuyenDongTheoXe": true,
+  "vung": {
+    "cho": {
+      "x": 34,
+      "y": -30,
+      "rong": 14,
+      "dai": 14,
+      "ten": "vòng tròn dưới",
+      "tenEn": "lower circle",
+      "an": true
+    },
+    "ria1": {
+      "x": 0,
+      "y": 68,
+      "rong": 190,
+      "dai": 14,
+      "ten": "ngoài sân khấu",
+      "tenEn": "off the stage",
+      "an": true
+    },
+    "ria2": {
+      "x": 0,
+      "y": -68,
+      "rong": 190,
+      "dai": 14,
+      "ten": "ngoài sân khấu",
+      "tenEn": "off the stage",
+      "an": true
+    },
+    "ria3": {
+      "x": 89,
+      "y": 0,
+      "rong": 12,
+      "dai": 150,
+      "ten": "ngoài sân khấu",
+      "tenEn": "off the stage",
+      "an": true
+    },
+    "ria4": {
+      "x": 0,
+      "y": 0,
+      "rong": 8,
+      "dai": 126,
+      "ten": "làn của bạn diễn",
+      "tenEn": "partner's lane",
+      "an": true
+    }
+  },
+  "soDo": [
+    "tien",
+    "thoiGian"
+  ],
+  "deBai": "Đêm diễn bắt đầu! Robot và **gấu trúc** múa đôi trên hai làn song song. Điệu múa có **3 câu nhạc**, mỗi câu ba động tác, mỗi động tác đúng **5 giây**:\n\n- **Tiến** 40 cm.\n- **Xoay phải** một vòng tại chỗ.\n- **Lùi** 40 cm về chỗ cũ.\n\nMở màn, robot sáng đèn báo **ba nháy ngắn** để đếm 3, 2, 1. Gấu trúc nhìn robot: robot lăn bánh thì gấu trúc bắt đầu múa. Hai bạn phải luôn **ngang hàng** nhau. Đừng ra khỏi viền đen, đừng sang làn của bạn diễn.\n\n**Số đo**: tốc độ **1 %** ứng với khoảng **0,58 cm/s**. Khối **đồng hồ** đếm giây từ lúc đặt lại.",
+  "nguyenLi": "**Từ nhịp ra tốc độ.** Tiến 40 cm trong 5 giây là v = s ÷ t = 40 ÷ 5 = **8 cm/s**, khoảng 14 %. Nhưng khối \"đi tới\" tăng tốc lúc đầu và chậm dần khi gần đích, nên phải đặt nhỉnh hơn: khoảng **18 %**.\n\n**Sai số cộng dồn.** Mỗi động tác lệch 0,5 giây thì sau 9 động tác đã lệch **4,5 giây**, khán giả thấy rõ. Nhạc công không đếm riêng từng nốt mà nghe **nhịp chung**. Robot cũng vậy: xong động tác thì **chờ đồng hồ** tới đúng mốc rồi mới làm tiếp. Sai số bị xoá ở mỗi mốc.\n\nCác mốc là giây 5, 10, 15, … Cất mốc vào biến **nhịp**, mỗi động tác tăng thêm **5**. Nhờ vậy robot phải làm nhanh hơn nhịp một chút rồi chờ. Làm chậm hơn nhịp thì không có gì để chờ.\n\n**Đồng bộ ở khắp nơi.** Vệ tinh định vị, mạng điện thoại và nhà ga đều phải khớp đồng hồ. Vệ tinh lệch một phần triệu giây thì vị trí trên bản đồ lệch khoảng 300 m, vì ánh sáng đi 300 m trong thời gian đó.\n\nNói với học sinh: xếp hàng tập thể dục, bạn không nhìn chân người bên cạnh mà nghe tiếng hô. Lỡ chậm một nhịp thì tiếng hô sau kéo bạn về đúng hàng.",
+  "mucTieu": [
+    {
+      "loai": "baoSatVat",
+      "vatThe": 0,
+      "saiSo": 12,
+      "phanTram": 80,
+      "quanh": "gấu trúc",
+      "quanhEn": "the panda",
+      "moTa": "Ngang hàng gấu trúc (lệch không quá 12 cm) ít nhất 80 % thời gian"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Múa gần đúng nhịp trong 45 giây"
+    },
+    {
+      "moTa": "Đúng nhịp: lệch không quá 6 cm trong 90 % thời gian, không ra khỏi làn",
+      "dieuKien": [
+        {
+          "loai": "baoSatVat",
+          "vatThe": 0,
+          "saiSo": 6,
+          "phanTram": 90,
+          "quanh": "gấu trúc",
+          "quanhEn": "the panda",
+          "moTa": "Ngang hàng gấu trúc"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": [
+            "ria1",
+            "ria2",
+            "ria3",
+            "ria4"
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Có ba nháy đèn mở màn, vòng lặp và đồng hồ, kết thúc ở vòng tròn dưới",
+      "dieuKien": [
+        {
+          "loai": "tinMorse",
+          "tin": "S",
+          "moTa": "Đúng ba nháy đèn ngắn"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_dong_ho"
+          ],
+          "tenKhoi": "đồng hồ",
+          "tenKhoiEn": "timer"
+        },
+        {
+          "loai": "dungTrongVung",
+          "vung": "cho"
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Múa một câu trước: đi tới 40, quay phải 360, lùi 40. Robot nhanh hay chậm hơn gấu trúc ở động tác nào?",
+    {
+      "noiDung": "Đặt lại đồng hồ ngay trước khi múa. Tiến xong, **chờ đến khi** đồng hồ > 5. Xoay xong, chờ đến khi đồng hồ > 10. Lùi xong, chờ đến khi đồng hồ > 15.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Câu sau có mốc 20, 25, 30. Tạo khối **chờ nhịp**: tăng biến **nhịp** thêm 5, rồi chờ đến khi đồng hồ > **nhịp**. Gọi khối này sau mỗi động tác.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Mở màn: lặp 3 lần { sáng đèn báo 0,4 giây; nghỉ 0,4 giây }. Tốc độ tiến và lùi khoảng 18, tốc độ xoay khoảng 50. Điệu múa: lặp 3 lần.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 90
+}
