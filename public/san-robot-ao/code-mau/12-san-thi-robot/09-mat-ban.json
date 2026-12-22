@@ -1,0 +1,83 @@
+{
+  "bai": "12-san-thi-robot/09-mat-ban",
+  "tenXe": "Xe bàn: mắt dò mép ở mũi, cảm biến màu dưới gầm",
+  "giaiThichXe": "Mắt dò line ở giữa mũi nằm trước bánh trước nhỏ nên thấy mép bàn khi cả ba bánh còn ở trên bàn. Cảm biến màu dưới gầm nhận ra khu nhà màu đỏ.",
+  "xe": {
+    "sa": [],
+    "duoi": [
+      {
+        "loai": "doLine",
+        "x": 0
+      }
+    ],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#00838f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      20
+    ],
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "sang",
+          "GIUA"
+        ],
+        40
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "lui",
+      20
+    ],
+    [
+      "phai",
+      180
+    ],
+    [
+      "toc",
+      50
+    ],
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "mau",
+        "CONG7",
+        "RED"
+      ]
+    ],
+    [
+      "di",
+      10
+    ]
+  ],
+  "giaiThichCode": "Đẩy lon đi chậm tới khi mắt ở mũi không còn thấy mặt bàn thì dừng. Lùi vào trong, quay đầu, chạy về tới khi thấy màu đỏ, đi thêm 10 cm cho cả xe vào hẳn khu nhà.",
+  "sao": 3
+}

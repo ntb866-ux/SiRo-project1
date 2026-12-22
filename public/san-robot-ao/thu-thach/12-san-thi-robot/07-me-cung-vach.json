@@ -1,0 +1,1284 @@
+{
+  "tieuDe": "Mê cung vạch",
+  "tieuDeEn": "Line maze",
+  "thuTu": 70,
+  "san": "me-cung-vach",
+  "anhBai": "san/me-cung-vach/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -80,
+    "goc": 0
+  },
+  "vung": {
+    "dich": {
+      "x": 80,
+      "y": 80,
+      "rong": 26,
+      "dai": 26,
+      "ten": "ô đỏ",
+      "tenEn": "red square",
+      "an": true
+    }
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -40.0,
+            -60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -20.0,
+            -40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0.0,
+            -60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            20.0,
+            -40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0.0,
+            20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            20.0,
+            0.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            20.0,
+            80.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60.0,
+            -80.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40.0,
+            -20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60.0,
+            -40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40.0,
+            20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40.0,
+            60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60.0,
+            40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60.0,
+            80.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            80.0,
+            -60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            80.0,
+            20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            80,
+            80,
+            0.1
+          ],
+          "size": [
+            14,
+            14,
+            0.2
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 80,
+          "y": 80,
+          "rong": 26,
+          "dai": 26
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -60.0,
+            40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -40.0,
+            60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -20.0,
+            40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -20.0,
+            80.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0.0,
+            -60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            20.0,
+            -40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            20.0,
+            40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            20.0,
+            80.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60.0,
+            -80.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40.0,
+            -20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60.0,
+            -40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60.0,
+            40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            80.0,
+            -60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            80.0,
+            -20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            80.0,
+            20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            80.0,
+            60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -80,
+            40,
+            0.1
+          ],
+          "size": [
+            14,
+            14,
+            0.2
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -80,
+          "y": 40,
+          "rong": 26,
+          "dai": 26
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -80.0,
+            -60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -60.0,
+            -80.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -80.0,
+            -20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -60.0,
+            0.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -40.0,
+            -60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -20.0,
+            -40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0.0,
+            -60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            20.0,
+            -40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0.0,
+            20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            20.0,
+            0.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            20.0,
+            40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40.0,
+            -60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60.0,
+            -80.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            40.0,
+            -20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            60.0,
+            40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            80.0,
+            20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            80,
+            0,
+            0.1
+          ],
+          "size": [
+            14,
+            14,
+            0.2
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 80,
+          "y": 0,
+          "rong": 26,
+          "dai": 26
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -80.0,
+            -60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -60.0,
+            -80.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -60.0,
+            -40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -80.0,
+            20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -80.0,
+            60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -60.0,
+            40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -40.0,
+            -20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -40.0,
+            20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -40.0,
+            60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -20.0,
+            80.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0.0,
+            -60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0.0,
+            -20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            20.0,
+            -40.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0.0,
+            20.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            0.0,
+            60.0,
+            0.05
+          ],
+          "size": [
+            3,
+            43,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            20.0,
+            80.0,
+            0.05
+          ],
+          "size": [
+            43,
+            3,
+            0.1
+          ],
+          "color": "#141414",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -80,
+            80,
+            0.1
+          ],
+          "size": [
+            14,
+            14,
+            0.2
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -80,
+          "y": 80,
+          "rong": 26,
+          "dai": 26
+        }
+      }
+    }
+  ],
+  "thoiGianToiDa": 300,
+  "deBai": "Mê cung này không có tường. Đường đi là **vạch đen** trên nền trắng, có ngã rẽ và ngõ cụt. Hãy cho xe đi theo vạch tới **ô đỏ** rồi dừng.\n\nMỗi lần bấm Chạy là một mê cung khác, nên không học thuộc đường được: xe phải tự dò.\n\nSố đo: vạch nằm trên lưới ô vuông, hai nút liền nhau cách nhau **40 cm**. Mọi ngã rẽ đều vuông góc. Xe xuất phát ngay trên một nút, mũi chỉ lên.\n\nXe có một **mắt dò line** ở giữa mũi, cách trục bánh khoảng 12 cm, và một **cảm biến màu** dưới gầm (cổng 7).",
+  "nguyenLi": "**Bám tay trái.** Nếu mê cung không có vòng kín, chỉ cần ở mỗi ngã rẽ luôn thử theo thứ tự **trái, thẳng, phải, quay lại** thì chắc chắn tới đích. Xe sẽ đi vào vài ngõ cụt, nhưng mỗi đoạn đường đi nhiều nhất hai lần: một lần vào, một lần ra.\n\n**Nhìn trước khi đi.** Mắt dò line nằm trước trục bánh 12 cm. Khi xe đứng trên một nút và quay về hướng nào, mắt soi đúng chỗ bắt đầu của nhánh đường hướng đó: thấy đen là có đường, thấy trắng là không có.\n\n**Vì sao chỉ cần quay phải để thử tiếp?** Quay trái một lần để nhìn bên trái. Không có đường thì quay phải 90°, xe lại nhìn thẳng. Vẫn không có thì quay phải nữa để nhìn bên phải, rồi cuối cùng là quay lại. Một vòng lặp là đủ cho cả bốn hướng.\n\nNói với học sinh: vào mê cung, đặt tay trái lên tường và đi không nhấc tay ra. Có thể đi hơi xa, nhưng sẽ không bao giờ bị lạc.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Tới ô đỏ và dừng"
+    },
+    {
+      "moTa": "Dùng cảm biến để dò đường, xong trong 240 giây",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_do_sang",
+            "sra_mau_thay",
+            "sra_thay_mau"
+          ],
+          "tenKhoi": "cảm biến nhìn vạch",
+          "tenKhoiEn": "line or colour sensor"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 240
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 7 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 7
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Lấy bút vẽ một mê cung nhỏ ra giấy, đi thử bằng ngón tay theo luật: trái, thẳng, phải, quay lại.",
+    {
+      "noiDung": "Đứng ở mỗi nút, làm ba việc: quay trái 90; **lặp lại cho đến khi** mắt giữa thấy đen thì quay phải 90; đi tới 40 cm sang nút kế tiếp.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 6 khối: lặp cho đến khi cảm biến màu thấy đỏ { quay trái 90; lặp cho đến khi (độ sáng giữa < 50) { quay phải 90 }; đi tới 40 }; dừng.",
+      "moSauLanThu": 2
+    }
+  ]
+}

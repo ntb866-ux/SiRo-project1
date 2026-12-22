@@ -10,7 +10,7 @@ const { execFileSync } = require('child_process');
 const { mo } = require('../xe/chung.js');
 
 const GOC = path.join(__dirname, '../../public/san-robot-ao');
-const CHANG = '08-thu-thach-co-ban/';
+const CHANG = '08-thu-thach-co-ban/', THI = '12-san-thi-robot/';
 
 // t: điểm nhìn [x, y] cm; a: góc phương vị, b: góc từ đỉnh (độ); r: khoảng cách (cm);
 // xe: chỗ đặt xe (mặc định chỗ xuất phát); ban: phiên bản sân
@@ -30,6 +30,11 @@ const ANH = [
   { bai: '03-cam-bien-cham-khoang-cach/08-xe-bam-duoi', a: -55, b: 58, r: 95, t: [0, -112] },
   { bai: '03-cam-bien-cham-khoang-cach/09-khe-do-du-dai', ban: 0, a: -145, b: 48, r: 130, t: [18, -72] },
   { bai: CHANG + 'forklift-0-xe-nang-nam-cham', a: -50, b: 52, r: 75, t: [4, 46], xe: { x: 0, y: 32, goc: 0 } },
+  { bai: THI + '06-vong-quanh-ba-cot', a: -75, b: 40, r: 230, t: [0, -8], xe: { x: -34, y: -14, goc: 315 } },
+  { bai: THI + '07-me-cung-vach', ban: 0, a: -100, b: 30, r: 235, t: [0, -6], xe: { x: 0, y: -80, goc: 0 } },
+  { bai: THI + '08-xe-tu-lai', ban: 0, a: -120, b: 40, r: 300, t: [-15, -5], xe: { x: -100, y: -40, goc: 0 } },
+  { bai: THI + '09-mat-ban', ban: 0, a: -70, b: 50, r: 265, t: [12, 0], xe: { x: 43, y: 0, goc: 90 } },
+  { bai: THI + '10-gom-lon', ban: 0, a: -80, b: 40, r: 245, t: [-5, 5], xe: { x: -58, y: -46, goc: 0 } },
 ];
 
 (async () => {

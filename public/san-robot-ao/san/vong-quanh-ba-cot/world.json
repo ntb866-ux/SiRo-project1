@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Vòng quanh ba cột",
+  "moTaSan": "Sân 200 cm × 200 cm nền trắng. Ba cột cam đứng ở ba đỉnh tam giác đều cạnh 100 cm: cột 1 bên trái, cột 2 bên phải, cột 3 phía trên. Vòng tròn mờ bán kính 22 cm quanh mỗi cột là đường gợi ý.",
+  "options": {
+    "imageURL": "san-robot-ao/san/vong-quanh-ba-cot/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

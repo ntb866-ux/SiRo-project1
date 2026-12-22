@@ -1710,3 +1710,149 @@ Mỗi vòng lặp đo xe lệch khỏi mép vạch bao nhiêu (độ sáng − 5
 
 > Máy yếu đọc cảm biến thưa hơn nên xe dễ lạc ở cua. Khi đó giảm tốc độ xuống 40 và k xuống 0,4.
 
+### Vòng quanh ba cột
+
+`12-san-thi-robot/06-vong-quanh-ba-cot` · sân `vong-quanh-ba-cot` · code mẫu đạt **3 sao** · 36 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Chỉ giữ con quay để đo góc thân xe. Bài này không cần nhìn cột, chỉ cần chạy đúng cung tròn.
+
+```
+khi bắt đầu
+    đi tới 50 cm
+    đặt lại góc quay
+    chạy bánh trái 24 % bánh phải 40 %
+    chờ đến khi (góc quay < -264)
+    dừng lại
+    quay trái (270 + góc quay) độ
+    đi tới 78 cm
+    quay trái 90 độ
+    đi tới 22 cm
+    đặt lại góc quay
+    chạy bánh trái 40 % bánh phải 24 %
+    chờ đến khi (góc quay > 264)
+    dừng lại
+    quay phải (270 - góc quay) độ
+    đi tới 72 cm
+    quay phải 90 độ
+    đi tới 109 cm
+    đặt lại góc quay
+    chạy bánh trái 40 % bánh phải 24 %
+    chờ đến khi (góc quay > 174)
+    dừng lại
+    quay phải (180 - góc quay) độ
+    đi tới 133 cm
+    dừng lại
+```
+
+Mỗi cung tròn: đặt góc về 0, cho hai bánh chạy khác tốc độ, đợi gần đủ góc thì dừng, rồi quay bù phần góc còn thiếu. Giữa các cung là những đoạn thẳng.
+
+### Mê cung vạch
+
+`12-san-thi-robot/07-me-cung-vach` · sân `me-cung-vach` · code mẫu đạt **3 sao** · 10 khối
+
+**Xe: Xe dò mê cung vạch: mắt dò line ở mũi, cảm biến màu dưới gầm.** mắt dò line dưới mũi (x = 0 cm); mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Mắt dò line ở giữa mũi soi nhánh đường trước mặt khi xe đứng trên nút. Cảm biến màu dưới gầm nhận ra ô đỏ. Con quay giúp quay đúng 90° nhiều lần liên tiếp.
+
+```
+khi bắt đầu
+    đặt tốc độ 60 %
+    lặp đến khi mắt undefined thấy RED
+        quay trái 90 độ
+        lặp đến khi (độ sáng giữa < 50)
+            quay phải 90 độ
+        đi tới 40 cm
+    dừng lại
+```
+
+Ở mỗi nút: quay trái, chưa thấy vạch thì quay phải dần cho tới khi thấy, rồi đi sang nút kế tiếp. Thấy đỏ thì dừng.
+
+### Xe tự lái né cột màu
+
+`12-san-thi-robot/08-xe-tu-lai` · sân `xe-tu-lai` · code mẫu đạt **3 sao** · 28 khối
+
+**Xe: Xe tự lái: siêu âm ở mũi, cảm biến màu nhìn xa trên trụ.** siêu âm trên giá mũi; con quay trên nắp; servo trên nắp.
+
+Siêu âm ở giá mũi đo khoảng cách tới cột và tường. Cảm biến màu nhìn xa đặt trên trụ cao để nhìn qua đầu siêu âm và đọc màu cột. Con quay giữ cho xe chạy thẳng và rẽ đúng 90°.
+
+```
+khi bắt đầu
+    lặp lại 4 lần
+        đi tới mãi
+        chờ đến khi (khoảng cách < 10)
+        dừng lại
+        nếu mắt giữa thấy RED thì
+            quay phải 90 độ
+            đi tới 24 cm
+            quay trái 90 độ
+            đi tới 48 cm
+            quay trái 90 độ
+            đi tới 24 cm
+            quay phải 90 độ
+        không thì
+            quay trái 90 độ
+            đi tới 24 cm
+            quay phải 90 độ
+            đi tới 48 cm
+            quay phải 90 độ
+            đi tới 24 cm
+            quay trái 90 độ
+        đi tới mãi
+        chờ đến khi (khoảng cách < 38)
+        dừng lại
+        quay phải 90 độ
+```
+
+Mỗi cạnh đường: chạy tới gần cột, đọc màu, né sang bên đúng rồi về giữa đường, chạy tới góc thì rẽ phải. Lặp lại 4 lần là hết một vòng.
+
+### Mặt bàn không thành
+
+`12-san-thi-robot/09-mat-ban` · sân `mat-ban` · code mẫu đạt **3 sao** · 13 khối
+
+**Xe: Xe bàn: mắt dò mép ở mũi, cảm biến màu dưới gầm.** mắt dò line dưới mũi (x = 0 cm); mắt dò line dưới gầm (x = 0, z = 0 cm); con quay trên nắp.
+
+Mắt dò line ở giữa mũi nằm trước bánh trước nhỏ nên thấy mép bàn khi cả ba bánh còn ở trên bàn. Cảm biến màu dưới gầm nhận ra khu nhà màu đỏ.
+
+```
+khi bắt đầu
+    đặt tốc độ 20 %
+    đi tới mãi
+    chờ đến khi (độ sáng giữa < 40)
+    dừng lại
+    đi lùi 20 cm
+    quay phải 180 độ
+    đặt tốc độ 50 %
+    đi tới mãi
+    chờ đến khi mắt undefined thấy RED
+    đi tới 10 cm
+```
+
+Đẩy lon đi chậm tới khi mắt ở mũi không còn thấy mặt bàn thì dừng. Lùi vào trong, quay đầu, chạy về tới khi thấy màu đỏ, đi thêm 10 cm cho cả xe vào hẳn khu nhà.
+
+### Gom lon vào gôn
+
+`12-san-thi-robot/10-gom-lon` · sân `gom-lon` · code mẫu đạt **3 sao** · 15 khối
+
+**Xe: Xe gom lon: siêu âm nhìn sang trái, mắt dò line ở mũi.** siêu âm trên giá trái; mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Siêu âm gắn ở giá bên trái, nhìn sang ngang để tìm lon trong lúc xe chạy. Mắt dò line ở mũi nhận ra vạch gôn. Mũi xe phẳng để đẩy lon.
+
+```
+khi bắt đầu
+    lặp lại 3 lần
+        đi tới mãi
+        chờ đến khi (khoảng cách < 60)
+        dừng lại
+        đi tới 11 cm
+        quay trái 90 độ
+        đi tới mãi
+        chờ đến khi (độ sáng giữa < 50)
+        dừng lại
+        đi lùi 97 cm
+        quay phải 90 độ
+```
+
+Chạy ngang tới khi siêu âm bên trái thấy lon, đi thêm một chút cho thẳng hàng, quay trái, đẩy lon tới vạch gôn, lùi về đường cũ và quay lại hướng chạy. Làm 3 lần.
+

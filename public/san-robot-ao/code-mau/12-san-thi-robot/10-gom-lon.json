@@ -1,0 +1,91 @@
+{
+  "bai": "12-san-thi-robot/10-gom-lon",
+  "tenXe": "Xe gom lon: siêu âm nhìn sang trái, mắt dò line ở mũi",
+  "giaiThichXe": "Siêu âm gắn ở giá bên trái, nhìn sang ngang để tìm lon trong lúc xe chạy. Mắt dò line ở mũi nhận ra vạch gôn. Mũi xe phẳng để đẩy lon.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "trai",
+        "u": 6,
+        "goc": 0,
+        "cao": 6
+      }
+    ],
+    "duoi": [
+      {
+        "loai": "doLine",
+        "x": 0
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#2e7d32"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      3,
+      [
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "<",
+            [
+              "kc"
+            ],
+            60
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "di",
+          11
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "<",
+            [
+              "sang",
+              "GIUA"
+            ],
+            50
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "lui",
+          97
+        ],
+        [
+          "phai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Chạy ngang tới khi siêu âm bên trái thấy lon, đi thêm một chút cho thẳng hàng, quay trái, đẩy lon tới vạch gôn, lùi về đường cũ và quay lại hướng chạy. Làm 3 lần.",
+  "sao": 3
+}
