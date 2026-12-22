@@ -1,0 +1,125 @@
+{
+  "bai": "13-luyen-de-wro/2025-j2-cho-nuoc-sao-hoa",
+  "tenXe": "Xe chở nước: nam châm điện và siêu âm",
+  "giaiThichXe": "Thanh trượt ở mũi mang nam châm điện, động cơ C đưa lên xuống, cổng D cấp điện cho nam châm. Siêu âm ở phía trên nhìn thấy thùng nước dưới chân tháp.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 10.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#00838f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      60,
+      590
+    ],
+    [
+      "toc",
+      60
+    ],
+    [
+      "lap",
+      2,
+      [
+        [
+          "phai",
+          90
+        ],
+        [
+          "datBien",
+          "xa",
+          [
+            "kc"
+          ]
+        ],
+        [
+          "di",
+          [
+            "bien",
+            "xa"
+          ]
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          360
+        ],
+        [
+          "dongCo",
+          "D",
+          100
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          590
+        ],
+        [
+          "lui",
+          [
+            "bien",
+            "xa"
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          30
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          370
+        ],
+        [
+          "dungDongCo",
+          "D"
+        ],
+        [
+          "nghi",
+          0.5
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          590
+        ],
+        [
+          "lui",
+          30
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp chở một thùng: quay về phía tháp, đo và cất vào biến \"xa\", tới lấy, lùi đúng \"xa\", quay về phía bể, đặt. Hai vòng lặp quay đủ 360°.",
+  "sao": 3
+}

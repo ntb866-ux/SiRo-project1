@@ -1,0 +1,547 @@
+{
+  "tieuDe": "Đưa mẫu đá Sao Hỏa về phòng thí nghiệm",
+  "tieuDeEn": "Bring Mars samples to the labs",
+  "thuTu": 760,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Junior 2025. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2025-phong-thi-nghiem",
+  "anhBai": "san/wro-2025-phong-thi-nghiem/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -30,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -51,
+        24,
+        2.5
+      ],
+      "size": [
+        6,
+        5,
+        5
+      ],
+      "color": "#7C2D12",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "tảng đá 1",
+      "tenEn": "rock 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        51,
+        24,
+        2.5
+      ],
+      "size": [
+        6,
+        5,
+        5
+      ],
+      "color": "#7C2D12",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "tảng đá 2",
+      "tenEn": "rock 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        -51,
+        -24,
+        2.5
+      ],
+      "size": [
+        6,
+        5,
+        5
+      ],
+      "color": "#7C2D12",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "tảng đá 3",
+      "tenEn": "rock 3"
+    },
+    {
+      "type": "box",
+      "position": [
+        51,
+        -24,
+        2.5
+      ],
+      "size": [
+        6,
+        5,
+        5
+      ],
+      "color": "#7C2D12",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "tảng đá 4",
+      "tenEn": "rock 4"
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            -40,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "mẫu đá đỏ",
+          "tenEn": "red sample"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -30,
+            40,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "mẫu đá vàng",
+          "tenEn": "yellow sample"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            30,
+            40,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "mẫu đá xanh lá",
+          "tenEn": "green sample"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -30,
+            -40,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "mẫu đá xanh dương",
+          "tenEn": "blue sample"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            30,
+            -40,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "mẫu đá đỏ",
+          "tenEn": "red sample"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            40,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "mẫu đá vàng",
+          "tenEn": "yellow sample"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -30,
+            40,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "mẫu đá xanh lá",
+          "tenEn": "green sample"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            -40,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "mẫu đá xanh dương",
+          "tenEn": "blue sample"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -30,
+            -40,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "mẫu đá đỏ",
+          "tenEn": "red sample"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            30,
+            40,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "mẫu đá vàng",
+          "tenEn": "yellow sample"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            40,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "mẫu đá xanh lá",
+          "tenEn": "green sample"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            30,
+            -40,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "mẫu đá xanh dương",
+          "tenEn": "blue sample"
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "lab1": {
+      "x": -75,
+      "y": 40,
+      "rong": 21,
+      "dai": 21,
+      "ten": "phòng đỏ",
+      "tenEn": "red lab",
+      "an": true
+    },
+    "lab2": {
+      "x": 75,
+      "y": 40,
+      "rong": 21,
+      "dai": 21,
+      "ten": "phòng vàng",
+      "tenEn": "yellow lab",
+      "an": true
+    },
+    "lab3": {
+      "x": -75,
+      "y": -40,
+      "rong": 21,
+      "dai": 21,
+      "ten": "phòng xanh lá",
+      "tenEn": "green lab",
+      "an": true
+    },
+    "lab4": {
+      "x": 75,
+      "y": -40,
+      "rong": 21,
+      "dai": 21,
+      "ten": "phòng xanh dương",
+      "tenEn": "blue lab",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": 4,
+      "vung": "lab1",
+      "diem": 15
+    },
+    {
+      "vatThe": 5,
+      "vung": "lab2",
+      "diem": 15
+    },
+    {
+      "vatThe": 6,
+      "vung": "lab3",
+      "diem": 15
+    },
+    {
+      "vatThe": 7,
+      "vung": "lab4",
+      "diem": 15
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Các nhà khoa học trên Sao Hỏa cần **bốn mẫu đá**. Hãy đưa mỗi mẫu về **phòng thí nghiệm cùng màu**. Mỗi mẫu đúng phòng được **15 điểm**.\n\nCó **sáu chỗ lấy mẫu**, ba ở trên và ba ở dưới lối đi, nhưng chỉ bốn chỗ có đá. Mỗi lần bấm Chạy, đá lại nằm **chỗ khác**.\n\nBốn phòng ở bốn góc: **đỏ** trên trái, **vàng** trên phải, **xanh lá** dưới trái, **xanh dương** dưới phải. Đừng xô lệch bốn **tảng đá nâu**.\n\n**Số đo**: gốc tọa độ ở giữa sân, xe đứng ở x = **−30**, nhìn lên trên. Các chỗ lấy mẫu ở x = **−30, 0, 30**, các phòng ở x = **−75** và **75**. Tất cả đều cách lối đi **40 cm** về phía trên hoặc phía dưới.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Từ lối đi, tới **14 cm** thì **cảm biến màu** thấy rõ mẫu đá, đi thêm **9 cm** thì mẫu nằm trong lồng.",
+  "nguyenLi": "**Hai dấu chỉ bốn góc.** Mỗi phòng ứng với một cặp số: *ngang* là −1 (trái) hoặc 1 (phải), *dọc* là 1 (trên) hoặc −1 (dưới). Hai lựa chọn nhân hai lựa chọn là **4 góc**. Đó cũng là bốn góc phần tư của mặt phẳng tọa độ.\n\n**Dấu làm thay câu \"nếu\".** Xe đang ở hoành độ x, phòng ở 75 × ngang, nên độ dời là **75 × ngang − x**. Kết quả âm thì khối \"đi tới\" tự chạy lùi. Góc quay **90 × dọc** cũng vậy: quay trái 90° để nhìn lên, hoặc quay trái −90° để nhìn xuống. Một đoạn chương trình giao được cho cả bốn phòng.\n\n**Đường về là đường đi viết ngược.** Muốn về chỗ cũ, làm các bước theo thứ tự ngược lại và đổi chiều từng bước: tới thành lùi, trái thành phải.\n\n**Vì sao phải lấy mẫu đá?** Đất Sao Hỏa có màu đỏ gạch vì chứa **sắt oxit**, giống gỉ sắt. Màu của đá cho biết nó phản xạ ánh sáng nào, từ đó đoán được khoáng chất bên trong. Có loại khoáng chỉ hình thành khi có nước, nên mẫu đá kể lại quá khứ của hành tinh.\n\nNói với học sinh: để chỉ một góc lớp học, bạn chỉ cần trả lời hai câu: trái hay phải, trên hay dưới.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 30,
+      "moTa": "Ít nhất hai mẫu đá đúng phòng (30 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ít nhất hai mẫu đá đúng phòng"
+    },
+    {
+      "moTa": "Cả bốn mẫu đá đúng phòng, các tảng đá nâu còn nguyên chỗ",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 60,
+          "moTa": "Cả bốn mẫu đá đúng phòng (60 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Cả bốn mẫu, có vòng lặp và khối tự tạo, tối đa 45 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 60,
+          "moTa": "Cả bốn mẫu đá đúng phòng (60 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "tự tạo",
+          "tenKhoiEn": "your own block"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 45
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm một chỗ lấy mẫu trước: tới gần, đọc màu, lấy, lùi về lối đi. Nếu chỗ đó trống thì xe phải làm gì?",
+    {
+      "noiDung": "Dùng hai biến **ngang** và **dọc**. Đỏ: −1 và 1. Vàng: 1 và 1. Xanh lá: −1 và −1. Xanh dương: 1 và −1. Đặt ngang = 0 trước khi đọc để biết chỗ trống.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Khối **giao mẫu**: quay cho xe nhìn sang phải, đi **75 × ngang − x**, quay trái **90 × dọc**, đi 23, giơ lồng, rồi làm ngược lại để về. Biến **bên** là 1 khi xe đang nhìn lên, −1 khi nhìn xuống, nên bước quay đầu tiên là phải **90 × bên**.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Vòng ngoài **lặp 3** cột, vòng trong **lặp 2** bên. Cuối vòng trong: quay phải 180, bên = −1 × bên. Cuối vòng ngoài: phải 90, đi 30, trái 90, tăng x thêm 30.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 330
+}

@@ -1,0 +1,6 @@
+[
+  {"bai": "13-luyen-de-wro/2025-e1-ve-tinh-len-quy-dao", "ban": 0, "a": -85, "b": 38, "r": 245, "t": [0, -6], "xe": {"x": -25, "y": -62, "goc": 0}},
+  {"bai": "13-luyen-de-wro/2025-e2-don-rac-vu-tru", "a": -80, "b": 40, "r": 205, "t": [0, 0], "xe": {"x": 0, "y": 0, "goc": 40}},
+  {"bai": "13-luyen-de-wro/2025-j1-mau-da-sao-hoa", "ban": 0, "a": -80, "b": 38, "r": 255, "t": [0, -4], "xe": {"x": 0, "y": 0, "goc": 60}},
+  {"bai": "13-luyen-de-wro/2025-j2-cho-nuoc-sao-hoa", "ban": 1, "a": -80, "b": 40, "r": 262, "t": [0, -4], "xe": {"x": 30, "y": 0, "goc": 90}}
+]

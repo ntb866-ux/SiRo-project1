@@ -1,0 +1,119 @@
+{
+  "bai": "13-luyen-de-wro/2025-e2-don-rac-vu-tru",
+  "tenXe": "Xe dọn rác có lồng trên cánh tay",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C nâng hạ. Con quay giúp quay đúng hướng của từng mảnh rác.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long"
+    },
+    "son": {
+      "khung": "#e65100"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      60
+    ],
+    [
+      "goi",
+      "lấy rác",
+      40,
+      70
+    ],
+    [
+      "goi",
+      "lấy rác",
+      120,
+      55
+    ],
+    [
+      "goi",
+      "lấy rác",
+      -90,
+      80
+    ],
+    [
+      "dinhNghia",
+      "lấy rác",
+      [
+        [
+          "phai",
+          [
+            "bien",
+            "góc"
+          ]
+        ],
+        [
+          "di",
+          [
+            "-",
+            [
+              "bien",
+              "xa"
+            ],
+            17
+          ]
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          [
+            "-",
+            [
+              "bien",
+              "xa"
+            ],
+            21
+          ]
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          4
+        ],
+        [
+          "trai",
+          [
+            "bien",
+            "góc"
+          ]
+        ]
+      ],
+      [
+        "góc",
+        "xa"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"lấy rác\" nhận góc và khoảng cách. Góc −90 nghĩa là quay trái 90°. Sau mỗi lần gọi, xe về giữa trạm và nhìn lại hướng ban đầu.",
+  "sao": 3
+}

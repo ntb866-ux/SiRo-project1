@@ -1,0 +1,190 @@
+{
+  "bai": "13-luyen-de-wro/2025-e1-ve-tinh-len-quy-dao",
+  "tenXe": "Xe phóng vệ tinh: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa thấy vệ tinh trước khi lồng trùm lên.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "lap",
+      5,
+      [
+        [
+          "di",
+          14
+        ],
+        [
+          "datBien",
+          "bậc",
+          0
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "datBien",
+              "bậc",
+              1
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "YELLOW"
+          ],
+          [
+            [
+              "datBien",
+              "bậc",
+              2
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "GREEN"
+          ],
+          [
+            [
+              "datBien",
+              "bậc",
+              3
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "BLUE"
+          ],
+          [
+            [
+              "datBien",
+              "bậc",
+              4
+            ]
+          ]
+        ],
+        [
+          "datBien",
+          "đẩy",
+          [
+            "*",
+            22,
+            [
+              "bien",
+              "bậc"
+            ]
+          ]
+        ],
+        [
+          "neu",
+          [
+            ">",
+            [
+              "bien",
+              "bậc"
+            ],
+            0
+          ],
+          [
+            [
+              "di",
+              9
+            ],
+            [
+              "dongCoToi",
+              "C",
+              50,
+              0
+            ],
+            [
+              "di",
+              [
+                "bien",
+                "đẩy"
+              ]
+            ],
+            [
+              "dongCoToi",
+              "C",
+              50,
+              80
+            ],
+            [
+              "lui",
+              [
+                "bien",
+                "đẩy"
+              ]
+            ],
+            [
+              "lui",
+              9
+            ]
+          ]
+        ],
+        [
+          "lui",
+          14
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          25
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến \"bậc\" là số thứ tự quỹ đạo, bằng 0 khi chỗ đỗ trống. Quãng đẩy tính bằng 22 × bậc. Lùi đúng quãng vừa đẩy thì xe về lại hàng.",
+  "sao": 3
+}

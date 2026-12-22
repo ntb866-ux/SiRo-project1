@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Căn cứ khảo sát Sao Hỏa",
+  "moTaSan": "Bốn phòng thí nghiệm hình lục giác ở bốn góc: đỏ trên trái, vàng trên phải, xanh lá dưới trái, xanh dương dưới phải. Hai bãi đá xám trên và dưới có sáu chỗ lấy mẫu, lối đi ở giữa. Sân 220 cm × 140 cm có tường.",
+  "options": {
+    "imageURL": "san-robot-ao/san/wro-2025-phong-thi-nghiem/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

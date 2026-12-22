@@ -1,0 +1,297 @@
+{
+  "tieuDe": "Dọn rác vũ trụ",
+  "tieuDeEn": "Clean up space debris",
+  "thuTu": 720,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ của đề WRO RoboMission Elementary 2025. Đề bài, sân và luật chấm tự viết.",
+  "san": "wro-2025-rac-vu-tru",
+  "anhBai": "san/wro-2025-rac-vu-tru/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        45.0,
+        53.62,
+        1.5
+      ],
+      "size": [
+        3,
+        4.6
+      ],
+      "color": "#9CA3AF",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "mảnh rác 1",
+      "tenEn": "debris 1"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        47.63,
+        -27.5,
+        1.5
+      ],
+      "size": [
+        3,
+        4.6
+      ],
+      "color": "#C08457",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "mảnh rác 2",
+      "tenEn": "debris 2"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -80.0,
+        0.0,
+        1.5
+      ],
+      "size": [
+        3,
+        4.6
+      ],
+      "color": "#94A3B8",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "mảnh rác 3",
+      "tenEn": "debris 3"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        61.4,
+        8.63,
+        4.0
+      ],
+      "size": [
+        8,
+        6
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "phi hành gia 1",
+      "tenEn": "astronaut 1"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        61.4,
+        8.63,
+        9.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#F59E0B",
+      "physicsOptions": {
+        "mass": 5,
+        "friction": 0.9,
+        "restitution": 0
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "mũ phi hành gia 1",
+      "tenEn": "helmet 1"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -43.84,
+        43.84,
+        4.0
+      ],
+      "size": [
+        8,
+        6
+      ],
+      "color": "#F8FAFC",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "phi hành gia 2",
+      "tenEn": "astronaut 2"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -43.84,
+        43.84,
+        9.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#F59E0B",
+      "physicsOptions": {
+        "mass": 5,
+        "friction": 0.9,
+        "restitution": 0
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "mũ phi hành gia 2",
+      "tenEn": "helmet 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        58,
+        3.0
+      ],
+      "size": [
+        26,
+        2.4,
+        6
+      ],
+      "color": "#DC2626",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "ten": "tấm chắn",
+      "tenEn": "barrier"
+    }
+  ],
+  "vung": {
+    "tram": {
+      "x": 0,
+      "y": 0,
+      "rong": 58,
+      "dai": 58,
+      "ten": "trạm vũ trụ",
+      "tenEn": "space station",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": [
+        0,
+        1,
+        2
+      ],
+      "vung": "tram",
+      "diem": 10
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "quayThan",
+    "thoiGian"
+  ],
+  "deBai": "Ba **mảnh rác vũ trụ** đang trôi quanh trạm. Hãy kéo cả ba về **trạm** (ô vuông sáng ở giữa). Mỗi mảnh về tới trạm được **10 điểm**.\n\nNgoài kia còn **hai phi hành gia** áo trắng và **tấm chắn đỏ**. Đừng đụng vào họ!\n\nRa-đa đo từ giữa trạm, lúc xe nhìn thẳng lên trên:\n\n- **Mảnh 1**: quay phải **40°**, cách **70 cm**\n- **Mảnh 2**: quay phải **120°**, cách **55 cm**\n- **Mảnh 3**: quay trái **90°**, cách **80 cm**\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng ở trước trục bánh **17 cm**. Khi trả rác, giơ lồng sớm một chút để mảnh rác nằm cách tâm trạm hơn **20 cm**, kẻo lúc quay xe hất nó đi.",
+  "nguyenLi": "**Hướng và khoảng cách là đủ.** Muốn chỉ một chỗ trên mặt phẳng thì cần hai con số. Bản đồ ô vuông dùng (x, y), còn ra-đa dùng **góc** và **khoảng cách**. Cách thứ hai hợp với xe hơn: xe quay đúng góc rồi đi thẳng.\n\n**Một khối, ba lần dùng.** Ba mảnh rác chỉ khác nhau hai con số, còn các bước thì giống hệt. Vì vậy hãy viết một khối tự tạo có hai chỗ trống là **góc** và **xa**. Quay trái 90° cũng là quay phải **−90°**, nên không cần viết khối khác.\n\n**Rác vũ trụ nguy hiểm vì nhanh.** Ở quỹ đạo thấp, mảnh rác bay khoảng 7,7 km/s. Động năng tăng theo **bình phương** tốc độ, nên một mảnh kim loại nhỏ cũng đục thủng được vỏ tàu. Ngoài đó gần như không có không khí cản, nên theo **quán tính** rác cứ bay mãi, có khi hàng trăm năm.\n\nNói với học sinh: bạn bịt mắt bạn mình rồi chỉ đường \"quay phải một chút, đi năm bước\". Chỉ hai thông tin đó là bạn ấy tới nơi.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 10,
+      "moTa": "Đem ít nhất một mảnh rác về trạm (10 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đem ít nhất một mảnh rác về trạm"
+    },
+    {
+      "moTa": "Đem về cả ba, phi hành gia và tấm chắn còn nguyên chỗ",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 30,
+          "moTa": "Đem cả ba mảnh rác về trạm (30 điểm)"
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Đem về cả ba, dùng khối tự tạo, tối đa 14 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 30,
+          "moTa": "Đem cả ba mảnh rác về trạm (30 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "tự tạo",
+          "tenKhoiEn": "your own block"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 14
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Lấy mảnh 1 trước. Xe quay bao nhiêu độ? Tâm lồng nhô ra trước 17 cm, vậy trục bánh đi bao nhiêu xentimét?",
+    {
+      "noiDung": "Mảnh 1: giơ lồng, quay phải 40, đi 70 − 17 = **53**, hạ lồng, lùi **49**, giơ lồng, lùi **4**, quay trái 40. Vì sao tách thành 49 và 4?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Mảnh 2 và 3 làm y như vậy, chỉ đổi góc và khoảng cách. Tạo khối **lấy rác** có hai tham số **góc** và **xa**.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Khối **lấy rác (góc, xa)**: phải góc; đi xa − 17; hạ lồng; lùi xa − 21; giơ lồng; lùi 4; trái góc. Gọi ba lần: (40, 70), (120, 55), (**−90**, 80).",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 150
+}

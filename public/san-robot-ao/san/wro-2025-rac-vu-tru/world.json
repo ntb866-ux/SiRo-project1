@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Vùng không gian quanh trạm",
+  "moTaSan": "Trạm vũ trụ là ô vuông sáng 58 cm ở giữa sân. Ba mảnh rác nằm trong ba vòng cam. Các vòng tròn cách trạm 40, 60, 80 cm, các tia cách nhau 30°. Sân 220 cm × 180 cm có tường.",
+  "options": {
+    "imageURL": "san-robot-ao/san/wro-2025-rac-vu-tru/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}
