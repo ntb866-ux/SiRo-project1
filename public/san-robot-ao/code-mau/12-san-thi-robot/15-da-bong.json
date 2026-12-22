@@ -1,0 +1,105 @@
+{
+  "bai": "12-san-thi-robot/15-da-bong",
+  "tenXe": "Xe đá bóng: siêu âm và mắt dò line ở mũi",
+  "giaiThichXe": "Siêu âm ở giá mũi tìm bóng. Mắt dò line ở mũi thấy vạch sút màu đen. Mũi xe phẳng để đẩy bóng.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [
+      {
+        "loai": "doLine",
+        "x": 0
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        12
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      25
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      60
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      25
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "toc",
+      100
+    ],
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "sang",
+          "GIUA"
+        ],
+        30
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "nghi",
+      5
+    ]
+  ],
+  "giaiThichCode": "Tới gần bóng thì dừng, đi vòng ra phía sau, quay mũi về gôn, tăng tốc rồi dừng ở vạch đen cho bóng tự lăn vào gôn.",
+  "sao": 3
+}

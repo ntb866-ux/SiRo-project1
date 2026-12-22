@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Đường đua hai vạch biên",
+  "moTaSan": "Sân 300 cm × 240 cm. Đường chạy màu trắng rộng 20 cm, mỗi mép có một vạch đen 4 cm. Đường tự cắt nhau ở một chỗ, chỗ đó không có vạch. Cuối đường có khối hộp trắng chắn ngang.",
+  "options": {
+    "imageURL": "san-robot-ao/san/duong-dua-hai-vach/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

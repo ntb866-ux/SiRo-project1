@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Phòng cứu nạn nhân",
+  "moTaSan": "Sân 220 cm × 220 cm nền trắng. Dải xanh lá nhạt bên trái là khu an toàn, dải đỏ nhạt bên phải là khu cấp cứu. Hai nạn nhân là hai khối tròn thấp màu xanh lá hoặc đỏ, nằm trên đường mờ giữa sân.",
+  "options": {
+    "imageURL": "san-robot-ao/san/phong-cuu-nan/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

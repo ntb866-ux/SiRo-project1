@@ -1,0 +1,99 @@
+{
+  "bai": "12-san-thi-robot/12-chua-chay",
+  "tenXe": "Xe chữa cháy: siêu âm ở mũi",
+  "giaiThichXe": "Siêu âm ở giá mũi đo xem phòng sâu bao nhiêu. Con quay giúp quay đúng 90° và 180° trong hành lang hẹp.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#d32f2f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "di",
+      60
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "lapDen",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        80
+      ],
+      [
+        [
+          "phai",
+          180
+        ],
+        [
+          "neu",
+          [
+            ">",
+            [
+              "kc"
+            ],
+            80
+          ],
+          [
+            [
+              "trai",
+              90
+            ],
+            [
+              "di",
+              60
+            ],
+            [
+              "trai",
+              90
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        12
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "nghi",
+      2
+    ]
+  ],
+  "giaiThichCode": "Đứng ở cửa đo độ sâu của phòng. Chưa thấy vật gần hơn 80 cm thì nhìn sang phòng đối diện, rồi đi tới hàng cửa kế tiếp. Thấy nến thì chạy vào, dừng cách 12 cm và đứng yên 2 giây.",
+  "sao": 3
+}

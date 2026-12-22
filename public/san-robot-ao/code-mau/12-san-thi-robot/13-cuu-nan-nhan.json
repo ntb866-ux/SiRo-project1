@@ -1,0 +1,140 @@
+{
+  "bai": "12-san-thi-robot/13-cuu-nan-nhan",
+  "tenXe": "Xe cứu hộ có lồng trên cánh tay",
+  "giaiThichXe": "Cánh tay ở mũi xe mang một cái lồng hình chữ U, động cơ cổng C nâng hạ. Cảm biến màu nhìn xa nằm ngay trên mũi, nhìn chúc xuống để thấy nạn nhân.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#f9a825"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "lap",
+      2,
+      [
+        [
+          "toc",
+          30
+        ],
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "hoac",
+            [
+              "mau",
+              "GIUA",
+              "RED"
+            ],
+            [
+              "mau",
+              "GIUA",
+              "GREEN"
+            ]
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "datBien",
+              "hướng",
+              1
+            ]
+          ],
+          [
+            [
+              "datBien",
+              "hướng",
+              -1
+            ]
+          ]
+        ],
+        [
+          "di",
+          16
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "toc",
+          50
+        ],
+        [
+          "phai",
+          [
+            "*",
+            90,
+            [
+              "bien",
+              "hướng"
+            ]
+          ]
+        ],
+        [
+          "di",
+          65
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          65
+        ],
+        [
+          "phai",
+          [
+            "*",
+            -90,
+            [
+              "bien",
+              "hướng"
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Thấy nạn nhân thì dừng, nhớ màu vào biến hướng, áp sát rồi hạ lồng. Quay về phía khu đúng, kéo tới nơi, giơ lồng, lùi về giữa sân và tìm người thứ hai.",
+  "sao": 3
+}

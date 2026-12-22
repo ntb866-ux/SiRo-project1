@@ -1,0 +1,70 @@
+{
+  "bai": "12-san-thi-robot/14-doc-bap-benh",
+  "tenXe": "Xe vượt chướng ngại: cảm biến màu dưới gầm",
+  "giaiThichXe": "Cảm biến màu ở dưới gầm, giữa hai bánh, thấy ô đỏ trên cầu và ở đích. Con quay giữ xe chạy thẳng trên dốc và trên ván.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#6a1b9a"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      50
+    ],
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "mau",
+        "GIUA",
+        "RED"
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      15
+    ],
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "mau",
+        "GIUA",
+        "RED"
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Chạy tới khi thấy ô đỏ trên cầu thì dừng và quay phải. Đi 15 cm để ra khỏi ô cũ, rồi chạy qua bập bênh tới ô đỏ ở đích.",
+  "sao": 3
+}

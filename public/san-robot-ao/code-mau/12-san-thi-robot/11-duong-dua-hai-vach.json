@@ -1,0 +1,100 @@
+{
+  "bai": "12-san-thi-robot/11-duong-dua-hai-vach",
+  "tenXe": "Xe đua: hai mắt dò line hai bên mũi, siêu âm phía trước",
+  "giaiThichXe": "Hai mắt dò line đặt xa nhau hết mức ở mũi để canh hai vạch biên. Siêu âm ở giá mũi thấy hộp trắng ở cuối đường.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [
+      {
+        "loai": "doLine",
+        "x": -3
+      },
+      {
+        "loai": "doLine",
+        "x": 3
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#c62828"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapDen",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        12
+      ],
+      [
+        [
+          "neu",
+          [
+            "<",
+            [
+              "sang",
+              "TRAI"
+            ],
+            50
+          ],
+          [
+            [
+              "banh",
+              40,
+              -15
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "<",
+                [
+                  "sang",
+                  "PHAI"
+                ],
+                50
+              ],
+              [
+                [
+                  "banh",
+                  -15,
+                  40
+                ]
+              ],
+              [
+                [
+                  "banh",
+                  45,
+                  45
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Mắt bên nào thấy vạch đen thì lái về bên kia, không thấy vạch thì chạy thẳng. Siêu âm thấy hộp gần hơn 12 cm thì dừng.",
+  "sao": 3
+}

@@ -35,6 +35,11 @@ const ANH = [
   { bai: THI + '08-xe-tu-lai', ban: 0, a: -120, b: 40, r: 300, t: [-15, -5], xe: { x: -100, y: -40, goc: 0 } },
   { bai: THI + '09-mat-ban', ban: 0, a: -70, b: 50, r: 265, t: [12, 0], xe: { x: 43, y: 0, goc: 90 } },
   { bai: THI + '10-gom-lon', ban: 0, a: -80, b: 40, r: 245, t: [-5, 5], xe: { x: -58, y: -46, goc: 0 } },
+  { bai: THI + '11-duong-dua-hai-vach', a: -100, b: 32, r: 290, t: [0, -8], xe: { x: -60, y: -20, goc: 0 } },
+  { bai: THI + '12-chua-chay', ban: 0, a: -95, b: 30, r: 290, t: [0, -8], xe: { x: 0, y: -35, goc: 270 } },
+  { bai: THI + '13-cuu-nan-nhan', ban: 0, a: -75, b: 45, r: 150, t: [0, -20], xe: { x: 0, y: -58, goc: 0 } },
+  { bai: THI + '14-doc-bap-benh', ban: 1, a: -120, b: 48, r: 330, t: [-25, 0], xe: { x: -120, y: -100, goc: 0 } },
+  { bai: THI + '15-da-bong', ban: 0, a: -75, b: 45, r: 230, t: [0, 5], xe: { x: 0, y: -74, goc: 0 } },
 ];
 
 (async () => {
