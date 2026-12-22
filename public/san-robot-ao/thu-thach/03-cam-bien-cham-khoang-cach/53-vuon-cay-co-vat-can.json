@@ -1,0 +1,598 @@
+{
+  "tieuDe": "Vườn cây có vật cản",
+  "tieuDeEn": "The orchard with obstacles",
+  "thuTu": 620,
+  "san": "vuon-cay-hang-xien",
+  "anhBai": "san/vuon-cay-hang-xien/thumb-vat-can.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "khoangCach",
+    "quayThan"
+  ],
+  "hienTiaDo": true,
+  "viTriBatDau": {
+    "x": -80,
+    "y": -58,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        -55.0,
+        -36.0,
+        8.6
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 15,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -55.0,
+        -12.0,
+        8.6
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        37,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 15,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -55.0,
+        12.0,
+        8.6
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        74,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 15,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -55.0,
+        36.0,
+        8.6
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        21,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 15,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -55.0,
+        60.0,
+        8.6
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        58,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 15,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        2.7,
+        -51.5,
+        8.6
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 15,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        14.7,
+        -30.7,
+        8.6
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 15,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        26.7,
+        -9.9,
+        8.6
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 15,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        38.7,
+        10.9,
+        8.6
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 15,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        50.7,
+        31.7,
+        8.6
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 15,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "vung": {
+    "tram1": {
+      "x": -80.0,
+      "y": 82.0,
+      "rong": 18,
+      "dai": 18,
+      "ten": "cuối lối 1",
+      "tenEn": "end of lane 1",
+      "mau": "vang"
+    },
+    "tram2": {
+      "x": -30.0,
+      "y": -58.0,
+      "rong": 18,
+      "dai": 18,
+      "ten": "cuối lối 2",
+      "tenEn": "end of lane 2",
+      "mau": "vang"
+    },
+    "tram3": {
+      "x": 40.0,
+      "y": 63.2,
+      "rong": 18,
+      "dai": 18,
+      "ten": "cuối lối 3",
+      "tenEn": "end of lane 3",
+      "mau": "vang"
+    },
+    "kho": {
+      "x": 13.3,
+      "y": -83.0,
+      "rong": 22,
+      "dai": 22,
+      "ten": "nhà kho (ô xanh)",
+      "tenEn": "barn (green)",
+      "mau": "xanh"
+    },
+    "giua2": {
+      "x": 5.0,
+      "y": 2.6,
+      "rong": 70,
+      "dai": 60,
+      "ten": "lối 3",
+      "tenEn": "lane 3",
+      "an": true
+    }
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -80.0,
+            12.0,
+            6.0
+          ],
+          "size": [
+            10,
+            8,
+            12
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            10.0,
+            11.3,
+            6.0
+          ],
+          "size": [
+            10,
+            8,
+            12
+          ],
+          "color": "#7C3AED",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            30,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -30.0,
+            7.0,
+            6.0
+          ],
+          "size": [
+            10,
+            8,
+            12
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            48.3,
+            -22.4,
+            6.0
+          ],
+          "size": [
+            10,
+            8,
+            12
+          ],
+          "color": "#7C3AED",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            30,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -80.0,
+            37.0,
+            6.0
+          ],
+          "size": [
+            10,
+            8,
+            12
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            -30.0,
+            27.0,
+            6.0
+          ],
+          "size": [
+            10,
+            8,
+            12
+          ],
+          "color": "#7C3AED",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            38.3,
+            -39.7,
+            6.0
+          ],
+          "size": [
+            10,
+            8,
+            12
+          ],
+          "color": "#0369A1",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            30,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -30.0,
+            27.0,
+            6.0
+          ],
+          "size": [
+            10,
+            8,
+            12
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            17.5,
+            24.3,
+            6.0
+          ],
+          "size": [
+            10,
+            8,
+            12
+          ],
+          "color": "#7C3AED",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            30,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -80.0,
+            2.0,
+            6.0
+          ],
+          "size": [
+            10,
+            8,
+            12
+          ],
+          "color": "#C2410C",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            7.5,
+            7.0,
+            6.0
+          ],
+          "size": [
+            10,
+            8,
+            12
+          ],
+          "color": "#7C3AED",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            30,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            53.3,
+            -13.7,
+            6.0
+          ],
+          "size": [
+            10,
+            8,
+            12
+          ],
+          "color": "#0369A1",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            30,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "deBai": "Bạn đã biết đường đi quanh hai hàng cây: lối dọc dài **140 cm**, lối vòng đầu hàng **50 cm**, giữa hai hàng quay trái **150°**. Hôm nay có người để quên **thùng hàng** trên lối đi, **mỗi lượt ở một chỗ khác**, có lối bị chặn, có lối không.\n\nHãy đi hết bốn lối, tới ba **ô vàng** ở cuối các lối 1, 2, 3 theo thứ tự rồi dừng ở **nhà kho** (ô xanh). Gặp thùng thì **vòng tránh**: phía ngoài, xa hàng cây, lúc nào cũng trống. Mỗi lối có nhiều nhất một thùng.\n\nGợi ý cách nghĩ: đừng đi một mạch 140 cm. Chia mỗi lối thành **7 bước, mỗi bước 20 cm**, và trước mỗi bước thì nhìn trước.",
+  "nguyenLi": "Khối \"đi tới 140\" là lệnh **vòng hở**: robot nhắm mắt đi cho hết quãng, không nhìn gì. Chia thành bảy bước 20 cm và đo khoảng cách trước mỗi bước thì robot có **phản hồi** từ môi trường, gọi là điều khiển **vòng kín**. Bước càng ngắn, robot phản ứng càng kịp, nhưng đi càng chậm.\n\nChọn ngưỡng phải tính tới bước đi. Mỗi bước dài 20 cm mà chỉ thấy vật ở 15 cm thì đã muộn: bước trước đó còn chưa thấy, bước này đã đâm vào. Ngưỡng phải **lớn hơn một bước**, nên chọn 25 cm.\n\nĐường vòng tránh là ba cạnh hình chữ nhật: ra ngoài 20, đi song song 60, trở vào 20. Hai đoạn 20 ngược hướng nhau nên **triệt tiêu**, độ dời còn lại đúng 60 cm dọc lối đi, bằng **3 bước**. Nhờ cộng 3 vào biến đếm, robot vẫn biết mình đang ở đâu.\n\nNói với học sinh: bạn đi trên vỉa hè, đếm 7 ô gạch thì tới cổng trường. Giữa đường có xe đậu, bạn bước xuống lòng đường, đi qua 3 ô rồi bước lên. Bạn vẫn đếm tiếp từ ô đó, không đếm lại từ đầu.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "tram1",
+        "tram2",
+        "tram3"
+      ],
+      "theoThuTu": true,
+      "moTa": "Tới cuối lối 1, 2, 3 theo thứ tự"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "kho",
+      "moTa": "Dừng ở nhà kho"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đi hết bốn lối rồi về nhà kho"
+    },
+    {
+      "moTa": "Không đụng thùng hay cây nào",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong",
+          "moTa": "Không đụng thùng, cây hay tường"
+        }
+      ]
+    },
+    {
+      "moTa": "Gom việc đi dọc một lối thành khối tự tạo, tối đa 21 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "tự tạo",
+          "tenKhoiEn": "your own block"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 21
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm cho một lối trước. Robot cần nhớ con số nào để biết đã tới cuối lối, kể cả khi vừa vòng tránh?",
+    {
+      "noiDung": "Biến **bước** bắt đầu từ 0. **Lặp lại đến khi** bước > 6 { **nếu** khoảng cách < 25 thì vòng tránh, **không thì** đi tới 20 và tăng bước thêm 1 }.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Vòng tránh: trái 90, đi 20, phải 90, đi 60, phải 90, đi 20, trái 90. Đoạn 60 cm bằng mấy bước? Tăng biến **bước** thêm chừng đó.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Gom phần trên thành khối **đi dọc lối**. Chương trình chính: **lặp lại 2 lần** { đi dọc lối, phải 90, đi 50, phải 90, đi dọc lối, trái 150 }.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 240
+}

@@ -1,0 +1,75 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/17-hut-bui-ban-dem",
+  "tenXe": "Xe hút bụi",
+  "giaiThichXe": "Siêu âm ở mũi để thấy tường. Cảm biến ánh sáng có sẵn trên mạch chủ. Con quay giữ xe chạy song song với tường.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6,
+        "loai": "sieuAm"
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#37474f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapMai",
+      [
+        [
+          "neu",
+          [
+            "<",
+            [
+              "sangPhong"
+            ],
+            50
+          ],
+          [
+            [
+              "neu",
+              [
+                "<",
+                [
+                  "kc"
+                ],
+                20
+              ],
+              [
+                [
+                  "phai",
+                  90
+                ]
+              ],
+              [
+                [
+                  "chay"
+                ]
+              ]
+            ]
+          ],
+          [
+            [
+              "dung"
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Câu hỏi ngoài cùng là đèn: sáng thì dừng. Tối thì mới hỏi tới tường: gần tường thì quay phải, không thì chạy tới. Vòng lặp mãi hỏi lại hai câu này nhiều lần mỗi giây.",
+  "sao": 3
+}

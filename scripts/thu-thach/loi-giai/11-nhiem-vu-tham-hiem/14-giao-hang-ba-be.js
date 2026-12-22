@@ -1,0 +1,6 @@
+module.exports = [
+  { ten: "viết ba lần, không có khối tự tạo", sao: 2,
+    mau: [["dongCoToi", "C", 60, 850], ["trai", 90], ["di", 20], ["dongCoToi", "C", 60, 360], ["dongCo", "D", 100], ["dongCoToi", "C", 60, 850], ["lui", 20], ["phai", 180], ["di", 20], ["dongCoToi", "C", 60, 430], ["dungDongCo", "D"], ["dongCoToi", "C", 60, 850], ["lui", 20], ["trai", 90], ["di", 50], ["trai", 90], ["di", 20], ["dongCoToi", "C", 60, 360], ["dongCo", "D", 100], ["dongCoToi", "C", 60, 850], ["lui", 20], ["phai", 180], ["di", 20], ["dongCoToi", "C", 60, 510], ["dungDongCo", "D"], ["dongCoToi", "C", 60, 850], ["lui", 20], ["trai", 90], ["di", 50], ["trai", 90], ["di", 20], ["dongCoToi", "C", 60, 360], ["dongCo", "D", 100], ["dongCoToi", "C", 60, 850], ["lui", 20], ["phai", 180], ["di", 20], ["dongCoToi", "C", 60, 590], ["dungDongCo", "D"], ["dongCoToi", "C", 60, 850], ["lui", 20], ["trai", 90], ["di", 50]] },
+  { ten: "quên bật nam châm", sao: 0,
+    mau: [["dongCoToi", "C", 60, 850], ["trai", 90], ["di", 20], ["dongCoToi", "C", 60, 360], ["dongCoToi", "C", 60, 850], ["lui", 20], ["phai", 180], ["di", 20], ["dongCoToi", "C", 60, 430], ["dungDongCo", "D"], ["dongCoToi", "C", 60, 850], ["lui", 20], ["trai", 90], ["di", 50]] },
+];

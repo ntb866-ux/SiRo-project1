@@ -1,0 +1,42 @@
+{
+  "bai": "03-hieu-chinh/09-len-rung-gat-o-sau",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#33691e"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      2,
+      [
+        [
+          "quayBanh",
+          4.82,
+          3.03,
+          "VONG"
+        ],
+        [
+          "quayBanh",
+          3.03,
+          4.82,
+          "VONG"
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối thứ nhất vòng bên trái một cây: bánh trái ở ngoài nên lăn 4,82 vòng, bánh phải 3,03 vòng. Khối thứ hai đổi vai hai bánh để vòng bên phải cây kế tiếp. Bốn cây là hai lần lặp.",
+  "sao": 3
+}

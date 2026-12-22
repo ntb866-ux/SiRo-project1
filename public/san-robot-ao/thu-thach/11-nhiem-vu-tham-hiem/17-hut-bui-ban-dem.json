@@ -1,0 +1,445 @@
+{
+  "tieuDe": "Hút bụi ban đêm",
+  "tieuDeEn": "The night-time vacuum",
+  "thuTu": 750,
+  "san": "phong-ngu",
+  "anhBai": "san/phong-ngu/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "sangPhong",
+    "khoangCach",
+    "thoiGian"
+  ],
+  "viTriBatDau": {
+    "x": -46,
+    "y": -46,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        -46,
+        -12,
+        0.5
+      ],
+      "size": [
+        1,
+        7
+      ],
+      "color": "#6B7280",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -46,
+        25,
+        0.5
+      ],
+      "size": [
+        1,
+        7
+      ],
+      "color": "#6B7280",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -16,
+        46,
+        0.5
+      ],
+      "size": [
+        1,
+        7
+      ],
+      "color": "#6B7280",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        20,
+        46,
+        0.5
+      ],
+      "size": [
+        1,
+        7
+      ],
+      "color": "#6B7280",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        46,
+        16,
+        0.5
+      ],
+      "size": [
+        1,
+        7
+      ],
+      "color": "#6B7280",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        46,
+        -20,
+        0.5
+      ],
+      "size": [
+        1,
+        7
+      ],
+      "color": "#6B7280",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        16,
+        -46,
+        0.5
+      ],
+      "size": [
+        1,
+        7
+      ],
+      "color": "#6B7280",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -20,
+        -46,
+        0.5
+      ],
+      "size": [
+        1,
+        7
+      ],
+      "color": "#6B7280",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        0,
+        3.5
+      ],
+      "size": [
+        34,
+        46,
+        7
+      ],
+      "color": "#A1887F",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        -3,
+        9.0
+      ],
+      "size": [
+        31,
+        38,
+        4
+      ],
+      "color": "#E3F2FD",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        16,
+        9.5
+      ],
+      "size": [
+        24,
+        9,
+        4
+      ],
+      "color": "#FFFFFF",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        24,
+        9.0
+      ],
+      "size": [
+        36,
+        3,
+        18
+      ],
+      "color": "#8D6E63",
+      "physicsOptions": "fixed"
+    }
+  ],
+  "vung": {
+    "bui1": {
+      "x": -46,
+      "y": -12,
+      "rong": 24,
+      "dai": 24,
+      "ten": "đám bụi 1",
+      "tenEn": "dust patch 1",
+      "an": true
+    },
+    "bui2": {
+      "x": -46,
+      "y": 25,
+      "rong": 24,
+      "dai": 24,
+      "ten": "đám bụi 2",
+      "tenEn": "dust patch 2",
+      "an": true
+    },
+    "bui3": {
+      "x": -16,
+      "y": 46,
+      "rong": 24,
+      "dai": 24,
+      "ten": "đám bụi 3",
+      "tenEn": "dust patch 3",
+      "an": true
+    },
+    "bui4": {
+      "x": 20,
+      "y": 46,
+      "rong": 24,
+      "dai": 24,
+      "ten": "đám bụi 4",
+      "tenEn": "dust patch 4",
+      "an": true
+    },
+    "bui5": {
+      "x": 46,
+      "y": 16,
+      "rong": 24,
+      "dai": 24,
+      "ten": "đám bụi 5",
+      "tenEn": "dust patch 5",
+      "an": true
+    },
+    "bui6": {
+      "x": 46,
+      "y": -20,
+      "rong": 24,
+      "dai": 24,
+      "ten": "đám bụi 6",
+      "tenEn": "dust patch 6",
+      "an": true
+    },
+    "bui7": {
+      "x": 16,
+      "y": -46,
+      "rong": 24,
+      "dai": 24,
+      "ten": "đám bụi 7",
+      "tenEn": "dust patch 7",
+      "an": true
+    },
+    "bui8": {
+      "x": -20,
+      "y": -46,
+      "rong": 24,
+      "dai": 24,
+      "ten": "đám bụi 8",
+      "tenEn": "dust patch 8",
+      "an": true
+    }
+  },
+  "vatPham": [
+    {
+      "vung": "bui1",
+      "vatThe": 0
+    },
+    {
+      "vung": "bui2",
+      "vatThe": 1
+    },
+    {
+      "vung": "bui3",
+      "vatThe": 2
+    },
+    {
+      "vung": "bui4",
+      "vatThe": 3
+    },
+    {
+      "vung": "bui5",
+      "vatThe": 4
+    },
+    {
+      "vung": "bui6",
+      "vatThe": 5
+    },
+    {
+      "vung": "bui7",
+      "vatThe": 6
+    },
+    {
+      "vung": "bui8",
+      "vatThe": 7
+    }
+  ],
+  "denPhong": [
+    [
+      0,
+      4
+    ],
+    [
+      16,
+      23
+    ]
+  ],
+  "bienThe": [
+    {
+      "denPhong": [
+        [
+          0,
+          4
+        ],
+        [
+          16,
+          23
+        ]
+      ]
+    },
+    {
+      "denPhong": [
+        [
+          0,
+          2
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          28,
+          34
+        ]
+      ]
+    },
+    {
+      "denPhong": [
+        [
+          0,
+          6
+        ],
+        [
+          22,
+          30
+        ]
+      ]
+    },
+    {
+      "denPhong": [
+        [
+          6,
+          12
+        ],
+        [
+          25,
+          31
+        ]
+      ]
+    }
+  ],
+  "ketThucSauGiay": 75,
+  "deBai": "Robot hút bụi chạy quanh phòng ngủ, dọn **tám đám bụi** nằm dọc bốn bức tường. Nhưng chủ nhà dặn: \"**Đèn sáng là tôi còn thức, đừng chạy ồn. Đèn tắt hẵng làm.**\"\n\nTrong đêm, chủ nhà còn dậy bật đèn vài lần, **mỗi đêm một giờ khác**. Đèn bật thì robot **đứng yên**, đèn tắt lại làm tiếp. Sau **75 giây** trời sáng và robot tự tắt.\n\nTrên mạch chủ có **cảm biến ánh sáng**. Khối \"độ sáng phòng\" cho số từ 0 (tối đen) tới 100 (rất sáng). Bấm Chạy rồi xem bảng số đo: đèn sáng là khoảng bao nhiêu, đèn tắt là khoảng bao nhiêu?\n\nSiêu âm ở mũi giúp robot biết sắp tới tường để **quay phải 90**.",
+  "nguyenLi": "Cảm biến ánh sáng là một linh kiện bán dẫn. Mỗi hạt ánh sáng (photon) đủ năng lượng rơi vào sẽ giải phóng một electron. Phòng càng sáng thì càng nhiều electron tự do, dòng điện càng lớn, con số đọc được càng cao.\n\nSố đo lúc nào cũng nhấp nháy vài đơn vị. Vì vậy đặt **ngưỡng** ở khoảng giữa hai mức: sáng khoảng 86, tối khoảng 5, chọn **50**. Đặt ngưỡng 85 thì chỉ một chút dao động cũng làm robot đổi ý liên tục.\n\nRobot có hai câu hỏi, câu nào hỏi trước? \"Đèn có đang sáng không?\" quan trọng hơn, vì nó quyết định **có làm việc hay không**. Chỉ khi tối mới cần hỏi tiếp \"phía trước có tường không?\". Đó là hai khối **nếu** lồng nhau.\n\nĐèn đường tự bật lúc chập tối cũng làm đúng việc này, chỉ ngược lại: tối thì bật, sáng thì tắt.\n\nNói với học sinh: trò \"Bà Ba ngủ chưa?\". Bà nhắm mắt thì các bạn rón rén đi, bà mở mắt thì tất cả đứng im. Phải nhìn mắt bà suốt, không phải chỉ nhìn một lần lúc bắt đầu.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "bui1",
+        "bui2",
+        "bui3",
+        "bui4",
+        "bui5",
+        "bui6",
+        "bui7",
+        "bui8"
+      ],
+      "theoThuTu": false,
+      "moTa": "Hút hết tám đám bụi"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Hút hết tám đám bụi trước khi trời sáng"
+    },
+    {
+      "moTa": "Đứng yên mỗi khi đèn sáng, không chạm tường hay giường",
+      "dieuKien": [
+        {
+          "loai": "nghiKhiDenSang",
+          "giay": 2
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Có đọc độ sáng phòng, tối đa 6 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_sang_phong",
+          "tenKhoi": "độ sáng phòng (%)",
+          "tenKhoiEn": "room brightness"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 6
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm robot chạy vòng quanh phòng trước, chưa cần để ý tới đèn: gặp tường thì quay phải, không thì chạy tới.",
+    {
+      "noiDung": "Bây giờ bọc phần đó trong một khối **nếu … không thì**: tối thì làm phần trên, sáng thì làm gì?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "**Lặp mãi** { **nếu** độ sáng phòng < 50 thì { **nếu** khoảng cách < 20 thì quay phải 90, **không thì** chạy tới mãi }, **không thì** dừng lại }.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}

@@ -1,0 +1,41 @@
+{
+  "bai": "01-di-chuyen/09-moi-banh-tung-ban",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      5,
+      [
+        [
+          "phai",
+          72
+        ],
+        [
+          "bip"
+        ],
+        [
+          "nghi",
+          1
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Năm bạn cách đều nên lần nào cũng quay 360 : 5 = 72°. Ba việc quay, bíp, đợi lặp lại y hệt cho từng bạn.",
+  "sao": 3
+}

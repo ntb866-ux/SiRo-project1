@@ -1,0 +1,853 @@
+{
+  "tieuDe": "Camera tìm ô đỗ trống",
+  "tieuDeEn": "Camera finds the free parking spot",
+  "thuTu": 740,
+  "san": "bai-xe-co-bien",
+  "anhBai": "san/bai-xe-co-bien/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "cameraXanhLa",
+    "khoangCach"
+  ],
+  "viTriBatDau": {
+    "x": -96,
+    "y": -38,
+    "goc": 90
+  },
+  "vung": {
+    "oTrong": {
+      "x": 0,
+      "y": 36,
+      "rong": 34,
+      "dai": 30,
+      "ten": "ô trống (biển xanh lá)",
+      "tenEn": "free spot (green sign)",
+      "an": true
+    },
+    "giuaO": {
+      "x": 0,
+      "y": 36,
+      "rong": 8,
+      "dai": 24,
+      "ten": "giữa ô trống",
+      "tenEn": "middle of the free spot",
+      "an": true
+    }
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -42,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -42,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#16A34A",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            -2,
+            38,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/sedan.glb",
+          "modelScale": 9,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            38,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            38,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            38,
+            38,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/taxi.glb",
+          "modelScale": 9,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            78,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            78,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            78,
+            38,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/van.glb",
+          "modelScale": 9,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "oTrong": {
+          "x": -42
+        },
+        "giuaO": {
+          "x": -42
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -42,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -42,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            -42,
+            38,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/sedan.glb",
+          "modelScale": 9,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#16A34A",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            38,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            38,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            38,
+            38,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/taxi.glb",
+          "modelScale": 9,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            78,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            78,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            78,
+            38,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/van.glb",
+          "modelScale": 9,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "oTrong": {
+          "x": -2
+        },
+        "giuaO": {
+          "x": -2
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -42,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -42,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            -42,
+            38,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/sedan.glb",
+          "modelScale": 9,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            -2,
+            38,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/taxi.glb",
+          "modelScale": 9,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            38,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            38,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#16A34A",
+          "physicsOptions": false
+        },
+        {
+          "type": "box",
+          "position": [
+            78,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            78,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            78,
+            38,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/van.glb",
+          "modelScale": 9,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "oTrong": {
+          "x": 38
+        },
+        "giuaO": {
+          "x": 38
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -42,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -42,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            -42,
+            38,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/sedan.glb",
+          "modelScale": 9,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -2,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            -2,
+            38,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/taxi.glb",
+          "modelScale": 9,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            38,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            38,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#DC2626",
+          "physicsOptions": false
+        },
+        {
+          "type": "model",
+          "position": [
+            38,
+            38,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/van.glb",
+          "modelScale": 9,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            78,
+            65,
+            4.0
+          ],
+          "size": [
+            30,
+            4,
+            8
+          ],
+          "color": "#9CA3AF",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            78,
+            65,
+            15.5
+          ],
+          "size": [
+            15,
+            1.5,
+            13
+          ],
+          "color": "#16A34A",
+          "physicsOptions": false
+        }
+      ],
+      "vung": {
+        "oTrong": {
+          "x": 78
+        },
+        "giuaO": {
+          "x": 78
+        }
+      }
+    }
+  ],
+  "deBai": "Bãi xe có bốn ô. Ô đã có xe thì biển **đỏ**, ô còn trống thì biển **xanh lá**. Mỗi lượt ô trống nằm ở một chỗ khác.\n\nXe có một **camera** gắn bên hông trái, nhìn sang dãy ô đỗ. Khối \"camera: vị trí ngang của màu xanh lá\" cho biết tấm biển xanh nằm ở đâu trong ảnh: **50** là mép phải, **0** là chính giữa, **−50** là mép trái, **100** là không thấy.\n\nHãy chạy dọc bãi, **dừng khi biển xanh ở chính giữa ảnh** (lúc đó xe đứng ngang ô trống), quay trái 90 rồi chạy vào ô. Siêu âm ở mũi giúp dừng trước bức tường cuối ô.",
+  "nguyenLi": "Camera là **buồng tối** có thấu kính. Ánh sáng đi thẳng từ tấm biển qua thấu kính tới cảm biến ảnh. Biển nằm đúng trên **trục chính** thì ảnh ở giữa khung hình. Biển lệch sang một bên thì ảnh lệch theo. Vì vậy \"biển ở giữa ảnh\" cũng có nghĩa là \"camera đang ở ngay trước tấm biển\".\n\nMáy tính không hiểu \"tấm biển\". Nó xét từng điểm ảnh: phần đỏ, lục, lam bao nhiêu, có phải xanh lá không. Rồi nó lấy **trung bình** vị trí ngang của mọi điểm xanh lá. Con số đó chính là chỗ giữa của tấm biển.\n\nDừng thế nào cho trúng? Từ lúc camera chụp tới lúc bánh đứng hẳn mất một khoảng thời gian, xe chạy lố s = v·t cộng quãng trượt khi phanh. Có hai cách bớt lố: chạy **chậm lại**, hoặc ra lệnh dừng **sớm hơn** một chút.\n\nXe ô tô tự đỗ cũng tìm ô như vậy: chạy ngang dãy xe, cảm biến bên hông dò chỗ trống, rồi mới đánh lái vào.\n\nNói với học sinh: bạn ngồi xe buýt nhìn ra cửa sổ bên hông, chờ tiệm bánh. Tiệm hiện ở mép kính phía trước, trôi dần tới giữa kính. Đúng lúc nó ở giữa kính thì bạn đang ở ngay trước cửa tiệm.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "oTrong",
+      "moTa": "Đỗ vào ô có biển xanh lá"
+    },
+    {
+      "loai": "dungKhoi",
+      "khoi": "sra_camera_lech",
+      "tenKhoi": "camera: vị trí ngang của màu",
+      "tenKhoiEn": "camera: sideways position"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đỗ vào đúng ô trống nhờ camera"
+    },
+    {
+      "moTa": "Đỗ giữa ô, lệch không quá 4 cm, không chạm xe nào",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "giuaO"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 8 khối",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 8
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Khi xe chạy sang phải, tấm biển xanh trong ảnh trôi về phía nào? Nó bắt đầu từ mép nào?",
+    {
+      "noiDung": "Biển xuất hiện ở mép phải (gần 50) rồi giảm dần về 0. Vậy **chạy tới mãi**, **chờ đến khi** vị trí của màu xanh lá < 2.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Xe hay chạy lố? **Đặt tốc độ 30 %** trước khi chạy.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Lời giải 8 khối: đặt tốc độ 30; chạy tới mãi; chờ đến khi (camera xanh lá < 2); dừng; quay trái 90; chạy tới mãi; chờ đến khi (khoảng cách < 13); dừng.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 90
+}

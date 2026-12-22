@@ -67,6 +67,9 @@ Bài mẫu đầy đủ: [`thu-thach/01-di-chuyen/01-tien-toi-o-dich.json`](../p
 | `nutBam` | không | `true`: luôn hiện nút tròn "Bấm nút" trên sân khi chạy. Không ghi thì nút chỉ hiện khi chương trình có khối đọc nút (`sra_nut_bam`). Code mẫu và lời giải của bài cần người bấm thì ghi `bamNut`, kịch bản để máy bấm hộ. Xem [`core/nut-bam.js`](../public/san-robot-ao/core/nut-bam.js), bài `11-nhiem-vu-tham-hiem/07-…`. |
 | `nguoiGiup` | không | Số thứ tự các vật thể mà "người giúp" nhấc đi khi nút được bấm lúc xe đứng yên trước vật, ví dụ `[1, 2]`. Mỗi `bienThe` ghi đè được. Xem bài `11-nhiem-vu-tham-hiem/08-…`. |
 | `laBan` | không | `true`: khối "góc quay" đọc hướng tuyệt đối (0 là lên trên, 90 bên phải) dù xe xuất phát theo hướng nào, và không đặt lại về 0 được. Xem bài `11-nhiem-vu-tham-hiem/10-…`. |
+| `denPhong` | không | Đèn phòng: `[[0, 4], [16, 23]]` là các quãng giây đèn sáng, ngoài ra là tối. Khối "độ sáng phòng" (`sra_sang_phong`) đọc khoảng 86 khi sáng, khoảng 5 khi tối. Mỗi `bienThe` ghi đè được. Mã: `core/tin-hieu.js`. Xem bài `11-nhiem-vu-tham-hiem/17-…`. |
+| `huanLuyenVien` | không | `{ "x": 0, "y": 60, "nhip": 1.5 }`: robot tập mẫu đứng đối diện, làm chuỗi tư thế của điều kiện `chuoiTuThe` như ảnh trong gương. Mã: `core/tu-the.js`. |
+| `tuSang` (trong từng mục `vatThe` là mô hình) | không | Số từ 0 đến 1: mô hình `.glb` màu tối tự sáng thêm chừng đó. |
 | `sieuAmThayHop` | không | `true`: siêu âm thấy hộp bao của các mô hình (xe hơi…) thay cho vỏ cong của chúng, vì vỏ cong làm lệch tiếng vọng. |
 | `anhBai` | nên có | Ảnh nhỏ hiện trên trang chọn bài, đường dẫn tính từ `san-robot-ao/`, ví dụ `san/gears-loops-5/thumb.png`. Ảnh phải là **xe lắp mô-đun trên sân của chính bài đó**: ghi góc chụp vào một tệp riêng `scripts/san/goc-chup/<tên>.json` rồi chạy `node scripts/san/chup-thumb-bai.js <bài>`. |
 
@@ -103,6 +106,13 @@ Các loại điều kiện (`loai`) có sẵn, dùng được cả trong `mucTie
 | `baoSatVat` | `vatThe`, `saiSo`, `phanTram` | Theo chiều y, tâm robot cách vật chuyển động không quá `saiSo` cm trong ít nhất `phanTram` % thời gian vật đi. |
 | `gapNhau` | `vatThe`, `saiSo` | Lúc bánh robot ngừng quay lần cuối, vật chuyển động (`chuyenDong`, chạy dọc trục y ở làn bên cạnh) đang ngang robot, lệch không quá `saiSo` cm. Mã: `core/gap-nhau.js`. |
 | `khongVuotDenDo` | | Robot không vào vùng sau đèn (`den`) khi đèn còn đỏ. |
+| `chuoiTuThe` | `tuThe` (mảng `[hướng, góc tay]`), `saiSo` (mặc định 10), `giay` (mặc định 0,3) | Xe lần lượt đứng yên ở từng tư thế, đúng thứ tự. Giơ tay sai bên hoặc sai góc thì dừng đếm. Mã: `core/tu-the.js`. |
+| `nhinTungVat` | `vatThe` (mảng), `saiSo` (mặc định 8), `giay` (mặc định 0,6), `maxLech` | Xe lần lượt đứng yên quay mặt về từng vật, đúng thứ tự, tâm xe không rời chỗ quá `maxLech` cm. |
+| `batDenBangTay` | `vatThe` (mảng) | Công tắc ở đầu cánh tay đã chạm đủ các vật. Vật được chạm sáng lên. Mã: `core/tin-hieu.js`. |
+| `khongEpCongTac` | `giay` | Sau khi công tắc bị nhấn, động cơ tay không đẩy tiếp quá `giay` giây. |
+| `nghiKhiDenSang` | `giay` | Mỗi quãng đèn phòng sáng (`denPhong`), xe đứng yên sau nhiều nhất `giay` giây. |
+| `tinMorse` | `tin` | Các lần sáng đèn báo (khối `sra_nhay_den`) đọc ra đúng chữ `tin`. |
+| `nhipMorse` | | Độ dài nháy và nghỉ đúng tỉ lệ 1 : 3 : 1 : 3. |
 | `nguoiGiupDoiHet` | | Mọi vật trong `nguoiGiup` đã được người dời đi. Mã: `core/nut-bam.js`. |
 | `soLanBamToiDa` | `lan` | Nút trên xe được bấm không quá `lan` lần. |
 | `moiLanBamMotViec` | `viec` | Sau lần bấm thứ k xe làm đúng việc thứ k trong danh sách (`nangTay`, `haTay`, `chay`, `dung`), không làm thêm việc khác. Dùng trong `sao`. |

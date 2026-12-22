@@ -1,0 +1,134 @@
+{
+  "tieuDe": "Dò line đúng bốn vòng bánh",
+  "tieuDeEn": "Follow the line for four wheel turns",
+  "thuTu": 670,
+  "san": "duong-chay-tron",
+  "anhBai": "san/duong-chay-tron/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "vongTrai",
+    "vongPhai",
+    "doSangTrai",
+    "doSangPhai"
+  ],
+  "nguong": 50,
+  "hienTiaDo": false,
+  "viTriBatDau": {
+    "x": -42,
+    "y": 0,
+    "goc": 0
+  },
+  "bienThe": [
+    {
+      "vung": {
+        "dich": {
+          "x": 14.6,
+          "y": 38.7
+        },
+        "dungCho": {
+          "x": 14.6,
+          "y": 38.7
+        }
+      }
+    },
+    {
+      "viTriBatDau": {
+        "x": 42,
+        "y": 0,
+        "goc": 0
+      },
+      "vung": {
+        "dich": {
+          "x": -14.6,
+          "y": 38.7
+        },
+        "dungCho": {
+          "x": -14.6,
+          "y": 38.7
+        }
+      }
+    }
+  ],
+  "vung": {
+    "dich": {
+      "x": 0,
+      "y": 0,
+      "rong": 26,
+      "dai": 26,
+      "ten": "chỗ cách xuất phát 80 cm dọc theo vạch",
+      "tenEn": "point 80 cm along the line",
+      "an": true
+    },
+    "dungCho": {
+      "x": 0,
+      "y": 0,
+      "rong": 11,
+      "dai": 11,
+      "ten": "đúng 80 cm dọc theo vạch",
+      "tenEn": "exactly 80 cm along the line",
+      "an": true
+    }
+  },
+  "deBai": "Huấn luyện viên điền kinh dặn robot: \"Chạy theo vạch đen, hết đúng **bốn vòng bánh xe** thì dừng.\" Bánh lăn một vòng được **20 cm**, vậy robot phải đi **80 cm** dọc theo vạch. Trên vạch không có dấu hiệu gì để biết chỗ dừng.\n\nTrong động cơ có **bộ đếm vòng**. Khối \"số vòng bánh trái (phải) đã lăn\" cho biết bánh đó đã quay bao nhiêu vòng từ lúc bấm Chạy.\n\nDưới gầm có hai **mắt dò line**, mỗi mắt lệch 3 cm sang một bên vạch. Có lượt robot chạy **vòng sang phải**, có lượt **vòng sang trái**.\n\nNhìn bảng số đo khi chạy: hai bánh có lăn bằng nhau không? Vậy nên tin bánh nào?",
+  "nguyenLi": "Bộ đếm vòng (encoder) là đĩa nam châm gắn sau động cơ, quay qua một cảm biến từ. Mỗi lần cực từ lướt qua là một xung điện, đếm xung thì biết trục quay bao nhiêu. Quãng đường s = số vòng × chu vi bánh.\n\nTrên đường cong, hai bánh vẽ hai cung **đồng tâm**. Vạch có bán kính 42 cm, bánh ngoài đi cung bán kính khoảng 47 cm, bánh trong 36 cm. Khi tâm xe đi 80 cm thì bánh ngoài lăn khoảng **4,5 vòng**, bánh trong chỉ **3,5 vòng**.\n\nChỉ đọc bánh ngoài thì dừng sớm, chỉ đọc bánh trong thì dừng muộn. **Trung bình cộng** của hai bánh đúng bằng quãng đường của điểm giữa xe, dù đường cong về phía nào. Trung bình bằng 4 tức là **tổng bằng 8**.\n\nCách tính vị trí từ số vòng bánh gọi là **odometry**. Đồng hồ quãng đường của ô tô cũng đếm vòng quay như vậy.\n\nNói với học sinh: hai bạn khoác tay nhau đi vòng quanh sân. Bạn ngoài bước 45 bước, bạn trong 35 bước. Hỏi hai bạn đã đi bao xa thì lấy số ở giữa: 40 bước.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng gần chỗ đủ bốn vòng bánh"
+    },
+    {
+      "loai": "dungKhoi",
+      "khoi": "sra_do_sang",
+      "tenKhoi": "độ sáng phản xạ (mắt dò line)",
+      "tenKhoiEn": "reflected light"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Dò line rồi dừng gần chỗ đủ bốn vòng"
+    },
+    {
+      "moTa": "Dừng đúng 80 cm, sai không quá 5 cm",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "dungCho"
+        }
+      ]
+    },
+    {
+      "moTa": "Đọc số vòng của cả hai bánh, tối đa 7 khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_vong_banh",
+          "tenKhoi": "số vòng bánh đã lăn",
+          "tenKhoiEn": "wheel turns",
+          "toiThieu": 2
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 7
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Phần dò line bạn đã biết. Ở bài này, \"lặp lại đến khi\" phải đợi điều gì thay cho vạch ngang?",
+    {
+      "noiDung": "Thử dừng khi bánh trái > 4 vòng, chạy cả hai chiều. Chiều nào robot dừng sớm, chiều nào dừng muộn? Vì sao?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lấy cả hai bánh: dừng khi **số vòng bánh trái + số vòng bánh phải > 8**.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "**Lặp lại đến khi** (trái + phải > 8) { **nếu** sáng trái < 50 thì chạy bánh 0, 35; **không thì nếu** sáng phải < 50 thì chạy bánh 35, 0; **không thì** chạy bánh 30, 30 }, rồi **dừng**.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 60
+}

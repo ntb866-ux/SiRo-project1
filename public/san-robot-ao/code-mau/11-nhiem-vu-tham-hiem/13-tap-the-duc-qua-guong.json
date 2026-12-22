@@ -1,0 +1,81 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/13-tap-the-duc-qua-guong",
+  "tenXe": "Xe tập thể dục",
+  "giaiThichXe": "Cánh tay một đoạn, động cơ cổng C. Con quay để quay đúng góc qua nhiều động tác.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": null
+    },
+    "son": {
+      "khung": "#ec407a"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      2,
+      [
+        [
+          "phai",
+          45
+        ],
+        [
+          "goi",
+          "vươn tay"
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "goi",
+          "vươn tay"
+        ],
+        [
+          "phai",
+          45
+        ]
+      ]
+    ],
+    [
+      "dinhNghia",
+      "vươn tay",
+      [
+        [
+          "dongCoToi",
+          "C",
+          50,
+          60
+        ],
+        [
+          "nghi",
+          0.5
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "nghi",
+          0.5
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Huấn luyện viên quay trái theo người nó, nên robot quay phải. Khối \"vươn tay\" dùng cho cả hai bên. Ba góc quay +45, −90, +45 cộng lại bằng 0 nên hết một lượt robot lại nhìn thẳng.",
+  "sao": 3
+}

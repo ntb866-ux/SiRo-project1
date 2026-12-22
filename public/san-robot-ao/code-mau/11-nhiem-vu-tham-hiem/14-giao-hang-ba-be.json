@@ -1,0 +1,134 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/14-giao-hang-ba-be",
+  "tenXe": "Xe nâng có nam châm điện",
+  "giaiThichXe": "Thanh trượt ở mũi mang nam châm điện, nâng cao tối đa 6 cm. Động cơ C đưa nam châm lên xuống, cổng D cấp điện cho nam châm. Con quay giúp quay đúng 90° và 180°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#f57f17"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      60,
+      850
+    ],
+    [
+      "goi",
+      "giao hàng",
+      430
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "goi",
+      "giao hàng",
+      510
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "goi",
+      "giao hàng",
+      590
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "dinhNghia",
+      "giao hàng",
+      [
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          20
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          360
+        ],
+        [
+          "dongCo",
+          "D",
+          100
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "lui",
+          20
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "di",
+          20
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          [
+            "bien",
+            "độ"
+          ]
+        ],
+        [
+          "dungDongCo",
+          "D"
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "lui",
+          20
+        ],
+        [
+          "trai",
+          90
+        ]
+      ],
+      [
+        "độ"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"giao hàng\" lấy thùng bên trái, quay nửa vòng, đặt lên bệ bên phải rồi về giữa lối. Tham số \"độ\" là góc của động cơ C khi thùng vừa chạm mặt bệ. Chương trình chính chỉ còn gọi khối ba lần với ba số.",
+  "sao": 3
+}

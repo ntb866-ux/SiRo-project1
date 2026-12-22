@@ -395,7 +395,7 @@
   //           vào thanh răng trên ray, hành trình tối đa hanhTrinh (ngắn lại nếu siêu âm mũi thấp)
   const CO_Z_MAT = 11.4;
   const CO = {
-    LOAI: { coDinh: 1, tay: 1, truot: 1 }, DAU: { namCham: 1, kep: 1, sung: 1, long: 1 },
+    LOAI: { coDinh: 1, tay: 1, truot: 1 }, DAU: { namCham: 1, kep: 1, sung: 1, long: 1, congTac: 1 },
     zMat: CO_Z_MAT, yDuoi: 3.6, yTren: 6.0,
     caoSa: { coDinh: 7.3, tay: 7.3, truot: 9.4 },
     coDinh: { M: [0, 2.7, 13.4] },
@@ -417,6 +417,7 @@
     let co = { loai: v.loai, dau: CO.DAU[v.dau] ? v.dau : null };
     if (co.loai == 'tay') co.doan = Number(v.doan) == 2 ? 2 : 1;
     if (co.dau == 'long' && co.loai != 'tay') co.dau = null;            // lồng chỉ treo ở đầu cánh tay
+    if (co.dau == 'congTac' && co.loai != 'tay') co.dau = null;         // công tắc chạm chỉ bắt ở đầu cánh tay
     if (co.loai == 'coDinh' && !co.dau) return null;
     let soMau = c.duoi.concat(c.gam).filter((m) => m.loai == 'mau').length;
     co.mau = !!v.mau && co.dau == 'namCham' && soMau < TOI_DA.mau;     // cảm biến màu nhìn xuống, cạnh nam châm
@@ -712,6 +713,16 @@
         hop([a, a, L.sau], [L.nuaRong, yD, z0 + a / 2 - L.sau / 2], 'nhom', { vat: 0.04 })];
       kq.khoi = khung;
       kq.khoiLuong = klKhoi(khung, TS.nhom);
+    } else if (loai == 'congTac') {
+      // Công tắc hành trình có con lăn (2,0 × 1,0 × 0,64 cm) bắt ở mút tay, con lăn nhô lên trên và ra trước.
+      // Ổ cắm treo dưới tai bắt để phần trên của đầu tay chỉ có con lăn. Lẫy và con lăn không có hình va chạm.
+      let o = oRJ25([0, -1.0 - KT_O[2] / 2, 0.95], 'len');
+      let khung = [hop([2.4, 1.0, 0.2], [0, -0.5, 0.1], 'nhom'), hop([2.4, 0.2, 1.7], [0, -0.9, 0.95], 'nhom', { vat: 0.03 })];
+      kq.khoi = khung.concat([hop([2.0, 1.0, 0.64], [0, -0.3, 0.52], 'nhua_den', { vat: 0.04 }), o.khoi,
+        hop([0.4, 0.08, 1.1], [0.5, 0.26, 0.6], 'thep_ma', { trong: true }), tru(0.6, 0.5, 'x', [0.5, 0.5, 1.05], 'nhua_cam', { trong: true })]);
+      kq.trangTri = o.trangTri;
+      kq.khoiLuong = klKhoi(khung, TS.nhom) + 4;
+      kq.congTac = { vt: [0, 0.1, 0.78], huong: [0, Math.SQRT1_2, Math.SQRT1_2] };
     } else if (loai == 'kep') {
       // đế nhựa, servo SG90 đứng trên đế (trục ra xuyên đế, quay hàm trái), hai hàm dưới đế quay quanh trục đứng
       let k = CO.kep;
@@ -847,13 +858,15 @@
       let khoi = dau.khoi.map((k) => Object.assign({}, k, { vt: raDau(k.vt) }));
       let tt = dau.trangTri.map((x) => Object.assign({}, x, { vt: raDau(x.vt) }));
       if (vatMe) { vatMe.khoi = vatMe.khoi.concat(khoi); vatMe.trangTri = vatMe.trangTri.concat(tt); vatMe.khoiLuong += dau.khoiLuong; }
-      else them({ id: 'dauCongTac', ten: co.dau == 'kep' ? T('Kẹp gắp', 'Gripper') : co.dau == 'sung' ? T('Súng bắn bi', 'Ball launcher') : co.dau == 'long' ? T('Lồng giữ khối', 'Block cage') : T('Nam châm điện ' + NAM_CHAM.ten, NAM_CHAM.ten + ' electromagnet'), nhom: 'coCau',
+      else them({ id: 'dauCongTac', ten: co.dau == 'kep' ? T('Kẹp gắp', 'Gripper') : co.dau == 'sung' ? T('Súng bắn bi', 'Ball launcher') : co.dau == 'long' ? T('Lồng giữ khối', 'Block cage') : co.dau == 'congTac' ? T('Công tắc chạm', 'Touch switch') : T('Nam châm điện ' + NAM_CHAM.ten, NAM_CHAM.ten + ' electromagnet'), nhom: 'coCau',
         khoiLuong: dau.khoiLuong, khoi: khoi.map((k) => Object.assign({}, k, { vt: V.cong(goc, k.vt) })), trangTri: tt.map((x) => Object.assign({}, x, { vt: V.cong(goc, x.vt) })) });
       let tuyet = (p) => V.cong(goc, raDau(p));             // hệ đầu → hệ xe (lúc lắp)
       if (co.dau == 'sung') {
         ctx.tacDong.push({ loai: 'sung', vat: me, vt: tuyet(dau.nong.vt), huong: dau.nong.huong, cong: ctx.congDC(), oMach: oCo.shift() });
       } else if (co.dau == 'namCham') {
         ctx.tacDong.push({ loai: 'namCham', vat: me, vt: tuyet(dau.mat.vt), huong: dau.mat.huong, cong: ctx.congDC(), oMach: oCo.shift(), ten: T('đầu công tác', 'tool') });
+      } else if (co.dau == 'congTac') {
+        ctx.camBien.push({ loai: 'cham', cong: ctx.cong(), chiTiet: 'dauCongTac', vat: me, vt: tuyet(dau.congTac.vt), huong: dau.congTac.huong, oMach: oCo.shift(), ten: T('đầu cánh tay', 'arm tip') });
       } else if (co.dau == 'long') {
         // lồng không có motor riêng (không chiếm ổ): nâng hạ bằng cánh tay
         if (co.mau) {

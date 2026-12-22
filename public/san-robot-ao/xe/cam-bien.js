@@ -475,6 +475,36 @@ var SRAXeCamBien = (function() {
     this.isPressed = function() { return self.pressed; };
   }
 
+  // Công tắc hành trình ở đầu cánh tay: con lăn nhô lên trên và ra trước. Có vật (không phải xe) lọt vào khoảng
+  // hành trình của con lăn thì công tắc đóng. `vatCham`: lưới của vật đang nhấn, để khung chấm biết đã nhấn vào đâu.
+  const HANH_TRINH_CT = 0.9;              // cm, tính từ góc trên phía trước của thân công tắc
+  function ChamTay(cb, r, scene) {
+    let self = this, kh = new Khung(r, cb);
+    this.type = 'TouchSensor';
+    this.sraLoai = 'cham';
+    this.options = {};
+    this.pressed = false;
+    this.vatCham = null;
+    let ray = new BABYLON.Ray(BABYLON.Vector3.Zero(), new BABYLON.Vector3(0, 1, 0), HANH_TRINH_CT);
+    this.render = function() {
+      let q = kh.nut.absoluteRotationQuaternion || kh.nut.rotationQuaternion;
+      if (!q) return;
+      kh.nut.computeWorldMatrix(true);
+      let goc = bVec(kh.diem(cb.vt));
+      self.vatCham = null;
+      for (let h of [[0, 1, 0], cb.huong, [0, 0, 1]]) for (let x of [-0.8, 0.8]) {
+        let lech = new BABYLON.Vector3(x, 0, 0);
+        lech.rotateByQuaternionToRef(q, lech);
+        ray.origin = goc.add(lech);
+        bVec(h).rotateByQuaternionToRef(q, ray.direction);
+        let hit = scene.pickWithRay(ray, (m) => m.isVisible && m.isEnabled() && khongPhaiXe(m));
+        if (hit && hit.hit && !self.vatCham) self.vatCham = hit.pickedMesh;
+      }
+      self.pressed = !!self.vatCham;
+    };
+    this.isPressed = function() { return self.pressed; };
+  }
+
   // ======================================================================
   // Gyro
   // ======================================================================
@@ -816,7 +846,7 @@ var SRAXeCamBien = (function() {
     if (cb.loai == 'doLine') return new DoLine(cb, r, scene);
     if (cb.loai == 'mau') return new DoLine(cb, r, scene, true);
     if (cb.loai == 'but') return new But(cb, r, scene, banLap);
-    if (cb.loai == 'cham') return new Cham(cb, r, scene, banLap);
+    if (cb.loai == 'cham') return cb.vat ? new ChamTay(cb, r, scene) : new Cham(cb, r, scene, banLap);
     if (cb.loai == 'gyro') return new Gyro(cb, r, scene);
     if (cb.loai == 'gps') return new GPS(cb, r, scene);
     return null;

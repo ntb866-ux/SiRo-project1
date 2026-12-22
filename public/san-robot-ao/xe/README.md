@@ -187,6 +187,8 @@ Chỉ gắn ở mũi: đuôi khung là chỗ dây của các mô-đun dưới g�
 - **Cánh tay 2 đoạn**: thêm khớp khuỷu, mỗi khớp một motor; góc khuỷu tính so với đoạn 1 (−141°…141°).
 - **Thanh trượt**: xe trượt chạy lên xuống ray đứng nhờ motor N20 1:100 và bánh răng bán kính 0,4 cm (`LinearActuator`); vị trí đọc bằng độ của bánh răng, 143° mỗi cm. Hành trình tới 6 cm, ngắn lại nếu siêu âm mũi thấp.
 
+Đầu công tác **công tắc chạm** (`dau: 'congTac'`, chỉ cho cánh tay): công tắc hành trình có con lăn nhô lên trên, bị nhấn khi đầu tay đụng vật từ dưới lên hoặc từ phía trước (tia dò 0,9 cm). Trong chương trình nó là cảm biến chạm, có ổ cắm riêng trên mạch chủ.
+
 Đầu công tác là nam châm điện (thêm được một cảm biến màu nhìn xuống cạnh nam châm), súng bắn bi (mục dưới) hoặc kẹp gắp: hai hàm chạy chung một servo SG90 qua cặp bánh răng (`SwivelActuator`), 0° là khép, mở tới 55°, lúc lắp mở 30°. Hàm có má cao su (ma sát 0,9) nên giữ được khối và kéo theo khi xe chạy.
 
 Motor của khớp bản lề chạy bằng motor khớp của Bullet như bánh xe. Khớp trượt dùng ràng buộc trượt của Bullet để giữ hướng; motor đẩy xe trượt qua một bánh răng ảo mang quán tính rôto quy về trục ra, hai đầu ray tự chặn, encoder đọc theo vị trí thật của xe trượt.

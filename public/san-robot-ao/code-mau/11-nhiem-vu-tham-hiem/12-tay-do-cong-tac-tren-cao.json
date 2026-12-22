@@ -1,0 +1,68 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/12-tay-do-cong-tac-tren-cao",
+  "tenXe": "Xe có công tắc ở đầu cánh tay",
+  "giaiThichXe": "Cánh tay một đoạn ở mũi, động cơ cổng C nâng hạ. Đầu tay bắt công tắc hành trình, con lăn nhô lên trên nên bị nhấn khi tay đụng vật từ dưới lên. Con quay giữ cho xe quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "congTac"
+    },
+    "son": {
+      "khung": "#fbc02d"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          45
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "dongCo",
+          "C",
+          30
+        ],
+        [
+          "cho",
+          [
+            "cham"
+          ]
+        ],
+        [
+          "dungDongCo",
+          "C"
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Ba hộp cách đều nên lặp ba lần. Phần hay nhất là ba khối giữa: cho tay chạy lên, đợi công tắc bị nhấn, dừng tay. Tay dừng ở góc nào là do hộp treo cao hay thấp, chương trình không cần biết.",
+  "sao": 3
+}

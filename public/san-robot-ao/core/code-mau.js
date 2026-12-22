@@ -36,7 +36,8 @@
   //   ['dongCo', cổng, %] chạy động cơ ở cổng (bật nam châm), ['dongCoToi', cổng, %, độ] quay tới góc, ['dungDongCo', cổng]
   //   ['dsChen', tên, giá trị] chèn vào đầu danh sách, ['dsLap', tên, số mục, giá trị] danh sách gồm nhiều mục giống nhau,
   //   ['dsDat', tên, vị trí, giá trị] thay mục ở vị trí đó (mục đầu tiên là số 0)
-  // Giá trị: số, ['ngauNhien', từ, đến] số nguyên ngẫu nhiên, ['dsLay', tên, vị trí] mục của danh sách, ['kc'] khoảng cách siêu âm, ['cham'] đang chạm, ['nut'] nút trên xe đang được bấm, ['goc'] góc quay,
+  //   ['nhayDen', giây] sáng đèn báo trên xe đúng chừng đó giây rồi tắt
+  // Giá trị: số, ['vongBanh', 'TRAI'|'PHAI'] số vòng bánh đã lăn, ['sangPhong'] độ sáng phòng (%), ['camera', 'GREEN'|…] vị trí ngang của màu trong ảnh, ['ngauNhien', từ, đến] số nguyên ngẫu nhiên, ['dsLay', tên, vị trí] mục của danh sách, ['kc'] khoảng cách siêu âm, ['cham'] đang chạm, ['nut'] nút trên xe đang được bấm, ['goc'] góc quay,
   //   ['sang', 'GIUA'|'TRAI'|'PHAI'] độ sáng phản xạ, ['mau', vị trí, 'BLACK'|…] thấy màu,
   //   ['dh'] đồng hồ (giây), ['bien', tên], ['<'|'>'|'=', a, b], ['+'|'-'|'*'|'/', a, b], ['va'|'hoac', a, b], ['khong', a]
   function xml(ds) {
@@ -69,6 +70,9 @@
         case 'sang': return '<block type="sra_do_sang"><field name="CAM_BIEN">' + (v[1] || 'GIUA') + '</field></block>';
         case 'mau': return '<block type="sra_mau_thay"><field name="CAM_BIEN">' + (v[1] || 'GIUA') + '</field><field name="color">' + v[2] + '</field></block>';
         case 'dh': return '<block type="sra_dong_ho"></block>';
+        case 'vongBanh': return '<block type="sra_vong_banh"><field name="BANH">' + v[1] + '</field></block>';
+        case 'sangPhong': return '<block type="sra_sang_phong"></block>';
+        case 'camera': return '<block type="sra_camera_lech"><field name="MAU">' + v[1] + '</field></block>';
         case 'ngauNhien': return '<block type="math_random_int">' + vao('FROM', v[1]) + vao('TO', v[2]) + '</block>';
         case 'dsLay': return '<block type="lists_getIndex"><mutation statement="false" at="true"></mutation><field name="MODE">GET</field><field name="WHERE">FROM_START</field>' +
           '<value name="VALUE"><block type="variables_get">' + vBien(v[1]) + '</block></value>' + vao('AT', v[2]) + '</block>';
@@ -104,6 +108,7 @@
         case 'nghi': return '<block type="sleep"><field name="units">SECONDS</field>' + vao('seconds', l[1]);
         case 'cho': return '<block type="wait_until"><value name="value">' + khoiGiaTri(l[1]) + '</value>';
         case 'bip': return '<block type="beep"><field name="block">BLOCK</field>';
+        case 'nhayDen': return '<block type="sra_nhay_den">' + vao('GIAY', l[1]);
         case 'but': return '<block type="sra_ha_but">';
         case 'nhacBut': return '<block type="sra_nhac_but">';
         case 'goc0': return '<block type="sra_dat_lai_goc">' + truongCong('gyro');

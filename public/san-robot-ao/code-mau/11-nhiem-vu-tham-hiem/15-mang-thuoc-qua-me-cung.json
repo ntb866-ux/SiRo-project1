@@ -1,0 +1,91 @@
+{
+  "bai": "11-nhiem-vu-tham-hiem/15-mang-thuoc-qua-me-cung",
+  "tenXe": "Xe nâng có nam châm điện",
+  "giaiThichXe": "Thanh trượt mang nam châm điện ở mũi. Nhấc hộp lên khỏi sàn thì hộp không cọ sàn và không bị văng khi quay. Con quay giúp đi giữa hành lang.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#0097a7"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      60,
+      600
+    ],
+    [
+      "di",
+      30
+    ],
+    [
+      "dongCoToi",
+      "C",
+      60,
+      360
+    ],
+    [
+      "dongCo",
+      "D",
+      100
+    ],
+    [
+      "dongCoToi",
+      "C",
+      60,
+      600
+    ],
+    [
+      "lui",
+      30
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      135
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      120
+    ],
+    [
+      "dongCoToi",
+      "C",
+      60,
+      360
+    ],
+    [
+      "dungDongCo",
+      "D"
+    ],
+    [
+      "dongCoToi",
+      "C",
+      60,
+      600
+    ]
+  ],
+  "giaiThichCode": "Lấy hộp thuốc rồi lùi về ô xuất phát, đi dọc hành lang dưới ba ô, rẽ lên ba ô nữa. Đoạn cuối bớt 15 cm vì hộp thuốc nằm trước trục bánh 15 cm.",
+  "sao": 3
+}

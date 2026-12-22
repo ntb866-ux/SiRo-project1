@@ -1,0 +1,80 @@
+{
+  "bai": "03-cam-bien-cham-khoang-cach/54-di-tuan-quanh-kho",
+  "tenXe": "Xe tuần tra có siêu âm",
+  "giaiThichXe": "Siêu âm ở mũi canh phía trước. Con quay giữ đường tuần tra vuông vức qua nhiều vòng.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6,
+        "loai": "sieuAm"
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#263238"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "datBien",
+      "bước",
+      0
+    ],
+    [
+      "lapDen",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        25
+      ],
+      [
+        [
+          "neu",
+          [
+            "=",
+            [
+              "bien",
+              "bước"
+            ],
+            6
+          ],
+          [
+            [
+              "phai",
+              90
+            ],
+            [
+              "datBien",
+              "bước",
+              0
+            ]
+          ]
+        ],
+        [
+          "di",
+          15
+        ],
+        [
+          "tangBien",
+          "bước",
+          1
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi lần lặp đi một bước 15 cm. Đủ sáu bước là hết cạnh 90 cm thì quay phải và đếm lại. Trước mỗi bước, vòng lặp hỏi siêu âm một lần, thấy vật gần hơn 25 cm thì thoát ra và xe đứng yên.",
+  "sao": 3
+}
