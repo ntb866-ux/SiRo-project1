@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Kho hàng",
+  "moTaSan": "Sân 200 cm × 200 cm nền bê tông. Lối đi viền vàng chạy dọc trước kệ hàng, số 1 đến 6 trên sàn là số thứ tự ô kệ.",
+  "options": {
+    "imageURL": "san-robot-ao/san/kho-hang/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}
