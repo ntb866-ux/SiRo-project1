@@ -1,0 +1,698 @@
+{
+  "tieuDe": "Chuyến nào cũng chở khách",
+  "tieuDeEn": "No empty trips",
+  "thuTu": 20,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ bảng R2 của cuộc thi Sáng tạo Robotics toàn quốc 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "str-bon-dia-diem",
+  "anhBai": "san/str-bon-dia-diem/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -60,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách đỏ",
+          "tenEn": "red passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách xanh lá",
+          "tenEn": "green passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách xanh dương",
+          "tenEn": "blue passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách vàng",
+          "tenEn": "yellow passenger"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách đỏ",
+          "tenEn": "red passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách xanh lá",
+          "tenEn": "green passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách xanh dương",
+          "tenEn": "blue passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách vàng",
+          "tenEn": "yellow passenger"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách đỏ",
+          "tenEn": "red passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách xanh lá",
+          "tenEn": "green passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách xanh dương",
+          "tenEn": "blue passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách vàng",
+          "tenEn": "yellow passenger"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách đỏ",
+          "tenEn": "red passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách xanh lá",
+          "tenEn": "green passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách xanh dương",
+          "tenEn": "blue passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách vàng",
+          "tenEn": "yellow passenger"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -20,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách đỏ",
+          "tenEn": "red passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách xanh lá",
+          "tenEn": "green passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            60,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách xanh dương",
+          "tenEn": "blue passenger"
+        },
+        {
+          "type": "cylinder",
+          "position": [
+            -60,
+            45,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#FACC15",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "khách vàng",
+          "tenEn": "yellow passenger"
+        }
+      ]
+    }
+  ],
+  "soDo": [
+    "mauGiua",
+    "quangDuong",
+    "thoiGian"
+  ],
+  "vung": {
+    "o0": {
+      "x": -60,
+      "y": -45,
+      "rong": 22,
+      "dai": 22,
+      "ten": "ô đỏ",
+      "tenEn": "red square",
+      "an": true
+    },
+    "o1": {
+      "x": -20,
+      "y": -45,
+      "rong": 22,
+      "dai": 22,
+      "ten": "ô xanh lá",
+      "tenEn": "green square",
+      "an": true
+    },
+    "o2": {
+      "x": 20,
+      "y": -45,
+      "rong": 22,
+      "dai": 22,
+      "ten": "ô xanh dương",
+      "tenEn": "blue square",
+      "an": true
+    },
+    "o3": {
+      "x": 60,
+      "y": -45,
+      "rong": 22,
+      "dai": 22,
+      "ten": "ô vàng",
+      "tenEn": "yellow square",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": 0,
+      "vung": "o0",
+      "diem": 30
+    },
+    {
+      "vatThe": 0,
+      "vung": "o1",
+      "diem": 15
+    },
+    {
+      "vatThe": 0,
+      "vung": "o2",
+      "diem": 15
+    },
+    {
+      "vatThe": 0,
+      "vung": "o3",
+      "diem": 15
+    },
+    {
+      "vatThe": 1,
+      "vung": "o0",
+      "diem": 15
+    },
+    {
+      "vatThe": 1,
+      "vung": "o1",
+      "diem": 30
+    },
+    {
+      "vatThe": 1,
+      "vung": "o2",
+      "diem": 15
+    },
+    {
+      "vatThe": 1,
+      "vung": "o3",
+      "diem": 15
+    },
+    {
+      "vatThe": 2,
+      "vung": "o0",
+      "diem": 15
+    },
+    {
+      "vatThe": 2,
+      "vung": "o1",
+      "diem": 15
+    },
+    {
+      "vatThe": 2,
+      "vung": "o2",
+      "diem": 30
+    },
+    {
+      "vatThe": 2,
+      "vung": "o3",
+      "diem": 15
+    },
+    {
+      "vatThe": 3,
+      "vung": "o0",
+      "diem": 15
+    },
+    {
+      "vatThe": 3,
+      "vung": "o1",
+      "diem": 15
+    },
+    {
+      "vatThe": 3,
+      "vung": "o2",
+      "diem": 15
+    },
+    {
+      "vatThe": 3,
+      "vung": "o3",
+      "diem": 30
+    }
+  ],
+  "deBai": "Bốn hành khách đang chờ ở bốn địa điểm, nhưng **không ai** đứng ở nơi mình muốn tới. Màu của khách cho biết nơi cần đến: **đỏ** cột 0, **xanh lá** cột 1, **xanh dương** cột 2, **vàng** cột 3.\n\nĐón khách ở hàng trên, trả khách ở **ô cùng màu** hàng dưới. Đúng nơi được **30 điểm**, nhầm nơi được **15 điểm**. Mỗi lần bấm Chạy, khách lại đổi chỗ.\n\nXăng có hạn! Muốn đủ 3 sao thì xe đi không quá **790 cm**. Hãy nghĩ xem: trả khách xong, xe nên đón ai tiếp theo?\n\n**Số đo**: các cột cách nhau **40 cm**. Hàng khách chờ và hàng ô trả khách đều cách lối đi **45 cm**. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Đi tới **21 cm** thì cảm biến đọc rõ màu, đi thêm **7 cm** thì khách nằm trong lồng.",
+  "nguyenLi": "**Đi theo vòng khép kín.** Trả khách ở cột nào thì cột đó cũng đang có người chờ, vậy đón luôn người đó. Người này lại dẫn xe tới cột kế tiếp. Sau bốn chuyến, xe trở về đúng cột ban đầu. Trong toán học, đó là một **chu trình** của phép hoán vị.\n\n**Vì sao tiết kiệm?** Nếu làm lần lượt cột 0, 1, 2, 3 thì sau mỗi lần trả khách, xe phải chạy **không tải** về cột kế tiếp. Đi theo chu trình thì mọi đoạn chạy ngang đều có khách. Ngoài đời, xe tải và máy bay chở hàng cũng cố có hàng cho **chiều về**.\n\n**Độ dời có dấu.** Từ cột *ô* tới cột *đích*, độ dời là 40 × (đích − ô). Số dương thì sang phải, số âm thì xe lùi sang trái. Mỗi chuyến xe quay 90° + 90° + 180° = **360°**, nên đầu chuyến nào cũng nhìn lên.\n\n**Quãng đường và độ dời khác nhau.** Sau bốn chuyến, tổng độ dời ngang bằng **0** vì xe về chỗ cũ, nhưng quãng đường thì không bằng 0.\n\nNói với học sinh: bốn bạn ngồi nhầm ghế của nhau. Bạn A đứng dậy tới ghế của mình thì bạn B đang ngồi đó phải đứng dậy tới ghế của B, cứ thế đến khi ai cũng đúng ghế.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 60,
+      "moTa": "Được ít nhất 60 điểm"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Được ít nhất 60 điểm"
+    },
+    {
+      "moTa": "Cả bốn khách tới đúng nơi",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 120,
+          "moTa": "Cả bốn khách tới đúng nơi (120 điểm)"
+        }
+      ]
+    },
+    {
+      "moTa": "Cả bốn khách đúng nơi, xe đi không quá 790 cm",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 120,
+          "moTa": "Cả bốn khách tới đúng nơi (120 điểm)"
+        },
+        {
+          "loai": "quangDuongToiDa",
+          "cm": 790
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Lấy bốn tờ giấy màu xếp lệch chỗ rồi chơi thử. Trả khách xong bạn đang đứng ở cột nào? Ở cột đó còn ai không?",
+    {
+      "noiDung": "Đón khách: đi 21, đổi màu thành số vào biến **đích** (0, 1, 2, 3), đi 7, hạ lồng, lùi 28.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Trả khách: quay phải 90, đi **40 × (đích − ô)**, quay phải 90, đi 28, giơ lồng, lùi 28, quay phải 180.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Trả xong thì đặt **ô = đích**: xe đang ở cột đó và đón luôn người đang chờ. **Lặp 4 lần**, không cần quay lại cột cũ.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 240,
+  "hienTiaDo": false
+}

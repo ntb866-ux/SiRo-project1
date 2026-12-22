@@ -1,0 +1,265 @@
+{
+  "bai": "14-sang-tao-robotics/05-kho-hang-thong-minh",
+  "tenXe": "Xe kho: lồng, hai mắt dò line, cảm biến màu dưới gầm",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng, động cơ cổng C. Dưới gầm có cảm biến màu ở giữa để đọc thẻ, hai mắt dò line hai bên cách nhau 6 cm để bám vạch rộng 3 cm.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "doLine",
+        "x": -3,
+        "z": 7
+      },
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 4
+      },
+      {
+        "loai": "doLine",
+        "x": 3,
+        "z": 7
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long"
+    },
+    "son": {
+      "khung": "#ca8a04"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      50
+    ],
+    [
+      "di",
+      14
+    ],
+    [
+      "neu",
+      [
+        "mau",
+        "GIUA",
+        "RED"
+      ],
+      [
+        [
+          "datBien",
+          "mã",
+          1
+        ]
+      ],
+      [
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "GREEN"
+          ],
+          [
+            [
+              "datBien",
+              "mã",
+              2
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "mau",
+                "GIUA",
+                "BLUE"
+              ],
+              [
+                [
+                  "datBien",
+                  "mã",
+                  3
+                ]
+              ],
+              [
+                [
+                  "datBien",
+                  "mã",
+                  4
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "di",
+      14
+    ],
+    [
+      "goi",
+      "qua vạch",
+      [
+        "bien",
+        "mã"
+      ]
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      28
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      0
+    ],
+    [
+      "lui",
+      28
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "goi",
+      "qua vạch",
+      [
+        "-",
+        5,
+        [
+          "bien",
+          "mã"
+        ]
+      ]
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "lui",
+      25
+    ],
+    [
+      "dinhNghia",
+      "qua vạch",
+      [
+        [
+          "lap",
+          [
+            "bien",
+            "n"
+          ],
+          [
+            [
+              "lapDen",
+              [
+                "va",
+                [
+                  "<",
+                  [
+                    "sang",
+                    "TRAI"
+                  ],
+                  50
+                ],
+                [
+                  "<",
+                  [
+                    "sang",
+                    "PHAI"
+                  ],
+                  50
+                ]
+              ],
+              [
+                [
+                  "neu",
+                  [
+                    "<",
+                    [
+                      "sang",
+                      "TRAI"
+                    ],
+                    50
+                  ],
+                  [
+                    [
+                      "banh",
+                      -10,
+                      40
+                    ]
+                  ],
+                  [
+                    [
+                      "neu",
+                      [
+                        "<",
+                        [
+                          "sang",
+                          "PHAI"
+                        ],
+                        50
+                      ],
+                      [
+                        [
+                          "banh",
+                          40,
+                          -10
+                        ]
+                      ],
+                      [
+                        [
+                          "banh",
+                          35,
+                          35
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "dung"
+            ],
+            [
+              "di",
+              7
+            ]
+          ]
+        ]
+      ],
+      [
+        "n"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"qua vạch (n)\" dò line cho tới khi đếm đủ n vạch ngang. Gọi nó hai lần, với mã và với 5 − mã, là đi hết con đường.",
+  "sao": 3
+}

@@ -1,0 +1,598 @@
+{
+  "tieuDe": "Cân hàng bằng đòn bẩy",
+  "tieuDeEn": "Weigh parcels with a lever",
+  "thuTu": 40,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ bảng R2 của cuộc thi Sáng tạo Robotics toàn quốc 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "str-can-don-bay",
+  "anhBai": "san/str-can-don-bay/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -80,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "compound",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "ten": "cân 1",
+      "tenEn": "scale 1",
+      "objects": [
+        {
+          "type": "box",
+          "position": [
+            -80,
+            51,
+            4
+          ],
+          "size": [
+            3,
+            2,
+            8
+          ],
+          "color": "#475569",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 0.5,
+            "restitution": 0
+          }
+        },
+        {
+          "type": "hinge",
+          "position": [
+            0,
+            -5,
+            2
+          ],
+          "size": [
+            6,
+            1,
+            0
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "hide": true,
+          "physicsOptions": false,
+          "objects": [
+            {
+              "type": "box",
+              "position": [
+                0,
+                4.5,
+                0
+              ],
+              "rotation": [
+                -90,
+                0,
+                0
+              ],
+              "size": [
+                50,
+                5,
+                1
+              ],
+              "color": "#E3B778",
+              "physicsOptions": {
+                "mass": 700,
+                "friction": 1,
+                "restitution": 0,
+                "dampLinear": 0.2,
+                "dampAngular": 0.9
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "compound",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "ten": "cân 2",
+      "tenEn": "scale 2",
+      "objects": [
+        {
+          "type": "box",
+          "position": [
+            -20,
+            51,
+            4
+          ],
+          "size": [
+            3,
+            2,
+            8
+          ],
+          "color": "#475569",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 0.5,
+            "restitution": 0
+          }
+        },
+        {
+          "type": "hinge",
+          "position": [
+            0,
+            -5,
+            2
+          ],
+          "size": [
+            6,
+            1,
+            0
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "hide": true,
+          "physicsOptions": false,
+          "objects": [
+            {
+              "type": "box",
+              "position": [
+                0,
+                4.5,
+                0
+              ],
+              "rotation": [
+                -90,
+                0,
+                0
+              ],
+              "size": [
+                50,
+                5,
+                1
+              ],
+              "color": "#E3B778",
+              "physicsOptions": {
+                "mass": 700,
+                "friction": 1,
+                "restitution": 0,
+                "dampLinear": 0.2,
+                "dampAngular": 0.9
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "compound",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "ten": "cân 3",
+      "tenEn": "scale 3",
+      "objects": [
+        {
+          "type": "box",
+          "position": [
+            40,
+            51,
+            4
+          ],
+          "size": [
+            3,
+            2,
+            8
+          ],
+          "color": "#475569",
+          "physicsOptions": {
+            "mass": 0,
+            "friction": 0.5,
+            "restitution": 0
+          }
+        },
+        {
+          "type": "hinge",
+          "position": [
+            0,
+            -5,
+            2
+          ],
+          "size": [
+            6,
+            1,
+            0
+          ],
+          "rotation": [
+            90,
+            0,
+            0
+          ],
+          "hide": true,
+          "physicsOptions": false,
+          "objects": [
+            {
+              "type": "box",
+              "position": [
+                0,
+                4.5,
+                0
+              ],
+              "rotation": [
+                -90,
+                0,
+                0
+              ],
+              "size": [
+                50,
+                5,
+                1
+              ],
+              "color": "#E3B778",
+              "physicsOptions": {
+                "mass": 700,
+                "friction": 1,
+                "restitution": 0,
+                "dampLinear": 0.2,
+                "dampAngular": 0.9
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "box",
+      "position": [
+        -87,
+        46,
+        2.85
+      ],
+      "size": [
+        4,
+        7.4,
+        1.5
+      ],
+      "color": "#DC6B3F",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 1,
+        "restitution": 0
+      },
+      "ten": "kiện hàng 1",
+      "tenEn": "parcel 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        -27,
+        46,
+        3.6
+      ],
+      "size": [
+        4,
+        7.4,
+        3
+      ],
+      "color": "#DC6B3F",
+      "physicsOptions": {
+        "mass": 60,
+        "friction": 1,
+        "restitution": 0
+      },
+      "ten": "kiện hàng 2",
+      "tenEn": "parcel 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        33,
+        46,
+        4.35
+      ],
+      "size": [
+        4,
+        7.4,
+        4.5
+      ],
+      "color": "#DC6B3F",
+      "physicsOptions": {
+        "mass": 90,
+        "friction": 1,
+        "restitution": 0
+      },
+      "ten": "kiện hàng 3",
+      "tenEn": "parcel 3"
+    },
+    {
+      "type": "box",
+      "position": [
+        -80,
+        -45,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#EAB308",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 1,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "quả cân 1",
+      "tenEn": "weight 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        -20,
+        -45,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#EAB308",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 1,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "quả cân 2",
+      "tenEn": "weight 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        40,
+        -45,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#EAB308",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 1,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "quả cân 3",
+      "tenEn": "weight 3"
+    },
+    {
+      "type": "box",
+      "position": [
+        -89.6,
+        42.7,
+        3.0
+      ],
+      "size": [
+        0.8,
+        0.8,
+        6
+      ],
+      "color": "#475569",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -89.6,
+        49.3,
+        3.0
+      ],
+      "size": [
+        0.8,
+        0.8,
+        6
+      ],
+      "color": "#475569",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -29.6,
+        42.7,
+        3.0
+      ],
+      "size": [
+        0.8,
+        0.8,
+        6
+      ],
+      "color": "#475569",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -29.6,
+        49.3,
+        3.0
+      ],
+      "size": [
+        0.8,
+        0.8,
+        6
+      ],
+      "color": "#475569",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        30.4,
+        42.7,
+        3.0
+      ],
+      "size": [
+        0.8,
+        0.8,
+        6
+      ],
+      "color": "#475569",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        30.4,
+        49.3,
+        3.0
+      ],
+      "size": [
+        0.8,
+        0.8,
+        6
+      ],
+      "color": "#475569",
+      "physicsOptions": "fixed"
+    }
+  ],
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "vung": {
+    "can1": {
+      "x": -73,
+      "y": 45,
+      "rong": 2.4,
+      "dai": 4,
+      "ten": "vị trí thăng bằng 1",
+      "tenEn": "balance point 1",
+      "an": true
+    },
+    "can2": {
+      "x": -6,
+      "y": 45,
+      "rong": 2.4,
+      "dai": 4,
+      "ten": "vị trí thăng bằng 2",
+      "tenEn": "balance point 2",
+      "an": true
+    },
+    "can3": {
+      "x": 61,
+      "y": 45,
+      "rong": 2.4,
+      "dai": 4,
+      "ten": "vị trí thăng bằng 3",
+      "tenEn": "balance point 3",
+      "an": true
+    }
+  },
+  "deBai": "Kho hàng có ba **cái cân đòn**. Trên mỗi cân, một **kiện hàng** đang đè đầu trái chúi xuống. Hãy đặt **một quả cân** (vàng) vào bên phải để đòn cân **nằm ngang**.\n\nBa quả cân nặng **bằng nhau**. Kiện **x1** nặng bằng **1** quả cân, kiện **x2** bằng **2** quả, kiện **x3** bằng **3** quả. Mỗi cân chỉ có một quả cân, vậy bạn thay đổi được điều gì?\n\n**Số đo**: vạch đỏ trên sàn cách nhau **7 cm**, vạch xám là **trục cân**. Kiện hàng nào cũng nằm cách trục **7 cm** về bên trái. Hai cân cạnh nhau cách **60 cm**. Từ lối đi, hàng cân ở phía trước, hàng quả cân ở phía sau, đều cách **45 cm**. Xe đứng thẳng hàng với trục của cân 1.\n\nXe có **nam châm điện** ở trước trục bánh **15 cm**, nên đi tới **30 cm** là vừa tầm. **Động cơ C** nâng hạ: góc **360** là chạm quả cân trên sàn, góc **740** là vừa trên mặt đòn cân, góc **850** là cao nhất. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả.",
+  "nguyenLi": "**Quy tắc đòn bẩy.** Tác dụng làm quay của một lực gọi là **mômen lực**, bằng lực nhân với **cánh tay đòn**: M = F × d. Đòn cân nằm ngang khi mômen hai bên bằng nhau: F₁ × d₁ = F₂ × d₂.\n\n**Áp dụng.** Bên trái: kiện nặng gấp *i* lần quả cân, cách trục 7 cm. Bên phải: một quả cân, cách trục *d*. Ta có i × 7 = 1 × d, nên **d = 7 × i**: 7 cm, 14 cm, 21 cm. Kiện nặng gấp ba thì quả cân đứng xa gấp ba. Đây là đại lượng **tỉ lệ thuận**.\n\n**Vì sao chỉ một công thức?** Ba cái cân giống hệt nhau, chỉ khác số *i*. Biến *i* tăng 1 sau mỗi vòng lặp nên một đoạn chương trình dùng cho cả ba. Sang cân kế tiếp, xe đi nốt phần còn lại: 60 − 7 × i.\n\n**Vì sao đòn cân tự đứng yên?** Đòn treo thấp hơn trục quay, nên trọng tâm nằm dưới trục. Lệch một chút thì trọng lực kéo nó về, giống con lắc. Vì vậy đặt lệch vài milimét thì đòn chỉ hơi nghiêng.\n\nNói với học sinh: chơi bập bênh với em nhỏ, bạn nặng hơn nên phải ngồi gần trục, còn em ngồi tận đầu ván thì hai bên mới cân.",
+  "mucTieu": [
+    {
+      "loai": "canThangBang",
+      "vatThe": 0,
+      "saiSo": 1.2
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Cân 1 thăng bằng"
+    },
+    {
+      "moTa": "Cả ba cân thăng bằng",
+      "dieuKien": [
+        {
+          "loai": "canThangBang",
+          "vatThe": 0,
+          "saiSo": 1.2
+        },
+        {
+          "loai": "canThangBang",
+          "vatThe": 1,
+          "saiSo": 1.2
+        },
+        {
+          "loai": "canThangBang",
+          "vatThe": 2,
+          "saiSo": 1.2
+        }
+      ]
+    },
+    {
+      "moTa": "Cả ba cân thăng bằng, có vòng lặp và biến, tối đa 24 khối",
+      "dieuKien": [
+        {
+          "loai": "canThangBang",
+          "vatThe": 0,
+          "saiSo": 1.2
+        },
+        {
+          "loai": "canThangBang",
+          "vatThe": 1,
+          "saiSo": 1.2
+        },
+        {
+          "loai": "canThangBang",
+          "vatThe": 2,
+          "saiSo": 1.2
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "math_change",
+            "variables_set"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "variable (set or change)"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 24
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Lấy thước kẻ gác lên bút chì, đặt 2 đồng xu một bên và 1 đồng xu bên kia. Đồng xu lẻ phải đứng gần hay xa bút chì hơn?",
+    {
+      "noiDung": "Trái: số lần nặng × 7. Phải: 1 × d. Hai bên bằng nhau thì d bằng bao nhiêu với x1, x2, x3?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lấy quả cân: quay phải 180, đi 30, C tới 360, D 100 %, C tới 850, lùi 30. Đặt: quay trái 90, đi **7 × i**, quay trái 90, đi 30, C tới 740, dừng D, nghỉ 0,5 giây, C tới 850, lùi 30.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Sang cân kế: quay phải 90, đi **60 − 7 × i**, quay trái 90, tăng i thêm 1. Đặt i = 1 ở đầu và **lặp 3 lần**. Nhớ nâng C tới 850 trước khi chạy.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 200,
+  "hienTiaDo": false
+}

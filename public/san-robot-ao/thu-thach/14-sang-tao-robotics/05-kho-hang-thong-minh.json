@@ -1,0 +1,465 @@
+{
+  "tieuDe": "Kho hàng thông minh",
+  "tieuDeEn": "The smart warehouse",
+  "thuTu": 50,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ bảng R2 của cuộc thi Sáng tạo Robotics toàn quốc 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "str-kho-thong-minh",
+  "anhBai": "san/str-kho-thong-minh/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -108,
+    "y": -45,
+    "goc": 90
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        -55,
+        0,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#C2410C",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "kiện hàng 1",
+      "tenEn": "parcel 1"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -20,
+        0,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#C2410C",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "kiện hàng 2",
+      "tenEn": "parcel 2"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        15,
+        0,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#C2410C",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "kiện hàng 3",
+      "tenEn": "parcel 3"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        50,
+        0,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#C2410C",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "kiện hàng 4",
+      "tenEn": "parcel 4"
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -90,
+            -45,
+            0.05
+          ],
+          "size": [
+            16,
+            16,
+            0.1
+          ],
+          "color": "#2563EB",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 0,
+          "vung": "tram",
+          "diem": -40
+        },
+        {
+          "vatThe": 1,
+          "vung": "tram",
+          "diem": -40
+        },
+        {
+          "vatThe": 2,
+          "vung": "tram",
+          "diem": 40
+        },
+        {
+          "vatThe": 3,
+          "vung": "tram",
+          "diem": -40
+        },
+        {
+          "vatThe": 0,
+          "vung": "ke1",
+          "diem": 10
+        },
+        {
+          "vatThe": 1,
+          "vung": "ke2",
+          "diem": 10
+        },
+        {
+          "vatThe": 3,
+          "vung": "ke4",
+          "diem": 10
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -90,
+            -45,
+            0.05
+          ],
+          "size": [
+            16,
+            16,
+            0.1
+          ],
+          "color": "#E11D48",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 0,
+          "vung": "tram",
+          "diem": 40
+        },
+        {
+          "vatThe": 1,
+          "vung": "tram",
+          "diem": -40
+        },
+        {
+          "vatThe": 2,
+          "vung": "tram",
+          "diem": -40
+        },
+        {
+          "vatThe": 3,
+          "vung": "tram",
+          "diem": -40
+        },
+        {
+          "vatThe": 1,
+          "vung": "ke2",
+          "diem": 10
+        },
+        {
+          "vatThe": 2,
+          "vung": "ke3",
+          "diem": 10
+        },
+        {
+          "vatThe": 3,
+          "vung": "ke4",
+          "diem": 10
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -90,
+            -45,
+            0.05
+          ],
+          "size": [
+            16,
+            16,
+            0.1
+          ],
+          "color": "#FACC15",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 0,
+          "vung": "tram",
+          "diem": -40
+        },
+        {
+          "vatThe": 1,
+          "vung": "tram",
+          "diem": -40
+        },
+        {
+          "vatThe": 2,
+          "vung": "tram",
+          "diem": -40
+        },
+        {
+          "vatThe": 3,
+          "vung": "tram",
+          "diem": 40
+        },
+        {
+          "vatThe": 0,
+          "vung": "ke1",
+          "diem": 10
+        },
+        {
+          "vatThe": 1,
+          "vung": "ke2",
+          "diem": 10
+        },
+        {
+          "vatThe": 2,
+          "vung": "ke3",
+          "diem": 10
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -90,
+            -45,
+            0.05
+          ],
+          "size": [
+            16,
+            16,
+            0.1
+          ],
+          "color": "#16C016",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 0,
+          "vung": "tram",
+          "diem": -40
+        },
+        {
+          "vatThe": 1,
+          "vung": "tram",
+          "diem": 40
+        },
+        {
+          "vatThe": 2,
+          "vung": "tram",
+          "diem": -40
+        },
+        {
+          "vatThe": 3,
+          "vung": "tram",
+          "diem": -40
+        },
+        {
+          "vatThe": 0,
+          "vung": "ke1",
+          "diem": 10
+        },
+        {
+          "vatThe": 2,
+          "vung": "ke3",
+          "diem": 10
+        },
+        {
+          "vatThe": 3,
+          "vung": "ke4",
+          "diem": 10
+        }
+      ]
+    }
+  ],
+  "soDo": [
+    "mauGiua",
+    "doSangTrai",
+    "doSangPhai",
+    "thoiGian"
+  ],
+  "vung": {
+    "ke1": {
+      "x": -55,
+      "y": 0,
+      "rong": 10,
+      "dai": 10,
+      "ten": "kệ 1",
+      "tenEn": "shelf 1",
+      "an": true
+    },
+    "ke2": {
+      "x": -20,
+      "y": 0,
+      "rong": 10,
+      "dai": 10,
+      "ten": "kệ 2",
+      "tenEn": "shelf 2",
+      "an": true
+    },
+    "ke3": {
+      "x": 15,
+      "y": 0,
+      "rong": 10,
+      "dai": 10,
+      "ten": "kệ 3",
+      "tenEn": "shelf 3",
+      "an": true
+    },
+    "ke4": {
+      "x": 50,
+      "y": 0,
+      "rong": 10,
+      "dai": 10,
+      "ten": "kệ 4",
+      "tenEn": "shelf 4",
+      "an": true
+    },
+    "tram": {
+      "x": 92,
+      "y": 51,
+      "rong": 24,
+      "dai": 28,
+      "ten": "trạm trung chuyển",
+      "tenEn": "transfer hub",
+      "an": true
+    }
+  },
+  "diemSo": [],
+  "deBai": "Kho hàng vừa nhận một đơn. **Thẻ màu** trên vạch cho biết **mã** của kiện cần lấy: **đỏ** là 1, **xanh lá** là 2, **xanh dương** là 3, **vàng** là 4. Mỗi lần bấm Chạy, mã lại đổi.\n\nHãy **đọc thẻ**, chạy theo **vạch đen** tới **ngã rẽ có số bằng mã**, rẽ lên lấy kiện hàng, rồi theo vạch đưa nó tới **trạm trung chuyển** (ô xanh lá nhạt).\n\nĐúng kiện tới trạm được **40 điểm**, nhầm kiện bị **trừ 40 điểm**. Mỗi kiện khác còn trên kệ được **10 điểm**.\n\n**Số đo**: đi tới **14 cm** thì cảm biến màu dưới gầm nằm trên thẻ, đi thêm **14 cm** là ra khỏi thẻ. Có bốn ngã rẽ, thêm vạch ngang trước trạm là **năm vạch ngang**. Kiện hàng cách ngã rẽ **45 cm** về bên trái.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Hai **mắt dò line** nằm hai bên vạch, ở trước trục bánh **7 cm**.",
+  "nguyenLi": "**Mã là một con số, con số là một vị trí.** Đổi màu thẻ thành số *mã*, rồi đếm đủ *mã* vạch ngang là tới nơi. Bưu điện cũng làm vậy: mã bưu chính là con số, máy đọc số rồi gạt thư vào đúng ngăn.\n\n**Tổng không đổi.** Cả đường có 5 vạch ngang. Lấy hàng ở vạch thứ *mã* thì còn **5 − mã** vạch nữa là tới trạm. Vì mã + (5 − mã) = 5, một chương trình đúng cho cả bốn mã.\n\n**Hai mắt, ba tình huống.** Vạch đen hấp thụ ánh sáng nên mắt nào ở trên vạch thì đo được số nhỏ. Mắt trái tối: xe lệch phải, lái sang trái. Mắt phải tối: lái sang phải. **Cả hai cùng tối**: đang ở vạch ngang, đếm thêm một.\n\n**Vì sao đi thêm 7 cm sau mỗi vạch?** Mắt nằm trước trục bánh 7 cm. Đi thêm 7 cm thì trục bánh tới đúng ngã rẽ, quay 90° là nhìn thẳng vào nhánh. Bước này cũng đưa mắt ra khỏi vạch ngang để không đếm một vạch hai lần.\n\nNói với học sinh: bạn đi thang bộ tìm lớp ở tầng 3. Bạn không cần biết mỗi tầng cao bao nhiêu mét, chỉ cần đếm đủ số tầng.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 40,
+      "moTa": "Đưa đúng kiện hàng tới trạm (từ 40 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đưa đúng kiện hàng tới trạm"
+    },
+    {
+      "moTa": "Đúng kiện, ba kiện kia vẫn trên kệ",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 70,
+          "moTa": "Đúng kiện tới trạm, ba kiện kia còn trên kệ (70 điểm)"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng mắt dò line và khối tự tạo, xong trong 70 giây",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_do_sang",
+          "tenKhoi": "độ sáng phản xạ (mắt dò line)",
+          "tenKhoiEn": "reflected light (line sensor)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "procedures_callnoreturn"
+          ],
+          "tenKhoi": "tự tạo",
+          "tenKhoiEn": "your own block"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 70
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Chia thành bốn việc: đọc mã, tới ngã rẽ, lấy hàng, tới trạm. Hai việc nào giống nhau?",
+    {
+      "noiDung": "Đọc mã: đi 14, dùng các khối nếu để đặt **mã** = 1, 2, 3 hoặc 4, rồi đi thêm 14 cho mắt ra khỏi thẻ.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Khối tự tạo **qua vạch (n)**: lặp n lần { lặp cho đến khi sáng trái < 50 **và** sáng phải < 50: dò line; dừng; đi 7 }. Dò line: trái tối thì chạy bánh −10, 40; phải tối thì 40, −10; không thì 35, 35.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Giơ lồng, đọc mã, **qua vạch (mã)**, quay trái 90, đi 28, hạ lồng, lùi 28, quay phải 90, **qua vạch (5 − mã)**, giơ lồng, lùi 25.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 150,
+  "hienTiaDo": false
+}

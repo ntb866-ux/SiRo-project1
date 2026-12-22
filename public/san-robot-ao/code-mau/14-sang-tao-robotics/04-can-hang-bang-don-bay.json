@@ -1,0 +1,149 @@
+{
+  "bai": "14-sang-tao-robotics/04-can-hang-bang-don-bay",
+  "tenXe": "Xe đặt quả cân: nam châm điện trên thanh trượt",
+  "giaiThichXe": "Động cơ cổng C kéo thanh trượt lên xuống, cổng D bật nam châm điện hút quả cân bằng thép. Con quay giúp quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#7c3aed"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      60,
+      850
+    ],
+    [
+      "datBien",
+      "i",
+      1
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "phai",
+          180
+        ],
+        [
+          "di",
+          30
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          360
+        ],
+        [
+          "dongCo",
+          "D",
+          100
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "lui",
+          30
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          [
+            "*",
+            7,
+            [
+              "bien",
+              "i"
+            ]
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          30
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          740
+        ],
+        [
+          "dungDongCo",
+          "D"
+        ],
+        [
+          "nghi",
+          0.5
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "lui",
+          30
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          [
+            "-",
+            60,
+            [
+              "*",
+              7,
+              [
+                "bien",
+                "i"
+              ]
+            ]
+          ]
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "tangBien",
+          "i",
+          1
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến i vừa là số thứ tự của cân, vừa là số lần kiện hàng nặng hơn quả cân. Quả cân đặt cách trục 7 × i nên mômen hai bên bằng nhau.",
+  "sao": 3
+}
