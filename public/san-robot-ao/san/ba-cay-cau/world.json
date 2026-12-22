@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Ba cây cầu",
+  "moTaSan": "Đường thẳng qua ba cây cầu: bê tông sáng, gỗ nâu, nhựa đường sẫm. Sân 120 cm × 260 cm có tường. Gốc tọa độ (0, 0) ở giữa cầu gỗ.",
+  "options": {
+    "imageURL": "san-robot-ao/san/ba-cay-cau/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}
