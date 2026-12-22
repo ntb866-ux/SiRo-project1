@@ -1,0 +1,139 @@
+{
+  "bai": "09-do-line-nang-cao/cho-thung-theo-vach",
+  "tenXe": "Xe chở thùng: lồng trên cánh tay, hai mắt dò line",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng, động cơ cổng C nâng hạ. Hai mắt dò line dưới gầm nằm hai bên vạch, cách nhau 6 cm, nên vạch 3 cm lọt giữa hai mắt khi xe đi đúng.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "doLine",
+        "x": -3,
+        "z": 7
+      },
+      {
+        "loai": "doLine",
+        "x": 3,
+        "z": 7
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": false
+    },
+    "son": {
+      "khung": "#0f766e"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "di",
+      40
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      0
+    ],
+    [
+      "lapDen",
+      [
+        "va",
+        [
+          "<",
+          [
+            "sang",
+            "TRAI"
+          ],
+          50
+        ],
+        [
+          "<",
+          [
+            "sang",
+            "PHAI"
+          ],
+          50
+        ]
+      ],
+      [
+        [
+          "neu",
+          [
+            "<",
+            [
+              "sang",
+              "TRAI"
+            ],
+            50
+          ],
+          [
+            [
+              "banh",
+              -10,
+              45
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "<",
+                [
+                  "sang",
+                  "PHAI"
+                ],
+                50
+              ],
+              [
+                [
+                  "banh",
+                  45,
+                  -10
+                ]
+              ],
+              [
+                [
+                  "banh",
+                  40,
+                  40
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "lui",
+      25
+    ]
+  ],
+  "giaiThichCode": "Ba phần nối nhau. Lấy hàng: giơ lồng, đi 40 cm, hạ lồng trùm thùng. Chở: mắt nào thấy đen thì lái về phía đó, tới khi cả hai mắt cùng thấy đen (vạch ngang). Thả: dừng, giơ lồng, lùi 25 cm.",
+  "sao": 3
+}
