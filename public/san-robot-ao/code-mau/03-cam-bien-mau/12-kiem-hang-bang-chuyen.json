@@ -1,0 +1,90 @@
+{
+  "bai": "03-cam-bien-mau/12-kiem-hang-bang-chuyen",
+  "tenXe": "Xe kiểm hàng có cảm biến màu nhìn xa",
+  "giaiThichXe": "Cảm biến màu nhìn xa trên giá phía mũi, nhìn thẳng ra băng chuyền để đọc màu món hàng cách khoảng 10 cm. Con quay trên nắp giúp quay đúng 90° để đi dọc hàng ô số.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "loai": "mauXa",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#00838f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "datBien",
+      "lỗi",
+      0
+    ],
+    [
+      "lapDen",
+      [
+        ">",
+        [
+          "dh"
+        ],
+        20
+      ],
+      [
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "tangBien",
+              "lỗi",
+              1
+            ],
+            [
+              "cho",
+              [
+                "khong",
+                [
+                  "mau",
+                  "GIUA",
+                  "RED"
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      [
+        "*",
+        [
+          "bien",
+          "lỗi"
+        ],
+        22
+      ]
+    ]
+  ],
+  "giaiThichCode": "Trong 20 giây, robot hỏi liên tục \"có thấy đỏ không\". Thấy đỏ thì cộng 1 rồi chờ món đó đi khỏi mới hỏi tiếp, nên mỗi món lỗi chỉ được đếm một lần dù dài hay ngắn. Mỗi ô số cách nhau 22 cm nên đi lỗi × 22 cm.",
+  "sao": 3
+}

@@ -1,0 +1,1843 @@
+{
+  "tieuDe": "Kiểm hàng trên băng chuyền",
+  "tieuDeEn": "Quality control on the conveyor",
+  "thuTu": 640,
+  "san": "xuong-kiem-hang",
+  "anhBai": "san/xuong-kiem-hang/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "viTriBatDau": {
+    "x": -60,
+    "y": -34,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -103,
+        -5,
+        11.0
+      ],
+      "size": [
+        28,
+        22,
+        22
+      ],
+      "color": "#3F51B5",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -103,
+        -5,
+        24.5
+      ],
+      "size": [
+        20,
+        15,
+        5
+      ],
+      "color": "#FFC107",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        103,
+        -5,
+        11.0
+      ],
+      "size": [
+        28,
+        22,
+        22
+      ],
+      "color": "#8D6E63",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        103,
+        -5,
+        23.5
+      ],
+      "size": [
+        24,
+        18,
+        3
+      ],
+      "color": "#6D4C41",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        3.5,
+        0.8
+      ],
+      "size": [
+        178,
+        1.2,
+        1.6
+      ],
+      "color": "#9AA3AF",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        0,
+        -13.5,
+        0.8
+      ],
+      "size": [
+        178,
+        1.2,
+        1.6
+      ],
+      "color": "#9AA3AF",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -50,
+        52,
+        5.0
+      ],
+      "size": [
+        28,
+        14,
+        10
+      ],
+      "color": "#B0BEC5",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -56,
+        52,
+        14.5
+      ],
+      "size": [
+        11,
+        10,
+        9
+      ],
+      "color": "#F57C00",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -43,
+        52,
+        13.5
+      ],
+      "size": [
+        9,
+        9,
+        7
+      ],
+      "color": "#CFA06B",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -10,
+        52,
+        5.0
+      ],
+      "size": [
+        28,
+        14,
+        10
+      ],
+      "color": "#B0BEC5",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -16,
+        52,
+        14.5
+      ],
+      "size": [
+        11,
+        10,
+        9
+      ],
+      "color": "#0288D1",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        -3,
+        52,
+        13.5
+      ],
+      "size": [
+        9,
+        9,
+        7
+      ],
+      "color": "#CFA06B",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        30,
+        52,
+        5.0
+      ],
+      "size": [
+        28,
+        14,
+        10
+      ],
+      "color": "#B0BEC5",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        24,
+        52,
+        14.5
+      ],
+      "size": [
+        11,
+        10,
+        9
+      ],
+      "color": "#7B1FA2",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        37,
+        52,
+        13.5
+      ],
+      "size": [
+        9,
+        9,
+        7
+      ],
+      "color": "#CFA06B",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        62,
+        52,
+        5.0
+      ],
+      "size": [
+        28,
+        14,
+        10
+      ],
+      "color": "#B0BEC5",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        56,
+        52,
+        14.5
+      ],
+      "size": [
+        11,
+        10,
+        9
+      ],
+      "color": "#F57C00",
+      "physicsOptions": false
+    },
+    {
+      "type": "box",
+      "position": [
+        69,
+        52,
+        13.5
+      ],
+      "size": [
+        9,
+        9,
+        7
+      ],
+      "color": "#CFA06B",
+      "physicsOptions": false
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            10,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            8,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            18,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            12,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            10,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            16,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "chuyenDong": [
+        {
+          "vatThe": 18,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              0.2,
+              -103,
+              -5,
+              0
+            ],
+            [
+              13.07,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 19,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              1.64,
+              -103,
+              -5,
+              0
+            ],
+            [
+              14.51,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 20,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              3.2,
+              -103,
+              -5,
+              0
+            ],
+            [
+              16.07,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 21,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              5.64,
+              -103,
+              -5,
+              0
+            ],
+            [
+              18.51,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 22,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              7.08,
+              -103,
+              -5,
+              0
+            ],
+            [
+              19.95,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 23,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              9.76,
+              -103,
+              -5,
+              0
+            ],
+            [
+              22.64,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": 6,
+          "y": -34
+        },
+        "giua": {
+          "x": 6,
+          "y": -34
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            16,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            8,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            14,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            8,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            10,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            12,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            8,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "chuyenDong": [
+        {
+          "vatThe": 18,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              0.2,
+              -103,
+              -5,
+              0
+            ],
+            [
+              13.07,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 19,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              2.2,
+              -103,
+              -5,
+              0
+            ],
+            [
+              15.07,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 20,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              3.64,
+              -103,
+              -5,
+              0
+            ],
+            [
+              16.51,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 21,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              5.08,
+              -103,
+              -5,
+              0
+            ],
+            [
+              17.95,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 22,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              7.26,
+              -103,
+              -5,
+              0
+            ],
+            [
+              20.14,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 23,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              8.82,
+              -103,
+              -5,
+              0
+            ],
+            [
+              21.7,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 24,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              10.2,
+              -103,
+              -5,
+              0
+            ],
+            [
+              23.07,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": -16,
+          "y": -34
+        },
+        "giua": {
+          "x": -16,
+          "y": -34
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            8,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            8,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            16,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            10,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            12,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            18,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "chuyenDong": [
+        {
+          "vatThe": 18,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              0.2,
+              -103,
+              -5,
+              0
+            ],
+            [
+              13.07,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 19,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              1.45,
+              -103,
+              -5,
+              0
+            ],
+            [
+              14.32,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 20,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              3.2,
+              -103,
+              -5,
+              0
+            ],
+            [
+              16.07,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 21,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              5.51,
+              -103,
+              -5,
+              0
+            ],
+            [
+              18.39,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 22,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              6.95,
+              -103,
+              -5,
+              0
+            ],
+            [
+              19.82,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 23,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              8.76,
+              -103,
+              -5,
+              0
+            ],
+            [
+              21.64,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": 50,
+          "y": -34
+        },
+        "giua": {
+          "x": 50,
+          "y": -34
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            12,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            18,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            18,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            8,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            8,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            10,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            14,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "chuyenDong": [
+        {
+          "vatThe": 18,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              0.2,
+              -103,
+              -5,
+              0
+            ],
+            [
+              13.07,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 19,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              1.89,
+              -103,
+              -5,
+              0
+            ],
+            [
+              14.76,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 20,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              4.14,
+              -103,
+              -5,
+              0
+            ],
+            [
+              17.01,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 21,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              5.83,
+              -103,
+              -5,
+              0
+            ],
+            [
+              18.7,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 22,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              7.08,
+              -103,
+              -5,
+              0
+            ],
+            [
+              19.95,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 23,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              8.39,
+              -103,
+              -5,
+              0
+            ],
+            [
+              21.26,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 24,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              9.89,
+              -103,
+              -5,
+              0
+            ],
+            [
+              22.76,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": 28,
+          "y": -34
+        },
+        "giua": {
+          "x": 28,
+          "y": -34
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            8,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            14,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            10,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            18,
+            10,
+            10
+          ],
+          "color": "#D92C2C",
+          "physicsOptions": "fixed"
+        },
+        {
+          "type": "box",
+          "position": [
+            -103,
+            -5,
+            5.0
+          ],
+          "size": [
+            16,
+            10,
+            10
+          ],
+          "color": "#28A745",
+          "physicsOptions": "fixed"
+        }
+      ],
+      "chuyenDong": [
+        {
+          "vatThe": 18,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              0.2,
+              -103,
+              -5,
+              0
+            ],
+            [
+              13.07,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 19,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              2.76,
+              -103,
+              -5,
+              0
+            ],
+            [
+              15.64,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 20,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              4.26,
+              -103,
+              -5,
+              0
+            ],
+            [
+              17.14,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 21,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              6.76,
+              -103,
+              -5,
+              0
+            ],
+            [
+              19.64,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        },
+        {
+          "vatThe": 22,
+          "lap": true,
+          "diem": [
+            [
+              0,
+              -103,
+              -5,
+              0
+            ],
+            [
+              9.07,
+              -103,
+              -5,
+              0
+            ],
+            [
+              21.95,
+              103,
+              -5,
+              0
+            ],
+            [
+              60,
+              103,
+              -5,
+              0
+            ]
+          ]
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": -38,
+          "y": -34
+        },
+        "giua": {
+          "x": -38,
+          "y": -34
+        }
+      }
+    }
+  ],
+  "vung": {
+    "dung": {
+      "x": -60,
+      "y": -34,
+      "rong": 16,
+      "dai": 18,
+      "ten": "ô ghi đúng số hàng lỗi",
+      "tenEn": "tile with the right number of defects",
+      "an": true
+    },
+    "giua": {
+      "x": -60,
+      "y": -34,
+      "rong": 8,
+      "dai": 18,
+      "ten": "giữa ô",
+      "tenEn": "middle of the tile",
+      "an": true
+    }
+  },
+  "deBai": "Robot làm nhân viên **kiểm hàng**. Khi bấm Chạy, băng chuyền đưa từng món hàng đi ngang trước mũi robot. Hàng **xanh lá** là đạt, hàng **đỏ** là **lỗi**.\n\nHãy **đếm số hàng lỗi**, rồi báo kết quả: **quay phải** và đi tới ô ghi đúng con số đó. Robot đang đứng ở ô số 0, mỗi ô cách nhau **22 cm**. Ví dụ có 3 món lỗi thì đi 66 cm.\n\nMỗi lượt chạy, số món, thứ tự, **độ dài** từng món và khoảng cách giữa chúng đều khác. Món cuối cùng luôn đi qua trước giây thứ **20**, nên tới lúc đó robot có thể ngừng đếm.\n\nRobot có một cảm biến **màu nhìn xa** ở mũi. Hãy cẩn thận: cảm biến đọc nhiều lần mỗi giây, mà một món hàng đi qua mất tới nửa giây hoặc hơn.",
+  "nguyenLi": "Cảm biến không biết \"món hàng\" là gì, nó chỉ trả lời câu \"ngay lúc này có thấy đỏ không?\". Món hàng dài 8 cm trên băng chạy 16 cm/s nằm trước mắt đọc khoảng t = s : v = 8 : 16 = **0,5 giây**. Trong lúc đó chương trình hỏi hàng chục lần và lần nào cũng nhận câu trả lời \"có\". Nếu cứ thấy đỏ là cộng 1 thì một món bị đếm thành hàng chục món.\n\nCách đúng là đếm **sự kiện** thay vì đếm **trạng thái**. Sự kiện là lúc tín hiệu chuyển từ \"không đỏ\" sang \"đỏ\", trong điện tử gọi là **sườn lên** của tín hiệu. Đếm xong một món thì phải **chờ đến khi hết đỏ** rồi mới đếm tiếp.\n\nVì sao không chờ một số giây cố định? Món dài 18 cm cần hơn 1,1 giây để đi qua, còn hai món ngắn liền nhau có khi chỉ cách nhau chừng 1,3 giây. Chờ ngắn thì đếm trùng món dài, chờ lâu thì bỏ sót món sau. Chờ theo sự kiện đúng với mọi độ dài.\n\nVật đỏ phản xạ chủ yếu ánh sáng đỏ và hấp thụ phần lớn ánh sáng lục, lam. Cảm biến so ba phần này với nhau để biết màu. Dây chuyền thật trong nhà máy cũng dùng cảm biến quang đếm sản phẩm theo đúng nguyên tắc này.\n\nNói với học sinh: bạn đứng ở cổng trường đếm số bạn mặc áo đỏ. Mỗi bạn đi qua, bạn đếm một tiếng rồi đợi bạn ấy đi khỏi. Bạn không đếm \"một, hai, ba\" liên tục suốt lúc một người đang bước qua cổng.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dung",
+      "moTa": "Dừng ở ô ghi đúng số hàng lỗi"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Báo đúng số hàng lỗi"
+    },
+    {
+      "moTa": "Dừng ngay giữa ô, chương trình có dùng biến để đếm",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "giua"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "math_change",
+            "variables_set"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 7 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 7
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Nhìn bảng số đo lúc một món đỏ đi qua: chữ \"đỏ\" hiện ra trong bao lâu? Trong lúc đó robot nên cộng thêm mấy lần?",
+    {
+      "noiDung": "Tạo biến **lỗi**, đặt bằng 0. Lặp lại: nếu thấy đỏ thì tăng **lỗi** thêm 1. Sau khi tăng, robot phải chờ điều gì xảy ra rồi mới được đếm tiếp?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Sau khối tăng biến, đặt **chờ đến khi** ⟨**không** ⟨thấy màu đỏ⟩⟩. Để biết lúc nào ngừng đếm, dùng **lặp cho đến khi** ⟨đồng hồ > 20⟩.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Lời giải 7 khối: đặt **lỗi** = 0; **lặp cho đến khi** ⟨đồng hồ > 20⟩ { **nếu** ⟨thấy đỏ⟩ { tăng **lỗi** thêm 1; **chờ đến khi** ⟨không thấy đỏ⟩ } }; quay phải 90; đi tới **lỗi × 22** cm.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 60
+}
