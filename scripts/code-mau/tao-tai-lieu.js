@@ -16,6 +16,7 @@ function gt(v) {
   switch (v[0]) {
     case 'kc': return 'khoảng cách';
     case 'cham': return 'đang chạm';
+    case 'nut': return 'nút trên xe đang được bấm';
     case 'goc': return 'góc quay';
     case 'sang': return 'độ sáng ' + viTri(v[1] || 'GIUA');
     case 'mau': return 'mắt ' + viTri(v[1] || 'GIUA') + ' thấy ' + v[2];
