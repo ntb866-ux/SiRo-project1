@@ -1,0 +1,149 @@
+{
+  "bai": "15-thi-tui-dau/04-con-kip-mot-chuyen-khong",
+  "tenXe": "Xe canh giờ có nam châm điện",
+  "giaiThichXe": "Thanh trượt ở mũi mang nam châm điện: động cơ C đưa lên xuống, cổng D cấp điện. Túi đậu có miếng sắt mỏng bên trong nên nam châm hút được. Cảm biến màu ở đầu cần cho biết túi đã được đặt vào vùng nạp chưa.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham",
+      "mau": true
+    },
+    "son": {
+      "khung": "#2e7d32"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongHo0"
+    ],
+    [
+      "toc",
+      100
+    ],
+    [
+      "dongCoToi",
+      "C",
+      100,
+      420
+    ],
+    [
+      "datBien",
+      "góc",
+      120
+    ],
+    [
+      "lapDen",
+      [
+        ">",
+        [
+          "dh"
+        ],
+        72
+      ],
+      [
+        [
+          "di",
+          18
+        ],
+        [
+          "cho",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ]
+        ],
+        [
+          "di",
+          2
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          360
+        ],
+        [
+          "dongCo",
+          "D",
+          100
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          850
+        ],
+        [
+          "lui",
+          20
+        ],
+        [
+          "phai",
+          [
+            "bien",
+            "góc"
+          ]
+        ],
+        [
+          "di",
+          20
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          700
+        ],
+        [
+          "dungDongCo",
+          "D"
+        ],
+        [
+          "nghi",
+          0.3
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          850
+        ],
+        [
+          "lui",
+          20
+        ],
+        [
+          "trai",
+          [
+            "bien",
+            "góc"
+          ]
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          420
+        ],
+        [
+          "tangBien",
+          "góc",
+          30
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Vòng lặp chỉ bắt đầu một chuyến mới khi đồng hồ chưa quá 72 giây, tức là còn ít nhất 33 giây, đủ cho chuyến chậm nhất. Khối \"chờ đến khi\" đợi người nạp đặt túi.",
+  "sao": 3
+}

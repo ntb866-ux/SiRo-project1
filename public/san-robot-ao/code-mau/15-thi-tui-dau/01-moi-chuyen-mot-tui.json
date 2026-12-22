@@ -1,0 +1,121 @@
+{
+  "bai": "15-thi-tui-dau/01-moi-chuyen-mot-tui",
+  "tenXe": "Xe chở túi có nam châm điện",
+  "giaiThichXe": "Thanh trượt ở mũi mang nam châm điện: động cơ C đưa lên xuống, cổng D cấp điện. Túi đậu có miếng sắt mỏng bên trong nên nam châm hút được.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#c62828"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      100
+    ],
+    [
+      "dongCoToi",
+      "C",
+      100,
+      500
+    ],
+    [
+      "datBien",
+      "quãng",
+      42
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "di",
+          20
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          360
+        ],
+        [
+          "dongCo",
+          "D",
+          100
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          500
+        ],
+        [
+          "lui",
+          20
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          [
+            "bien",
+            "quãng"
+          ]
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          360
+        ],
+        [
+          "dungDongCo",
+          "D"
+        ],
+        [
+          "nghi",
+          0.3
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          500
+        ],
+        [
+          "lui",
+          [
+            "bien",
+            "quãng"
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "tangBien",
+          "quãng",
+          -6
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp là một chuyến và kết thúc ở đúng chỗ xuất phát. Biến \"quãng\" bắt đầu từ 42, mỗi chuyến bớt 6, nên túi sau nằm ngay trước túi trước.",
+  "sao": 3
+}

@@ -1,0 +1,148 @@
+{
+  "bai": "15-thi-tui-dau/02-bac-cao-truoc",
+  "tenXe": "Xe lên bậc có nam châm điện",
+  "giaiThichXe": "Thanh trượt ở mũi mang nam châm điện: động cơ C đưa lên xuống, cổng D cấp điện. Túi đậu có miếng sắt mỏng bên trong nên nam châm hút được. Con quay giúp quay đúng góc tới từng bậc.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      100
+    ],
+    [
+      "dongCoToi",
+      "C",
+      100,
+      500
+    ],
+    [
+      "datBien",
+      "bậc",
+      4
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          20
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          360
+        ],
+        [
+          "dongCo",
+          "D",
+          100
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          850
+        ],
+        [
+          "lui",
+          20
+        ],
+        [
+          "phai",
+          [
+            "+",
+            60,
+            [
+              "*",
+              40,
+              [
+                "bien",
+                "bậc"
+              ]
+            ]
+          ]
+        ],
+        [
+          "di",
+          20
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          [
+            "+",
+            355,
+            [
+              "*",
+              115,
+              [
+                "bien",
+                "bậc"
+              ]
+            ]
+          ]
+        ],
+        [
+          "dungDongCo",
+          "D"
+        ],
+        [
+          "nghi",
+          0.3
+        ],
+        [
+          "dongCoToi",
+          "C",
+          100,
+          850
+        ],
+        [
+          "lui",
+          20
+        ],
+        [
+          "trai",
+          [
+            "+",
+            60,
+            [
+              "*",
+              40,
+              [
+                "bien",
+                "bậc"
+              ]
+            ]
+          ]
+        ],
+        [
+          "tangBien",
+          "bậc",
+          -1
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến \"bậc\" đi 4, 3, 2: làm việc nhiều điểm trước. Hai công thức đổi số bậc thành góc quay của xe và góc của động cơ C.",
+  "sao": 3
+}

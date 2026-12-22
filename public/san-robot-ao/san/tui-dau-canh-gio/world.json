@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Sân túi đậu: canh đồng hồ",
+  "moTaSan": "Năm chỗ đặt cùng độ cao xếp thành vòng cung phía trên, đánh số từ trái sang phải. Ô nghỉ màu xanh ở giữa sân, vùng nạp xám ở phía dưới. Sân 140 cm × 140 cm có tường.",
+  "options": {
+    "imageURL": "san-robot-ao/san/tui-dau-canh-gio/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

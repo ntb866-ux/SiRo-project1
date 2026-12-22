@@ -1,0 +1,378 @@
+{
+  "tieuDe": "Bậc cao trước",
+  "tieuDeEn": "Top step first",
+  "thuTu": 20,
+  "nguonGoc": "Lấy ý từ trò chơi mùa 2026–2027 của một giải robot quốc tế cho học sinh THCS. Đề bài, sân và luật chấm tự viết.",
+  "san": "tui-dau-kim-tu-thap",
+  "anhBai": "san/tui-dau-kim-tu-thap/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 180
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        0,
+        -35,
+        1.75
+      ],
+      "size": [
+        4.6,
+        3.4,
+        3.5
+      ],
+      "color": "#F5E010",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "túi vàng 1",
+      "tenEn": "yellow bag 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        34.0,
+        -56,
+        3.75
+      ],
+      "size": [
+        4.6,
+        3.4,
+        3.5
+      ],
+      "color": "#E11D48",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "túi đỏ 2",
+      "tenEn": "red bag 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        42.0,
+        -56,
+        3.75
+      ],
+      "size": [
+        4.6,
+        3.4,
+        3.5
+      ],
+      "color": "#E11D48",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "túi đỏ 3",
+      "tenEn": "red bag 3"
+    },
+    {
+      "type": "box",
+      "position": [
+        50.0,
+        -56,
+        3.75
+      ],
+      "size": [
+        4.6,
+        3.4,
+        3.5
+      ],
+      "color": "#E11D48",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "túi đỏ 4",
+      "tenEn": "red bag 4"
+    },
+    {
+      "type": "box",
+      "position": [
+        42,
+        -56,
+        1.0
+      ],
+      "size": [
+        26,
+        7,
+        2
+      ],
+      "color": "#6B7280",
+      "physicsOptions": "fixed",
+      "ten": "giá chờ",
+      "tenEn": "waiting rack"
+    },
+    {
+      "type": "box",
+      "position": [
+        -36.14,
+        6.37,
+        0.35
+      ],
+      "size": [
+        14,
+        7,
+        0.7
+      ],
+      "color": "#F87171",
+      "physicsOptions": "fixed",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        280,
+        0
+      ],
+      "ten": "bậc 1",
+      "tenEn": "step 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        -23.59,
+        28.11,
+        0.75
+      ],
+      "size": [
+        14,
+        7,
+        1.5
+      ],
+      "color": "#F87171",
+      "physicsOptions": "fixed",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        320,
+        0
+      ],
+      "ten": "bậc 2",
+      "tenEn": "step 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        -0.0,
+        36.7,
+        1.15
+      ],
+      "size": [
+        14,
+        7,
+        2.3
+      ],
+      "color": "#F87171",
+      "physicsOptions": "fixed",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        360,
+        0
+      ],
+      "ten": "bậc 3",
+      "tenEn": "step 3"
+    },
+    {
+      "type": "box",
+      "position": [
+        23.59,
+        28.11,
+        1.55
+      ],
+      "size": [
+        14,
+        7,
+        3.1
+      ],
+      "color": "#F5E010",
+      "physicsOptions": "fixed",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        400,
+        0
+      ],
+      "ten": "bậc 4",
+      "tenEn": "step 4"
+    }
+  ],
+  "vung": {
+    "bac1": {
+      "x": -34.47,
+      "y": 6.08,
+      "rong": 9,
+      "dai": 9,
+      "ten": "bậc 1",
+      "tenEn": "step 1",
+      "an": true
+    },
+    "bac2": {
+      "x": -22.5,
+      "y": 26.81,
+      "rong": 9,
+      "dai": 9,
+      "ten": "bậc 2",
+      "tenEn": "step 2",
+      "an": true
+    },
+    "bac3": {
+      "x": -0.0,
+      "y": 35.0,
+      "rong": 9,
+      "dai": 9,
+      "ten": "bậc 3",
+      "tenEn": "step 3",
+      "an": true
+    },
+    "bac4": {
+      "x": 22.5,
+      "y": 26.81,
+      "rong": 9,
+      "dai": 9,
+      "ten": "bậc 4",
+      "tenEn": "step 4",
+      "an": true
+    },
+    "nap": {
+      "x": 0,
+      "y": -35,
+      "rong": 17,
+      "dai": 13,
+      "ten": "vùng nạp",
+      "tenEn": "load zone",
+      "an": true
+    }
+  },
+  "napTui": {
+    "vung": "nap",
+    "vatThe": [
+      1,
+      2,
+      3
+    ]
+  },
+  "diemSo": [
+    {
+      "vatThe": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "vung": "bac1",
+      "diem": 3
+    },
+    {
+      "vatThe": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "vung": "bac2",
+      "diem": 6
+    },
+    {
+      "vatThe": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "vung": "bac3",
+      "diem": 12
+    },
+    {
+      "vatThe": 0,
+      "vung": "bac4",
+      "diem": 16
+    }
+  ],
+  "ketThucSauGiay": 75,
+  "soDo": [
+    "thoiGian",
+    "quayThan"
+  ],
+  "deBai": "Bốn bậc cho số điểm khác nhau: bậc 1 được **3**, bậc 2 được **6**, bậc 3 được **12**, bậc 4 được **16** điểm. Xe chỉ có **75 giây**, không đủ để đặt cả bốn bậc. Bạn chọn đặt bậc nào trước?\n\n**Luật**: mỗi chuyến một túi, mỗi bậc chỉ đủ chỗ cho **một túi**. Bậc 4 (vàng) chỉ nhận **túi vàng**. Túi đầu tiên ở vùng nạp là túi vàng, các túi sau đều đỏ. Túi vàng đặt bậc nào cũng có điểm.\n\n**Số đo**: xe ở giữa sân, nhìn xuống vùng nạp. Vùng nạp và cả bốn bậc đều cách như nhau: đi tới **20 cm** là nam châm ở đúng chỗ. Từ hướng vùng nạp, quay phải **100°** là nhìn thấy bậc 1, mỗi bậc kế tiếp thêm **40°**.\n\nNam châm ở trước trục bánh xe **15 cm**. **Động cơ C** nâng hạ nam châm: **360°** là chạm nắp túi nằm trên sàn, **850°** là cao nhất. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả. Muốn đặt lên bậc 1, C dừng ở **470°**. Mỗi bậc kế tiếp cao thêm 0,8 cm, tức là thêm **115°**.\n\nHãy viết hai công thức: quay bao nhiêu độ và nâng tới góc nào để tới **bậc n**?",
+  "nguyenLi": "**Khi thiếu thời gian, thứ tự quyết định điểm số.** Mỗi chuyến tốn gần như bằng nhau, khoảng 20 giây, nên 75 giây chỉ đủ ba chuyến. Đi từ thấp lên: 3 + 6 + 12 = **21**. Đi từ cao xuống: 16 + 12 + 6 = **34**. Khi các việc tốn thời gian như nhau, hãy làm việc nhiều điểm nhất trước. Cách chọn đó gọi là **thuật toán tham lam**, và ở đây nó cho kết quả tốt nhất.\n\n**Hai hàm bậc nhất của cùng một biến.** Góc quay = 60 + 40 × n. Góc của động cơ C = 355 + 115 × n. Thử với n = 1: 100° và 470°. Chỉ cần đổi n là xe biết cả hướng lẫn độ cao.\n\n**115° là 0,8 cm vì sao?** Bánh răng quay một vòng 360° đẩy thanh trượt lên 2,51 cm. Vậy 0,8 cm ứng với 360 × 0,8 : 2,51 ≈ 115°.\n\n**Đặt càng cao càng tốn công.** Đưa túi 30 g lên thêm 3,1 cm cần công A = P × h ≈ 0,3 N × 0,031 m ≈ **0,009 J**. Phần công đó thành **thế năng** của túi.\n\nNói với học sinh: còn 15 phút là nộp bài mà còn ba câu 3 điểm, 2 điểm và 1 điểm, câu nào cũng làm mất 7 phút. Bạn làm câu nào trước?",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 12,
+      "moTa": "Được ít nhất 12 điểm"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Được ít nhất 12 điểm"
+    },
+    {
+      "moTa": "Được ít nhất 28 điểm",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 28
+        }
+      ]
+    },
+    {
+      "moTa": "Được 34 điểm, có vòng lặp và biến",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 34
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "a variable"
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Bấm giờ một chuyến. 75 giây được mấy chuyến? Với chừng đó chuyến, bạn chọn những bậc nào?",
+    {
+      "noiDung": "Lấy túi: C tới 500, đi 20, C tới 360, D 100 %, C tới **850**, lùi 20. Phải nâng cao hơn mọi bậc rồi mới tới gần bậc.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đặt túi vàng lên bậc 4: quay phải **220**, đi 20, C tới **815**, dừng D, chờ 0,3 giây, C tới 850, lùi 20, quay trái 220.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đặt biến **bậc** = 4. **Lặp 3 lần**: thay 220 bằng **60 + 40 × bậc**, thay 815 bằng **355 + 115 × bậc**, cuối vòng tăng bậc thêm **−1**.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 90,
+  "tuiPhaiNha": true,
+  "hienTiaDo": false
+}
