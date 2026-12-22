@@ -1,0 +1,612 @@
+{
+  "tieuDe": "Tia sáng gặp gương",
+  "tieuDeEn": "A light ray meets a mirror",
+  "thuTu": 550,
+  "san": "ban-quang-hoc",
+  "anhBai": "san/ban-quang-hoc/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "quayThan",
+    "mauGiua"
+  ],
+  "viTriBatDau": {
+    "x": 0,
+    "y": -50,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -62,
+        -52,
+        1.5
+      ],
+      "size": [
+        62,
+        3,
+        3
+      ],
+      "color": "#9ED8F0",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    },
+    {
+      "type": "box",
+      "position": [
+        62,
+        -52,
+        1.5
+      ],
+      "size": [
+        62,
+        3,
+        3
+      ],
+      "color": "#9ED8F0",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            30.69,
+            -7.4,
+            0.05
+          ],
+          "size": [
+            1.2,
+            99.0,
+            0.1
+          ],
+          "color": "#E02020",
+          "physicsOptions": false,
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            35.0,
+            0
+          ],
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            64.24,
+            41.75,
+            3.5
+          ],
+          "size": [
+            10,
+            13,
+            7
+          ],
+          "color": "#37474F",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            35,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            59.65,
+            35.19,
+            2.5
+          ],
+          "size": [
+            7,
+            3,
+            5
+          ],
+          "color": "#FFD54F",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            35,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            -57.36,
+            31.92,
+            0.05
+          ],
+          "size": [
+            20,
+            20,
+            0.1
+          ],
+          "color": "#1E4E9C",
+          "physicsOptions": false,
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            -35,
+            0
+          ],
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -65.96,
+            44.2,
+            6.0
+          ],
+          "size": [
+            20,
+            2,
+            12
+          ],
+          "color": "#1E4E9C",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            -35,
+            0
+          ]
+        }
+      ],
+      "vung": {
+        "pin": {
+          "x": -57.4,
+          "y": 31.9
+        },
+        "giuaPin": {
+          "x": -57.4,
+          "y": 31.9
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            40.67,
+            -16.79,
+            0.05
+          ],
+          "size": [
+            1.2,
+            99.0,
+            0.1
+          ],
+          "color": "#E02020",
+          "physicsOptions": false,
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            50.0,
+            0
+          ],
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            85.8,
+            21.99,
+            3.5
+          ],
+          "size": [
+            10,
+            13,
+            7
+          ],
+          "color": "#37474F",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            50,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            79.67,
+            16.85,
+            2.5
+          ],
+          "size": [
+            7,
+            3,
+            5
+          ],
+          "color": "#FFD54F",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            50,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            -76.6,
+            14.28,
+            0.05
+          ],
+          "size": [
+            20,
+            20,
+            0.1
+          ],
+          "color": "#1E4E9C",
+          "physicsOptions": false,
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            -50,
+            0
+          ],
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -88.1,
+            23.92,
+            6.0
+          ],
+          "size": [
+            20,
+            2,
+            12
+          ],
+          "color": "#1E4E9C",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            -50,
+            0
+          ]
+        }
+      ],
+      "vung": {
+        "pin": {
+          "x": -76.6,
+          "y": 14.3
+        },
+        "giuaPin": {
+          "x": -76.6,
+          "y": 14.3
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            22.82,
+            -2.71,
+            0.05
+          ],
+          "size": [
+            1.2,
+            99.0,
+            0.1
+          ],
+          "color": "#E02020",
+          "physicsOptions": false,
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            25.0,
+            0
+          ],
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            47.33,
+            51.51,
+            3.5
+          ],
+          "size": [
+            10,
+            13,
+            7
+          ],
+          "color": "#37474F",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            25,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            43.95,
+            44.26,
+            2.5
+          ],
+          "size": [
+            7,
+            3,
+            5
+          ],
+          "color": "#FFD54F",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            25,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            -42.26,
+            40.63,
+            0.05
+          ],
+          "size": [
+            20,
+            20,
+            0.1
+          ],
+          "color": "#1E4E9C",
+          "physicsOptions": false,
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            -25,
+            0
+          ],
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -48.6,
+            54.23,
+            6.0
+          ],
+          "size": [
+            20,
+            2,
+            12
+          ],
+          "color": "#1E4E9C",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            -25,
+            0
+          ]
+        }
+      ],
+      "vung": {
+        "pin": {
+          "x": -42.3,
+          "y": 40.6
+        },
+        "giuaPin": {
+          "x": -42.3,
+          "y": 40.6
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            36.32,
+            -12.08,
+            0.05
+          ],
+          "size": [
+            1.2,
+            99.0,
+            0.1
+          ],
+          "color": "#E02020",
+          "physicsOptions": false,
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            43.0,
+            0
+          ],
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            76.38,
+            31.91,
+            3.5
+          ],
+          "size": [
+            10,
+            13,
+            7
+          ],
+          "color": "#37474F",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            43,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            70.93,
+            26.06,
+            2.5
+          ],
+          "size": [
+            7,
+            3,
+            5
+          ],
+          "color": "#FFD54F",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            43,
+            0
+          ]
+        },
+        {
+          "type": "box",
+          "position": [
+            -68.2,
+            23.14,
+            0.05
+          ],
+          "size": [
+            20,
+            20,
+            0.1
+          ],
+          "color": "#1E4E9C",
+          "physicsOptions": false,
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            -43,
+            0
+          ],
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -78.43,
+            34.11,
+            6.0
+          ],
+          "size": [
+            20,
+            2,
+            12
+          ],
+          "color": "#1E4E9C",
+          "physicsOptions": "fixed",
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            -43,
+            0
+          ]
+        }
+      ],
+      "vung": {
+        "pin": {
+          "x": -68.2,
+          "y": 23.1
+        },
+        "giuaPin": {
+          "x": -68.2,
+          "y": 23.1
+        }
+      }
+    }
+  ],
+  "vung": {
+    "pin": {
+      "x": -57,
+      "y": 32,
+      "rong": 18,
+      "dai": 18,
+      "ten": "tấm pin mặt trời",
+      "tenEn": "solar panel",
+      "an": true
+    },
+    "giuaPin": {
+      "x": -57,
+      "y": 32,
+      "rong": 12,
+      "dai": 12,
+      "ten": "giữa tấm pin",
+      "tenEn": "middle of the solar panel",
+      "an": true
+    }
+  },
+  "deBai": "Mặt sân là hình vẽ một **gương phẳng** nhìn từ trên xuống. Đèn ở bên phải chiếu một **tia sáng đỏ** tới gương. Robot đứng đúng **điểm tới**, chỗ tia sáng chạm gương, mũi nhìn dọc theo **pháp tuyến** (đường đứt nét vuông góc với gương).\n\nRobot hãy đóng vai tia sáng: đi theo **tia phản xạ** một đoạn **100 cm** để tới **tấm pin mặt trời** màu xanh.\n\nMỗi lần bấm Chạy, đèn chiếu từ một **góc khác**. Vì vậy robot phải tự **đo góc tới** rồi mới tính được hướng đi. Dưới mũi xe có mắt nhìn màu, và khối **góc quay** cho biết robot đã quay bao nhiêu độ từ lúc xuất phát.",
+  "nguyenLi": "**Định luật phản xạ ánh sáng**: tia phản xạ nằm trong mặt phẳng chứa tia tới và pháp tuyến, và **góc phản xạ bằng góc tới**, i′ = i. Cả hai góc đều đo từ **pháp tuyến**, không đo từ mặt gương.\n\nRobot bắt đầu ở hướng pháp tuyến, tức là 0°. Nó quay phải cho tới khi thấy tia đỏ, lúc đó góc quay chính là **góc tới i**. Từ tia tới, quay trái i độ thì về lại pháp tuyến, quay thêm i độ nữa thì tới tia phản xạ. Tổng cộng phải quay trái **2 × i**.\n\nVì sao hai góc bằng nhau? Theo **nguyên lí Fermat**, ánh sáng đi theo đường mất ít thời gian nhất. Trong mọi đường từ đèn chạm gương rồi tới tấm pin, đường có hai góc bằng nhau là **ngắn nhất**.\n\nXe đang quay thì không dừng ngay được, nên góc đo hơi lớn hơn thật. Quay càng chậm thì phần trễ này càng nhỏ. Lệch 1° ở gương thành lệch khoảng 1,7 cm sau 100 cm.\n\nNói với học sinh: ném quả bóng xiên xuống sàn, bóng nảy lên ở phía bên kia và cũng xiên như vậy. Ném gần thẳng đứng thì nảy gần thẳng đứng, ném xiên nhiều thì nảy xiên nhiều.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "pin",
+      "moTa": "Đi theo tia phản xạ và dừng trên tấm pin"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Dừng trên tấm pin mặt trời"
+    },
+    {
+      "moTa": "Đo góc chính xác: dừng ngay giữa tấm pin (lệch tối đa 6 cm)",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "giuaPin"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 7 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 7
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Nhìn thước đo góc trên sân: tia tới nằm ở vạch bao nhiêu độ? Tia phản xạ phải nằm ở vạch nào phía bên kia pháp tuyến?",
+    {
+      "noiDung": "Cho robot **quay phải mãi** thật chậm, **chờ đến khi** thấy màu đỏ thì dừng. Lúc này khối **góc quay** đang cho biết góc tới i. Từ đây về pháp tuyến phải quay bao nhiêu, rồi quay thêm bao nhiêu nữa?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 7 khối: đặt tốc độ 15; quay phải mãi; chờ đến khi thấy đỏ; dừng; đặt tốc độ 50; quay trái **(góc quay × 2)**; đi tới 100 cm.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}

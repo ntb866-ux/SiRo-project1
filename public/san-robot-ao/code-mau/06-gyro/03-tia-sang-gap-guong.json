@@ -1,0 +1,66 @@
+{
+  "bai": "06-gyro/03-tia-sang-gap-guong",
+  "tenXe": "Xe mắt màu dưới mũi",
+  "giaiThichXe": "Một cảm biến màu dưới mũi xe quét thành vòng cung khi xe quay tại chỗ, nên bắt gặp tia đỏ. Con quay trên nắp đo góc đã quay.",
+  "xe": {
+    "sa": [],
+    "duoi": [
+      {
+        "loai": "mau",
+        "x": 0
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#c62828"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      15
+    ],
+    [
+      "xoay",
+      "PHAI"
+    ],
+    [
+      "cho",
+      [
+        "mau",
+        "GIUA",
+        "RED"
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "toc",
+      50
+    ],
+    [
+      "trai",
+      [
+        "*",
+        [
+          "goc"
+        ],
+        2
+      ]
+    ],
+    [
+      "di",
+      100
+    ]
+  ],
+  "giaiThichCode": "Quay phải thật chậm từ pháp tuyến tới tia đỏ: góc đã quay là góc tới i. Quay trái 2 × i, nghĩa là về pháp tuyến rồi thêm đúng một góc i nữa sang phía bên kia, rồi đi 100 cm.",
+  "sao": 3
+}
