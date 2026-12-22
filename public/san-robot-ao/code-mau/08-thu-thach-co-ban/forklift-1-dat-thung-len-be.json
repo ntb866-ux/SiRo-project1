@@ -1,0 +1,87 @@
+{
+  "bai": "08-thu-thach-co-ban/forklift-1-dat-thung-len-be",
+  "tenXe": "Xe nâng có nam châm điện",
+  "giaiThichXe": "Thanh trượt ở mũi xe mang nam châm điện, nâng cao tối đa 6 cm. Động cơ cổng C đưa nam châm lên xuống, cổng D cấp điện cho nam châm. Con quay trên nắp giúp đi thẳng và quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#0277bd"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      720
+    ],
+    [
+      "di",
+      60
+    ],
+    [
+      "dongCoToi",
+      "C",
+      30,
+      360
+    ],
+    [
+      "dongCo",
+      "D",
+      100
+    ],
+    [
+      "dongCoToi",
+      "C",
+      30,
+      850
+    ],
+    [
+      "lui",
+      45
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      40
+    ],
+    [
+      "dongCoToi",
+      "C",
+      30,
+      720
+    ],
+    [
+      "dungDongCo",
+      "D"
+    ],
+    [
+      "dongCoToi",
+      "C",
+      30,
+      850
+    ],
+    [
+      "lui",
+      40
+    ]
+  ],
+  "giaiThichCode": "Xe hút thùng rồi nâng lên cao nhất để đáy thùng vượt mặt bệ. Tới bệ, xe hạ tới 720° cho thùng vừa chạm bệ, ngắt nam châm, nâng nam châm lên rồi lùi về ô xanh.",
+  "sao": 3
+}

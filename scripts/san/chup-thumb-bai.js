@@ -13,7 +13,7 @@ const GOC = path.join(__dirname, '../../public/san-robot-ao');
 const CHANG = '08-thu-thach-co-ban/', THI = '12-san-thi-robot/';
 
 // t: điểm nhìn [x, y] cm; a: góc phương vị, b: góc từ đỉnh (độ); r: khoảng cách (cm);
-// xe: chỗ đặt xe (mặc định chỗ xuất phát); ban: phiên bản sân
+// xe: chỗ đặt xe (mặc định chỗ xuất phát); ban: phiên bản sân; cho: chờ thêm mấy giây cho vật chuyển động đi tới
 const ANH = [
   { bai: CHANG + 'maze-perfect-me-cung-ngau-nhien', ban: 20, a: -100, b: 30, r: 285, t: [8, -6] },
   { bai: CHANG + 'conditions-7-ba-mau-ba-huong', ban: 2, a: -65, b: 42, r: 88, t: [2, 7] },
@@ -64,7 +64,7 @@ const ANH = [
       await simPanel.resetSim();
       const t0 = Date.now();
       while (!(robot.sraVatLi && robot.sraVatLi.thoiGian > 0.8) && Date.now() - t0 < 20000) await cho(100);
-      await cho(800);
+      await cho(800 + 1000 * (s.cho || 0));
       const cam = new BABYLON.ArcRotateCamera('mayChup', s.a * Math.PI / 180, s.b * Math.PI / 180, s.r,
         new BABYLON.Vector3(s.t[0], 0, s.t[1]), babylon.scene);
       cam.fov = 0.8; cam.minZ = 1; cam.maxZ = 10000;

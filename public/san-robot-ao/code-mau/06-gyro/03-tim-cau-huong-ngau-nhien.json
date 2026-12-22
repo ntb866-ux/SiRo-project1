@@ -1,0 +1,90 @@
+{
+  "bai": "06-gyro/03-tim-cau-huong-ngau-nhien",
+  "tenXe": "Xe siêu âm mũi và con quay",
+  "giaiThichXe": "Siêu âm trên giá phía mũi quét tìm tường, con quay trên nắp đo góc lúc bắt đầu thấy và lúc hết thấy tường.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#c62828"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      15
+    ],
+    [
+      "xoay",
+      "PHAI"
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        150
+      ]
+    ],
+    [
+      "datBien",
+      "a",
+      [
+        "goc"
+      ]
+    ],
+    [
+      "cho",
+      [
+        ">",
+        [
+          "kc"
+        ],
+        150
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "trai",
+      [
+        "/",
+        [
+          "-",
+          [
+            "goc"
+          ],
+          [
+            "bien",
+            "a"
+          ]
+        ],
+        2
+      ]
+    ],
+    [
+      "di",
+      90
+    ]
+  ],
+  "giaiThichCode": "Xe quay chậm sang phải, ghi góc a khi vừa thấy tường và dừng khi vừa hết thấy. Quay ngược lại nửa góc quét thì mũi xe chỉ đúng tâm tường, rồi xe đi 90 cm trên cầu.",
+  "sao": 3
+}

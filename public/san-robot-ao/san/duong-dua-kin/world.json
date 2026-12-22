@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Đường đua khép kín",
+  "moTaSan": "Sân 240 cm × 180 cm nền trắng, một vạch đen rộng 5 cm khép kín hình chữ nhật bo góc, dài 520 cm. Hai xe chạy cùng chiều kim đồng hồ.",
+  "options": {
+    "imageURL": "san-robot-ao/san/duong-dua-kin/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

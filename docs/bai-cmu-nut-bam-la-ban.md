@@ -100,4 +100,4 @@ La bàn từ dùng được trên Trái Đất vì lõi ngoài bằng sắt lỏ
 | Học sinh làm | Kết quả |
 |---|---|
 | Quay trái 45, phải 90, trái 90 (góc tương đối) | 0 sao |
-| Quên quay về bắc lúc cuối | 1 sao trên khung chấm: đạt sao 1 và sao 3, thiếu sao 2 |
+| Quên quay về bắc lúc cuối | 2 sao: thiếu sao hướng cuối |
