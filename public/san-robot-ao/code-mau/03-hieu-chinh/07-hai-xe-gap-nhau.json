@@ -1,0 +1,36 @@
+{
+  "bai": "03-hieu-chinh/07-hai-xe-gap-nhau",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "banh",
+      17,
+      17
+    ],
+    [
+      "nghi",
+      8
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Taxi cần 8 giây để tới trạm. Robot đi 80 cm trong 8 giây thì tốc độ là 10 cm/s, chia cho 0,58 được khoảng 17 %. Chạy đều 17 % trong 8 giây rồi dừng.",
+  "sao": 3
+}

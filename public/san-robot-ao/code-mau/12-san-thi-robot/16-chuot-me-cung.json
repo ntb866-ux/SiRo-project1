@@ -1,0 +1,111 @@
+{
+  "bai": "12-san-thi-robot/16-chuot-me-cung",
+  "tenXe": "Xe chuột: con quay giữ hướng",
+  "giaiThichXe": "Đã có bản đồ nên xe chỉ cần đi đúng số ô và quay đúng 90°. Con quay giữ cho xe chạy giữa lối đi rộng 40 cm.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#455a64"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      60
+    ],
+    [
+      "goi",
+      "tới",
+      5,
+      90
+    ],
+    [
+      "goi",
+      "tới",
+      3,
+      -90
+    ],
+    [
+      "goi",
+      "tới",
+      1,
+      90
+    ],
+    [
+      "goi",
+      "tới",
+      1,
+      90
+    ],
+    [
+      "goi",
+      "tới",
+      1,
+      -90
+    ],
+    [
+      "goi",
+      "tới",
+      1,
+      90
+    ],
+    [
+      "goi",
+      "tới",
+      1,
+      90
+    ],
+    [
+      "goi",
+      "tới",
+      1,
+      0
+    ],
+    [
+      "dinhNghia",
+      "tới",
+      [
+        [
+          "di",
+          [
+            "*",
+            40,
+            [
+              "bien",
+              "ô"
+            ]
+          ]
+        ],
+        [
+          "phai",
+          [
+            "bien",
+            "góc"
+          ]
+        ]
+      ],
+      [
+        "ô",
+        "góc"
+      ]
+    ]
+  ],
+  "giaiThichCode": "Khối \"tới\" đi một số ô rồi quay phải (góc âm là quay trái). Mỗi dòng của chương trình chính là một đoạn thẳng trên đường ngắn nhất, dài 14 ô.",
+  "sao": 3
+}

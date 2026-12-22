@@ -1,0 +1,324 @@
+{
+  "tieuDe": "Đi dọc hàng cây xiên",
+  "tieuDeEn": "Drive along the slanted tree row",
+  "thuTu": 630,
+  "san": "vuon-cay-hang-xien",
+  "anhBai": "san/vuon-cay-hang-xien/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "quayThan",
+    "quangDuong"
+  ],
+  "viTriBatDau": {
+    "x": -80,
+    "y": -58,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        -55,
+        -36,
+        12.65
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 22,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -55,
+        -12,
+        12.65
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        37,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 22,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -55,
+        12,
+        12.65
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        74,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 22,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -55,
+        36,
+        12.65
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        21,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 22,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -55,
+        60,
+        12.65
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        58,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 22,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        2.7,
+        -51.4,
+        12.65
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 22,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        14.7,
+        -30.7,
+        12.65
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 22,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        26.7,
+        -9.9,
+        12.65
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 22,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        38.7,
+        10.9,
+        12.65
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 22,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        50.7,
+        31.7,
+        12.65
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        30,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/tree_fat.glb",
+      "modelScale": 22,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "vung": {
+    "tram1": {
+      "x": -80.0,
+      "y": 12.0,
+      "rong": 14,
+      "dai": 14,
+      "ten": "trạm 1",
+      "tenEn": "station 1",
+      "mau": "vang"
+    },
+    "tram2": {
+      "x": -30.0,
+      "y": 12.0,
+      "rong": 14,
+      "dai": 14,
+      "ten": "trạm 2",
+      "tenEn": "station 2",
+      "mau": "vang"
+    },
+    "tram3": {
+      "x": 5.0,
+      "y": 2.6,
+      "rong": 14,
+      "dai": 14,
+      "ten": "trạm 3",
+      "tenEn": "station 3",
+      "mau": "vang"
+    },
+    "tram4": {
+      "x": 48.3,
+      "y": -22.4,
+      "rong": 14,
+      "dai": 14,
+      "ten": "trạm 4",
+      "tenEn": "station 4",
+      "mau": "vang"
+    },
+    "kho": {
+      "x": 13.3,
+      "y": -83.0,
+      "rong": 20,
+      "dai": 20,
+      "ten": "nhà kho (ô xanh)",
+      "tenEn": "barn (green)",
+      "mau": "xanh"
+    }
+  },
+  "deBai": "Robot là máy kéo đi kiểm tra vườn cây. Vườn có **hai hàng cây**, robot phải đi dọc **cả hai bên** của mỗi hàng, qua **trạm 1, 2, 3, 4** (ô vàng) theo thứ tự rồi dừng ở **nhà kho** (ô xanh).\n\nHàng 1 thẳng đứng. Hàng 2 bị trồng **xiên 30°** so với hàng 1 (góc màu đỏ trên sân). Lối đi dọc mỗi bên hàng cây dài **140 cm**, lối vòng qua đầu hàng dài **50 cm** và vuông góc với hàng cây.\n\nĐi hết hai bên hàng 1, robot đang nhìn **xuống dưới**. Hãy tính xem nó phải quay **trái bao nhiêu độ** để chạy song song với hàng 2.",
+  "nguyenLi": "Robot muốn chạy dọc một hàng cây thì hướng của nó phải **song song** với hàng cây đó. Hướng được đo bằng góc so với phương thẳng đứng trên sân: hàng 1 là 0°, hàng 2 là 30°.\n\nKhi đi xuống hết hàng 1, robot nhìn về hướng 180°. Hướng cần có là 30°. Góc phải quay là hiệu của hai hướng: 180° − 30° = **150°**, quay sang trái. Góc 150° và góc 30° **kề bù** nhau, vì ghép lại được một góc bẹt 180°. Hay nhầm nhất là quay đúng 30°, tức là lấy góc của hàng cây thay cho góc quay của robot.\n\nHàng 2 chỉ là hàng 1 được **xoay đi 30°**. Phép quay giữ nguyên độ dài và góc, nên đường đi quanh hàng 2 vẫn là 140, rẽ 90°, 50, rẽ 90°, 140. Vì vậy cùng một đoạn chương trình dùng được cho cả hai hàng.\n\nMáy kéo tự lái ngoài đồng cũng làm như vậy: lưu hướng của luống đầu tiên, rồi giữ mọi luống sau song song với nó nhờ định vị vệ tinh.\n\nNói với học sinh: bạn đi thẳng một mạch thì góc quay là 0°, quay đầu đi ngược lại là 180°. Ở đây bạn gần như quay đầu, chỉ thiếu 30° nữa, nên quay 150°.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "tram1",
+        "tram2",
+        "tram3",
+        "tram4"
+      ],
+      "theoThuTu": true,
+      "moTa": "Qua bốn trạm theo thứ tự"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "kho",
+      "moTa": "Dừng ở nhà kho"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đi dọc hai bên hai hàng cây rồi về nhà kho"
+    },
+    {
+      "moTa": "Không đụng cây nào",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong",
+          "moTa": "Không đụng cây hay tường"
+        }
+      ]
+    },
+    {
+      "moTa": "Nhận ra phần lặp lại: tối đa 7 khối, có vòng lặp",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 7
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm xong hàng 1 trước: lên 140, vòng qua đầu hàng, xuống 140. Lúc đó robot nhìn về hướng nào?",
+    {
+      "noiDung": "Nếu quay trái 180° thì robot nhìn thẳng lên trên. Hàng 2 nghiêng sang phải 30° so với hướng đó, vậy phải quay ít hơn 180° bao nhiêu?",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Quay trái **150°**. Đường đi quanh hàng 2 giống hệt hàng 1: đi 140, quay phải 90, đi 50, quay phải 90, đi 140.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Lời giải 7 khối: **lặp lại 2 lần** { đi tới 140, quay phải 90, đi tới 50, quay phải 90, đi tới 140, quay trái 150 }.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 120
+}
