@@ -1,0 +1,159 @@
+{
+  "tieuDe": "Vẽ xoắn ốc vuông",
+  "tieuDeEn": "Draw a square spiral",
+  "thuTu": 50,
+  "san": "luoi-toa-do",
+  "anhBai": "san/luoi-toa-do/thumb-xoan-oc.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "hinhMau": {
+    "xoanOc": {
+      "buoc": [
+        [
+          "di",
+          10
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          20
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          30
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          40
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          50
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          60
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          70
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          80
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          90
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          100
+        ],
+        [
+          "phai",
+          90
+        ]
+      ]
+    }
+  },
+  "deBai": "Hình mẫu là một đường **xoắn ốc vuông** bắt đầu từ tâm sân. Cạnh thứ nhất dài **10 cm**, mỗi cạnh sau dài hơn cạnh trước **10 cm**, cạnh thứ mười dài **100 cm**. Sau mỗi cạnh robot **quay phải 90°**.\n\nHãy hạ bút và vẽ chồng khít lên hình mẫu. Viết từng cạnh thì cần hơn 20 khối. Bạn có thể vẽ cả hình với **6 khối**, nếu độ dài cạnh là một **biến**.",
+  "nguyenLi": "Độ dài các cạnh 10, 20, 30, … 100 là một **cấp số cộng** có công sai 10. Trong vòng lặp, hai việc giữ nguyên là \"đi\" và \"quay 90°\", chỉ có độ dài thay đổi. Phần thay đổi được cất vào **biến**: mỗi vòng dùng giá trị hiện tại rồi tăng nó lên cho vòng sau.\n\nTổng quãng đường là tổng của cấp số cộng: (10 + 100) × 10 : 2 = **550 cm**. Nếu quên tăng biến, robot vẽ đi vẽ lại một hình vuông cạnh 10 cm. Nếu tăng 5 thay vì 10, các vòng xoắn sít lại một nửa: công sai quyết định khoảng cách giữa hai vòng kề nhau (ở đây là 20 cm).\n\nNói với học sinh: biến giống như tờ giấy nhớ ghi số bước cần đi. Đi xong một cạnh, bạn gạch số cũ, viết số mới lớn hơn 10, rồi đi cạnh kế theo số mới.",
+  "mucTieu": [
+    {
+      "loai": "veGiongMau",
+      "mau": "xoanOc",
+      "saiSo": 4,
+      "phu": 90,
+      "chinhXac": 90,
+      "moTa": "Vẽ chồng khít lên đường xoắn ốc"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Vẽ được đường xoắn ốc trùng hình mẫu"
+    },
+    {
+      "moTa": "Dùng vòng lặp và một biến",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "math_change",
+            "variables_set"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 6 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 6
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Ghi ra giấy độ dài ba cạnh đầu. Từ cạnh này sang cạnh sau, số nào đổi và số nào giữ nguyên?",
+    {
+      "noiDung": "Tạo biến **canh**, đặt bằng 10 trước vòng lặp. Trong vòng lặp, khối \"đi tới … cm\" nhận biến **canh** thay cho con số.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 6 khối: hạ bút; đặt **canh** = 10; **lặp lại 10 lần** { đi tới **canh** cm, quay phải 90 độ, tăng **canh** thêm 10 }.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 180
+}

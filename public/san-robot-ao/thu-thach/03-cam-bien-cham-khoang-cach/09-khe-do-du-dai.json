@@ -1,0 +1,563 @@
+{
+  "tieuDe": "Tìm khe đỗ đủ rộng",
+  "tieuDeEn": "Find a wide enough parking gap",
+  "thuTu": 90,
+  "san": "bai-xe-doc",
+  "anhBai": "san/bai-xe-doc/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "soDo": [
+    "khoangCach"
+  ],
+  "hienTiaDo": true,
+  "sieuAmThayHop": true,
+  "viTriBatDau": {
+    "x": 0,
+    "y": -100,
+    "goc": 0
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "model",
+          "position": [
+            35,
+            -99.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/taxi.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            -75.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/sedan.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            -21.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/suv.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            9.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/police.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            35.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/hatchbackSports.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            67.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/van.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "cho": {
+          "x": 30,
+          "y": -48.0
+        },
+        "giua": {
+          "x": 30,
+          "y": -48.0
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "model",
+          "position": [
+            35,
+            -99.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/suv.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            -67.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/police.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            -41.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/hatchbackSports.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            13.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/van.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            41.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/sedanSports.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            65.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/delivery.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "cho": {
+          "x": 30,
+          "y": -14.0
+        },
+        "giua": {
+          "x": 30,
+          "y": -14.0
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "model",
+          "position": [
+            35,
+            -99.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/hatchbackSports.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            -71.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/van.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            -37.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/sedanSports.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            -13.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/delivery.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            41.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/taxi.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "cho": {
+          "x": 30,
+          "y": 14.0
+        },
+        "giua": {
+          "x": 30,
+          "y": 14.0
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "model",
+          "position": [
+            35,
+            -99.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/van.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            -45.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/sedanSports.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            -15.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/delivery.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            11.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/taxi.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        },
+        {
+          "type": "model",
+          "position": [
+            35,
+            43.0,
+            6.0
+          ],
+          "rotationMode": "degrees",
+          "rotation": [
+            0,
+            270,
+            0
+          ],
+          "modelURL": "models/Kenny.nl - Cars/sedan.glb",
+          "modelScale": 9.3,
+          "physicsOptions": "fixed",
+          "receiveShadows": false,
+          "castShadows": false
+        }
+      ],
+      "vung": {
+        "cho": {
+          "x": 30,
+          "y": -72.0
+        },
+        "giua": {
+          "x": 30,
+          "y": -72.0
+        }
+      }
+    }
+  ],
+  "vung": {
+    "cho": {
+      "x": 30,
+      "y": 0,
+      "rong": 24,
+      "dai": 26,
+      "ten": "khe đủ rộng (ô xanh)",
+      "tenEn": "wide gap (green)",
+      "mau": "xanh"
+    },
+    "giua": {
+      "x": 30,
+      "y": 0,
+      "rong": 24,
+      "dai": 12,
+      "ten": "giữa khe",
+      "tenEn": "middle of the gap",
+      "an": true
+    }
+  },
+  "deBai": "Bên phải đường là một dãy **xe đang đỗ**. Giữa các xe có nhiều khe hở, nhưng chỉ **một khe rộng 40 cm** là đỗ vừa, các khe khác hẹp hơn 20 cm. Mỗi lần bấm Chạy, dãy xe đổi khác.\n\nRobot có một siêu âm gắn **bên hông phải**. Hãy cho robot chạy dọc dãy xe, **đo xem khe rộng bao nhiêu**, tới khe đủ rộng thì quay phải và tiến vào đỗ ở ô xanh, không chạm xe nào.\n\nGặp khe hẹp thì robot phải biết **bỏ qua** và đo lại từ đầu ở khe sau.",
+  "nguyenLi": "Siêu âm bên hông chỉ cho biết \"chỗ này có xe hay trống\", không cho biết khe **rộng** bao nhiêu. Muốn biết độ rộng, robot kết hợp hai thông tin: trạng thái trống và **quãng đường đã đi** khi còn trống. Đi từng bước 5 cm, mỗi bước trống thì cộng 5 vào biến **khe**, gặp xe thì **đặt lại về 0**. Giá trị của biến luôn là độ dài đoạn trống liên tục tính tới lúc này. Cảm biến đỗ xe tự động trên ô tô cũng đo chỗ trống bằng cách này.\n\nSai số của phép đo cỡ một bước, ở đây là 5 cm. Bước nhỏ hơn thì đo mịn hơn nhưng chậm hơn. Chùm siêu âm lại loe ra thành hình nón nên khe trông hẹp hơn thật vài xentimét. Vì thế ngưỡng chọn 25 cm: lớn hơn mọi khe hẹp và nhỏ hơn khe 40 cm.\n\nNói với học sinh: bạn nhắm mắt đi dọc hàng rào, tay quệt vào song sắt. Tay chạm song thì đếm lại từ đầu, tay hụt thì đếm bước. Đếm được năm bước hụt liền nhau là bạn biết đã tới cổng.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "cho",
+      "moTa": "Đỗ trong khe đủ rộng"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đỗ được vào khe đủ rộng"
+    },
+    {
+      "moTa": "Không chạm xe nào, đầu xe quay vào trong",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        },
+        {
+          "loai": "huongCuoi",
+          "goc": 90,
+          "saiSo": 10
+        }
+      ]
+    },
+    {
+      "moTa": "Đỗ ngay giữa khe (lệch tối đa 6 cm)",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "giua"
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Cho robot chạy chậm dọc dãy xe và xem số đo khoảng cách: bên cạnh xe là bao nhiêu, bên cạnh khe là bao nhiêu?",
+    {
+      "noiDung": "Tạo biến **khe** = 0. Mỗi bước: đi tới 5 cm; **nếu** khoảng cách > 30 **thì** tăng **khe** thêm 5, **không thì** đặt **khe** = 0. Lặp lại cho đến khi **khe** đủ 25.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Khi **khe** đạt 25, robot đã đi quá giữa khe một chút: **lùi 4 cm**, **quay phải 90 độ**, **đi tới 30 cm**.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}

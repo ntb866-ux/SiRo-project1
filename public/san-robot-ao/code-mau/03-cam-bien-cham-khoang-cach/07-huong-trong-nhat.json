@@ -1,0 +1,98 @@
+{
+  "bai": "03-cam-bien-cham-khoang-cach/07-huong-trong-nhat",
+  "tenXe": "Xe siêu âm mũi",
+  "giaiThichXe": "Một siêu âm trên giá phía mũi, xe quay tại chỗ để nhìn bốn phía. Con quay trên nắp vừa giúp quay đúng 90°, vừa cho biết góc của phía đang nhìn.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "datBien",
+      "xaNhat",
+      0
+    ],
+    [
+      "datBien",
+      "huong",
+      0
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "neu",
+          [
+            ">",
+            [
+              "kc"
+            ],
+            [
+              "bien",
+              "xaNhat"
+            ]
+          ],
+          [
+            [
+              "datBien",
+              "xaNhat",
+              [
+                "kc"
+              ]
+            ],
+            [
+              "datBien",
+              "huong",
+              [
+                "goc"
+              ]
+            ]
+          ]
+        ],
+        [
+          "phai",
+          90
+        ]
+      ]
+    ],
+    [
+      "phai",
+      [
+        "bien",
+        "huong"
+      ]
+    ],
+    [
+      "di",
+      [
+        "-",
+        [
+          "bien",
+          "xaNhat"
+        ],
+        10
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi phía: nếu số đo lớn hơn số lớn nhất đã nhớ thì nhớ số mới và góc của phía đó. Quay đủ 4 lần, xe về hướng cũ, quay tới góc đã nhớ rồi đi gần hết khoảng cách đã đo, chừa lại 10 cm.",
+  "sao": 3
+}

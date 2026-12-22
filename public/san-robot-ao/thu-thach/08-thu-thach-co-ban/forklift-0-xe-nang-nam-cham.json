@@ -1,0 +1,141 @@
+{
+  "tieuDe": "Xe nâng nam châm",
+  "tieuDeEn": "Magnet forklift",
+  "thuTu": 100,
+  "san": "ben-cang",
+  "anhBai": "san/ben-cang/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -15,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        0,
+        60,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#C62828",
+      "magnetic": true,
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      }
+    },
+    {
+      "type": "box",
+      "position": [
+        -13,
+        70,
+        5.5
+      ],
+      "size": [
+        25,
+        10,
+        11
+      ],
+      "color": "#1565C0",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        13,
+        70,
+        5.5
+      ],
+      "size": [
+        25,
+        10,
+        11
+      ],
+      "color": "#EF6C00",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -13,
+        70,
+        16.0
+      ],
+      "size": [
+        25,
+        10,
+        10
+      ],
+      "color": "#2E7D32",
+      "physicsOptions": "fixed"
+    }
+  ],
+  "vung": {
+    "kho": {
+      "x": 55,
+      "y": 0,
+      "rong": 12,
+      "dai": 12,
+      "ten": "kho hàng (ô xanh)",
+      "tenEn": "warehouse (green)",
+      "mau": "xanh"
+    }
+  },
+  "deBai": "Robot là một chiếc **xe nâng**: ở mũi có thanh trượt lên xuống mang **nam châm điện**. **Thùng thép đỏ** nằm sát dãy container nên không đẩy đi đâu được. Hãy nhấc nó lên, lùi ra rồi chở tới **kho hàng** (ô xanh).\n\n**Động cơ C** nâng hạ nam châm: vị trí 0° là thấp nhất, quay thêm 1 vòng (360°) thì lên khoảng 2,5 cm. Ở vị trí **360°**, mặt nam châm vừa chạm nắp thùng; ở **720°** nó cao hơn nắp thùng 2,5 cm. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả.\n\nNam châm cách trục bánh xe **15 cm** về phía trước. Tâm thùng cách trục bánh **75 cm**. Tâm kho ở bên phải **55 cm** và phía trên **15 cm** so với trục bánh lúc đầu.\n\nBài này dùng khối động cơ, nên bảng khối mở ở chế độ **Nâng cao**.",
+  "nguyenLi": "Nam châm điện là cuộn dây quấn quanh lõi sắt. Có dòng điện thì lõi bị từ hóa và hút sắt thép, ngắt dòng thì gần như mất từ tính nên thùng rơi ra. Lực hút **giảm rất nhanh theo khe hở**: khe 1 cm chỉ còn khoảng 1 % lực khi áp sát. Vì vậy phải hạ nam châm **chạm** nắp thùng rồi mới bật.\n\nBánh răng và thanh răng đổi chuyển động **quay** của động cơ thành chuyển động **thẳng**: quay một vòng thì thanh trượt đi được một đoạn bằng chu vi bánh răng, s = π·d = 3,14 × 0,8 ≈ 2,5 cm.\n\nNhấc hẳn thùng lên thì không còn ma sát giữa thùng và sàn, xe chỉ phải thắng trọng lực một lần lúc nâng, công A = P·h. Kéo lê thì phải thắng ma sát trên suốt quãng đường. **Thứ tự** các bước cũng quan trọng: giơ cao, tới nơi, hạ, bật, nâng, chở đi, hạ, tắt.\n\nNói với học sinh: bạn nhặt kẹp giấy bằng nam châm. Phải đưa nam châm sát kẹp mới dính, nhấc lên rồi mới mang đi. Nam châm điện có thêm công tắc để thả ra đúng chỗ.",
+  "mucTieu": [
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 0,
+      "vung": "kho",
+      "moTa": "Thùng thép nằm trong kho hàng"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đưa được thùng thép vào kho"
+    },
+    {
+      "moTa": "Nhấc hẳn thùng khỏi sàn (ít nhất 2 cm), xe không chạm container",
+      "dieuKien": [
+        {
+          "loai": "vatTheNhacCao",
+          "vatThe": 0,
+          "cao": 2
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 10 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 10
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Dùng tay của bạn làm nam châm và diễn lại từng bước. Lúc nào tay phải giơ cao, lúc nào phải hạ?",
+    {
+      "noiDung": "Muốn nam châm nằm ngay trên thùng, xe đi 75 − 15 = **60 cm**, nam châm phải giơ sẵn từ trước. Hạ xuống 360°, bật nam châm, nâng lên 720°.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 10 khối: C tới 720°; đi 60; C tới 360°; chạy D 100 %; C tới 720°; lùi 45; quay phải 90; đi 40; C tới 360°; dừng D.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 60
+}

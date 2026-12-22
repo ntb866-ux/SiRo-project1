@@ -1,0 +1,52 @@
+{
+  "bai": "03-cam-bien-mau/09-den-giao-thong",
+  "tenXe": "Xe một cảm biến màu dưới gầm",
+  "giaiThichXe": "Một cảm biến màu dưới gầm, giữa hai bánh, nằm đúng trên ô đèn khi xe dừng ở giữa ô. Con quay trên nắp giúp xe đi thẳng giữa làn đường.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 0
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#f9a825"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "di",
+      40
+    ],
+    [
+      "lap",
+      2,
+      [
+        [
+          "cho",
+          [
+            "mau",
+            "GIUA",
+            "GREEN"
+          ]
+        ],
+        [
+          "di",
+          70
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Đi 40 cm tới ô đèn thứ nhất. Sau đó hai lần: chờ tới khi ô dưới xe thành màu xanh lá rồi đi 70 cm. Lần thứ nhất đưa xe qua ngã tư tới ô đèn thứ hai, lần thứ hai đưa xe tới điểm đến.",
+  "sao": 3
+}

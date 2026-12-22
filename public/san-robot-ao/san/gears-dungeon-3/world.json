@@ -1,0 +1,139 @@
+{
+  "worldName": "custom",
+  "tenSan": "Ngã ba quái vật",
+  "moTaSan": "Năm ô 25 cm thẳng hàng treo trên vực, có một nhánh ngang bên phải ở ô thứ ba. Gốc tọa độ (0, 0) ở ô xuất phát.",
+  "options": {
+    "imageURL": "san-robot-ao/san/gears-dungeon-3/o-san.png",
+    "groundType": "box",
+    "imageScale": 1,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": false,
+    "groundFriction": 1,
+    "groundRestitution": 0,
+    "timer": "none",
+    "startPos": "center",
+    "objects": [
+      {
+        "type": "box",
+        "position": [
+          0,
+          25,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-3/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          50,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-3/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          75,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-3/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          100,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-3/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          25,
+          50,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-3/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      },
+      {
+        "type": "box",
+        "position": [
+          50,
+          50,
+          -5
+        ],
+        "size": [
+          25,
+          25,
+          10
+        ],
+        "imageType": "top",
+        "imageURL": "san-robot-ao/san/gears-dungeon-3/o-san.png",
+        "physicsOptions": {
+          "friction": 1
+        },
+        "receiveShadows": true,
+        "castShadows": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "bai": "03-cam-bien-cham-khoang-cach/09-khe-do-du-dai",
+  "tenXe": "Xe siêu âm bên hông",
+  "giaiThichXe": "Một siêu âm trên giá bên phải, nhìn vuông góc với đường chạy để quét dãy xe đỗ. Con quay trên nắp giữ xe chạy song song dãy xe và quay vào khe đúng 90°.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "phai",
+        "u": 1.5,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#00695c"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "datBien",
+      "khe",
+      0
+    ],
+    [
+      "lapDen",
+      [
+        ">=",
+        [
+          "bien",
+          "khe"
+        ],
+        25
+      ],
+      [
+        [
+          "di",
+          5
+        ],
+        [
+          "neu",
+          [
+            ">",
+            [
+              "kc"
+            ],
+            30
+          ],
+          [
+            [
+              "tangBien",
+              "khe",
+              5
+            ]
+          ],
+          [
+            [
+              "datBien",
+              "khe",
+              0
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "lui",
+      4
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      30
+    ]
+  ],
+  "giaiThichCode": "Đi từng bước 5 cm. Bên hông trống thì cộng 5 vào biến \"khe\", gặp xe thì đặt lại về 0. Đủ 25 cm trống liên tục là khe rộng: lùi 4 cm về giữa khe, quay phải rồi tiến vào.",
+  "sao": 3
+}
