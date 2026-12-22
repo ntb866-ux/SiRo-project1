@@ -1,0 +1,467 @@
+{
+  "tieuDe": "Lật đá xem sinh vật",
+  "tieuDeEn": "What lives under the rocks?",
+  "thuTu": 10,
+  "nguonGoc": "Lấy ý từ nhiệm vụ lật tảng đá của FIRST LEGO League Challenge mùa 2026–2027. Đề bài, sân và luật chấm tự viết.",
+  "san": "fll-ba-tang-da",
+  "anhBai": "san/fll-ba-tang-da/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -60,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -60,
+        45,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#94A3B8",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "tảng đá A",
+      "tenEn": "rock A"
+    },
+    {
+      "type": "box",
+      "position": [
+        -15,
+        45,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#94A3B8",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "tảng đá B",
+      "tenEn": "rock B"
+    },
+    {
+      "type": "box",
+      "position": [
+        30,
+        45,
+        1.75
+      ],
+      "size": [
+        3.4,
+        3.4,
+        3.5
+      ],
+      "color": "#94A3B8",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "tảng đá C",
+      "tenEn": "rock C"
+    },
+    {
+      "type": "model",
+      "position": [
+        -85,
+        68,
+        2.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/plant_bush.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -38,
+        68,
+        2.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/plant_bush.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        8,
+        68,
+        2.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/plant_bush.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        60,
+        68,
+        2.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/plant_bush.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        88,
+        40,
+        2.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/mushroom_redGroup.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -60,
+            45,
+            0.05
+          ],
+          "size": [
+            3,
+            3,
+            0.1
+          ],
+          "color": "#E11D21",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            45,
+            0.05
+          ],
+          "size": [
+            3,
+            3,
+            0.1
+          ],
+          "color": "#E11D21",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -15
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -15,
+            45,
+            0.05
+          ],
+          "size": [
+            3,
+            3,
+            0.1
+          ],
+          "color": "#E11D21",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": 30
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -60,
+            45,
+            0.05
+          ],
+          "size": [
+            3,
+            3,
+            0.1
+          ],
+          "color": "#E11D21",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            -15,
+            45,
+            0.05
+          ],
+          "size": [
+            3,
+            3,
+            0.1
+          ],
+          "color": "#E11D21",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            45,
+            0.05
+          ],
+          "size": [
+            3,
+            3,
+            0.1
+          ],
+          "color": "#E11D21",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -60
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -15,
+            45,
+            0.05
+          ],
+          "size": [
+            3,
+            3,
+            0.1
+          ],
+          "color": "#E11D21",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            45,
+            0.05
+          ],
+          "size": [
+            3,
+            3,
+            0.1
+          ],
+          "color": "#E11D21",
+          "physicsOptions": false,
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "dich": {
+          "x": -15
+        }
+      }
+    },
+    {
+      "vatThe": [],
+      "vung": {
+        "dich": {
+          "x": 75
+        }
+      }
+    }
+  ],
+  "vung": {
+    "dich": {
+      "x": 75,
+      "y": -45,
+      "rong": 21,
+      "dai": 21,
+      "ten": "ô ghi đúng số sinh vật",
+      "tenEn": "square with the right number",
+      "an": true
+    }
+  },
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Dưới mỗi **tảng đá** có thể có một **sinh vật** (chấm **đỏ**) hoặc không có gì. Hãy nhấc từng tảng đá lên xem, **đặt lại đúng chỗ cũ**, rồi đỗ vào ô ghi đúng **số sinh vật** bạn đếm được. Mỗi lần bấm Chạy, các sinh vật lại đổi chỗ.\n\n**Số đo**: ba tảng đá cách nhau **45 cm**, cách xe **45 cm** về phía trước. Bốn ô báo cáo cách lối đi **45 cm** về phía sau. Sau khi xem đủ ba tảng và đi tiếp 45 cm, xe đứng đúng cột ô số **0**. Từ đó mỗi ô bên trái cách thêm 45 cm và thêm 1 đơn vị.\n\nNam châm ở trước trục bánh **15 cm**. **Động cơ C** nâng hạ: **360°** là chạm nắp đá, **850°** là cao nhất. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả.\n\n**Cảm biến màu** ở dưới gầm, trước trục bánh **4 cm**. Nhấc đá xong, đi thêm **11 cm** thì cảm biến nằm đúng trên chỗ đất vừa lộ ra.",
+  "nguyenLi": "**Vì sao phải đặt đá lại?** Dưới đá tối, ẩm và mát hơn bên ngoài. Giun, rết, bọ và nấm sống ở đó mất nước rất nhanh khi bị phơi nắng. Nhà sinh học lật đá xem xong luôn đặt lại đúng chỗ, để phép đo không phá thứ đang được đo.\n\n**Đi thêm 11 cm.** Nam châm và cảm biến cách nhau 15 − 4 = **11 cm**. Muốn cảm biến tới chỗ nam châm vừa đứng thì xe đi tới đúng 11 cm. Xem xong lùi đúng 11 cm là nam châm về chỗ cũ.\n\n**Biến đếm nối với quãng đường.** Mỗi lần thấy đỏ, biến **n** tăng 1. Cuối cùng xe đi sang trái **45 × n** cm. Đó là hàm số bậc nhất y = 45x: số sinh vật tăng 1 thì quãng đường tăng 45 cm.\n\n**Nam châm điện** chỉ có từ tính khi có dòng điện chạy qua cuộn dây. Ngắt điện là nhả đá ra.\n\nNói với học sinh: mượn sách thư viện thì đọc xong đặt lại đúng kệ, người sau mới tìm được. Tảng đá là mái nhà của con bọ.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đỗ vào ô ghi đúng số sinh vật"
+    },
+    {
+      "moTa": "Đã nhấc cả ba tảng đá và đặt lại đúng chỗ",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "dich"
+        },
+        {
+          "loai": "vatTheNhacCao",
+          "vatThe": 0,
+          "cao": 2
+        },
+        {
+          "loai": "vatTheNhacCao",
+          "vatThe": 1,
+          "cao": 2
+        },
+        {
+          "loai": "vatTheNhacCao",
+          "vatThe": 2,
+          "cao": 2
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "moTa": "Có vòng lặp và biến đếm, tối đa 26 khối",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "dich"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "a variable"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 26
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Làm một tảng đá trước: nhấc lên, xem, đặt lại, lùi về lối đi. Phần nào lặp lại y hệt cho tảng thứ hai?",
+    {
+      "noiDung": "Nhấc: C tới 850, đi 30, C tới 360, bật D 100 %, C tới 850. Xem: đi 11. Đặt lại: lùi 11, C tới 360, dừng D, chờ 0,5 giây, C tới 850, lùi 30.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lúc đang xem: **nếu** cảm biến thấy **đỏ** thì tăng biến **n** thêm 1. Nhớ đặt n = 0 ở đầu chương trình.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Sang tảng kế: phải 90, đi 45, trái 90. **Lặp 3 lần**. Cuối cùng: trái 90, đi **45 × n**, trái 90, đi 45.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 200
+}

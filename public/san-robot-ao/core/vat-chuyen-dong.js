@@ -35,6 +35,7 @@
 //       Trong lượt chạy có lúc khe hở giữa mũi robot và vật chuyển động đầu tiên không quá `khe` cm.
 //   { "loai": "vatTheNhacCao", "vatThe": 0, "cao": 2 }
 //       Trong lượt chạy có lúc vật thể được nhấc lên khỏi chỗ cũ ít nhất chừng đó cm.
+//       Thêm "toiDa": 7.5 thì nâng cao hơn số đó cũng không đạt.
 
 (function() {
   let w = SRA.world;
@@ -174,7 +175,8 @@
       let p = dk.loai == 'vatTheNhacCao' && SRA.viTriVatThe(dk.vatThe);
       if (!p) continue;
       let c = doCao[dk.vatThe] = doCao[dk.vatThe] || [p.z, p.z];
-      c[1] = Math.max(c[1], p.z);
+      if (luot.t < 0.8) c[0] = c[1] = Math.min(c[0], p.z);      // vật có bản lề còn rơi xuống chỗ tựa: lấy độ cao thấp nhất làm mốc
+      else c[1] = Math.max(c[1], p.z);
     }
 
     let het = truong('ketThucSauGiay');
@@ -235,10 +237,16 @@
   };
 
   SRA.luat.vatTheNhacCao = {
-    moTa: function(dk) { return sraT('Nhấc vật lên khỏi sàn ít nhất ' + dk.cao + ' cm', 'Lift the object at least ' + dk.cao + ' cm off the floor'); },
+    moTa: function(dk) {
+      if (dk.moTa) return dk.moTa;
+      return sraT('Nhấc vật lên khỏi sàn ít nhất ' + dk.cao + ' cm', 'Lift the object at least ' + dk.cao + ' cm off the floor') +
+        (dk.toiDa ? sraT(', nhiều nhất ' + dk.toiDa + ' cm', ', at most ' + dk.toiDa + ' cm') : '');
+    },
     kiemTra: function(dk) {
       let c = doCao[dk.vatThe], cao = c ? Math.round((c[1] - c[0]) * 10) / 10 : 0;
-      return { dat: cao >= dk.cao, lyDo: sraT('Vật được nhấc cao nhất ' + String(cao).replace('.', ',') + ' cm (cần ' + dk.cao + ' cm).', 'The object was lifted ' + cao + ' cm at most (needs ' + dk.cao + ' cm).') };
+      let can = dk.toiDa ? sraT('cần từ ' + dk.cao + ' đến ' + dk.toiDa + ' cm', 'needs ' + dk.cao + ' to ' + dk.toiDa + ' cm') : sraT('cần ' + dk.cao + ' cm', 'needs ' + dk.cao + ' cm');
+      return { dat: cao >= dk.cao && !(dk.toiDa && cao > dk.toiDa),
+        lyDo: sraT('Vật được nhấc cao nhất ' + String(cao).replace('.', ',') + ' cm (' + can + ').', 'The object was lifted ' + cao + ' cm at most (' + can + ').') };
     }
   };
 })();

@@ -1,0 +1,158 @@
+{
+  "bai": "17-luyen-de-fll/2026-m03-lat-da-xem-sinh-vat",
+  "tenXe": "Xe nhấc đá: nam châm và cảm biến màu dưới gầm",
+  "giaiThichXe": "Thanh trượt ở mũi mang nam châm điện: cổng C nâng hạ, cổng D bật nam châm. Cảm biến màu dưới gầm nhìn xuống đất.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 4
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#4d7c0f"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      60,
+      850
+    ],
+    [
+      "toc",
+      60
+    ],
+    [
+      "datBien",
+      "n",
+      0
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          30
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          360
+        ],
+        [
+          "dongCo",
+          "D",
+          100
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "di",
+          11
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "tangBien",
+              "n",
+              1
+            ]
+          ]
+        ],
+        [
+          "lui",
+          11
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          360
+        ],
+        [
+          "dungDongCo",
+          "D"
+        ],
+        [
+          "nghi",
+          0.5
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "lui",
+          30
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          45
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      [
+        "*",
+        45,
+        [
+          "bien",
+          "n"
+        ]
+      ]
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      45
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp nhấc một tảng đá, nhích tới 11 cm để nhìn, lùi lại và đặt đá đúng chỗ. Biến n đếm số lần thấy đỏ, rồi thành quãng đường 45 × n.",
+  "sao": 3
+}

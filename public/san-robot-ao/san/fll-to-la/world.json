@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Tổ lá trong rừng",
+  "moTaSan": "Giữa sân là một cái tổ tròn nền tối, bán kính 40 cm, viền nâu. Sáu vật màu xanh lá xếp thành vòng tròn quanh tâm, cách nhau 60 độ. Sân 150 cm × 150 cm có tường.",
+  "options": {
+    "imageURL": "san-robot-ao/san/fll-to-la/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

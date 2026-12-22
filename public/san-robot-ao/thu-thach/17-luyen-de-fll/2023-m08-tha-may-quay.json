@@ -1,0 +1,212 @@
+{
+  "tieuDe": "Thả máy quay trượt theo đà",
+  "tieuDeEn": "Let the camera glide",
+  "thuTu": 30,
+  "nguonGoc": "Lấy ý từ nhiệm vụ thả máy quay trượt trên đường ray của FIRST LEGO League Challenge mùa 2023–2024. Đề bài, sân và luật chấm tự viết.",
+  "san": "fll-truong-quay",
+  "anhBai": "san/fll-truong-quay/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -70,
+    "y": -75,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -70,
+        -53,
+        2.0
+      ],
+      "size": [
+        7,
+        6,
+        4
+      ],
+      "color": "#1F2937",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.03,
+        "restitution": 0
+      },
+      "ten": "máy quay 1",
+      "tenEn": "camera 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        -20,
+        -53,
+        2.0
+      ],
+      "size": [
+        7,
+        6,
+        4
+      ],
+      "color": "#1F2937",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.03,
+        "restitution": 0
+      },
+      "ten": "máy quay 2",
+      "tenEn": "camera 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        30,
+        -53,
+        2.0
+      ],
+      "size": [
+        7,
+        6,
+        4
+      ],
+      "color": "#1F2937",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.03,
+        "restitution": 0
+      },
+      "ten": "máy quay 3",
+      "tenEn": "camera 3"
+    }
+  ],
+  "vung": {
+    "o1": {
+      "x": -70,
+      "y": -8,
+      "rong": 28,
+      "dai": 8,
+      "ten": "ô xanh 1",
+      "tenEn": "blue box 1",
+      "an": true
+    },
+    "o2": {
+      "x": -20,
+      "y": 2,
+      "rong": 28,
+      "dai": 8,
+      "ten": "ô xanh 2",
+      "tenEn": "blue box 2",
+      "an": true
+    },
+    "o3": {
+      "x": 30,
+      "y": 12,
+      "rong": 28,
+      "dai": 8,
+      "ten": "ô xanh 3",
+      "tenEn": "blue box 3",
+      "an": true
+    },
+    "cam": {
+      "x": 0,
+      "y": 42,
+      "rong": 228,
+      "dai": 144,
+      "ten": "phần sân quá vạch thả",
+      "tenEn": "area past the release line",
+      "an": true
+    }
+  },
+  "hienTiaDo": false,
+  "soDo": [
+    "tocDo",
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Trường quay có ba **máy quay** đen đặt trên đường trượt rất trơn. Hãy đẩy từng máy lấy đà rồi **phanh lại ở vạch đỏ**, để máy tự trượt tiếp và dừng trong **ô xanh**. Xe không được chạy theo máy qua khỏi vạch đỏ.\n\n**Số đo**: ba đường cách nhau **50 cm**. Vạch **đen** là số 0 của thước. Tâm ô xanh cách vạch đen **10 cm** ở đường 1, **20 cm** ở đường 2, **30 cm** ở đường 3. Máy quay được lệch tối đa **4 cm**.\n\n**Cảm biến màu** dưới gầm thấy vạch đỏ thì dùng khối **dừng** để phanh gấp. Khối \"đi tới … cm\" tự giảm tốc từ từ nên máy quay gần như không trượt.\n\nChạy thử đường 1 với tốc độ **44 %** trước. Muốn máy trượt xa **gấp đôi** thì tốc độ có phải gấp đôi không?",
+  "nguyenLi": "**Quán tính.** Khi xe phanh, máy quay vẫn giữ vận tốc đang có và rời khỏi mũi xe. Không còn lực đẩy, chỉ còn **lực ma sát** làm nó chậm dần rồi dừng.\n\n**Quãng trượt tỉ lệ với bình phương vận tốc.** Lúc rời xe, máy có động năng ½mv². Ma sát μmg lấy hết phần năng lượng đó sau quãng đường s, nên ½mv² = μmgs, suy ra **s = v² : (2μg)**. Khối lượng m triệt tiêu: máy nặng hay nhẹ đều trượt xa như nhau.\n\n**Tính tốc độ.** Trượt xa gấp 2 thì v chỉ gấp √2 ≈ 1,41 lần: 44 × 1,41 ≈ **62**. Trượt xa gấp 3 thì v gấp √3 ≈ 1,73 lần: 44 × 1,73 ≈ **76**.\n\n**Ngoài đời**: xe chạy nhanh gấp đôi thì quãng đường phanh dài gấp **bốn**. Vì vậy đường trơn phải giảm tốc độ và giữ khoảng cách xa hơn.\n\nNói với học sinh: đẩy cốc nước trên mặt bàn trơn rồi buông tay. Đẩy nhanh hơn một chút là cốc trượt xa hơn rất nhiều.",
+  "mucTieu": [
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 0,
+      "vung": "o1"
+    },
+    {
+      "loai": "khongVaoVung",
+      "vung": "cam"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Máy quay 1 dừng trong ô xanh, xe không qua vạch đỏ"
+    },
+    {
+      "moTa": "Cả ba máy quay dừng trong ô xanh",
+      "dieuKien": [
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 0,
+          "vung": "o1"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 1,
+          "vung": "o2"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 2,
+          "vung": "o3"
+        }
+      ]
+    },
+    {
+      "moTa": "Cả ba máy đúng ô, có vòng lặp, tối đa 16 khối",
+      "dieuKien": [
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 0,
+          "vung": "o1"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 1,
+          "vung": "o2"
+        },
+        {
+          "loai": "vatTheTrongVung",
+          "vatThe": 2,
+          "vung": "o3"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_forEach",
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại",
+          "tenKhoiEn": "a loop"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 16
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Dùng khối \"đi tới 45 cm\" xem máy quay có trượt không. Vì sao nó dừng cùng lúc với xe?",
+    {
+      "noiDung": "Đường 1: đặt tốc độ 44, **chạy tới**, **chờ đến khi** thấy **đỏ**, **dừng**. Sau đó lùi 40, đặt tốc độ 50, quay phải 90, đi 50, quay trái 90.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Đường 2 xa gấp đôi: thử 88 rồi thử 62, so sánh quãng trượt trên thước. Số nào gần đúng? Bình phương từng số lên rồi so với đường 1.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Tạo danh sách **tốc độ** gồm 44, 62, 76. Dùng khối **với mỗi mục v trong danh sách** để làm cả ba đường.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 120
+}

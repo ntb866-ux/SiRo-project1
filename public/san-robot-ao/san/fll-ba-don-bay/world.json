@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Ba đòn bẩy trong rừng",
+  "moTaSan": "Ba đòn bẩy cam nằm ngang ở phía trên. Vòng tròn vàng là chỗ ấn, cách trục 8 cm. Đầu nâu bên phải cách trục 16 cm, 24 cm và 32 cm. Ba ô trắng trên lối đi cách nhau 55 cm. Sân 200 cm × 110 cm có tường.",
+  "options": {
+    "imageURL": "san-robot-ao/san/fll-ba-don-bay/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

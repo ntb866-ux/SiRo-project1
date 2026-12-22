@@ -1,0 +1,382 @@
+{
+  "tieuDe": "Trận đấu 2 phút 30 giây",
+  "tieuDeEn": "The 2.5-minute match",
+  "thuTu": 60,
+  "nguonGoc": "Lấy ý từ thể thức thi 2 phút 30 giây của FIRST LEGO League Challenge mùa 2026–2027. Đề bài, sân và luật chấm tự viết.",
+  "san": "fll-ban-thi-dau",
+  "anhBai": "san/fll-ban-thi-dau/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -95,
+    "y": -10,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -95,
+        14,
+        2.0
+      ],
+      "size": [
+        8,
+        5,
+        4
+      ],
+      "color": "#92400E",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.5,
+        "restitution": 0,
+        "dampLinear": 0.4,
+        "dampAngular": 0.8
+      },
+      "ten": "nắp hầm ủ",
+      "tenEn": "compost hatch"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -55,
+        28,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#FACC15",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "hạt giống 1",
+      "tenEn": "seed 1"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -25,
+        28,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#FACC15",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "hạt giống 2",
+      "tenEn": "seed 2"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        5,
+        28,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#FACC15",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "hạt giống 3",
+      "tenEn": "seed 3"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        97,
+        28,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#FACC15",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "hạt giống 4",
+      "tenEn": "seed 4"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        45,
+        28,
+        1.9
+      ],
+      "size": [
+        3.8,
+        4.6
+      ],
+      "color": "#7C3AED",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "loài chủ chốt",
+      "tenEn": "keystone species"
+    },
+    {
+      "type": "box",
+      "position": [
+        65,
+        14,
+        2.0
+      ],
+      "size": [
+        8,
+        5,
+        4
+      ],
+      "color": "#0EA5E9",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.5,
+        "restitution": 0,
+        "dampLinear": 0.4,
+        "dampAngular": 0.8
+      },
+      "ten": "cửa sổ trời",
+      "tenEn": "skylight"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -75,
+        8,
+        3.5
+      ],
+      "size": [
+        7,
+        5
+      ],
+      "color": "#A855F7",
+      "physicsOptions": {
+        "mass": 20,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "nhà của nhện",
+      "tenEn": "spider home"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        25,
+        8,
+        3.5
+      ],
+      "size": [
+        7,
+        5
+      ],
+      "color": "#F97316",
+      "physicsOptions": {
+        "mass": 20,
+        "friction": 0.8,
+        "restitution": 0
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "nhà của ốc sên",
+      "tenEn": "snail home"
+    }
+  ],
+  "vung": {
+    "u": {
+      "x": -95,
+      "y": 37,
+      "rong": 20,
+      "dai": 16,
+      "ten": "ô ủ phân",
+      "tenEn": "compost box",
+      "an": true
+    },
+    "tram": {
+      "x": -25,
+      "y": -42,
+      "rong": 82,
+      "dai": 18,
+      "ten": "trạm trồng cây",
+      "tenEn": "planting station",
+      "an": true
+    },
+    "be": {
+      "x": 95,
+      "y": -10,
+      "rong": 19,
+      "dai": 19,
+      "ten": "bệ phục hồi",
+      "tenEn": "restoration platform",
+      "an": true
+    },
+    "troi": {
+      "x": 65,
+      "y": 37,
+      "rong": 20,
+      "dai": 16,
+      "ten": "ô cửa sổ trời",
+      "tenEn": "skylight box",
+      "an": true
+    },
+    "nhen": {
+      "x": -75,
+      "y": 8,
+      "rong": 4,
+      "dai": 4,
+      "ten": "chỗ nhà nhện",
+      "tenEn": "spider spot",
+      "an": true
+    },
+    "oc": {
+      "x": 25,
+      "y": 8,
+      "rong": 4,
+      "dai": 4,
+      "ten": "chỗ nhà ốc sên",
+      "tenEn": "snail spot",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": 0,
+      "vung": "u",
+      "diem": 20
+    },
+    {
+      "vatThe": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "vung": "tram",
+      "diem": 10
+    },
+    {
+      "vatThe": 5,
+      "vung": "be",
+      "diem": 30
+    },
+    {
+      "vatThe": 6,
+      "vung": "troi",
+      "diem": 20
+    },
+    {
+      "vatThe": 7,
+      "vung": "nhen",
+      "ngoai": true,
+      "diem": -10
+    },
+    {
+      "vatThe": 8,
+      "vung": "oc",
+      "ngoai": true,
+      "diem": -10
+    }
+  ],
+  "hienTiaDo": false,
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Trận đấu thật! Xe có đúng **150 giây**. Hết giờ thì dừng và tính điểm ngay. Bàn đấu có nhiều nhiệm vụ, tổng cộng **110 điểm**. Bạn tự chọn làm việc nào, theo thứ tự nào.\n\nĐẩy **nắp hầm ủ** (nâu) vào ô nâu: **20 điểm**.\nKéo mỗi **hạt giống** (vàng) vào trạm trồng cây: **10 điểm**.\nĐưa **loài chủ chốt** (tím) lên bệ phục hồi: **30 điểm**.\nĐẩy **cửa sổ trời** (xanh) vào ô xanh: **20 điểm**.\nLàm xê dịch **nhà nhện** hoặc **nhà ốc sên**: **trừ 10 điểm** mỗi nhà.\n\n**Số đo** (lối đi là vạch giữa bàn, xe đứng ở x = 0): nắp hầm ủ ở **0**, ba hạt giống ở **40, 70, 100**, loài chủ chốt ở **140**, cửa sổ trời ở **160**, bệ phục hồi ở **190**, hạt giống thứ tư ở **192**. Hạt giống và loài chủ chốt cách lối đi **38 cm** về phía trên. Tâm trạm trồng cây cách lối đi **32 cm** về phía dưới, chỉ nằm dưới ba hạt giống đầu. Nắp hầm và cửa sổ trời cách lối đi **24 cm**, cần đẩy tới **47 cm**.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**, mũi xe trước trục bánh **13 cm**.",
+  "nguyenLi": "**Điểm chia cho thời gian.** Việc nào đáng làm trước? Hãy tính **điểm mỗi giây**. Đẩy nắp hầm mất khoảng 8 giây được 20 điểm: 2,5 điểm mỗi giây. Kéo một hạt giống mất khoảng 22 giây được 10 điểm: chưa tới 0,5 điểm mỗi giây. Đội mạnh làm việc có tỉ số cao trước, để lỡ hết giờ thì chỉ mất việc ít điểm.\n\n**Bỏ bớt cũng là chiến thuật.** Hạt giống thứ tư ở rất xa trạm. Đi lấy nó tốn thời gian của cả một lượt dài mà chỉ được 10 điểm.\n\n**Quãng đường là chi phí.** Các việc nằm dọc theo lối đi, nên đi một mạch từ trái sang phải thì không phải quay lại. Kĩ sư lập lịch cho máy trong nhà máy cũng cân hai điều này: giá trị của việc và quãng đường tới việc đó.\n\n**Tốc độ có giá của nó.** Chạy nhanh thì xong nhiều việc, nhưng động năng tăng theo bình phương vận tốc nên phanh khó hơn và dễ lệch.\n\nNói với học sinh: làm bài kiểm tra 45 phút, bạn làm câu dễ nhiều điểm trước, câu khó ít điểm để cuối.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 30
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Được ít nhất 30 điểm trong 150 giây"
+    },
+    {
+      "moTa": "Được ít nhất 70 điểm",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 70
+        }
+      ]
+    },
+    {
+      "moTa": "Được ít nhất 100 điểm, nhà nhện và nhà ốc sên còn nguyên chỗ",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 100
+        },
+        {
+          "loai": "vatTheConNguyen",
+          "vatThe": [
+            7,
+            8
+          ]
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Kẻ bảng ba cột: nhiệm vụ, điểm, số giây bạn đoán. Chia điểm cho số giây rồi xếp hạng.",
+    {
+      "noiDung": "Nắp hầm ở ngay trước mặt: đi **30,5** rồi lùi **30,5**. Vì sao? Mũi xe cộng nửa bề dày nắp là 15,5 cm, và 46 − 15,5 = 30,5.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Một hạt giống: đi 21, hạ lồng, lùi 21, phải 180, đi 15, giơ lồng, lùi 15. Sang hạt kế tiếp: trái 90, đi 30, trái 90. **Lặp 3 lần**.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Loài chủ chốt: đi 21, hạ lồng, lùi 21, phải 90, đi 33, giơ lồng, lùi 13. Lúc này quay trái 90 là cửa sổ trời ở ngay trước mặt. Xong hết mà còn thời gian thì nhìn đồng hồ rồi quyết định có lấy hạt thứ tư không.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 170,
+  "ketThucSauGiay": 150
+}

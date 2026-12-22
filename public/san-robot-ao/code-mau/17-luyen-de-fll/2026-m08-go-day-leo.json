@@ -1,0 +1,72 @@
+{
+  "bai": "17-luyen-de-fll/2026-m08-go-day-leo",
+  "tenXe": "Xe gỡ dây hai bánh",
+  "giaiThichXe": "Xe gọn, chỉ có hai bánh và con quay. Hai bánh cách nhau 11,4 cm.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#15803d"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      50
+    ],
+    [
+      "datBien",
+      "r",
+      25
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "quayBanh",
+          [
+            "/",
+            [
+              "-",
+              [
+                "bien",
+                "r"
+              ],
+              5.7
+            ],
+            6.37
+          ],
+          [
+            "/",
+            [
+              "+",
+              [
+                "bien",
+                "r"
+              ],
+              5.7
+            ],
+            6.37
+          ],
+          "VONG"
+        ],
+        [
+          "tangBien",
+          "r",
+          10
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến r là bán kính của nửa đường tròn đang chạy. Số vòng của mỗi bánh bằng bán kính đường đi của nó chia cho đường kính bánh.",
+  "sao": 3
+}
