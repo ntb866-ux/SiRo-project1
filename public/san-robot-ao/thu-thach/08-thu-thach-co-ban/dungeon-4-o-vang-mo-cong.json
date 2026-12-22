@@ -1,0 +1,115 @@
+{
+  "tieuDe": "Hầm ngục: ô vàng mở cổng",
+  "tieuDeEn": "Dungeon: the yellow tile opens the gate",
+  "thuTu": 55,
+  "nguonGoc": "Chuyển từ thử thách GEARS challenges_basic \"Basic: Dungeon 4\" (GPL v3).",
+  "san": "gears-dungeon-4",
+  "anhBai": "san/gears-dungeon-4/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "dayVuc": -15,
+  "khungNhin": {
+    "x": 37.5,
+    "y": 25,
+    "rong": 170,
+    "dai": 110
+  },
+  "vatThe": [
+    {
+      "type": "model",
+      "position": [
+        25,
+        50,
+        12.7
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "modelURL": "models/KayKit - Dungeon/door_gate.gltf.glb",
+      "modelScale": 10,
+      "physicsOptions": "fixed",
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "cong": [
+    {
+      "vung": "nut",
+      "vatThe": 0,
+      "thongBao": "Cạch! Ô vàng đã được nhấn, cổng đã mở.",
+      "thongBaoEn": "Click! The yellow tile is pressed and the gate opens."
+    }
+  ],
+  "vung": {
+    "dich": {
+      "x": -25,
+      "y": 50,
+      "rong": 25,
+      "dai": 25,
+      "ten": "cửa ra (ô xanh)",
+      "tenEn": "exit (green tile)",
+      "mau": "xanh"
+    },
+    "nut": {
+      "x": 100,
+      "y": 50,
+      "rong": 25,
+      "dai": 25,
+      "ten": "ô vàng",
+      "tenEn": "yellow tile",
+      "mau": "vang"
+    }
+  },
+  "deBai": "Robot đứng trên phiến đá đầu tiên, mặt hướng **lên trên**. Mỗi phiến rộng **25 cm**, ngoài các phiến đá là vực sâu.\n\nCửa ra (**ô xanh**) ở đầu trái hành lang phía trên, nhưng một **cánh cổng** chặn lối. Cổng chỉ mở khi robot đi vào **ô vàng** ở đầu phải.\n\nHãy đưa robot tới ô vàng trước, rồi quay lại đi qua cổng và **dừng trên ô xanh**.",
+  "nguyenLi": "Ô vàng hoạt động như một **công tắc**: sức nặng của robot ép nút xuống, đóng mạch điện và cơ cấu hạ cổng. Cổng có hai **trạng thái** (đóng, mở), và trạng thái chỉ đổi khi có **sự kiện** robot vào ô vàng. Muốn qua cổng thì điều kiện phải xảy ra trước, nên **thứ tự lệnh** quyết định kết quả: cùng những lệnh ấy mà đổi thứ tự thì robot húc vào cổng đóng.\n\nRobot hai bánh chạy lùi được như chạy tới: đổi chiều quay của cả hai bánh thì vận tốc đổi chiều, còn thân xe giữ nguyên hướng. Vì vậy từ ô vàng không cần quay đầu 180°, chỉ cần **đi lùi** dọc hành lang, bớt được một khối lệnh.\n\nNói với học sinh: giống cửa tự động ở siêu thị. Bạn phải bước lên thảm thì cửa mới mở, đứng ngoài đẩy cửa thì không được. Đi vào hành lang hẹp rồi thì cứ đi giật lùi ra, khỏi mất công quay người.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng trên ô xanh"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Mở cổng, tới ô xanh và dừng ở đó"
+    },
+    {
+      "moTa": "Tối đa 40 giây",
+      "dieuKien": [
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 40
+        }
+      ]
+    },
+    {
+      "moTa": "Chỉ dùng 7 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 7
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Lấy ngón tay dò đường: từ chỗ robot tới ô vàng phải rẽ mấy lần? Sau đó đi về ô xanh theo hướng nào?",
+    {
+      "noiDung": "Tới ô vàng có 3 đoạn, mỗi đoạn 2 phiến = 50 cm, trước mỗi đoạn là một lần quay 90°: phải, trái, phải. Từ ô vàng tới ô xanh là 5 phiến = 125 cm.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 7 khối: **quay phải 90**, **đi tới 50**, **quay trái 90**, **đi tới 50**, **quay phải 90**, **đi tới 50**, **đi lùi 125**. Đi lùi nên không phải quay đầu.",
+      "moSauLanThu": 2
+    }
+  ],
+  "thoiGianToiDa": 90
+}

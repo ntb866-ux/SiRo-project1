@@ -99,7 +99,8 @@
           '<div class="chu"><div class="ten">' + an(en && d.tieuDeEn || d.tieuDe) + '</div>' +
           (khoa ? '<div class="phu">🔒 ' + sraT('Đạt ít nhất 1 sao ở bài trước để mở', 'Earn at least 1 star in the previous lesson to unlock') + '</div>'
                 : '<div class="phu">' + sao(n) + (td.soLanChay ? ' · ' + td.soLanChay + sraT(' lần chạy', td.soLanChay == 1 ? ' run' : ' runs') : '') + '</div>') +
-          '</div>';
+          '</div>' +
+          (d.anhBai ? '<img class="anh-bai" src="' + an(d.anhBai) + '" alt="" width="84" height="84" loading="lazy">' : '');
         if (khoa) the += '<div class="' + lop + '">' + noiDung + '</div>';
         else the += '<a class="' + lop + '" href="../index.html?baiTap=' + encodeURIComponent(id) + '">' + noiDung + '</a>';
       });

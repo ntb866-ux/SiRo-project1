@@ -1,0 +1,38 @@
+{
+  "bai": "08-thu-thach-co-ban/loops-5-nhat-ba-dong-xu",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      4,
+      [
+        [
+          "di",
+          50
+        ],
+        [
+          "phai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi cạnh là đi 50 cm rồi quay phải 90°. Lặp 4 lần thì xe đi hết vòng vuông, qua cả ba đồng xu và về đúng ô xuất phát, đúng hướng ban đầu.",
+  "sao": 3
+}

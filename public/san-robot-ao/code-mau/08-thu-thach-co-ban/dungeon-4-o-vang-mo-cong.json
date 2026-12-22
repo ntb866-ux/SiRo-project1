@@ -1,0 +1,52 @@
+{
+  "bai": "08-thu-thach-co-ban/dungeon-4-o-vang-mo-cong",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Bài chỉ cần đi và quay đúng góc, nên xe giữ con quay (gyro) trên nắp mạch chủ để khối \"đi … cm\" và \"quay … độ\" tự sửa hướng, tháo các cảm biến khác cho nhẹ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1565c0"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      50
+    ],
+    [
+      "lui",
+      125
+    ]
+  ],
+  "giaiThichCode": "Ba lần quay và đi 50 cm đưa xe tới ô vàng, cổng mở. Từ đó xe đi lùi 125 cm dọc hành lang, qua chỗ cổng, tới ô xanh mà không cần quay đầu.",
+  "sao": 3
+}

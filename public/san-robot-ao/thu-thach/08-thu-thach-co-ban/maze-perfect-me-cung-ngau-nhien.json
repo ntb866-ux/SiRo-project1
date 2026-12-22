@@ -1,0 +1,80 @@
+{
+  "tieuDe": "Mê cung ngẫu nhiên",
+  "tieuDeEn": "Random maze",
+  "thuTu": 35,
+  "nguonGoc": "Chuyển từ thử thách GEARS \"Maze: Perfect\" (GPL v3).",
+  "san": "gears-maze-perfect",
+  "anhBai": "san/gears-maze-perfect/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "hienTiaDo": true,
+  "soDo": [
+    "khoangCach"
+  ],
+  "viTriBatDau": {
+    "x": -80.0,
+    "y": -80.0,
+    "goc": 0
+  },
+  "vung": {
+    "loiRa": {
+      "x": 80.0,
+      "y": 80.0,
+      "rong": 32,
+      "dai": 32,
+      "ten": "lối ra (ô xanh)",
+      "tenEn": "exit (green cell)",
+      "mau": "xanh"
+    }
+  },
+  "meCung": {
+    "cot": 5,
+    "hang": 5,
+    "o": 40,
+    "soBan": 100
+  },
+  "ketThucKhiVao": "loiRa",
+  "deBai": "Mê cung có **5 × 5 ô**, mỗi ô rộng **40 cm**. Robot ở góc dưới bên trái, **lối ra** (ô xanh) ở góc trên bên phải.\n\n**Mỗi lần bấm Chạy, mê cung đổi khác**: có 100 mê cung, số của mê cung hiện ở khung đề. Bạn không thể chép sẵn đường đi, robot phải **tự dò đường** bằng cảm biến siêu âm.\n\nHãy viết **một** chương trình ra được mọi mê cung. Robot chạm vào ô lối ra là xong.",
+  "nguyenLi": "Đây là mê cung **hoàn hảo**: giữa hai ô bất kì có đúng **một** đường đi, không có vòng lặp, không có ô bị bịt kín. Nếu coi mỗi ô là một điểm và mỗi lối thông là một đoạn nối, mê cung là một **cây**: 25 ô thì có đúng 24 lối thông.\n\nVì không có vòng lặp nên mọi bức tường đều dính liền với tường bao. **Quy tắc bàn tay phải** (luôn thử rẽ phải trước, rồi đi thẳng, rồi rẽ trái, cuối cùng quay đầu) làm robot men theo đúng một dải tường liền đó, nên chắc chắn đi qua mọi ô, trong đó có lối ra. Mỗi lối thông được đi nhiều nhất hai lần (một lượt vào, một lượt ra), nên robot đi không quá 2 × 24 = 48 bước ô.\n\nCảm biến siêu âm phát xung âm, đo thời gian t tới khi nghe tiếng dội rồi tính khoảng cách d = v·t/2. Số đo nhỏ là có tường trước mặt, số đo lớn là lối trống.\n\nNói với học sinh: bạn vào một căn nhà tối, đặt tay phải lên tường và cứ đi mà không nhấc tay. Đi hết các phòng cụt rồi bạn cũng ra tới cửa.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "loiRa",
+      "moTa": "Robot tới lối ra"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Robot tới được lối ra"
+    },
+    {
+      "moTa": "Không chạm tường",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Chỉ dùng 5 khối lệnh",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 5
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Tưởng tượng bạn đi trong mê cung và luôn đặt tay phải lên tường. Ở mỗi ô, bạn thử hướng nào trước?",
+    {
+      "noiDung": "Ở mỗi ô: **quay phải 90 độ** để nhìn sang phải. Nếu trước mặt là tường thì **quay trái 90 độ** và nhìn lại, cho tới khi thấy trống. Sau đó **đi tới 40 cm** sang ô kế. Đứng giữa ô, tường cách cảm biến chưa tới 25 cm.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Lời giải 5 khối: **lặp mãi** { **quay phải 90 độ**; **lặp cho đến khi** ⟨khoảng cách (cm) đo bởi cảm biến siêu âm > 25⟩ { **quay trái 90 độ** }; **đi tới 40 cm** }.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 600
+}

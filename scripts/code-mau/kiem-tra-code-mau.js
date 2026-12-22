@@ -2,6 +2,7 @@
 // Mỗi tệp code mẫu ghi số sao mong đợi ở trường "sao"; bài có nhiều phiên bản sân (bienThe)
 // thì chạy trên mọi phiên bản, phiên bản nào cũng phải đạt đúng số sao đó. "sao" là mảng (ví dụ [1, 2, 3])
 // khi số sao thay đổi giữa các lượt (bài chấm theo thời gian), mỗi lượt chỉ cần đạt một trong các số đó.
+// Bài có quá nhiều phiên bản (mê cung ngẫu nhiên) ghi "thuBan" trong tệp code mẫu: chỉ thử các phiên bản đó.
 // Cần: web server phục vụ thư mục public ở cổng 1337 (cd public && python3 -m http.server 1337)
 //       và Playwright.
 // Chạy: node scripts/code-mau/kiem-tra-code-mau.js [phần mã bài ...]
@@ -47,7 +48,7 @@ function dsMau() {
     }));
     console.log(id + ' · ' + tt.tieuDe + ' · ' + mau.tenXe + ' [' + tt.camBien + ']');
     if (!tt.xe || !tt.coMuc) { loi++; console.log('  SAI: trang không ở chế độ xe mẫu'); }
-    const ds = tt.soBT ? [...Array(tt.soBT).keys()] : [null];
+    const ds = mau.thuBan || (tt.soBT ? [...Array(tt.soBT).keys()] : [null]);
     for (const bt of ds) {
       soLuot++;
       await page.evaluate((bt) => { SRA.bienTheCoDinh = bt; }, bt);

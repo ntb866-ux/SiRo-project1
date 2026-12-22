@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Sân mê cung 5 × 5",
+  "moTaSan": "Sân phẳng 200 cm × 200 cm chia 5 × 5 ô, mỗi ô 40 cm. Tường trong do bài dựng. Gốc tọa độ (0, 0) ở tâm sân.",
+  "options": {
+    "imageURL": "san-robot-ao/san/gears-maze-perfect/nen.png",
+    "groundType": "box",
+    "imageScale": 2,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}
