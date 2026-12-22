@@ -106,19 +106,19 @@ def dung_em():
         'viTriBatDau': {'x': 0, 'y': -100, 'goc': 0}, 'vatThe': ban_an,
         'bienThe': [ban(y) for y in (70, 50, 90, 80)],
         'deBai': 'Robot bưng một **tô phở đầy** tới quầy ở cuối thảm đỏ. Quầy ở một chỗ khác mỗi lần bấm Chạy. Xe phải dừng khi mắt siêu âm cách quầy từ **8 đến 13 cm**.\n\n'
-                 'Phanh gấp thì nước phở sánh ra ngoài. Bảng số đo có dòng **giảm tốc mạnh nhất**: mỗi giây xe mất đi bao nhiêu cm/s. Tô phở chịu được tối đa **100 cm/s²**.\n\n'
+                 'Phanh gấp thì nước phở sánh ra ngoài. Bảng số đo có dòng **giảm tốc mạnh nhất**: mỗi giây xe mất đi bao nhiêu cm/s. Tô phở chịu được tối đa **120 cm/s²**.\n\n'
                  'Thử kiểu **bật tắt** trước: chạy nhanh, tới gần thì dừng. Xem số giảm tốc. Chạy thật chậm thì phở không đổ, nhưng khách đợi lâu.\n\n'
                  'Có cách vừa nhanh vừa êm: **càng gần quầy, xe càng chậm**. Tốc độ có thể là một **phép tính** thay cho một con số cố định không?',
-        'nguyenLi': 'Khi xe hãm đột ngột, nước phở vẫn muốn đi tiếp với tốc độ cũ vì có **quán tính**, nên dồn về phía trước và tràn ra. Đại lượng quyết định là **gia tốc**: a = Δv : Δt. Cùng giảm từ 44 cm/s về 0, hãm trong 0,15 giây thì a gần 300 cm/s², hãm trong 1 giây thì chỉ 44 cm/s².\n\n'
+        'nguyenLi': 'Khi xe hãm đột ngột, nước phở vẫn muốn đi tiếp với tốc độ cũ vì có **quán tính**, nên dồn về phía trước và tràn ra. Đại lượng quyết định là **gia tốc**: a = Δv : Δt. Cùng giảm từ 44 cm/s về 0, hãm trong 0,2 giây thì a = 220 cm/s², hãm trong 1 giây thì chỉ 44 cm/s².\n\n'
                     'Kiểu bật tắt chỉ có hai mức: chạy hết tốc độ hoặc dừng. Kiểu **tỉ lệ** đặt tốc độ (%) = **K × (khoảng cách − 10)**. Còn xa, kết quả lớn hơn 100 nên xe chạy hết tốc độ. Lại gần, tốc độ giảm dần theo khoảng cách. Mỗi giây xe đi được một phần nhất định của đoạn còn lại, nên khoảng cách giảm theo **hàm mũ**, giống nước nóng nguội dần: lúc đầu nhanh, càng về sau càng chậm.\n\n'
                     'K lớn thì tới nhanh nhưng hãm gắt, K nhỏ thì êm nhưng lề mề. K từ 2 đến 3 hợp với xe này. Thang máy và tàu điện cũng giảm tốc dần trước khi dừng để khách không bị chúi người.\n\n'
                     'Nói với học sinh: bạn bưng bát canh đầy từ bếp ra bàn. Bạn không chạy rồi đứng khựng lại, mà bước chậm dần khi tới gần bàn. Robot làm y như vậy, chỉ khác là nó tính bước chân bằng một phép nhân.',
         'mucTieu': [{'loai': 'khoangCachCuoi', 'tu': 8, 'den': 13, 'moTa': 'Dừng cách quầy từ 8 đến 13 cm'},
                     {'loai': 'khongChamTuong', 'moTa': 'Không đụng quầy'},
-                    {'loai': 'giamTocToiDa', 'cmS2': 100, 'moTa': 'Phở không sánh: giảm tốc không quá 100 cm/s²'}],
+                    {'loai': 'giamTocToiDa', 'cmS2': 120, 'moTa': 'Phở không sánh: giảm tốc không quá 120 cm/s²'}],
         'sao': [
             {'moTa': 'Dừng đúng chỗ, phở không sánh'},
-            {'moTa': 'Phở còn nóng: tối đa 8 giây', 'dieuKien': [{'loai': 'thoiGianDuoi', 'giay': 8}]},
+            {'moTa': 'Phở còn nóng: tối đa 6,5 giây', 'dieuKien': [{'loai': 'thoiGianDuoi', 'giay': 6.5}]},
             {'moTa': 'Tối đa 3 khối lệnh', 'dieuKien': [khoi_toi_da(3)]},
         ],
         'goiY': goi_y('Khi bưng bát canh, bạn đi nhanh nhất ở đoạn nào và chậm nhất ở đoạn nào? Con số nào robot đọc được cho biết nó đang ở đoạn nào?',

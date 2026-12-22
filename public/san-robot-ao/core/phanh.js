@@ -3,12 +3,12 @@
 //
 // Bắt đầu phanh = lúc cả hai bánh nhận lệnh dừng trong khi xe còn chạy. Quãng đường phanh = đoạn xe còn
 // đi thêm từ lúc đó tới khi đứng hẳn. Có nhiều cú phanh trong một lượt thì giữ số đo của cú cuối.
-// Giảm tốc = tốc độ mất đi chia cho thời gian, tính trên cửa sổ 0,15 giây, lấy lúc mạnh nhất của lượt chạy.
+// Giảm tốc = tốc độ mất đi chia cho thời gian, tính trên cửa sổ 0,2 giây, lấy lúc mạnh nhất của lượt chạy.
 //
 // Dòng bảng số đo ("soDo" trong tệp bài): tocDoPhanh (cm/s), quangPhanh (cm), giamToc (cm/s²).
 // Điều kiện chấm:
 //   { "loai": "tocDoKhiPhanh", "tu": 45 }        lúc bắt đầu phanh, xe chạy ít nhất 45 cm/s
-//   { "loai": "giamTocToiDa", "cmS2": 80 }       cả lượt chạy, xe không giảm tốc gắt hơn 80 cm/s²
+//   { "loai": "giamTocToiDa", "cmS2": 120 }       cả lượt chạy, xe không giảm tốc gắt hơn 120 cm/s²
 //
 // Tệp này bọc startSim/render của SRA.world (không sửa challenge-engine.js), dữ liệu ở SRA.phanh.
 
@@ -17,7 +17,7 @@
   if (!w || w.daGanPhanh) return;
   w.daGanPhanh = true;
 
-  const CUA_SO_V = 0.1, CUA_SO_A = 0.15;     // giây
+  const CUA_SO_V = 0.2, CUA_SO_A = 0.2;      // giây: ngắn hơn thì máy chạy ít khung hình cho số đo rất nhiễu
   const DUNG = 1;                            // cm/s: chậm hơn thì coi như đã đứng
   const V_TOI_THIEU = 3;                     // cm/s: chậm hơn thì lệnh dừng không tính là phanh
 
@@ -44,7 +44,7 @@
 
   function theoDoi(delta) {
     let p = SRA.phanh;
-    p.t += delta / 1000;
+    p.t += Math.min(delta, 50) / 1000;      // trang khựng lại một nhịp: xe trong giả lập cũng khựng theo, đừng tính là hãm
     let vt = SRA.chuyenDong.viTri();
     let cu = mauTruoc(p, CUA_SO_V);
     p.v = cu ? Math.hypot(vt.x - cu.x, vt.y - cu.y) / (p.t - cu.t) : 0;

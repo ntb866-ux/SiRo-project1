@@ -108,7 +108,7 @@ Các loại điều kiện (`loai`) có sẵn, dùng được cả trong `mucTie
 | `dungCamBien` | `toiThieu` | Chương trình khối dùng ít nhất `toiThieu` cảm biến màu khác nhau (giữa, trái, phải). Viết Python thì không đạt. |
 | `khoangCachCuoi` | `tu`, `den` (cm) | Lúc kết thúc, cảm biến khoảng cách (siêu âm) đo được trong khoảng `tu`…`den`. Số đo tính đúng như khối "khoảng cách (cm) đo bởi cảm biến siêu âm". |
 | `tocDoKhiPhanh` | `tu` | Lúc bắt đầu phanh (cả hai bánh nhận lệnh dừng khi xe còn chạy), xe chạy ít nhất `tu` cm/s. Tính theo cú phanh cuối. Dòng số đo đi kèm: `tocDoPhanh`, `quangPhanh`. Mã: `core/phanh.js`. |
-| `giamTocToiDa` | `cmS2` | Cả lượt chạy, xe không giảm tốc gắt hơn `cmS2` cm/s². Dòng số đo đi kèm: `giamToc`. Xe chuẩn ở 75 % dừng đột ngột: khoảng 270 cm/s². |
+| `giamTocToiDa` | `cmS2` | Cả lượt chạy, xe không giảm tốc gắt hơn `cmS2` cm/s². Dòng số đo đi kèm: `giamToc`. Xe chuẩn ở 75 % dừng đột ngột: khoảng 190 cm/s². |
 
 Các điều kiện dựa trên bảng số đo (G5, tệp `core/so-do-chuyen-dong.js`). Số đo tính từ chỗ và hướng của robot lúc bắt đầu lăn bánh:
 
