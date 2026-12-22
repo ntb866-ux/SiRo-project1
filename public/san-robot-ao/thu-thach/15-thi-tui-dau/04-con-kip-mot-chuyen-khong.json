@@ -1,0 +1,533 @@
+{
+  "tieuDe": "Còn kịp một chuyến nữa không?",
+  "tieuDeEn": "Time for one more trip?",
+  "thuTu": 40,
+  "nguonGoc": "Lấy ý từ trò chơi mùa 2026–2027 của một giải robot quốc tế cho học sinh THCS. Đề bài, sân và luật chấm tự viết.",
+  "san": "tui-dau-canh-gio",
+  "anhBai": "san/tui-dau-canh-gio/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 180
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        0,
+        -35,
+        1.75
+      ],
+      "size": [
+        4.6,
+        3.4,
+        3.5
+      ],
+      "color": "#E11D48",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "túi đỏ 1",
+      "tenEn": "red bag 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        30.0,
+        -56,
+        3.75
+      ],
+      "size": [
+        4.6,
+        3.4,
+        3.5
+      ],
+      "color": "#E11D48",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "túi đỏ 2",
+      "tenEn": "red bag 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        38.0,
+        -56,
+        3.75
+      ],
+      "size": [
+        4.6,
+        3.4,
+        3.5
+      ],
+      "color": "#E11D48",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "túi đỏ 3",
+      "tenEn": "red bag 3"
+    },
+    {
+      "type": "box",
+      "position": [
+        46.0,
+        -56,
+        3.75
+      ],
+      "size": [
+        4.6,
+        3.4,
+        3.5
+      ],
+      "color": "#E11D48",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "túi đỏ 4",
+      "tenEn": "red bag 4"
+    },
+    {
+      "type": "box",
+      "position": [
+        54.0,
+        -56,
+        3.75
+      ],
+      "size": [
+        4.6,
+        3.4,
+        3.5
+      ],
+      "color": "#E11D48",
+      "physicsOptions": {
+        "mass": 30,
+        "friction": 0.6,
+        "restitution": 0
+      },
+      "magnetic": true,
+      "ten": "túi đỏ 5",
+      "tenEn": "red bag 5"
+    },
+    {
+      "type": "box",
+      "position": [
+        42,
+        -56,
+        1.0
+      ],
+      "size": [
+        34,
+        7,
+        2
+      ],
+      "color": "#6B7280",
+      "physicsOptions": "fixed",
+      "ten": "giá chờ",
+      "tenEn": "waiting rack"
+    },
+    {
+      "type": "box",
+      "position": [
+        -31.78,
+        18.35,
+        1.15
+      ],
+      "size": [
+        16,
+        7,
+        2.3
+      ],
+      "color": "#F87171",
+      "physicsOptions": "fixed",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        300,
+        0
+      ],
+      "ten": "chỗ đặt 1",
+      "tenEn": "spot 1"
+    },
+    {
+      "type": "box",
+      "position": [
+        -18.35,
+        31.78,
+        1.15
+      ],
+      "size": [
+        16,
+        7,
+        2.3
+      ],
+      "color": "#F87171",
+      "physicsOptions": "fixed",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        330,
+        0
+      ],
+      "ten": "chỗ đặt 2",
+      "tenEn": "spot 2"
+    },
+    {
+      "type": "box",
+      "position": [
+        -0.0,
+        36.7,
+        1.15
+      ],
+      "size": [
+        16,
+        7,
+        2.3
+      ],
+      "color": "#F87171",
+      "physicsOptions": "fixed",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        360,
+        0
+      ],
+      "ten": "chỗ đặt 3",
+      "tenEn": "spot 3"
+    },
+    {
+      "type": "box",
+      "position": [
+        18.35,
+        31.78,
+        1.15
+      ],
+      "size": [
+        16,
+        7,
+        2.3
+      ],
+      "color": "#F87171",
+      "physicsOptions": "fixed",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        390,
+        0
+      ],
+      "ten": "chỗ đặt 4",
+      "tenEn": "spot 4"
+    },
+    {
+      "type": "box",
+      "position": [
+        31.78,
+        18.35,
+        1.15
+      ],
+      "size": [
+        16,
+        7,
+        2.3
+      ],
+      "color": "#F87171",
+      "physicsOptions": "fixed",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        420,
+        0
+      ],
+      "ten": "chỗ đặt 5",
+      "tenEn": "spot 5"
+    }
+  ],
+  "vung": {
+    "cho1": {
+      "x": -30.31,
+      "y": 17.5,
+      "rong": 9,
+      "dai": 9,
+      "ten": "chỗ đặt 1",
+      "tenEn": "spot 1",
+      "an": true
+    },
+    "cho2": {
+      "x": -17.5,
+      "y": 30.31,
+      "rong": 9,
+      "dai": 9,
+      "ten": "chỗ đặt 2",
+      "tenEn": "spot 2",
+      "an": true
+    },
+    "cho3": {
+      "x": -0.0,
+      "y": 35.0,
+      "rong": 9,
+      "dai": 9,
+      "ten": "chỗ đặt 3",
+      "tenEn": "spot 3",
+      "an": true
+    },
+    "cho4": {
+      "x": 17.5,
+      "y": 30.31,
+      "rong": 9,
+      "dai": 9,
+      "ten": "chỗ đặt 4",
+      "tenEn": "spot 4",
+      "an": true
+    },
+    "cho5": {
+      "x": 30.31,
+      "y": 17.5,
+      "rong": 9,
+      "dai": 9,
+      "ten": "chỗ đặt 5",
+      "tenEn": "spot 5",
+      "an": true
+    },
+    "nap": {
+      "x": 0,
+      "y": -35,
+      "rong": 17,
+      "dai": 13,
+      "ten": "vùng nạp",
+      "tenEn": "load zone",
+      "an": true
+    },
+    "nghi": {
+      "x": 0,
+      "y": 0,
+      "rong": 17,
+      "dai": 17,
+      "ten": "ô nghỉ",
+      "tenEn": "rest square",
+      "an": true
+    }
+  },
+  "bienThe": [
+    {
+      "napTui": {
+        "vung": "nap",
+        "vatThe": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "cho": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "napTui": {
+        "vung": "nap",
+        "vatThe": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "cho": [
+          26,
+          26,
+          26,
+          26
+        ]
+      }
+    },
+    {
+      "napTui": {
+        "vung": "nap",
+        "vatThe": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "cho": [
+          0,
+          26,
+          0,
+          26
+        ]
+      }
+    },
+    {
+      "napTui": {
+        "vung": "nap",
+        "vatThe": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "cho": [
+          26,
+          0,
+          26,
+          0
+        ]
+      }
+    },
+    {
+      "napTui": {
+        "vung": "nap",
+        "vatThe": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "cho": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "diemSo": [
+    {
+      "vatThe": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "vung": "cho1",
+      "diem": 12
+    },
+    {
+      "vatThe": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "vung": "cho2",
+      "diem": 12
+    },
+    {
+      "vatThe": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "vung": "cho3",
+      "diem": 12
+    },
+    {
+      "vatThe": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "vung": "cho4",
+      "diem": 12
+    },
+    {
+      "vatThe": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "vung": "cho5",
+      "diem": 12
+    }
+  ],
+  "ketThucSauGiay": 105,
+  "soDo": [
+    "thoiGian",
+    "mauGiua"
+  ],
+  "deBai": "Lượt thi dài **105 giây**. Mỗi túi đỏ đặt lên bậc được **12 điểm**. Hãy đặt **càng nhiều túi càng tốt**, nhưng khi hết giờ xe phải **đứng yên trong ô nghỉ** (ô xanh giữa sân) và không còn túi nào dính trên nam châm.\n\nNgười nạp lúc nhanh lúc chậm. Có túi được đặt ngay, có túi xe phải **đứng chờ**. Mỗi lần bấm Chạy lại khác, nên không thể biết trước được mấy chuyến. Một chuyến mất khoảng **23 giây**, gặp lúc người nạp chậm thì tới **33 giây**.\n\n**Số đo**: từ hướng vùng nạp, quay phải **120°** là thấy chỗ đặt số 1, mỗi chỗ kế tiếp thêm **30°**. Mỗi chỗ chỉ đủ cho một túi. Mọi chỗ đều cách như nhau: đi tới **20 cm** là nam châm ở đúng chỗ, C dừng ở **700°**.\n\n**Cảm biến màu** ở trước nam châm **2 cm**. Đi tới **18 cm** với C ở **420°** rồi **chờ đến khi thấy màu đỏ**: lúc đó túi đã nằm sẵn. Đi thêm **2 cm** thì lấy túi.\n\nNam châm ở trước trục bánh xe **15 cm**. **Động cơ C** nâng hạ nam châm: **360°** là chạm nắp túi nằm trên sàn, **850°** là cao nhất. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả.\n\nTrước mỗi chuyến, xe phải tự hỏi: thời gian còn lại có đủ không?",
+  "nguyenLi": "**Quyết định dựa trên thời gian còn lại.** Còn lại = 105 − đồng hồ. Chỉ đi tiếp khi thời gian còn lại lớn hơn thời gian của **chuyến chậm nhất**, tức là khi đồng hồ chưa quá 105 − 33 = **72**. Lấy trường hợp xấu nhất để tính gọi là chừa **hệ số an toàn**. Tính theo chuyến nhanh 23 giây thì có lượt xe đang giữ túi giữa đường mà hết giờ.\n\n**Vì sao \"lặp 3 lần\" không ổn?** Người nạp nhanh thì đủ giờ cho bốn chuyến, người nạp chậm thì chỉ ba. Số lần lặp thay đổi theo tình huống, nên phải dùng **lặp lại đến khi**. Vòng lặp đếm trước số lần hợp với việc chắc chắn, vòng lặp có điều kiện hợp với việc chưa biết trước.\n\n**Đồng hồ trong bộ điều khiển** đếm dao động của một tinh thể **thạch anh**. Mạch của xe dùng tinh thể rung khoảng 40 triệu lần mỗi giây, nên mỗi phút nó chỉ sai vài phần nghìn giây.\n\n**Tàu vũ trụ cũng tính như vậy.** Trước khi rời trạm, kĩ sư tính nhiên liệu cho trường hợp xấu nhất. Không đủ thì hoãn, dù chuyến bay bình thường chỉ cần ít hơn.\n\nNói với học sinh: còn 10 phút vào học, đi mua bánh mất 6 phút, hôm nào đông thì 12 phút. Bạn có đi không?",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 24,
+      "moTa": "Đặt được ít nhất hai túi (24 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đặt được ít nhất hai túi"
+    },
+    {
+      "moTa": "Đứng trong ô nghỉ trước khi hết giờ, không giữ túi nào",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "nghi"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 104.5
+        }
+      ]
+    },
+    {
+      "moTa": "Không bỏ phí chuyến nào: tự dừng sau giây 72 và trước giây 105",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "nghi"
+        },
+        {
+          "loai": "xongTrongKhoang",
+          "tu": 72,
+          "den": 104.5,
+          "moTa": "Tự dừng trước khi hết giờ, không bỏ phí quá 33 giây"
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Dùng đồng hồ bấm giờ một chuyến nhanh và một chuyến chậm. Chuyến nào quyết định lúc phải dừng?",
+    {
+      "noiDung": "Một chuyến: đi 18, **chờ đến khi thấy đỏ**, đi 2, C tới 360, D 100 %, C tới 850, lùi 20, quay phải góc, đi 20, C tới 700, dừng D, chờ 0,3 giây, C tới 850, lùi 20, quay trái góc, C về 420.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Biến **góc** bắt đầu từ 120, sau mỗi chuyến tăng thêm 30. Nhờ vậy túi sau không đặt chồng lên túi trước.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đặt lại đồng hồ ở đầu chương trình. Dùng **lặp lại đến khi đồng hồ > 72** bao quanh cả chuyến. Hết vòng lặp thì xe đang đứng sẵn trong ô nghỉ.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 120,
+  "tuiPhaiNha": true,
+  "hienTiaDo": false
+}

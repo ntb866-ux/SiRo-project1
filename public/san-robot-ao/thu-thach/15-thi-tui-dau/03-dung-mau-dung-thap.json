@@ -1,0 +1,700 @@
+{
+  "tieuDe": "Đúng màu, đúng tháp",
+  "tieuDeEn": "Right colour, right tower",
+  "thuTu": 30,
+  "nguonGoc": "Lấy ý từ trò chơi mùa 2026–2027 của một giải robot quốc tế cho học sinh THCS. Đề bài, sân và luật chấm tự viết.",
+  "san": "tui-dau-ba-thap",
+  "anhBai": "san/tui-dau-ba-thap/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 180
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        42,
+        -56,
+        1.0
+      ],
+      "size": [
+        18,
+        7,
+        2
+      ],
+      "color": "#6B7280",
+      "physicsOptions": "fixed",
+      "ten": "giá chờ",
+      "tenEn": "waiting rack"
+    },
+    {
+      "type": "box",
+      "position": [
+        -31.78,
+        18.35,
+        1.15
+      ],
+      "size": [
+        16,
+        7,
+        2.3
+      ],
+      "color": "#E11D48",
+      "physicsOptions": "fixed",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        300,
+        0
+      ],
+      "ten": "tháp đỏ",
+      "tenEn": "red tower"
+    },
+    {
+      "type": "box",
+      "position": [
+        -0.0,
+        36.7,
+        1.55
+      ],
+      "size": [
+        16,
+        7,
+        3.1
+      ],
+      "color": "#F5E010",
+      "physicsOptions": "fixed",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        360,
+        0
+      ],
+      "ten": "tháp vàng",
+      "tenEn": "yellow tower"
+    },
+    {
+      "type": "box",
+      "position": [
+        31.78,
+        18.35,
+        1.15
+      ],
+      "size": [
+        16,
+        7,
+        2.3
+      ],
+      "color": "#2563EB",
+      "physicsOptions": "fixed",
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        420,
+        0
+      ],
+      "ten": "tháp xanh",
+      "tenEn": "blue tower"
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -35,
+            1.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi đỏ 1",
+          "tenEn": "red bag 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            38,
+            -56,
+            3.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#F5E010",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi vàng 1",
+          "tenEn": "yellow bag 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            46,
+            -56,
+            3.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi xanh 1",
+          "tenEn": "blue bag 1"
+        }
+      ],
+      "napTui": {
+        "vung": "nap",
+        "vatThe": [
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -35,
+            1.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi đỏ 1",
+          "tenEn": "red bag 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            46,
+            -56,
+            3.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#F5E010",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi vàng 1",
+          "tenEn": "yellow bag 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            38,
+            -56,
+            3.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi xanh 1",
+          "tenEn": "blue bag 1"
+        }
+      ],
+      "napTui": {
+        "vung": "nap",
+        "vatThe": [
+          6,
+          5
+        ]
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            38,
+            -56,
+            3.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi đỏ 1",
+          "tenEn": "red bag 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -35,
+            1.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#F5E010",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi vàng 1",
+          "tenEn": "yellow bag 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            46,
+            -56,
+            3.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi xanh 1",
+          "tenEn": "blue bag 1"
+        }
+      ],
+      "napTui": {
+        "vung": "nap",
+        "vatThe": [
+          4,
+          6
+        ]
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            46,
+            -56,
+            3.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi đỏ 1",
+          "tenEn": "red bag 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -35,
+            1.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#F5E010",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi vàng 1",
+          "tenEn": "yellow bag 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            38,
+            -56,
+            3.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi xanh 1",
+          "tenEn": "blue bag 1"
+        }
+      ],
+      "napTui": {
+        "vung": "nap",
+        "vatThe": [
+          6,
+          4
+        ]
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            38,
+            -56,
+            3.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi đỏ 1",
+          "tenEn": "red bag 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            46,
+            -56,
+            3.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#F5E010",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi vàng 1",
+          "tenEn": "yellow bag 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -35,
+            1.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi xanh 1",
+          "tenEn": "blue bag 1"
+        }
+      ],
+      "napTui": {
+        "vung": "nap",
+        "vatThe": [
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            46,
+            -56,
+            3.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi đỏ 1",
+          "tenEn": "red bag 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            38,
+            -56,
+            3.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#F5E010",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi vàng 1",
+          "tenEn": "yellow bag 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            0,
+            -35,
+            1.75
+          ],
+          "size": [
+            4.6,
+            3.4,
+            3.5
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.6,
+            "restitution": 0
+          },
+          "magnetic": true,
+          "ten": "túi xanh 1",
+          "tenEn": "blue bag 1"
+        }
+      ],
+      "napTui": {
+        "vung": "nap",
+        "vatThe": [
+          5,
+          4
+        ]
+      }
+    }
+  ],
+  "vung": {
+    "thap0": {
+      "x": -30.31,
+      "y": 17.5,
+      "rong": 9,
+      "dai": 9,
+      "ten": "tháp đỏ",
+      "tenEn": "red tower",
+      "an": true
+    },
+    "thap1": {
+      "x": -0.0,
+      "y": 35.0,
+      "rong": 9,
+      "dai": 9,
+      "ten": "tháp vàng",
+      "tenEn": "yellow tower",
+      "an": true
+    },
+    "thap2": {
+      "x": 30.31,
+      "y": 17.5,
+      "rong": 9,
+      "dai": 9,
+      "ten": "tháp xanh",
+      "tenEn": "blue tower",
+      "an": true
+    },
+    "nap": {
+      "x": 0,
+      "y": -35,
+      "rong": 17,
+      "dai": 13,
+      "ten": "vùng nạp",
+      "tenEn": "load zone",
+      "an": true
+    }
+  },
+  "diemSo": [
+    {
+      "vatThe": 4,
+      "vung": "thap0",
+      "diem": 12
+    },
+    {
+      "vatThe": 5,
+      "vung": "thap1",
+      "diem": 16
+    },
+    {
+      "vatThe": 6,
+      "vung": "thap2",
+      "diem": 12
+    }
+  ],
+  "ketThucSauGiay": 95,
+  "soDo": [
+    "mauGiua",
+    "thoiGian"
+  ],
+  "deBai": "Người nạp đưa **ba túi**: đỏ, vàng, xanh, nhưng mỗi lần bấm Chạy là một **thứ tự khác**. Xe phải tự nhìn màu rồi đặt túi lên **tháp cùng màu**. Tháp đỏ và tháp xanh được **12 điểm**, tháp vàng cao nhất được **16 điểm**. Đặt sai tháp thì không có điểm. Bạn có **95 giây**.\n\n**Số đo**: xe ở giữa sân, nhìn xuống vùng nạp. Từ hướng đó, quay phải **120°** là thấy tháp đỏ, **180°** là tháp vàng, **240°** là tháp xanh. Vùng nạp và ba tháp đều cách như nhau: đi tới **20 cm** là nam châm ở đúng chỗ.\n\n**Cảm biến màu** ở đầu cần nhìn thẳng xuống, đứng trước nam châm **2 cm**. Vì vậy đi tới **18 cm** thì cảm biến ở ngay trên túi, đi thêm **2 cm** thì tới lượt nam châm. Lúc nhìn màu, để C ở **420°**.\n\nNam châm ở trước trục bánh xe **15 cm**. **Động cơ C** nâng hạ nam châm: **360°** là chạm nắp túi nằm trên sàn, **850°** là cao nhất. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả. Đặt lên tháp đỏ và tháp xanh thì C dừng ở **700°**, tháp vàng thì **815°**.",
+  "nguyenLi": "**Một câu hỏi về màu, hai con số trả lời.** Ba đường đi chỉ khác nhau ở **góc quay** và **độ cao**. Đọc màu xong, cất hai con số đó vào hai biến *góc* và *cao*. Từ đó về sau, mọi túi dùng chung một dãy lệnh. Người lập trình gọi đây là **tách dữ liệu khỏi thao tác**.\n\n**Ba màu chỉ cần hai câu hỏi.** Có đỏ không? Không thì có xanh không? Không nữa thì chắc chắn là vàng. Muốn phân biệt n loại thì cần nhiều nhất n − 1 câu hỏi có hoặc không.\n\n**Vì sao phải nhìn gần?** Cảm biến chiếu đèn trắng xuống rồi đo ánh sáng đỏ, lục, lam dội về. Càng xa thì ánh sáng dội về càng yếu, gần theo quy luật **nghịch đảo bình phương khoảng cách**: xa gấp đôi thì chỉ còn khoảng một phần tư. Túi vàng dội cả đỏ lẫn lục, túi đỏ chỉ dội đỏ.\n\n**Quay về đúng chỗ cũ.** Quay phải *góc* rồi quay trái *góc* thì tổng bằng 0. Xe lại nhìn xuống vùng nạp, sẵn sàng cho túi sau.\n\nNói với học sinh: người phát thư đọc địa chỉ một lần, rồi việc đạp xe, bấm chuông, đưa thư thì nhà nào cũng như nhau.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 12,
+      "moTa": "Ít nhất một túi đúng tháp (12 điểm)"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Ít nhất một túi đúng tháp"
+    },
+    {
+      "moTa": "Cả ba túi đúng tháp",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 40,
+          "moTa": "Cả ba túi đúng tháp (40 điểm)"
+        }
+      ]
+    },
+    {
+      "moTa": "Cả ba túi đúng tháp, có vòng lặp và biến, tối đa 26 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 40,
+          "moTa": "Cả ba túi đúng tháp (40 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "a variable"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 26
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Viết ra giấy đường đi cho túi đỏ và cho túi vàng. Hai dãy lệnh khác nhau ở những con số nào?",
+    {
+      "noiDung": "Nhìn màu: C tới 420, đi 18, rồi mới hỏi màu. Sau đó đi 2, C tới 360, D 100 %, C tới 850, lùi 20.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "**Nếu** thấy đỏ: góc = 120, cao = 700. **Không thì**, nếu thấy xanh dương: góc = 240, cao = 700. **Không thì**: góc = 180, cao = 815.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đặt túi: quay phải **góc**, đi 20, C tới **cao**, dừng D, chờ 0,3 giây, C tới 850, lùi 20, quay trái **góc**, C về 420. **Lặp 3 lần**.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 110,
+  "tuiPhaiNha": true,
+  "hienTiaDo": false
+}
