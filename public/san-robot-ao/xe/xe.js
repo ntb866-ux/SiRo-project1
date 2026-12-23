@@ -126,12 +126,22 @@ var SRAXe = new function() {
     this.runToPosition = function() { b.position_target = kep(b.position_target); runToPosGoc(); b.state = b.states.RUNNING; };
     this.stop = function(giuTai) { stopGoc(typeof giuTai == 'number' ? kep(giuTai) : kep(b.position)); };
     this.reset = function() { b.mode = b.modes.STOP; b._speed_sp = 0; dc.gocDung = null; b.stop_action = 'hold'; b.stop(); };
+    // Kẹp ép vào vật thì không bao giờ tới góc đích. Lệnh dừng lúc đang ép vẫn giữ lực ép (servo thật giữ mục tiêu cũ).
+    let laKep = kieu == 'SwivelActuator' && !!mesh && /_ham/.test(mesh.name);
+    if (laKep) {
+      let stopKhop = this.stop;
+      this.stop = function(giuTai) { stopKhop(typeof giuTai != 'number' && tYen > 60 && dc.u < -0.3 ? b.position - 15 : giuTai); };
+    }
+    let choKep = 0, tYen = 0;             // kẹp: vị trí lúc bắt đầu tính đứng yên và số ms đã đứng yên (hàm ép vào vật vẫn rung nhẹ)
     let tKet = 0;                         // ms: đứng yên sát đích mà chưa vào ngưỡng dừng của BanhXe
     this.render = function(delta) {
       renderGoc(delta);
       // Tay nằm ngang bị trọng lượng kéo võng khoảng 0,6°, quá ngưỡng dừng 0,5° của BanhXe: ra lệnh tới góc đang
       // đứng thì motor không bao giờ báo xong và chương trình chờ mãi. Đứng yên sát đích 0,3 giây thì coi như đã tới.
-      let ket = b.mode == b.modes.RUN_TO_POS && Math.abs(b.position_target - b.position) < 1.5 && Math.abs(b.speed) < 3;
+      if (laKep) {
+        if (Math.abs(b.position - choKep) < 2) tYen += delta; else { tYen = 0; choKep = b.position; }
+      }
+      let ket = b.mode == b.modes.RUN_TO_POS && (laKep ? tYen > 0 : Math.abs(b.position_target - b.position) < 1.5 && Math.abs(b.speed) < 3);
       tKet = ket ? tKet + delta : 0;
       if (tKet > 300) { tKet = 0; b.stop(b.position_target); }
       // chạy mãi hoặc chạy theo thời gian: tới đầu hành trình thì dừng và giữ ở đó
@@ -346,6 +356,14 @@ var SRAXe = new function() {
       } else if (td.loai == 'kep') {
         let v = vl.vatPhu[td.vat[0]];
         c = new KhopXe(td.cong, 'SwivelActuator', v.dongCo, v.moTa.dongCo, nut.vatPhu[td.vat[0]], td.moDau, 0, td.moMax);
+        c.doMoiCm = td.doMoiCm;       // độ servo cho mỗi cm độ mở
+        // bánh răng nhìn thấy được, quay theo servo
+        let br = td.banhRang, me = br.me == 'than' ? { nut: than, tam: tam } : r.sraVatNut[br.me];
+        let truc = new BABYLON.TransformNode('sraBanhRangKep', scene);
+        truc.parent = me.nut; truc.position = new BABYLON.Vector3(...V.tru(br.tam, me.tam));
+        r.sraLuoi = r.sraLuoi.concat(SRAXeDungHinh.dungVat(scene, 'sraBanhRangKep', [{ khoi: br.khoi.map((k) => H.chuanHoa(k)), trangTri: [] }], [0, 0, 0], truc));
+        let ve = c.render;
+        c.render = function(delta) { ve(delta); truc.rotation.y = c.position * RAD; };
       } else c = SRAThietBiThem.taoDongCo(td, r, scene);      // quạt, con lăn, máng thả
       if (!c) return;
       c.sraXe = true; c.sraLoai = td.loai; c.sraMoTa = td;

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Muốn kéo khối vào, hai con lăn phải quay thế nào?",
+      "dung": "Ngược chiều nhau",
+      "sai": [
+        "Cùng chiều nhau",
+        "Chỉ một con lăn quay",
+        "Lúc cùng, lúc ngược chiều"
+      ],
+      "viSao": "Quay ngược chiều thì hai mặt trong cùng chạy về một phía, cùng kéo khối vào."
+    },
+    {
+      "hoi": "Khối cách trục bánh 50 cm. Khi được giữ, khối nằm trước trục bánh 17 cm. Xe phải đi ít nhất bao nhiêu?",
+      "dung": "33 cm",
+      "sai": [
+        "17 cm",
+        "50 cm",
+        "67 cm"
+      ],
+      "viSao": "50 − 17 = 33 cm. Đi 36 cm là dư 3 cm cho chắc."
+    },
+    {
+      "hoi": "Con lăn đứng yên mà khối vẫn không rơi ra. Lực nào giữ khối lại?",
+      "dung": "Lực ma sát nghỉ do lò xo ép hai con lăn vào khối",
+      "sai": [
+        "Lực từ giữa con lăn cao su và khối hàng ở giữa",
+        "Lực quán tính của khối khi hai con lăn đã dừng",
+        "Trọng lực của khối kéo khối về phía thân xe"
+      ],
+      "viSao": "Lò xo vẫn ép nên vẫn có ma sát. Lực kéo khối ra nhỏ hơn ma sát tối đa thì khối đứng yên."
+    },
+    {
+      "hoi": "Vì sao cả hai khối dùng chung một vòng lặp được?",
+      "dung": "Khoảng cách phải đi để lấy mỗi khối đều bằng 36 cm",
+      "sai": [
+        "Hai khối hàng có cùng màu và nặng bằng nhau",
+        "Hai kho nằm ở cùng một chỗ trên sân thi đấu",
+        "Con lăn nhớ được đường đi của lần lấy trước"
+      ],
+      "viSao": "Hai khối cách nhau 36 cm, hai kho cũng cách nhau 36 cm, nên các bước giống hệt nhau."
+    }
+  ]
+}

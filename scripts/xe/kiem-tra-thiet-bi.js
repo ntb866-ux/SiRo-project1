@@ -13,7 +13,7 @@ console.log('1. Cấu hình');
   bc.dong(c.sa.filter((m) => m.loai == 'laze').length == L.TOI_DA.laze, 'Tối đa ' + L.TOI_DA.laze + ' laze trên giá', c.sa.map((m) => m.gia + ':' + m.loai).join(' '));
   let b = L.lapXe({ sa: [{ gia: 'truoc', u: 0, loai: 'laze' }], duoi: [], tren: [{ loai: 'lidar', x: 0, z: 4.5 }], co: { loai: 'tay', doan: 1, dau: 'sung' } });
   let s = b.camBien.map((x) => x.cong + ':' + x.loai).join(' ') + ' | ' + b.tacDong.map((t) => t.cong + ':' + t.loai).join(' ');
-  bc.dong(s == 'in1:laze in2:lidar | outC:tay outD:sung', 'Laze, lidar, cánh tay mang súng nhận cổng', s);
+  bc.dong(s == 'in3:laze in7:lidar | outC:tay outD:sung', 'Laze, lidar, cánh tay mang súng nhận cổng', s);
 }
 
 (async () => {

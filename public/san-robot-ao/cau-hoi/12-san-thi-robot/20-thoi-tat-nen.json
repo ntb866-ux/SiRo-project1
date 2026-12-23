@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe cách nến 60 cm đọc được số 20. Lại gần còn 30 cm (tính từ mắt cảm biến) thì số đo khoảng bao nhiêu?",
+      "dung": "80",
+      "sai": [
+        "40",
+        "20",
+        "10"
+      ],
+      "viSao": "Gần lại 2 lần thì mỗi chỗ nhận ánh sáng gấp 2 × 2 = 4 lần: 20 × 4 = 80."
+    },
+    {
+      "hoi": "Xe thấy lửa từ góc 40° tới góc 70°. Mũi xe phải hướng về góc nào để nhìn thẳng ngọn lửa?",
+      "dung": "55°",
+      "sai": [
+        "40°",
+        "70°",
+        "110°"
+      ],
+      "viSao": "Hai mép nằm đối xứng qua ngọn lửa, nên lấy trung bình cộng: (40 + 70) ÷ 2 = 55°."
+    },
+    {
+      "hoi": "Vì sao xe phải xoay chậm khi tìm lửa?",
+      "dung": "Mỗi giây chỉ đọc được một số lần, xoay nhanh thì ghi sai mép",
+      "sai": [
+        "Xoay nhanh thì ngọn lửa bị gió của xe thổi tắt trước",
+        "Xoay chậm thì cảm biến nóng lên và nhìn được xa hơn",
+        "Con quay chỉ đo được góc khi hai bánh xe đã đứng yên"
+      ],
+      "viSao": "Giữa hai lần đọc, xe đã xoay thêm một góc. Xoay càng nhanh, góc sai càng lớn."
+    },
+    {
+      "hoi": "Vì sao gió thổi tắt được cây nến?",
+      "dung": "Gió thổi hơi sáp đi và làm bấc nguội xuống dưới nhiệt độ cháy",
+      "sai": [
+        "Gió mang hết khí ôxi ở quanh cây nến đi ra chỗ khác",
+        "Gió làm sáp đông cứng lại nên lửa không còn chỗ đứng",
+        "Gió đẩy ánh sáng của ngọn lửa ra xa khỏi mắt cảm biến"
+      ],
+      "viSao": "Thứ đang cháy là hơi sáp quanh bấc. Mất hơi sáp nóng và bấc nguội thì lửa tắt. Gió vẫn có đủ ôxi."
+    }
+  ]
+}

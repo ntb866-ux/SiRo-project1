@@ -1,8 +1,8 @@
 # Sân thi robot (Chặng 10)
 
-Tài liệu cho giáo viên. Mười chín bài trong thư mục `thu-thach/12-san-thi-robot`, chế độ khối **Cơ bản** (riêng bài 13 và 19 để **Nâng cao**), dành cho học sinh khá giỏi muốn luyện thi. Mỗi bài dựng theo **tinh thần thể lệ** của một loại cuộc thi robot phổ biến cho học sinh. Bản vẽ sân, hình ảnh, tên gọi và nhãn hiệu của các cuộc thi đều có bản quyền và không có giấy phép mở, nên ở đây **không chép** sân nào: bố cục, kích thước, màu và luật chấm là thiết kế riêng của Sân Robot Ảo. Chỉ giữ những quy tắc hình học chung, ai cũng dùng được (vạch đen trên nền trắng, dấu màu vuông nhỏ, lưới ô vuông, vòng tròn có viền trắng).
+Tài liệu cho giáo viên. Hai mươi hai bài trong thư mục `thu-thach/12-san-thi-robot`, chế độ khối **Cơ bản** (riêng bài 13 và 19 để **Nâng cao**), dành cho học sinh khá giỏi muốn luyện thi. Mỗi bài dựng theo **tinh thần thể lệ** của một loại cuộc thi robot phổ biến cho học sinh. Bản vẽ sân, hình ảnh, tên gọi và nhãn hiệu của các cuộc thi đều có bản quyền và không có giấy phép mở, nên ở đây **không chép** sân nào: bố cục, kích thước, màu và luật chấm là thiết kế riêng của Sân Robot Ảo. Chỉ giữ những quy tắc hình học chung, ai cũng dùng được (vạch đen trên nền trắng, dấu màu vuông nhỏ, lưới ô vuông, vòng tròn có viền trắng).
 
-Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-thi.py` (bài 1–5), `python3 scripts/san/tao-bai-san-thi-2.py` (bài 6–10), `python3 scripts/san/tao-bai-san-thi-3.py` (bài 11–15) và `python3 scripts/san/tao-bai-san-thi-4.py` (bài 16–19; lệnh này sinh lại cả 19 bài). Kiểm tra code mẫu trên mọi phiên bản sân: `node scripts/code-mau/kiem-tra-code-mau.js 12-san-thi-robot` (cần `python3 -m http.server 1337` trong `public/`).
+Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-thi.py` (bài 1–5), `python3 scripts/san/tao-bai-san-thi-2.py` (bài 6–10), `python3 scripts/san/tao-bai-san-thi-3.py` (bài 11–15) và `python3 scripts/san/tao-bai-san-thi-4.py` (bài 16–19; lệnh này sinh lại cả 19 bài đầu), `python3 scripts/san/tao-bai-thiet-bi.py` (bài 20–22). Kiểm tra code mẫu trên mọi phiên bản sân: `node scripts/code-mau/kiem-tra-code-mau.js 12-san-thi-robot` (cần `python3 -m http.server 1337` trong `public/`).
 
 | Bài | Cảm hứng từ loại cuộc thi | Ý lập trình | Cảm biến | Ý khoa học | Phiên bản sân |
 |---|---|---|---|---|---|
@@ -25,6 +25,9 @@ Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-t
 | 17. Đẩy bóng sang sân bạn | đẩy bóng sang sân đối phương | lặp 4 lần, nếu … không thì | cảm biến màu nhìn xa + mắt dò line | quán tính; bất biến vòng lặp | 4 |
 | 18. Rượt đuổi trên vạch | hai xe dò line đuổi nhau | lặp đến khi, biến, phép tính | mắt dò line + siêu âm | chuyển động đuổi nhau; tốc độ tương đối | 3 |
 | 19. Bàn gom hàng | robot gom hàng ghi điểm có hạn giờ | khối riêng có tham số | con quay + cánh tay mang lồng | điểm trên giây; bài toán cái túi | 1 |
+| 20. Thổi tắt nến | robot chữa cháy | biến, đợi đến khi | cảm biến lửa + con quay; quạt | nghịch đảo bình phương khoảng cách; vì sao gió làm tắt lửa | 5 |
+| 21. Con lăn gom khối | robot gom vật ghi điểm | lặp n lần | con quay; con lăn hút vật | ma sát nghỉ, lực ép | 1 |
+| 22. Thả hộp cứu thương | robot cứu hộ thả hộp | lặp n lần, chia quãng đường | con quay; máng thả hộp | quán tính của vật rời xe | 1 |
 
 Ở các bài 1–4, 7–10, 12–15, 17 và 18, mỗi lần bấm Chạy, sân chọn ngẫu nhiên một phiên bản, nên học sinh không đo sẵn quãng đường được mà phải dùng cảm biến. Dạy sau các chặng cảm biến màu, cảm biến khoảng cách, vòng lặp và chặng 9 (Nhiệm vụ thám hiểm). Thứ tự gợi ý khi dạy: 9, 14, 3, 4, 12, 15, 6, 17, 10, 11, 1, 7, 5, 18, 16, 13, 19, 8, 2 (từ chương trình ngắn, một cảm biến tới chương trình dài, nhiều cảm biến).
 
@@ -685,6 +688,74 @@ Từ nguyên: *chiến lược* 戰略: chiến = đánh nhau, lược = mưu t�
 
 **Mở rộng.** Đổi hạn giờ thành 60 giây (tưởng tượng), hỏi nên lấy những kiện nào.
 
+## Bài 20. Thổi tắt nến
+
+**Đề.** Nến cách xe 60 cm, mỗi lượt ở một hướng khác. Tìm hướng ngọn lửa, lại gần, bật quạt thổi tắt.
+
+**Chấm sao.** 1 sao: nến tắt. 2 sao: có dùng khối "độ mạnh ngọn lửa". 3 sao: tối đa 20 khối, trong 30 giây.
+
+**Code mẫu (3 sao trên cả 5 hướng, 5–9 giây):**
+
+```
+tốc độ 10 %; xoay phải
+đợi đến khi lửa > 10;  mép đầu = góc quay
+đợi đến khi lửa < 10;  dừng
+quay trái (góc quay − mép đầu) ÷ 2
+tốc độ 40 %; chạy tới; đợi đến khi lửa > 60; dừng
+bật quạt; đợi đến khi lửa < 5; tắt quạt
+```
+
+**Lỗi hay gặp.** Xoay ở tốc độ 25 %: xe đọc cảm biến trễ nên hai mép bị ghi lệch, xe đi chệch hướng và được 0 sao.
+
+**Nguyên lí cho giáo viên.** Ngọn lửa toả hồng ngoại đều mọi hướng, cường độ E = P ÷ (4πr²). Số đo trên sân ảo khi nến cách trục bánh 80, 60, 45, 35 cm lần lượt khoảng 9, 18, 38, 80. Vẽ số đo theo 1/r² (r tính từ mắt cảm biến, tức là trừ đi khoảng 12 cm) thì các điểm nằm gần một đường thẳng.
+
+> Nói với học sinh: đọc sách dưới đèn, ra xa gấp đôi thì trang sách chỉ còn sáng bằng một phần tư.
+
+Từ nguyên: *hồng ngoại* 紅外 = ngoài màu đỏ; tiếng Anh *infrared*, tiếng Latin *infra* = bên dưới (tần số thấp hơn ánh sáng đỏ).
+
+**Mở rộng.** Cho học sinh ghi số đo ở năm khoảng cách rồi tự tìm ra quy luật.
+
+## Bài 21. Con lăn gom khối
+
+**Đề.** Khối gần vào kho 1, khối xa vào kho 2, dùng hai con lăn ở mũi xe.
+
+**Chấm sao.** 1 sao: đúng kho. 2 sao: dùng khối "con lăn" và vòng lặp. 3 sao: tối đa 14 khối, trong 45 giây.
+
+**Code mẫu (3 sao, khoảng 39 giây):**
+
+```
+lặp 2 lần
+   con lăn hút vào; đi 36; con lăn đứng yên
+   phải 90; đi 46; con lăn đẩy ra; nghỉ 1 giây
+   lùi 46; trái 90
+```
+
+**Nguyên lí cho giáo viên.** Lò xo ép mỗi con lăn vào khối với lực F. Lực kéo tối đa là 2·μ·F. Khi con lăn đứng yên, ma sát nghỉ giữ khối chừng nào trọng lượng và lực quán tính còn nhỏ hơn mức đó.
+
+> Nói với học sinh: máy in kéo tờ giấy vào cũng nhờ hai trục cao su ép vào nhau.
+
+**Mở rộng.** Hỏi: nếu hai con lăn quay cùng chiều thì khối sẽ thế nào? (Khối chỉ xoay tại chỗ.)
+
+## Bài 22. Thả hộp cứu thương
+
+**Đề.** Thả 1 hộp cho bạn A, 3 hộp cho bạn B, rồi tới lối ra. Máng có đúng 4 hộp.
+
+**Chấm sao.** 1 sao: đủ hộp và tới lối ra. 2 sao: không chạm ai, không chạm tường. 3 sao: dùng vòng lặp, trong 30 giây.
+
+**Code mẫu (3 sao, khoảng 23 giây):**
+
+```
+đi 50; thả 1 hộp
+đi 52; lặp 3 lần { đi 4; thả 1 hộp }
+đi 40
+```
+
+**Nguyên lí cho giáo viên.** Lúc rời máng, hộp có vận tốc bằng vận tốc v của xe. Thả khi đang chạy thì hộp trượt thêm s = v² ÷ (2·μ·g) trên sân (chưa kể đoạn đi được lúc rơi). Dừng rồi mới thả thì s = 0.
+
+> Nói với học sinh: hộp rời xe đang chạy giống như bạn bước xuống xe buýt chưa dừng hẳn, người vẫn lao về trước.
+
+**Mở rộng.** Thả một hộp khi xe chạy 20 % rồi 60 %, đo khoảng lệch và so sánh.
+
 ## Gợi ý xếp buổi học
 
 - Buổi 1 (45 phút): bài 3 (sumo) rồi bài 4 (thảm nhiệm vụ). Hai bài ngắn, nhấn mạnh vật lí: ma sát, trọng tâm, cảm biến màu.
@@ -703,3 +774,5 @@ Từ nguyên: *chiến lược* 戰略: chiến = đánh nhau, lược = mưu t�
 - Buổi 14 (45 phút): bài 18 (rượt đuổi), sau bài 5. Tính thời gian đuổi kịp trên giấy, rồi chạy và so sánh.
 - Buổi 15 (60 phút): bài 16 (chuột mê cung). Nửa đầu buổi điền số trên giấy in, nửa sau mới lập trình.
 - Buổi 16 (60 phút): bài 19 (bàn gom hàng), sau bài 13. Mỗi nhóm đo thời gian lấy một kiện, góp số liệu thành bảng chung, rồi từng nhóm tự chọn chiến lược và thi.
+- Buổi 17 (45 phút): bài 22 (thả hộp) rồi bài 21 (con lăn). Hai bài ngắn, nói về quán tính và ma sát.
+- Buổi 18 (45 phút): bài 20 (thổi tắt nến), sau bài 12. Đo độ mạnh ngọn lửa theo khoảng cách trước, rồi mới viết chương trình.

@@ -1125,8 +1125,8 @@ var SRABangLapRap = new function() {
           return;
         }
         let ten = td.sraLoai == 'kep' ? T('Độ mở', 'Opening') : td.sraLoai == 'truot' ? T('Độ cao', 'Height') : (td.sraMoTa.khop == 2 ? T('Khuỷu', 'Elbow') : T('Vai', 'Shoulder'));
-        let dv = td.sraLoai == 'truot' ? (v) => soViet(Math.round(v / td.doMoiCm * 10) / 10) + ' cm' : (v) => Math.round(v) + '°';
-        let buoc = td.sraLoai == 'truot' ? Math.round(td.doMoiCm / 10) : 5;
+        let dv = td.doMoiCm ? (v) => soViet(Math.round(v / td.doMoiCm * 10) / 10) + ' cm' : (v) => Math.round(v) + '°';
+        let buoc = td.doMoiCm ? Math.max(1, Math.round(td.doMoiCm / 10)) : 5;
         let v = Math.round(td.position_target);
         $s.append($('<label class="sra-lr-hang-servo sra-lr-thu-goc"></label>').append($('<span class="sra-lr-ten-servo"></span>').text(ten))
           .append($('<input type="range" class="sra-lr-thanh-co">').attr({ min: Math.ceil(td.gocMin), max: Math.floor(td.gocMax), step: buoc, 'data-thu-co': i, 'aria-label': T('Thử ', 'Try ') + ten.toLowerCase() }).val(v))

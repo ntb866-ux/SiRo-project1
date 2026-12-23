@@ -413,14 +413,16 @@
     coDinh: { M: [0, 2.7, 13.4] },
     tay: { P: [0, 4.8, 12.2], dai: [7.0, 6.0], gocMin: -35, gocMax: 90, gocMin2: -150, gocMax2: 150 },
     truot: { zRay: 12.4, yRay: 3.4, y0: 3.45, nuaCao: 1.75, hanhTrinh: 6, dBanhRang: 0.8 },
-    kep: { trucX: 0.9, zTruc: 3.2, moMax: 55, moDau: 30 },
+    // Kẹp song song: servo quay bánh răng giữa hai thanh răng, 25° servo cho mỗi cm độ mở (moMax, moDau: độ của servo).
+    // zTruc: trục servo, zMa và yMa: tâm má kẹp, trong hệ đầu công tác
+    kep: { doMoiCm: 25, moMax: 175, moDau: 75, banKinh: 90 / (25 * PI), soRang: 18, zTruc: 2.0, yRang: -0.8, zMa: 5.4, yMa: -1.55 },
     // Lồng: khung nhôm chữ U (thanh 0,8 × 0,8 cm) treo dưới đầu tay, hở về phía mũi xe; yDay: tâm thanh đáy lồng
     // trong hệ đầu, chọn để khi tay nằm ngang (góc 0) đáy lồng cách sân 0,4 cm; mauXa: cảm biến màu nhìn xa
     // trên tấm công tác, nhìn ra trước và chúc xuống 15° để thấy khối trước mũi xe
     long: { nuaRong: 3.4, sau: 6.2, yDay: -4.5, thanh: 0.8, mauXa: { vt: [1.7, 4.3, CO_Z_MAT], chuc: 15 } }
   };
-  // Kẹp gắp: servo SG90 quay hàm trái, cặp bánh răng bằng nhau truyền sang hàm phải (hai hàm quay ngược chiều,
-  // cùng góc). Mô-men servo chia đều cho hai hàm.
+  // Kẹp gắp: servo SG90 quay một bánh răng nằm giữa hai thanh răng, mỗi thanh gắn vào một hàm nên hai hàm trượt
+  // ngược chiều, luôn song song. Mô-men servo chia đều cho hai hàm.
   const SERVO_KEP = Object.assign({}, { ten: 'Servo SG90 (kẹp)', dienAp: 5, tocDoKhongTai: 600, momenKet: 1.8 * 0.0980665 * 1e7 / 2,
     momenMaSat: 0.3 * 0.0980665 * 1e7 / 2, tocDoLenhToiDa: 600, tiSoTruyen: 300, quanTinhRoto: 0.05 / 2 });
   // Độ cao nhỏ nhất của tâm cảm biến trên giá mũi khi có cơ cấu công tác (quạt cao hơn các đầu khác)
@@ -448,13 +450,6 @@
     if (caoSa != null) S = Math.min(S, caoSa - 1.1 - 0.1 - (t.y0 + t.nuaCao));
     return Math.max(0, Math.floor(S * 10 + 1e-6) / 10);
   }
-  // Góc khép của hàm kẹp (độ, âm: hàm chụm vào): má cao su của hai hàm vừa chạm nhau ở giữa
-  const GOC_KHEP = (function() {
-    let f = (g) => CO.kep.trucX - 0.4 * Math.cos(g) + 3.6 * Math.sin(g), a = -0.5, b = 0;
-    for (let i = 0; i < 60; i++) { let m = (a + b) / 2; if (f(m) < 0) a = m; else b = m; }
-    return (a + b) / 2 / (PI / 180);
-  })();
-
   function loiNap(m, ds) {
     let mi = mienNap(m.loai);
     if (m.x < mi.x0 - 1e-6 || m.x > mi.x1 + 1e-6 || m.z < mi.z0 - 1e-6 || m.z > mi.z1 + 1e-6) return T('Mô-đun và ổ cắm của nó phải nằm gọn trên nắp mạch chủ.', 'The module and its socket must fit on the main board cover.');
@@ -743,24 +738,37 @@
       kq.khoiLuong = klKhoi(khung, TS.nhom) + 4;
       kq.congTac = { vt: [0, 0.1, 0.78], huong: [0, Math.SQRT1_2, Math.SQRT1_2] };
     } else if (loai == 'kep') {
-      // đế nhựa, servo SG90 đứng trên đế (trục ra xuyên đế, quay hàm trái), hai hàm dưới đế quay quanh trục đứng
-      let k = CO.kep;
-      let khung = [hop([3.0, 1.0, 0.2], [0, -0.5, 0.1], 'nhom')];
-      kq.khoi = khung.concat([
-        hop([4.0, 0.3, 3.6], [0, -0.15, 2.0], 'nhua_den', { vat: 0.04 }),
-        hop([2.27, 2.25, 1.22], [-k.trucX + 0.55, 1.125, k.zTruc - 0.3], 'nhua_xanh_duong', { vat: 0.08 }),
-        hop([3.2, 0.25, 1.22], [-k.trucX + 0.55, 1.6, k.zTruc - 0.3], 'nhua_xanh_duong')
+      // hai trục nhôm nằm ngang cho hai hàm trượt; servo SG90 đứng trên đế, trục ra quay bánh răng nằm dưới đế
+      let k = CO.kep, yR = k.yRang, rR = k.banKinh;
+      let truc = [tru(0.4, 9.8, 'x', [0, -0.4, 1.0], 'nhom'), tru(0.4, 9.8, 'x', [0, -1.8, 1.0], 'nhom')];
+      kq.khoi = truc.concat([
+        hop([3.2, 2.1, 0.3], [0, -1.05, 0.15], 'nhua_cam', { vat: 0.04 }), hop([3.2, 0.3, 2.7], [0, 0.1, 1.5], 'nhua_cam', { vat: 0.04 }),
+        hop([0.4, 1.9, 0.6], [-4.7, -1.1, 1.0], 'nhua_cam', { vat: 0.04 }), hop([0.4, 1.9, 0.6], [4.7, -1.1, 1.0], 'nhua_cam', { vat: 0.04 }),
+        hop([2.27, 2.25, 1.22], [-0.55, 1.375, k.zTruc], 'nhua_xanh_duong', { vat: 0.08 }),
+        hop([3.2, 0.25, 1.22], [-0.55, 1.85, k.zTruc], 'nhua_xanh_duong'),
+        tru(0.4, 0.8, 'y', [0, -0.4, k.zTruc], 'thep')
       ]);
-      kq.trangTri = [{ k: 'nhan', kt: [1.0, 0.6], vt: [-k.trucX + 0.55, 1.0, k.zTruc + 0.315], phap: [0, 0, 1], len: [0, 1, 0], ve: 'chu', chu: 'SG90' }];
-      kq.khoiLuong = klKhoi(khung, TS.nhom) + 6 + 9;
+      kq.trangTri = [{ k: 'nhan', kt: [1.0, 0.6], vt: [-0.55, 1.2, k.zTruc + 0.615], phap: [0, 0, 1], len: [0, 1, 0], ve: 'chu', chu: 'SG90' }];
+      kq.khoiLuong = klKhoi(truc, TS.nhom) + 8 + 9;
+      // bánh răng: chỉ để nhìn, quay theo servo (xe.js)
+      kq.banhRang = [tru(2 * rR - 0.12, 0.26, 'y', [0, 0, 0], 'nhua_vang')];
+      for (let i = 0; i < k.soRang; i++) {
+        let g = 360 / k.soRang * i, q = Q.truc([0, 1, 0], g);
+        kq.banhRang.push(hop([0.26, 0.26, PI * rR / k.soRang], Q.quay(q, [rR, 0, 0]), 'nhua_vang', { xoay: [0, g, 0] }));
+      }
+      let buoc = 2 * PI * rR / k.soRang;
       for (let s of [-1, 1]) {
-        // hàm trong hệ riêng: gốc ở trục quay (mặt dưới đế), z dọc hàm lúc hàm thẳng; má cao su ở mặt trong
+        // hàm trong hệ đầu lúc khép hẳn (hai má chạm nhau ở x = 0). Thanh răng không có hình va chạm: khe với hàm kia
+        // chỉ 0,5 mm, nhỏ hơn lề va chạm của Bullet
+        let zR = k.zTruc + s * (rR + 0.28), yT = yR + 0.05;
         let ham = [
-          tru(1.6, 0.3, 'y', [0, -0.15, 0], 'nhua_trang'),
-          hop([0.3, 1.6, 4.0], [0, -1.1, 2.3], 'nhua_trang', { vat: 0.04 }),
-          hop([0.25, 1.4, 1.4], [-s * 0.275, -1.1, 3.6], 'cao_su', { vat: 0.04 })
+          hop([1.0, 2.1, 0.74], [s * 0.95, -1.1, 1.13], 'nhua_cam', { vat: 0.04 }),
+          hop([0.45, 1.2, 5.4], [s * 0.6, k.yMa, 3.9], 'nhua_cam', { vat: 0.04 }),
+          hop([0.375, 1.2, 2.6], [s * 0.1875, k.yMa, k.zMa], 'cao_su', { vat: 0.03 }),
+          hop([4.6, 0.28, 0.3], [-s * 1.4, yT, zR], 'nhua_trang', { trong: true })
         ];
-        kq.ham.push({ s: s, tam: [s * k.trucX, -0.3, k.zTruc], khoi: ham, khoiLuong: 3 });
+        for (let i = 0; i < Math.floor(4.6 / buoc); i++) ham.push(hop([buoc * 0.45, 0.28, 0.18], [s * (0.9 - buoc * (i + 0.5)), yT, zR - s * 0.23], 'nhua_trang', { trong: true }));
+        kq.ham.push({ s: s, khoi: ham, khoiLuong: 5 });
       }
     }
     return kq;
@@ -902,14 +910,15 @@
           ctx.camBien.push({ loai: 'mauXa', cong: ctx.cong(), chiTiet: 'mauXaMui', vt: raM([0, 0, 2.11]), huong: Q.quay(qx, [0, 0, 1]), xoay: qx, oMach: oCo.shift(), ten: T('trên tấm công tác', 'on the tool plate') });
         }
       } else {
-        let qKhep = (s) => Q.truc([0, 1, 0], s * (GOC_KHEP + CO.kep.moDau));
+        let k = CO.kep, nuaCm = 1 / (2 * k.doMoiCm);      // cm mỗi hàm đi được cho 1° servo
         let ham = dau.ham.map(function(h) {
-          return { id: h.s < 0 ? 'hamTrai' : 'hamPhai', ten: h.s < 0 ? T('Hàm kẹp trái', 'Left gripper jaw') : T('Hàm kẹp phải', 'Right gripper jaw'), me: me, kieu: 'banLe',
-            tam: tuyet(h.tam), truc: [0, h.s, 0], khoi: datKhoi(h.khoi, [0, 0, 0], qKhep(h.s)), trangTri: [], khoiLuong: h.khoiLuong,
-            dongCo: SERVO_KEP, gioiHan: [-CO.kep.moDau, CO.kep.moMax - CO.kep.moDau], kep: true };
+          return { id: h.s < 0 ? 'hamTrai' : 'hamPhai', ten: h.s < 0 ? T('Hàm kẹp trái', 'Left gripper jaw') : T('Hàm kẹp phải', 'Right gripper jaw'), me: me, kieu: 'truot',
+            tam: tuyet([h.s * k.moDau * nuaCm, 0, 0]), truc: [h.s, 0, 0], khoi: datKhoi(h.khoi, [0, 0, 0]), trangTri: [], khoiLuong: h.khoiLuong,
+            dongCo: SERVO_KEP, gioiHan: [-k.moDau * nuaCm, (k.moMax - k.moDau) * nuaCm], banKinh: k.banKinh, kep: true };
         });
         ham.forEach((h) => ctx.vatPhu.push(h));
-        ctx.tacDong.push({ loai: 'kep', vat: ham.map((h) => h.id), cong: ctx.congDC(), oMach: oCo.shift(), moDau: CO.kep.moDau, moMax: CO.kep.moMax });
+        ctx.tacDong.push({ loai: 'kep', vat: ham.map((h) => h.id), cong: ctx.congDC(), oMach: oCo.shift(), moDau: k.moDau, moMax: k.moMax, doMoiCm: k.doMoiCm,
+          banhRang: { me: me, tam: tuyet([0, k.yRang, k.zTruc]), khoi: dau.banhRang } });
       }
       if (dau.mau) {
         ctx.camBien.push({ loai: 'mau', cong: ctx.cong(), chiTiet: 'dauCongTac', vat: me, vt: tuyet(dau.mau.vt), huong: dau.mau.huong, den: dau.mau.den, oMach: oCo.shift(), ten: T('đầu cần', 'arm tip') });
@@ -1701,8 +1710,8 @@
       laze: 'Cảm biến laze VL53L1X', camera: 'Camera OV2640', lidar: 'Lidar LD06', mauXa: 'Cảm biến màu nhìn xa (TCS34725 có thấu kính)' },
     { lua: 'Flame sensor (infrared)', doLine: 'TCRT5000 line sensor', mau: 'TCS34725 color sensor', sieuAm: 'HC-SR04 ultrasonic sensor', cham: 'Touch sensor', gyro: 'Gyro', gps: 'GPS', but: 'Pen',
       laze: 'VL53L1X laser sensor', camera: 'OV2640 camera', lidar: 'LD06 lidar', mauXa: 'Long-range color sensor (TCS34725 with lens)' });
-  const TEN_DC = T({ quat: 'Quạt thổi, motor nhỏ Ø 5 cm', conLan: 'Con lăn hút vật, motor N20 1:100', mang: 'Máng thả hộp cứu thương, servo cấp hộp', servo: 'Servo SG90 trên nắp (góc 0–180°)', tay: 'Cánh tay nâng, motor N20 1:298', truot: 'Thanh trượt nâng hạ, motor N20 1:100', kep: 'Kẹp gắp, servo SG90 (độ mở 0–55°)', sung: 'Súng bắn bi, motor N20 1:100 kéo lò xo', namCham: 'Nam châm điện ' + NAM_CHAM.ten },
-    { quat: 'Blower fan, Ø 5 cm', conLan: 'Intake rollers, N20 1:100 motor', mang: 'Rescue kit dispenser, feeder servo', servo: 'SG90 servo on the cover (0–180°)', tay: 'Lift arm, N20 1:298 motor', truot: 'Linear lift, N20 1:100 motor', kep: 'Gripper, SG90 servo (opening 0–55°)', sung: 'Ball launcher, N20 1:100 motor draws the spring', namCham: NAM_CHAM.ten + ' electromagnet' });
+  const TEN_DC = T({ quat: 'Quạt thổi, motor nhỏ Ø 5 cm', conLan: 'Con lăn hút vật, motor N20 1:100', mang: 'Máng thả hộp cứu thương, servo cấp hộp', servo: 'Servo SG90 trên nắp (góc 0–180°)', tay: 'Cánh tay nâng, motor N20 1:298', truot: 'Thanh trượt nâng hạ, motor N20 1:100', kep: 'Kẹp gắp, servo SG90 (mở 0–7 cm)', sung: 'Súng bắn bi, motor N20 1:100 kéo lò xo', namCham: 'Nam châm điện ' + NAM_CHAM.ten },
+    { quat: 'Blower fan, Ø 5 cm', conLan: 'Intake rollers, N20 1:100 motor', mang: 'Rescue kit dispenser, feeder servo', servo: 'SG90 servo on the cover (0–180°)', tay: 'Lift arm, N20 1:298 motor', truot: 'Linear lift, N20 1:100 motor', kep: 'Gripper, SG90 servo (opening 0–7 cm)', sung: 'Ball launcher, N20 1:100 motor draws the spring', namCham: NAM_CHAM.ten + ' electromagnet' });
   // Danh sách động cơ ngoài hai bánh (servo trên nắp, cơ cấu công tác, nam châm), theo thứ tự cổng
   function dongCoPhu(banLap) {
     let ds = [];
@@ -1762,7 +1771,7 @@
     };
   }
 
-  return { CO_BANH: CO_BANH, chuViBanh: chuViBanh, caoSaCo: caoSaCo, giaNhan: giaNhan, KHOET: KHOET, NAM_CHAM: NAM_CHAM, SUNG: SUNG, LOAI_GIA: LOAI_GIA, TEN_CB: TEN_CB, CO: CO, N20_298: N20_298, N20_100: N20_100, SERVO_KEP: SERVO_KEP, GOC_KHEP: GOC_KHEP, chuanHoaCo: chuanHoaCo, soOCo: soOCo, hanhTrinhTruot: hanhTrinhTruot, dongCoPhu: dongCoPhu, nuaGam: nuaGam,
+  return { CO_BANH: CO_BANH, chuViBanh: chuViBanh, caoSaCo: caoSaCo, giaNhan: giaNhan, KHOET: KHOET, NAM_CHAM: NAM_CHAM, SUNG: SUNG, LOAI_GIA: LOAI_GIA, TEN_CB: TEN_CB, CO: CO, N20_298: N20_298, N20_100: N20_100, SERVO_KEP: SERVO_KEP, chuanHoaCo: chuanHoaCo, soOCo: soOCo, hanhTrinhTruot: hanhTrinhTruot, dongCoPhu: dongCoPhu, nuaGam: nuaGam,
     LOAI_BANH: LOAI_BANH, BANH_CON_LAN: BANH_CON_LAN, bonBanh: bonBanh,
     TS: TS, DONG_CO: DONG_CO, DAY: DAY, MAC_DINH: MAC_DINH, X_LO: X_LO, X_NAP: X_NAP, TOI_DA: TOI_DA, SO_O: SO_O, BUT: BUT, GIA: GIA, DS_GIA: DS_GIA, SON: SON, gioiHanU: gioiHanU, gioiHanCao: gioiHanCao, nganBanh: nganBanh, X_DUOI: X_DUOI, KC_DUOI: KC_DUOI, GOC_SA: GOC_SA, KHUON_NAP: KHUON_NAP, NAP: NAP,
     gioiHanSieuAmX: gioiHanSieuAmX, nuaRongSieuAm: nuaRongSieuAm, loiDuoi: loiDuoi, loiNap: loiNap, loiGam: loiGam, GAM: GAM, SERVO: SERVO, TAY: TAY, DS_TAY: DS_TAY, GAN_SERVO: GAN_SERVO, loiGanServo: loiGanServo, quayServo: quayServo, huongTay: huongTay, KC_GAM: KC_GAM, TOI_DA_DUOI: TOI_DA_DUOI, chongNap: chongNap, mienNap: mienNap, ganO: ganO, IR: IR, gioiHanIR: gioiHanIR, chuanHoaCauHinh: chuanHoaCauHinh, moTaRobot: moTaRobot, lapXe: lapXe, tinhXe: tinhXe, chuanBi: chuanBi, truongTuongThich: truongTuongThich };
