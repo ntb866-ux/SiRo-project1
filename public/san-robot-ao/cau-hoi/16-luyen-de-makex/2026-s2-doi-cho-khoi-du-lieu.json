@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Muốn đổi giá trị hai biến a và b thì viết thế nào?",
+      "dung": "tạm = a; a = b; b = tạm",
+      "sai": [
+        "a = b; b = a",
+        "b = a; a = b",
+        "a = tạm; tạm = b; b = a"
+      ],
+      "viSao": "Phải cất giá trị cũ của a trước khi ghi đè, nếu không thì nó mất luôn."
+    },
+    {
+      "hoi": "a = 5, b = 8. Chạy \"a = b\" rồi \"b = a\" thì được gì?",
+      "dung": "a = 8, b = 8",
+      "sai": [
+        "a = 8, b = 5",
+        "a = 5, b = 8",
+        "a = 5, b = 5"
+      ],
+      "viSao": "Lệnh đầu xóa mất số 5, lệnh sau chỉ chép lại số 8."
+    },
+    {
+      "hoi": "Vì sao cần ít nhất 5 lần chuyển cho 4 khối?",
+      "dung": "Khối đi đầu phải ghé ô tạm nên tốn thêm một lần",
+      "sai": [
+        "Mỗi khối đều phải chuyển hai lần rồi bớt đi ba",
+        "Xe chỉ mang được khối ở năm cột khác nhau",
+        "Có năm ô nên phải ghé qua mỗi ô một lần"
+      ],
+      "viSao": "Bốn khối đều phải rời chỗ là 4 lần, cộng một lần ghé ô 2 là 5."
+    },
+    {
+      "hoi": "Nếu không có ô nào trống thì sao?",
+      "dung": "Không chuyển được khối nào đầu tiên",
+      "sai": [
+        "Vẫn đổi được nhưng tốn 6 lần chuyển",
+        "Đổi nhanh hơn vì khỏi ghé ô tạm",
+        "Chỉ đổi được hai khối nằm cạnh nhau"
+      ],
+      "viSao": "Mỗi ô chỉ chứa một khối, xe lấy lên rồi không có chỗ nào để đặt xuống."
+    }
+  ]
+}

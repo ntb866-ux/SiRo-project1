@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao phải hỏi \"cả hai bên có dấu?\" trước tiên?",
+      "dung": "Hỏi sau thì câu \"bên trái có dấu?\" đã nhận mất",
+      "sai": [
+        "Hai dấu nằm gần xe hơn nên cảm biến thấy sớm hơn",
+        "Quay đầu mất nhiều thời gian nên phải làm sớm",
+        "Hai cảm biến chỉ đọc được cùng lúc ở lần đầu tiên"
+      ],
+      "viSao": "Khi có cả hai dấu, câu \"bên trái có dấu?\" cũng đúng. Trường hợp đặc biệt phải lọc trước."
+    },
+    {
+      "hoi": "Gắn thêm một cảm biến màu thứ ba, mỗi cái chỉ báo có hoặc không. Tất cả có mấy trường hợp?",
+      "dung": "8 trường hợp",
+      "sai": [
+        "6 trường hợp",
+        "3 trường hợp",
+        "9 trường hợp"
+      ],
+      "viSao": "2 × 2 × 2 = 8. Mỗi cảm biến thêm vào làm số trường hợp gấp đôi."
+    },
+    {
+      "hoi": "Vừa quay đầu xong, xe gặp một dấu xanh nằm sau ngã tư. Làm gì?",
+      "dung": "Bỏ qua, chỉ đọc dấu nằm trước ngã tư",
+      "sai": [
+        "Rẽ theo phía có dấu ở ngay ngã tư đó",
+        "Quay đầu thêm một lần nữa ở ngã tư đó",
+        "Dừng lại vì đã đi nhầm vào đường cụt"
+      ],
+      "viSao": "\"Trước\" và \"sau\" tính theo chiều xe đang chạy. Dấu ở sau ngã tư là cho xe ngược chiều."
+    },
+    {
+      "hoi": "Một trò chơi: số chia hết cho 6 thì vỗ tay, chia hết cho 2 thì giậm chân. Phải kiểm tra câu nào trước?",
+      "dung": "Chia hết cho 6",
+      "sai": [
+        "Chia hết cho 2",
+        "Câu nào trước cũng được",
+        "Hỏi cả hai cùng một lúc"
+      ],
+      "viSao": "Số chia hết cho 6 cũng chia hết cho 2. Hỏi câu rộng trước thì không bao giờ được vỗ tay."
+    }
+  ]
+}

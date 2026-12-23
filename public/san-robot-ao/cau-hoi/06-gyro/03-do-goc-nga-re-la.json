@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Góc quay ở mép gần của vạch là 40°, ở mép xa là 56°. Hướng của vạch là bao nhiêu?",
+      "dung": "48°",
+      "sai": [
+        "96°",
+        "16°",
+        "56°"
+      ],
+      "viSao": "Lấy trung bình cộng: (40 + 56) : 2 = 48°. Phần thiếu ở mép gần và phần thừa ở mép xa triệt tiêu nhau."
+    },
+    {
+      "hoi": "Vì sao phải đặt lại góc quay về 0 khi robot đang nhìn dọc đường vàng?",
+      "dung": "Để số đo sau đó chính là góc so với đường vàng",
+      "sai": [
+        "Để con quay không bị nóng khi quay quá nhiều vòng",
+        "Để mắt dò line phân biệt được vạch đen với nền",
+        "Để robot quay phải nhanh hơn ở ngã rẽ thứ nhất"
+      ],
+      "viSao": "Thước đo góc cũng phải đặt vạch 0 trùng với một cạnh của góc thì mới đọc được."
+    },
+    {
+      "hoi": "Hai ngã rẽ có góc bằng nhau so với cùng một đường vàng. Hai nhánh rẽ nằm thế nào với nhau?",
+      "dung": "Song song",
+      "sai": [
+        "Vuông góc",
+        "Cắt nhau",
+        "Trùng nhau"
+      ],
+      "viSao": "Hai góc đồng vị bằng nhau thì hai đường thẳng song song."
+    },
+    {
+      "hoi": "Robot rẽ lệch 8° rồi đi 70 cm nên trật kho báu khoảng 10 cm. Nếu đi 140 cm thì lệch chừng bao nhiêu?",
+      "dung": "20 cm",
+      "sai": [
+        "10 cm",
+        "16 cm",
+        "40 cm"
+      ],
+      "viSao": "Độ lệch ngang tỉ lệ với quãng đường. Đi xa gấp đôi thì lệch gấp đôi."
+    }
+  ]
+}

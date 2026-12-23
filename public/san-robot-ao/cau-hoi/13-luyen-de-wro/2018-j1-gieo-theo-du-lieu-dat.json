@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Bốn thẻ đọc được 92, 8, 11, 95. Phải trồng ở những thửa nào?",
+      "dung": "Thửa 1 và 4",
+      "sai": [
+        "Thửa 2 và 3",
+        "Thửa 1 và 2",
+        "Thửa 3 và 4"
+      ],
+      "viSao": "Ngưỡng là 50. Số lớn hơn 50 là thẻ trắng, tức là đất màu mỡ."
+    },
+    {
+      "hoi": "Vì sao dùng danh sách mà không dùng một biến?",
+      "dung": "Một biến chỉ giữ được số đo mới nhất",
+      "sai": [
+        "Biến không lưu được số lớn hơn 50",
+        "Danh sách làm cho mắt dò line đọc chính xác hơn",
+        "Danh sách giúp xe đi qua các thẻ nhanh hơn"
+      ],
+      "viSao": "Ghi số mới vào biến thì số cũ mất. Danh sách giữ đủ bốn số theo đúng thứ tự."
+    },
+    {
+      "hoi": "Có 10 thửa ruộng và 10 thẻ thay vì 4. Sửa ít nhất chỗ nào?",
+      "dung": "Số lần lặp ở phần đọc thẻ",
+      "sai": [
+        "Thêm sáu biến cho sáu thửa mới",
+        "Thêm sáu khối \"nếu\" ở phần trồng cây",
+        "Đổi ngưỡng 50 thành ngưỡng 100"
+      ],
+      "viSao": "Phần trồng cây dùng \"với mỗi mục trong danh sách\" nên tự chạy đủ số mục."
+    },
+    {
+      "hoi": "Nông nghiệp chính xác tiết kiệm được nhờ đâu?",
+      "dung": "Chỉ gieo và bón ở những chỗ thật sự cần",
+      "sai": [
+        "Bón thật nhiều phân ở khắp mọi thửa ruộng",
+        "Trồng cùng một loại cây trên mọi thửa đất",
+        "Dùng robot nên cây không cần nước nữa"
+      ],
+      "viSao": "Đo trước từng thửa rồi mới quyết định, nên đỡ tốn giống, phân và nước."
+    }
+  ]
+}

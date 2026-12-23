@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Muốn đi 150 cm trong 5 giây thì xe phải chạy đều với tốc độ nào?",
+      "dung": "30 cm/s",
+      "sai": [
+        "750 cm/s",
+        "25 cm/s",
+        "145 cm/s"
+      ],
+      "viSao": "v = s : t = 150 : 5 = 30 cm/s."
+    },
+    {
+      "hoi": "Xe cần 30 cm/s, bánh có chu vi 20 cm. Mỗi giây bánh quay mấy vòng?",
+      "dung": "1,5 vòng",
+      "sai": [
+        "0,67 vòng",
+        "10 vòng",
+        "600 vòng"
+      ],
+      "viSao": "Mỗi vòng đi 20 cm, nên 30 : 20 = 1,5 vòng mỗi giây."
+    },
+    {
+      "hoi": "Mức 50 % cho 29 cm/s. Muốn chạy 14,5 cm/s thì đặt khoảng bao nhiêu?",
+      "dung": "25 %",
+      "sai": [
+        "35 %",
+        "14,5 %",
+        "100 %"
+      ],
+      "viSao": "Tốc độ tỉ lệ với số phần trăm. Tốc độ giảm một nửa thì phần trăm cũng giảm một nửa."
+    },
+    {
+      "hoi": "Tính ra 43 % mà chạy thử lại thiếu khoảng 2 cm. Vì sao?",
+      "dung": "Lúc khởi động xe cần thời gian để tăng tốc từ 0",
+      "sai": [
+        "Phép chia quãng đường cho thời gian đã bị tính sai",
+        "Đồng hồ của robot luôn chạy nhanh hơn đồng hồ thật",
+        "Bánh xe co lại nên chu vi nhỏ đi trong lúc chạy"
+      ],
+      "viSao": "Trong khoảng 0,2 giây đầu xe chưa đạt tốc độ đủ. Lí thuyết cho số gần đúng, chạy thử để chỉnh nốt."
+    }
+  ]
+}

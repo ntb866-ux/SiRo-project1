@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe chạy giữa hai vạch biên. Mắt trái thấy đen thì phải lái sang đâu?",
+      "dung": "Sang phải",
+      "sai": [
+        "Sang trái",
+        "Chạy thẳng",
+        "Lùi lại"
+      ],
+      "viSao": "Vạch ở đây là mép đường cần tránh. Mắt trái chạm vạch là xe đã lệch sang trái."
+    },
+    {
+      "hoi": "Bài này khác dò line thông thường ở điểm nào?",
+      "dung": "Lái ra xa vạch thay vì lái về phía vạch",
+      "sai": [
+        "Không cần mắt dò line mà chỉ cần siêu âm",
+        "Xe luôn phải có một mắt nằm ở trên vạch",
+        "Vạch có màu trắng còn mặt đường màu đen"
+      ],
+      "viSao": "Dò line thường bám theo vạch. Ở đây vạch là giới hạn hai bên."
+    },
+    {
+      "hoi": "Tới chỗ đường tự cắt nhau, không có vạch. Chương trình cần thêm gì?",
+      "dung": "Không cần gì, hai mắt thấy trắng thì xe đi thẳng",
+      "sai": [
+        "Cần đếm số lần gặp chỗ cắt nhau để biết mà rẽ",
+        "Cần một khối dừng lại rồi quay đầu nhìn hai bên",
+        "Cần đổi ngưỡng của mắt dò line từ 50 xuống 5"
+      ],
+      "viSao": "Quy tắc \"cả hai mắt trắng thì chạy thẳng\" đã bao gồm trường hợp này."
+    },
+    {
+      "hoi": "Vì sao khi chạm vạch phải lái gắt, bánh phía trong quay chậm hẳn hoặc quay lùi?",
+      "dung": "Vì mũi xe đã sát mép đường, phải đổi hướng kịp",
+      "sai": [
+        "Vì bánh quay lùi giúp mắt dò line đọc rõ hơn",
+        "Vì lái nhẹ thì động cơ không đủ điện để chạy",
+        "Vì vạch đen trơn hơn nên bánh xe dễ bị trượt"
+      ],
+      "viSao": "Mắt chỉ báo khi xe đã lệch quá mức, nên không còn nhiều chỗ để sửa từ từ."
+    }
+  ]
+}

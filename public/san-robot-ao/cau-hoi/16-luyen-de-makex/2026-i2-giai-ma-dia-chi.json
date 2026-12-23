@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Khóa là 3, gói mang màu xanh lá (2). Hộp thư số mấy?",
+      "dung": "3",
+      "sai": [
+        "1",
+        "5",
+        "2"
+      ],
+      "viSao": "2 − 3 = −1, thêm 4 được 3."
+    },
+    {
+      "hoi": "Người gửi muốn gửi tới hộp 2 với khóa 3. Gói mang số mấy?",
+      "dung": "1",
+      "sai": [
+        "5",
+        "3",
+        "0"
+      ],
+      "viSao": "2 + 3 = 5, quá 3 thì bớt 4 còn 1, tức là màu vàng."
+    },
+    {
+      "hoi": "Bây giờ là 9 giờ trên đồng hồ treo tường. Thêm 7 tiếng nữa kim chỉ mấy giờ?",
+      "dung": "4 giờ",
+      "sai": [
+        "16 giờ",
+        "2 giờ",
+        "5 giờ"
+      ],
+      "viSao": "9 + 7 = 16, bớt 12 còn 4. Đồng hồ kim tính theo môđun 12."
+    },
+    {
+      "hoi": "Vì sao mã dịch chuyển này không an toàn?",
+      "dung": "Chỉ có 4 khóa, thử hết là đọc được",
+      "sai": [
+        "Vì màu của các gói quá dễ nhìn thấy",
+        "Vì phép trừ dễ làm hơn phép cộng",
+        "Vì khóa được đổi sau mỗi lần gửi đi"
+      ],
+      "viSao": "Mã tốt phải có số khóa nhiều tới mức không ai thử hết nổi."
+    }
+  ]
+}

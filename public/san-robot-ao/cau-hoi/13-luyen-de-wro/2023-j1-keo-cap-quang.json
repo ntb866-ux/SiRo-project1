@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Biển vàng ở trạm 4, biển xanh dương ở trạm 2. Đọc xong thì hai biến bằng mấy?",
+      "dung": "cáp = 4, máy = 2",
+      "sai": [
+        "cáp = 2, máy = 4",
+        "cáp = 128, máy = 64",
+        "cáp = 1, máy = 2"
+      ],
+      "viSao": "Biến giữ số thứ tự trạm. Quãng đường sau đó mới tính bằng 32 × số trạm."
+    },
+    {
+      "hoi": "Quãng đi vào lấy cáp là 23 cm. Số này tính thế nào?",
+      "dung": "40 − 17, cáp cách 40 còn lồng nhô ra 17",
+      "sai": [
+        "45 − 17, trạm cách 45 còn lồng nhô ra 17",
+        "32 − 9, trạm cách 32 còn cảm biến nhô ra 9",
+        "40 + 17, cộng thêm phần lồng nhô ra trước"
+      ],
+      "viSao": "Lồng ở trước trục bánh 17 cm nên trục dừng sớm hơn đúng 17 cm."
+    },
+    {
+      "hoi": "Khối \"chở (góc, trạm)\" gọi với góc −90 thì xe quay sang đâu?",
+      "dung": "Bên trái",
+      "sai": [
+        "Bên phải",
+        "Phía sau",
+        "Đứng yên"
+      ],
+      "viSao": "Quay phải −90° là quay trái 90°, đúng phía để cuộn cáp."
+    },
+    {
+      "hoi": "Ánh sáng ở lại trong lõi cáp quang nhờ hiện tượng nào?",
+      "dung": "Phản xạ toàn phần",
+      "sai": [
+        "Tán sắc ánh sáng",
+        "Nhiễu xạ ánh sáng",
+        "Hấp thụ ánh sáng"
+      ],
+      "viSao": "Lõi có chiết suất lớn hơn vỏ, tia sáng tới dưới góc đủ lớn thì dội lại hết vào trong."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Lúc đi robot rẽ phải, thẳng, rẽ trái. Lúc về, lần rẽ đầu tiên là gì?",
+      "dung": "Rẽ phải",
+      "sai": [
+        "Rẽ trái",
+        "Đi thẳng",
+        "Quay đầu"
+      ],
+      "viSao": "Ngã gặp sau cùng lúc đi (rẽ trái) gặp trước tiên lúc về, và chiều quay đổi lại thành rẽ phải."
+    },
+    {
+      "hoi": "Vì sao chèn mỗi góc mới vào đầu danh sách thay vì vào cuối?",
+      "dung": "Để lúc về đọc từ đầu là gặp ngã rẽ gần nhất trước",
+      "sai": [
+        "Để danh sách ngắn hơn và tốn ít bộ nhớ hơn khi chạy",
+        "Để robot biết tổng số ngã rẽ trước khi đi tới kho báu",
+        "Để lúc về không phải đổi chiều quay ở các ngã rẽ"
+      ],
+      "viSao": "Vào sau, ra trước. Thứ tự đã đảo sẵn, nhưng chiều quay thì vẫn phải đổi từ phải sang trái."
+    },
+    {
+      "hoi": "Ví dụ nào cũng theo quy tắc \"vào sau, ra trước\"?",
+      "dung": "Lấy đĩa ở trên cùng của một chồng đĩa",
+      "sai": [
+        "Xếp hàng mua vé, ai tới trước mua trước",
+        "Xe ra khỏi đường hầm một làn theo thứ tự",
+        "Đọc danh sách lớp theo thứ tự bảng chữ cái"
+      ],
+      "viSao": "Đĩa đặt lên sau cùng nằm trên cùng nên được lấy trước. Tin học gọi cách này là ngăn xếp."
+    },
+    {
+      "hoi": "Robot đi 200 cm tới kho báu rồi theo lối cũ 200 cm về nhà. Phát biểu nào đúng?",
+      "dung": "Quãng đường 400 cm, độ dời 0 cm",
+      "sai": [
+        "Quãng đường 0 cm, độ dời 400 cm",
+        "Quãng đường 400 cm, độ dời 400 cm",
+        "Quãng đường 200 cm, độ dời 0 cm"
+      ],
+      "viSao": "Quãng đường cộng hết mọi đoạn đã đi. Độ dời chỉ so chỗ đầu với chỗ cuối, ở đây trùng nhau."
+    }
+  ]
+}

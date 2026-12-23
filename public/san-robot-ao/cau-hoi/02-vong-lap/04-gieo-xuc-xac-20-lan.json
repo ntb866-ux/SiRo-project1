@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Bạn gieo ba lần liền đều ra mặt 6. Lần gieo thứ tư, khả năng ra mặt 6 thế nào?",
+      "dung": "Vẫn là 1/6",
+      "sai": [
+        "Nhỏ hơn 1/6",
+        "Lớn hơn 1/6",
+        "Chắc chắn không ra"
+      ],
+      "viSao": "Xúc xắc không có trí nhớ. Mỗi lần gieo không phụ thuộc vào các lần trước."
+    },
+    {
+      "hoi": "Danh sách đánh số từ 0. Vừa gieo ra mặt 4 thì phải tăng mục số mấy?",
+      "dung": "Mục số 3",
+      "sai": [
+        "Mục số 4",
+        "Mục số 5",
+        "Mục số 0"
+      ],
+      "viSao": "Mục số 0 dành cho mặt 1, nên mặt 4 ứng với mục số 4 − 1 = 3."
+    },
+    {
+      "hoi": "Vì sao phải cất số vừa gieo vào biến mat rồi mới dùng?",
+      "dung": "Vì mỗi lần dùng khối ngẫu nhiên là gieo một số mới",
+      "sai": [
+        "Vì khối ngẫu nhiên chỉ được dùng một lần mỗi lượt chạy",
+        "Vì danh sách chỉ nhận biến, không nhận con số nào khác",
+        "Vì biến giúp cho xúc xắc ra đều các mặt hơn"
+      ],
+      "viSao": "Dùng khối ngẫu nhiên hai chỗ sẽ ra hai số khác nhau, và chương trình sẽ đếm nhầm mặt."
+    },
+    {
+      "hoi": "Gieo 20 lần thì cột cao thấp lệch nhau nhiều. Gieo 6000 lần thì tỉ lệ của sáu mặt sẽ ra sao?",
+      "dung": "Gần bằng nhau, đều gần 1/6",
+      "sai": [
+        "Bằng nhau tuyệt đối, đúng 1000 lần mỗi mặt",
+        "Lệch nhau nhiều hơn vì gieo lâu hơn",
+        "Chỉ còn một mặt ra nhiều hơn hẳn"
+      ],
+      "viSao": "Luật số lớn: gieo càng nhiều, tần suất càng gần xác suất. Nó tới gần 1/6 chứ hiếm khi bằng đúng 1/6."
+    }
+  ]
+}

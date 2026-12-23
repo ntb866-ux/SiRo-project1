@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Đường rộng 65 cm, vệt quét rộng 10 cm. Cần ít nhất mấy làn?",
+      "dung": "7 làn",
+      "sai": [
+        "6 làn",
+        "6,5 làn",
+        "65 làn"
+      ],
+      "viSao": "65 : 10 = 6,5, phải làm tròn lên. 6 làn thì còn sót một dải 5 cm."
+    },
+    {
+      "hoi": "Vì sao hai làn cách nhau hơi ít hơn bề rộng vệt quét?",
+      "dung": "Để hai vệt chồng nhau, không bỏ sót khe hở",
+      "sai": [
+        "Để xe đi được ít làn hơn trên mặt đường",
+        "Để cục đất dính lại với nhau thành một cục",
+        "Để mũi xe không chạm vào rào phía bên phải"
+      ],
+      "viSao": "Xe luôn lệch một chút. Chồng vệt thì lệch vài milimét cũng không sót."
+    },
+    {
+      "hoi": "Vì sao không nhắm từng cục đất mà lại quét cả đường?",
+      "dung": "Vì mỗi lượt đất nằm chỗ khác, xe không biết trước",
+      "sai": [
+        "Vì đất quá nặng nên phải đẩy hai lần mới đi được",
+        "Vì quét cả đường thì quãng đường đi luôn ngắn hơn",
+        "Vì khối lặp chỉ dùng được cho những đường thẳng dài"
+      ],
+      "viSao": "Đi hết mọi làn thì chắc chắn không sót, dù đất rơi ở đâu."
+    },
+    {
+      "hoi": "Trục bánh cách mép dưới 24 cm, mũi xe nhô 13 cm. Đường dài 80 cm thì đi bao nhiêu để mũi tới mép trên?",
+      "dung": "91 cm",
+      "sai": [
+        "104 cm",
+        "117 cm",
+        "67 cm"
+      ],
+      "viSao": "24 + 80 − 13 = 91."
+    }
+  ]
+}

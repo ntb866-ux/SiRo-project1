@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Tốc độ (%) = 2 × (khoảng cách − 10). Khi cách quầy 30 cm thì xe chạy bao nhiêu phần trăm?",
+      "dung": "40 %",
+      "sai": [
+        "50 %",
+        "60 %",
+        "20 %"
+      ],
+      "viSao": "30 − 10 = 20, nhân 2 được 40."
+    },
+    {
+      "hoi": "Xe giảm từ 40 cm/s về 0 trong 0,5 giây. Mức giảm tốc là bao nhiêu?",
+      "dung": "80 cm/s²",
+      "sai": [
+        "20 cm/s²",
+        "40 cm/s²",
+        "8 cm/s²"
+      ],
+      "viSao": "a = Δv : Δt = 40 : 0,5 = 80 cm/s². Vẫn dưới mức 120 mà tô phở chịu được."
+    },
+    {
+      "hoi": "Vì sao phanh gấp thì nước phở tràn ra phía trước?",
+      "dung": "Nước vẫn giữ tốc độ cũ trong khi tô đã chậm lại",
+      "sai": [
+        "Có một lực mới xuất hiện đẩy nước về phía trước",
+        "Nước trong tô nhẹ đi trong lúc xe đang phanh",
+        "Tô phở bị nghiêng về phía sau khi xe dừng lại"
+      ],
+      "viSao": "Đó là quán tính. Người trên xe buýt cũng chúi về trước khi xe phanh gấp vì lí do này."
+    },
+    {
+      "hoi": "Bạn tăng hệ số K từ 2,5 lên 10. Điều gì xảy ra?",
+      "dung": "Xe giữ tốc độ cao tới sát quầy rồi hãm gắt",
+      "sai": [
+        "Xe chậm lại từ rất xa và tới quầy rất trễ",
+        "Xe dừng êm hơn vì tính toán nhanh hơn",
+        "Xe chạy lùi ngay từ lúc mới xuất phát"
+      ],
+      "viSao": "K lớn thì chỉ khi rất gần quầy tốc độ mới giảm, nên xe phải mất nhiều tốc độ trong thời gian ngắn."
+    }
+  ]
+}

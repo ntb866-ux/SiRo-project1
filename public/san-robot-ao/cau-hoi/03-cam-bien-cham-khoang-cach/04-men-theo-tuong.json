@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao cùng một chương trình đi được một vòng cả phòng to lẫn phòng nhỏ?",
+      "dung": "Vì robot rẽ theo số đo lúc chạy, không theo số cm ghi sẵn",
+      "sai": [
+        "Vì robot đã được cho biết trước kích thước của từng phòng",
+        "Vì phòng to hay nhỏ thì bốn bức tường vẫn dài bằng nhau",
+        "Vì robot chạy chậm lại khi phòng nhỏ và nhanh khi phòng to"
+      ],
+      "viSao": "Quy tắc \"gần tường thì rẽ\" không nhắc tới kích thước phòng. Phòng nào cũng có 4 góc nên lặp 4 lần."
+    },
+    {
+      "hoi": "Robot dừng cách tường trước 20 cm rồi quay phải 90°. Bây giờ bức tường đó nằm ở đâu?",
+      "dung": "Bên trái, vẫn cách khoảng 20 cm",
+      "sai": [
+        "Bên phải, vẫn cách khoảng 20 cm",
+        "Phía sau, vẫn cách khoảng 20 cm",
+        "Bên trái, và robot chạm vào nó"
+      ],
+      "viSao": "Quay phải thì thứ ở phía trước chuyển sang bên trái. Vì vậy ngưỡng dừng cũng là khoảng cách men tường."
+    },
+    {
+      "hoi": "Robot quẹt tường lúc đang quay ở góc phòng. Nên sửa thế nào?",
+      "dung": "Tăng ngưỡng dừng để chừa thêm chỗ",
+      "sai": [
+        "Giảm ngưỡng dừng để tới gần góc hơn",
+        "Tăng tốc độ để quay qua góc cho nhanh",
+        "Tăng số lần lặp từ 4 lên 5 lần"
+      ],
+      "viSao": "Thân xe cần khoảng trống để xoay, và xe còn trôi thêm vài cm sau lệnh dừng."
+    },
+    {
+      "hoi": "Căn phòng có dạng hình chữ L với 6 góc, trong đó có một góc lồi vào trong. Quy tắc \"gần tường thì rẽ phải\" gặp khó khăn gì?",
+      "dung": "Ở góc lồi, tường biến mất bên trái mà robot không biết",
+      "sai": [
+        "Robot sẽ chạy hết pin trước khi đi được một vòng",
+        "Siêu âm không đo được trong phòng có hơn 4 góc",
+        "Robot phải lặp 6 lần nên tốc độ sẽ giảm đi"
+      ],
+      "viSao": "Quy tắc này chỉ nhìn phía trước. Muốn bám theo tường ở góc lồi, robot cần thêm cảm biến nhìn sang bên."
+    }
+  ]
+}

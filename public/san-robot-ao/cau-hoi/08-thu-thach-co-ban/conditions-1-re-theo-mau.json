@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Trong bài này, vì sao chỉ cần một khối \"nếu\" mà không cần \"không thì\"?",
+      "dung": "Vì hai đường chỉ khác nhau ở chỗ có rẽ hay không",
+      "sai": [
+        "Vì cảm biến màu chỉ được đọc một lần mỗi lượt chạy",
+        "Vì khối \"không thì\" chỉ dùng khi có từ ba màu trở lên",
+        "Vì robot luôn gặp ô xanh lá trong mọi lần bấm Chạy"
+      ],
+      "viSao": "Có ô xanh thì quay thêm, không có thì bỏ qua. Phần \"đi tới 25\" dùng chung cho cả hai."
+    },
+    {
+      "hoi": "Đặt khối \"đi tới 25\" vào bên trong khối \"nếu\" thì sao?",
+      "dung": "Không có ô xanh thì robot đứng yên",
+      "sai": [
+        "Có ô xanh thì robot đứng yên",
+        "Robot đi 25 cm hai lần liên tiếp",
+        "Không có gì thay đổi so với trước"
+      ],
+      "viSao": "Khối nằm trong \"nếu\" chỉ chạy khi điều kiện đúng. Không thấy xanh thì bỏ qua cả phần đi."
+    },
+    {
+      "hoi": "Ô xanh lá trông xanh lá vì sao?",
+      "dung": "Nó phản xạ ánh sáng lục, hấp thụ phần lớn đỏ và lam",
+      "sai": [
+        "Nó hấp thụ ánh sáng lục, phản xạ phần lớn đỏ và lam",
+        "Nó tự phát ra ánh sáng lục khi robot chiếu đèn vào nó",
+        "Nó phản xạ cả ba phần ánh sáng nhiều như nhau"
+      ],
+      "viSao": "Cảm biến đo từng phần đỏ, lục, lam dội về. Phần lục trội hẳn thì kết luận là xanh lá."
+    },
+    {
+      "hoi": "Đảo thứ tự: \"đi tới 25\" trước rồi mới \"nếu thấy xanh thì quay phải\". Lỗi ở đâu?",
+      "dung": "Robot đã đi thẳng trước khi kịp nhìn màu để chọn",
+      "sai": [
+        "Robot quay phải quá sớm nên chạm vào tường bên",
+        "Robot nhìn màu hai lần nên quay phải tới hai lần",
+        "Robot không đi được vì khối \"nếu\" phải đứng đầu"
+      ],
+      "viSao": "Phải hỏi trước rồi mới hành động. Đi khỏi ô rồi thì manh mối dưới chân cũng không còn."
+    }
+  ]
+}

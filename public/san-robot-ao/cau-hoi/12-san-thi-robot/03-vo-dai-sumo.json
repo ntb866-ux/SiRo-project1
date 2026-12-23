@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Võ đài đen viền trắng. Mắt dưới mũi bỗng đọc 90. Xe phải làm gì?",
+      "dung": "Lùi lại, vì mũi đã tới viền võ đài",
+      "sai": [
+        "Lao tới, vì đã nhìn thấy đối thủ",
+        "Quay tại chỗ để tìm lại đối thủ",
+        "Chạy tiếp, vì vẫn còn ở giữa đài"
+      ],
+      "viSao": "Mặt đen đọc khoảng 10, viền trắng khoảng 90. Thấy trắng là sắp ra khỏi vòng."
+    },
+    {
+      "hoi": "Đối thủ trong vòng cách dưới 50 cm, tường cách từ 75 cm. Đặt ngưỡng 100 cm thì sao?",
+      "dung": "Xe có thể lao về phía tường vì tưởng là đối thủ",
+      "sai": [
+        "Xe không bao giờ thấy được đối thủ ở gần nó",
+        "Xe chỉ thấy đối thủ khi nó đứng sát mép võ đài",
+        "Xe tìm đối thủ chính xác hơn nhờ nhìn xa hơn"
+      ],
+      "viSao": "Tường cách 75 cm cũng nhỏ hơn 100 nên bị nhầm. Ngưỡng phải nằm giữa hai nhóm khoảng cách."
+    },
+    {
+      "hoi": "Muốn đẩy được đối thủ trượt đi thì cần điều kiện gì?",
+      "dung": "Lực đẩy lớn hơn ma sát giữa đối thủ và sàn",
+      "sai": [
+        "Xe phải nhẹ hơn đối thủ để chạy được nhanh",
+        "Bánh xe phải trơn để không bị vướng vào sàn",
+        "Đối thủ phải chạy cùng chiều với xe đang đẩy"
+      ],
+      "viSao": "Xe đẩy mạnh được là nhờ bánh cao su bám sàn. Bánh trơn thì chỉ quay tại chỗ."
+    },
+    {
+      "hoi": "Vì sao luật thi sumo giới hạn khối lượng robot?",
+      "dung": "Robot nặng bám sàn tốt hơn và khó bị đẩy hơn",
+      "sai": [
+        "Robot nặng chạy nhanh hơn nên dễ gây tai nạn",
+        "Robot nặng làm siêu âm của đối thủ bị sai lệch",
+        "Robot nặng tốn nhiều pin nên trận đấu kéo dài"
+      ],
+      "viSao": "Ma sát tỉ lệ với trọng lượng. Không giới hạn thì cứ nặng hơn là có lợi thế."
+    }
+  ]
+}

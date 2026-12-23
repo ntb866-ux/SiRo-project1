@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Đèn sáng đọc khoảng 86, đèn tắt khoảng 5. Vì sao không đặt ngưỡng 85?",
+      "dung": "Số đo chỉ dao động một chút là robot đổi ý liên tục",
+      "sai": [
+        "Vì cảm biến ánh sáng không đọc được số lớn hơn 80",
+        "Vì ngưỡng phải luôn nhỏ hơn số đo lúc đèn tắt",
+        "Vì đèn trong phòng sẽ tối dần đi khi về khuya"
+      ],
+      "viSao": "Ngưỡng nên cách xa cả hai mức. Số 50 nằm khoảng giữa nên an toàn."
+    },
+    {
+      "hoi": "Vì sao câu hỏi \"đèn có sáng không?\" phải đặt bên ngoài câu hỏi \"phía trước có tường không?\"?",
+      "dung": "Vì nó quyết định robot có được làm việc hay không",
+      "sai": [
+        "Vì cảm biến ánh sáng nằm ở phía trên cảm biến siêu âm",
+        "Vì đèn thay đổi trạng thái nhanh hơn robot gặp tường",
+        "Vì khối \"nếu\" bên trong không dùng được siêu âm"
+      ],
+      "viSao": "Đèn sáng thì phải đứng yên, có tường hay không cũng vậy. Tối rồi mới cần hỏi câu thứ hai."
+    },
+    {
+      "hoi": "Chỉ kiểm tra đèn một lần lúc bắt đầu, không đặt trong vòng lặp, thì sao?",
+      "dung": "Đèn bật giữa chừng mà robot vẫn chạy ồn",
+      "sai": [
+        "Robot không chạy được chút nào cả đêm",
+        "Robot tắt được đèn trước khi bắt đầu dọn",
+        "Robot vẫn làm đúng vì đèn không thay đổi"
+      ],
+      "viSao": "Chủ nhà bật đèn vài lần, mỗi đêm một giờ khác. Phải hỏi lại liên tục."
+    },
+    {
+      "hoi": "Đèn đường tự động khác robot này ở điểm nào?",
+      "dung": "Tối thì bật, sáng thì tắt",
+      "sai": [
+        "Không cần cảm biến ánh sáng",
+        "Sáng thì bật, tối thì tắt",
+        "Không cần đặt ngưỡng nào"
+      ],
+      "viSao": "Cùng một cảm biến, cùng kiểu ngưỡng, chỉ khác hành động gắn với mỗi trường hợp."
+    }
+  ]
+}

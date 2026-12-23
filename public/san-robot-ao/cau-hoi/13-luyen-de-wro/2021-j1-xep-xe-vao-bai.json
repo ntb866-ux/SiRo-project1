@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe thứ i đọc màu ở quãng 20 + 16 × i, đếm từ 0. Xe thứ tư trong hàng có i bằng mấy, đi bao nhiêu?",
+      "dung": "i = 3, đi 68 cm",
+      "sai": [
+        "i = 4, đi 84 cm",
+        "i = 3, đi 48 cm",
+        "i = 4, đi 64 cm"
+      ],
+      "viSao": "Đếm từ 0 thì xe thứ tư là i = 3: 20 + 16 × 3 = 68."
+    },
+    {
+      "hoi": "Bãi đỏ đã nhận một xe. Quãng đẩy cho xe đỏ thứ hai là bao nhiêu?",
+      "dung": "29 cm",
+      "sai": [
+        "45 cm",
+        "61 cm",
+        "16 cm"
+      ],
+      "viSao": "Bắt đầu bằng 45, đỗ xong một xe thì bớt 16: 45 − 16 = 29."
+    },
+    {
+      "hoi": "Vì sao mỗi bãi cần một biến riêng?",
+      "dung": "Vì mỗi bãi đã nhận số xe khác nhau",
+      "sai": [
+        "Vì mỗi bãi có số chỗ đỗ khác nhau",
+        "Vì mỗi màu cần một cảm biến khác nhau",
+        "Vì các bãi cách tâm sân xa gần khác nhau"
+      ],
+      "viSao": "Màu trong hàng xáo trộn, nên chỗ trống kế tiếp của ba bãi không giảm cùng lúc."
+    },
+    {
+      "hoi": "Khi phanh, xe điện lấy lại được một phần năng lượng bằng cách nào?",
+      "dung": "Động cơ chạy ngược vai thành máy phát, sạc lại pin",
+      "sai": [
+        "Má phanh nóng lên rồi biến nhiệt thành xăng",
+        "Bánh xe quay ngược lại để kéo xe về phía sau",
+        "Pin tự hút năng lượng từ không khí ở quanh xe"
+      ],
+      "viSao": "Động năng của xe biến thành điện năng thay vì mất hết thành nhiệt ở má phanh."
+    }
+  ]
+}

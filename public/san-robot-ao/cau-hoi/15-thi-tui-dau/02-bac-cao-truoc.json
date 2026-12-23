@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Chỉ đủ giờ cho hai chuyến. Nhiều nhất được bao nhiêu điểm?",
+      "dung": "28 điểm",
+      "sai": [
+        "22 điểm",
+        "18 điểm",
+        "9 điểm"
+      ],
+      "viSao": "Chọn hai bậc nhiều điểm nhất: 16 + 12 = 28."
+    },
+    {
+      "hoi": "Góc quay là 60 + 40 × n. Bậc 3 thì quay phải bao nhiêu?",
+      "dung": "180°",
+      "sai": [
+        "120°",
+        "140°",
+        "300°"
+      ],
+      "viSao": "60 + 40 × 3 = 180."
+    },
+    {
+      "hoi": "Khi nào \"làm việc nhiều điểm trước\" chắc chắn tốt nhất?",
+      "dung": "Khi mọi việc tốn thời gian như nhau",
+      "sai": [
+        "Khi việc nhiều điểm tốn rất lâu",
+        "Khi có dư thời gian làm hết mọi việc",
+        "Khi các việc đều có điểm bằng nhau"
+      ],
+      "viSao": "Thời gian mỗi việc khác nhau thì phải so điểm trên mỗi giây."
+    },
+    {
+      "hoi": "Túi có trọng lượng 0,3 N được nâng lên 0,02 m. Công nâng túi là bao nhiêu?",
+      "dung": "0,006 J",
+      "sai": [
+        "0,06 J",
+        "15 J",
+        "0,32 J"
+      ],
+      "viSao": "A = P × h = 0,3 × 0,02 = 0,006 J."
+    }
+  ]
+}

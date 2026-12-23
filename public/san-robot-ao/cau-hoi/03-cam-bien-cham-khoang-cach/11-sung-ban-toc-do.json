@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Đo lần một được 45 cm, 2 giây sau đo được 75 cm. Xe chạy bao nhiêu?",
+      "dung": "15 cm/s",
+      "sai": [
+        "30 cm/s",
+        "60 cm/s",
+        "37,5 cm/s"
+      ],
+      "viSao": "Xe đi được 75 − 45 = 30 cm trong 2 giây, vậy mỗi giây đi 15 cm."
+    },
+    {
+      "hoi": "Vì sao một lần đo khoảng cách chưa đủ để biết tốc độ?",
+      "dung": "Vì nó chỉ cho biết vị trí tại một thời điểm",
+      "sai": [
+        "Vì siêu âm cần hai lần đo mới ra khoảng cách",
+        "Vì lần đo đầu tiên của cảm biến luôn bị sai",
+        "Vì xe chạy quá nhanh nên chưa kịp đo xong"
+      ],
+      "viSao": "Tốc độ là quãng đường chia thời gian, nên cần hai vị trí ở hai thời điểm khác nhau."
+    },
+    {
+      "hoi": "Mỗi phép đo sai khoảng 0,5 cm. Muốn tốc độ tính ra chính xác hơn thì nên làm gì?",
+      "dung": "Chờ lâu hơn giữa hai lần đo",
+      "sai": [
+        "Chờ ngắn hơn giữa hai lần đo",
+        "Cho robot chạy theo xe khi đo",
+        "Đo lần hai ngay sau lần một"
+      ],
+      "viSao": "Sai số 0,5 cm chia cho 2 giây còn 0,25 cm/s, chia cho 0,2 giây thì thành 2,5 cm/s."
+    },
+    {
+      "hoi": "Vì sao không cần biết xe xuất phát từ chỗ nào?",
+      "dung": "Vì phép trừ d₂ − d₁ đã bỏ vị trí đầu đi",
+      "sai": [
+        "Vì xe nào cũng xuất phát ở cùng một chỗ",
+        "Vì robot đo được luôn cả vị trí xuất phát",
+        "Vì tốc độ của xe thay đổi theo vị trí đầu"
+      ],
+      "viSao": "Chỉ cần đoạn đường xe đi thêm giữa hai lần đo. Xe bắt đầu ở đâu thì đoạn đó vẫn vậy."
+    }
+  ]
+}

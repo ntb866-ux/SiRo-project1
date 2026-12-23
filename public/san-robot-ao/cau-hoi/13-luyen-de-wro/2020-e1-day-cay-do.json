@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Laze bắt đầu thấy cây ở vòng 2,0 và hết thấy ở vòng 3,6. Giữa thân cây ở vòng mấy?",
+      "dung": "2,8",
+      "sai": [
+        "5,6",
+        "1,6",
+        "3,0"
+      ],
+      "viSao": "Trung bình cộng: (2,0 + 3,6) : 2 = 2,8."
+    },
+    {
+      "hoi": "Bánh quay một vòng xe đi 20 cm. Từ vòng 2,0 tới 3,6 thì thân cây dài bao nhiêu?",
+      "dung": "32 cm",
+      "sai": [
+        "16 cm",
+        "56 cm",
+        "72 cm"
+      ],
+      "viSao": "(3,6 − 2,0) × 20 = 32 cm. Hai mốc cho biết cả chỗ giữa lẫn chiều dài."
+    },
+    {
+      "hoi": "Đẩy vào gần một đầu thân cây thì sao?",
+      "dung": "Cây xoay quanh rồi trượt khỏi mũi xe",
+      "sai": [
+        "Cây đi thẳng qua phố nhanh hơn",
+        "Cây đứng yên vì lực quá yếu",
+        "Cây lăn ngược về phía xe"
+      ],
+      "viSao": "Lực không đi qua trọng tâm nên tạo mô-men làm cây quay."
+    },
+    {
+      "hoi": "Vì sao dùng số vòng bánh lúc laze bắt đầu và hết thấy, thay vì viết sẵn quãng đường?",
+      "dung": "Vì mỗi lượt cây nằm chỗ khác và dài ngắn khác",
+      "sai": [
+        "Vì khối \"đi tới\" không dùng được khi có laze",
+        "Vì số vòng bánh luôn lớn hơn số xentimét",
+        "Vì laze chỉ hoạt động khi bánh xe đứng yên"
+      ],
+      "viSao": "Số viết sẵn chỉ đúng cho một lượt. Đo ngay lúc chạy thì lượt nào cũng đúng."
+    }
+  ]
+}

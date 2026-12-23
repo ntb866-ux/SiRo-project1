@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Đo xong một mối hàn, vì sao phải \"đi tới 6\" trước khi chờ thấy vạch đen?",
+      "dung": "Vì mắt vẫn đang nằm trên vạch đen cũ",
+      "sai": [
+        "Vì cánh tay cần 6 cm mới nâng lên hết",
+        "Vì các mối hàn luôn cách nhau đúng 6 cm",
+        "Vì mắt dò line chỉ đọc được khi xe đang chạy"
+      ],
+      "viSao": "Không ra khỏi vạch cũ thì điều kiện \"thấy đen\" đúng ngay, xe dừng lại đo cùng một chỗ."
+    },
+    {
+      "hoi": "Lúc về, xe chạy lùi và đếm vạch. Từ mối hàn 3 về tới vạch xuất phát thì gặp mấy vạch?",
+      "dung": "3 vạch",
+      "sai": [
+        "2 vạch",
+        "4 vạch",
+        "6 vạch"
+      ],
+      "viSao": "Vạch của mối 2, vạch của mối 1, rồi vạch xuất phát. Vạch của mối 3 là chỗ đang đứng nên không tính."
+    },
+    {
+      "hoi": "Gom \"hạ tay, đợi, nâng tay\" thành khối tự tạo \"kiểm tra\". Muốn đo 2 giây thay vì 1 giây thì sửa mấy chỗ?",
+      "dung": "Một chỗ, bên trong khối \"kiểm tra\"",
+      "sai": [
+        "Ba chỗ, mỗi mối hàn sửa một lần",
+        "Hai chỗ, lúc hạ tay và lúc nâng tay",
+        "Phải viết lại cả chương trình chính"
+      ],
+      "viSao": "Chương trình chính chỉ gọi tên khối, nên sửa bên trong khối là cả ba lần đo cùng đổi."
+    },
+    {
+      "hoi": "Động cơ phải gắng sức nhất khi cánh tay ở tư thế nào?",
+      "dung": "Nằm ngang",
+      "sai": [
+        "Dựng đứng",
+        "Nghiêng 60°",
+        "Ở đâu cũng như nhau"
+      ],
+      "viSao": "Nằm ngang thì trọng lượng của tay có cánh tay đòn dài nhất, nên mô-men kéo xuống lớn nhất."
+    }
+  ]
+}

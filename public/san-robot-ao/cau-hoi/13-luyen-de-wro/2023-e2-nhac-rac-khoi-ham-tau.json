@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao không kéo ngang khối rác ra khỏi hầm?",
+      "dung": "Khối vấp thành hầm rồi lật nghiêng",
+      "sai": [
+        "Nam châm chỉ hút được khi đứng yên",
+        "Khối rác nặng hơn xe nên không kéo nổi",
+        "Hầm tàu dính chặt vào đáy khối rác"
+      ],
+      "viSao": "Thành chặn phía dưới, nam châm kéo phía trên, hai lực tạo moment làm khối lật."
+    },
+    {
+      "hoi": "Động cơ C quay thêm 180° thì nam châm lên bao nhiêu, biết 360° lên 2,51 cm?",
+      "dung": "Khoảng 1,26 cm",
+      "sai": [
+        "Khoảng 5,02 cm",
+        "Khoảng 2,51 cm",
+        "Khoảng 0,7 cm"
+      ],
+      "viSao": "Nửa vòng thì lên một nửa: 2,51 : 2 ≈ 1,26. Vừa đủ hơn thành hầm 1,2 cm một chút xíu."
+    },
+    {
+      "hoi": "Xong một tàu, xe đứng đúng chỗ cũ nhưng dời phải 60 cm. Vì sao điều này quan trọng?",
+      "dung": "Chạy lại y nguyên các lệnh là xong tàu thứ hai",
+      "sai": [
+        "Nam châm cần nghỉ 60 giây giữa hai tàu",
+        "Hàng rào của tàu thứ hai tự động mở ra",
+        "Xe không cần quay nữa khi làm tàu thứ hai"
+      ],
+      "viSao": "Tàu hai là hình tàu một dời đi 60 cm, nên mọi độ dài và góc quay giữ nguyên."
+    },
+    {
+      "hoi": "Nối thêm một thanh dài để gắn nam châm xa hơn 5 cm (thành 20 cm). Đi tới khối rác cách 45 cm thì xe đi bao nhiêu?",
+      "dung": "25 cm",
+      "sai": [
+        "30 cm",
+        "35 cm",
+        "65 cm"
+      ],
+      "viSao": "45 − 20 = 25. Nam châm nhô ra càng xa thì xe đi càng ít."
+    }
+  ]
+}

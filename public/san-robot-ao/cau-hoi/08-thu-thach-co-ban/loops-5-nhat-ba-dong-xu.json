@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Lặp 3 lần thì nhặt đủ ba đồng xu. Vì sao vẫn nên lặp 4 lần?",
+      "dung": "Để robot đi nốt cạnh cuối và về ô xuất phát",
+      "sai": [
+        "Để robot nhặt thêm một đồng xu ở góc thứ tư",
+        "Để robot chạy nhanh hơn ở những cạnh cuối",
+        "Vì khối lặp lại chỉ nhận các con số chẵn"
+      ],
+      "viSao": "Hình vuông có 4 cạnh. Ba cạnh đầu qua ba góc có xu, cạnh thứ tư đưa robot về nhà."
+    },
+    {
+      "hoi": "Mỗi lần quay robot thiếu 2°. Sau 4 góc thì nó lệch bao nhiêu độ?",
+      "dung": "8°",
+      "sai": [
+        "2°",
+        "4°",
+        "16°"
+      ],
+      "viSao": "Vòng lặp lặp lại cả sai số: 4 × 2° = 8°."
+    },
+    {
+      "hoi": "Đi quanh một vòng hình tam giác đều thì mỗi góc robot quay bao nhiêu?",
+      "dung": "120°",
+      "sai": [
+        "60°",
+        "90°",
+        "180°"
+      ],
+      "viSao": "Tổng góc quay một vòng là 360°, chia cho 3 góc được 120°."
+    },
+    {
+      "hoi": "Vòng vuông cạnh 50 cm đổi thành cạnh 80 cm. Phải sửa gì trong chương trình lặp?",
+      "dung": "Chỉ sửa số cm trong khối \"đi tới\"",
+      "sai": [
+        "Sửa số cm và cả góc quay 90°",
+        "Sửa số lần lặp từ 4 lên thành 8",
+        "Thêm một khối \"đi tới\" ở ngoài"
+      ],
+      "viSao": "Hình vuông to hay nhỏ thì góc vẫn 90° và vẫn có 4 cạnh."
+    }
+  ]
+}

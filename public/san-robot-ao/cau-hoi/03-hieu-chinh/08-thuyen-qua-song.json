@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Thuyền hướng thẳng sang bờ kia, qua sông mất 8 giây, nước chảy 9 cm/s. Thuyền dạt bao xa?",
+      "dung": "72 cm",
+      "sai": [
+        "17 cm",
+        "120 cm",
+        "9 cm"
+      ],
+      "viSao": "Suốt 8 giây nước vẫn mang thuyền đi: 9 × 8 = 72 cm."
+    },
+    {
+      "hoi": "Nước chảy từ trái sang phải. Muốn đi thẳng tới bến đối diện, mũi thuyền phải thế nào?",
+      "dung": "Chếch sang trái, ngược dòng",
+      "sai": [
+        "Chếch sang phải, xuôi dòng",
+        "Hướng thẳng vuông góc với bờ",
+        "Hướng song song với dòng nước"
+      ],
+      "viSao": "Phần vận tốc hướng ngược dòng phải vừa khử vận tốc của nước."
+    },
+    {
+      "hoi": "Thuyền chạy 10 cm/s so với nước, nước chảy 6 cm/s, thuyền chếch để đi thẳng sang. Tốc độ thật so với bờ là bao nhiêu?",
+      "dung": "8 cm/s",
+      "sai": [
+        "16 cm/s",
+        "4 cm/s",
+        "10 cm/s"
+      ],
+      "viSao": "Ba vận tốc tạo thành tam giác vuông 6 : 8 : 10, với 10 là cạnh huyền: √(10² − 6²) = 8."
+    },
+    {
+      "hoi": "Muốn sang bờ kia nhanh nhất, không cần đúng bến, thì hướng mũi thế nào?",
+      "dung": "Vuông góc với bờ",
+      "sai": [
+        "Chếch ngược dòng",
+        "Chếch xuôi dòng",
+        "Hướng nào cũng như nhau"
+      ],
+      "viSao": "Hướng vuông góc thì toàn bộ tốc độ của thuyền dùng để sang sông. Chếch đi thì một phần tốc độ bị chia sang ngang."
+    }
+  ]
+}

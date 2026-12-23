@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe vòng quanh cây theo nửa đường tròn. Bánh nào phải lăn nhiều vòng hơn?",
+      "dung": "Bánh ở phía ngoài, xa cây",
+      "sai": [
+        "Bánh ở phía trong, gần cây",
+        "Hai bánh lăn bằng nhau",
+        "Bánh nào chạy trước thì nhiều hơn"
+      ],
+      "viSao": "Bánh ngoài vẽ nửa đường tròn có bán kính lớn hơn nên quãng đường dài hơn."
+    },
+    {
+      "hoi": "Nửa đường tròn bán kính 20 cm dài khoảng bao nhiêu?",
+      "dung": "63 cm",
+      "sai": [
+        "126 cm",
+        "40 cm",
+        "20 cm"
+      ],
+      "viSao": "Nửa chu vi là π × r = 3,14 × 20 ≈ 63 cm. Số 126 là cả đường tròn."
+    },
+    {
+      "hoi": "Vì sao hai bánh lăn hai quãng khác nhau mà xe vẫn không bị vặn?",
+      "dung": "Vì chúng đi hết quãng của mình trong cùng thời gian",
+      "sai": [
+        "Vì hai bánh luôn quay với tốc độ bằng nhau khi vào cua",
+        "Vì bánh trong dừng hẳn lại để chờ bánh ngoài đi tới",
+        "Vì thân xe co giãn được để bù phần chênh lệch đó"
+      ],
+      "viSao": "Bánh ngoài quay nhanh hơn nên cả hai vẫn ngang hàng nhau, như hai bạn nắm tay đi quanh cột cờ."
+    },
+    {
+      "hoi": "Đổi chỗ hai số vòng của bánh trái và bánh phải thì đường đi thay đổi thế nào?",
+      "dung": "Xe vòng sang phía bên kia, cung vẫn to như cũ",
+      "sai": [
+        "Xe vòng cùng phía, nhưng cung tròn nhỏ hơn",
+        "Xe chạy lùi lại theo đúng cung tròn vừa đi",
+        "Xe đi thẳng vì hai số vòng bù trừ cho nhau"
+      ],
+      "viSao": "Bánh ngoài đổi bên thì chiều vòng đổi. Bài này dùng đúng mẹo đó để lượn trái, phải xen kẽ."
+    }
+  ]
+}

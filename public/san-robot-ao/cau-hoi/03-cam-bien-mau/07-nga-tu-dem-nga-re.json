@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Hai ngã tư giống hệt nhau. Robot phân biệt chúng bằng cách nào?",
+      "dung": "Đếm số thanh ngang đã gặp bằng một biến",
+      "sai": [
+        "So sánh độ đen của vạch ở hai ngã tư đó",
+        "Nhìn ô vàng ở cuối nhánh bên phải để chọn",
+        "Đo khoảng cách tới tường ở mỗi ngã tư"
+      ],
+      "viSao": "Cảm biến thấy hai ngã tư như nhau, nên robot cần bộ nhớ để biết đây là thanh ngang thứ mấy."
+    },
+    {
+      "hoi": "Đi thẳng qua ngã tư, xe chỉ nhích 1 cm rồi kiểm tra lại. Lỗi gì dễ xảy ra?",
+      "dung": "Cùng một thanh ngang bị đếm hai lần",
+      "sai": [
+        "Robot bỏ sót ngã tư kế tiếp trên đường",
+        "Robot quay nhầm sang bên trái ngã tư",
+        "Mắt giữa không còn thấy vạch dọc nữa"
+      ],
+      "viSao": "Mắt vẫn nằm trên thanh ngang nên lần kiểm tra sau lại đúng. Đi 6 cm thì cả ba mắt đã qua khỏi thanh."
+    },
+    {
+      "hoi": "Vì sao vòng lặp dừng khi biến đếm bằng 3, dù chỉ có hai ngã tư?",
+      "dung": "Vì vạch đích cũng được đếm là một thanh ngang",
+      "sai": [
+        "Vì biến đếm bắt đầu từ số 1 chứ không phải số 0",
+        "Vì robot phải quay lại ngã tư thứ nhất một lần",
+        "Vì vòng lặp nào cũng phải thừa ra một lượt chạy"
+      ],
+      "viSao": "Thanh 1 và 2 là hai ngã tư, thanh thứ 3 robot gặp chính là vạch đích."
+    },
+    {
+      "hoi": "Chạy chương trình bài ngã ba (gặp thanh ngang thì rẽ phải) trên sân này thì sao?",
+      "dung": "Robot rẽ ngay ở ngã tư 1 và đi vào ngõ cụt",
+      "sai": [
+        "Robot đi thẳng qua cả hai ngã tư tới hết sân",
+        "Robot rẽ đúng ở ngã tư 2 và về tới vạch đích",
+        "Robot dừng lại ở ngã tư 1 vì không biết chọn"
+      ],
+      "viSao": "Chương trình đó không đếm, nên gặp thanh ngang đầu tiên là rẽ."
+    }
+  ]
+}

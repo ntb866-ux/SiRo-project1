@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Nam châm ở trước trục 15 cm, cảm biến ở trước trục 4 cm. Vì sao phải đi thêm 11 cm?",
+      "dung": "Để cảm biến tới chỗ nam châm vừa đứng",
+      "sai": [
+        "Để tảng đá rơi ra xa chỗ sinh vật nằm",
+        "Để nam châm nhìn thấy màu của mặt đất",
+        "Để xe tới đúng tảng đá thứ hai kế tiếp"
+      ],
+      "viSao": "15 − 4 = 11 cm là khoảng cách giữa hai bộ phận."
+    },
+    {
+      "hoi": "Đếm được 2 sinh vật. Xe đi sang trái bao nhiêu từ cột ô số 0?",
+      "dung": "90 cm",
+      "sai": [
+        "45 cm",
+        "135 cm",
+        "47 cm"
+      ],
+      "viSao": "45 × 2 = 90."
+    },
+    {
+      "hoi": "Vì sao nhà sinh học xem xong luôn đặt đá lại chỗ cũ?",
+      "dung": "Sinh vật dưới đá mất nước nhanh khi phơi ra",
+      "sai": [
+        "Đá để chỗ khác thì sẽ bị vỡ ra vì nắng nóng",
+        "Để lần sau không ai tìm được sinh vật đó nữa",
+        "Vì sinh vật ở đó cần đá đè lên mới thở được"
+      ],
+      "viSao": "Dưới đá tối, ẩm và mát. Phép đo tốt là phép đo không phá thứ đang được đo."
+    },
+    {
+      "hoi": "Quên đặt n = 0 ở đầu chương trình, chạy lần hai có thể sai vì sao?",
+      "dung": "Số đếm lần trước cộng dồn vào lần này",
+      "sai": [
+        "Cảm biến màu không đọc được màu đỏ nữa",
+        "Vòng lặp chạy thêm một lần thứ tư thừa",
+        "Nam châm không nhả tảng đá thứ ba ra"
+      ],
+      "viSao": "Biến đếm phải bắt đầu từ một giá trị biết chắc."
+    }
+  ]
+}

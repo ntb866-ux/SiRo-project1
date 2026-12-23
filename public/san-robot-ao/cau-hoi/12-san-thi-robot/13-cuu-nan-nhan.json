@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao phải đọc màu nạn nhân khi còn ở xa rồi cất vào biến?",
+      "dung": "Áp sát rồi thì nạn nhân khuất, không đọc được nữa",
+      "sai": [
+        "Ở xa thì màu nạn nhân đậm hơn nên dễ đọc hơn",
+        "Biến giúp cho lồng hạ xuống trùm đúng nạn nhân",
+        "Màu của nạn nhân thay đổi sau mỗi lần xe di chuyển"
+      ],
+      "viSao": "Thông tin chỉ có ở một thời điểm thì phải ghi nhớ lại để dùng sau."
+    },
+    {
+      "hoi": "Biến hướng = −1. Khối \"quay phải (90 × hướng)\" làm xe quay thế nào?",
+      "dung": "Quay trái 90°",
+      "sai": [
+        "Quay phải 90°",
+        "Không quay",
+        "Quay phải 89°"
+      ],
+      "viSao": "90 × (−1) = −90. Quay phải −90° chính là quay trái 90°."
+    },
+    {
+      "hoi": "Lồng hơn mũi phẳng ở điểm nào khi đưa nạn nhân đi?",
+      "dung": "Chặn cả bốn phía nên xe quay hay lùi vật vẫn theo",
+      "sai": [
+        "Nhấc hẳn nạn nhân lên nên không còn chạm sàn",
+        "Hút chặt nạn nhân bằng nam châm ở bên trong",
+        "Làm cho nạn nhân nhẹ đi nên xe chạy nhanh hơn"
+      ],
+      "viSao": "Mũi phẳng chỉ đẩy được về trước, xe quay là vật văng ra."
+    },
+    {
+      "hoi": "Xe quay thì nạn nhân trong lồng chuyển động tròn theo. Lực nào gây ra điều đó?",
+      "dung": "Thanh lồng đẩy vật về phía tâm quay",
+      "sai": [
+        "Quán tính đẩy vật ra xa khỏi tâm quay",
+        "Trọng lực kéo vật chạy theo đường tròn",
+        "Lực của không khí ép vật vào trong lồng"
+      ],
+      "viSao": "Đó là lực hướng tâm. Không có thanh lồng thì vật cứ theo quán tính mà đi thẳng."
+    }
+  ]
+}

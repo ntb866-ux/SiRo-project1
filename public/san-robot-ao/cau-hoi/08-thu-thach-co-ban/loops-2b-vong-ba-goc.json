@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Các đoạn dài 25, 50, 50, 25 cm. Làm sao để chúng thành phần lặp giống nhau?",
+      "dung": "Chia mỗi đoạn 50 cm thành hai nửa 25 cm",
+      "sai": [
+        "Gộp cả bốn đoạn thành một đoạn 150 cm",
+        "Kéo dài hai đoạn đầu và cuối thành 50 cm",
+        "Bỏ đi đoạn đầu tiên và đoạn cuối cùng"
+      ],
+      "viSao": "Khi đó mỗi góc đều gồm: đi 25, quay phải 90, đi 25, và có ba góc như thế."
+    },
+    {
+      "hoi": "Mỗi lượt lặp \"đi 25, phải 90, đi 25\" kết thúc ở đâu?",
+      "dung": "Ở giữa một cạnh, sẵn sàng cho góc kế tiếp",
+      "sai": [
+        "Ở ngay góc đường, chưa quay về hướng mới",
+        "Ở đúng chỗ robot đứng lúc mới bấm Chạy",
+        "Ở mép ngoài của đường, sắp rơi xuống vực"
+      ],
+      "viSao": "Lượt nào cũng bắt đầu và kết thúc ở giữa cạnh nên nối tiếp nhau được."
+    },
+    {
+      "hoi": "Lặp 4 lần thay vì 3 lần trên một vòng vuông đủ bốn góc thì robot sẽ ở đâu?",
+      "dung": "Về lại đúng chỗ xuất phát, đúng hướng cũ",
+      "sai": [
+        "Ở góc đối diện với chỗ robot xuất phát",
+        "Về đúng chỗ cũ nhưng nhìn ngược hướng lại",
+        "Cách chỗ xuất phát 25 cm về phía bên phải"
+      ],
+      "viSao": "Bốn lần quay 90° là 360°, và bốn cạnh khép kín thành hình vuông."
+    },
+    {
+      "hoi": "Ba lượt lặp cho tổng quãng đường bao nhiêu?",
+      "dung": "150 cm",
+      "sai": [
+        "75 cm",
+        "125 cm",
+        "200 cm"
+      ],
+      "viSao": "Mỗi lượt đi 25 + 25 = 50 cm, 3 lượt là 150 cm, đúng bằng 25 + 50 + 50 + 25."
+    }
+  ]
+}

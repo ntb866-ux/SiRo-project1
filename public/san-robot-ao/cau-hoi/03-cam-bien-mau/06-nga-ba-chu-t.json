@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Dấu hiệu nào cho robot biết xe đang ở trên thanh ngang của ngã ba?",
+      "dung": "Mắt trái và mắt phải cùng thấy đen",
+      "sai": [
+        "Chỉ có mắt giữa thấy đen",
+        "Cả ba mắt cùng thấy trắng",
+        "Mắt trái thấy đen, mắt phải thấy trắng"
+      ],
+      "viSao": "Trên đường thẳng, vạch 2 cm chỉ che được một mắt. Hai mắt ngoài cùng thấy đen thì chắc chắn có thanh ngang."
+    },
+    {
+      "hoi": "Vì sao gặp thanh ngang rồi phải đi thêm 4 cm mới quay?",
+      "dung": "Để trục bánh, tức tâm quay, vào giữa ngã rẽ",
+      "sai": [
+        "Để cả ba mắt dò có thời gian đọc lại màu vạch",
+        "Để xe lấy đà cho cú quay 90° được nhanh hơn",
+        "Để robot kịp nhìn thấy ô đỏ ở nhánh bên trái"
+      ],
+      "viSao": "Mắt dò nằm trước trục bánh 4 cm. Quay ngay thì robot rẽ sớm, cắt góc và ra khỏi đường."
+    },
+    {
+      "hoi": "Vì sao hai lần bám vạch trong bài dùng được cùng một điều kiện dừng?",
+      "dung": "Vì vạch đích cũng là thanh ngang như ngã ba",
+      "sai": [
+        "Vì robot nhớ được màu vàng của ô đích đến",
+        "Vì hai đoạn đường có chiều dài bằng nhau",
+        "Vì sau khi rẽ thì robot tự đổi điều kiện"
+      ],
+      "viSao": "Với hai mắt ngoài, ngã ba và vạch đích trông y hệt nhau, nên cùng một câu hỏi dùng được cả hai chỗ."
+    },
+    {
+      "hoi": "Thay từ \"và\" bằng \"hoặc\" trong điều kiện \"trái < 65 và phải < 65\" thì sao?",
+      "dung": "Xe hơi lệch vạch cũng bị coi là tới ngã ba",
+      "sai": [
+        "Xe không bao giờ nhận ra được ngã ba",
+        "Xe bám vạch chính xác hơn trên đường thẳng",
+        "Xe chỉ nhận ra ngã ba khi chạy thật chậm"
+      ],
+      "viSao": "Xe lệch một chút là một mắt ngoài thấy đen, \"hoặc\" đã đúng ngay. Phải cả hai mắt mới chắc là thanh ngang."
+    }
+  ]
+}

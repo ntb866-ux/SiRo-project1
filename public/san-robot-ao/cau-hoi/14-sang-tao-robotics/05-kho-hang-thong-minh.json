@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Thẻ màu đỏ (mã 1). Lấy hàng xong còn mấy vạch ngang nữa thì tới trạm?",
+      "dung": "4 vạch",
+      "sai": [
+        "1 vạch",
+        "5 vạch",
+        "3 vạch"
+      ],
+      "viSao": "5 − 1 = 4."
+    },
+    {
+      "hoi": "Cả hai mắt dò line cùng tối. Xe đang ở đâu?",
+      "dung": "Trên một vạch ngang",
+      "sai": [
+        "Lệch sang bên trái vạch",
+        "Lệch sang bên phải vạch",
+        "Giữa đoạn vạch thẳng"
+      ],
+      "viSao": "Vạch dọc nằm lọt giữa hai mắt. Chỉ vạch ngang mới che cả hai."
+    },
+    {
+      "hoi": "Bỏ bước \"đi 7\" sau mỗi vạch ngang thì dễ xảy ra chuyện gì?",
+      "dung": "Một vạch bị đếm thành nhiều vạch",
+      "sai": [
+        "Xe chạy lùi về lại vạch xuất phát",
+        "Xe bỏ sót hết các vạch phía sau",
+        "Thẻ màu bị đọc thành một màu khác"
+      ],
+      "viSao": "Mắt vẫn còn trên vạch cũ nên điều kiện \"cả hai tối\" đúng ngay lần nữa."
+    },
+    {
+      "hoi": "Vì sao đếm vạch chắc hơn đi theo số xentimét viết sẵn?",
+      "dung": "Vạch là mốc thật, sai số không cộng dồn",
+      "sai": [
+        "Đếm vạch giúp xe chạy nhanh gấp đôi",
+        "Số xentimét chỉ đo được khi xe chạy lùi",
+        "Vạch đen làm bánh xe bám sàn tốt hơn"
+      ],
+      "viSao": "Bánh trượt một chút thì quãng đường sai dần, còn vạch vẫn nằm đúng chỗ."
+    }
+  ]
+}

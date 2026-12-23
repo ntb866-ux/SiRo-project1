@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Có năm màu túi khác nhau. Cần nhiều nhất mấy câu hỏi có hoặc không?",
+      "dung": "4 câu",
+      "sai": [
+        "5 câu",
+        "2 câu",
+        "10 câu"
+      ],
+      "viSao": "Bốn câu đều \"không\" thì chắc chắn là màu thứ năm: n − 1 = 4."
+    },
+    {
+      "hoi": "Cảm biến ở trước nam châm 2 cm. Vì sao đọc màu xong phải đi thêm 2 cm?",
+      "dung": "Để nam châm tới đúng chỗ cảm biến vừa đứng",
+      "sai": [
+        "Để cảm biến đọc lại màu túi cho chắc hơn",
+        "Để nam châm có đà đẩy cái túi ra phía xa",
+        "Để xe rời khỏi vùng nạp trước khi hạ xuống"
+      ],
+      "viSao": "Hai bộ phận cách nhau 2 cm nên phải dời đúng 2 cm."
+    },
+    {
+      "hoi": "Đưa cảm biến màu ra xa túi gấp đôi thì ánh sáng dội về còn khoảng bao nhiêu?",
+      "dung": "Một phần tư",
+      "sai": [
+        "Một nửa",
+        "Gấp đôi",
+        "Một phần tám"
+      ],
+      "viSao": "Gần theo quy luật nghịch đảo bình phương khoảng cách."
+    },
+    {
+      "hoi": "Sau khi đọc màu, chương trình cất gì vào biến để mọi túi dùng chung một dãy lệnh?",
+      "dung": "Góc quay và độ cao của tháp",
+      "sai": [
+        "Tên màu và số thứ tự của túi",
+        "Thời gian và tốc độ của xe",
+        "Số điểm và khối lượng của túi"
+      ],
+      "viSao": "Ba đường đi chỉ khác nhau ở hai con số đó."
+    }
+  ]
+}

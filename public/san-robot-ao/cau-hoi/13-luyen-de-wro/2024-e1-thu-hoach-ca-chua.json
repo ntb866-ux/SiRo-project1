@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Chợ cách lối đi 50 cm thay vì 38 cm. Biến \"xa\" cho quả đỏ đặt bằng bao nhiêu?",
+      "dung": "33",
+      "sai": [
+        "50",
+        "67",
+        "21"
+      ],
+      "viSao": "50 − 17 = 33, vì quả nằm trước trục bánh 17 cm."
+    },
+    {
+      "hoi": "Vì sao cất quãng đường vào biến \"xa\"?",
+      "dung": "Vì cần dùng lại đúng số đó lúc lùi về",
+      "sai": [
+        "Vì khối \"đi tới\" chỉ nhận biến, không nhận số",
+        "Vì biến làm cho xe đi được quãng xa hơn",
+        "Vì cảm biến màu ghi thẳng số đo vào đó"
+      ],
+      "viSao": "Đi bao nhiêu thì lùi bấy nhiêu, mà mỗi quả một quãng khác nhau."
+    },
+    {
+      "hoi": "Bốn cột đều gặp quả đỏ và đưa đúng chỗ thì được bao nhiêu điểm? Nếu nhầm một quả thì sao?",
+      "dung": "40 điểm, nhầm một quả còn 25 điểm",
+      "sai": [
+        "40 điểm, nhầm một quả còn 30 điểm",
+        "40 điểm, nhầm một quả còn 35 điểm",
+        "30 điểm, nhầm một quả còn 25 điểm"
+      ],
+      "viSao": "Nhầm một quả vừa mất 10 điểm vừa bị trừ 5: 30 − 5 = 25."
+    },
+    {
+      "hoi": "Vì sao giữa đống ủ phân lại nóng lên?",
+      "dung": "Vi khuẩn và nấm toả nhiệt khi phân huỷ",
+      "sai": [
+        "Ánh nắng chiếu xuyên vào tận giữa đống",
+        "Quả hỏng cọ xát vào nhau nên sinh nhiệt",
+        "Đất bên dưới truyền nhiệt lên cả đống ủ"
+      ],
+      "viSao": "Chúng \"ăn\" chất hữu cơ và giải phóng năng lượng thành nhiệt."
+    }
+  ]
+}

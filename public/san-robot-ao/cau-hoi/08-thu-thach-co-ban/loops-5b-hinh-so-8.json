@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vòng lặp trong chạy 4 lần, vòng lặp ngoài chạy 2 lần. Khối nằm trong cùng chạy mấy lần?",
+      "dung": "8 lần",
+      "sai": [
+        "6 lần",
+        "2 lần",
+        "16 lần"
+      ],
+      "viSao": "Lặp lồng nhau thì số lần nhân với nhau: 2 × 4 = 8."
+    },
+    {
+      "hoi": "Đi xong vòng vuông thứ nhất, vì sao robot phải quay 180°?",
+      "dung": "Để vòng thứ hai trước mặt nó giống hệt vòng đầu",
+      "sai": [
+        "Để trả lại góc 180° đã quay dư ở vòng thứ nhất",
+        "Để nhặt đồng xu nằm ngay ở phía sau lưng robot",
+        "Để vòng lặp trong biết lúc nào thì phải dừng lại"
+      ],
+      "viSao": "Hình số 8 có đối xứng tâm. Quay nửa vòng thì cùng một đoạn lệnh dùng lại được."
+    },
+    {
+      "hoi": "Đặt khối \"quay phải 180\" vào bên trong vòng lặp nhỏ thì sao?",
+      "dung": "Robot quay 180° sau mỗi cạnh và đi sai đường",
+      "sai": [
+        "Robot vẫn đi đúng nhưng hết nhiều thời gian hơn",
+        "Robot chỉ quay 180° một lần ở cuối chương trình",
+        "Robot bỏ qua khối đó vì nó nằm sai chỗ quy định"
+      ],
+      "viSao": "Khối trong vòng lặp nhỏ chạy 8 lần. Mỗi cạnh chỉ được quay 90°, không phải 270°."
+    },
+    {
+      "hoi": "Ví dụ nào là lặp lồng nhau?",
+      "dung": "Mỗi tuần 5 buổi học, mỗi buổi học 4 tiết",
+      "sai": [
+        "Nhảy dây 10 cái rồi hít đất 10 cái",
+        "Đi thẳng tới cổng rồi rẽ phải về nhà",
+        "Đợi đèn xanh rồi mới bước qua đường"
+      ],
+      "viSao": "Việc nhỏ (tiết) lặp lại bên trong việc lớn (buổi). Nhảy dây rồi hít đất là hai vòng lặp nối tiếp."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Đường thẳng dài 125 cm, đường vòng 225 cm. Vì sao vẫn chọn đường vòng?",
+      "dung": "Vì đường thẳng đi qua ô nứt nên không đi được",
+      "sai": [
+        "Vì đường vòng có ít chỗ rẽ hơn so với đường thẳng",
+        "Vì robot chạy trên đường vòng nhanh gấp đôi",
+        "Vì đường vòng ngắn hơn khi tính theo số phiến đá"
+      ],
+      "viSao": "Loại ô cấm khỏi bản đồ trước, rồi mới tìm đường ngắn nhất trong các đường đi được."
+    },
+    {
+      "hoi": "Khi nào phiến đá bị rơi xuống?",
+      "dung": "Khi lực giữ nhỏ hơn tổng lực kéo xuống",
+      "sai": [
+        "Khi lực giữ bằng đúng tổng lực kéo xuống",
+        "Khi robot đi qua phiến đá quá chậm",
+        "Khi phiến đá nhẹ hơn robot ở phía trên"
+      ],
+      "viSao": "Hai lực cân bằng thì phiến đứng yên. Robot đè thêm vào làm lực kéo xuống thắng lực giữ."
+    },
+    {
+      "hoi": "Đường vòng đi phải, xuống, phải, lên, phải. Robot phải quay mấy lần (kể cả lần đầu, vì lúc đầu nhìn lên)?",
+      "dung": "5 lần",
+      "sai": [
+        "3 lần",
+        "4 lần",
+        "6 lần"
+      ],
+      "viSao": "Mỗi đoạn có một lần quay trước nó: 5 đoạn thì 5 lần quay."
+    },
+    {
+      "hoi": "Cho robot thử vào ô nứt một lần rồi mới viết chương trình. Việc đó có ích gì?",
+      "dung": "Biết chắc ô nào không đi được trước khi chọn đường",
+      "sai": [
+        "Làm ô nứt sập sẵn để lượt sau đi qua được",
+        "Giúp robot nhớ ô nứt để lần sau tự tránh ra",
+        "Giúp đo được chiều dài của con đường ngắn nhất"
+      ],
+      "viSao": "Thử nghiệm cho thông tin thật. Bấm Chạy lại thì sân về như cũ, và robot không tự nhớ lượt trước."
+    }
+  ]
+}

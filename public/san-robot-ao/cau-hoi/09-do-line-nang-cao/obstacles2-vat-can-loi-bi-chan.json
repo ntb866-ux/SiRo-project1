@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Robot muốn biết bên phải có bị chặn không, siêu âm gắn ở mũi. Phải làm gì?",
+      "dung": "Quay mặt sang phải rồi đo",
+      "sai": [
+        "Đo ngay phía trước rồi đoán",
+        "Lùi thẳng ra sau rồi đo lại",
+        "Tăng tốc độ lên rồi đo hai lần"
+      ],
+      "viSao": "Siêu âm chỉ thấy vật trong một hình nón hẹp phía trước, như dơi phải quay đầu về phía cần nghe."
+    },
+    {
+      "hoi": "Vì sao mặt vật quá nghiêng thì siêu âm \"không thấy\" vật?",
+      "dung": "Sóng âm phản xạ đi hướng khác, không về cảm biến",
+      "sai": [
+        "Sóng âm bị mặt nghiêng hấp thụ hết nên mất hẳn đi",
+        "Sóng âm đi xuyên qua các mặt nghiêng như qua kính",
+        "Sóng âm chạy chậm lại nên về quá trễ để đo được"
+      ],
+      "viSao": "Âm phản xạ như ánh sáng trên gương. Phải nhìn thẳng vào mặt vật thì tiếng vọng mới dội về."
+    },
+    {
+      "hoi": "Khe giữa vật cản và khối chặn rộng 9 cm. Vì sao phải kiểm tra trước khi đi vào phía đó?",
+      "dung": "Xe rộng hơn khe nên không lọt qua được",
+      "sai": [
+        "Khe hẹp làm mắt dò line đọc sai màu vạch",
+        "Siêu âm bị kẹt âm thanh lại trong khe hẹp",
+        "Khe rộng hơn xe nên xe dễ bị trôi ngang"
+      ],
+      "viSao": "Đi vào rồi mới biết thì đã va chạm. Đo trước để chọn phía còn trống."
+    },
+    {
+      "hoi": "Vòng qua xong, robot chạy ngang về phía đường. Nó dừng khi nào?",
+      "dung": "Khi mắt giữa thấy đen, tức là đã gặp vạch",
+      "sai": [
+        "Khi siêu âm đo được khoảng cách đúng 12 cm",
+        "Khi góc quay của con quay trở về đúng số 0",
+        "Khi đã chạy đúng 60 cm từ lúc rời vật cản"
+      ],
+      "viSao": "Vạch đen là mốc chắc chắn nhất để bắt lại đường, dù đoạn vòng qua dài ngắn thế nào."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Mỗi ô rộng 25 cm, robot đứng giữa ô. Đi 40 cm thì robot dừng ở đâu so với ô kế tiếp?",
+      "dung": "Vượt quá ô kế tiếp một chút",
+      "sai": [
+        "Đúng ngay giữa ô kế tiếp",
+        "Chưa ra khỏi ô xuất phát",
+        "Ở nửa gần của ô kế tiếp"
+      ],
+      "viSao": "Ô kế tiếp bắt đầu ở 12,5 cm và kết thúc ở 37,5 cm. Đi 40 cm là đã ra khỏi ô đó."
+    },
+    {
+      "hoi": "Muốn sang ô cách 3 ô phía trước thì phải ghi bao nhiêu?",
+      "dung": "75 cm",
+      "sai": [
+        "28 cm",
+        "50 cm",
+        "100 cm"
+      ],
+      "viSao": "3 ô × 25 cm = 75 cm."
+    },
+    {
+      "hoi": "Vì sao từ giữa ô này sang giữa ô kia dài đúng 25 cm?",
+      "dung": "Nửa ô đang đứng cộng nửa ô kế bằng một cạnh ô",
+      "sai": [
+        "Vì chu vi bánh xe của robot bằng đúng 25 cm",
+        "Vì robot luôn dừng lại sau khi đi hết 25 cm",
+        "Vì thân của robot dài đúng bằng một ô lưới"
+      ],
+      "viSao": "12,5 cm ra tới mép ô, thêm 12,5 cm nữa vào giữa ô kế tiếp."
+    },
+    {
+      "hoi": "Bạn dùng hai khối \"đi tới 25\" nối nhau. So với một khối \"đi tới 50\" thì sao?",
+      "dung": "Tới cùng một chỗ, nhưng dừng lại ở giữa đường",
+      "sai": [
+        "Đi được xa hơn vì robot lấy đà được hai lần",
+        "Đi được ngắn hơn vì khối thứ hai bị bỏ qua",
+        "Robot chạy lệch sang bên vì có hai lần khởi động"
+      ],
+      "viSao": "Quãng đường cộng lại vẫn 50 cm. Mỗi khối tự phanh khi xong nên xe dừng một nhịp giữa hai khối."
+    }
+  ]
+}

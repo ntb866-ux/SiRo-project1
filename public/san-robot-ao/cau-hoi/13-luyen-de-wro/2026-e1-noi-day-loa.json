@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Bên phải quay phải 90°. Bên trái đối xứng thì quay thế nào?",
+      "dung": "Quay trái 90°",
+      "sai": [
+        "Quay phải 90°",
+        "Quay phải 180°",
+        "Quay trái 45°"
+      ],
+      "viSao": "Đối xứng trục giữ nguyên độ lớn góc và đổi chiều quay."
+    },
+    {
+      "hoi": "Bên = −1, khối \"quay trái (90 × bên)\" làm xe quay thế nào?",
+      "dung": "Quay phải 90°",
+      "sai": [
+        "Quay trái 90°",
+        "Không quay",
+        "Quay trái 180°"
+      ],
+      "viSao": "Quay trái −90° là quay phải 90°."
+    },
+    {
+      "hoi": "Vì sao các quãng đường không phải nhân với \"bên\"?",
+      "dung": "Đối xứng qua trục thì độ dài không đổi",
+      "sai": [
+        "Khối \"đi tới\" không nhận được số âm",
+        "Hai bên sân có quãng đường khác nhau",
+        "Biến \"bên\" chỉ dùng được cho động cơ C"
+      ],
+      "viSao": "Chỉ chiều quay đổi. Nhân cả quãng đường với −1 thì xe lại chạy lùi, sai hẳn."
+    },
+    {
+      "hoi": "Màng loa rung được nhờ đâu?",
+      "dung": "Lực từ đẩy và hút cuộn dây có dòng điện",
+      "sai": [
+        "Không khí nóng trong loa nở ra rồi co lại",
+        "Động cơ nhỏ quay đập liên tục vào màng loa",
+        "Dây loa rung mạnh rồi kéo theo cả thùng loa"
+      ],
+      "viSao": "Dòng điện đổi chiều liên tục trong từ trường nên lực từ cũng đổi chiều, màng rung phát ra âm."
+    }
+  ]
+}

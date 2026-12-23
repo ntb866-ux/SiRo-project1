@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Thành bể cao 1,2 cm thay vì 0,8 cm. Từ góc 360° phải nâng thêm ít nhất khoảng bao nhiêu độ?",
+      "dung": "172°",
+      "sai": [
+        "115°",
+        "300°",
+        "432°"
+      ],
+      "viSao": "360 × 1,2 : 2,51 ≈ 172°. Nên nâng dư ra cho chắc."
+    },
+    {
+      "hoi": "Bao gạo khối lượng 10 kg mang lên Sao Hỏa (g ≈ 3,7 m/s²). Trên đó thế nào?",
+      "dung": "Khối lượng 10 kg, trọng lượng khoảng 37 N",
+      "sai": [
+        "Khối lượng 3,7 kg, trọng lượng khoảng 37 N",
+        "Khối lượng 10 kg, trọng lượng khoảng 98 N",
+        "Khối lượng 3,7 kg, trọng lượng khoảng 10 N"
+      ],
+      "viSao": "Khối lượng không đổi. Trọng lượng P = m × g nên nhỏ đi vì g nhỏ hơn."
+    },
+    {
+      "hoi": "Âm trên Sao Hỏa chỉ khoảng 240 m/s. Vẫn tính bằng 340 m/s thì số đo khoảng cách thế nào?",
+      "dung": "Lớn hơn khoảng cách thật",
+      "sai": [
+        "Nhỏ hơn khoảng cách thật",
+        "Vẫn đúng với khoảng cách thật",
+        "Luôn bằng 0 vì không có vọng"
+      ],
+      "viSao": "d = v × t : 2. Dùng v lớn hơn thật thì d tính ra cũng lớn hơn thật."
+    },
+    {
+      "hoi": "Vì sao đo rồi cất vào biến \"xa\" thay vì đo lại lúc lùi về?",
+      "dung": "Lúc về không còn thùng trước mặt để đo như cũ",
+      "sai": [
+        "Siêu âm chỉ hoạt động được một lần mỗi lượt",
+        "Biến giúp nam châm hút thùng nước chặt hơn",
+        "Khối \"lùi\" không chạy được khi siêu âm đang đo"
+      ],
+      "viSao": "Thùng đã đi theo xe, nên phải nhớ quãng đã đi để lùi đúng ngần ấy."
+    }
+  ]
+}

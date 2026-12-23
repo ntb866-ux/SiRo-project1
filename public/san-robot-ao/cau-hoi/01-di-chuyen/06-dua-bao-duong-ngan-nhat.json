@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Mỗi con đường cách nhau 40 cm. Từ một ngã tư đi tới chỗ cách 2 ô sang phải và 1 ô lên trên thì xa bao nhiêu?",
+      "dung": "120 cm",
+      "sai": [
+        "80 cm",
+        "89 cm",
+        "160 cm"
+      ],
+      "viSao": "Trong phố phải đi theo đường: 2 ô ngang cộng 1 ô dọc là 3 ô, 3 × 40 = 120 cm. Số 89 cm là đường chéo xuyên qua nhà."
+    },
+    {
+      "hoi": "Vì sao cách \"luôn tới nhà gần nhất\" lại cho đường dài hơn ở bài này?",
+      "dung": "Vì nó bỏ sót một nhà, cuối cùng phải quay lại rất xa",
+      "sai": [
+        "Vì nó làm robot quay nhiều hơn nên đi chậm hơn hẳn",
+        "Vì nhà gần nhất lúc nào cũng nằm sai phía của khu phố",
+        "Vì robot chỉ được ghé mỗi con đường đúng một lần"
+      ],
+      "viSao": "Mỗi bước chọn tốt nhất trước mắt chưa chắc cả chuyến đã tốt nhất. Đó là điểm yếu của thuật toán tham lam."
+    },
+    {
+      "hoi": "Chỉ có 3 nhà cần ghé. Có bao nhiêu thứ tự ghé khác nhau?",
+      "dung": "6",
+      "sai": [
+        "3",
+        "9",
+        "27"
+      ],
+      "viSao": "Nhà đầu có 3 cách chọn, nhà sau còn 2 cách, nhà cuối 1 cách: 3 × 2 × 1 = 6."
+    },
+    {
+      "hoi": "Thêm vài nhà nữa thì vì sao máy tính cũng khó thử hết mọi thứ tự?",
+      "dung": "Vì số thứ tự tăng rất nhanh, 10 nhà đã hơn 3 triệu",
+      "sai": [
+        "Vì máy tính không cộng được các quãng đường quá dài",
+        "Vì các nhà ở xa nhau thì không còn đường nào ngắn nhất",
+        "Vì mỗi lần thử robot phải chạy thật một vòng ngoài phố"
+      ],
+      "viSao": "5 nhà có 120 thứ tự, 10 nhà có 3 628 800 thứ tự. Các hãng giao hàng thường chấp nhận lời giải gần tốt nhất."
+    }
+  ]
+}

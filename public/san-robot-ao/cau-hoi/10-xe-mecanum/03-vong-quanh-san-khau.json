@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Thế nào là chuyển động tịnh tiến?",
+      "dung": "Vật di chuyển mà thân không xoay hướng",
+      "sai": [
+        "Vật chỉ đi được theo một đường thẳng",
+        "Vật quay tròn quanh một trục đứng yên",
+        "Vật chuyển động với tốc độ không đổi"
+      ],
+      "viSao": "Đường đi có thể cong. Cabin đu quay đi theo vòng tròn mà vẫn luôn thẳng đứng."
+    },
+    {
+      "hoi": "Bốn hướng đi là 45, −45, −135, −225. Mỗi lần biến hướng thay đổi bao nhiêu?",
+      "dung": "Giảm 90",
+      "sai": [
+        "Giảm 45",
+        "Tăng 90",
+        "Giảm 180"
+      ],
+      "viSao": "−45 − 45 = −90, và các lần sau cũng vậy. Phần đổi đều đặn thì cho vào vòng lặp."
+    },
+    {
+      "hoi": "Muốn đi thành hình 12 cạnh đều, mỗi lần đổi hướng bao nhiêu độ?",
+      "dung": "30°",
+      "sai": [
+        "12°",
+        "45°",
+        "150°"
+      ],
+      "viSao": "360° : 12 = 30°. Càng nhiều cạnh thì đường đi càng gần đường tròn."
+    },
+    {
+      "hoi": "Xe hai bánh thường khó làm được việc quay phim này vì sao?",
+      "dung": "Muốn đổi hướng đi thì nó phải quay cả thân xe",
+      "sai": [
+        "Nó không chở được máy quay phim ở trên mũi xe",
+        "Nó chạy chậm hơn xe bốn bánh mecanum rất nhiều",
+        "Nó không đi được theo những đoạn đường thẳng"
+      ],
+      "viSao": "Thân xe quay thì ống kính quay theo. Mecanum đổi hướng đi mà vẫn giữ nguyên hướng nhìn."
+    }
+  ]
+}

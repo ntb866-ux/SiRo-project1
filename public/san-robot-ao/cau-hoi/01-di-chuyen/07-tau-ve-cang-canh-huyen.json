@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Một tam giác vuông có hai cạnh góc vuông 30 cm và 40 cm. Cạnh huyền dài bao nhiêu?",
+      "dung": "50 cm",
+      "sai": [
+        "70 cm",
+        "35 cm",
+        "60 cm"
+      ],
+      "viSao": "√(30² + 40²) = √2500 = 50. Đây cũng là tam giác 3 : 4 : 5 như trong bài, chỉ khác cỡ."
+    },
+    {
+      "hoi": "Góc trong của tam giác ở phao thứ hai là 53°. Vì sao tàu phải quay 127° chứ không phải 53°?",
+      "dung": "Vì tàu đang nhìn ra ngoài tam giác, phải quay góc bù",
+      "sai": [
+        "Vì tàu cần cộng thêm cả góc vuông ở phao thứ nhất",
+        "Vì bánh xe bị trượt nên phải quay dư cho đủ góc",
+        "Vì quay góc lớn thì tàu chạy về cảng nhanh hơn"
+      ],
+      "viSao": "Tàu đang nhìn dọc theo hướng vừa đi. Góc quay và góc trong ghép lại thành góc bẹt: 180° − 53° = 127°."
+    },
+    {
+      "hoi": "Về đến cảng, tàu đã chạy 300 cm. Độ dời của tàu so với lúc xuất phát là bao nhiêu?",
+      "dung": "0 cm",
+      "sai": [
+        "300 cm",
+        "125 cm",
+        "175 cm"
+      ],
+      "viSao": "Độ dời nối thẳng từ điểm đầu tới điểm cuối. Hai điểm trùng nhau nên độ dời bằng 0, dù quãng đường là 300 cm."
+    },
+    {
+      "hoi": "Về thẳng 125 cm so với quay lại đường cũ 175 cm thì ngắn hơn bao nhiêu?",
+      "dung": "50 cm",
+      "sai": [
+        "75 cm",
+        "25 cm",
+        "100 cm"
+      ],
+      "viSao": "175 − 125 = 50 cm. Trong tam giác, một cạnh luôn ngắn hơn tổng hai cạnh kia."
+    }
+  ]
+}

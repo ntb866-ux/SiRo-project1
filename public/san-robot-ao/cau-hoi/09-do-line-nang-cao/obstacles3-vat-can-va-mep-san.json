@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Mắt dò line ra khỏi mép sàn thì đọc được gì?",
+      "dung": "Số gần 0, vì không có gì dội ánh sáng lại",
+      "sai": [
+        "Số rất lớn, vì ánh sáng đi xa hơn bình thường",
+        "Số bằng nền trắng, vì bên dưới không có vạch",
+        "Số âm, vì khoảng trống nằm thấp hơn mặt sàn"
+      ],
+      "viSao": "Tối hơn cả vạch đen. Robot hút bụi nhận ra mép cầu thang cũng nhờ cách này."
+    },
+    {
+      "hoi": "Vạch đen và mép sàn đều cho số đo thấp. Robot phân biệt bằng cách nào?",
+      "dung": "Dựa vào chỗ đang đi: đang vòng qua hộp thì đó là mép",
+      "sai": [
+        "Dựa vào màu: vạch thì đen, còn mép sàn thì màu xanh",
+        "Dựa vào siêu âm: mép sàn làm khoảng cách giảm xuống",
+        "Dựa vào thời gian: mép sàn chỉ xuất hiện sau 10 giây"
+      ],
+      "viSao": "Lúc vòng qua, chỗ xe đi vốn không có vạch, nên thấy tối là vực. Cùng số đo mà ý nghĩa tùy tình huống."
+    },
+    {
+      "hoi": "Lúc đi gần mép, vì sao phải đi từng đoạn 2 cm rồi kiểm tra?",
+      "dung": "Đi đoạn dài thì đầu xe có thể ra khỏi sàn trước khi kịp thấy",
+      "sai": [
+        "Mắt dò line chỉ đo được khi robot đi đúng 2 cm mỗi lần",
+        "Đoạn ngắn giúp bánh xe bám chặt vào mặt sàn hơn hẳn",
+        "Robot phải đếm đủ 30 đoạn thì hộp mới biến mất khỏi đường"
+      ],
+      "viSao": "Khoảng cách giữa hai lần nhìn phải nhỏ hơn khoảng an toàn phía trước."
+    },
+    {
+      "hoi": "Dấu hiệu nào cho biết đã hết đường?",
+      "dung": "Cả ba mắt cùng thấy sáng",
+      "sai": [
+        "Cả ba mắt cùng thấy tối",
+        "Mắt giữa thấy tối, hai bên sáng",
+        "Siêu âm thấy vật ở rất gần"
+      ],
+      "viSao": "Hết vạch nhưng vẫn còn sàn trắng. Cẩn thận thì quay nhẹ hai bên xem lại trước khi dừng."
+    }
+  ]
+}

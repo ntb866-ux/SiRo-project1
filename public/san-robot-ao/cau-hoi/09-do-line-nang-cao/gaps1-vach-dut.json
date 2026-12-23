@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Tới khoảng hở, ba mắt đọc được gì?",
+      "dung": "Cả ba mắt đều thấy trắng",
+      "sai": [
+        "Cả ba mắt đều thấy đen",
+        "Chỉ mắt giữa thấy đen",
+        "Hai mắt ngoài thấy đen"
+      ],
+      "viSao": "Không còn vạch dưới gầm, nên các nhánh \"thấy đen thì …\" đều không chạy."
+    },
+    {
+      "hoi": "Vì sao cần thêm nhánh cuối \"không thì chạy thẳng\"?",
+      "dung": "Nếu không, xe cứ giữ lệnh lái cũ và có thể quay vòng",
+      "sai": [
+        "Nếu không, xe sẽ tự dừng lại ngay ở giữa khoảng hở",
+        "Nếu không, ba mắt dò sẽ tắt khi chúng cùng thấy trắng",
+        "Nếu không, xe sẽ coi khoảng hở là vạch đích và dừng lại"
+      ],
+      "viSao": "Bánh xe tiếp tục theo lệnh gần nhất. Lệnh gần nhất là quay trái thì xe quay mãi tại chỗ."
+    },
+    {
+      "hoi": "Xe đi lệch 10° qua khoảng hở 10 cm thì trôi ngang khoảng bao nhiêu?",
+      "dung": "1,8 cm",
+      "sai": [
+        "10 cm",
+        "0,2 cm",
+        "5 cm"
+      ],
+      "viSao": "10 × tan 10° ≈ 1,8 cm. Hai mắt ngoài cách mắt giữa 3 cm nên vẫn gặp lại được vạch."
+    },
+    {
+      "hoi": "Đọc mỗi mắt một lần mỗi vòng rồi cất vào biến có lợi gì?",
+      "dung": "Vòng lặp nhanh hơn, xe phản ứng sớm và ít lắc",
+      "sai": [
+        "Số đo của mắt chính xác hơn vì được đọc hai lần",
+        "Xe đi qua được khoảng hở dài hơn mà không cần lái",
+        "Chương trình ngắn hơn vì bỏ được các khối \"nếu\""
+      ],
+      "viSao": "Mỗi lần đọc tốn thời gian. Đọc ít lần hơn thì mỗi giây robot sửa hướng được nhiều lần hơn."
+    }
+  ]
+}

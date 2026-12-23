@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vách trước cách 70 cm, vách sau cách 30 cm. Robot phải đi thế nào để đứng giữa?",
+      "dung": "Tiến 20 cm",
+      "sai": [
+        "Tiến 40 cm",
+        "Lùi 20 cm",
+        "Tiến 50 cm"
+      ],
+      "viSao": "Chênh nhau 40, đi một nửa phần chênh là 20. Khi đó hai phía đều còn 50 cm."
+    },
+    {
+      "hoi": "Phép tính ra −15 cm. Robot làm gì với khối \"đi tới −15 cm\"?",
+      "dung": "Lùi 15 cm",
+      "sai": [
+        "Đứng yên",
+        "Tiến 15 cm",
+        "Báo lỗi và dừng"
+      ],
+      "viSao": "Dấu trừ nghĩa là ngược chiều. Nhờ vậy một công thức dùng được cho cả hai trường hợp lệch trước và lệch sau."
+    },
+    {
+      "hoi": "Mắt siêu âm ở mũi xe, không ở tâm xe. Vì sao kết quả vẫn đúng?",
+      "dung": "Hai lần đo cùng thiếu một đoạn, trừ nhau thì mất",
+      "sai": [
+        "Mũi xe quá ngắn nên phần thiếu coi như không có",
+        "Siêu âm tự biết cộng thêm chiều dài của xe",
+        "Robot quay 180° nên mũi xe trở thành tâm xe"
+      ],
+      "viSao": "Đó là phép đo vi sai: lấy hiệu hai số có cùng sai số thì sai số triệt tiêu."
+    },
+    {
+      "hoi": "Vì sao làm xong chiều dài rồi mới làm chiều rộng mà không phải chỉnh lại chiều dài?",
+      "dung": "Đi theo một chiều không đổi khoảng cách theo chiều kia",
+      "sai": [
+        "Vì chiều dài và chiều rộng của phòng luôn bằng nhau",
+        "Vì siêu âm đo cả hai chiều trong cùng một lần đo",
+        "Vì sai số của chiều dài đã được bù sang chiều rộng"
+      ],
+      "viSao": "Hai phương vuông góc thì độc lập với nhau. Vật lí cũng tách chuyển động ném ngang ra hai phương như vậy."
+    }
+  ]
+}

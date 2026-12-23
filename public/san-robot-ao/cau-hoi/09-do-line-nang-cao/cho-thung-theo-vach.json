@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Lồng trùm được vật cách trục bánh 17 cm, thùng cách trục bánh 57 cm. Xe phải tiến bao nhiêu?",
+      "dung": "40 cm",
+      "sai": [
+        "57 cm",
+        "74 cm",
+        "17 cm"
+      ],
+      "viSao": "57 − 17 = 40 cm. Khi đó thùng nằm đúng chỗ lồng hạ xuống."
+    },
+    {
+      "hoi": "Hai mắt nằm hai bên vạch. Mắt phải thấy tối, mắt trái thấy sáng. Xe phải làm gì?",
+      "dung": "Lái sang phải",
+      "sai": [
+        "Lái sang trái",
+        "Chạy thẳng",
+        "Dừng lại"
+      ],
+      "viSao": "Mắt nào thấy tối thì vạch đang nằm ở phía đó, xe phải lái về phía ấy."
+    },
+    {
+      "hoi": "Lấy thùng xong, vì sao xe phải còn nằm trên vạch?",
+      "dung": "Vì phần dò line bắt đầu từ đúng chỗ đó",
+      "sai": [
+        "Vì lồng chỉ hạ xuống được ở trên vạch đen",
+        "Vì thùng sẽ bị hút dính vào vạch màu đen",
+        "Vì hai mắt dò line bị che khi có thùng"
+      ],
+      "viSao": "Khi ghép nhiều phần, chỗ kết thúc của phần trước phải khớp với chỗ bắt đầu của phần sau."
+    },
+    {
+      "hoi": "Xe cua thì vì sao thùng cũng đổi hướng theo?",
+      "dung": "Thanh lồng đẩy ngang vào thùng",
+      "sai": [
+        "Thùng tự quay theo vạch đen",
+        "Ma sát của sàn kéo thùng vào trong",
+        "Thùng nặng nên luôn đi theo xe"
+      ],
+      "viSao": "Theo quán tính, thùng muốn đi thẳng. Phải có lực đẩy ngang của lồng thì hướng của nó mới đổi."
+    }
+  ]
+}

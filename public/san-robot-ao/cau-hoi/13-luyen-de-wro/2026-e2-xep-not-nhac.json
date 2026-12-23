@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe ở cột 3, cần tới cột 1. Khối \"đi 40 × (n − ô)\" đi bao nhiêu?",
+      "dung": "−80 cm",
+      "sai": [
+        "80 cm",
+        "40 cm",
+        "−120 cm"
+      ],
+      "viSao": "40 × (1 − 3) = −80, xe lùi sang trái hai cột."
+    },
+    {
+      "hoi": "Đổi màu thành số có lợi gì?",
+      "dung": "Sau đó chỉ cần làm toán, không phải nhớ màu",
+      "sai": [
+        "Cảm biến màu đọc được nhanh hơn gấp nhiều lần",
+        "Nốt nhạc tự đổi sang đúng màu của ô trên khuông",
+        "Xe không cần cảm biến màu ngay từ lúc bắt đầu"
+      ],
+      "viSao": "Một công thức dùng cho mọi màu, mọi cách xáo trộn."
+    },
+    {
+      "hoi": "Bốn nốt khác màu xếp vào bốn chỗ thì có bao nhiêu cách xáo trộn?",
+      "dung": "24",
+      "sai": [
+        "16",
+        "8",
+        "4"
+      ],
+      "viSao": "4 × 3 × 2 × 1 = 24."
+    },
+    {
+      "hoi": "Nốt đỏ nằm sẵn ở cột 0. Khối \"tới cột (đích)\" làm gì?",
+      "dung": "Đi 0 cm, vì đang ở đúng cột rồi",
+      "sai": [
+        "Đi 40 cm sang phải rồi quay lại",
+        "Báo lỗi vì không có quãng đường",
+        "Bỏ qua nốt đó mà không đặt xuống"
+      ],
+      "viSao": "40 × (0 − 0) = 0. Xe vẫn đặt nốt xuống ô phía sau như thường."
+    }
+  ]
+}

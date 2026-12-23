@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Robot đọc lần lượt 50, 80, 70, 95. Sau lần đọc thứ ba, biến xaNhat đang giữ số nào?",
+      "dung": "80",
+      "sai": [
+        "70",
+        "95",
+        "50"
+      ],
+      "viSao": "50 rồi gặp 80 lớn hơn nên đổi sang 80. Gặp 70 nhỏ hơn thì giữ nguyên. Số 95 chưa được đọc."
+    },
+    {
+      "hoi": "Vì sao phải nhớ thêm biến huong bên cạnh xaNhat?",
+      "dung": "Để biết quay về phía nào sau khi nhìn đủ bốn phía",
+      "sai": [
+        "Để siêu âm đo được khoảng cách chính xác hơn",
+        "Để vòng lặp biết lúc nào thì phải dừng lại",
+        "Để so sánh xem hai số đo có bằng nhau hay không"
+      ],
+      "viSao": "xaNhat chỉ cho biết xa bao nhiêu. Muốn đi tới đó, robot còn phải biết số ấy đọc được ở hướng nào."
+    },
+    {
+      "hoi": "Vì sao không đặt một ngưỡng cố định như \"xa hơn 65 cm là lối thoát\"?",
+      "dung": "Vì có phòng phía gần nhất đã 66, có phòng phía xa nhất chỉ 64",
+      "sai": [
+        "Vì siêu âm không đo được những khoảng cách trên 65 cm",
+        "Vì mỗi chương trình chỉ được dùng một con số ngưỡng duy nhất",
+        "Vì robot phải đi tới vách rồi mới biết được khoảng cách thật"
+      ],
+      "viSao": "Xa hay gần ở đây là so với các phía khác trong cùng phòng, nên phải so sánh các số đo với nhau."
+    },
+    {
+      "hoi": "Đặt xaNhat lúc đầu bằng 500 thay vì 0 thì sao?",
+      "dung": "Không số nào lớn hơn, robot không ghi nhớ được phía nào",
+      "sai": [
+        "Robot tìm nhanh hơn vì bắt đầu từ một số lớn sẵn",
+        "Robot chọn phía có vách gần nhất thay vì xa nhất",
+        "Không có gì thay đổi, kết quả cuối vẫn như cũ"
+      ],
+      "viSao": "Điều kiện \"khoảng cách > xaNhat\" luôn sai nên biến không được ghi đè. Tìm số lớn nhất thì phải bắt đầu từ một số nhỏ."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Ở 30 cm/s xe trượt 8 cm. Trên cùng mặt đường, ở 60 cm/s xe trượt khoảng bao nhiêu?",
+      "dung": "32 cm",
+      "sai": [
+        "16 cm",
+        "24 cm",
+        "8 cm"
+      ],
+      "viSao": "Quãng đường phanh tỉ lệ với bình phương tốc độ. Tốc độ gấp 2 thì quãng phanh gấp 4: 8 × 4 = 32."
+    },
+    {
+      "hoi": "Lực nào làm xe trượt chậm dần rồi dừng?",
+      "dung": "Lực ma sát của mặt đường",
+      "sai": [
+        "Lực quán tính của thân xe",
+        "Lực đẩy của động cơ xe",
+        "Trọng lực kéo xe xuống"
+      ],
+      "viSao": "Quán tính không phải là lực, nó là xu hướng giữ nguyên chuyển động. Ma sát mới là lực cản xe lại."
+    },
+    {
+      "hoi": "Vì sao trên băng xe trượt xa hơn trên sân khô dù chạy cùng tốc độ?",
+      "dung": "Ma sát nhỏ hơn nên xe giảm tốc chậm hơn",
+      "sai": [
+        "Xe nặng hơn nên quán tính cũng lớn hơn",
+        "Động cơ còn đẩy xe thêm một đoạn trên băng",
+        "Trên băng xe có động năng lớn hơn hẳn"
+      ],
+      "viSao": "Động năng lúc phanh như nhau. Lực cản nhỏ thì cần quãng đường dài hơn mới lấy hết động năng đó."
+    },
+    {
+      "hoi": "Tài xế mất 1 giây mới kịp đạp phanh. Xe chạy 15 m/s thì trong lúc đó đã đi được bao xa?",
+      "dung": "15 m",
+      "sai": [
+        "1,5 m",
+        "30 m",
+        "0 m"
+      ],
+      "viSao": "Trong 1 giây phản xạ xe vẫn chạy đều 15 m/s nên đi thêm 15 m, rồi mới tới quãng đường phanh."
+    }
+  ]
+}

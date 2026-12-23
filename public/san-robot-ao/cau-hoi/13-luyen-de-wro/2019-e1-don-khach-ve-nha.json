@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Áo trắng cho cảm biến màu số đo thế nào?",
+      "dung": "Cả ba phần đỏ, lục, lam đều mạnh",
+      "sai": [
+        "Cả ba phần đỏ, lục, lam đều yếu",
+        "Chỉ phần đỏ mạnh, hai phần kia yếu",
+        "Chỉ phần lam mạnh, hai phần kia yếu"
+      ],
+      "viSao": "Vật trắng phản xạ gần hết ánh sáng chiếu tới. Cả ba phần đều yếu là vật đen."
+    },
+    {
+      "hoi": "Khách đầu tiên ở trạm 3. Quãng về nhà là 40 × trạm + 15 − 15 × khách. Lúc đó khách = 0. Đi bao nhiêu?",
+      "dung": "135 cm",
+      "sai": [
+        "120 cm",
+        "105 cm",
+        "150 cm"
+      ],
+      "viSao": "40 × 3 + 15 − 0 = 135. Khách đầu đi sâu thêm 15 cm để chừa chỗ."
+    },
+    {
+      "hoi": "Nếu khách đầu tiên đứng ngay cửa nhà thì sao?",
+      "dung": "Khách sau bị chặn, không vào được",
+      "sai": [
+        "Khách sau được đi sâu vào trong hơn",
+        "Xe tiết kiệm được cả hai chuyến đi",
+        "Khách đầu tự nhường chỗ rồi đi vào"
+      ],
+      "viSao": "Phải xếp từ trong ra ngoài, giống lên xe buýt ngồi vào ghế trong cùng trước."
+    },
+    {
+      "hoi": "Vì sao sau khi đưa khách về, xe phải lùi lại đúng quãng vừa đi?",
+      "dung": "Để đứng lại trước trạm cũ rồi sang trạm kế",
+      "sai": [
+        "Để kiểm tra khách có còn nằm trong nhà không",
+        "Để cảm biến màu đọc lại màu áo của khách",
+        "Để biến khách tự động tăng thêm một"
+      ],
+      "viSao": "Về đúng trạm cũ thì lệnh \"đi 40 sang trạm kế\" vẫn đúng cho mọi lượt."
+    }
+  ]
+}

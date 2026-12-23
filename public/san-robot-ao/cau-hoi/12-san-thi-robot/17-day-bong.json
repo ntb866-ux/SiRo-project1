@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Bóng vàng sang sân bạn được +1, bóng xanh bị −2. Có 2 vàng, 2 xanh, đẩy bừa cả bốn quả thì được mấy điểm?",
+      "dung": "−2",
+      "sai": [
+        "2",
+        "0",
+        "−4"
+      ],
+      "viSao": "2 × 1 + 2 × (−2) = −2. Biết việc nào không nên làm cũng quan trọng."
+    },
+    {
+      "hoi": "Vì sao gặp bóng xanh xe vẫn phải lùi về hàng xuất phát?",
+      "dung": "Để cả hai trường hợp kết thúc ở cùng một chỗ",
+      "sai": [
+        "Để bóng xanh lăn theo xe về lại sân nhà",
+        "Để cảm biến màu đọc lại quả bóng lần nữa",
+        "Để tránh bị trừ điểm vì đứng gần bóng xanh"
+      ],
+      "viSao": "Cuối mỗi lượt giống nhau thì vòng lặp mới dùng được cho làn kế tiếp."
+    },
+    {
+      "hoi": "Muốn sang làn kế tiếp bên phải mà vẫn nhìn lên trên, làm thế nào?",
+      "dung": "Phải 90, đi 40, trái 90",
+      "sai": [
+        "Phải 90, đi 40, phải 90",
+        "Trái 90, đi 40, phải 90",
+        "Phải 45, đi 40, trái 90"
+      ],
+      "viSao": "Hai lần quay ngược chiều nhau triệt tiêu, nên xe dời sang bên mà hướng không đổi."
+    },
+    {
+      "hoi": "Xe dừng ở vạch, bóng vẫn sang được sân bạn. Điều gì giúp bóng đi tiếp?",
+      "dung": "Quán tính của bóng",
+      "sai": [
+        "Lực đẩy còn lại của xe",
+        "Vạch đen dốc xuống",
+        "Lực hút của sân bạn"
+      ],
+      "viSao": "Bóng giữ vận tốc đang có và lăn tiếp, chậm dần vì ma sát lăn và lực cản."
+    }
+  ]
+}

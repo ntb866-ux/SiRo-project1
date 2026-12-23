@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Bánh có chu vi 30 cm. Muốn đi 90 cm thì bánh quay mấy vòng?",
+      "dung": "3 vòng",
+      "sai": [
+        "2 vòng",
+        "6 vòng",
+        "60 vòng"
+      ],
+      "viSao": "Mỗi vòng đi một chu vi, nên số vòng = 90 : 30 = 3."
+    },
+    {
+      "hoi": "Hai xe có bánh quay nhanh như nhau. Xe bánh to so với xe bánh nhỏ thì thế nào?",
+      "dung": "Chạy nhanh hơn",
+      "sai": [
+        "Chạy chậm hơn",
+        "Chạy nhanh bằng nhau",
+        "Chỉ nhanh hơn lúc xuống dốc"
+      ],
+      "viSao": "Mỗi vòng, bánh to đi được quãng dài hơn. Cùng số vòng mỗi giây thì xe bánh to đi xa hơn mỗi giây."
+    },
+    {
+      "hoi": "Bánh quay dư 0,1 vòng. Bánh chu vi 30 cm và bánh chu vi 15 cm sai lần lượt bao nhiêu?",
+      "dung": "3 cm và 1,5 cm",
+      "sai": [
+        "1,5 cm và 3 cm",
+        "0,1 cm và 0,1 cm",
+        "30 cm và 15 cm"
+      ],
+      "viSao": "Sai quãng đường = 0,1 × chu vi. Vì vậy robot cần chính xác thường dùng bánh nhỏ."
+    },
+    {
+      "hoi": "Đổi xe bánh to sang bánh nhỏ mà quên sửa số vòng. Xe sẽ dừng ở đâu?",
+      "dung": "Chưa tới vạch đích",
+      "sai": [
+        "Vượt quá vạch đích",
+        "Đúng ngay vạch đích",
+        "Lệch sang bên phải"
+      ],
+      "viSao": "Cùng số vòng nhưng mỗi vòng ngắn đi một nửa, nên xe chỉ đi được một nửa quãng đường."
+    }
+  ]
+}

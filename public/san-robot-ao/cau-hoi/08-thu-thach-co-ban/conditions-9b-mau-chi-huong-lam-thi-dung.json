@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Việc nào trong bài cần đọc cảm biến liên tục?",
+      "dung": "Chạy tới khi thấy ô lam",
+      "sai": [
+        "Chọn hướng theo màu ô đầu",
+        "Quay trái hoặc quay phải 90°",
+        "Đi thêm 10 cm vào giữa ô"
+      ],
+      "viSao": "Chọn hướng chỉ hỏi một lần. Còn ô lam ở đâu chưa biết, nên phải vừa chạy vừa nhìn."
+    },
+    {
+      "hoi": "Vì sao không dùng khối \"đi tới 50 cm\" thay cho \"chạy tới, chờ đến khi thấy lam\"?",
+      "dung": "Vì ô lam mỗi lượt cách robot một khoảng khác nhau",
+      "sai": [
+        "Vì khối \"đi tới\" không chạy được sau khi robot quay",
+        "Vì 50 cm dài hơn quãng đường tối đa của robot",
+        "Vì cảm biến màu bị tắt trong lúc khối \"đi tới\" chạy"
+      ],
+      "viSao": "Ô lam có thể ở 25, 50 hoặc 75 cm. Dừng theo số đo thì ở đâu cũng đúng, đó là điều khiển vòng kín."
+    },
+    {
+      "hoi": "Vừa thấy ô lam robot dừng ngay thì nó đứng ở đâu trong ô?",
+      "dung": "Gần mép ô, chưa tới giữa",
+      "sai": [
+        "Đúng ngay chính giữa ô",
+        "Đã đi qua khỏi hết ô",
+        "Còn cách mép ô 25 cm"
+      ],
+      "viSao": "Cảm biến thấy lam ngay khi chạm mép ô. Muốn đứng giữa ô 25 cm thì phải đi thêm khoảng nửa ô."
+    },
+    {
+      "hoi": "Có ba màu mà chương trình chỉ có khối \"nếu\" cho đỏ và xanh lá. Gặp ô vàng thì sao?",
+      "dung": "Không quay, robot đi thẳng như đề yêu cầu",
+      "sai": [
+        "Robot đứng yên vì không có lệnh cho màu vàng",
+        "Robot quay trái vì khối đầu tiên luôn được chạy",
+        "Robot quay phải rồi quay trái liên tục mãi"
+      ],
+      "viSao": "Cả hai điều kiện đều sai nên bỏ qua hết. Màu vàng vốn là đi thẳng nên không cần viết gì thêm."
+    }
+  ]
+}

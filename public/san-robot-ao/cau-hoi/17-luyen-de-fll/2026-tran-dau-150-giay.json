@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Nhiệm vụ được 30 điểm mất 20 giây và nhiệm vụ được 20 điểm mất 8 giây. Còn 25 giây, làm việc nào trước?",
+      "dung": "Việc 20 điểm, vì được 2,5 điểm mỗi giây",
+      "sai": [
+        "Việc 30 điểm, vì được 1,5 điểm mỗi giây",
+        "Việc 30 điểm, vì tổng số điểm lớn hơn",
+        "Việc nào cũng được, vì đủ giờ làm cả hai"
+      ],
+      "viSao": "20 : 8 = 2,5 lớn hơn 30 : 20 = 1,5. Cả hai cần 28 giây nên không đủ giờ làm hết."
+    },
+    {
+      "hoi": "Vì sao hạt giống thứ tư thường bị bỏ lại?",
+      "dung": "Ở xa trạm nên tốn nhiều giờ mà chỉ được 10 điểm",
+      "sai": [
+        "Nặng hơn ba hạt kia nên lồng của xe không kéo nổi",
+        "Lấy nó thì sẽ bị trừ 10 điểm theo luật của trận đấu",
+        "Nó nằm ngoài sân nên xe không được phép chạy tới"
+      ],
+      "viSao": "Bỏ bớt việc có điểm mỗi giây thấp cũng là chiến thuật."
+    },
+    {
+      "hoi": "Vì sao nên làm các việc theo một mạch từ trái sang phải?",
+      "dung": "Để không phải chạy ngược lại chỗ đã qua",
+      "sai": [
+        "Để bánh xe bên trái không bị mòn nhanh",
+        "Vì điểm của mỗi việc tăng dần sang phải",
+        "Vì xe chỉ chạy được theo chiều sang phải"
+      ],
+      "viSao": "Quãng đường là chi phí. Bớt đoạn chạy lại là có thêm giờ cho việc khác."
+    },
+    {
+      "hoi": "Tăng tốc độ xe lên 1,5 lần thì động năng tăng mấy lần?",
+      "dung": "2,25 lần",
+      "sai": [
+        "1,5 lần",
+        "3 lần",
+        "1,22 lần"
+      ],
+      "viSao": "1,5 × 1,5 = 2,25. Vì vậy phanh khó hơn và xe dễ lệch hơn."
+    }
+  ]
+}

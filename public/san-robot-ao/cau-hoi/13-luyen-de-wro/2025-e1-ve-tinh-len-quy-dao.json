@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vệ tinh xanh lá (quỹ đạo số 3) cần đẩy lên bao nhiêu?",
+      "dung": "66 cm",
+      "sai": [
+        "44 cm",
+        "88 cm",
+        "25 cm"
+      ],
+      "viSao": "22 × 3 = 66."
+    },
+    {
+      "hoi": "Đọc màu xong mà bậc vẫn bằng 0. Xe nên làm gì?",
+      "dung": "Bỏ qua, vì chỗ đỗ đó trống",
+      "sai": [
+        "Đẩy lên quỹ đạo thấp nhất",
+        "Dừng hẳn chương trình lại",
+        "Đọc màu lại cho tới khi thấy"
+      ],
+      "viSao": "Trước khi đọc đã đặt bậc = 0. Không màu nào làm nó đổi thì không có vệ tinh."
+    },
+    {
+      "hoi": "Vì sao vệ tinh không rơi xuống đất?",
+      "dung": "Nó bay ngang nhanh nên cứ rơi vòng quanh Trái Đất",
+      "sai": [
+        "Ở trên đó không còn trọng lực nào kéo nó xuống nữa",
+        "Động cơ của nó đẩy ngược lên trên suốt ngày đêm",
+        "Không khí loãng nâng nó lên giống như máy bay"
+      ],
+      "viSao": "Trọng lực vẫn kéo, nhưng mặt đất cong đi vừa đúng lúc nó rơi."
+    },
+    {
+      "hoi": "Vệ tinh ở quỹ đạo cao hơn thì bay thế nào?",
+      "dung": "Chậm hơn, vì trọng lực ở đó yếu hơn",
+      "sai": [
+        "Nhanh hơn, vì đường bay dài hơn nhiều",
+        "Nhanh như nhau ở mọi độ cao khác nhau",
+        "Đứng yên, vì ở đó không còn trọng lực"
+      ],
+      "viSao": "Ở 400 km khoảng 7,7 km/s, ở 35 786 km chỉ khoảng 3,1 km/s."
+    }
+  ]
+}

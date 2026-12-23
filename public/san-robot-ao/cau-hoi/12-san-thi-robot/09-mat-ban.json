@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Mắt dò line ra khỏi mép bàn thì số đo thế nào?",
+      "dung": "Tụt về gần 0",
+      "sai": [
+        "Tăng lên gần 100",
+        "Giữ nguyên trên 80",
+        "Nhảy lung tung"
+      ],
+      "viSao": "Bên dưới không còn mặt bàn để hắt hồng ngoại về, nên hầu như không có gì quay lại."
+    },
+    {
+      "hoi": "Tăng tốc độ gấp 3 thì đoạn phanh dài gấp mấy?",
+      "dung": "9 lần",
+      "sai": [
+        "3 lần",
+        "6 lần",
+        "1,5 lần"
+      ],
+      "viSao": "Đoạn phanh tỉ lệ với bình phương tốc độ: 3 × 3 = 9. Vì vậy gần mép bàn phải chạy chậm."
+    },
+    {
+      "hoi": "Vì sao lon rơi xuống mà xe vẫn đứng trên bàn?",
+      "dung": "Trọng tâm của lon ra ngoài mép, của xe thì chưa",
+      "sai": [
+        "Lon nhẹ hơn xe nên rơi trước, xe thì sẽ rơi sau",
+        "Lon tròn nên tự lăn đi, xe vuông nên đứng vững",
+        "Xe có nam châm hút vào mặt bàn nên không rơi"
+      ],
+      "viSao": "Một vật đổ khỏi mép khi trọng tâm vượt qua mép đỡ."
+    },
+    {
+      "hoi": "Vì sao không đo sẵn quãng đường tới mép rồi cho xe chạy đúng chừng đó?",
+      "dung": "Vì mỗi lượt xe xuất phát ở một chỗ khác",
+      "sai": [
+        "Vì bàn dài hơn quãng đường xe chạy được",
+        "Vì khối \"đi tới\" không chạy được trên bàn",
+        "Vì lon làm cho bánh xe quay nhanh hơn lên"
+      ],
+      "viSao": "Quãng đường cố định có thể thừa vài xentimét là rơi. Nhìn mép bàn bằng cảm biến thì lượt nào cũng đúng."
+    }
+  ]
+}

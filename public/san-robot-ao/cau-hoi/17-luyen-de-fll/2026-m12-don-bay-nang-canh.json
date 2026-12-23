@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Chỗ ấn cách trục 8 cm, đầu nâng cách trục 40 cm. Ấn xuống 1 cm thì đầu kia lên khoảng bao nhiêu?",
+      "dung": "5 cm",
+      "sai": [
+        "1 cm",
+        "0,2 cm",
+        "32 cm"
+      ],
+      "viSao": "Tay dài gấp 40 : 8 = 5 lần nên đi quãng dài gấp 5."
+    },
+    {
+      "hoi": "Đầu nâng đi xa gấp 4 lần chỗ ấn. Lực ấn phải thế nào so với trọng lượng cành?",
+      "dung": "Lớn gấp 4 lần",
+      "sai": [
+        "Nhỏ bằng một phần tư",
+        "Lớn bằng nhau",
+        "Lớn gấp 16 lần"
+      ],
+      "viSao": "F₁ × d₁ = F₂ × d₂. Được lợi về quãng đường thì thiệt về lực."
+    },
+    {
+      "hoi": "Đòn bẩy có tạo thêm năng lượng không?",
+      "dung": "Không, công ở hai đầu vẫn bằng nhau",
+      "sai": [
+        "Có, vì đầu kia lên cao hơn chỗ ấn xuống",
+        "Có, vì lực ở hai đầu không bằng nhau",
+        "Không, vì đầu kia luôn đứng yên một chỗ"
+      ],
+      "viSao": "Bỏ qua ma sát thì lực × quãng đường ở hai đầu bằng nhau."
+    },
+    {
+      "hoi": "Ấn cả ba đòn sâu 3 cm như đòn 1 thì sao?",
+      "dung": "Đòn 2 và 3 nâng cành quá cao, làm gãy cành",
+      "sai": [
+        "Cả ba cành đều lên đúng 6 cm như yêu cầu",
+        "Đòn 2 và 3 nâng cành quá thấp, chưa đủ chèn",
+        "Đòn 2 và 3 không nhúc nhích vì tay quá dài"
+      ],
+      "viSao": "Đòn 2 lên 3 × 3 = 9 cm, đòn 3 lên 3 × 4 = 12 cm, đều quá mức 7,2 cm."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Đầu nhọn của ngôi sao là 36°. Robot phải quay bao nhiêu ở đó?",
+      "dung": "144°",
+      "sai": [
+        "36°",
+        "72°",
+        "54°"
+      ],
+      "viSao": "180° − 36° = 144°. Đầu càng nhọn thì robot phải quay càng nhiều."
+    },
+    {
+      "hoi": "Vẽ xong ngôi sao, robot đã xoay người mấy vòng?",
+      "dung": "2 vòng",
+      "sai": [
+        "1 vòng",
+        "5 vòng",
+        "3 vòng"
+      ],
+      "viSao": "5 × 144° = 720° = 2 × 360°. Nét vẽ quấn quanh tâm ngôi sao hai lần."
+    },
+    {
+      "hoi": "Vì sao quy tắc \"tổng góc quay 360°\" không đúng với ngôi sao này?",
+      "dung": "Vì ngôi sao không phải đa giác lồi, nét vẽ tự cắt nhau",
+      "sai": [
+        "Vì các cạnh của ngôi sao dài hơn cạnh của lục giác",
+        "Vì ngôi sao có số cạnh lẻ còn lục giác có số cạnh chẵn",
+        "Vì robot vẽ ngôi sao mà không nhấc bút lên lần nào"
+      ],
+      "viSao": "Quy tắc đầy đủ: tổng góc quay bằng 360° nhân số vòng quấn quanh tâm. Ngũ giác đều cũng 5 cạnh mà vẫn chỉ 360°."
+    },
+    {
+      "hoi": "Trong chương trình lặp 5 lần, bạn đổi 144 thành 72. Robot vẽ ra gì?",
+      "dung": "Ngũ giác đều",
+      "sai": [
+        "Ngôi sao nhỏ hơn",
+        "Lục giác đều",
+        "Ngôi sao mười cánh"
+      ],
+      "viSao": "5 lần quay 72° cộng lại đúng 360°, đó là ngũ giác đều."
+    }
+  ]
+}

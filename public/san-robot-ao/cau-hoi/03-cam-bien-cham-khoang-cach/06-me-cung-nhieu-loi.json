@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Theo quy tắc bàn tay phải, ở mỗi ô robot thử các hướng theo thứ tự nào?",
+      "dung": "Phải, thẳng, trái, quay đầu",
+      "sai": [
+        "Thẳng, phải, trái, quay đầu",
+        "Trái, thẳng, phải, quay đầu",
+        "Phải, trái, thẳng, quay đầu"
+      ],
+      "viSao": "Thử bên phải trước thì robot luôn giữ được bức tường ở bên phải mình."
+    },
+    {
+      "hoi": "Đường ngắn nhất có 16 ô, robot dò bàn tay phải đi khoảng 40 ô. Vì sao dò đường lại dài hơn?",
+      "dung": "Vì robot không có bản đồ nên phải đi vào cả ngõ cụt",
+      "sai": [
+        "Vì robot đi chậm hơn nên phải qua nhiều ô hơn",
+        "Vì siêu âm đo sai nên robot đi lạc ra ngoài sân",
+        "Vì quy tắc bắt robot ghé đủ mọi ô trong mê cung"
+      ],
+      "viSao": "Dò đường chỉ biết ô trước mặt. Lập kế hoạch thì nhìn toàn cảnh nên bỏ qua được ngõ cụt."
+    },
+    {
+      "hoi": "Thuật toán duyệt theo lớp ghi số 0 ở ô xuất phát, ô kề ghi 1, tiếp theo ghi 2. Số ghi ở ô đích cho biết gì?",
+      "dung": "Số bước ít nhất để tới đích",
+      "sai": [
+        "Số con đường khác nhau tới đích",
+        "Số ngõ cụt có trong mê cung",
+        "Số lần robot phải rẽ trên đường"
+      ],
+      "viSao": "Mỗi lớp cách ô xuất phát thêm một bước, nên lần đầu chạm tới đích chính là theo đường ngắn nhất."
+    },
+    {
+      "hoi": "Ô rộng 40 cm. Có tường thì đo được khoảng 10 cm, lối trống thì từ 30 cm trở lên. Ngưỡng nào phân biệt tốt nhất?",
+      "dung": "20 cm",
+      "sai": [
+        "8 cm",
+        "40 cm",
+        "60 cm"
+      ],
+      "viSao": "Ngưỡng phải nằm giữa hai nhóm số, cách cả 10 lẫn 30 một khoảng. Số 8 không bao giờ thấy tường, số 40 thì coi lối trống là tường."
+    }
+  ]
+}

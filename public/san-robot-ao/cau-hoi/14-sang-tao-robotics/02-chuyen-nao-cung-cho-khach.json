@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vừa trả khách ở cột 2. Đón ai tiếp thì tiết kiệm nhất?",
+      "dung": "Người đang chờ ở chính cột 2",
+      "sai": [
+        "Người đang chờ ở cột 0",
+        "Người đứng gần bến xe nhất",
+        "Người muốn đi quãng ngắn nhất"
+      ],
+      "viSao": "Xe đang ở sẵn cột 2 nên không phải chạy không tải."
+    },
+    {
+      "hoi": "Sau bốn chuyến theo vòng khép kín, xe về đúng cột đầu. Phát biểu nào đúng?",
+      "dung": "Độ dời ngang bằng 0, quãng đường khác 0",
+      "sai": [
+        "Độ dời ngang khác 0, quãng đường bằng 0",
+        "Độ dời ngang và quãng đường đều bằng 0",
+        "Độ dời ngang luôn lớn hơn quãng đường"
+      ],
+      "viSao": "Độ dời chỉ so chỗ đầu với chỗ cuối, còn quãng đường cộng mọi đoạn đã chạy."
+    },
+    {
+      "hoi": "Khách ở cột 0 đi cột 3, ở cột 3 đi cột 1, ở cột 1 đi cột 2, ở cột 2 đi cột 0. Đi ngang tất cả bao nhiêu, biết cột cách nhau 40 cm?",
+      "dung": "320 cm",
+      "sai": [
+        "240 cm",
+        "160 cm",
+        "400 cm"
+      ],
+      "viSao": "3 + 2 + 1 + 2 = 8 khoảng, 8 × 40 = 320 cm."
+    },
+    {
+      "hoi": "Vì sao xe tải cố tìm hàng cho chiều về?",
+      "dung": "Chạy xe không cũng tốn nhiên liệu mà không được gì",
+      "sai": [
+        "Xe có hàng thì tốn ít nhiên liệu hơn khi chạy không",
+        "Chiều về luôn dài hơn chiều đi nên cần thêm tiền",
+        "Xe không chở hàng thì không được phép chạy về"
+      ],
+      "viSao": "Chạy không tải vẫn tốn thời gian và xăng, nên có hàng cho cả hai chiều là lợi nhất."
+    }
+  ]
+}

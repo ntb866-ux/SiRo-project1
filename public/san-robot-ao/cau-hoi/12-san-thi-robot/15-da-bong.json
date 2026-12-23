@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe đang ở giữa bóng và gôn. Đẩy bóng ngay thì sao?",
+      "dung": "Bóng lăn ra xa gôn",
+      "sai": [
+        "Bóng lăn vào gôn chậm hơn",
+        "Bóng đứng yên một chỗ",
+        "Bóng lăn ngang sang bên"
+      ],
+      "viSao": "Bóng đi theo hướng lực đẩy, mà lực đang hướng ngược phía gôn. Phải vòng ra sau bóng."
+    },
+    {
+      "hoi": "Bóng rời xe với tốc độ gấp đôi thì động năng gấp mấy?",
+      "dung": "4 lần",
+      "sai": [
+        "2 lần",
+        "8 lần",
+        "1 lần"
+      ],
+      "viSao": "Động năng là ½·m·v². Tốc độ gấp 2 thì v² gấp 4."
+    },
+    {
+      "hoi": "Xe đã dừng ở vạch đen. Vì sao bóng lăn chậm dần rồi mới dừng?",
+      "dung": "Vì có ma sát lăn và lực cản không khí",
+      "sai": [
+        "Vì lực đẩy của xe giảm dần theo thời gian",
+        "Vì quán tính của bóng bị dùng hết dần đi",
+        "Vì vạch đen kéo quả bóng ngược trở lại"
+      ],
+      "viSao": "Rời xe thì không còn lực đẩy. Quán tính không phải thứ bị tiêu hao, chính lực cản làm bóng chậm lại."
+    },
+    {
+      "hoi": "Vì sao thêm khối \"đợi 5 giây\" ở cuối chương trình?",
+      "dung": "Để bóng kịp lăn tới gôn trước khi chấm điểm",
+      "sai": [
+        "Để xe lấy đà cho cú sút lần thứ hai mạnh hơn",
+        "Để siêu âm đo lại khoảng cách tới gôn trống",
+        "Để động cơ nguội bớt trước khi xe quay về nhà"
+      ],
+      "viSao": "Chương trình hết là bài được chấm. Lúc xe vừa dừng thì bóng vẫn còn đang lăn."
+    }
+  ]
+}

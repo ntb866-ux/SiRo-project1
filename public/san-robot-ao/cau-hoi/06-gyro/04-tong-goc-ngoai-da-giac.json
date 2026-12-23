@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Đi hết một vòng quanh ngũ giác lồi, tổng các góc ngoài là bao nhiêu?",
+      "dung": "360°",
+      "sai": [
+        "540°",
+        "180°",
+        "1800°"
+      ],
+      "viSao": "Thân robot quay trọn một vòng, hình nào cũng vậy. Số 540° là tổng góc trong của ngũ giác."
+    },
+    {
+      "hoi": "Một góc trong của đa giác là 110°. Robot quay bao nhiêu ở đỉnh đó?",
+      "dung": "70°",
+      "sai": [
+        "110°",
+        "250°",
+        "90°"
+      ],
+      "viSao": "Góc ngoài = 180° − 110° = 70°."
+    },
+    {
+      "hoi": "Vì sao dừng ở 350° mà không chờ đúng 360°?",
+      "dung": "Xe lắc khi bám vạch nên có thể không đạt đúng 360°",
+      "sai": [
+        "Tổng góc ngoài của đa giác không đều chỉ có 350°",
+        "Gyro chỉ đo được các góc nhỏ hơn 360 độ mà thôi",
+        "Trạm xuất phát nằm trước đỉnh cuối cùng đúng 10°"
+      ],
+      "viSao": "Trước đỉnh cuối tổng mới khoảng 235° đến 280°, nên ngưỡng 350° không bị nhầm."
+    },
+    {
+      "hoi": "Lúc bám vạch xe lắc qua lắc lại. Vì sao góc quay cộng dồn vẫn gần đúng?",
+      "dung": "Phần quay trái và quay phải triệt tiêu nhau",
+      "sai": [
+        "Gyro bỏ qua mọi góc quay nhỏ hơn 10 độ",
+        "Xe lắc thì chỉ có bánh quay, thân đứng yên",
+        "Mỗi lần lắc gyro được tự đặt lại về số 0"
+      ],
+      "viSao": "Quay phải tính cộng, quay trái tính trừ. Còn lại là phần đổi hướng thật ở các đỉnh."
+    }
+  ]
+}

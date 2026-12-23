@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Ô thứ nhất trắng, ô thứ hai trắng. Mã là số mấy?",
+      "dung": "3",
+      "sai": [
+        "2",
+        "1",
+        "11"
+      ],
+      "viSao": "Trắng là 1: 1 × 2 + 1 = 3."
+    },
+    {
+      "hoi": "Mã là 01. Hộp sỏi phải đẩy lên bao nhiêu xentimét?",
+      "dung": "22 cm",
+      "sai": [
+        "44 cm",
+        "88 cm",
+        "10 cm"
+      ],
+      "viSao": "01 là số 1, quãng đẩy là 22 × 1 = 22 cm."
+    },
+    {
+      "hoi": "Nếu mỗi phố có ba ô gạch thì ghép được bao nhiêu mã khác nhau?",
+      "dung": "8 mã",
+      "sai": [
+        "6 mã",
+        "4 mã",
+        "9 mã"
+      ],
+      "viSao": "Mỗi ô có 2 khả năng: 2 × 2 × 2 = 8."
+    },
+    {
+      "hoi": "Rải sỏi lên đường băng giúp xe khỏi trượt vì sao?",
+      "dung": "Sỏi nhám làm tăng ma sát giữa lốp và đường",
+      "sai": [
+        "Sỏi nặng làm cho xe chạy chậm lại hẳn",
+        "Sỏi hút hết nước nên băng không còn nữa",
+        "Sỏi làm giảm ma sát nên lốp lăn dễ hơn"
+      ],
+      "viSao": "Băng trơn vì ma sát quá nhỏ. Hạt sỏi cứng găm vào mặt băng cho lốp bám."
+    }
+  ]
+}

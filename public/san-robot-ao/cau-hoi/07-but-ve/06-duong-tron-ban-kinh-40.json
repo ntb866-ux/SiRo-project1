@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vẽ đường tròn rẽ phải, bánh nào phải chạy nhanh hơn?",
+      "dung": "Bánh trái, vì nó ở phía ngoài",
+      "sai": [
+        "Bánh phải, vì nó ở phía trong",
+        "Hai bánh chạy nhanh bằng nhau",
+        "Bánh nào cũng được, miễn chênh nhau"
+      ],
+      "viSao": "Bánh ngoài vẽ đường tròn to hơn trong cùng thời gian nên phải nhanh hơn."
+    },
+    {
+      "hoi": "Thay 60 % và 45 % bằng 40 % và 30 %. Đường tròn thay đổi thế nào?",
+      "dung": "Vẫn cùng cỡ, chỉ vẽ chậm hơn",
+      "sai": [
+        "Nhỏ hơn vì tốc độ của xe giảm",
+        "Lớn hơn vì hai số gần nhau hơn",
+        "Thành hình bầu dục vì xe yếu đi"
+      ],
+      "viSao": "Tỉ số vẫn là 4 : 3 nên bán kính không đổi. Độ lớn chỉ quyết định thời gian."
+    },
+    {
+      "hoi": "Muốn vẽ đường tròn nhỏ hơn thì tỉ số tốc độ bánh ngoài : bánh trong phải thế nào?",
+      "dung": "Lớn hơn, chẳng hạn 2 : 1",
+      "sai": [
+        "Nhỏ hơn, chẳng hạn 1,1 : 1",
+        "Vẫn 4 : 3 nhưng chạy nhanh hơn",
+        "Đúng bằng 1 : 1"
+      ],
+      "viSao": "Hai bánh càng chênh nhau thì xe cua càng gắt. Tỉ số 1 : 1 là đi thẳng."
+    },
+    {
+      "hoi": "Vì sao dùng góc quay của gyro để biết lúc nào vẽ xong?",
+      "dung": "Đi hết đường tròn thì thân xe quay đúng 360°",
+      "sai": [
+        "Gyro đo được chiều dài của đường tròn đã vẽ",
+        "Gyro cho biết xe cách tâm bao nhiêu xentimét",
+        "Đường tròn nào cũng vẽ xong sau đúng 360 giây"
+      ],
+      "viSao": "Hướng xe luôn tiếp tuyến với đường tròn, nên về chỗ cũ thì cũng về hướng cũ, sau đúng một vòng quay."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Cá voi ở vòng 3. Xe đi 35 cm mỗi lần. Quãng về tới ô xuất phát là bao nhiêu?",
+      "dung": "105 cm",
+      "sai": [
+        "70 cm",
+        "140 cm",
+        "38 cm"
+      ],
+      "viSao": "35 × 3 = 105. Muốn vào giữa vùng ngắm thì đi thêm 20 cm nữa."
+    },
+    {
+      "hoi": "Vì sao phải dùng biến n?",
+      "dung": "Để nhớ đã đi mấy đoạn mà tính đường về",
+      "sai": [
+        "Để siêu âm đo được xa hơn ở mỗi vòng",
+        "Để vòng lặp luôn dừng sau đúng bốn lần",
+        "Để cá voi không bơi sang vòng tròn khác"
+      ],
+      "viSao": "Tìm thấy rồi mà không biết mình đã đi bao xa thì không về được."
+    },
+    {
+      "hoi": "Trong nước biển âm đi 1500 m/s. Tiếng vọng về sau 0,2 giây thì vật cách bao xa?",
+      "dung": "150 m",
+      "sai": [
+        "300 m",
+        "7500 m",
+        "75 m"
+      ],
+      "viSao": "1500 × 0,2 = 300 m là cả đi lẫn về, chia đôi được 150 m."
+    },
+    {
+      "hoi": "Điều kiện dừng là \"khoảng cách < 45\". Đổi thành \"< 80\" thì sao?",
+      "dung": "Xe dừng ngay lần đầu dù vòng đang trống",
+      "sai": [
+        "Xe đi qua luôn cá voi mà không dừng lại",
+        "Xe tìm đúng cá voi nhưng nhanh hơn trước",
+        "Xe không bao giờ thoát khỏi vòng lặp"
+      ],
+      "viSao": "Vòng trống đọc khoảng 74 cm, cũng nhỏ hơn 80 nên bị nhầm."
+    }
+  ]
+}

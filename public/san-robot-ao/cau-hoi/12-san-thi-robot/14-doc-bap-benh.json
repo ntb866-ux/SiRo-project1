@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe lên dốc 7° thì phần trọng lực kéo xe tụt bằng 12 % trọng lượng, dốc 11° thì bằng bao nhiêu?",
+      "dung": "Khoảng 19 %",
+      "sai": [
+        "Khoảng 11 %",
+        "Khoảng 12 %",
+        "Khoảng 50 %"
+      ],
+      "viSao": "sin 11° ≈ 0,19. Dốc càng đứng thì phần kéo tụt càng lớn."
+    },
+    {
+      "hoi": "Vì sao dùng ô đỏ để biết đã tới giữa sàn cầu thay cho đếm xentimét?",
+      "dung": "Vì chỗ xuất phát và độ dốc đổi sau mỗi lượt",
+      "sai": [
+        "Vì lên dốc thì bánh xe quay ngược chiều lại",
+        "Vì cảm biến màu đo được chiều cao của cầu",
+        "Vì khối \"đi tới\" không chạy được trên dốc"
+      ],
+      "viSao": "Quãng đường bánh lăn mỗi lượt một khác. Mốc màu thì luôn nằm đúng chỗ."
+    },
+    {
+      "hoi": "Tấm ván bập bênh lật sang bên kia khi nào?",
+      "dung": "Khi xe vừa đi qua trục của ván",
+      "sai": [
+        "Khi xe vừa lên tới đầu ván",
+        "Khi xe ra khỏi ván hoàn toàn",
+        "Khi xe dừng hẳn ở đầu ván"
+      ],
+      "viSao": "Qua trục thì mô-men của trọng lượng xe đổi chiều. Bập bênh là một đòn bẩy."
+    },
+    {
+      "hoi": "Vừa quay phải xong trên ô đỏ, quên khối \"đi tới 15\" rồi chờ thấy đỏ. Chuyện gì xảy ra?",
+      "dung": "Xe dừng ngay vì vẫn đang ở trên ô đỏ cũ",
+      "sai": [
+        "Xe chạy qua luôn ô đỏ ở đích mà không dừng",
+        "Xe rơi khỏi cầu vì chạy quá nhanh lúc đầu",
+        "Xe quay phải thêm một lần nữa ở chỗ cũ"
+      ],
+      "viSao": "Điều kiện \"thấy đỏ\" đúng ngay lập tức. Phải ra khỏi ô cũ rồi mới chờ ô mới."
+    }
+  ]
+}

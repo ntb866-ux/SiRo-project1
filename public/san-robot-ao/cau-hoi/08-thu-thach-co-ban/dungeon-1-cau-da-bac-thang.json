@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Robot quay lệch 5° rồi đi 50 cm trên cầu thì trượt ngang khoảng bao nhiêu?",
+      "dung": "4,4 cm",
+      "sai": [
+        "0,5 cm",
+        "25 cm",
+        "10 cm"
+      ],
+      "viSao": "50 × sin 5° ≈ 4,4 cm. Phiến chỉ rộng 25 cm nên lệch vài lần là rơi."
+    },
+    {
+      "hoi": "Hai bánh quay thế nào để robot đổi hướng mà gần như không rời chỗ?",
+      "dung": "Quay ngược chiều nhau, nhanh như nhau",
+      "sai": [
+        "Quay cùng chiều nhau, nhanh như nhau",
+        "Một bánh quay, một bánh lăn tự do",
+        "Quay cùng chiều, một nhanh một chậm"
+      ],
+      "viSao": "Khi đó tâm trục bánh đứng yên, chỉ hướng xe thay đổi."
+    },
+    {
+      "hoi": "Đường đi có 3 đoạn, mỗi đoạn 2 phiến 25 cm. Tổng quãng đường là bao nhiêu?",
+      "dung": "150 cm",
+      "sai": [
+        "75 cm",
+        "125 cm",
+        "50 cm"
+      ],
+      "viSao": "3 đoạn × 2 phiến × 25 cm = 150 cm."
+    },
+    {
+      "hoi": "Trong các lệnh \"phải 90, đi 50, trái 90, đi 50\", bạn đổi chỗ hai lệnh đầu. Chuyện gì xảy ra?",
+      "dung": "Robot đi 50 cm theo hướng cũ và rơi khỏi cầu",
+      "sai": [
+        "Robot vẫn tới đúng chỗ cũ vì đủ bốn lệnh",
+        "Robot đi đúng đường nhưng mất nhiều thời gian hơn",
+        "Robot đứng yên vì hai lệnh quay triệt tiêu nhau"
+      ],
+      "viSao": "Thứ tự lệnh quyết định đường đi. Đi trước khi quay là đi theo hướng khác hẳn."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe ở x = 25, cần tới x = −70. Độ dời là bao nhiêu?",
+      "dung": "−95 cm",
+      "sai": [
+        "95 cm",
+        "−45 cm",
+        "45 cm"
+      ],
+      "viSao": "−70 − 25 = −95. Dấu âm nghĩa là đi sang trái."
+    },
+    {
+      "hoi": "Danh sách X = [−70, −20, 25, 75], đánh số từ 0. Mục số 2 là số nào?",
+      "dung": "25",
+      "sai": [
+        "−20",
+        "75",
+        "−70"
+      ],
+      "viSao": "Mục 0 là −70, mục 1 là −20, mục 2 là 25."
+    },
+    {
+      "hoi": "Đổi sang một ngôi nhà khác, các phòng nằm chỗ khác. Phải sửa gì?",
+      "dung": "Chỉ sửa các số trong hai danh sách X và Y",
+      "sai": [
+        "Viết lại toàn bộ các khối quay và đi tới",
+        "Thêm một khối \"nếu\" cho mỗi phòng mới dời",
+        "Đổi vị trí gắn cảm biến màu ở đầu tay"
+      ],
+      "viSao": "Dữ liệu nằm riêng trong bảng nên phần lệnh giữ nguyên."
+    },
+    {
+      "hoi": "Vì sao đèn sợi đốt tốn điện hơn đèn LED cùng độ sáng?",
+      "dung": "Phần lớn điện năng biến thành nhiệt",
+      "sai": [
+        "Dây tóc phát ra ánh sáng quá mạnh",
+        "Dòng điện phải đi qua hai lần dây tóc",
+        "Bóng thủy tinh hút mất hết ánh sáng"
+      ],
+      "viSao": "Dây tóc phải nóng khoảng 2500 °C mới sáng. LED phát sáng trực tiếp nên ít tỏa nhiệt hơn."
+    }
+  ]
+}

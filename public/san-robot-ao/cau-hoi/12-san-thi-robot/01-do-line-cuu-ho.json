@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Dấu xanh nằm sau ngã tư, xe đi qua ngã tư mới gặp. Phải làm gì?",
+      "dung": "Bỏ qua, vì dấu dành cho chiều ngược lại",
+      "sai": [
+        "Quay lại ngã tư rồi rẽ theo phía của dấu",
+        "Dừng lại vì đó là dấu báo hiệu về đích",
+        "Rẽ ngay tại chỗ theo phía có dấu xanh"
+      ],
+      "viSao": "Giống biển chỉ đường ở bên kia ngã tư, là để cho người đi chiều ngược lại đọc."
+    },
+    {
+      "hoi": "Hai mắt dò line kẹp vạch ở giữa. Khi nào cả hai mắt cùng thấy đen?",
+      "dung": "Khi gặp vạch ngang của ngã tư",
+      "sai": [
+        "Khi xe lệch hẳn sang bên trái",
+        "Khi xe đi qua chỗ vạch bị đứt",
+        "Khi xe chạy đúng giữa vạch thẳng"
+      ],
+      "viSao": "Vạch rộng 2 cm, hai mắt cách nhau 4 cm, nên một vạch dọc không thể che cả hai."
+    },
+    {
+      "hoi": "Vì sao mắt dò line hồng ngoại không bị dấu xanh đánh lừa?",
+      "dung": "Mực xanh hắt hồng ngoại nhiều gần như nền trắng",
+      "sai": [
+        "Dấu xanh quá nhỏ nên mắt dò line không nhìn tới",
+        "Mắt dò line tự tắt khi cảm biến màu thấy xanh",
+        "Mực xanh hút hết hồng ngoại giống như vạch đen"
+      ],
+      "viSao": "Mắt thường thấy xanh sẫm, nhưng với hồng ngoại thì dấu vẫn sáng, nên không nhầm thành vạch."
+    },
+    {
+      "hoi": "Câu hỏi \"cả hai mắt cùng đen?\" phải đứng trước câu \"mắt trái đen?\". Nếu đảo lại thì sao?",
+      "dung": "Tới ngã tư xe chỉ rẽ trái theo vạch, không đọc dấu",
+      "sai": [
+        "Xe dừng lại ở ngã tư vì hai câu hỏi trùng nhau",
+        "Xe vẫn chạy đúng vì thứ tự câu hỏi không quan trọng",
+        "Xe đọc dấu xanh hai lần nên quay tới 180 độ"
+      ],
+      "viSao": "Ở ngã tư, \"mắt trái đen\" cũng đúng, nên nhánh đó chạy mất. Trường hợp đặc biệt phải hỏi trước."
+    }
+  ]
+}

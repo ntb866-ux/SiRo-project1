@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Món hàng dài 12 cm, băng chạy 16 cm/s. Món đó nằm trước cảm biến bao lâu?",
+      "dung": "0,75 giây",
+      "sai": [
+        "1,33 giây",
+        "0,5 giây",
+        "1,92 giây"
+      ],
+      "viSao": "t = s : v = 12 : 16 = 0,75 giây. Trong thời gian đó cảm biến đã đọc rất nhiều lần."
+    },
+    {
+      "hoi": "Thiếu khối \"chờ đến khi không thấy đỏ\" thì kết quả đếm ra sao?",
+      "dung": "Lớn hơn số hàng lỗi thật rất nhiều",
+      "sai": [
+        "Nhỏ hơn số hàng lỗi thật một món",
+        "Vẫn đúng vì mỗi món chỉ qua một lần",
+        "Luôn bằng 0 vì robot không kịp đếm"
+      ],
+      "viSao": "Một món nằm trước mắt đọc nửa giây, vòng lặp cộng thêm nhiều lần cho cùng một món."
+    },
+    {
+      "hoi": "Vì sao không thay khối chờ hết đỏ bằng \"chờ 1 giây\"?",
+      "dung": "Món dài bị đếm trùng, món ngắn đi sát nhau có thể bị sót",
+      "sai": [
+        "Vì robot đứng chờ 1 giây thì băng chuyền cũng dừng theo",
+        "Vì cảm biến màu tự tắt nếu phải chờ lâu hơn 1 giây",
+        "Vì tổng thời gian chờ sẽ vượt quá giây thứ 20 của bài"
+      ],
+      "viSao": "Độ dài món và khoảng cách giữa chúng thay đổi. Chờ theo sự kiện thì đúng với mọi trường hợp."
+    },
+    {
+      "hoi": "Trường hợp nào là đếm sự kiện, không phải đếm trạng thái?",
+      "dung": "Đếm số lần cửa chuyển từ đóng sang mở",
+      "sai": [
+        "Cứ mỗi giây ghi lại cửa đang đóng hay mở",
+        "Đo xem cửa đã mở được tổng cộng bao lâu",
+        "Xem ngay lúc này cửa đang đóng hay mở"
+      ],
+      "viSao": "Sự kiện là lúc trạng thái thay đổi. Mỗi lần mở cửa chỉ tính một, dù cửa mở lâu hay mau."
+    }
+  ]
+}

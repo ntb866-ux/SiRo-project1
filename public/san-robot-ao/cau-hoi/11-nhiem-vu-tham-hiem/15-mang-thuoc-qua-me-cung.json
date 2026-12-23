@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Đường qua mười ô dài 435 cm, đường lùi lại rồi vòng dưới dài 315 cm. Chọn đường nào và tiết kiệm bao nhiêu?",
+      "dung": "Đường vòng dưới, ngắn hơn 120 cm",
+      "sai": [
+        "Đường mười ô, ngắn hơn 120 cm",
+        "Đường vòng dưới, ngắn hơn 220 cm",
+        "Đường nào cũng được vì dài gần bằng nhau"
+      ],
+      "viSao": "435 − 315 = 120 cm. Phải đếm cả hai đường, đừng đoán theo cảm giác."
+    },
+    {
+      "hoi": "Hộp thuốc nằm trước trục bánh 15 cm. Cần đưa hộp tới chỗ cách trục bánh hiện tại 135 cm thì xe đi bao nhiêu?",
+      "dung": "120 cm",
+      "sai": [
+        "135 cm",
+        "150 cm",
+        "105 cm"
+      ],
+      "viSao": "Hộp đi trước xe 15 cm nên xe dừng sớm hơn: 135 − 15 = 120."
+    },
+    {
+      "hoi": "Vì sao phải quay ở giữa ô khi đang mang hộp?",
+      "dung": "Vì hộp quét một vòng tròn quanh xe, dễ quẹt tường",
+      "sai": [
+        "Vì nam châm chỉ hút chặt được ở ngay giữa mỗi ô",
+        "Vì ở giữa ô thì xe quay được nhanh hơn hai lần",
+        "Vì con quay chỉ đo góc đúng khi xe ở giữa ô"
+      ],
+      "viSao": "Hộp ở trước trục bánh hơn 15 cm. Quay ở sát tường thì hộp đập vào tường."
+    },
+    {
+      "hoi": "Tìm kiếm theo chiều rộng ghi số 0 ở ô đích rồi loang ra. Ô xuất phát mang số 6 nghĩa là gì?",
+      "dung": "Cần ít nhất 6 bước để tới đích",
+      "sai": [
+        "Có tất cả 6 đường đi tới đích",
+        "Ô xuất phát cách tường 6 bước",
+        "Robot phải rẽ 6 lần trên đường"
+      ],
+      "viSao": "Mỗi con số là số bước ít nhất từ ô đó về đích."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao pin A ở sát bến mà lấy lại tốn đường hơn?",
+      "dung": "Nó nằm trong ngõ cụt nên phải vào rồi quay ra",
+      "sai": [
+        "Nó nặng hơn pin B nên xe phải đi chậm hơn",
+        "Nó ở quá gần nên cảm biến không nhìn thấy",
+        "Nó nằm ngay trên đường tới trạm sạc"
+      ],
+      "viSao": "Vào ra ngõ cụt tốn thêm 56 cm, còn pin B nằm sẵn trên đường nên không tốn thêm."
+    },
+    {
+      "hoi": "Muốn so hai cách, phải cộng những chặng nào?",
+      "dung": "Bến tới pin, pin tới trạm, trạm về bến",
+      "sai": [
+        "Chỉ chặng từ bến tới viên pin",
+        "Chỉ chặng từ viên pin tới trạm sạc",
+        "Từ pin A tới pin B rồi về lại bến"
+      ],
+      "viSao": "Chỉ nhìn một chặng thì dễ chọn nhầm. Phải so tổng cả chuyến."
+    },
+    {
+      "hoi": "Trên phố ô vuông cạnh 45 cm, trạm ở phía đông 3 ô và phía bắc 1 ô. Đường ngắn nhất dài bao nhiêu nếu không có rào?",
+      "dung": "180 cm",
+      "sai": [
+        "135 cm",
+        "45 cm",
+        "142 cm"
+      ],
+      "viSao": "Xe chỉ đi theo phố: 3 + 1 = 4 cạnh, 4 × 45 = 180. Đường chim bay ngắn hơn nhưng không đi được."
+    },
+    {
+      "hoi": "Xe chạy đều với cùng lực cản, đường dài gấp 3 thì công cần để thắng lực cản gấp mấy?",
+      "dung": "Gấp 3",
+      "sai": [
+        "Gấp 9",
+        "Gấp 1,5",
+        "Không đổi"
+      ],
+      "viSao": "Công = lực × quãng đường, nên tỉ lệ thuận với quãng đường."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Từ mép nước tới bóng cọc đo được 20 cm. Sông rộng bao nhiêu?",
+      "dung": "60 cm",
+      "sai": [
+        "23 cm",
+        "50 cm",
+        "90 cm"
+      ],
+      "viSao": "Tam giác trên sông gấp 90 : 30 = 3 lần tam giác trên bờ, nên sông rộng 20 × 3 = 60 cm."
+    },
+    {
+      "hoi": "Vì sao đèn, cọc và bóng của cọc nằm trên một đường thẳng?",
+      "dung": "Vì ánh sáng truyền theo đường thẳng",
+      "sai": [
+        "Vì cọc đỏ hút ánh sáng của ngọn đèn",
+        "Vì mặt nước phản xạ ánh sáng tới cọc",
+        "Vì robot đi theo một đường thẳng khi đo"
+      ],
+      "viSao": "Phần ánh sáng bị cọc chặn để lại vùng tối ngay sau cọc, thẳng hàng với đèn."
+    },
+    {
+      "hoi": "Robot đo khoảng cách trên bờ lệch 2 cm. Bề rộng sông tính ra lệch bao nhiêu?",
+      "dung": "6 cm",
+      "sai": [
+        "2 cm",
+        "5 cm",
+        "1 cm"
+      ],
+      "viSao": "Kết quả đo được nhân 3 nên sai số cũng nhân 3. Vì vậy robot nên đi từng bước nhỏ."
+    },
+    {
+      "hoi": "Vì sao biến d bắt đầu bằng 15 mà không phải 0?",
+      "dung": "Vì lúc xuất phát robot đã cách mép nước 15 cm",
+      "sai": [
+        "Vì cọc đỏ được đặt cách ngọn đèn đúng 15 cm",
+        "Vì bóng của cọc luôn dài hơn 15 cm trên bờ",
+        "Vì mỗi bước đi của robot bị hụt đi 15 cm"
+      ],
+      "viSao": "Cạnh tam giác nhỏ tính từ mép nước. Quên 15 cm này thì sông tính ra hẹp hơn thật 45 cm."
+    }
+  ]
+}

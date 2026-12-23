@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Gặp cột đỏ, xe phải qua bên phải của cột. Lần quay đầu tiên khi né là gì?",
+      "dung": "Quay phải 90°",
+      "sai": [
+        "Quay trái 90°",
+        "Quay phải 180°",
+        "Không cần quay"
+      ],
+      "viSao": "Rẽ phải ra khỏi đường thẳng, vượt qua cột rồi mới vòng trở lại giữa đường."
+    },
+    {
+      "hoi": "Vì sao phải tới gần cột rồi mới đọc màu?",
+      "dung": "Ở xa, cột chỉ chiếm một phần chùm nhìn nên lẫn với nền",
+      "sai": [
+        "Ở xa, cột chưa có màu, tới gần thì cột mới đổi màu",
+        "Ở xa, siêu âm làm nhiễu nên cảm biến màu bị tắt đi",
+        "Ở gần, xe chạy nhanh hơn nên đọc màu được nhiều lần"
+      ],
+      "viSao": "Chùm nhìn loe ra như đèn pin. Tới gần thì cột chiếm phần lớn chùm sáng."
+    },
+    {
+      "hoi": "Ba bước mà xe tự lái nào cũng lặp lại là gì?",
+      "dung": "Cảm nhận, quyết định, hành động",
+      "sai": [
+        "Tăng tốc, giảm tốc, dừng hẳn",
+        "Quay trái, quay phải, đi thẳng",
+        "Hành động, cảm nhận, ghi nhớ"
+      ],
+      "viSao": "Cảm biến cho thông tin, chương trình chọn việc, động cơ thực hiện, rồi lại cảm nhận tiếp."
+    },
+    {
+      "hoi": "Cột và tường đều làm siêu âm báo gần. Trong bài này xe phân biệt nhờ đâu?",
+      "dung": "Nhờ thứ tự: trên mỗi cạnh luôn gặp cột trước, tường sau",
+      "sai": [
+        "Nhờ siêu âm: tường làm tiếng vang to hơn tiếng vang của cột",
+        "Nhờ con quay: gặp tường thì góc quay tự nhảy lên 90 độ",
+        "Nhờ tốc độ: xe tự chậm lại mỗi khi có tường ở phía trước"
+      ],
+      "viSao": "Sân có quy luật cố định nên chương trình biết mình đang ở bước nào."
+    }
+  ]
+}

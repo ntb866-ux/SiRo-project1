@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Tỉ lệ 1 : 2, người ở x = 120. Thẻ đặt ở x bằng bao nhiêu?",
+      "dung": "60",
+      "sai": [
+        "240",
+        "118",
+        "40"
+      ],
+      "viSao": "1 cm trên bản đồ ứng với 2 cm thật: 120 : 2 = 60."
+    },
+    {
+      "hoi": "Nếu bản đồ vẽ tỉ lệ 1 : 4 thì sửa chương trình thế nào?",
+      "dung": "Đổi p : 2 thành p : 4",
+      "sai": [
+        "Đổi p : 2 thành p × 4",
+        "Đổi số phòng từ 4 thành 8",
+        "Đổi ngưỡng 45 thành 90"
+      ],
+      "viSao": "Chỉ phép chia đổi theo tỉ lệ, mọi việc khác giữ nguyên."
+    },
+    {
+      "hoi": "Phòng trống đo 60 cm, có người đo 30 cm. Vì sao chọn ngưỡng 45?",
+      "dung": "Nằm chính giữa nên hai bên đều còn dư",
+      "sai": [
+        "Vì 45 là bề rộng đúng của mỗi phòng",
+        "Vì siêu âm chỉ đo được tới 45 cm thôi",
+        "Vì 45 là góc nhìn của cảm biến siêu âm"
+      ],
+      "viSao": "Số đo dao động vài xentimét thì vẫn không bị nhầm."
+    },
+    {
+      "hoi": "Có ba người gặp nạn và ba thẻ. Phần nào của chương trình phải viết lại?",
+      "dung": "Không phần nào, danh sách tự dài thêm",
+      "sai": [
+        "Phần đo, vì phải đi qua thêm một phòng",
+        "Phần đặt thẻ, vì phải thêm một khối \"nếu\"",
+        "Cả chương trình, vì tỉ lệ bản đồ đã đổi"
+      ],
+      "viSao": "\"Với mỗi p trong danh sách\" chạy đủ bấy nhiêu mục, có mấy người cũng được."
+    }
+  ]
+}

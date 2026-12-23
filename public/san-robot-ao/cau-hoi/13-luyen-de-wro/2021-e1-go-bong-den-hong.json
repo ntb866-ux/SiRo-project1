@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao lệnh \"sang ổ kế tiếp\" đặt sau khối \"nếu … không thì\", không đặt bên trong?",
+      "dung": "Vì bóng đỏ hay vàng thì cũng phải sang ổ kế",
+      "sai": [
+        "Vì khối \"nếu\" không chứa được lệnh quay",
+        "Vì chỉ khi gặp bóng đỏ thì mới sang ổ kế",
+        "Vì xe phải nghỉ một chút trước khi quay"
+      ],
+      "viSao": "Việc nào cả hai nhánh đều cần thì viết một lần ở ngoài."
+    },
+    {
+      "hoi": "Vật vàng và vật đỏ khác nhau ở phần ánh sáng nào dội về cảm biến?",
+      "dung": "Vật vàng dội thêm nhiều ánh sáng lục",
+      "sai": [
+        "Vật vàng dội thêm nhiều ánh sáng lam",
+        "Vật vàng không dội ánh sáng đỏ nào",
+        "Vật đỏ dội cả ba phần mạnh như nhau"
+      ],
+      "viSao": "Vàng phản xạ cả đỏ lẫn lục. Đỏ chỉ phản xạ mạnh phần đỏ."
+    },
+    {
+      "hoi": "Thay đèn sợi đốt 60 W bằng LED 9 W cùng độ sáng. Mỗi giờ bớt được bao nhiêu điện năng?",
+      "dung": "51 Wh",
+      "sai": [
+        "69 Wh",
+        "9 Wh",
+        "6,7 Wh"
+      ],
+      "viSao": "60 − 9 = 51 W, thắp 1 giờ là bớt 51 Wh."
+    },
+    {
+      "hoi": "Hàng đèn có thêm bốn ổ, vẫn cách nhau 25 cm. Sửa gì?",
+      "dung": "Đổi \"lặp 6 lần\" thành \"lặp 10 lần\"",
+      "sai": [
+        "Đổi 25 cm thành 100 cm",
+        "Chép thêm bốn đoạn chương trình",
+        "Đổi 24 cm thành 28 cm"
+      ],
+      "viSao": "Sáu ổ cũ cộng bốn ổ mới là 10. Các bước ở mỗi ổ không đổi."
+    }
+  ]
+}

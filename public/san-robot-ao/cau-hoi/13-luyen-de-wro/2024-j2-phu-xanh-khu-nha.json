@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao phải đóng cửa trượt sau cùng?",
+      "dung": "Đóng trước thì chậu cây không vào nhà được",
+      "sai": [
+        "Đóng trước thì cửa sẽ tự mở ra trở lại",
+        "Đóng sau thì cửa trượt nhẹ hơn lúc đầu",
+        "Đóng sau thì được cộng gấp đôi số điểm"
+      ],
+      "viSao": "Việc \"cây ở trong nhà\" phải xong thì mới làm được việc \"đóng cửa\"."
+    },
+    {
+      "hoi": "Thêm một sân cách 65 cm. Xe đi quãng bao nhiêu để đặt chậu (mũi 13 cm, nửa chậu 2,5 cm)?",
+      "dung": "49,5 cm",
+      "sai": [
+        "65 cm",
+        "52 cm",
+        "80,5 cm"
+      ],
+      "viSao": "65 − 13 − 2,5 = 49,5."
+    },
+    {
+      "hoi": "Đẩy lệch sang một bên của đầu cửa trượt thì sao?",
+      "dung": "Lực sinh mômen làm cửa xoay ngang",
+      "sai": [
+        "Cửa trượt thẳng nhưng nhanh hơn",
+        "Cửa nhẹ đi nên dễ đóng kín hơn",
+        "Cửa đứng yên dù đẩy mạnh tới đâu"
+      ],
+      "viSao": "Đường của lực không qua trọng tâm nên có cánh tay đòn làm cửa quay."
+    },
+    {
+      "hoi": "Lá thoát 10 gam nước, mỗi gam lấy khoảng 2400 J. Lấy đi bao nhiêu nhiệt?",
+      "dung": "24 000 J",
+      "sai": [
+        "240 J",
+        "2410 J",
+        "240 000 J"
+      ],
+      "viSao": "10 × 2400 = 24 000 J."
+    }
+  ]
+}
