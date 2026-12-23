@@ -9,13 +9,14 @@
 // Nạp sau code-mau.js.
 (function() {
   const CM = SRA.codeMau;
-  const KHOA = 'sanRobotAo.xeBai.v1';      // { mã bài: { kieu: 'mau' | 'tu', xe: cấu hình lắp, dung: đang dùng xe này } }
+  const KHOA = 'sanRobotAo.xeBai.v1';      // { mã bài: { kieu: 'mau' | 'tu', xe: cấu hình lắp, dung: đang dùng xe này, nho } }
   const XE_TRONG = { banh: 'thuong', sa: [], duoi: [], tren: [], gam: [], but: false, co: null };
   const L = SRALinhKien;
   const thamSo = new URLSearchParams(location.search);
   const boQua = thamSo.get('xe') == 'mau' || thamSo.get('chonXe') == '0';
 
   let kieu = 'mau';          // xe trên sân bắt đầu từ robot mẫu hay từ xe trống
+  let nho = {};              // xe gần nhất của từng kiểu { mau, tu }: đổi qua lại trong bảng lắp ráp không mất xe
   let anhMau = null, $hop = null, traLai = null, khoaVe = null;
 
   // ---------- Lưu xe của từng bài ----------
@@ -42,7 +43,14 @@
     // Bảng lắp ráp gọi sau mỗi lần đổi xe
     luu: function(c) {
       if (giong(c, CM.xeMau())) ngungDungXeLuu();
-      else ghi({ kieu: kieu, xe: c, dung: true });
+      else ghi({ kieu: kieu, xe: c, dung: true, nho: nho });
+    },
+    kieu: () => kieu,
+    // Bảng lắp ráp đổi giữa "lắp thêm vào robot mẫu" và "lắp robot từ đầu": cất xe đang lắp, trả về xe của kiểu mới
+    doiKieu: function(k, xeDangLap) {
+      nho[kieu] = xeDangLap;
+      kieu = k;
+      return chuan(nho[k] || (k == 'tu' ? XE_TRONG : CM.xeMau()));
     },
     // 'mau': đúng robot mẫu, 'sua': robot mẫu đã sửa, 'tu': xe tự lắp
     trangThai: function() { return giong(xeDangDung(), CM.xeMau()) ? 'mau' : kieu == 'tu' ? 'tu' : 'sua'; },
@@ -52,6 +60,7 @@
   // ---------- Đổi xe ----------
   const dangChay = () => typeof skulpt != 'undefined' && skulpt.running;
   function dungXe(k, xe) {
+    nho[kieu] = xeDangDung();
     kieu = k;
     return CM.lapXe(xe).then(capNhat);
   }
@@ -65,6 +74,7 @@
   CM.napLaiXe = function() {
     if (dangChay()) return Promise.resolve();
     ngungDungXeLuu();
+    nho[kieu] = xeDangDung();
     kieu = 'mau';
     return napLaiGoc.apply(this, arguments).then(capNhat);
   };
@@ -217,6 +227,8 @@
   let napBaiGoc = SRA.napBai;
   SRA.napBai = async function() {
     await napBaiGoc.apply(this, arguments);
+    let b = docLuu();
+    nho = b ? Object.assign({}, b.nho, { [b.kieu]: b.xe }) : {};
     let $muc = $('#sraKhung .sra-code-mau');
     $muc.on('click', '.sra-mo-lap-rap', function() { if (!dangChay()) SRABangLapRap.mo(); });
     $muc.on('click', '.sra-doi-xe', function() { mo(false); });

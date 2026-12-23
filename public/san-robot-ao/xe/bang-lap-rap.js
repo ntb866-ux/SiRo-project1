@@ -1409,6 +1409,14 @@ var SRABangLapRap = new function() {
       let chon = (this.getAttribute('data-xem') == 'gam') == xemGam;
       this.classList.toggle('chon', chon); this.setAttribute('aria-checked', chon ? 'true' : 'false');
     });
+    if (xeBai()) {
+      let kieu = xeBai().kieu();
+      $bang.find('[data-kieu]').each(function() {
+        let chon = this.getAttribute('data-kieu') == kieu;
+        this.classList.toggle('chon', chon); this.setAttribute('aria-checked', chon ? 'true' : 'false');
+      });
+      $bang.find('.sra-lr-mac-dinh').toggle(kieu == 'mau');
+    }
     $bang.find('.sra-lr-hoan-tac').prop('disabled', !lichSu.length);
     $bang.find('.sra-lr-lam-lai').prop('disabled', !lamLai.length);
     $bang.find('.sra-lr-xoa-chon').prop('disabled', !chon);
@@ -1719,6 +1727,18 @@ var SRABangLapRap = new function() {
     if (ev.key == 'Enter' || ev.key == ' ') { ev.preventDefault(); dangCam = { loai: loai, tu: khoa }; veLai(loiCam({ loai: loai, tu: khoa })); }
   }
 
+  // Trong bài: đổi giữa lắp thêm vào robot mẫu và lắp từ xe trống. Mỗi bên giữ nguyên xe của nó, nên hoàn tác bắt đầu lại từ đây.
+  function doiKieu(k) {
+    if (k == xeBai().kieu()) return;
+    self.cauHinh = xeBai().doiKieu(k, self.cauHinh);
+    lichSu = []; lamLai = []; chon = null; dangCam = null;
+    luu(self.cauHinh);
+    veLai(k == 'mau' ? T('Đây là robot mẫu của bài. Kéo thêm cảm biến từ khay vào xe.', 'This is the lesson sample robot. Drag more sensors from the tray onto it.')
+      : tongMoDun(self.cauHinh) ? T('Đây là xe bạn đang tự lắp. Muốn bắt đầu lại thì bấm "Tháo hết cảm biến".', 'This is the car you were building. To start over, press "Remove all sensors".')
+      : T('Xe trống: khung, hai bánh và mạch chủ. Kéo cảm biến từ khay vào xe.', 'Bare car: frame, two wheels and main board. Drag sensors from the tray onto it.'));
+    henDungLai();
+  }
+
   // ---------- Dựng lại xe 3D ----------
   let dangHen = false;
   function henDungLai() {
@@ -1907,7 +1927,10 @@ var SRABangLapRap = new function() {
       lichSu = []; lamLai = []; chon = null;
       $bang = $(
         '<section class="sra-lr-bang" aria-label="' + T('Bảng lắp ráp xe', 'Car builder') + '">' +
-          '<header><h2>' + T('Lắp ráp xe', 'Build car') + '</h2><span class="sra-lr-so-o"></span><button type="button" class="sra-lr-dong" aria-label="' + T('Đóng bảng lắp ráp', 'Close car builder') + '">&times;</button></header>' +
+          '<header><h2>' + T('Lắp ráp xe', 'Build car') + '</h2>' +
+            (xeBai() ? '<div class="sra-lr-che-do sra-lr-kieu" role="radiogroup" aria-label="' + T('Lắp từ robot nào', 'Which robot to build from') + '">' +
+              '<button type="button" role="radio" data-kieu="mau">' + T('Lắp thêm vào robot mẫu', 'Add to sample robot') + '</button><button type="button" role="radio" data-kieu="tu">' + T('Lắp robot từ đầu', 'Build from scratch') + '</button></div>' : '') +
+            '<span class="sra-lr-so-o"></span><button type="button" class="sra-lr-dong" aria-label="' + T('Đóng bảng lắp ráp', 'Close car builder') + '">&times;</button></header>' +
           '<div class="sra-lr-cong-cu" role="toolbar" aria-label="' + T('Thanh công cụ lắp ráp', 'Builder toolbar') + '">' +
             '<button type="button" class="sra-lr-hoan-tac" title="' + T('Hoàn tác (Ctrl+Z)', 'Undo (Ctrl+Z)') + '" aria-label="' + T('Hoàn tác', 'Undo') + '">↶</button>' +
             '<button type="button" class="sra-lr-lam-lai" title="' + T('Làm lại (Ctrl+Y)', 'Redo (Ctrl+Y)') + '" aria-label="' + T('Làm lại', 'Redo') + '">↷</button>' +
@@ -1963,6 +1986,7 @@ var SRABangLapRap = new function() {
       $bang.on('keydown', phim);
       $bang.on('dragstart', (e) => e.preventDefault());
       $bang.find('.sra-lr-dong').on('click', self.dong);
+      $bang.find('.sra-lr-kieu').on('click', '[data-kieu]', function() { doiKieu(this.getAttribute('data-kieu')); });
       $bang.find('.sra-lr-che-do').on('click', '[data-xem]', function() { self.xemGam(this.getAttribute('data-xem') == 'gam'); });
       $bang.find('.sra-lr-mac-dinh').on('click', function() {
         if (xeBai()) {
