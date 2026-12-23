@@ -1,12 +1,12 @@
 [
-  {"bai": "02-vong-lap/03-go-loi-xe-tuoi-hoa", "a": -90, "b": 25, "r": 205, "t": [0, -4], "xe": {"x": -14, "y": -25, "goc": 45}},
-  {"bai": "01-di-chuyen/06-dua-bao-duong-ngan-nhat", "a": -75, "b": 38, "r": 205, "t": [0, -6]},
-  {"bai": "01-di-chuyen/07-tau-ve-cang-canh-huyen", "a": -90, "b": 42, "r": 185, "t": [0, 2], "xe": {"x": 5, "y": 0, "goc": 217}},
-  {"bai": "03-hieu-chinh/06-chay-theo-do-thi", "a": -90, "b": 20, "r": 285, "t": [4, -6], "xe": {"x": 90, "y": -10, "goc": 0}},
-  {"bai": "07-but-ve/07-khoi-ve-da-giac", "a": -90, "b": 28, "r": 215, "t": [-4, 2]},
-  {"bai": "03-cam-bien-mau/10-so-nha-nhi-phan", "ban": 0, "a": -88, "b": 38, "r": 235, "t": [-30, 0]},
-  {"bai": "03-cam-bien-mau/11-the-lenh-mau", "ban": 1, "a": -75, "b": 38, "r": 190, "t": [8, -46]},
-  {"bai": "03-cam-bien-cham-khoang-cach/10-dung-giua-phong", "ban": 0, "a": -75, "b": 34, "r": 200, "t": [-17, 18]},
-  {"bai": "03-cam-bien-cham-khoang-cach/11-sung-ban-toc-do", "ban": 0, "a": -65, "b": 42, "r": 195, "t": [-38, -24]},
-  {"bai": "03-cam-bien-cham-khoang-cach/12-do-chu-ki-con-lac", "ban": 1, "a": -80, "b": 40, "r": 205, "t": [-20, -18]}
+  {"bai": "02-vong-lap/03-go-loi-xe-tuoi-hoa", "xe": {"x": -14, "y": -25, "goc": 45}, "nhin": [0, -4], "kieu": 2},
+  {"bai": "01-di-chuyen/06-dua-bao-duong-ngan-nhat", "nhin": [0, -6]},
+  {"bai": "01-di-chuyen/07-tau-ve-cang-canh-huyen", "xe": {"x": 5, "y": 0, "goc": 217}, "nhin": [0, 2], "kieu": 2},
+  {"bai": "03-hieu-chinh/06-chay-theo-do-thi", "xe": {"x": 90, "y": -10, "goc": 0}, "nhin": [4, -6], "kieu": 2},
+  {"bai": "07-but-ve/07-khoi-ve-da-giac", "nhin": [-4, 2], "kieu": 2},
+  {"bai": "03-cam-bien-mau/10-so-nha-nhi-phan", "ban": 0, "nhin": [-30, 0], "kieu": 2},
+  {"bai": "03-cam-bien-mau/11-the-lenh-mau", "ban": 1, "nhin": [8, -46]},
+  {"bai": "03-cam-bien-cham-khoang-cach/10-dung-giua-phong", "ban": 0, "nhin": [-17, 18], "kieu": 2},
+  {"bai": "03-cam-bien-cham-khoang-cach/11-sung-ban-toc-do", "ban": 0, "nhin": [-38, -24], "kieu": 2},
+  {"bai": "03-cam-bien-cham-khoang-cach/12-do-chu-ki-con-lac", "ban": 1, "nhin": [-20, -18], "kieu": 3}
 ]

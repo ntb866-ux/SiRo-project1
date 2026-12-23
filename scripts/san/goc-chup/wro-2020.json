@@ -1,6 +1,6 @@
 [
-  {"bai": "13-luyen-de-wro/2020-e1-day-cay-do", "ban": 1, "a": -80, "b": 42, "r": 170, "t": [10, 0], "xe": {"x": 36, "y": -30, "goc": 0}},
-  {"bai": "13-luyen-de-wro/2020-e2-giao-hang-cuu-tro", "ban": 0, "a": -90, "b": 36, "r": 205, "t": [0, -2], "xe": {"x": -20, "y": 4, "goc": 0}},
-  {"bai": "13-luyen-de-wro/2020-j1-doc-ma-don-tuyet", "ban": 0, "a": -90, "b": 38, "r": 220, "t": [-6, 0], "xe": {"x": -60, "y": -34, "goc": 0}},
-  {"bai": "13-luyen-de-wro/2020-j2-keo-xe-mac-ket", "ban": 0, "a": -85, "b": 40, "r": 195, "t": [-12, -2], "xe": {"x": -20, "y": 14, "goc": 0}}
+  {"bai": "13-luyen-de-wro/2020-e1-day-cay-do", "ban": 1, "xe": {"x": 36, "y": -30, "goc": 0}, "nhin": [10, 0]},
+  {"bai": "13-luyen-de-wro/2020-e2-giao-hang-cuu-tro", "ban": 0, "xe": {"x": -20, "y": 4, "goc": 0}, "nhin": [0, -2], "kieu": 1},
+  {"bai": "13-luyen-de-wro/2020-j1-doc-ma-don-tuyet", "ban": 0, "xe": {"x": -60, "y": -34, "goc": 0}, "nhin": [-6, 0], "kieu": 1},
+  {"bai": "13-luyen-de-wro/2020-j2-keo-xe-mac-ket", "ban": 0, "xe": {"x": -20, "y": 14, "goc": 0}, "nhin": [-12, -2], "kieu": 1}
 ]

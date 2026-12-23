@@ -1,6 +1,6 @@
 [
-  {"bai": "11-nhiem-vu-tham-hiem/07-xe-thang-nghe-nut-bam", "ban": 0, "a": -130, "b": 58, "r": 125, "t": [6, -22], "xe": {"x": 0, "y": -42, "goc": 0}},
-  {"bai": "11-nhiem-vu-tham-hiem/08-robot-nho-nguoi-giup", "ban": 0, "a": -65, "b": 45, "r": 150, "t": [0, -28], "xe": {"x": 0, "y": -72, "goc": 0}},
-  {"bai": "11-nhiem-vu-tham-hiem/09-xe-don-duong", "ban": 0, "a": -75, "b": 42, "r": 175, "t": [0, -14], "xe": {"x": 0, "y": -72, "goc": 0}},
-  {"bai": "11-nhiem-vu-tham-hiem/10-vong-qua-mieng-nui-lua", "ban": 3, "a": -80, "b": 38, "r": 250, "t": [0, -2], "xe": {"x": 0, "y": -90, "goc": -20}}
+  {"bai": "11-nhiem-vu-tham-hiem/07-xe-thang-nghe-nut-bam", "ban": 0, "xe": {"x": 0, "y": -42, "goc": 0}, "nhin": [6, -22]},
+  {"bai": "11-nhiem-vu-tham-hiem/08-robot-nho-nguoi-giup", "ban": 0, "xe": {"x": 0, "y": -72, "goc": 0}, "nhin": [0, -28]},
+  {"bai": "11-nhiem-vu-tham-hiem/09-xe-don-duong", "ban": 0, "xe": {"x": 0, "y": -72, "goc": 0}, "nhin": [0, -14]},
+  {"bai": "11-nhiem-vu-tham-hiem/10-vong-qua-mieng-nui-lua", "ban": 3, "xe": {"x": 0, "y": -90, "goc": -20}, "nhin": [0, -2]}
 ]

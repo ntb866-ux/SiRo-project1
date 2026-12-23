@@ -80,16 +80,25 @@
     });
   }
 
-  // Nội dung thẻ của một bài: số thứ tự, tên, sao, ảnh; khoa = true thì chưa mở được
+  // Bài chưa có ảnh thẻ (scripts/san/chup-thumb-bai.js): dùng tạm anhBai của tệp bài, không có nữa thì để khung trống
+  document.getElementById('danhSach').addEventListener('error', function(e) {
+    let anh = e.target, duPhong = anh.getAttribute && anh.getAttribute('data-du-phong');
+    if (anh.tagName != 'IMG') return;
+    anh.removeAttribute('data-du-phong');
+    if (duPhong) anh.src = duPhong;
+    else anh.remove();
+  }, true);
+
+  // Nội dung thẻ của một bài: ảnh, số thứ tự, tên, sao; khoa = true thì chưa mở được
   function ruotThe(so, id, d, td, khoa) {
     let ch = td.cauHoi;
-    return '<div class="so">' + so + '</div>' +
+    return '<div class="khung-anh"><img src="anh-bai/' + an(id) + '.jpg" data-du-phong="' + an(d.anhBai) + '" alt="" width="480" height="270" loading="lazy">' +
+      '<div class="so">' + so + '</div></div>' +
       '<div class="chu"><div class="ten">' + an(en && d.tieuDeEn || d.tieuDe) + '</div>' + SRALocBai.dongNhan(id) +
       (khoa ? '<div class="phu">🔒 ' + sraT('Đạt ít nhất 1 sao ở bài trước để mở', 'Earn at least 1 star in the previous lesson to unlock') + '</div>'
             : '<div class="phu">' + sao(td.sao || 0) + (td.soLanChay ? ' · ' + td.soLanChay + sraT(' lần chạy', td.soLanChay == 1 ? ' run' : ' runs') : '') + '</div>' +
               (ch ? '<div class="phu">' + sraT('Câu hỏi: đúng ', 'Questions: ') + ch.dung + ' / ' + ch.tong + '</div>' : '')) +
-      '</div>' +
-      (d.anhBai ? '<img class="anh-bai" src="' + an(d.anhBai) + '" alt="" width="84" height="84" loading="lazy">' : '');
+      '</div>';
   }
 
   function theLoi(so, id) {

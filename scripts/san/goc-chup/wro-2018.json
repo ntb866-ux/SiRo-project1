@@ -1,6 +1,6 @@
 [
-  {"bai": "13-luyen-de-wro/2018-e1-chon-qua-chin", "ban": 0, "a": -65, "b": 46, "r": 175, "t": [-22, 4], "xe": {"x": -18, "y": 6, "goc": 0}},
-  {"bai": "13-luyen-de-wro/2018-e2-thuc-an-dung-noi", "ban": 0, "a": -80, "b": 36, "r": 205, "t": [0, -4], "xe": {"x": 0, "y": 0, "goc": 60}},
-  {"bai": "13-luyen-de-wro/2018-j1-gieo-theo-du-lieu-dat", "ban": 1, "a": -150, "b": 48, "r": 185, "t": [-10, -2], "xe": {"x": -48, "y": 0, "goc": 90}},
-  {"bai": "13-luyen-de-wro/2018-j2-cho-cay-tranh-rao", "ban": 0, "a": -115, "b": 42, "r": 205, "t": [-25, 0], "xe": {"x": -60, "y": -20, "goc": 45}}
+  {"bai": "13-luyen-de-wro/2018-e1-chon-qua-chin", "ban": 0, "xe": {"x": -18, "y": 6, "goc": 0}, "nhin": [-22, 4], "kieu": 1},
+  {"bai": "13-luyen-de-wro/2018-e2-thuc-an-dung-noi", "ban": 0, "xe": {"x": 0, "y": 0, "goc": 60}, "nhin": [0, -4]},
+  {"bai": "13-luyen-de-wro/2018-j1-gieo-theo-du-lieu-dat", "ban": 1, "xe": {"x": -48, "y": 0, "goc": 90}, "nhin": [-10, -2], "kieu": 1},
+  {"bai": "13-luyen-de-wro/2018-j2-cho-cay-tranh-rao", "ban": 0, "xe": {"x": -60, "y": -20, "goc": 45}, "nhin": [-25, 0], "kieu": 1}
 ]

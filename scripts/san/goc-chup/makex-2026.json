@@ -1,7 +1,7 @@
 [
-  {"bai": "16-luyen-de-makex/2026-i1-phat-vong-tu-chong", "a": -80, "b": 36, "r": 185, "t": [0, -4], "xe": {"x": 0, "y": 4, "goc": 0}},
-  {"bai": "16-luyen-de-makex/2026-i2-giai-ma-dia-chi", "ban": 0, "a": -90, "b": 34, "r": 205, "t": [0, -2], "xe": {"x": -20, "y": 4, "goc": 0}},
-  {"bai": "16-luyen-de-makex/2026-s1-quay-kim-giai-ma", "ban": 0, "a": -80, "b": 38, "r": 145, "t": [0, 0]},
-  {"bai": "16-luyen-de-makex/2026-s2-doi-cho-khoi-du-lieu", "a": -90, "b": 40, "r": 205, "t": [0, 0], "xe": {"x": -30, "y": -14, "goc": 0}},
-  {"bai": "16-luyen-de-makex/2026-x1-ba-muoi-giay-tu-dong", "a": -80, "b": 34, "r": 285, "t": [0, -2]}
+  {"bai": "16-luyen-de-makex/2026-i1-phat-vong-tu-chong", "xe": {"x": 0, "y": 4, "goc": 0}, "nhin": [0, -4]},
+  {"bai": "16-luyen-de-makex/2026-i2-giai-ma-dia-chi", "ban": 0, "xe": {"x": -20, "y": 4, "goc": 0}, "nhin": [0, -2], "kieu": 1},
+  {"bai": "16-luyen-de-makex/2026-s1-quay-kim-giai-ma", "ban": 0, "nhin": [0, 0], "kieu": 1},
+  {"bai": "16-luyen-de-makex/2026-s2-doi-cho-khoi-du-lieu", "xe": {"x": -30, "y": -14, "goc": 0}, "nhin": [0, 0], "kieu": 1},
+  {"bai": "16-luyen-de-makex/2026-x1-ba-muoi-giay-tu-dong", "nhin": [0, -2], "kieu": 1}
 ]
