@@ -13,12 +13,13 @@ const NHAN = require('../../public/san-robot-ao/core/nhan-bai.js');
 // Lệnh trong code mẫu (viết gọn, xem core/code-mau.js) → kĩ năng
 const LENH = {
   lap: 'lap', lapDen: 'lap', lapMai: 'lap', moi: 'lap', neu: 'reNhanh', datBien: 'bien', dinhNghia: 'khoiRieng',
+  conLan: 'mangVat', thaHop: 'mangVat',
   dsMoi: 'danhSach', dsLap: 'danhSach',
   cham: 'cham', nut: 'cham', kc: 'khoangCach', mau: 'mau', sang: 'mau', camera: 'mau', sangPhong: 'mau', goc: 'gyro',
   but: 'butVe', dongCo: 'mangVat', dongCoToi: 'mangVat',
   ngang: 'mecanum', huong: 'mecanum', chayNgang: 'mecanum', bonBanh: 'mecanum',
 };
-const CAM_BIEN = ['cham', 'nut', 'kc', 'mau', 'sang', 'camera', 'sangPhong', 'goc'];
+const CAM_BIEN = ['lua', 'cham', 'nut', 'kc', 'mau', 'sang', 'camera', 'sangPhong', 'goc'];
 
 // Đi hết chương trình mẫu: { ten: các lệnh đã dùng, soKhoi, sau: độ sâu lồng nhau }
 function doc(chuongTrinh) {

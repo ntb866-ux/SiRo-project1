@@ -2,7 +2,7 @@
 
 Xe 2 bánh kiểu xe kit bán lẻ (khung nhôm, motor giảm tốc TT, mạch chủ có nắp, cảm biến dạng mô-đun nối bằng dây RJ25). Toàn bộ hình 3D, hitbox, khối lượng và mô phỏng cảm biến trong thư mục này là mã viết riêng cho Sân Robot Ảo, không dùng thân hộp, bánh và cảm biến có sẵn của GEARS.
 
-Đã có: khung, bánh thường, cảm biến (dò line, màu, siêu âm, chạm, gyro, GPS), servo, bút vẽ, nam châm điện, laze, lidar, camera, cảm biến màu nhìn xa, cơ cấu công tác ở mũi (giá cố định, cánh tay 1 hoặc 2 đoạn, thanh trượt; đầu nam châm, kẹp gắp hoặc súng bắn bi) bảng lắp ráp kéo thả, bánh omni và bánh mecanum (xe 4 bánh, 4 motor). Chưa có: bánh to và bánh nhỏ.
+Đã có: khung, bánh thường, cảm biến (dò line, màu, siêu âm, chạm, gyro, GPS), servo, bút vẽ, nam châm điện, laze, lidar, camera, cảm biến màu nhìn xa, cơ cấu công tác ở mũi (giá cố định, cánh tay 1 hoặc 2 đoạn, thanh trượt; đầu nam châm, kẹp gắp hoặc súng bắn bi) bảng lắp ráp kéo thả, bánh omni và bánh mecanum (xe 4 bánh, 4 motor), bánh to và bánh nhỏ, cảm biến lửa, quạt, con lăn hút vật, máng thả hộp.
 
 Xe này là robot của mọi sân: robot cũ của GEARS (robot chuẩn `co-ban` và các robot bài học) đã bỏ khỏi các bài. Mỗi bài lắp xe theo tệp code mẫu của bài (`code-mau/<mã-bài>.json`, trường `xe`).
 
@@ -26,6 +26,7 @@ Robot nào có trường `sraXe` trong tệp JSON thì được dựng bằng m�
 | `dung-hinh.js` | Sinh lưới 3D từ các khối (vát cạnh, nhãn, lưới loa siêu âm, gai lốp, nan vành, dây). |
 | `vat-li.js` | Vật thể, khớp, motor và bước tính vật lí (Bullet qua Ammo.js). |
 | `cam-bien.js` | Mô phỏng 5 loại cảm biến theo nguyên lí linh kiện thật. |
+| `thiet-bi-them.js` | Cảm biến lửa và ngọn lửa, quạt, con lăn hút vật, máng thả hộp: thông số, hình, mô phỏng. |
 | `xe.js` | Nối xe vào GEARS: nạp robot, giao diện bánh và cảm biến mà khối lệnh, Python đang dùng. |
 | `bang-lap-rap.js`, `.css` | Bảng lắp ráp: khay linh kiện, sơ đồ xe, kéo thả, lưu bản lắp của người dùng. |
 
@@ -197,6 +198,25 @@ Motor của khớp bản lề chạy bằng motor khớp của Bullet như bánh
 
 Súng bắn bi nhựa Ø 1 cm, 0,5 g (`PaintballLauncherActuator` như robot cũ), là một đầu công tác: gắn cố định ở mũi hoặc ở đầu cánh tay để ngắm lên xuống. Motor N20 chạy lùi quay cam ép lò xo (lên dây, tối đa 1000°); chạy tới thì nhả cò. Bi rời nòng với vận tốc v = 6,3 m/s × (độ lên dây ÷ 1000°), theo hướng nòng, cộng vận tốc của xe; sau đó bay theo trọng lực 9,81 m/s² (đã kiểm: ném xiên 29° từ độ cao 13,7 cm, tầm xa đo 364 cm, công thức 367 cm). Bi chạm vật ngoài xe thì vỡ, để lại vết sơn 30 s. Mục "Cơ cấu công tác ở mũi xe" có nút *Lên dây* và *Bắn* để thử.
 
+### Quạt, con lăn hút vật, máng thả hộp, cảm biến lửa
+
+Mã: `thiet-bi-them.js`. Khối lệnh: `../khoi-thiet-bi.js` (nhóm Động cơ và nhóm Cảm biến, ở cả hai chế độ Cơ bản và Nâng cao).
+
+- **Cảm biến lửa** (giá siêu âm nào cũng gắn được, tối đa 2): số từ 0 đến 100, tỉ lệ nghịch với bình phương khoảng cách tính từ mắt cảm biến, giảm khi mắt nhìn lệch. Ngọn lửa là `NgonLua` trong sân: bài khai báo ở trường `ngonLua`, hoặc bấm "Đặt nến" trong bảng lắp ráp.
+- **Quạt** Ø 5 cm (đầu công tác): gió 250 cm/s ở mặt quạt, loe và yếu dần khi ra xa. Nến tắt khi gió tới ngọn lửa trên 150 cm/s suốt 0,4 giây, tức là cách quạt khoảng 30 cm trở lại.
+- **Con lăn hút vật** (đầu công tác): hai con lăn bọc mút Ø 3,2 cm trên tay có lò xo (120 gf mỗi cm), hệ số ma sát 1,1. Nuốt vật rộng khoảng 2 đến 3,5 cm; vật tròn tới 4 cm. Hộp 4 cm không lọt.
+- **Máng thả hộp** (chỉ giá trái hoặc phải): 4 hộp, trục cấp hộp quay 90° thì ra một hộp.
+
+Khi sửa con lăn cần nhớ:
+
+- Lấy vị trí con lăn từ vật thể Bullet. Lưới vẽ chỉ cập nhật mỗi khung hình nên trễ so với bước tính 1/240 giây.
+- Hàm tính lực phải chạy **trước** motor thanh trượt trong mỗi bước (`truocBuoc.unshift`). Chạy sau thì vận tốc đọc được đã lẫn xung bù trọng lực, vật bị trôi lên khoảng 4 cm/s.
+- Ma sát chỉ tỉ lệ với vận tốc thì vật trườn chậm ra ngoài. Phải có phần ma sát nghỉ kiểu lò xo.
+
+### Cỡ bánh
+
+`banh: 'to'` có chu vi 30 cm, `'thuong'` 20 cm, `'nho'` 15 cm. Cùng số vòng quay, bánh to đi xa gấp 1,5 lần và cần lực kéo của motor lớn hơn. Trong bài có `robotChon`, nút Chọn robot đổi bánh ngay trên xe đang lắp (trường `banh` của từng mục).
+
 ### Robot mẫu
 
 Các robot mẫu cũ trong menu Robot → Chọn robot đã dựng lại bằng xe khung mBot (`robots/xe-mau.js`, sinh bằng `scripts/robot/tao-xe.js`): Dò đường 1 cảm biến, Dò đường 2 cảm biến, Chạy mê cung, Chạy mê cung đời 2, Xe kéo, Xe cần cẩu, Bắn bóng sơn. Giữ tên, số cảm biến và bộ phận gắn kèm (số cổng cảm biến nay theo số ổ trên mạch chủ nên có thể khác robot GEARS gốc); chỗ nào khung mBot không có vị trí y hệt thì lấy chỗ gần nhất, ghi trong mô tả robot (ví dụ tay của Xe kéo chuyển từ đuôi lên mũi). Bắn bóng sơn (cánh tay mang súng, laze ở mũi) và Chạy mê cung đời 2 (servo tay quay ngang mang laze và cảm biến màu nhìn xa) cũng vậy: bảy robot mẫu GEARS dùng xe mBot.
@@ -257,6 +277,8 @@ node scripts/xe/kiem-tra-ir.js              # chế độ tương tự và số 
 node scripts/xe/kiem-tra-servo.js           # hướng lắp, tay quay, chương trình Python điều khiển servo, bảng lắp ráp
 node scripts/xe/kiem-tra-co-cau.js          # nam châm, cánh tay, cần cẩu, thanh trượt, kẹp gắp, bảng lắp ráp, 7 robot mẫu
 node scripts/xe/kiem-tra-thiet-bi.js        # laze, lidar, camera, màu nhìn xa, súng bắn bi (tầm xa so với ném xiên), bảng lắp ráp
+node scripts/xe/kiem-tra-kep.js             # kẹp gắp song song: gắp, nâng, giữ, thả
+node scripts/xe/kiem-tra-thiet-bi-them.js   # cảm biến lửa, quạt, con lăn hút vật, máng thả hộp, cỡ bánh
 node scripts/xe/kiem-tra-banh-con-lan.js    # mecanum và omni: tới, ngang, chéo, quay, bị đẩy ngang
 node scripts/xe/kiem-tra-lenh-bon-banh.js   # khối, lệnh GEARS, Pybricks, phím trên xe 4 bánh; xe 2 bánh như cũ
 node scripts/xe/kiem-tra-lap-rap.js         # 1414 bản lắp đều dựng được; kéo thả, bấm chọn, bàn phím, lưu lại

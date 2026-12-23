@@ -45,10 +45,13 @@ var SRABangLapRap = new function() {
     laze: { ten: 'Laze', tenDay: T('cảm biến laze VL53L1X', 'VL53L1X laser sensor'), vung: 'gia', moTa: T('Đo khoảng cách bằng tia laze tới 4 m, chùm hẹp (gắn lên giá như siêu âm, hoặc lên tay quay servo)', 'Measures distance with a laser beam up to 4 m, narrow beam (mounts on a bracket like the ultrasonic, or on the servo arm)') },
     camera: { ten: 'Camera', tenDay: T('camera OV2640', 'OV2640 camera'), vung: 'gia', moTa: T('Chụp ảnh 100 × 100 điểm, tìm vùng màu (gắn lên giá)', 'Takes 100 × 100 pixel images and finds color blobs (mounts on a bracket)') },
     mauXa: { ten: T('Màu nhìn xa', 'Far color'), tenDay: T('cảm biến màu nhìn xa', 'long-range color sensor'), vung: 'gia', moTa: T('Đọc màu vật phía trước cách tới 30 cm: gắn ở đầu xe (giá phía mũi), bên hông, đuôi hoặc lên tay quay servo', 'Reads the color of objects ahead up to 30 cm away: mounts at the front of the car (front bracket), the sides, the back or on the servo arm') },
+    lua: { ten: T('Lửa', 'Flame'), tenDay: T('cảm biến lửa', 'flame sensor'), vung: 'gia', moTa: T('Đo ánh sáng hồng ngoại của ngọn lửa phía trước, từ 0 đến 100. Lại gần gấp đôi thì số tăng gấp bốn; nhìn được 60° mỗi bên nhưng rõ nhất khi hướng thẳng vào lửa', 'Measures infrared light from a flame ahead, 0 to 100. Twice as close reads four times higher; sees up to 60° to each side, strongest straight ahead') },
+    mang: { ten: T('Máng thả hộp', 'Kit dispenser'), tenDay: T('máng thả hộp cứu thương', 'rescue kit dispenser'), vung: 'gia', moTa: T('Chứa 4 hộp cứu thương, mỗi lần servo quay 90° thì thả một hộp xuống sân (một cổng động cơ). Gắn ở giá bên trái, bên phải hoặc phía đuôi', 'Holds 4 rescue kits; each 90° servo step drops one onto the field (one motor port). Mounts on the left, right or rear bracket') },
     lidar: { ten: 'Lidar', tenDay: T('lidar LD06', 'LD06 lidar'), vung: 'nap', moTa: T('Quét khoảng cách 360° quanh xe, mỗi độ một số đo, xa tới 12 m', 'Scans distance 360° around the car, one reading per degree, up to 12 m') },
     namCham: { ten: T('Nam châm', 'Magnet'), tenDay: T('nam châm điện KK-P20/15', 'KK-P20/15 electromagnet'), vung: 'gam', moTa: T('Hút vật bằng sắt khi có điện (một cổng động cơ); gắn dưới gầm, hoặc làm đầu công tác ở mục Cơ cấu công tác', 'Attracts iron objects while powered (one motor port); mounts under the car, or as the tool in the Tool mechanism section') }
   };
-  const THU_TU = ['sieuAm', 'laze', 'camera', 'doLine', 'mau', 'mauXa', 'cham', 'gyro', 'gps', 'lidar', 'servo', 'but', 'namCham'];
+  const THU_TU = ['sieuAm', 'laze', 'camera', 'doLine', 'mau', 'mauXa', 'lua', 'cham', 'gyro', 'gps', 'lidar', 'servo', 'but', 'namCham', 'mang'];
+  const loiGam = (x, z, ds, coBut, loai) => L.loiGam(x, z, ds, coBut, loai, self.cauHinh.banh);
   const laGia = (loai) => !!LOAI[loai] && LOAI[loai].vung == 'gia';
   const TEN_VUNG = T({ gam: 'gầm xe', duoi: 'thanh dưới mũi xe', gia: 'giá cảm biến', 'gia:truoc': 'giá phía mũi', 'gia:trai': 'giá bên trái', 'gia:phai': 'giá bên phải', 'gia:sau': 'giá phía đuôi', nap: 'nắp mạch chủ', tam: 'tâm quay giữa hai bánh' },
     { gam: 'underside', duoi: 'front bar', gia: 'sensor bracket', 'gia:truoc': 'front bracket', 'gia:trai': 'left bracket', 'gia:phai': 'right bracket', 'gia:sau': 'rear bracket', nap: 'main board cover', tam: 'turning center between the wheels' });
@@ -148,6 +151,7 @@ var SRABangLapRap = new function() {
   const hetO = (c) => tongMoDun(c) >= L.SO_O;
   const LOI_CHAM_CO = T('Cơ cấu công tác đang chiếm mũi xe nên không lắp được tấm cản của cảm biến chạm. Tháo cơ cấu trước.', 'The front tool mechanism takes up the nose, so the touch sensor bumper cannot fit. Remove the mechanism first.');
   const LOI_HET_O = T('Mạch chủ chỉ có ' + L.SO_O + ' ổ cắm và đã cắm đủ. Tháo bớt một cảm biến trước.', 'The main board has only ' + L.SO_O + ' sockets and they are all in use. Remove a sensor first.');
+  const LOI_MANG_TRUOC = T('Máng thả hộp không gắn được ở mũi xe, vì xe sẽ cán lên hộp vừa thả. Gắn ở giá bên trái, bên phải hoặc phía đuôi.', 'The kit dispenser cannot go on the nose, because the car would run over the kit it just dropped. Use the left, right or rear bracket.');
   // Khoá của mô-đun loai ở vị trí (x, z) trong cấu hình c
   function timKhoa(c, loai, x, z) {
     if (laGia(loai)) return c.sa.some((m) => m.gia == x) ? 'sa:' + x : null;      // x: tên giá
@@ -195,12 +199,14 @@ var SRABangLapRap = new function() {
 
     if (vung == 'gia') {
       let gia = diem.vung.slice(4), tenGia = TEN_VUNG[diem.vung];
+      if (!L.giaNhan(loai, gia)) return { loi: LOI_MANG_TRUOC };
       let dangCo = c.sa.find((m) => m.gia == gia);         // giá đích đã có cảm biến khác (không kể cái đang kéo)
       let gocXoay = goc && goc.gia == gia ? goc.goc : (dangCo ? dangCo.goc : 0);
       let gh = L.gioiHanU(gia, gocXoay), u = tron2(kep(lam(diem.u, buoc), gh[0], gh[1]));
       let doi = null;
       if (dangCo) {
         if (!goc) return { loi: viet(tenGia) + T(' đã có ', ' already has a ') + LOAI[dangCo.loai || 'sieuAm'].tenDay + T('. Mỗi giá gắn một mô-đun; kéo vào giá khác còn trống.', '. One module per bracket; drag it to a free bracket.') };
+        if (!L.giaNhan(dangCo.loai, goc.gia)) return { loi: LOI_MANG_TRUOC };
         // đổi chỗ: cảm biến đang ở giá đích chuyển sang giá của cảm biến đang kéo
         c.sa = c.sa.filter((m) => m.gia != gia);
         let gh2 = L.gioiHanU(goc.gia, goc.goc);
@@ -218,7 +224,7 @@ var SRABangLapRap = new function() {
       if (c.but) return { loi: T('Xe đã có bút vẽ.', 'The car already has a pen.') };
       c.but = true;
       let cc = L.chuanHoaCauHinh(c);
-      for (let m of cc.gam) if (L.loiGam(m.x, m.z, [], true)) return { loi: T('Một mắt dò line dưới gầm đang chiếm chỗ ống giữ bút ở tâm xe. Dời mắt đó đi trước.', 'An underside line sensor is in the way of the pen holder at the center. Move it first.') };
+      for (let m of cc.gam) if (loiGam(m.x, m.z, [], true)) return { loi: T('Một mắt dò line dưới gầm đang chiếm chỗ ống giữ bút ở tâm xe. Dời mắt đó đi trước.', 'An underside line sensor is in the way of the pen holder at the center. Move it first.') };
       return ketQua(c, 'but', { x: 0, z: 0 }, null, T('Đã gắn bút vẽ ở tâm quay. Hộp pin dời lên phía mũi để nhường chỗ cho ống giữ bút.', 'Mounted the pen at the turning center. The battery box moved toward the nose to make room for the pen holder.'));
     }
 
@@ -229,7 +235,7 @@ var SRABangLapRap = new function() {
       if (tren >= 0 && goc && laGam(goc)) {
         let m = c.gam[tren], ds = c.gam.slice(); ds.splice(tren, 1);
         let moi = { loai: loai, x: m.x, z: m.z }, cu = { loai: m.loai, x: goc.x, z: goc.z };
-        if (!L.loiGam(moi.x, moi.z, ds, c.but, moi.loai) && !L.loiGam(cu.x, cu.z, ds.concat([moi]), c.but, cu.loai)) {
+        if (!loiGam(moi.x, moi.z, ds, c.but, moi.loai) && !loiGam(cu.x, cu.z, ds.concat([moi]), c.but, cu.loai)) {
           c.gam = ds.concat([moi, cu]);
           return ketQua(c, 'gam', moi, cu, T('Đã đổi chỗ hai mô-đun dưới gầm.', 'Swapped the two underside modules.'));
         }
@@ -243,11 +249,11 @@ var SRABangLapRap = new function() {
       }
       ung.sort((a, b) => a.d - b.d);
       for (let u of ung) {
-        if (L.loiGam(u.p.x, u.p.z, c.gam, c.but, loai)) continue;
+        if (loiGam(u.p.x, u.p.z, c.gam, c.but, loai)) continue;
         c.gam.push(u.p);
         return ketQua(c, 'gam', u.p, null, T('Đã gắn ', 'Mounted the ') + LOAI[loai].tenDay + T(' dưới gầm xe, x = ', ' under the car, x = ') + soViet(u.p.x) + ' cm, z = ' + soViet(u.p.z) + ' cm.');
       }
-      return { loi: L.loiGam(p0.x, p0.z, c.gam, c.but, loai) || T('Không còn chỗ trống ở đây.', 'No free space here.') };
+      return { loi: loiGam(p0.x, p0.z, c.gam, c.but, loai) || T('Không còn chỗ trống ở đây.', 'No free space here.') };
     }
 
     if (diem.vung == 'duoi') {
@@ -343,13 +349,13 @@ var SRABangLapRap = new function() {
     if (hetO(self.cauHinh)) return { loi: LOI_HET_O };
     if (vung == 'tam') return timCho(loai, 'khay', { vung: 'tam', x: 0, z: 0 }, 0.5);
     if (vung == 'gia') {
-      let gia = L.DS_GIA.find((g) => !self.cauHinh.sa.some((m) => m.gia == g));
+      let gia = L.DS_GIA.find((g) => L.giaNhan(loai, g) && !self.cauHinh.sa.some((m) => m.gia == g)) || 'sau';
       return timCho(loai, 'khay', { vung: 'gia:' + gia, u: L.GIA[gia].u ? 1.5 : 0 }, 0.5);
     }
     if (vung == 'gam' || (vung == 'duoi' && (xemGam || demDuoi(self.cauHinh, loai) >= L.TOI_DA_DUOI[loai]) && (loai == 'doLine' || loai == 'mau'))) {
       // đang nhìn gầm, hoặc thanh dưới mũi đã đủ mắt: gắn dưới gầm, thử từ giữa xe ra hai bên
       for (let z of [4, 6, 2, 8, 0]) for (let x of [0, -1.5, 1.5, -3, 3, -3.75, 3.75]) {
-        if (!L.loiGam(x, z, self.cauHinh.gam, self.cauHinh.but, loai)) return timCho(loai, 'khay', { vung: 'gam', x: x, z: z }, 0.5);
+        if (!loiGam(x, z, self.cauHinh.gam, self.cauHinh.but, loai)) return timCho(loai, 'khay', { vung: 'gam', x: x, z: z }, 0.5);
       }
       return { loi: T('Gầm xe không còn chỗ trống.', 'No free space under the car.') };
     }
@@ -392,8 +398,8 @@ var SRABangLapRap = new function() {
       }
       if (laGam(m)) {
         let x = tron2(m.x + k * dx), z = tron2(m.z + k * dz), G = L.GAM;
-        if (L.loiGam(x, z, [], false, m.loai)) return { loi: L.loiGam(x, z, [], false, m.loai) };
-        if (L.loiGam(x, z, c.gam, c.but, m.loai)) { if (k * Math.abs(dz) > 3 || k * Math.abs(dx) > 4) return { loi: L.loiGam(x, z, c.gam, c.but, m.loai) }; continue; }
+        if (loiGam(x, z, [], false, m.loai)) return { loi: loiGam(x, z, [], false, m.loai) };
+        if (loiGam(x, z, c.gam, c.but, m.loai)) { if (k * Math.abs(dz) > 3 || k * Math.abs(dx) > 4) return { loi: loiGam(x, z, c.gam, c.but, m.loai) }; continue; }
         c.gam.push({ loai: m.loai, x: x, z: z });
         let cc = L.chuanHoaCauHinh(c);
         return { c: cc, den: timKhoa(cc, m.loai, x, z), tb: viet(LOAI[m.loai].tenDay) + T(' dưới gầm ở x = ', ' under the car at x = ') + soViet(x) + ' cm, z = ' + soViet(z) + ' cm.' };
@@ -419,6 +425,7 @@ var SRABangLapRap = new function() {
   function datGoc(khoa, g) {
     let c = tho(self.cauHinh), m = c.sa.find((n) => 'sa:' + n.gia == khoa);
     if (!m) return null;
+    if (m.loai == 'mang') return { loi: T('Máng thả hộp không xoay được, hộp luôn rơi thẳng xuống.', 'The kit dispenser does not rotate; kits always drop straight down.') };
     g = kep(g, -L.GOC_SA, L.GOC_SA);
     let gh = L.gioiHanU(m.gia, g);
     m.goc = g; m.u = tron2(kep(m.u, gh[0], gh[1]));
@@ -434,7 +441,7 @@ var SRABangLapRap = new function() {
   // Vị trí u nhỏ nhất (bước 0,5 cm) để cảm biến trên giá bên qua khỏi bánh xe
   function zQuaBanh(gia, goc) {
     let u = L.GIA[gia].u[0];
-    while (u < L.GIA[gia].u[1] && L.nganBanh(gia, u, goc)) u += 0.5;
+    while (u < L.GIA[gia].u[1] && L.nganBanh(gia, u, goc, self.cauHinh)) u += 0.5;
     return u;
   }
   // Đổi độ cao (cm, tâm cảm biến so với mặt sân) của cảm biến siêu âm khoa
@@ -447,7 +454,7 @@ var SRABangLapRap = new function() {
       if (cao > gh[0] + 1e-6) return { loi: T('Siêu âm ' + L.GIA[m.gia].ten + ' đã ở cao nhất (', 'Ultrasonic ' + L.GIA[m.gia].ten + ' is already at its highest (') + soViet(gh[1]) + ' cm).' };
       let lyDo = m.gia == 'truoc' && self.cauHinh.co ? T('hạ nữa thì đụng cơ cấu công tác ở mũi.', 'any lower and it hits the front tool mechanism.') : m.gia == 'truoc' ? T('hạ nữa thì đụng công tắc chạm.', 'any lower and it hits the touch switch.') : (m.gia == 'sau' ? T('hạ nữa thì quá sát mặt sân.', 'any lower and it is too close to the floor.')
         : (L.bonBanh(self.cauHinh) ? T('xe 4 bánh: giá bên luôn nằm ngang bánh xe, nên cảm biến phải cao ít nhất ' + soViet(L.GIA[m.gia].caoTrenBanh) + ' cm.', '4-wheel car: the side bracket is always level with a wheel, so the sensor must be at least ' + soViet(L.GIA[m.gia].caoTrenBanh) + ' cm high.')
-        : L.nganBanh(m.gia, m.u, m.goc) ? T('cảm biến đang nằm ngang bánh xe. Dời nó lên phía mũi (z từ ' + soViet(zQuaBanh(m.gia, m.goc)) + ' cm) thì hạ được tới ' + soViet(L.GIA[m.gia].cao[0]) + ' cm.', 'the sensor is level with the wheel. Move it toward the nose (z from ' + soViet(zQuaBanh(m.gia, m.goc)) + ' cm) to lower it down to ' + soViet(L.GIA[m.gia].cao[0]) + ' cm.') : T('hạ nữa thì quá sát mặt sân.', 'any lower and it is too close to the floor.')));
+        : L.nganBanh(m.gia, m.u, m.goc, self.cauHinh) ? T('cảm biến đang nằm ngang bánh xe. Dời nó lên phía mũi (z từ ' + soViet(zQuaBanh(m.gia, m.goc)) + ' cm) thì hạ được tới ' + soViet(L.GIA[m.gia].cao[0]) + ' cm.', 'the sensor is level with the wheel. Move it toward the nose (z from ' + soViet(zQuaBanh(m.gia, m.goc)) + ' cm) to lower it down to ' + soViet(L.GIA[m.gia].cao[0]) + ' cm.') : T('hạ nữa thì quá sát mặt sân.', 'any lower and it is too close to the floor.')));
       return { loi: T('Siêu âm ' + L.GIA[m.gia].ten + ' đã ở thấp nhất (', 'Ultrasonic ' + L.GIA[m.gia].ten + ' is already at its lowest (') + soViet(gh[0]) + ' cm): ' + lyDo };
     }
     m.cao = cao;
@@ -460,23 +467,25 @@ var SRABangLapRap = new function() {
   }
   const moTaGoc = (g) => Math.abs(g) < 1e-6 ? T('nhìn thẳng ra trước', 'facing straight ahead') : T('xoay ' + soViet(Math.abs(g)) + '° sang ' + (g > 0 ? 'trái' : 'phải'), 'turned ' + soViet(Math.abs(g)) + '° ' + (g > 0 ? 'left' : 'right'));
 
+  // Khoá của động cơ phụ td: nam châm dưới gầm, máng trên giá, còn lại thuộc cơ cấu công tác ở mũi
+  const khoaTD = (td) => td.gam != null ? 'gam:' + td.gam : td.gia ? 'sa:' + td.gia : 'co';
   function tenMoDun(khoa, banLap, c) {
     let m = layMoDun(c || self.cauHinh, khoa);
     if (!m) return '';
-    let cb = banLap && (banLap.camBien.find((x) => khoaCua(x) == khoa) || banLap.tacDong.find((t) => t.gam != null && 'gam:' + t.gam == khoa));
+    let cb = banLap && (banLap.camBien.find((x) => khoaCua(x) == khoa) || banLap.tacDong.find((t) => khoaTD(t) == khoa));
     let ten = LOAI[m.loai].tenDay + (cb && cb.ten && m.loai != 'cham' && m.loai != 'namCham' ? ' (' + cb.ten + ')' : '');
     let congMach = !cb ? '.' : cb.cong.indexOf('out') == 0 ? T('. Động cơ ' + cb.cong.slice(3) + ' trong chương trình, cắm ổ ' + cb.oMach + ' trên mạch chủ.', '. Motor ' + cb.cong.slice(3) + ' in the program, plugged into socket ' + cb.oMach + ' on the main board.')
       : T('. Cổng ' + cb.cong.slice(2) + ' trong chương trình, cắm ổ ' + cb.oMach + ' trên mạch chủ.', '. Port ' + cb.cong.slice(2) + ' in the program, plugged into socket ' + cb.oMach + ' on the main board.');
     if (m.loai == 'but') return T('Bút vẽ ở tâm quay, ngay giữa hai bánh: xe quay tại chỗ thì ngòi bút đứng yên', 'Pen at the turning center, right between the wheels: when the car turns on the spot the tip stays still') + congMach;
     if (m.servo != null) return viet(LOAI[m.loai].tenDay) + T(' trên tay quay servo, điểm gắn ', ' on the servo arm, mount point ') + (m.servo + 1) + congMach;
-    let viTri = laGia(m.loai) && m.gia ? T('trên ', 'on the ') + TEN_VUNG['gia:' + m.gia] + ', ' + (L.GIA[m.gia].truc == 'x' ? 'x' : 'z') + ' = ' + soViet(m.u) + T(' cm, cao ', ' cm, height ') + soViet(m.cao) + ' cm, ' + moTaGoc(m.goc)
+    let viTri = laGia(m.loai) && m.gia ? T('trên ', 'on the ') + TEN_VUNG['gia:' + m.gia] + ', ' + (L.GIA[m.gia].truc == 'x' ? 'x' : 'z') + ' = ' + soViet(m.u) + T(' cm, cao ', ' cm, height ') + soViet(m.cao) + ' cm' + (m.loai == 'mang' ? '' : ', ' + moTaGoc(m.goc))
       : laGam(m) ? T('dưới gầm xe, x = ', 'under the car, x = ') + soViet(m.x) + ' cm, z = ' + soViet(m.z) + ' cm'
       : (LOAI[m.loai].vung == 'duoi' ? T('dưới mũi xe, ', 'under the nose, ') + moTaX(m.x) : T('trên nắp mạch chủ, x = ', 'on the main board cover, x = ') + soViet(m.x) + ' cm, z = ' + soViet(m.z) + ' cm');
     return viet(ten) + ' ' + viTri + congMach;
   }
   // chỗ gắn của một loại cảm biến, viết cho thẻ trong khay và lời báo lỗi
   function noiGan(loai) {
-    return LOAI[loai].vung == 'gia' ? T('một trong bốn giá cảm biến (trước, trái, phải, sau)', 'one of the four sensor brackets (front, left, right, back)')
+    return loai == 'mang' ? T('giá bên trái, bên phải hoặc phía đuôi', 'the left, right or rear bracket') : LOAI[loai].vung == 'gia' ? T('một trong bốn giá cảm biến (trước, trái, phải, sau)', 'one of the four sensor brackets (front, left, right, back)')
       : TEN_VUNG[LOAI[loai].vung] + (loai == 'doLine' || loai == 'mau' ? T(' hoặc gầm xe', ' or the underside') : '');
   }
   function lyDoKhongNhan(vung, loai) {
@@ -665,6 +674,18 @@ var SRABangLapRap = new function() {
       tron(0, 0, 1.0, '#c9ccd1', { stroke: '#8d9299', 'stroke-width': 0.08 });
       tron(0, 0, 0.55, '#c9a24a');
       tron(0, 0, 0.2, '#8d9299');
+    } else if (loai == 'lua') {
+      // cảm biến lửa: mạch đỏ, bóng thu hồng ngoại đen hướng ra ngoài
+      hcn(0, 0.45, 2.6, 0.7, '#26282c', 0.12);
+      hcn(0, 0.05, 1.7, 0.35, '#c62828', 0.08);
+      hcn(0, -0.4, 0.62, 0.8, '#15171a', 0.3);
+      svg('path', { d: 'M 0.95 0 C 0.7 -0.25 0.95 -0.45 0.95 -0.75 C 1.3 -0.45 1.25 -0.1 0.95 0 Z', fill: '#f97316' }, g);
+    } else if (loai == 'mang') {
+      // máng nhìn từ trên: tay đỡ, ống vuông, hộp trắng dấu thập đỏ, servo xanh ở bên
+      hcn(0, 1.2, 0.8, 1.6, '#b9c0c7');
+      hcn(0.98, -0.95, 0.5, 1.4, '#2f66d0', 0.08);
+      hcn(-0.1, -0.95, 1.9, 1.9, '#dfe5ea', 0.1, { stroke: '#8d9299', 'stroke-width': 0.08 });
+      hcn(-0.1, -0.95, 1.5, 1.5, '#ffffff', 0.08); hcn(-0.1, -0.95, 0.38, 1.0, '#ef4444'); hcn(-0.1, -0.95, 1.0, 0.38, '#ef4444');
     } else if (loai == 'gps') {
       hcn(0, 0, 2.6, 2.9, '#5d646d', 0.25);
       hcn(0, -0.1, 1.5, 1.5, '#e7dcc1', 0.1);
@@ -675,10 +696,11 @@ var SRABangLapRap = new function() {
 
   // Vị trí trên sơ đồ của một mô-đun: điểm đặt, góc xoay (độ, theo chiều SVG) và chỗ dây đi ra
   // Siêu âm: điểm đặt là khớp xoay (giữa mặt sau vỏ); goc SVG = hướng của giá (gocN) trừ góc xoay
+  const KT_GIA = { laze: [3.0, 1.0], camera: [3.6, 2.1], mauXa: [2.6, 2.4], lua: [2.6, 1.6], mang: [2.2, 3.9] };      // bề rộng, bề sâu; loại khác: 4,7 × 1,9
   const GOC_SVG = { truoc: 0, trai: -90, phai: 90, sau: 180 };
   function hinhMoDun(m) {
     if (laGia(m.loai) && m.gia) {
-      let w = m.loai == 'laze' ? 3.0 : m.loai == 'camera' ? 3.6 : m.loai == 'mauXa' ? 2.6 : 4.7, hh = m.loai == 'laze' ? 1.0 : m.loai == 'camera' ? 2.1 : m.loai == 'mauXa' ? 2.4 : 1.9;
+      let [w, hh] = KT_GIA[m.loai] || [4.7, 1.9];
       let g = L.GIA[m.gia], day0 = w / 2 * Math.sin(Math.abs(m.goc) * Math.PI / 180), p, ra;
       if (m.gia == 'truoc') { p = [m.u, ZG + day0]; ra = [m.u, ZG - 0.3]; }
       else if (m.gia == 'sau') { p = [m.u, g.mat - day0]; ra = [m.u, -5.05]; }
@@ -698,8 +720,8 @@ var SRABangLapRap = new function() {
     let trong = svg('g', { transform: 'translate(0 ' + so(-h.lech * h.tiLe) + ')' }, g);
     if (laGia(m.loai) && m.gia) {
       // chùm sóng 15° phía trước (vẽ ngắn, chỉ để thấy hướng); laze chùm hẹp, camera góc nhìn rộng
-      let nua = (m.loai == 'laze' ? 2 : m.loai == 'camera' ? 25 : m.loai == 'mauXa' ? 15 : 7.5) * Math.PI / 180, dai = 3.6, y0 = -h.h / 2 * h.tiLe, mo = m.loai == 'sieuAm' ? 0.9 : 0.3;
-      svg('path', { 'class': 'sra-lr-chum', d: 'M 0 ' + so(y0) + ' L ' + so(-dai * Math.tan(nua) - mo) + ' ' + so(y0 - dai) + ' L ' + so(dai * Math.tan(nua) + mo) + ' ' + so(y0 - dai) + ' Z' }, trong);
+      let nua = (m.loai == 'laze' ? 2 : m.loai == 'camera' ? 25 : m.loai == 'mauXa' ? 15 : m.loai == 'lua' ? 30 : 7.5) * Math.PI / 180, dai = 3.6, y0 = -h.h / 2 * h.tiLe, mo = m.loai == 'sieuAm' ? 0.9 : 0.3;
+      if (m.loai != 'mang') svg('path', { 'class': 'sra-lr-chum', d: 'M 0 ' + so(y0) + ' L ' + so(-dai * Math.tan(nua) - mo) + ' ' + so(y0 - dai) + ' L ' + so(dai * Math.tan(nua) + mo) + ' ' + so(y0 - dai) + ' Z' }, trong);
     }
     if (laGam(m)) {
       // ổ RJ25 ngay sau mạch đầu đo (cũng treo dưới tấm đáy)
@@ -781,8 +803,9 @@ var SRABangLapRap = new function() {
       let gDay = svg('g', { 'class': 'sra-lr-day' }, s);
       let dsDay = banLap.camBien.slice();
       if (banLap.servo) dsDay.push({ servoThan: true, oMach: banLap.servo.oMach });
+      banLap.tacDong.forEach((td) => { if (td.gia) dsDay.push({ khoa: khoaTD(td), oMach: td.oMach }); });
       dsDay.forEach(function(cb) {
-        let khoa = cb.servoThan ? 'tren:' + c.tren.indexOf(servoCua(c)) : khoaCua(cb), m = layMoDun(c, khoa);
+        let khoa = cb.servoThan ? 'tren:' + c.tren.indexOf(servoCua(c)) : cb.khoa || khoaCua(cb), m = layMoDun(c, khoa);
         if (!m) return;
         if (m.servo != null) m = servoCua(c);       // cảm biến trên tay quay: dây đi xuống theo trụ servo
         let h = hinhMoDun(m), truoc = cb.oMach <= 5;
@@ -809,6 +832,7 @@ var SRABangLapRap = new function() {
     // mô-đun đang gắn
     let congCua = {};
     banLap.camBien.forEach((cb) => { congCua[khoaCua(cb)] = cb.cong.slice(2); });
+    banLap.tacDong.forEach((td) => { if (td.gia) congCua[khoaTD(td)] = td.cong.slice(3); });
     let dsKhoa = gam ? c.gam.map((m, i) => 'gam:' + i) : c.sa.map((m) => 'sa:' + m.gia).concat(c.duoi.map((m, i) => 'duoi:' + i), c.tren.map((m, i) => 'tren:' + i), c.but ? ['but'] : []);
     dsKhoa.forEach(function(khoa) {
       let m = layMoDun(c, khoa);
@@ -823,7 +847,7 @@ var SRABangLapRap = new function() {
       let gc = svg('g', { 'class': 'sra-lr-nhan-cong' }, s);
       svg('circle', { 'class': 'sra-lr-cong', cx: so(bx), cy: so(by), r: 0.74 }, gc);
       svg('text', { 'class': 'sra-lr-so-cong', x: so(bx), y: so(by + 0.37) }, gc).textContent = congCua[khoa];
-      if (laGia(m.loai) && m.gia) veNumXoay(s, m, h, khoa);
+      if (laGia(m.loai) && m.gia && m.loai != 'mang') veNumXoay(s, m, h, khoa);
     });
     if (opt.loi) {
       // bóng đỏ ở chỗ không thả được
@@ -866,7 +890,7 @@ var SRABangLapRap = new function() {
       let $the = $('<button type="button" class="sra-lr-the"></button>').attr('data-loai', loai).attr('data-tu', 'khay')
         .attr('title', het && con > 0 ? LOI_HET_O : LOAI[loai].moTa).prop('disabled', con <= 0 || het)
         .attr('aria-label', LOAI[loai].tenDay + T(', còn ' + con + ' trong khay. ', ', ' + con + ' left in the tray. ') + (het ? LOI_HET_O : LOAI[loai].moTa + T('. Enter để tự gắn vào chỗ trống.', '. Enter to mount it in a free spot.')));
-      let kich = { sieuAm: [5.2, 2.4], laze: [3.4, 2.4], camera: [4.0, 2.5], mauXa: [3.0, 3.2], doLine: [2.2, 2.4], mau: [2.2, 2.6], but: [2.8, 2.8], cham: [2.2, 2.4], gyro: [3.0, 3.0], gps: [3.0, 3.3], lidar: [4.3, 4.3], servo: [2.6, 3.6], namCham: [2.4, 2.4] }[loai];
+      let kich = { sieuAm: [5.2, 2.4], laze: [3.4, 2.4], camera: [4.0, 2.5], mauXa: [3.0, 3.2], lua: [3.0, 2.2], mang: [3.0, 4.4], doLine: [2.2, 2.4], mau: [2.2, 2.6], but: [2.8, 2.8], cham: [2.2, 2.4], gyro: [3.0, 3.0], gps: [3.0, 3.3], lidar: [4.3, 4.3], servo: [2.6, 3.6], namCham: [2.4, 2.4] }[loai];
       // thẻ lớn: hình to, tên, mô tả và chỗ gắn, để cuộn chuột xem lần lượt từng cảm biến
       let s = svg('svg', { viewBox: [-kich[0] / 2, -kich[1] / 2, kich[0], kich[1]].join(' '), width: kich[0] * 22, height: kich[1] * 22, 'aria-hidden': 'true' });
       veLinhKien(loai, s);
@@ -901,7 +925,7 @@ var SRABangLapRap = new function() {
     }
     // động cơ ngoài hai bánh: nam châm dưới gầm, cơ cấu công tác
     banLap.tacDong.forEach(function(td) {
-      let khoa = td.gam != null ? 'gam:' + td.gam : 'co';
+      let khoa = khoaTD(td);
       let ten = td.loai == 'namCham' ? LOAI.namCham.ten + ' ' + td.ten : TEN_TD[td.loai] + (td.ten ? ' ' + td.ten : '');
       $ds.append($('<li class="sra-lr-cong-servo"></li>').attr('data-khoa', khoa)
         .append($('<span class="sra-lr-huy-hieu"></span>').text(td.cong.slice(3)))
@@ -1026,7 +1050,7 @@ var SRABangLapRap = new function() {
   }
 
   // ---------- Cơ cấu công tác phía mũi ----------
-  const TEN_TD = T({ tay: 'Cánh tay', truot: 'Thanh trượt', kep: 'Kẹp gắp', namCham: 'Nam châm' }, { tay: 'Arm', truot: 'Linear lift', kep: 'Gripper', namCham: 'Magnet' });
+  const TEN_TD = T({ tay: 'Cánh tay', truot: 'Thanh trượt', kep: 'Kẹp gắp', namCham: 'Nam châm', sung: 'Súng bắn bi', quat: 'Quạt thổi', conLan: 'Con lăn hút vật', mang: 'Máng thả hộp' }, { tay: 'Arm', truot: 'Linear lift', kep: 'Gripper', namCham: 'Magnet', sung: 'Ball launcher', quat: 'Blower fan', conLan: 'Intake rollers', mang: 'Kit dispenser' });
   const KIEU_CO = [
     { ma: null, ten: T('Không có', 'None') },
     { ma: 'coDinh', ten: T('Giá cố định', 'Fixed bracket'), moTa: T('Đầu công tác bắt cố định trước mũi xe, sát mặt sân.', 'The tool is fixed in front of the nose, close to the floor.') },
@@ -1043,14 +1067,14 @@ var SRABangLapRap = new function() {
     if (!co) return { c: cc, tb: T('Đã tháo cơ cấu công tác ở mũi xe.', 'Removed the front tool mechanism.') };
     if (!cc.co) {
       if (c.duoi.some((m) => m.loai == 'cham')) return { loi: T('Tấm cản của cảm biến chạm đang chiếm mũi xe. Tháo cảm biến chạm trước.', 'The touch sensor bumper takes up the nose. Remove the touch sensor first.') };
-      if (co.loai == 'coDinh' && !co.dau) return { loi: T('Giá cố định cần một đầu công tác (nam châm hoặc kẹp).', 'The fixed bracket needs a tool (magnet or gripper).') };
+      if (co.loai == 'coDinh' && !co.dau) return { loi: T('Giá cố định cần một đầu công tác (ví dụ nam châm, quạt hoặc con lăn).', 'The fixed bracket needs a tool (for example a magnet, fan or rollers).') };
       return { loi: LOI_HET_O };
     }
     if (L.soOCo(cc.co) < L.soOCo(co) && co.mau && !cc.co.mau) return { c: cc, tb: T('Không còn cảm biến màu hoặc ổ cắm cho cảm biến màu ở đầu cần.', 'No color sensor or socket left for the arm tip.') };
     let k = KIEU_CO.find((x) => x.ma == maCo(cc.co));
     let sa = cc.sa.find((m) => m.gia == 'truoc');
-    return { c: cc, tb: T('Đã lắp ', 'Fitted ') + k.ten.toLowerCase() + (cc.co.dau ? T(' với ', ' with ') + (cc.co.dau == 'kep' ? T('kẹp gắp', 'a gripper') : cc.co.dau == 'sung' ? T('súng bắn bi', 'a ball launcher') : cc.co.dau == 'long' ? T('lồng giữ khối', 'a block cage') : cc.co.dau == 'congTac' ? T('công tắc chạm', 'a touch switch') : T('nam châm điện', 'an electromagnet')) : '') + '. ' + k.moTa +
-      (sa ? T(' Siêu âm mũi nâng lên ' + soViet(sa.cao) + ' cm để cao hơn cơ cấu.', ' The front ultrasonic was raised to ' + soViet(sa.cao) + ' cm to clear the mechanism.') : '') };
+    return { c: cc, tb: T('Đã lắp ', 'Fitted ') + k.ten.toLowerCase() + (cc.co.dau ? T(' với ', ' with ') + (cc.co.dau == 'kep' ? T('kẹp gắp', 'a gripper') : cc.co.dau == 'quat' ? T('quạt thổi', 'a blower fan') : cc.co.dau == 'conLan' ? T('con lăn hút vật', 'intake rollers') : cc.co.dau == 'sung' ? T('súng bắn bi', 'a ball launcher') : cc.co.dau == 'long' ? T('lồng giữ khối', 'a block cage') : cc.co.dau == 'congTac' ? T('công tắc chạm', 'a touch switch') : T('nam châm điện', 'an electromagnet')) : '') + '. ' + k.moTa +
+      (sa ? T(' ' + viet(LOAI[sa.loai].tenDay) + ' ở mũi nâng lên ' + soViet(sa.cao) + ' cm để cao hơn cơ cấu.', ' The front ' + LOAI[sa.loai].tenDay + ' was raised to ' + soViet(sa.cao) + ' cm to clear the mechanism.') : '') };
   }
   function veCoCau(banLap) {
     let c = self.cauHinh, co = c.co;
@@ -1064,9 +1088,9 @@ var SRABangLapRap = new function() {
     $s.append($h);
     if (co) {
       let $d = $('<div class="sra-lr-hang-servo" role="group"></div>').attr('aria-label', T('Đầu công tác', 'Tool')).append($('<span class="sra-lr-ten-servo"></span>').text(T('Đầu', 'Tool')));
-      [[null, T('Không có', 'None')], ['namCham', T('Nam châm điện', 'Electromagnet')], ['kep', T('Kẹp gắp', 'Gripper')], ['sung', T('Súng bắn bi', 'Ball launcher')], ['long', T('Lồng', 'Cage')], ['congTac', T('Công tắc chạm', 'Touch switch')]].forEach(function(d) {
-        $d.append(nut({ 'data-co-dau': d[0] || '' }, d[1], co.dau == d[0], (co.loai == 'coDinh' && !d[0]) || ((d[0] == 'long' || d[0] == 'congTac') && co.loai != 'tay'),
-          d[0] == 'congTac' ? T('Công tắc ở mút cánh tay, bị nhấn khi tay nâng lên chạm vật. Chỉ bắt được trên cánh tay.', 'A switch at the tip of the arm, pressed when the rising arm meets something. Fits the lift arm only.') : d[0] == 'long' ? (co.loai != 'tay' ? T('Lồng chỉ treo ở đầu cánh tay.', 'The cage only hangs from the lift arm.') : T('Lồng chữ U hở về phía mũi xe: hạ tay để úp lên khối, nâng tay để mở.', 'U-shaped cage open towards the nose: lower the arm to trap a block, raise it to let go.')) : ''));
+      [[null, T('Không có', 'None')], ['namCham', T('Nam châm điện', 'Electromagnet')], ['kep', T('Kẹp gắp', 'Gripper')], ['quat', T('Quạt thổi', 'Blower fan')], ['conLan', T('Con lăn hút vật', 'Intake rollers')], ['sung', T('Súng bắn bi', 'Ball launcher')], ['long', T('Lồng', 'Cage')], ['congTac', T('Công tắc chạm', 'Touch switch')]].forEach(function(d) {
+        $d.append(nut({ 'data-co-dau': d[0] || '' }, d[1], co.dau == d[0], (co.loai == 'coDinh' && !d[0]) || ((d[0] == 'long' || d[0] == 'congTac') && co.loai != 'tay') || (d[0] == 'conLan' && co.loai == 'tay'),
+          d[0] == 'quat' ? T('Cánh quạt Ø 5 cm thổi gió về phía trước, tắt được nến cách khoảng 25 cm.', 'A 5 cm fan that blows forward; it can blow out a candle about 25 cm away.') : d[0] == 'conLan' ? (co.loai == 'tay' ? T('Con lăn phải nằm ngang sát sân nên chỉ bắt được trên giá cố định hoặc thanh trượt.', 'The rollers must stay level and close to the floor, so they fit only the fixed bracket or the lift.') : T('Hai con lăn quay ngược chiều kéo vật rộng 2 đến 3,5 cm (vật tròn tới 4 cm) vào giữa bằng ma sát.', 'Two rollers spin in opposite directions and pull in objects 2 to 3.5 cm wide (round ones up to 4 cm) by friction.')) : d[0] == 'congTac' ? T('Công tắc ở mút cánh tay, bị nhấn khi tay nâng lên chạm vật. Chỉ bắt được trên cánh tay.', 'A switch at the tip of the arm, pressed when the rising arm meets something. Fits the lift arm only.') : d[0] == 'long' ? (co.loai != 'tay' ? T('Lồng chỉ treo ở đầu cánh tay.', 'The cage only hangs from the lift arm.') : T('Lồng chữ U hở về phía mũi xe: hạ tay để úp lên khối, nâng tay để mở.', 'U-shaped cage open towards the nose: lower the arm to trap a block, raise it to let go.')) : ''));
       });
       $s.append($d);
       if (co.dau == 'namCham') $s.append($('<div class="sra-lr-hang-servo" role="group"></div>').append($('<span class="sra-lr-ten-servo"></span>').text(T('Màu', 'Color')))
@@ -1090,6 +1114,16 @@ var SRABangLapRap = new function() {
             .append(nut({ 'data-thu-sung': i, 'data-viec': 'ban' }, T('Bắn', 'Fire'))));
           return;
         }
+        if (td.sraLoai == 'mang') return;
+        if (td.sraLoai == 'quat' || td.sraLoai == 'conLan') {
+          let quat = td.sraLoai == 'quat';
+          let $t = $('<div class="sra-lr-hang-servo sra-lr-thu-goc"></div>').append($('<span class="sra-lr-ten-servo"></span>').text(T('Thử', 'Try')));
+          (quat ? [[1, T('Bật quạt', 'Fan on')], [0, T('Tắt quạt', 'Fan off')]] : [[1, T('Hút vào', 'Pull in')], [-1, T('Đẩy ra', 'Push out')], [0, T('Đứng yên', 'Stop')]])
+            .forEach((x) => $t.append(nut({ 'data-thu-quay': i, 'data-muc': x[0] }, x[1])));
+          $t.append(quat ? nut({ 'data-thu-vat': 'nen' }, T('Đặt nến trước xe', 'Put a candle ahead')) : nut({ 'data-thu-vat': 'khoi' }, T('Đặt khối trước xe', 'Put a block ahead')));
+          $s.append($t);
+          return;
+        }
         let ten = td.sraLoai == 'kep' ? T('Độ mở', 'Opening') : td.sraLoai == 'truot' ? T('Độ cao', 'Height') : (td.sraMoTa.khop == 2 ? T('Khuỷu', 'Elbow') : T('Vai', 'Shoulder'));
         let dv = td.doMoiCm ? (v) => soViet(Math.round(v / td.doMoiCm * 10) / 10) + ' cm' : (v) => Math.round(v) + '°';
         let buoc = td.doMoiCm ? Math.max(1, Math.round(td.doMoiCm / 10)) : 5;
@@ -1110,6 +1144,20 @@ var SRABangLapRap = new function() {
     });
     return ds.length ? T(' Với bản lắp này: ', ' With this build: ') + ds.join(', ') + T(' (tới đó thì đụng phần khác của xe).', ' (beyond that it hits another part of the car).') : '';
   }
+  // Đặt vật thử trên trục giữa xe, trước mũi: nến đang cháy (thử cảm biến lửa, quạt) hoặc khối gỗ (thử con lăn)
+  let vatThu = null;
+  function datVatThu(loai) {
+    if (typeof robot == 'undefined' || !robot.body) return;
+    if (vatThu) try { vatThu(); } catch (e) { /* sân vừa nạp lại, vật đã mất */ }
+    let s = babylon.scene, d = robot.body.getDirection(BABYLON.Axis.Z), p = robot.body.getAbsolutePosition();
+    let xa = loai == 'nen' ? 34 : 22, x = p.x + d.x * xa, z = p.z + d.z * xa;
+    if (loai == 'nen') { let l = new SRAThietBiThem.NgonLua(s, { x: x, y: z, cao: 7.5, nen: true }); vatThu = l.bo; return; }
+    let m = BABYLON.MeshBuilder.CreateBox('sraKhoiThu', { size: 3 }, s);
+    m.position.set(x, 1.55, z); m.rotation.y = Math.atan2(d.x, d.z);
+    m.material = babylon.getMaterial(s, '#F59E0B');
+    m.physicsImpostor = new BABYLON.PhysicsImpostor(m, BABYLON.PhysicsImpostor.BoxImpostor, { mass: 20, friction: 0.5, restitution: 0.1 }, s);
+    vatThu = function() { m.physicsImpostor.dispose(); m.dispose(); };
+  }
   function bamCoCau(e) {
     if (e.getAttribute('data-co-kieu') != null) { apDung(datCo(coTuMa(e.getAttribute('data-co-kieu') || null, self.cauHinh.co))); return true; }
     if (e.getAttribute('data-co-dau') != null) { let co = Object.assign({}, self.cauHinh.co, { dau: e.getAttribute('data-co-dau') || null }); apDung(datCo(co)); return true; }
@@ -1121,6 +1169,12 @@ var SRABangLapRap = new function() {
       else { td.time_target = Date.now() + 200; td.runTimed(); }
       return true;
     }
+    if (e.getAttribute('data-thu-quay') != null) {
+      let td = robot.sraTacDong[Number(e.getAttribute('data-thu-quay'))], u = Number(e.getAttribute('data-muc'));
+      if (u) td.bat(u); else td.tat();
+      return true;
+    }
+    if (e.getAttribute('data-thu-vat') != null) { datVatThu(e.getAttribute('data-thu-vat')); return true; }
     if (e.getAttribute('data-thu-nam-cham') != null) {
       let td = robot.sraTacDong[Number(e.getAttribute('data-thu-nam-cham'))];
       if (td.power) td.tat(); else td.bat();
@@ -1133,6 +1187,8 @@ var SRABangLapRap = new function() {
   // Kiểu bánh xe: bánh thường (2 bánh + bi tự do) hoặc 4 bánh omni, 4 bánh mecanum (4 motor, cổng A B C D)
   const KIEU_BANH = [
     { ma: 'thuong', ten: T('Thường', 'Standard'), moTa: T('Hai bánh cao su (động cơ A trái, B phải) và bi tự do ở mũi. Rẽ bằng cách cho hai bánh quay khác nhau.', 'Two rubber wheels (motor A left, B right) and a ball caster at the nose. Turns by running the wheels at different speeds.') },
+    { ma: 'to', ten: T('Bánh to', 'Large'), moTa: T('Hai bánh cao su chu vi 30 cm (bán kính 4,8 cm) và bi tự do. Mỗi vòng xe đi 30 cm. Cùng tốc độ quay thì v = ω·r lớn hơn nên xe chạy nhanh hơn, nhưng lực kéo F = M/r nhỏ hơn nên leo dốc, đẩy vật yếu hơn.', 'Two rubber wheels, circumference 30 cm (radius 4.8 cm), and a ball caster. Each turn moves the car 30 cm. At the same motor speed v = ω·r is larger, so the car is faster, but the pull F = M/r is smaller, so it climbs and pushes less.') },
+    { ma: 'nho', ten: T('Bánh nhỏ', 'Small'), moTa: T('Hai bánh cao su chu vi 15 cm (bán kính 2,4 cm) và bi tự do. Mỗi vòng xe đi 15 cm: chậm hơn nhưng lực kéo F = M/r lớn hơn, dừng chính xác hơn. Khung xe vẫn ở độ cao cũ, trục bánh thấp xuống.', 'Two rubber wheels, circumference 15 cm (radius 2.4 cm), and a ball caster. Each turn moves the car 15 cm: slower, but the pull F = M/r is larger and it stops more precisely. The frame stays at the same height; the axle sits lower.') },
     { ma: 'omni', ten: 'Omni', moTa: T('Bốn bánh omni, mỗi bánh một motor: A sau trái, B sau phải, C trước trái, D trước phải. Con lăn quanh vành nằm theo chiều lăn nên bánh trượt ngang dễ dàng: xe quay tại chỗ rất nhẹ, nhưng bốn bánh cùng hướng nên không đi ngang được.', 'Four omni wheels, one motor each: A rear left, B rear right, C front left, D front right. The rollers let each wheel slide sideways, so the car turns in place easily, but with all four wheels facing the same way it cannot drive sideways.') },
     { ma: 'mecanum', ten: 'Mecanum', moTa: T('Bốn bánh mecanum (A sau trái, B sau phải, C trước trái, D trước phải), con lăn nghiêng 45°, xếp chữ X. Cả bốn quay tới: đi thẳng. A và D lùi, B và C tới: đi ngang sang phải. Chỉ B và C tới: đi chéo lên bên phải.', 'Four mecanum wheels (A rear left, B rear right, C front left, D front right), rollers at 45°, in an X pattern. All four forward: straight ahead. A and D backward, B and C forward: sideways to the right. Only B and C forward: diagonally forward right.') }
   ];
@@ -1154,7 +1210,7 @@ var SRABangLapRap = new function() {
     if (!k) return null;
     let c = tho(self.cauHinh);
     c.banh = ma;
-    return { c: L.chuanHoaCauHinh(c), tb: T('Xe dùng bánh ' + k.ten.toLowerCase() + '.', 'The car now uses ' + k.ten.toLowerCase() + ' wheels.') };
+    return { c: L.chuanHoaCauHinh(c), tb: T('Xe dùng bánh ' + k.ten.toLowerCase().replace('bánh ', '') + '.', 'The car now uses ' + k.ten.toLowerCase() + ' wheels.') };
   }
 
   // Chế độ đọc của mắt dò line (chung cho mọi mắt): tương tự (A0) hoặc số (D0)
@@ -1250,7 +1306,7 @@ var SRABangLapRap = new function() {
       .append($('<button type="button" class="sra-lr-ve-xe"></button>').attr('data-chon-khoa', '').text(T('← Xe', '← Car')).attr('title', T('Bỏ chọn, xem thông số cả xe', 'Deselect and show the whole car')))
       .append($('<h3></h3>').text(ten)));
     $p.append($('<p class="sra-lr-mo-ta-tt"></p>').text(m.loai == 'servo' && banLap.servo ? T('Servo SG90 trên nắp mạch chủ, động cơ ' + banLap.servo.cong.replace('out', '') + ', cắm ổ ' + banLap.servo.oMach + '.', 'SG90 servo on the main board cover, motor ' + banLap.servo.cong.replace('out', '') + ', plugged into socket ' + banLap.servo.oMach + '.') : tenMoDun(chon, banLap)));
-    if (laGia(m.loai) && m.gia) $p.append(veDoCao(chon));
+    if (laGia(m.loai) && m.gia && m.loai != 'mang') $p.append(veDoCao(chon));
     if (m.loai == 'doLine') $p.append(veIR());
     if (m.loai == 'servo') $p.append(veServo(banLap));
     $p.append($('<button type="button" class="sra-lr-nut-thao sra-lr-thao-chon"></button>').attr('data-thao', chon)
@@ -1296,7 +1352,7 @@ var SRABangLapRap = new function() {
       if (k) chiTiet(k);
       return;
     }
-    let e = $(ev.target).closest('[data-thao], [data-son-phan], [data-cao], [data-servo-truc], [data-servo-goc], [data-servo-tay], [data-servo-gan], [data-ir], [data-banh], [data-ir-tu-the], [data-co-kieu], [data-co-dau], [data-co-mau], [data-thu-nam-cham], [data-thu-sung]')[0];
+    let e = $(ev.target).closest('[data-thao], [data-son-phan], [data-cao], [data-servo-truc], [data-servo-goc], [data-servo-tay], [data-servo-gan], [data-ir], [data-banh], [data-ir-tu-the], [data-co-kieu], [data-co-dau], [data-co-mau], [data-thu-nam-cham], [data-thu-sung], [data-thu-quay], [data-thu-vat]')[0];
     if (!e) return;
     if (bamServo(e)) return;
     if (bamCoCau(e)) return;
@@ -1482,7 +1538,7 @@ var SRABangLapRap = new function() {
       chiTiet(null);
       let b = document.createElement('div');
       b.className = 'sra-lr-bong';
-      let kich = { sieuAm: [5.2, 2.4], laze: [3.4, 2.4], camera: [4.0, 2.5], mauXa: [3.0, 3.2], doLine: [1.8, 2.4], cham: [1.8, 2.4], gyro: [2.6, 3.0], gps: [3.0, 3.3], lidar: [4.3, 4.3], servo: [2.6, 3.6] }[keo.loai] || [3.0, 3.0];
+      let kich = { sieuAm: [5.2, 2.4], laze: [3.4, 2.4], camera: [4.0, 2.5], mauXa: [3.0, 3.2], lua: [3.0, 2.2], mang: [3.0, 4.4], doLine: [1.8, 2.4], cham: [1.8, 2.4], gyro: [2.6, 3.0], gps: [3.0, 3.3], lidar: [4.3, 4.3], servo: [2.6, 3.6] }[keo.loai] || [3.0, 3.0];
       let s = svg('svg', { viewBox: [-kich[0] / 2, -kich[1] / 2, kich[0], kich[1]].join(' '), width: kich[0] * 24, height: kich[1] * 24 });
       veLinhKien(keo.loai, s);
       b.appendChild(s);

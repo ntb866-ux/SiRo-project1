@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Trục cấp hộp quay 90° thì một hộp rơi ra. Muốn thả 3 hộp thì trục quay tổng cộng bao nhiêu độ?",
+      "dung": "270°",
+      "sai": [
+        "90°",
+        "180°",
+        "360°"
+      ],
+      "viSao": "3 × 90° = 270°. Đếm góc quay là đếm được số hộp."
+    },
+    {
+      "hoi": "Thả hộp khi xe đang chạy tới thì hộp nằm ở đâu?",
+      "dung": "Trượt thêm về phía trước so với chỗ thả",
+      "sai": [
+        "Nằm đúng ngay dưới chỗ thả hộp",
+        "Văng về phía sau so với chỗ thả",
+        "Rơi chậm hơn nên bay theo xe mãi"
+      ],
+      "viSao": "Lúc rời xe, hộp vẫn có vận tốc của xe (quán tính), nên còn đi tới một đoạn rồi mới dừng."
+    },
+    {
+      "hoi": "Vì sao nên nhích xe 4 cm giữa hai lần thả ở chỗ bạn B?",
+      "dung": "Để mỗi hộp nằm riêng một chỗ, không chồng lên nhau",
+      "sai": [
+        "Để máng có thời gian làm thêm một hộp mới",
+        "Để xe tới lối ra sớm hơn trước khi hết giờ",
+        "Để trục cấp hộp quay trở lại vị trí lúc đầu"
+      ],
+      "viSao": "Thả một chỗ thì hộp sau rơi lên hộp trước, chồng cao dễ đổ ra khỏi ô."
+    },
+    {
+      "hoi": "Xe thả 1 hộp ở A rồi 3 hộp ở B. Đoạn chương trình nào ngắn nhất cho chỗ B?",
+      "dung": "Lặp lại 3 lần: đi 4, thả 1 hộp",
+      "sai": [
+        "Đi 4, thả 1 hộp, rồi viết lại 3 lần",
+        "Lặp lại 4 lần: đi 3, thả 1 hộp",
+        "Lặp lại 1 lần: đi 4, thả 1 hộp"
+      ],
+      "viSao": "Việc giống nhau làm 3 lần thì đưa vào vòng lặp 3 lần."
+    }
+  ]
+}

@@ -364,7 +364,7 @@ var SRAXe = new function() {
         r.sraLuoi = r.sraLuoi.concat(SRAXeDungHinh.dungVat(scene, 'sraBanhRangKep', [{ khoi: br.khoi.map((k) => H.chuanHoa(k)), trangTri: [] }], [0, 0, 0], truc));
         let ve = c.render;
         c.render = function(delta) { ve(delta); truc.rotation.y = c.position * RAD; };
-      }
+      } else c = SRAThietBiThem.taoDongCo(td, r, scene);      // quạt, con lăn, máng thả
       if (!c) return;
       c.sraXe = true; c.sraLoai = td.loai; c.sraMoTa = td;
       c.componentIndex = r.componentIndex++;

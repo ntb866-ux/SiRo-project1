@@ -20,9 +20,9 @@
 //   - Ổ RJ25 (6P6C): khoảng 15 × 13 × 19 mm; dây dẹt 6 lõi khoảng 6 × 2,5 mm.
 //   - Pin 18650: Ø18 × 65 mm, khoảng 46 g mỗi viên.
 (function(goc, tao) {
-  if (typeof module == 'object' && module.exports) module.exports = tao(require('./hinh-khoi.js'));
-  else goc.SRALinhKien = tao(goc.SRAHinhKhoi);
-})(typeof self != 'undefined' ? self : this, function(H) {
+  if (typeof module == 'object' && module.exports) module.exports = tao(require('./hinh-khoi.js'), require('./thiet-bi-them.js'));
+  else goc.SRALinhKien = tao(goc.SRAHinhKhoi, goc.SRAThietBiThem);
+})(typeof self != 'undefined' ? self : this, function(H, TB) {
   'use strict';
   const V = H.V, Q = H.Q;
   const PI = Math.PI;
@@ -62,12 +62,21 @@
   // Lốp vẫn là một hình trụ bo tròn (hình bao các con lăn); lực ma sát theo từng phương do vat-li.js tự tính.
   //   maSat: hệ số ma sát (con lăn cao su) theo phương trục con lăn; maSatLan: lực cản lăn của con lăn (ổ trục)
   //   khoiLuong: một bánh (g), soConLan, dConLan: đường kính giữa con lăn (cm)
-  const LOAI_BANH = ['thuong', 'omni', 'mecanum'];
+  // 'to', 'nho': như bánh thường nhưng khác đường kính, xem CO_BANH.
+  const LOAI_BANH = ['thuong', 'omni', 'mecanum', 'to', 'nho'];
   const BANH_CON_LAN = {
     omni: { gocConLan: 90, maSat: 0.8, maSatLan: 0.03, khoiLuong: 32, soConLan: 10, dConLan: 1.0, dDia: 5.2 },
     mecanum: { gocConLan: 45, maSat: 0.8, maSatLan: 0.03, khoiLuong: 42, soConLan: 10, dConLan: 1.1, dDia: 4.9 }
   };
-  const bonBanh = (c) => !!c && LOAI_BANH.indexOf(c.banh) > 0;
+  const bonBanh = (c) => !!c && !!BANH_CON_LAN[c.banh];
+  // Cỡ bánh cao su: chu vi (cm), khối lượng lốp và vành (g). Khung xe giữ nguyên độ cao, chỉ dời trục bánh cùng hai
+  // motor lên hoặc xuống, nên bi tự do và các cảm biến ở nguyên chỗ cũ:
+  //   to   trục cao hơn: motor nhô lên, mạch chủ đứng trên trụ dài hơn NANG_MACH_TO cm, mép gập trên vách được khoét
+  //   nho  trục thấp hơn: motor thò xuống dưới, tấm đáy được khoét hai lỗ (|x| 2,3…4,3; z −1,15…5,6)
+  const CO_BANH = { thuong: { chuVi: TS.chuViBanh, lop: 20, vanh: 9 }, to: { chuVi: 30, lop: 38, vanh: 20 }, nho: { chuVi: 15, lop: 12, vanh: 6 } };
+  const NANG_MACH_TO = 0.9, KHOET = { x0: 2.3, x1: 4.3, z0: -1.15, z1: 5.6 };
+  const chuViBanh = (c) => (CO_BANH[c && c.banh] || CO_BANH.thuong).chuVi;
+  const rBanhCua = (c) => chuViBanh(c) / PI / 2;
 
   // ---------- Hàm viết gọn ----------
   const hop = (kt, vt, vl, them) => Object.assign({ k: 'hop', kt: kt, vt: vt, vl: vl }, them);
@@ -101,6 +110,8 @@
     }
     return { khoi: k, trangTri: tt, mieng: mieng, huong: phap };
   }
+
+  const HAM = { hop: hop, tru: tru, cau: cau, lang: lang, oRJ25: oRJ25, KT_O: KT_O, nhom: TS.nhom, klKhoi: (ds, md) => klKhoi(ds, md), ten: T };      // cho thiet-bi-them.js
 
   // ---------- Dây RJ25 ----------
   // Đường tâm dây đi qua các điểm mốc (làm trơn Catmull-Rom), dây dẹt 0,6 × 0,25 cm.
@@ -184,7 +195,7 @@
   // siêu âm lấy ổ trước còn trống gần nó nhất; gyro, GPS cắm ổ sau (6…8) cũng theo thứ tự trái sang phải.
   const X_LO = [-3, -1.5, 0, 1.5, 3];
   const X_NAP = [-3, 3], O_NAP = [6, 8];
-  const TOI_DA = { doLine: 7, mau: 3, cham: 1, sieuAm: 4, laze: 2, camera: 1, lidar: 1, mauXa: 1, gyro: 1, gps: 1, servo: 1, but: 1, namCham: 2, coCau: 1, kep: 1, sung: 1 };   // số có trong khay (mắt dò line: 3 dưới mũi + 4 dưới gầm)
+  const TOI_DA = { doLine: 7, mau: 3, cham: 1, sieuAm: 4, laze: 2, camera: 1, lidar: 1, mauXa: 1, gyro: 1, gps: 1, servo: 1, but: 1, namCham: 2, coCau: 1, kep: 1, sung: 1, lua: 2, mang: 1, quat: 1, conLan: 1 };   // số có trong khay (mắt dò line: 3 dưới mũi + 4 dưới gầm)
   const TOI_DA_DUOI = { doLine: 3, mau: 2, cham: 1 };      // thanh dưới mũi (mắt dò line, cảm biến màu, chạm)
   // Gầm xe (dưới tấm đáy): mắt dò line TCRT5000 đặt ở (x, z) bất kì. Mạch đầu đo 1,4 × 1,5 cm treo dưới tấm đáy,
   // ổ RJ25 nằm ngay sau mạch (cũng treo dưới tấm đáy, cách sân 5 mm), dây chạy dọc gầm ra phía đuôi rồi vòng lên.
@@ -327,12 +338,12 @@
 
   // Cảm biến trên giá bên ở vị trí u, góc goc có nằm ngang bánh xe không (theo chiều dọc thân xe)
   // Xe 4 bánh (c.banh omni/mecanum): khe giữa bánh sau và bánh trước (z 3,6…8) ngắn hơn cảm biến, nên giá bên luôn ngang bánh.
-  const nganBanh = (gia, u, goc, c) => !!GIA[gia].caoTrenBanh && (bonBanh(c) || u - nuaRongSieuAm(goc) < TS.rBanh + 0.45);      // 0,45 cm: khi xoay, vỏ còn bị đẩy ra và lệch về phía bánh
+  const nganBanh = (gia, u, goc, c) => !!GIA[gia].caoTrenBanh && (bonBanh(c) || u - nuaRongSieuAm(goc) < rBanhCua(c) + 0.45);      // 0,45 cm: khi xoay, vỏ còn bị đẩy ra và lệch về phía bánh
   // Khoảng độ cao (tâm cảm biến so với mặt sân, cm) cho phép tại vị trí u, góc goc
   // c (tuỳ chọn): cấu hình đã chuẩn hoá; có cơ cấu công tác ở mũi thì siêu âm mũi phải cao hơn cơ cấu
   function gioiHanCao(gia, u, goc, c) {
-    let g = GIA[gia], min = nganBanh(gia, u, goc, c) ? g.caoTrenBanh : g.cao[0];
-    if (c && c.co && gia == 'truoc') min = Math.max(min, CO.caoSa[c.co.loai]);
+    let g = GIA[gia], min = nganBanh(gia, u, goc, c) ? tron2(g.caoTrenBanh + Math.max(0, chuViBanh(c) - TS.chuViBanh) / PI) : g.cao[0];
+    if (c && c.co && gia == 'truoc') min = Math.max(min, caoSaCo(c.co));
     return [min, g.cao[1]];
   }
 
@@ -358,7 +369,7 @@
   // Bút vẽ cắm thẳng đứng qua lỗ giữa tấm đáy, ngay dưới điểm giữa trục bánh (tâm quay của xe):
   // ống giữ bút Ø BUT.dOng chiếm chỗ dưới gầm, mắt dò line dưới gầm không đặt chồng lên được.
   const BUT = { dOng: 1.5, dBut: 1.1, dauBut: 0.06, nang: 0.35, nuaGam: 0.75, zPinCo: 0.25, zPinBut: 4.85, beRong: 1.0 };
-  function loiGam(x, z, ds, coBut, loai) {
+  function loiGam(x, z, ds, coBut, loai, banh) {
     // mô-đun gầm chiếm |x − x₀| < w và z₀ − w − (ổ cắm 1,9) … z₀ + w (w: nửa bề rộng theo loại); ống bút chiếm |x|, |z| < 0,75
     let w = nuaGam(loai), rB = BUT.dOng / 2, ten = loai == 'namCham' ? T('Nam châm điện', 'The electromagnet') : T('Mắt dò line', 'The line sensor');
     let tenD = loai == 'namCham' ? T('nam châm', 'magnet') : T('mắt dò line', 'line sensor');
@@ -366,6 +377,7 @@
       return T('Chỗ này đụng ống giữ bút vẽ ở giữa gầm xe. Dời ' + tenD + ' sang bên hoặc ra trước.', 'This spot hits the pen holder in the middle of the underside. Move the ' + tenD + ' to the side or forward.');
     let xMax = GAM.x + GAM.nuaRong - w, z0 = GAM.z0 + w - GAM.nuaDai, z1 = GAM.z1 + GAM.nuaDai - w;
     if (Math.abs(x) > xMax + 1e-6) return T(ten + ' dưới gầm chỉ đặt được cách giữa tối đa ' + so1(xMax) + ' cm, xa hơn thì lòi ra ngoài tấm đáy.', ten + ' under the car can sit at most ' + so1(xMax) + ' cm from the middle; further out it sticks out past the base plate.');
+    if (banh == 'nho' && Math.abs(x) > KHOET.x0 - w + 1e-6) return T('Xe bánh nhỏ có hai motor thò xuống dưới tấm đáy, nên ' + tenD + ' dưới gầm chỉ đặt được cách giữa tối đa ' + so1(KHOET.x0 - w) + ' cm.', 'With small wheels the two motors stick out under the base plate, so the ' + tenD + ' can sit at most ' + so1(KHOET.x0 - w) + ' cm from the middle.');
     if (z < z0 - 1e-6) return T(ten + ' dưới gầm phải đặt từ z = ' + so1(z0) + ' cm trở lên: phía sau còn ổ cắm và đầu dây.', ten + ' under the car must sit at z = ' + so1(z0) + ' cm or more: behind it are its socket and cable.');
     if (z > z1 + 1e-6) return T(ten + ' dưới gầm chỉ đặt tới z = ' + so1(z1) + ' cm, trước đó là thanh dưới mũi xe.', ten + ' under the car can sit up to z = ' + so1(z1) + ' cm; beyond that is the front bar.');
     if (Math.abs(x) < GAM.xBi + w - 1e-6 && z + w > GAM.zBi + 1e-6) return T('Chỗ này đụng vỏ bi tự do. Dời ' + tenD + ' ra sau hoặc sang bên.', 'This spot hits the caster ball housing. Move the ' + tenD + ' back or to the side.');
@@ -395,7 +407,7 @@
   //           vào thanh răng trên ray, hành trình tối đa hanhTrinh (ngắn lại nếu siêu âm mũi thấp)
   const CO_Z_MAT = 11.4;
   const CO = {
-    LOAI: { coDinh: 1, tay: 1, truot: 1 }, DAU: { namCham: 1, kep: 1, sung: 1, long: 1, congTac: 1 },
+    LOAI: { coDinh: 1, tay: 1, truot: 1 }, DAU: { namCham: 1, kep: 1, sung: 1, long: 1, congTac: 1, quat: 1, conLan: 1 },
     zMat: CO_Z_MAT, yDuoi: 3.6, yTren: 6.0,
     caoSa: { coDinh: 7.3, tay: 7.3, truot: 9.4 },
     coDinh: { M: [0, 2.7, 13.4] },
@@ -413,6 +425,8 @@
   // ngược chiều, luôn song song. Mô-men servo chia đều cho hai hàm.
   const SERVO_KEP = Object.assign({}, { ten: 'Servo SG90 (kẹp)', dienAp: 5, tocDoKhongTai: 600, momenKet: 1.8 * 0.0980665 * 1e7 / 2,
     momenMaSat: 0.3 * 0.0980665 * 1e7 / 2, tocDoLenhToiDa: 600, tiSoTruyen: 300, quanTinhRoto: 0.05 / 2 });
+  // Độ cao nhỏ nhất của tâm cảm biến trên giá mũi khi có cơ cấu công tác (quạt cao hơn các đầu khác)
+  const caoSaCo = (co) => Math.max(CO.caoSa[co.loai], co.loai != 'tay' && TB.CAO_SA[co.dau] || 0);
   function chuanHoaCo(v, c) {
     if (!v || !CO.LOAI[v.loai]) return null;
     if (c.duoi.some((m) => m.loai == 'cham')) return null;            // tấm cản chiếm mũi xe
@@ -420,6 +434,7 @@
     if (co.loai == 'tay') co.doan = Number(v.doan) == 2 ? 2 : 1;
     if (co.dau == 'long' && co.loai != 'tay') co.dau = null;            // lồng chỉ treo ở đầu cánh tay
     if (co.dau == 'congTac' && co.loai != 'tay') co.dau = null;         // công tắc chạm chỉ bắt ở đầu cánh tay
+    if (co.dau == 'conLan' && co.loai == 'tay') co.dau = null;          // con lăn hút phải nằm sát sân, song song mặt sân
     if (co.loai == 'coDinh' && !co.dau) return null;
     let soMau = c.duoi.concat(c.gam).filter((m) => m.loai == 'mau').length;
     co.mau = !!v.mau && co.dau == 'namCham' && soMau < TOI_DA.mau;     // cảm biến màu nhìn xuống, cạnh nam châm
@@ -450,7 +465,9 @@
   // Mô-đun vượt số lượng, ra ngoài chỗ gắn hoặc chồng lên mô-đun đứng trước nó trong danh sách thì bị bỏ.
   // Mô-đun bắt lên giá (một mô-đun mỗi giá): siêu âm HC-SR04, laze VL53L1X, camera OV2640,
   // nam châm điện KK-P20/15 (mặt hút nhìn ra ngoài theo giá, nhận cổng động cơ)
-  const LOAI_GIA = ['sieuAm', 'laze', 'camera', 'namCham', 'mauXa'];
+  // Mô-đun trong thiet-bi-them.js: cảm biến lửa 'lua', máng thả hộp 'mang' (chỉ giá trái, phải, sau; nhận cổng động cơ)
+  const LOAI_GIA = ['sieuAm', 'laze', 'camera', 'namCham', 'mauXa', 'lua', 'mang'];
+  const giaNhan = (loai, gia) => loai != 'mang' || gia != 'truoc';
   function chuanHoaCauHinh(vao) {
     vao = vao || {};
     let c = { banh: LOAI_BANH.indexOf(vao.banh) >= 0 ? vao.banh : MAC_DINH.banh };
@@ -460,9 +477,10 @@
     c.sa = [];
     saVao.forEach(function(m) {
       if (!m || !GIA[m.gia] || c.sa.some((n) => n.gia == m.gia)) return;
-      let goc = tron2(kep(Number(m.goc) || 0, -GOC_SA, GOC_SA)), gh = gioiHanU(m.gia, goc);
+      let goc = m.loai == 'mang' ? 0 : tron2(kep(Number(m.goc) || 0, -GOC_SA, GOC_SA)), gh = gioiHanU(m.gia, goc);      // máng thả hộp không xoay
       let u = tron2(kep(Number(m.u) || 0, gh[0], gh[1])), ch = gioiHanCao(m.gia, u, goc, { banh: c.banh }), cao = m.cao == null || !isFinite(Number(m.cao)) ? GIA[m.gia].y : Number(m.cao);
       let loai = LOAI_GIA.indexOf(m.loai) >= 0 ? m.loai : 'sieuAm';
+      if (!giaNhan(loai, m.gia)) return;
       if (loai != 'sieuAm' && c.sa.filter((n) => n.loai == loai).length >= TOI_DA[loai]) return;
       if (loai == 'namCham' && c.sa.filter((n) => n.loai == 'namCham').length + (c.gam || []).filter((n) => n.loai == 'namCham').length >= TOI_DA.namCham) return;
       c.sa.push({ gia: m.gia, loai: loai, u: u, goc: goc, cao: tron2(kep(Math.round(cao * 10) / 10, ch[0], ch[1])) });
@@ -506,7 +524,7 @@
       if (m.loai == 'mau' && c.duoi.concat(c.gam).filter((n) => n.loai == 'mau').length >= TOI_DA.mau) return;
       if (m.loai == 'namCham' && (c.gam.some((n) => n.loai == 'namCham') || c.sa.filter((n) => n.loai == 'namCham').length >= TOI_DA.namCham)) return;      // dưới gầm một nam châm
       let x = tron2(Number(m.x) || 0), z = tron2(Number(m.z) || 0);
-      if (loiGam(x, z, c.gam, c.but, m.loai)) return;
+      if (loiGam(x, z, c.gam, c.but, m.loai, c.banh)) return;
       c.gam.push({ loai: m.loai, x: x, z: z });
     });
     c.gam.sort((a, b) => a.x - b.x);
@@ -549,7 +567,7 @@
     c.co = chuanHoaCo(vao.co, c);
     // siêu âm trên giá mũi phải nằm cao hơn tấm công tác và cơ cấu
     let saTruoc = c.sa.find((m) => m.gia == 'truoc');
-    if (c.co && saTruoc) saTruoc.cao = tron2(Math.max(saTruoc.cao, CO.caoSa[c.co.loai]));
+    if (c.co && saTruoc) saTruoc.cao = tron2(Math.max(saTruoc.cao, caoSaCo(c.co)));
 
     // --- Mạch chủ chỉ có 8 ổ: bớt siêu âm (từ giá cuối danh sách), rồi mô-đun trên nắp, rồi dưới mũi ---
     let sv = c.tren.find((m) => m.loai == 'servo');
@@ -662,6 +680,7 @@
   // Trả về phần gắn cứng (khoi, trangTri, khoiLuong), mặt hút nam châm, cảm biến màu và hai hàm kẹp (trong hệ đầu).
   function dauCongTac(loai, coMau) {
     let kq = { khoi: [], trangTri: [], khoiLuong: 0, ham: [] };
+    if (TB.DAU[loai]) return TB.DAU[loai](HAM);
     if (loai == 'namCham') {
       let dai = coMau ? 4.4 : 2.6, o = oRJ25([0, 0.16 + KT_O[2] / 2, 1.5], 'len');
       let khung = [hop([2.4, 1.0, 0.2], [0, -0.5, 0.1], 'nhom'), hop([2.6, 0.2, dai], [0, -0.1, 0.2 + dai / 2], 'nhom', { vat: 0.03 })];
@@ -866,10 +885,12 @@
       let khoi = dau.khoi.map((k) => Object.assign({}, k, { vt: raDau(k.vt) }));
       let tt = dau.trangTri.map((x) => Object.assign({}, x, { vt: raDau(x.vt) }));
       if (vatMe) { vatMe.khoi = vatMe.khoi.concat(khoi); vatMe.trangTri = vatMe.trangTri.concat(tt); vatMe.khoiLuong += dau.khoiLuong; }
-      else them({ id: 'dauCongTac', ten: co.dau == 'kep' ? T('Kẹp gắp', 'Gripper') : co.dau == 'sung' ? T('Súng bắn bi', 'Ball launcher') : co.dau == 'long' ? T('Lồng giữ khối', 'Block cage') : co.dau == 'congTac' ? T('Công tắc chạm', 'Touch switch') : T('Nam châm điện ' + NAM_CHAM.ten, NAM_CHAM.ten + ' electromagnet'), nhom: 'coCau',
+      else them({ id: 'dauCongTac', ten: co.dau == 'kep' ? T('Kẹp gắp', 'Gripper') : co.dau == 'sung' ? T('Súng bắn bi', 'Ball launcher') : co.dau == 'long' ? T('Lồng giữ khối', 'Block cage') : co.dau == 'congTac' ? T('Công tắc chạm', 'Touch switch') : TB.TEN[co.dau] ? TB.TEN[co.dau] : T('Nam châm điện ' + NAM_CHAM.ten, NAM_CHAM.ten + ' electromagnet'), nhom: 'coCau',
         khoiLuong: dau.khoiLuong, khoi: khoi.map((k) => Object.assign({}, k, { vt: V.cong(goc, k.vt) })), trangTri: tt.map((x) => Object.assign({}, x, { vt: V.cong(goc, x.vt) })) });
       let tuyet = (p) => V.cong(goc, raDau(p));             // hệ đầu → hệ xe (lúc lắp)
-      if (co.dau == 'sung') {
+      if (TB.DAU[co.dau]) {
+        ctx.tacDong.push(Object.assign({ loai: co.dau, vat: me, cong: ctx.congDC(), oMach: oCo.shift() }, dau.diem(tuyet)));
+      } else if (co.dau == 'sung') {
         ctx.tacDong.push({ loai: 'sung', vat: me, vt: tuyet(dau.nong.vt), huong: dau.nong.huong, cong: ctx.congDC(), oMach: oCo.shift() });
       } else if (co.dau == 'namCham') {
         ctx.tacDong.push({ loai: 'namCham', vat: me, vt: tuyet(dau.mat.vt), huong: dau.mat.huong, cong: ctx.congDC(), oMach: oCo.shift(), ten: T('đầu công tác', 'tool') });
@@ -1005,7 +1026,9 @@
       ung.sort((a, b) => Math.hypot(viTriO(a)[0], viTriO(a)[1] - 11) - Math.hypot(viTriO(b)[0], viTriO(b)[1] - 11) || a - b);
       oCo.push(ung[0]); daDung.push(ung[0]);
     }
-    let R = TS.rBanh, e = TS.dayKhung, y0 = TS.yDay, y1 = y0 + e;   // y1: mặt trên tấm đáy
+    let R = rBanhCua(c), e = TS.dayKhung, y0 = TS.yDay, y1 = y0 + e;   // y1: mặt trên tấm đáy
+    let dM = c.banh == 'to' ? NANG_MACH_TO : 0;                       // mạch chủ (và mọi thứ trên nó) cao thêm bấy nhiêu
+    let thongSo = Object.assign({}, TS, { chuViBanh: chuViBanh(c), dBanh: 2 * R, rBanh: R });
     let than = [], day = [], camBien = [], vatPhu = [], tacDong = [];
     let them = (ct) => { than.push(ct); return ct; };
     // Cổng động cơ: A, B là hai bánh (xe 4 bánh: A, B bánh sau, C, D bánh trước); sau đó servo trên nắp,
@@ -1018,22 +1041,36 @@
     // --- Khung nhôm chữ U ---
     let yVach = 5.0;   // mép trên vách bên
     let vlKhung0 = c.son.khung ? 'son:' + c.son.khung : 'nhom';     // khung sơn màu hay để nhôm trần
+    // tấm đáy z −4…13; bánh nhỏ thì khoét hai lỗ cho motor thò xuống
+    let tamDay = function(khoet) {
+      let K = KHOET, y = y0 + e / 2;
+      if (!khoet) return [hop([9.0, e, 17.0], [0, y, 4.5], vlKhung0, { vat: 0.04 })];
+      let zg = (K.z0 + K.z1) / 2, dg = K.z1 - K.z0;
+      return [hop([9.0, e, K.z0 + 4], [0, y, (K.z0 - 4) / 2], vlKhung0), hop([9.0, e, 13 - K.z1], [0, y, (13 + K.z1) / 2], vlKhung0), hop([2 * K.x0, e, dg], [0, y, zg], vlKhung0),
+        hop([4.5 - K.x1, e, dg], [-(4.5 + K.x1) / 2, y, zg], vlKhung0), hop([4.5 - K.x1, e, dg], [(4.5 + K.x1) / 2, y, zg], vlKhung0)];
+    };
+    // mép gập trong đỡ mạch chủ (z −4…7); bánh to thì khoét chỗ motor nhô lên
+    let mepGap = function(khoet) {
+      let kq = [];
+      for (let s of [-1, 1]) for (let z of khoet ? [[-4, KHOET.z0], [KHOET.z1, 7]] : [[-4, 7]])
+        kq.push(hop([1.0, e, z[1] - z[0]], [s * 3.8, yVach - e / 2, (z[0] + z[1]) / 2], vlKhung0));
+      return kq;
+    };
+    // hai đầu vít giữ motor trên mỗi vách, dời theo motor nhưng luôn nằm trên vách
+    let yVit = [kep(R + 0.75, y1 + 1.2, yVach - 0.3), kep(R - 0.75, y1 + 0.35, yVach - 1.2)];
     them({ id: 'khung', ten: 'Khung nhôm', nhom: 'khung', matDo: TS.nhom, khoi: [
-      hop([9.0, e, 17.0], [0, y0 + e / 2, 4.5], vlKhung0, { vat: 0.04 }),                           // tấm đáy z -4…13
       hop([e, yVach - y1, 11.0], [-4.4, (y1 + yVach) / 2, 1.5], vlKhung0),                          // vách trái z -4…7
       hop([e, yVach - y1, 11.0], [4.4, (y1 + yVach) / 2, 1.5], vlKhung0),
       lang([[7.0, y1], [10.0, y1], [7.0, yVach]], e, 'x', [-4.4, 0, 0], vlKhung0),                  // vách vát xuống phía mũi
       lang([[7.0, y1], [10.0, y1], [7.0, yVach]], e, 'x', [4.4, 0, 0], vlKhung0),
-      hop([8.6, yVach - y1, e], [0, (y1 + yVach) / 2, -3.9], vlKhung0),                             // vách sau
-      hop([1.0, e, 11.0], [-3.8, yVach - e / 2, 1.5], vlKhung0),                                    // mép gập trong đỡ mạch chủ
-      hop([1.0, e, 11.0], [3.8, yVach - e / 2, 1.5], vlKhung0)
-    ], trangTri: [
+      hop([8.6, yVach - y1, e], [0, (y1 + yVach) / 2, -3.9], vlKhung0)                              // vách sau
+    ].concat(tamDay(c.banh == 'nho'), mepGap(c.banh == 'to')), trangTri: [
       // lỗ bắt vít trên tấm đáy (vẽ, không khoét), đầu vít giữ motor trên vách
       { k: 'luoiLo', vt: [0, y1, 8.9], phap: [0, 1, 0], len: [0, 0, 1], kt: [7.2, 4.8], buoc: 0.8, d: 0.4 },
-      { k: 'dia', d: 0.5, vt: [-4.5, R + 0.75, -0.6], phap: [-1, 0, 0], vl: 'thep' },
-      { k: 'dia', d: 0.5, vt: [-4.5, R - 0.75, -0.6], phap: [-1, 0, 0], vl: 'thep' },
-      { k: 'dia', d: 0.5, vt: [4.5, R + 0.75, -0.6], phap: [1, 0, 0], vl: 'thep' },
-      { k: 'dia', d: 0.5, vt: [4.5, R - 0.75, -0.6], phap: [1, 0, 0], vl: 'thep' }
+      { k: 'dia', d: 0.5, vt: [-4.5, yVit[0], -0.6], phap: [-1, 0, 0], vl: 'thep' },
+      { k: 'dia', d: 0.5, vt: [-4.5, yVit[1], -0.6], phap: [-1, 0, 0], vl: 'thep' },
+      { k: 'dia', d: 0.5, vt: [4.5, yVit[0], -0.6], phap: [1, 0, 0], vl: 'thep' },
+      { k: 'dia', d: 0.5, vt: [4.5, yVit[1], -0.6], phap: [1, 0, 0], vl: 'thep' }
     ] });
 
     // --- Hai motor TT (gắn vào khung) ---
@@ -1075,7 +1112,7 @@
     ], trangTri: [] });
 
     // --- Mạch chủ: trụ đồng, mạch in, nắp, 8 ổ RJ25 ---
-    let yMach = yVach + 0.6, yMat = yMach + 0.16;     // mặt trên mạch in
+    let yMach = yVach + 0.6 + dM, yMat = yMach + 0.16;     // mặt trên mạch in
     let khoiMach = [
       hop([8.6, 0.16, 9.9], [0, yMach + 0.08, 3.55], 'mach_in'),                                 // z -1,4…8,5
       hop([8.6, 1.24, 6.3], [0, yMat + 0.62, 3.55], 'nap_mach', { vat: 0.08 })                    // nắp che linh kiện z 0,4…6,7
@@ -1096,8 +1133,9 @@
     });
     them({ id: 'machChu', ten: 'Mạch chủ có nắp', nhom: 'machChu', khoiLuong: 52, khoi: khoiMach, trangTri: ttMach });
     them({ id: 'truDo', ten: 'Trụ đỡ mạch chủ', nhom: 'machChu', matDo: TS.dongThau, khoi: [
-      lang(lucGiac(0.5), 0.6, 'y', [-3.8, yVach + 0.3, -0.6], 'dong'), lang(lucGiac(0.5), 0.6, 'y', [3.8, yVach + 0.3, -0.6], 'dong'),
-      lang(lucGiac(0.5), 0.6, 'y', [-3.8, yVach + 0.3, 6.4], 'dong'), lang(lucGiac(0.5), 0.6, 'y', [3.8, yVach + 0.3, 6.4], 'dong')
+      // bánh to: hai trụ sau đứng ngay trên hộp số motor (mặt trên hộp số cao R + 1,125)
+      ...[-3.8, 3.8].map((x) => { let y = dM ? R + 1.125 : yVach; return lang(lucGiac(0.5), yMach - y, 'y', [x, (yMach + y) / 2, -0.6], 'dong'); }),
+      ...[-3.8, 3.8].map((x) => lang(lucGiac(0.5), yMach - yVach, 'y', [x, (yMach + yVach) / 2, 6.4], 'dong'))
     ], trangTri: [] });
 
     // --- Vỏ bi tự do (viên bi là vật thể riêng, lăn tự do trong vỏ); xe 4 bánh không có bi ---
@@ -1160,7 +1198,7 @@
         camBien.push({ loai: 'mau', cong: cong(), chiTiet: ct.id, x: x, duoi: iMat[i], vt: dd.vt, huong: dd.huong, den: dd.den, oMach: oMat[i], ten: ten });
         let xo = oMach[oMat[i]].mieng[0];
         day.push(dayRJ25('day_' + ct.id, 'Dây RJ25 cảm biến màu ' + ten, o, oMach[oMat[i]],
-          [[x + (xo - x) * 0.15, 2.9, 9.7], [x + (xo - x) * 0.6, 5.2, 9.25], [xo, 7.9, 9.15], [xo, 9.35, 8.45]], [1, 0, 0]));
+          [[x + (xo - x) * 0.15, 2.9, 9.7], [x + (xo - x) * 0.6, 5.2, 9.25], [xo, 7.9 + dM, 9.15], [xo, 9.35 + dM, 8.45]], [1, 0, 0]));
         return;
       }
       let iDL = thuDL++;
@@ -1174,7 +1212,7 @@
       camBien.push({ loai: 'doLine', cong: cg, chiTiet: ct.id, x: x, lo: c.lo ? X_LO.indexOf(x) : null, duoi: iMat[i], vt: dd.vt, huong: dd.huong, den: dd.den, oMach: oMat[i], ten: ten, che: c.ir });
       let xo = oMach[oMat[i]].mieng[0];
       day.push(dayRJ25('day_' + ct.id, 'Dây RJ25 dò line ' + ten, o, oMach[oMat[i]],
-        [[x + (xo - x) * 0.15, 2.9, 9.7], [x + (xo - x) * 0.6, 5.2, 9.25], [xo, 7.9, 9.15], [xo, 9.35, 8.45]], [1, 0, 0]));
+        [[x + (xo - x) * 0.15, 2.9, 9.7], [x + (xo - x) * 0.6, 5.2, 9.25], [xo, 7.9 + dM, 9.15], [xo, 9.35 + dM, 8.45]], [1, 0, 0]));
     });
 
     // --- Mắt dò line dưới gầm: mạch đầu đo treo dưới tấm đáy, ổ RJ25 ngay sau mạch, dây chạy dọc gầm ra đuôi ---
@@ -1190,8 +1228,8 @@
         namChamGam = { loai: 'namCham', vat: 'than', vt: [x, y0 - NAM_CHAM.h, z], huong: [0, -1, 0], oMach: so, chiTiet: ct.id, gam: i, ten: T('dưới gầm', 'under the car') };
         let zRa = o.mieng[2] - DAY.dauCam[2] - 0.5, xo = om.mieng[0], moc = [];
         if (zRa - 1.0 > -3.4) moc.push([x, y0 - 0.25, zRa - 1.0]);
-        moc.push([x, y0 - 0.3, -3.9], [x, y0 + 0.4, -4.35], [x, 4.4, -4.3], [x + (xo - x) * 0.3, 5.75, -4.1]);
-        if (so <= 5) moc.push([x + (xo - x) * 0.7, 9.8, -1.0], [xo, 10.2, 4.5]);
+        moc.push([x, y0 - 0.3, -3.9], [x, y0 + 0.4, -4.35], [x, 4.4, -4.3], [x + (xo - x) * 0.3, 5.75 + dM, -4.1]);
+        if (so <= 5) moc.push([x + (xo - x) * 0.7, 9.8 + dM, -1.0], [xo, 10.2 + dM, 4.5]);
         day.push(dayRJ25('day_namChamGam', 'Dây RJ25 nam châm dưới gầm', o, om, moc, [1, 0, 0]));
         return;
       }
@@ -1208,8 +1246,8 @@
       let zRa = o.mieng[2] - DAY.dauCam[2] - 0.5, xo = om.mieng[0];
       let moc = [];
       if (zRa - 1.0 > -3.4) moc.push([x, y0 - 0.25, zRa - 1.0]);
-      moc.push([x, y0 - 0.3, -3.9], [x, y0 + 0.4, -4.35], [x, 4.4, -4.3], [x + (xo - x) * 0.3, 5.75, -4.1]);
-      if (so <= 5) moc.push([x + (xo - x) * 0.7, 9.8, -1.0], [xo, 10.2, 4.5]);
+      moc.push([x, y0 - 0.3, -3.9], [x, y0 + 0.4, -4.35], [x, 4.4, -4.3], [x + (xo - x) * 0.3, 5.75 + dM, -4.1]);
+      if (so <= 5) moc.push([x + (xo - x) * 0.7, 9.8 + dM, -1.0], [xo, 10.2 + dM, 4.5]);
       day.push(dayRJ25('day_' + ct.id, 'Dây RJ25 dò line ' + ten, o, om, moc, [1, 0, 0]));
     });
 
@@ -1279,6 +1317,9 @@
         ttSa = [{ k: 'dia', d: 0.85, vt: ra([0, 0, 2.165]), phap: huong, vl: 'kinh_den' },
           { k: 'nhan', kt: [1.2, 0.35], vt: ra([0, 0.78, 0.405]), phap: huong, len: [0, 1, 0], ve: 'chu', chu: 'TCS34725' }];
         klSa = 8; tenCt = 'Cảm biến màu nhìn xa TCS34725'; vtCb = ra([0, 0, 2.17]);
+      } else if (TB.GIA[loai]) {
+        let k = TB.GIA[loai](HAM, { ra: ra, xoay: xoay, huong: huong, ySan: -ySa });
+        khoiSa = k.khoi.concat([o.khoi]); ttSa = k.trangTri; klSa = k.khoiLuong; tenCt = k.ten; vtCb = k.vt;
       } else if (loai == 'namCham') {
         // nam châm điện KK-P20/15 bắt vít vào tấm đế nhôm, lõi hút nhìn ra ngoài; mạch điều khiển sau tấm đế
         khoiSa = [hop([3.0, 2.2, 0.3], ra([0, 0, 0.15]), 'nhom', { vat: 0.04, xoay: xoay }),
@@ -1306,6 +1347,8 @@
       let so = oSa[m.gia];
       if (loai == 'namCham') {
         tacDong.push({ loai: 'namCham', vat: 'than', vt: vtCb, huong: huong, cong: congDC(), oMach: so, gia: m.gia, chiTiet: ct.id, ten: g.ten });
+      } else if (loai == 'mang') {
+        tacDong.push({ loai: 'mang', vat: 'than', vt: vtCb, xoay: q, cong: congDC(), oMach: so, gia: m.gia, chiTiet: ct.id, ten: g.ten });
       } else {
       let cb = { loai: loai, cong: cong(), chiTiet: ct.id, vt: vtCb, huong: huong, xoay: q, gia: m.gia, u: u, x: g.truc == 'x' ? u : g.mat, goc: goc, cao: ySa,
         ten: c.sa.length > 1 ? g.ten : '', oMach: so };
@@ -1314,10 +1357,10 @@
       }
       let mo = oMach[so].mieng, xo = mo[0];
       let moc;
-      if (m.gia == 'truoc' && so <= 5) moc = [[u + (xo - u) * 0.3, 8.9 + dy, 10.1], [u + (xo - u) * 0.8, 9.5 + Math.max(0, dy * 0.6), 8.8]];
+      if (m.gia == 'truoc' && so <= 5) moc = [[u + (xo - u) * 0.3, 8.9 + Math.max(dy, dM), 10.1], [u + (xo - u) * 0.8, 9.5 + Math.max(dM, dy * 0.6), 8.8]];
       else {
         // từ ổ trên tai, vòng lên trên rồi đi tới ổ trên mạch chủ (hàng trước: ổ hướng lên; hàng sau: ổ hướng ra sau)
-        let dau = V.cong(o.mieng, [0, 1.6, 0]), cao = Math.max(o.mieng[1] + 1.6, 10.6);
+        let dau = V.cong(o.mieng, [0, 1.6, 0]), cao = Math.max(o.mieng[1] + 1.6, 10.6 + dM);
         let toi = so <= 5 ? [xo, cao, mo[2]] : [xo, mo[1] + 1.4, mo[2] - 1.6];
         moc = [dau, [(dau[0] + toi[0]) / 2, cao, (dau[2] + toi[2]) / 2], toi];
       }
@@ -1359,7 +1402,7 @@
       camBien.push({ loai: 'cham', cong: cg, chiTiet: ct.id, x: xCham, oMach: oCham, lo: c.lo ? X_LO.indexOf(xCham) : null, duoi: iCham });
       let xo = oMach[oCham].mieng[0];
       day.push(dayRJ25('day_cham', 'Dây RJ25 cảm biến chạm', o, oMach[oCham],
-        [[xCham + (xo - xCham) * 0.15, 2.9, 9.7], [xCham + (xo - xCham) * 0.6, 5.2, 9.25], [xo, 7.9, 9.15], [xo, 9.35, 8.45]], [1, 0, 0]));
+        [[xCham + (xo - xCham) * 0.15, 2.9, 9.7], [xCham + (xo - xCham) * 0.6, 5.2, 9.25], [xo, 7.9 + dM, 9.15], [xo, 9.35 + dM, 8.45]], [1, 0, 0]));
     }
 
     // --- Gyro và GPS đặt trên nắp mạch chủ ---
@@ -1463,8 +1506,8 @@
       camBien.push({ loai: 'but', cong: cong(), chiTiet: 'giaBut', vt: [0, 0, 0], oMach: oBut });
       let m = oMach[oBut].mieng;
       day.push(dayRJ25('day_but', 'Dây RJ25 bút vẽ', o, oMach[oBut],
-        oBut <= 5 ? [[0, 5.3, -2.4], [0, 5.3, -1.0], [m[0] * 0.5, 9.8, 2.0], [m[0], 10.2, m[2] - 1.0]]
-          : [[0, 5.0, -2.4], [m[0] * 0.5, 5.9, m[2] - DAY.dauCam[2] - 1.0]], [1, 0, 0]));
+        oBut <= 5 ? [[0, 5.3, -2.4], [0, 5.3, -1.0], [m[0] * 0.5, 9.8 + dM, 2.0], [m[0], 10.2 + dM, m[2] - 1.0]]
+          : [[0, 5.0, -2.4], [m[0] * 0.5, 5.9 + dM, m[2] - DAY.dauCam[2] - 1.0]], [1, 0, 0]));
     }
 
     // Cổng động cơ: nam châm dưới gầm nhận trước (C), rồi servo, rồi các motor của cơ cấu và đầu công tác
@@ -1574,20 +1617,21 @@
         banh.push(banhConLan(c.banh, w[0], [w[0] * TS.xBanh, R, w[1]], w[2], w[3], w[4], w[5], c.son.vanh));
       });
     }
+    let coBanh = CO_BANH[c.banh] || CO_BANH.thuong, dVanh = tron2(2 * R - 1.3662);        // lốp dày như nhau ở mọi cỡ bánh
     if (!bon) for (let s of [-1, 1]) {
       let khoi = [
         // Lốp cao su mặt cắt tròn (bo mép gần hết bề rộng, còn 1 mm mặt phẳng ở giữa): lốp chạm sân ở đúng
         // giữa bề rộng, nên khoảng cách hai điểm chạm sân bằng đúng khoảng cách hai bánh. Lốp trụ phẳng tuyệt
         // đối cứng thì điểm chạm có thể nằm bất kì đâu trên bề rộng lốp: đo được xe quay lệch ±4 % so với lí thuyết.
-        tru(TS.dBanh, TS.rongBanh, 'x', [0, 0, 0], 'cao_su', { dTrong: 5.0, kieu: 'lop', bo: TS.boLop }),
-        tru(5.0, TS.rongBanh - 0.16, 'x', [0, 0, 0], c.son.vanh ? 'son:' + c.son.vanh : 'nhua_vanh', { trong: true, kieu: 'vanh' })  // vành (nằm trong hình trụ của lốp)
+        tru(2 * R, TS.rongBanh, 'x', [0, 0, 0], 'cao_su', { dTrong: dVanh, kieu: 'lop', bo: TS.boLop }),
+        tru(dVanh, TS.rongBanh - 0.16, 'x', [0, 0, 0], c.son.vanh ? 'son:' + c.son.vanh : 'nhua_vanh', { trong: true, kieu: 'vanh' })  // vành (nằm trong hình trụ của lốp)
       ];
       banh.push({
         id: s < 0 ? 'trai' : 'phai', ten: s < 0 ? 'Bánh trái' : 'Bánh phải', cong: s < 0 ? 'outA' : 'outB', ben: s,
-        tam: [s * TS.xBanh, R, 0], truc: [1, 0, 0], d: TS.dBanh, rong: TS.rongBanh,
-        phan: [{ chiSo: [0], khoiLuong: 20 }, { chiSo: [1], khoiLuong: 9 }],
+        tam: [s * TS.xBanh, R, 0], truc: [1, 0, 0], d: 2 * R, rong: TS.rongBanh,
+        phan: [{ chiSo: [0], khoiLuong: coBanh.lop }, { chiSo: [1], khoiLuong: coBanh.vanh }],
         khoi: khoi,
-        trangTri: [{ k: 'vanhNan', ben: s, d: 5.0, x: s * (TS.rongBanh / 2 - 0.08) }, { k: 'gaiLop', d: TS.dBanh, rong: TS.rongBanh, bo: TS.boLop }],
+        trangTri: [{ k: 'vanhNan', ben: s, d: dVanh, x: s * (TS.rongBanh / 2 - 0.08) }, { k: 'gaiLop', d: 2 * R, rong: TS.rongBanh, bo: TS.boLop }],
         dongCo: DONG_CO, maSat: 0.9
       });
     }
@@ -1595,7 +1639,7 @@
     let bi = bon ? null : { id: 'bi', ten: 'Bi tự do', tam: [0, TS.dBi / 2, TS.zBi], d: TS.dBi, matDo: TS.thep, vl: 'thep', maSat: 0.25 };
 
     than = than.concat(day);
-    return { cauHinh: c, than: than, banh: banh, bi: bi, canGat: canGat, servo: servo, but: but, camBien: camBien, vatPhu: vatPhu, tacDong: tacDong, thongSo: TS, dongCo: DONG_CO };
+    return { cauHinh: c, than: than, banh: banh, bi: bi, canGat: canGat, servo: servo, but: but, camBien: camBien, vatPhu: vatPhu, tacDong: tacDong, thongSo: thongSo, dongCo: DONG_CO };
   }
 
   // Chuẩn hoá mọi khối của một chi tiết và tính khối lượng nếu cho theo khối lượng riêng
@@ -1662,12 +1706,12 @@
 
   // Phần mô tả (HTML) và các trường tương thích của tệp robot, tính từ bản lắp.
   // Dùng chung cho scripts/robot/tao-xe.js và bảng lắp ráp trong trình duyệt.
-  const TEN_CB = T({ doLine: 'Cảm biến dò line TCRT5000', mau: 'Cảm biến màu TCS34725', sieuAm: 'Cảm biến siêu âm HC-SR04', cham: 'Cảm biến chạm', gyro: 'Gyro (con quay)', gps: 'GPS', but: 'Bút vẽ',
+  const TEN_CB = T({ lua: 'Cảm biến lửa (hồng ngoại)', doLine: 'Cảm biến dò line TCRT5000', mau: 'Cảm biến màu TCS34725', sieuAm: 'Cảm biến siêu âm HC-SR04', cham: 'Cảm biến chạm', gyro: 'Gyro (con quay)', gps: 'GPS', but: 'Bút vẽ',
       laze: 'Cảm biến laze VL53L1X', camera: 'Camera OV2640', lidar: 'Lidar LD06', mauXa: 'Cảm biến màu nhìn xa (TCS34725 có thấu kính)' },
-    { doLine: 'TCRT5000 line sensor', mau: 'TCS34725 color sensor', sieuAm: 'HC-SR04 ultrasonic sensor', cham: 'Touch sensor', gyro: 'Gyro', gps: 'GPS', but: 'Pen',
+    { lua: 'Flame sensor (infrared)', doLine: 'TCRT5000 line sensor', mau: 'TCS34725 color sensor', sieuAm: 'HC-SR04 ultrasonic sensor', cham: 'Touch sensor', gyro: 'Gyro', gps: 'GPS', but: 'Pen',
       laze: 'VL53L1X laser sensor', camera: 'OV2640 camera', lidar: 'LD06 lidar', mauXa: 'Long-range color sensor (TCS34725 with lens)' });
-  const TEN_DC = T({ servo: 'Servo SG90 trên nắp (góc 0–180°)', tay: 'Cánh tay nâng, motor N20 1:298', truot: 'Thanh trượt nâng hạ, motor N20 1:100', kep: 'Kẹp gắp, servo SG90 (mở 0–7 cm)', sung: 'Súng bắn bi, motor N20 1:100 kéo lò xo', namCham: 'Nam châm điện ' + NAM_CHAM.ten },
-    { servo: 'SG90 servo on the cover (0–180°)', tay: 'Lift arm, N20 1:298 motor', truot: 'Linear lift, N20 1:100 motor', kep: 'Gripper, SG90 servo (opening 0–7 cm)', sung: 'Ball launcher, N20 1:100 motor draws the spring', namCham: NAM_CHAM.ten + ' electromagnet' });
+  const TEN_DC = T({ quat: 'Quạt thổi, motor nhỏ Ø 5 cm', conLan: 'Con lăn hút vật, motor N20 1:100', mang: 'Máng thả hộp cứu thương, servo cấp hộp', servo: 'Servo SG90 trên nắp (góc 0–180°)', tay: 'Cánh tay nâng, motor N20 1:298', truot: 'Thanh trượt nâng hạ, motor N20 1:100', kep: 'Kẹp gắp, servo SG90 (mở 0–7 cm)', sung: 'Súng bắn bi, motor N20 1:100 kéo lò xo', namCham: 'Nam châm điện ' + NAM_CHAM.ten },
+    { quat: 'Blower fan, Ø 5 cm', conLan: 'Intake rollers, N20 1:100 motor', mang: 'Rescue kit dispenser, feeder servo', servo: 'SG90 servo on the cover (0–180°)', tay: 'Lift arm, N20 1:298 motor', truot: 'Linear lift, N20 1:100 motor', kep: 'Gripper, SG90 servo (opening 0–7 cm)', sung: 'Ball launcher, N20 1:100 motor draws the spring', namCham: NAM_CHAM.ten + ' electromagnet' });
   // Danh sách động cơ ngoài hai bánh (servo trên nắp, cơ cấu công tác, nam châm), theo thứ tự cổng
   function dongCoPhu(banLap) {
     let ds = [];
@@ -1727,7 +1771,7 @@
     };
   }
 
-  return { NAM_CHAM: NAM_CHAM, SUNG: SUNG, LOAI_GIA: LOAI_GIA, TEN_CB: TEN_CB, CO: CO, N20_298: N20_298, N20_100: N20_100, SERVO_KEP: SERVO_KEP, chuanHoaCo: chuanHoaCo, soOCo: soOCo, hanhTrinhTruot: hanhTrinhTruot, dongCoPhu: dongCoPhu, nuaGam: nuaGam,
+  return { CO_BANH: CO_BANH, chuViBanh: chuViBanh, caoSaCo: caoSaCo, giaNhan: giaNhan, KHOET: KHOET, NAM_CHAM: NAM_CHAM, SUNG: SUNG, LOAI_GIA: LOAI_GIA, TEN_CB: TEN_CB, CO: CO, N20_298: N20_298, N20_100: N20_100, SERVO_KEP: SERVO_KEP, chuanHoaCo: chuanHoaCo, soOCo: soOCo, hanhTrinhTruot: hanhTrinhTruot, dongCoPhu: dongCoPhu, nuaGam: nuaGam,
     LOAI_BANH: LOAI_BANH, BANH_CON_LAN: BANH_CON_LAN, bonBanh: bonBanh,
     TS: TS, DONG_CO: DONG_CO, DAY: DAY, MAC_DINH: MAC_DINH, X_LO: X_LO, X_NAP: X_NAP, TOI_DA: TOI_DA, SO_O: SO_O, BUT: BUT, GIA: GIA, DS_GIA: DS_GIA, SON: SON, gioiHanU: gioiHanU, gioiHanCao: gioiHanCao, nganBanh: nganBanh, X_DUOI: X_DUOI, KC_DUOI: KC_DUOI, GOC_SA: GOC_SA, KHUON_NAP: KHUON_NAP, NAP: NAP,
     gioiHanSieuAmX: gioiHanSieuAmX, nuaRongSieuAm: nuaRongSieuAm, loiDuoi: loiDuoi, loiNap: loiNap, loiGam: loiGam, GAM: GAM, SERVO: SERVO, TAY: TAY, DS_TAY: DS_TAY, GAN_SERVO: GAN_SERVO, loiGanServo: loiGanServo, quayServo: quayServo, huongTay: huongTay, KC_GAM: KC_GAM, TOI_DA_DUOI: TOI_DA_DUOI, chongNap: chongNap, mienNap: mienNap, ganO: ganO, IR: IR, gioiHanIR: gioiHanIR, chuanHoaCauHinh: chuanHoaCauHinh, moTaRobot: moTaRobot, lapXe: lapXe, tinhXe: tinhXe, chuanBi: chuanBi, truongTuongThich: truongTuongThich };

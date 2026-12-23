@@ -211,9 +211,10 @@ var sanRobotAo = new function() {
     cham: ['TouchSensor'],
     gyro: ['GyroSensor'],
     mau: ['ColorSensor'],
+    lua: ['FlameSensor'],
   };
   // robot không phải xe lắp mô-đun: suy ra loại từ kiểu linh kiện của GEARS
-  const LOAI_THEO_KIEU = { UltrasonicSensor: 'sieuAm', LaserRangeSensor: 'laze', TouchSensor: 'cham', GyroSensor: 'gyro', ColorSensor: 'mau' };
+  const LOAI_THEO_KIEU = { UltrasonicSensor: 'sieuAm', LaserRangeSensor: 'laze', TouchSensor: 'cham', GyroSensor: 'gyro', ColorSensor: 'mau', FlameSensor: 'lua' };
   const TEN_LOAI_CB = {
     sieuAm: sraT('cảm biến siêu âm', 'ultrasonic sensor'),
     laze: sraT('cảm biến laze', 'laser sensor'),
@@ -222,12 +223,14 @@ var sanRobotAo = new function() {
     mau: sraT('cảm biến màu', 'color sensor'),
     mauXa: sraT('cảm biến màu nhìn xa', 'long-range color sensor'),
     doLine: sraT('cảm biến dò line', 'line sensor'),
+    lua: sraT('cảm biến lửa', 'flame sensor'),
   };
   const TEN_NHOM_CB = {
     khoangCach: sraT('cảm biến siêu âm', 'ultrasonic sensor'),
     cham: sraT('cảm biến chạm', 'touch sensor'),
     gyro: sraT('cảm biến gyro', 'gyro sensor'),
     mau: sraT('cảm biến màu', 'color sensor'),
+    lua: sraT('cảm biến lửa', 'flame sensor'),
   };
   const TEN_GIA_CB = {
     truoc: sraT('phía mũi', 'at the front'), trai: sraT('bên trái', 'on the left'),
@@ -288,7 +291,7 @@ var sanRobotAo = new function() {
 
   // Lời gọi báo lỗi dễ hiểu khi chương trình chạy mà robot thiếu cảm biến
   this.thieuCamBien = function(nhom) {
-    return 'sra_thieu_cb(\'' + ({ khoangCach: 'cam bien sieu am hoac laze', cham: 'cam bien cham', gyro: 'cam bien gyro', mau: 'cam bien mau' })[nhom] + '\')';
+    return 'sra_thieu_cb(\'' + ({ khoangCach: 'cam bien sieu am hoac laze', cham: 'cam bien cham', gyro: 'cam bien gyro', mau: 'cam bien mau', lua: 'cam bien lua' })[nhom] + '\')';
   };
 
   // Danh sách chọn của trường cổng: [chữ, giá trị]. Giá trị là số cổng ('3'); riêng nhóm màu
@@ -1119,8 +1122,8 @@ var sanRobotAo = new function() {
     de.setAttribute('colour', self.MAU.chuyen_dong[0]);
     ['sraChuyenDong', 'sraDongCo', 'sraButVe', 'sraCamBien'].forEach(function(id) {
       coBan.querySelector('[id="' + id + '"]').querySelectorAll(':scope > block').forEach(function(b) {
-        // Nhóm Động cơ lặp lại vài khối của nhóm khác cho tiện, chỉ lấy hai khối riêng
-        if (id == 'sraDongCo' && !/^sra_(quay_banh|chay_banh|chay_4_banh)$/.test(b.getAttribute('type'))) return;
+        // Nhóm Động cơ lặp lại vài khối của nhóm khác cho tiện, chỉ lấy những khối riêng của động cơ
+        if (id == 'sraDongCo' && !/^sra_(quay_banh|chay_banh|chay_4_banh|quat|con_lan|tha_hop)$/.test(b.getAttribute('type'))) return;
         de.appendChild(toolboxXml.importNode(b, true));
       });
     });

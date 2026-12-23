@@ -1,0 +1,132 @@
+{
+  "bai": "12-san-thi-robot/20-thoi-tat-nen",
+  "tenXe": "Xe chữa cháy: cảm biến lửa và quạt",
+  "giaiThichXe": "Cảm biến lửa ở giá mũi, quạt Ø 5 cm bắt trên giá cố định ngay phía dưới. Hai thứ cùng nhìn thẳng ra trước, nên hướng thấy lửa rõ nhất cũng là hướng quạt thổi trúng lửa. Con quay đo góc hai mép.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "loai": "lua",
+        "u": 0,
+        "goc": 0
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#d32f2f"
+    },
+    "co": {
+      "loai": "coDinh",
+      "dau": "quat"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      10
+    ],
+    [
+      "xoay",
+      "PHAI"
+    ],
+    [
+      "cho",
+      [
+        ">",
+        [
+          "lua"
+        ],
+        10
+      ]
+    ],
+    [
+      "datBien",
+      "mép đầu",
+      [
+        "goc"
+      ]
+    ],
+    [
+      "nghi",
+      0.3
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "lua"
+        ],
+        10
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "trai",
+      [
+        "/",
+        [
+          "-",
+          [
+            "goc"
+          ],
+          [
+            "bien",
+            "mép đầu"
+          ]
+        ],
+        2
+      ]
+    ],
+    [
+      "toc",
+      40
+    ],
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        ">",
+        [
+          "lua"
+        ],
+        60
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "quat",
+      1
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "lua"
+        ],
+        5
+      ]
+    ],
+    [
+      "quat",
+      0
+    ]
+  ],
+  "giaiThichCode": "Xoay phải tới khi thấy lửa (số đo > 10), nhớ góc của mép đầu, xoay tiếp tới khi mất lửa. Quay trái lại một nửa khoảng vừa quét là hướng thẳng vào nến. Lại gần tới khi số đo trên 60 rồi bật quạt cho tới khi không còn thấy lửa.",
+  "sao": 3
+}
