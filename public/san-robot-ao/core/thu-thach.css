@@ -191,3 +191,8 @@ body.sra-xe-mau #sraKhung .sra-chon-robot { display: none; }
 .sra-ch-ket { text-align: center; margin: 8px 0 18px; }
 .sra-ch-ve { text-align: center; margin: 12px 0 0; }
 .sra-ch-ve button { border: 0; background: none; font: inherit; font-size: 14px; color: var(--sra-chinh); text-decoration: underline; cursor: pointer; padding: 6px; }
+
+/* Nền ngoài sân màu sáng (core/khung-san.js): nút trắng trên sân cần bóng đậm để nhìn rõ */
+#simPanel [class^="icon-"] {
+  filter: drop-shadow(0 0 1.5px rgba(15, 23, 42, 0.85));
+}

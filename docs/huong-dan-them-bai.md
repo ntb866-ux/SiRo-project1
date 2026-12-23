@@ -166,6 +166,8 @@ Mỗi sân một thư mục `san/<tên-sân>/`:
 - `nen.png`: ảnh nền. Kích thước thật của sân = số điểm ảnh ÷ 10 × `imageScale` (cm). Ảnh 1000 px với `imageScale: 2` cho sân 200 cm.
 - `thumb.png`: ảnh nhỏ (không bắt buộc).
 
+Khung bàn (thành xanh mực, nẹp trắng, góc cam), biển tên bài và nền ngoài do [`core/khung-san.js`](../public/san-robot-ao/core/khung-san.js) vẽ giống nhau cho mọi sân: đừng vẽ khung riêng trong ảnh nền, cũng không cần đổi `wallColor`. Khung chỉ để nhìn, xe và cảm biến không chạm tới. Kiểm tra sân mới: `node scripts/san/kiem-tra-khung-san.js <mã bài>`.
+
 Cách nhanh: dựng sân bằng menu Worlds → Custom của GEARS, lưu ra tệp, đổi `imageURL` về ảnh trong repo.
 
 ## 6. Mục lục: mỗi chặng một thư mục, mỗi bài tự ghi thứ tự
