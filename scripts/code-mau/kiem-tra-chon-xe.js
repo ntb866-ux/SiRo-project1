@@ -124,6 +124,29 @@ async function phan2(browser) {
   let k = await xeNao(page);
   dong(k.tt == 'mau' && !k.hop, 'chọn robot mẫu', k);
 
+  // Mở Lắp ráp xe từ robot mẫu: lắp thêm hoặc lắp từ đầu, đổi qua lại không mất xe
+  await page.click('.sra-mo-lap-rap');
+  await page.waitForSelector('.sra-lr-bang');
+  await page.waitForTimeout(800);
+  await chup(page, '7-lap-them');
+  const soTb = () => page.evaluate(() => [SRABangLapRap.dsThietBi(SRABangLapRap.cauHinh).length, $('[data-kieu].chon').attr('data-kieu'), $('.sra-lr-mac-dinh').is(':visible')]);
+  const doi = async (kieu) => { await page.click('[data-kieu=' + kieu + ']'); await page.evaluate(() => SRABangLapRap.choDungXong()); return soTb(); };
+  const dau = await soTb();
+  await page.evaluate(() => SRABangLapRap.dat('sieuAm', 'khay', { vung: 'gia:trai', u: 0 }));
+  const them = await soTb(), trong = await doi('tu');
+  await page.waitForTimeout(500);
+  await chup(page, '8-lap-tu-dau');
+  await page.evaluate(() => SRABangLapRap.dat('sieuAm', 'khay', { vung: 'gia:truoc', u: 0 }));
+  const veMau = await doi('mau'), veTu = await doi('tu');
+  dong(dau[1] == 'mau' && dau[2] && them[0] == dau[0] + 1, 'mở Lắp ráp xe: lắp thêm vào robot mẫu', [dau, them]);
+  dong(trong[0] == 0 && trong[1] == 'tu' && !trong[2], 'lắp robot từ đầu: xe trống', trong);
+  dong(veMau[0] == them[0] && veTu[0] == 1, 'đổi qua lại: xe của mỗi bên còn nguyên', [veMau, veTu]);
+  await doi('mau');
+  await page.click('.sra-lr-mac-dinh');
+  await page.evaluate(() => SRABangLapRap.choDungXong());
+  await page.click('.sra-lr-dong');
+  await choXe(page, 'mau');
+
   // Sửa robot mẫu: thay gyro bằng servo, cánh tay từ cổng C sang D, khối cần dùng phải đổi theo
   await page.click('.sra-mo-lap-rap');
   await page.waitForSelector('.sra-lr-bang');
