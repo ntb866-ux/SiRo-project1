@@ -45,7 +45,7 @@ function docDanhSach() {
 }
 
 async function chup(s, tam) {
-  const { browser, page } = await mo({ q: '?baiTap=' + s.bai + '&xe=mau' });
+  const { browser, page } = await mo({ q: '?baiTap=' + s.bai + '&xe=mau&chonXe=0' });
   try {
     await page.waitForFunction(() => window.SRA && SRA.daSanSang, null, { timeout: 90000 });
     const may = process.env.SIRO_THU ? KIEU : [Object.assign({}, KIEU[s.kieu || 0], s)];
