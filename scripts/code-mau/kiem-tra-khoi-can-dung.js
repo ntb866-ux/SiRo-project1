@@ -24,7 +24,7 @@ const chon = process.argv.slice(2).length ? process.argv.slice(2)
     const sai = [];
     page.on('pageerror', (e) => sai.push('lỗi trang: ' + e.message));
     page.on('console', (m) => { if (m.type() == 'error' && /Khối cần dùng/.test(m.text())) sai.push(m.text()); });
-    await page.goto(URL + '?baiTap=' + id);
+    await page.goto(URL + '?baiTap=' + id + '&chonXe=0');
     await page.waitForFunction(() => window.SRA && SRA.daSanSang && document.querySelector('.sra-code-mau'), null, { timeout: 90000 });
     await page.evaluate(() => { $('.dialogScreen').remove(); });
     await page.waitForTimeout(700);
@@ -75,7 +75,7 @@ const chon = process.argv.slice(2).length ? process.argv.slice(2)
   }
   if (!process.argv[2]) {
     const page = await browser.newPage();
-    await page.goto(URL + '?baiTap=' + cacBai[0]);
+    await page.goto(URL + '?baiTap=' + cacBai[0] + '&chonXe=0');
     await page.waitForFunction(() => window.SRA && SRA.daSanSang && document.querySelector('.sra-code-mau'), null, { timeout: 90000 });
     const moi = [].concat(...require(path.join(GOC, 'core/danh-sach.js')).docTuODia(path.join(GOC, 'thu-thach')).chang.map((c) => c.bai));
     const kq = await page.evaluate(async (ids) => {

@@ -11,6 +11,7 @@ window.SRA = SRA;
 SRA.tienDo = new function() {
   const KHOA = 'sanRobotAo.tienDo.v1';
   const KHOA_MA = 'sanRobotAo.ma.v1.';
+  const KHOA_XE = 'sanRobotAo.xeBai.v1';      // xe học sinh sửa hoặc tự lắp ở từng bài (chon-xe.js)
   let self = this;
 
   function doc() {
@@ -89,6 +90,7 @@ SRA.tienDo = new function() {
       Object.keys(localStorage)
         .filter(k => k.indexOf(KHOA_MA) == 0)
         .forEach(k => localStorage.removeItem(k));
+      localStorage.removeItem(KHOA_XE);
     } catch (e) {}
   };
 

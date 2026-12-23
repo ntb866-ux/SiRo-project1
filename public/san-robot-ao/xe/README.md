@@ -112,7 +112,7 @@ Kéo ra ngoài bảng để tháo. Không kéo được thì bấm cảm biến 
 
 Số cổng cảm biến trong chương trình chính là số ổ RJ25 trên mạch chủ mà dây của cảm biến cắm vào (số in cạnh ổ trên xe 3D, 1 đến 8: ổ 1–5 hàng trước, ổ 6–8 hàng sau). Nhìn dây cắm ổ nào thì viết đúng cổng đó, nên số cổng có thể không liền nhau (ví dụ chỉ có cổng 6, 7, 8). Mỗi cảm biến lấy ổ còn trống gần chỗ đi dây của nó nhất: mô-đun dưới mũi cắm hàng ổ trước theo thứ tự trái sang phải, mô-đun trên nắp cắm hàng sau, mắt dưới gầm ưu tiên hàng sau, siêu âm và laze lấy ổ gần giá. Cảm biến không có ổ riêng (cảm biến màu nhìn xa đi chung dây với camera trên cột) nhận số sau ổ cuối cùng (9, 10…). Thêm bớt cảm biến có thể làm cảm biến khác đổi ổ; bảng ghi số cổng trên từng cảm biến. Cổng động cơ từ C: nam châm dưới gầm, servo, các motor của cơ cấu (vai, khuỷu hoặc thanh trượt), rồi đầu công tác (nam châm, kẹp, súng).
 
-Bản lắp của người dùng lưu trên máy đang dùng (`localStorage`, khoá `sanRobotAo.xeLapRap`) và được dùng lại mỗi khi chọn "Xe lắp mô-đun". Nút **Về mặc định** xoá bản đã lưu. Bài học nào chỉ định robot thì dùng đúng tệp robot của bài, không dùng bản đã lưu.
+Bản lắp của người dùng lưu trên máy đang dùng (`localStorage`, khoá `sanRobotAo.xeLapRap`) và được dùng lại mỗi khi chọn "Xe lắp mô-đun". Nút **Về mặc định** xoá bản đã lưu. Trong bài học, học sinh chọn robot mẫu hoặc tự lắp lúc vào bài (`core/chon-xe.js`); xe đã sửa lưu riêng cho từng bài (khoá `sanRobotAo.xeBai.v1`), không đụng tới bản lắp ngoài bài, và nút **Về mặc định** đổi thành **Về robot mẫu**.
 
 Cấu hình lắp là trường `sraXe` trong tệp robot:
 

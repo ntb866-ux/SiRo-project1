@@ -107,10 +107,11 @@ const dm = require(path.join(GOC, 'core/danh-sach.js')).docTuODia(path.join(GOC,
 let md = '# Kho code mẫu cho xe lắp mô-đun\n\n' +
   'Tệp này sinh tự động bằng `node scripts/code-mau/tao-tai-lieu.js` từ các tệp `public/san-robot-ao/code-mau/<mã-bài>.json`. Đừng sửa tay tệp này. PR thêm bài cũng đừng commit tệp này: sau khi gộp vào master, GitHub Actions tự chạy lại lệnh và commit (tránh xung đột giữa các PR chạy song song).\n\n' +
   '## Dùng trong lớp\n\n' +
-  'Mọi bài chạy bằng xe lắp mô-đun (kiểu mBot); robot cũ của GEARS đã bỏ. Mỗi bài lắp xe theo cách lắp ghi bên dưới. Dưới đề bài có mục **Xe của bài** giải thích vì sao lắp như vậy.\n\n' +
+  'Mọi bài chạy bằng xe lắp mô-đun (kiểu mBot); robot cũ của GEARS đã bỏ. Robot mẫu của mỗi bài lắp theo cách ghi bên dưới. Dưới đề bài có mục **Xe của bạn** giải thích vì sao lắp như vậy.\n\n' +
   '- Học sinh không thấy code mẫu. Khung đề bài có mục **Khối cần dùng**: các khối di chuyển, cảm biến, thiết bị lấy tự động từ chương trình mẫu, để rời với số mặc định; kéo hoặc bấm để đưa sang vùng khối. Kiểm tra: `node scripts/code-mau/kiem-tra-khoi-can-dung.js`.\n' +
   '- Giáo viên mở bài với `&giaoVien=1` một lần (máy đó nhớ, `&giaoVien=0` để tắt) thì có thêm mục **Dành cho giáo viên: code mẫu**. Nút **Mở code mẫu** trong mục đó lắp lại xe đúng như xe của mẫu (cảm biến đúng chỗ, đúng cổng; bỏ chỗ đã sửa trên bảng lắp ráp) rồi nạp chương trình mẫu vào vùng khối (thay chương trình đang có). Kiểm tra: `node scripts/code-mau/kiem-tra-nut-code-mau.js`.\n' +
-  '- Muốn đổi chỗ cảm biến: menu **Robot → Lắp ráp xe (kéo thả cảm biến)**. Nút **Lắp lại xe của bài** trả xe về đúng cách lắp của bài.\n\n' +
+  '- Vào bài, học sinh chọn **Robot mẫu** hoặc **Tự lắp robot** (xe trống, mở luôn bảng Lắp ráp xe). Robot mẫu sửa được hết: tháo, dời, thêm cảm biến và thiết bị, đổi bánh, cơ cấu ở mũi, màu sơn. Xe đã sửa hoặc tự lắp lưu riêng cho từng bài trên máy đó; lần sau vào bài có thêm lựa chọn **Dùng tiếp xe này**. Đổi lại lúc nào cũng được ở mục **Xe của bạn**: nút **Lắp ráp xe**, **Đổi robot**, **Về robot mẫu**. Thêm `&chonXe=0` vào địa chỉ bài thì vào thẳng bằng robot mẫu, không hỏi. Kiểm tra: `node scripts/code-mau/kiem-tra-chon-xe.js`.\n' +
+  '- Học sinh dùng xe khác robot mẫu thì mục **Xe của bạn** nêu thiết bị còn thiếu so với robot mẫu, và mục **Khối cần dùng** đổi cổng động cơ theo xe đang dùng.\n\n' +
   'Mở thẳng bài kèm chương trình mẫu (để chiếu trên lớp): thêm `&xe=mau` vào địa chỉ bài, ví dụ `index.html?baiTap=03-cam-bien-mau/01-dung-o-vach&xe=mau`.\n\n' +
   '## Kiểm tra\n\n' +
   '```bash\ncd public && python3 -m http.server 1337 &\nnode scripts/code-mau/kiem-tra-code-mau.js            # mọi bài\nnode scripts/code-mau/kiem-tra-code-mau.js cam-bien-mau   # một nhóm bài\n```\n\n' +

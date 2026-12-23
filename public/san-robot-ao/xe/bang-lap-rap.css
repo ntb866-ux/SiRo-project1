@@ -135,7 +135,7 @@
 .sra-lr-chi-tiet.goi-y { color: var(--lr-phu); }
 .sra-lr-ds-cong li.sang { background: #fef9c3; border-radius: 4px; }
 
-.sra-lr-thong-bao { min-height: 2.8em; font-size: 13px; color: var(--lr-chinh); font-weight: 600; }
+.sra-lr-thong-bao { flex: none; min-height: 2.8em; font-size: 13px; color: var(--lr-chinh); font-weight: 600; }
 .sra-lr-thong-bao.goi-y { color: var(--lr-phu); font-weight: 400; }
 
 /* Cổng và khối lượng */
@@ -158,7 +158,7 @@
 
 /* Khung mô phỏng hẹp (đang làm bài, màn hình nhỏ): bảng nằm ở phía dưới, chừa phần trên để thấy xe */
 .sra-lr-bang.hep { top: auto; bottom: 56px; left: 6px; right: 6px; width: auto; max-width: 500px; margin: 0 auto; height: auto; max-height: 64%; }
-.sra-lr-bang.hep .sra-lr-than { grid-template-columns: minmax(0, 1fr) 150px; grid-template-rows: none; grid-template-areas: "sd kh" "tt tt"; overflow-y: auto; overscroll-behavior: contain; align-items: start; }
+.sra-lr-bang.hep .sra-lr-than { grid-template-columns: minmax(0, 1fr) 150px; grid-template-rows: max-content max-content; grid-template-areas: "sd kh" "tt tt"; overflow-y: auto; overscroll-behavior: contain; align-items: start; }
 .sra-lr-bang.hep .sra-lr-cot-so-do, .sra-lr-bang.hep .sra-lr-cot-tt { overflow: visible; }
 .sra-lr-bang.hep .sra-lr-cot-khay { position: sticky; top: 0; max-height: 46vh; }
 .sra-lr-bang.hep .sra-lr-the { min-height: 150px; }

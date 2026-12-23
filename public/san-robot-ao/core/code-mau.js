@@ -221,7 +221,7 @@
   function datXe(data, xe) {
     let mau = CM.mau || {};
     Object.assign(data, JSON.parse(JSON.stringify(mau.robotThem || {})));
-    data.sraXe = JSON.parse(JSON.stringify(xe || mau.xe || XE_MAC_DINH));
+    data.sraXe = JSON.parse(JSON.stringify(xe || CM.xeMau()));
     if (typeof SRALinhKien != 'undefined') {
       let banLap = SRALinhKien.lapXe(data.sraXe);
       Object.assign(data, SRALinhKien.moTaRobot(banLap, SRALinhKien.tinhXe(banLap)));
@@ -256,18 +256,19 @@
     simPanel.worldOptionsSetting = SRA.dungOptionsSan(SRA.san, SRA.baiHienTai());
     return simPanel.resetSim().then(function() { SRA.datCamera(SRA.kieuCamera || 'toanSan'); });
   }
-  // Lắp lại xe theo cấu hình của bài (bỏ chỗ đã sửa trên bảng lắp ráp)
-  CM.napLaiXe = function() {
+  // Cấu hình lắp của robot mẫu
+  CM.xeMau = function() { return (CM.mau || {}).xe || XE_MAC_DINH; };
+  // Thay xe trên sân bằng xe lắp theo cấu hình xe
+  CM.lapXe = function(xe) {
     if (typeof skulpt != 'undefined' && skulpt.running) return Promise.resolve();
     if (typeof SRABangLapRap != 'undefined' && SRABangLapRap.dangMo) SRABangLapRap.dong();
-    return SRA.docJSON(SRA.GOC + TEP_XE).then((d) => datXe(d)).then(dungLai);
+    return SRA.docJSON(SRA.GOC + TEP_XE).then((d) => datXe(d, xe)).then(dungLai);
   };
+  // Lắp lại robot mẫu (bỏ chỗ đã sửa trên bảng lắp ráp)
+  CM.napLaiXe = function() { return CM.lapXe(CM.xeMau()); };
   // Thay cỡ bánh của xe đang dùng, giữ nguyên mọi thứ khác (bài "Bánh to, bánh nhỏ")
   CM.datBanh = function(banh) {
-    if (typeof skulpt != 'undefined' && skulpt.running) return Promise.resolve();
-    if (typeof SRABangLapRap != 'undefined' && SRABangLapRap.dangMo) SRABangLapRap.dong();
-    let xe = Object.assign({}, robot.sraBanLap ? robot.sraBanLap.cauHinh : (CM.mau || {}).xe, { banh: banh });
-    return SRA.docJSON(SRA.GOC + TEP_XE).then((d) => datXe(d, xe)).then(dungLai);
+    return CM.lapXe(Object.assign({}, robot.sraBanLap ? robot.sraBanLap.cauHinh : CM.xeMau(), { banh: banh }));
   };
   // Nạp chương trình mẫu vào vùng khối (thay chương trình đang có)
   CM.napCodeMau = function() {
@@ -284,19 +285,34 @@
     return CM.napLaiXe().then(function() { CM.napCodeMau(); });
   };
 
+  // Mục "Khối cần dùng". doiCong: { cổng động cơ trên robot mẫu: cổng của thiết bị đó trên xe đang dùng },
+  // ví dụ học sinh gắn thêm nam châm dưới gầm thì cánh tay chuyển từ cổng C sang D.
+  CM.veKhoiCanDung = function(doiCong) {
+    if (!CM.mau) return;
+    // Vẽ hình khối bị lỗi thì bài vẫn phải mở được
+    try {
+      let xml = CM.xml().replace(/(<field name="port">)(\w+)(<\/field>)/g, (ca, a, cong, b) => a + ((doiCong || {})[cong] || cong) + b);
+      let khoi = SRA.khoiCanDung.ve(xml);
+      $('#sraKhung .sra-khoi-can-dung').remove();
+      if (khoi) $('#sraKhung .sra-de').after(khoi);
+    } catch (e) { console.error('[Sân Robot Ảo] Khối cần dùng:', e); }
+  };
+
   function veMuc() {
     let mau = CM.mau;
     $('body').addClass('sra-xe-mau');
-    let html = '<section class="sra-code-mau dang-dung"><h2>' + sraT('Xe của bài', 'Lesson car') + '</h2>';
+    let html = '<section class="sra-code-mau dang-dung"><h2>' + sraT('Xe của bạn', 'Your car') + '</h2><div class="sra-xe-mo-ta">';
     if (mau) {
-      html += '<p><b>' + an(mau.tenXe) + '.</b> ' + SRA.giaoDien.vanBan(mau.giaiThichXe).replace(/^<p>|<\/p>$/g, '') + '</p>';
+      html += '<p><b>' + sraT('Robot mẫu: ', 'Sample robot: ') + an(mau.tenXe) + '.</b> ' + SRA.giaoDien.vanBan(mau.giaiThichXe).replace(/^<p>|<\/p>$/g, '') + '</p>';
     } else {
-      html += '<p>' + sraT('Xe lắp mô-đun kiểu mBot với cảm biến mặc định và bút vẽ.', 'mBot-style modular car with the default sensors and a pen.') + '</p>';
+      html += '<p>' + sraT('Robot mẫu: xe kiểu mBot với cảm biến mặc định và bút vẽ.', 'Sample robot: mBot-style car with the default sensors and a pen.') + '</p>';
     }
-    html +=
-        '<p class="sra-nho">' + sraT('Sửa xe: menu Robot → Lắp ráp xe (kéo thả cảm biến).', 'To change the car: Robot menu → Build car (drag and drop sensors).') + '</p>' +
+    // .sra-xe-khac: phần nói về xe đã sửa hoặc tự lắp, do chon-xe.js viết
+    html += '</div><div class="sra-xe-khac"></div>' +
         '<div class="sra-nut-hang">' +
-          '<button type="button" class="sra-nut phu sra-nap-lai-mau">↺ ' + sraT('Lắp lại xe của bài', 'Rebuild lesson car') + '</button>' +
+          '<button type="button" class="sra-nut phu sra-mo-lap-rap">' + sraT('Lắp ráp xe', 'Build car') + '</button>' +
+          '<button type="button" class="sra-nut phu sra-doi-xe">' + sraT('Đổi robot', 'Switch robot') + '</button>' +
+          '<button type="button" class="sra-nut phu sra-nap-lai-mau">↺ ' + sraT('Về robot mẫu', 'Back to sample robot') + '</button>' +
         '</div>' +
       '</section>';
     let $s = $(html);
@@ -304,11 +320,7 @@
     $s.on('click', '.sra-nap-lai-mau', function() { CM.napLaiXe(); });
     if (!mau) return;
 
-    // Vẽ hình khối bị lỗi thì bài vẫn phải mở được
-    try {
-      let khoi = SRA.khoiCanDung.ve(CM.xml());
-      if (khoi) $('#sraKhung .sra-de').after(khoi);
-    } catch (e) { console.error('[Sân Robot Ảo] Khối cần dùng:', e); }
+    CM.veKhoiCanDung();
     if (CM.giaoVien) veMucGiaoVien(mau, $s);
   }
 

@@ -137,7 +137,7 @@ Vì vậy khi thêm một bài cần cảm biến:
 
 1. Đặt **cấu hình xe của bài** trong `public/san-robot-ao/code-mau/<mã-bài>.json` (trường `xe`, `tenXe`, `giaiThichXe`). Code mẫu và xe đi chung một tệp, để nút **Dùng xe và code mẫu** nạp đúng xe đúng chương trình. Xem [code-mau-xe-lap-rap.md](code-mau-xe-lap-rap.md).
 2. Ghi `sao` trong tệp code mẫu là số sao mong đợi, rồi chạy `node scripts/code-mau/kiem-tra-code-mau.js <nhóm>`: lệnh sẽ chạy code mẫu trên mọi phiên bản sân và báo lệch.
-3. Nếu tiêu chí cần một loại cảm biến mà xe của bài không có, học sinh sẽ không thể đạt sao đó. Kiểm tra bằng cách mở bài, bấm **Lắp lại xe của bài**, rồi đối chiếu khối cảm biến trong hộp công cụ.
+3. Nếu tiêu chí cần một loại cảm biến mà robot mẫu của bài không có, học sinh dùng robot mẫu sẽ không thể đạt sao đó. Kiểm tra bằng cách mở bài, chọn **Robot mẫu**, rồi đối chiếu khối cảm biến trong hộp công cụ.
 
 (Cách nạp code mẫu và cập nhật xe theo code mẫu do một phần việc khác xử lí, không nằm trong tài liệu này.)
 

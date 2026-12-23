@@ -102,7 +102,9 @@ var SRABangLapRap = new function() {
   function docLuu() {
     try { let c = JSON.parse(localStorage.getItem(KHOA)); return c && typeof c == 'object' ? L.chuanHoaCauHinh(c) : null; } catch (e) { return null; }
   }
-  function luu(c) { try { localStorage.setItem(KHOA, JSON.stringify(c)); } catch (e) { /* trình duyệt chặn: vẫn dùng được trong phiên này */ } }
+  // Trong bài học, xe đã sửa lưu riêng cho bài đó (chon-xe.js), không đụng tới bản lắp dùng ngoài bài
+  const xeBai = () => trongBai() && SRA.chonXe || null;
+  function luu(c) { if (xeBai()) { xeBai().luu(c); return; } try { localStorage.setItem(KHOA, JSON.stringify(c)); } catch (e) { /* trình duyệt chặn: vẫn dùng được trong phiên này */ } }
   function xoaLuu() { try { localStorage.removeItem(KHOA); } catch (e) {} }
 
   // Ghi cấu hình lắp vào một bản robot (tệp mẫu hoặc robot đang dùng): mô tả, kích thước, cổng
@@ -142,7 +144,8 @@ var SRABangLapRap = new function() {
   function demLoai(c, loai) {
     if (laGia(loai)) return c.sa.filter((m) => (m.loai || 'sieuAm') == loai).length + soGanServo(c, loai);
     if (loai == 'but') return c.but ? 1 : 0;
-    let dau = c.co && (c.co.dau == loai || (loai == 'mau' && c.co.mau)) ? 1 : 0;      // trên cơ cấu công tác
+    // cảm biến màu trên cơ cấu: cạnh nam châm là loại nhìn xuống, trên lồng là loại nhìn xa
+    let dau = c.co && (c.co.dau == loai || (c.co.mau && loai == (c.co.dau == 'long' ? 'mauXa' : 'mau'))) ? 1 : 0;      // trên cơ cấu công tác
     return c.duoi.concat(c.tren, c.gam).filter((m) => m.loai == loai).length + soGanServo(c, loai) + dau;
   }
   const tongMoDun = (c) => c.sa.length + c.duoi.length + c.tren.length + c.gam.length + soGanServo(c) + (c.but ? 1 : 0) + L.soOCo(c.co);
@@ -1273,11 +1276,12 @@ var SRABangLapRap = new function() {
       let dang = self.cauHinh.son[phan] || null;
       let $h = $('<div class="sra-lr-hang-son" role="radiogroup"></div>').attr('aria-label', T('Màu ' + TEN_SON[phan].toLowerCase(), TEN_SON[phan] + ' color'));
       $h.append($('<span class="sra-lr-ten-son"></span>').text(TEN_SON[phan]));
-      [null].concat(L.SON).forEach(function(mau) {
-        let chon = mau == dang;
+      // màu đang dùng nằm ngoài bảng (robot mẫu có thể sơn màu riêng) thì thêm một ô cho nó
+      [null].concat(L.SON, dang && L.SON.indexOf(dang) < 0 ? [dang] : []).forEach(function(mau) {
+        let chon = mau == dang, tenMau = mau ? TEN_MAU[mau] || T('màu riêng ', 'custom color ') + mau : T('màu gốc', 'original color');
         $h.append($('<button type="button" class="sra-lr-o-son" role="radio"></button>').toggleClass('goc', !mau).toggleClass('chon', chon)
           .attr('data-son-phan', phan).attr('data-son-mau', mau || '').attr('aria-checked', chon ? 'true' : 'false')
-          .attr('title', mau ? TEN_MAU[mau] : T('màu gốc', 'original color')).attr('aria-label', mau ? TEN_MAU[mau] : T('màu gốc', 'original color'))
+          .attr('title', tenMau).attr('aria-label', tenMau)
           .css('background', mau || SON_GOC[phan]));
       });
       $s.append($h);
@@ -1727,6 +1731,8 @@ var SRABangLapRap = new function() {
     if (typeof robot == 'undefined' || typeof simPanel == 'undefined') return;
     dangDung = true;
     ghiVaoRobot(robot.options, self.cauHinh);
+    // đổi bánh thì tâm quay dời: tính lại chỗ đặt xe để xe vẫn đứng đúng ô xuất phát của bài
+    if (trongBai() && SRA.dungOptionsSan) simPanel.worldOptionsSetting = SRA.dungOptionsSan(SRA.san, SRA.baiHienTai());
     let mau = typeof robotTemplates != 'undefined' && robotTemplates.find((t) => t.name == robot.options.name);
     if (mau) ghiVaoRobot(mau, self.cauHinh);
     let xong = function() {
@@ -1829,6 +1835,13 @@ var SRABangLapRap = new function() {
       });
   }
 
+  // Trong bài, lúc lắp xe thì sân mô phỏng phủ tạm lên vùng lập trình để đủ chỗ cho bảng ba cột và xe 3D
+  function datRongTrongBai(bat) {
+    if (!trongBai()) return;
+    document.body.classList.toggle('sra-dang-lap-rap', bat);
+    window.dispatchEvent(new Event('resize'));
+  }
+
   // Khung mô phỏng hẹp thì bảng chuyển sang nằm ngang ở nửa dưới
   function datBoCuc() {
     if (!$bang) return;
@@ -1902,7 +1915,7 @@ var SRABangLapRap = new function() {
               '<button type="button" role="radio" data-xem="tren">' + T('Nhìn từ trên', 'Top view') + '</button><button type="button" role="radio" data-xem="gam">' + T('Nhìn gầm xe', 'Underside view') + '</button></div>' +
             '<button type="button" class="sra-lr-xoa-chon" title="' + T('Tháo cảm biến đang chọn (Delete)', 'Remove the selected sensor (Delete)') + '" aria-label="' + T('Tháo cảm biến đang chọn', 'Remove the selected sensor') + '">' +
               '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 4h10M6.5 4V2.5h3V4M4.5 4l.7 9.5h5.6l.7-9.5M7 6.5v5M9 6.5v5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
-            '<button type="button" class="sra-lr-mac-dinh">' + T('Về mặc định', 'Reset to default') + '</button>' +
+            '<button type="button" class="sra-lr-mac-dinh">' + (xeBai() ? T('Về robot mẫu', 'Back to sample robot') : T('Về mặc định', 'Reset to default')) + '</button>' +
             '<button type="button" class="sra-lr-thao-het">' + T('Tháo hết cảm biến', 'Remove all sensors') + '</button>' +
           '</div>' +
           '<div class="sra-lr-than">' +
@@ -1918,6 +1931,7 @@ var SRABangLapRap = new function() {
           '<div class="sra-lr-chia" role="separator" aria-orientation="vertical" tabindex="0" title="' + T('Kéo để đổi độ rộng bảng (bấm đúp để về tự động)', 'Drag to resize the builder (double-click to reset)') + '" aria-label="' + T('Đổi độ rộng bảng lắp ráp', 'Resize car builder') + '"></div>' +
         '</section>');
       $('#simPanel').append($bang);
+      datRongTrongBai(true);
       ganThanhKeoRong();
       datBoCuc();
       $bang.on('pointerdown', batDauKeo);
@@ -1951,6 +1965,10 @@ var SRABangLapRap = new function() {
       $bang.find('.sra-lr-dong').on('click', self.dong);
       $bang.find('.sra-lr-che-do').on('click', '[data-xem]', function() { self.xemGam(this.getAttribute('data-xem') == 'gam'); });
       $bang.find('.sra-lr-mac-dinh').on('click', function() {
+        if (xeBai()) {
+          apDung({ c: xeBai().cauHinhMau(), boChon: true, tb: T('Đã lắp lại robot mẫu của bài. Bấm ↶ để hoàn tác.', 'The lesson sample robot is back. Press ↶ to undo.') });
+          return;
+        }
         apDung({ c: L.chuanHoaCauHinh({}), boChon: true, tb: T('Đã đưa xe về bản lắp mặc định. Bấm ↶ để hoàn tác.', 'The car is back to the default build. Press ↶ to undo.') }); xoaLuu();
       });
       $bang.find('.sra-lr-thao-het').on('click', function() {
@@ -1970,9 +1988,23 @@ var SRABangLapRap = new function() {
     if ($bang) $bang.remove();
     $bang = null;
     $('#simPanel').removeClass('sra-lr-dang-mo');
+    datRongTrongBai(false);
     cameraVe();
+    // góc nhìn toàn sân tính theo cỡ khung: đặt lại sau khi khung đã co về cỡ cũ
+    if (trongBai() && SRA.kieuCamera == 'toanSan') setTimeout(function() { if (!self.dangMo && babylon.cameraMode == 'orthoTop') SRA.datCamera('toanSan'); }, 100);
   };
   this.batTat = function() { return self.dangMo ? self.dong() : self.mo(); };
+
+  // Danh sách thiết bị trên một xe lắp theo cấu hình xe, tên ngắn như trên bảng:
+  // [{ loai, ten, cong: '3' hoặc 'C' (null: không có cổng), dongCo: chạy bằng khối động cơ }]
+  this.dsThietBi = function(xe) {
+    let banLap = L.lapXe(xe), c = banLap.cauHinh, ds = [];
+    if (c.banh && c.banh != 'thuong') ds.push({ loai: 'banh:' + c.banh, ten: { to: T('Bánh to', 'Large wheels'), nho: T('Bánh nhỏ', 'Small wheels'), omni: T('Bánh omni', 'Omni wheels'), mecanum: T('Bánh mecanum', 'Mecanum wheels') }[c.banh], cong: null });
+    banLap.camBien.forEach((cb) => ds.push({ loai: cb.loai, ten: LOAI[cb.loai].ten + (cb.ten && cb.loai != 'cham' && cb.loai != 'but' ? ' ' + cb.ten : ''), cong: cb.loai == 'but' ? null : cb.cong.replace('in', '') }));
+    L.dongCoPhu(banLap).forEach((d) => ds.push({ loai: d.loai, ten: (d.loai == 'servo' ? 'Servo' : TEN_TD[d.loai]) + (d.ten ? ' ' + d.ten : ''), cong: d.cong.replace('out', ''), dongCo: true }));
+    if (c.co && c.co.dau == 'long') ds.push({ loai: 'long', ten: T('Lồng giữ khối', 'Block cage'), cong: null });
+    return ds;
+  };
 
   // Dùng cho kiểm tra tự động và cho ai muốn lắp bằng lệnh:
   //   SRABangLapRap.dat('doLine', 'khay', { vung: 'duoi', x: -1 })   gắn mắt dò line ở x = −1 cm
