@@ -5219,6 +5219,185 @@ khi bắt đầu
 
 Ba vệ tinh có điểm trên giây cao nhất là vàng, xanh lá, xanh dương, tổng 80 điểm. Hướng của chúng là 0°, 60°, 180° nên xe chỉ quay về một phía.
 
+## Chặng 15 · Luyện đề FIRST LEGO League
+
+### Lật đá xem sinh vật
+
+`17-luyen-de-fll/2026-m03-lat-da-xem-sinh-vat` · sân `fll-ba-tang-da` · code mẫu đạt **3 sao** · 27 khối
+
+**Xe: Xe nhấc đá: nam châm và cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 4 cm); con quay trên nắp.
+
+Thanh trượt ở mũi mang nam châm điện: cổng C nâng hạ, cổng D bật nam châm. Cảm biến màu dưới gầm nhìn xuống đất.
+
+```
+khi bắt đầu
+    quay động cơ C tới 850 độ, tốc độ 60 %
+    đặt tốc độ 60 %
+    đặt n = 0
+    lặp lại 3 lần
+        đi tới 30 cm
+        quay động cơ C tới 360 độ, tốc độ 60 %
+        chạy động cơ D ở 100 %
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi tới 11 cm
+        nếu mắt giữa thấy RED thì
+            thay đổi n thêm 1
+        đi lùi 11 cm
+        quay động cơ C tới 360 độ, tốc độ 60 %
+        dừng động cơ D
+        chờ 0,5 giây
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi lùi 30 cm
+        quay phải 90 độ
+        đi tới 45 cm
+        quay trái 90 độ
+    quay trái 90 độ
+    đi tới (45 * n) cm
+    quay trái 90 độ
+    đi tới 45 cm
+```
+
+Mỗi vòng lặp nhấc một tảng đá, nhích tới 11 cm để nhìn, lùi lại và đặt đá đúng chỗ. Biến n đếm số lần thấy đỏ, rồi thành quãng đường 45 × n.
+
+### Bọ muỗm ngụy trang
+
+`17-luyen-de-fll/2026-m04-la-may-man` · sân `fll-to-la` · code mẫu đạt **3 sao** · 9 khối
+
+**Xe: Xe dọn tổ: cảm biến màu nhìn xa.** con quay trên nắp.
+
+Cảm biến màu ở mũi nhìn chúc xuống phía trước. Cánh tay mang lồng luôn giơ cao, xe đẩy lá bằng mũi phẳng.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 60 %
+    lặp lại 6 lần
+        nếu (độ sáng giữa > 20) thì
+            đi tới 30 cm
+            đi lùi 30 cm
+        quay phải 60 độ
+```
+
+Sáu lần, mỗi lần đọc độ sáng của vật trước mặt. Sáng hơn ngưỡng là lá thì đẩy ra rồi lùi về tâm. Tối hơn là bọ thì bỏ qua.
+
+### Thả máy quay trượt theo đà
+
+`17-luyen-de-fll/2023-m08-tha-may-quay` · sân `fll-truong-quay` · code mẫu đạt **3 sao** · 16 khối
+
+**Xe: Xe đẩy máy quay: mũi phẳng, cảm biến màu dưới gầm.** cảm biến màu dưới gầm (x = 0, z = 4 cm); con quay trên nắp.
+
+Mũi xe phẳng đẩy máy quay lấy đà. Cảm biến màu dưới gầm nhìn thấy vạch đỏ để biết lúc phanh.
+
+```
+khi bắt đầu
+    đặt tốc độ = danh sách trống
+    thêm 44 vào cuối danh sách tốc độ
+    thêm 62 vào cuối danh sách tốc độ
+    thêm 76 vào cuối danh sách tốc độ
+    với mỗi v trong danh sách tốc độ
+        đặt tốc độ v %
+        đi tới mãi
+        chờ đến khi mắt giữa thấy RED
+        dừng lại
+        đi lùi 40 cm
+        đặt tốc độ 50 %
+        quay phải 90 độ
+        đi tới 50 cm
+        quay trái 90 độ
+```
+
+Danh sách giữ ba tốc độ. Mỗi lượt, xe chạy tới vạch đỏ rồi phanh gấp cho máy quay trượt đi, lùi về và sang đường kế tiếp.
+
+### Đòn bẩy nâng cành cây
+
+`17-luyen-de-fll/2026-m12-don-bay-nang-canh` · sân `fll-ba-don-bay` · code mẫu đạt **3 sao** · 15 khối
+
+**Xe: Xe ấn đòn bẩy: thanh trượt nâng hạ.** con quay trên nắp.
+
+Thanh trượt ở mũi chạy lên xuống bằng động cơ cổng C. Đầu thanh trượt mang nam châm điện, bài này không bật nam châm, chỉ dùng nó để ấn.
+
+```
+khi bắt đầu
+    quay động cơ C tới 850 độ, tốc độ 60 %
+    đặt tốc độ 50 %
+    đặt k = 2
+    lặp lại 3 lần
+        đi tới 15 cm
+        quay động cơ C tới (618 - (860 / k)) độ, tốc độ 60 %
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi lùi 15 cm
+        quay phải 90 độ
+        đi tới 55 cm
+        quay trái 90 độ
+        thay đổi k thêm 1
+```
+
+Biến k là tỉ số hai tay đòn, tăng từ 2 đến 4. Góc của động cơ C tính bằng 618 − 860 : k, nên đòn càng dài thì xe ấn càng nông.
+
+### Gỡ dây leo quấn cây
+
+`17-luyen-de-fll/2026-m08-go-day-leo` · sân `fll-cay-co-thu` · code mẫu đạt **3 sao** · 11 khối
+
+**Xe: Xe gỡ dây hai bánh.** con quay trên nắp.
+
+Xe gọn, chỉ có hai bánh và con quay. Hai bánh cách nhau 11,4 cm.
+
+```
+khi bắt đầu
+    đặt tốc độ 50 %
+    đặt r = 25
+    lặp lại 4 lần
+        quay bánh trái ((r - 5,7) / 6,37) bánh phải ((r + 5,7) / 6,37) vòng
+        thay đổi r thêm 10
+```
+
+Biến r là bán kính của nửa đường tròn đang chạy. Số vòng của mỗi bánh bằng bán kính đường đi của nó chia cho đường kính bánh.
+
+### Trận đấu 2 phút 30 giây
+
+`17-luyen-de-fll/2026-tran-dau-150-giay` · sân `fll-ban-thi-dau` · code mẫu đạt **3 sao** · 31 khối
+
+**Xe: Xe thi đấu: lồng và mũi phẳng.** con quay trên nắp.
+
+Cánh tay mang lồng kéo được hạt giống và loài chủ chốt, động cơ cổng C. Khi giơ lồng, mũi xe phẳng đẩy được nắp hầm và cửa sổ trời. Một xe làm được mọi nhiệm vụ nên không phải về đổi đồ.
+
+```
+khi bắt đầu
+    đặt tốc độ 70 %
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi tới 30,5 cm
+    đi lùi 30,5 cm
+    quay phải 90 độ
+    đi tới 40 cm
+    quay trái 90 độ
+    lặp lại 3 lần
+        đi tới 21 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 21 cm
+        quay phải 180 độ
+        đi tới 15 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 15 cm
+        quay trái 90 độ
+        đi tới 30 cm
+        quay trái 90 độ
+    quay phải 90 độ
+    đi tới 10 cm
+    quay trái 90 độ
+    đi tới 21 cm
+    quay động cơ C tới 0 độ, tốc độ 50 %
+    đi lùi 21 cm
+    quay phải 90 độ
+    đi tới 33 cm
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi lùi 13 cm
+    quay trái 90 độ
+    đi tới 30,5 cm
+    đi lùi 20 cm
+```
+
+Xe đi một mạch từ trái sang phải: đẩy nắp hầm, lặp ba lần để trồng ba hạt giống, đưa loài chủ chốt lên bệ, rồi lùi lại đẩy cửa sổ trời. Chương trình bỏ qua hạt giống thứ tư và được 100 điểm.
+
 ## Chặng 16 · Luyện đề RoboCupJunior
 
 ### Hai dấu xanh: quay đầu!
