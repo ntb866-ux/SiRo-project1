@@ -122,11 +122,15 @@ console.log('1. Cấu hình');
     // khối 1,6 cm (15 g) giữa hai má kẹp
     let a = robot.sraVatNut.hamTrai.nut.getAbsolutePosition(), b = robot.sraVatNut.hamPhai.nut.getAbsolutePosition();
     let g = a.add(b).scale(0.5);
+    // gốc nút là trọng tâm hàm (ở phía thanh răng), còn má kẹp nằm xa hơn về phía trước: dời điểm đặt khối tới má
+    let truoc = new BABYLON.Vector3(0, 0, 1).rotateByQuaternionToRef(robot.body.absoluteRotationQuaternion, new BABYLON.Vector3());
+    let maKep = robot.sraBanLap.vatPhu.find((v) => v.id == 'hamTrai').khoi.find((k) => k.vl == 'cao_su');
+    g.addInPlace(truoc.scale(maKep.vt[2] - robot.sraKhoiLuong.vatPhu.hamTrai.tam[2]));
     let hop = BABYLON.MeshBuilder.CreateBox('khoiKep', { size: 1.6 }, babylon.scene);
     hop.position = new BABYLON.Vector3(g.x, 0.8, g.z);
     hop.physicsImpostor = new BABYLON.PhysicsImpostor(hop, BABYLON.PhysicsImpostor.BoxImpostor, { mass: 15, friction: 0.6 }, babylon.scene);
     await new Promise((r) => setTimeout(r, 500));
-    let p0 = hop.position.clone();
+    let p0 = hop.position.clone(), g0 = robot.sraVatNut.hamTrai.nut.getAbsolutePosition().add(robot.sraVatNut.hamPhai.nut.getAbsolutePosition()).scale(0.5);
     t.quayToi(0);
     await new Promise((r) => setTimeout(r, 1200));
     let kep = t.position;
@@ -137,12 +141,13 @@ console.log('1. Cấu hình');
     await new Promise((r) => setTimeout(r, 300));
     let p1 = hop.position.clone();
     let con = BABYLON.Vector3.Distance(hop.position, robot.sraVatNut.hamTrai.nut.getAbsolutePosition().add(robot.sraVatNut.hamPhai.nut.getAbsolutePosition()).scale(0.5));
+    con = Math.abs(con - BABYLON.Vector3.Distance(p0, g0));         // khoảng cách tới hai hàm phải như lúc mới kẹp
     hop.physicsImpostor.dispose(); hop.dispose();
     t.quayToi(0);
     return { mo, kep, dong: t.position, type: t.type, port: t.port, keo: BABYLON.Vector3.Distance(p0, p1), con };
   });
-  bc.dong(kp.mo > 45, 'Kẹp mở hết', kp.mo.toFixed(0) + '°, ' + kp.type + ' ' + kp.port);
-  bc.dong(kp.kep > 3 && kp.keo > 3 && kp.con < 1.5, 'Kẹp khối 1,6 cm rồi lùi xe: khối đi theo xe', 'má dừng ở ' + kp.kep.toFixed(0) + '° (bị khối chặn), khối đi ' + kp.keo.toFixed(1) + ' cm, lệch tâm kẹp ' + kp.con.toFixed(1) + ' cm');
+  bc.dong(kp.mo > 170, 'Kẹp mở hết', kp.mo.toFixed(0) + '°, ' + kp.type + ' ' + kp.port);
+  bc.dong(kp.kep > 3 && kp.keo > 3 && kp.con < 0.3, 'Kẹp khối 1,6 cm rồi lùi xe: khối đi theo xe', 'má dừng ở ' + kp.kep.toFixed(0) + '° (bị khối chặn, 25° mỗi cm), khối đi ' + kp.keo.toFixed(1) + ' cm, xê dịch trong kẹp ' + kp.con.toFixed(1) + ' cm');
 
   console.log('7. Mã Python khai báo motor');
   await napXe(page, { sraXe: Object.assign({}, RONG, { co: { loai: 'tay', dau: 'kep' }, gam: [{ loai: 'namCham' }] }) });

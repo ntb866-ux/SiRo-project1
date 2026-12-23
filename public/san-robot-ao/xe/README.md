@@ -189,7 +189,7 @@ Chỉ gắn ở mũi: đuôi khung là chỗ dây của các mô-đun dưới g�
 
 Đầu công tác **công tắc chạm** (`dau: 'congTac'`, chỉ cho cánh tay): công tắc hành trình có con lăn nhô lên trên, bị nhấn khi đầu tay đụng vật từ dưới lên hoặc từ phía trước (tia dò 0,9 cm). Trong chương trình nó là cảm biến chạm, có ổ cắm riêng trên mạch chủ.
 
-Đầu công tác là nam châm điện (thêm được một cảm biến màu nhìn xuống cạnh nam châm), súng bắn bi (mục dưới) hoặc kẹp gắp: hai hàm chạy chung một servo SG90 qua cặp bánh răng (`SwivelActuator`), 0° là khép, mở tới 55°, lúc lắp mở 30°. Hàm có má cao su (ma sát 0,9) nên giữ được khối và kéo theo khi xe chạy.
+Đầu công tác là nam châm điện (thêm được một cảm biến màu nhìn xuống cạnh nam châm), súng bắn bi (mục dưới) hoặc kẹp gắp: hai hàm chạy chung một servo SG90 (`SwivelActuator`). Servo quay một bánh răng nằm giữa hai thanh răng nên hai hàm trượt ngược chiều và luôn song song. Vị trí đọc bằng độ của servo, 25° cho mỗi cm độ mở: 0° là khép, 175° mở 7 cm, lúc lắp mở 3 cm. Má cao su có ma sát 0,9. Vật được giữ khi cả hai má cùng ép vào nó và 2·μ·F lớn hơn 1,2 lần trọng lượng (F là lực ép mỗi má, tối đa khoảng 0,79 kgf); lúc đó vật được dẫn theo kẹp, không để bộ giải của Bullet tự cân ma sát (cách đó làm vật trôi rồi rơi sau khoảng 1 giây). Lệnh khép gặp vật thì coi là xong khi hai hàm đứng yên 0,3 giây, và servo vẫn ép tiếp.
 
 Motor của khớp bản lề chạy bằng motor khớp của Bullet như bánh xe. Khớp trượt dùng ràng buộc trượt của Bullet để giữ hướng; motor đẩy xe trượt qua một bánh răng ảo mang quán tính rôto quy về trục ra, hai đầu ray tự chặn, encoder đọc theo vị trí thật của xe trượt.
 
