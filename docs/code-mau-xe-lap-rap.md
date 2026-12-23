@@ -6,10 +6,11 @@ Tệp này sinh tự động bằng `node scripts/code-mau/tao-tai-lieu.js` từ
 
 Mọi bài chạy bằng xe lắp mô-đun (kiểu mBot); robot cũ của GEARS đã bỏ. Mỗi bài lắp xe theo cách lắp ghi bên dưới. Dưới đề bài có mục **Xe của bài** giải thích vì sao lắp như vậy.
 
-- Nút **Mở code mẫu** lắp lại xe đúng như xe của mẫu (cảm biến đúng chỗ, đúng cổng; bỏ chỗ đã sửa trên bảng lắp ráp) rồi nạp chương trình mẫu vào vùng khối (thay chương trình đang có). Kiểm tra: `node scripts/code-mau/kiem-tra-nut-code-mau.js`.
+- Học sinh không thấy code mẫu. Khung đề bài có mục **Khối cần dùng**: các khối di chuyển, cảm biến, thiết bị lấy tự động từ chương trình mẫu, để rời với số mặc định; kéo hoặc bấm để đưa sang vùng khối. Kiểm tra: `node scripts/code-mau/kiem-tra-khoi-can-dung.js`.
+- Giáo viên mở bài với `&giaoVien=1` một lần (máy đó nhớ, `&giaoVien=0` để tắt) thì có thêm mục **Dành cho giáo viên: code mẫu**. Nút **Mở code mẫu** trong mục đó lắp lại xe đúng như xe của mẫu (cảm biến đúng chỗ, đúng cổng; bỏ chỗ đã sửa trên bảng lắp ráp) rồi nạp chương trình mẫu vào vùng khối (thay chương trình đang có). Kiểm tra: `node scripts/code-mau/kiem-tra-nut-code-mau.js`.
 - Muốn đổi chỗ cảm biến: menu **Robot → Lắp ráp xe (kéo thả cảm biến)**. Nút **Lắp lại xe của bài** trả xe về đúng cách lắp của bài.
 
-Gửi thẳng cho học sinh bài kèm chương trình mẫu: thêm `&xe=mau` vào địa chỉ bài, ví dụ `index.html?baiTap=03-cam-bien-mau/01-dung-o-vach&xe=mau`.
+Mở thẳng bài kèm chương trình mẫu (để chiếu trên lớp): thêm `&xe=mau` vào địa chỉ bài, ví dụ `index.html?baiTap=03-cam-bien-mau/01-dung-o-vach&xe=mau`.
 
 ## Kiểm tra
 
@@ -332,18 +333,18 @@ Quay tại chỗ: mỗi bánh lăn trên vòng tròn đường kính bằng kho�
 
 `03-hieu-chinh/03-banh-to-banh-nho` · sân `luoi-toa-do` · code mẫu đạt **2 sao** · 1 khối
 
-**Xe: Xe trần (không cảm biến).** không gắn cảm biến.
+**Xe: Xe trần, bánh to (không cảm biến).** bánh to.
 
 Bài hiệu chỉnh động cơ chỉ cần hai motor và bộ đếm vòng (encoder) trong motor, nên tháo hết cảm biến. Không có con quay thì xe đi đúng như bánh quay, sai ở đâu thấy ngay ở đó.
 
 ```
 khi bắt đầu
-    quay bánh trái 3 bánh phải 3 vòng
+    quay bánh trái 2 bánh phải 2 vòng
 ```
 
-Chu vi 20 cm, 60 cm ÷ 20 cm = 3 vòng.
+Bánh to có chu vi 30 cm: 60 cm ÷ 30 cm = **2 vòng**. Đổi sang bánh nhỏ, chu vi 15 cm: 60 cm ÷ 15 cm = **4 vòng**.
 
-> Bài này so robot bánh to với robot bánh nhỏ; xe lắp mô-đun chỉ có một cỡ bánh nên không lấy được sao 2.
+> Chương trình mẫu dành cho bánh to. Muốn đủ 3 sao, bấm "Xe bánh nhỏ", sửa số vòng thành 4 rồi chạy lại.
 
 ### Xe bị lệch: bù cho motor yếu
 
@@ -1281,7 +1282,7 @@ Lúc đi: ở mỗi ngã tư, đổi màu thành góc quay, chèn góc đó vào
 
 `03-cam-bien-mau/12-kiem-hang-bang-chuyen` · sân `xuong-kiem-hang` · code mẫu đạt **3 sao** · 14 khối
 
-**Xe: Xe kiểm hàng có cảm biến màu nhìn xa.** siêu âm trên giá mũi; con quay trên nắp.
+**Xe: Xe kiểm hàng có cảm biến màu nhìn xa.** cảm biến màu nhìn xa trên giá mũi; con quay trên nắp.
 
 Cảm biến màu nhìn xa trên giá phía mũi, nhìn thẳng ra băng chuyền để đọc màu món hàng cách khoảng 10 cm. Con quay trên nắp giúp quay đúng 90° để đi dọc hàng ô số.
 
@@ -2655,7 +2656,7 @@ Lặp 3 lần: chạy tới, chờ ra khỏi chỗ sáng (lần đầu xe đang 
 
 `11-nhiem-vu-tham-hiem/09-xe-don-duong` · sân `duong-sau-bao` · code mẫu đạt **3 sao** · 21 khối
 
-**Xe: Xe dọn đường.** siêu âm trên giá mũi; con quay trên nắp.
+**Xe: Xe dọn đường.** cảm biến màu nhìn xa trên giá mũi; con quay trên nắp.
 
 Cảm biến màu nhìn ra trước mũi để đọc màu thùng, con quay để quay đúng 90°.
 
@@ -2966,7 +2967,7 @@ Lấy hộp thuốc rồi lùi về ô xuất phát, đi dọc hành lang dướ
 
 `11-nhiem-vu-tham-hiem/16-camera-tim-o-do` · sân `bai-xe-co-bien` · code mẫu đạt **3 sao** · 12 khối
 
-**Xe: Xe có camera bên hông.** siêu âm trên giá mũi; siêu âm trên giá trái; con quay trên nắp.
+**Xe: Xe có camera bên hông.** siêu âm trên giá mũi; camera trên giá trái; con quay trên nắp.
 
 Camera OV2640 gắn bên hông trái, ngay trên trục bánh, nên khi biển ở giữa ảnh thì trục bánh cũng ngang tâm ô. Siêu âm ở mũi đo khoảng cách tới tường cuối ô. Con quay giữ xe chạy thẳng.
 
@@ -3122,7 +3123,7 @@ Quay sang phải tới khi siêu âm thấy vật gần hơn 50 cm (đối thủ
 
 `12-san-thi-robot/04-tham-phan-loai` · sân `tham-phan-loai` · code mẫu đạt **3 sao** · 18 khối
 
-**Xe: Xe giao hàng có cảm biến màu nhìn xa.** siêu âm trên giá mũi; con quay trên nắp.
+**Xe: Xe giao hàng có cảm biến màu nhìn xa.** cảm biến màu nhìn xa trên giá mũi; con quay trên nắp.
 
 Cảm biến màu nhìn xa (TCS34725 có thấu kính) trên giá phía mũi, nhìn thẳng ra trước để đọc màu mặt kiện hàng. Con quay giúp quay đúng 90° khi đi vòng.
 
@@ -3479,7 +3480,7 @@ Khối "tới" đi một số ô rồi quay phải (góc âm là quay trái). M�
 
 `12-san-thi-robot/17-day-bong` · sân `san-day-bong` · code mẫu đạt **3 sao** · 16 khối
 
-**Xe: Xe đẩy bóng: cảm biến màu nhìn xa và mắt dò line.** siêu âm trên giá mũi; mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+**Xe: Xe đẩy bóng: cảm biến màu nhìn xa và mắt dò line.** cảm biến màu nhìn xa trên giá mũi; mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
 
 Cảm biến màu nhìn xa ở giá mũi đọc màu bóng trước khi chạm. Mắt dò line ở mũi thấy vạch giữa sân. Mũi xe phẳng để đẩy bóng.
 
@@ -3553,6 +3554,80 @@ khi bắt đầu
 ```
 
 Khối "lấy" đi tới kiện hàng, hạ lồng, kéo về cột xe chạy rồi giơ lồng. Chương trình lấy kiện 2, 4 và 5 điểm, bỏ kiện 1 điểm vì tốn giờ mà ít điểm, rồi lùi về nhà.
+
+### Thổi tắt nến
+
+`12-san-thi-robot/20-thoi-tat-nen` · sân `phong-toi` · code mẫu đạt **3 sao** · 28 khối
+
+**Xe: Xe chữa cháy: cảm biến lửa và quạt.** cảm biến lửa trên giá mũi; con quay trên nắp; quạt thổi ở mũi.
+
+Cảm biến lửa ở giá mũi, quạt Ø 5 cm bắt trên giá cố định ngay phía dưới. Hai thứ cùng nhìn thẳng ra trước, nên hướng thấy lửa rõ nhất cũng là hướng quạt thổi trúng lửa. Con quay đo góc hai mép.
+
+```
+khi bắt đầu
+    đặt tốc độ 10 %
+    quay phải mãi
+    chờ đến khi (độ mạnh ngọn lửa > 10)
+    đặt mép đầu = góc quay
+    chờ 0,3 giây
+    chờ đến khi (độ mạnh ngọn lửa < 10)
+    dừng lại
+    quay trái ((góc quay - mép đầu) / 2) độ
+    đặt tốc độ 40 %
+    đi tới mãi
+    chờ đến khi (độ mạnh ngọn lửa > 60)
+    dừng lại
+    bật quạt thổi
+    chờ đến khi (độ mạnh ngọn lửa < 5)
+    tắt quạt thổi
+```
+
+Xoay phải tới khi thấy lửa (số đo > 10), nhớ góc của mép đầu, xoay tiếp tới khi mất lửa. Quay trái lại một nửa khoảng vừa quét là hướng thẳng vào nến. Lại gần tới khi số đo trên 60 rồi bật quạt cho tới khi không còn thấy lửa.
+
+### Con lăn gom khối
+
+`12-san-thi-robot/21-con-lan-gom-khoi` · sân `san-con-lan` · code mẫu đạt **3 sao** · 10 khối
+
+**Xe: Xe gom khối: hai con lăn ở mũi.** con quay trên nắp; con lăn hút vật ở mũi.
+
+Hai con lăn bọc mút Ø 3,2 cm trên giá cố định, sát mặt sân, nuốt vật rộng 2 đến 3,5 cm. Con quay giúp xe đi thẳng và quay đúng 90°.
+
+```
+khi bắt đầu
+    lặp lại 2 lần
+        con lăn: hút vật vào
+        đi tới 36 cm
+        con lăn: đứng yên
+        quay phải 90 độ
+        đi tới 46 cm
+        con lăn: đẩy vật ra
+        chờ 1 giây
+        đi lùi 46 cm
+        quay trái 90 độ
+```
+
+Mỗi vòng lặp lấy một khối: con lăn quay vào trong lúc xe chạy tới, đứng yên để giữ khối, quay ra ở kho. Lùi về đường giữa rồi quay lại hướng cũ là sẵn sàng lấy khối kế tiếp.
+
+### Thả hộp cứu thương
+
+`12-san-thi-robot/22-tha-hop-cuu-thuong` · sân `hanh-lang-cuu-thuong` · code mẫu đạt **3 sao** · 7 khối
+
+**Xe: Xe cứu thương: máng thả hộp bên phải.** máng thả hộp trên giá phải; con quay trên nắp.
+
+Máng chứa 4 hộp gắn ở giá bên phải, đáy ống cách sân 2 cm nên hộp rơi xuống không nảy. Con quay giữ xe chạy thẳng giữa hành lang.
+
+```
+khi bắt đầu
+    đi tới 50 cm
+    thả 1 hộp cứu thương
+    đi tới 52 cm
+    lặp lại 3 lần
+        đi tới 4 cm
+        thả 1 hộp cứu thương
+    đi tới 40 cm
+```
+
+Dừng giữa ô của bạn A thả 1 hộp. Tới mép ô của bạn B thì lặp 3 lần: nhích 4 cm rồi thả 1 hộp, để ba hộp nằm cạnh nhau.
 
 ## Chặng 11 · Luyện đề WRO
 
@@ -3867,7 +3942,7 @@ Hai danh sách X, Y là bảng địa chỉ của bốn phòng. Màu đèn đổ
 
 `13-luyen-de-wro/2020-e1-day-cay-do` · sân `wro-2020-cay-do` · code mẫu đạt **3 sao** · 25 khối
 
-**Xe: Xe dọn cây có laze bên trái.** siêu âm trên giá trái; con quay trên nắp.
+**Xe: Xe dọn cây có laze bên trái.** laze trên giá trái; con quay trên nắp.
 
 Laze gắn ở giá bên trái, nhìn vuông góc với đường chạy nên thấy rõ hai đầu thân cây. Mũi xe phẳng để đẩy. Con quay giữ xe chạy thẳng và quay đúng 90°.
 
@@ -4994,7 +5069,7 @@ Mỗi vòng lặp đón người ở cột đang đứng và chở tới cột c
 
 `14-sang-tao-robotics/03-day-hang-cam` · sân `str-hop-cach-li` · code mẫu đạt **3 sao** · 9 khối
 
-**Xe: Xe an ninh: mũi phẳng, cảm biến màu nhìn xa.** siêu âm trên giá mũi; con quay trên nắp.
+**Xe: Xe an ninh: mũi phẳng, cảm biến màu nhìn xa.** cảm biến màu nhìn xa trên giá mũi; con quay trên nắp.
 
 Mũi xe phẳng đẩy vào đuôi gậy. Cảm biến màu ở mũi nhìn thẳng ra trước để đọc màu gậy.
 
@@ -5721,7 +5796,7 @@ Khối "đi một ô" theo luật bàn tay phải và báo nạn nhân. Bước 
 
 `18-robocup-junior/05-thu-mon-nhin-bong` · sân `rcj-san-thu-mon` · code mẫu đạt **3 sao** · 15 khối
 
-**Xe: Thủ môn mecanum có camera.** siêu âm trên giá mũi; con quay trên nắp.
+**Xe: Thủ môn mecanum có camera.** camera trên giá mũi; con quay trên nắp.
 
 Bốn bánh mecanum cho xe trượt ngang mà không quay thân. Camera OV2640 ở giá mũi nhìn thẳng ra sân, tìm vùng màu đỏ trong ảnh.
 
