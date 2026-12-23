@@ -371,9 +371,9 @@ SRA.datCamera = function(kieu) {
     let ks = (SRA.san && SRA.san.kichThuoc) || [];
     let dai = Math.max(o.groundLength || ks[0] || 200, o.groundWidth || ks[1] || 200);
     babylon.cameraArc.setTarget(BABYLON.Vector3.Zero());
-    // Nửa chiều cao nhìn thấy = orthoRadius / 2,5; chừa thêm chỗ cho tường
+    // Nửa chiều cao nhìn thấy = orthoRadius / 2,5; chừa thêm chỗ cho tường, khung bàn và biển tên
     let tiLe = babylon.canvas.width / babylon.canvas.height;
-    babylon.cameraArc.orthoRadius = (dai / 2 + 10) * 2.5 / Math.min(tiLe, 1);
+    babylon.cameraArc.orthoRadius = (dai / 2 + 14) * 2.5 / Math.min(tiLe, 1);
     babylon.zoomOrtho();
     simPanel.$camera && simPanel.$camera.html('<span class="icon-cameraTop"></span>');
   } else {
