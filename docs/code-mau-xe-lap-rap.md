@@ -4894,6 +4894,209 @@ khi bắt đầu
 
 Mỗi vòng lặp quét một làn rồi dịch sang phải 9,5 cm. Năm làn phủ hết 48 cm bề rộng đường.
 
+## Chặng 12 · Luyện thi Sáng tạo Robotics
+
+### Hành khách bí ẩn
+
+`14-sang-tao-robotics/01-hanh-khach-bi-an` · sân `str-ga-trung-tam` · code mẫu đạt **3 sao** · 45 khối
+
+**Xe: Xe đón khách: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn chúc xuống, thấy màu trước khi lồng trùm lên.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đi tới 21 cm
+    nếu mắt giữa thấy RED thì
+        đặt cần = 0
+    không thì
+        nếu mắt giữa thấy GREEN thì
+            đặt cần = 1
+        không thì
+            nếu mắt giữa thấy BLUE thì
+                đặt cần = 2
+            không thì
+                đặt cần = 3
+    đi lùi 21 cm
+    đặt thấy = -1
+    đặt trạm = 0
+    lặp đến khi (thấy = cần)
+        quay phải 90 độ
+        đi tới 36 cm
+        quay trái 90 độ
+        thay đổi trạm thêm 1
+        đi tới 21 cm
+        nếu mắt giữa thấy RED thì
+            đặt thấy = 0
+        không thì
+            nếu mắt giữa thấy GREEN thì
+                đặt thấy = 1
+            không thì
+                nếu mắt giữa thấy BLUE thì
+                    đặt thấy = 2
+                không thì
+                    đặt thấy = 3
+        đi lùi 21 cm
+    đi tới 28 cm
+    quay động cơ C tới 0 độ, tốc độ 50 %
+    đi lùi 28 cm
+    quay trái 90 độ
+    đi tới (36 * trạm) cm
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi lùi 17 cm
+```
+
+Biến "cần" giữ màu của thẻ. Vòng lặp đi từng trạm tới khi màu thấy được bằng màu cần tìm. Biến "trạm" cho biết phải về bao xa.
+
+### Chuyến nào cũng chở khách
+
+`14-sang-tao-robotics/02-chuyen-nao-cung-cho-khach` · sân `str-bon-dia-diem` · code mẫu đạt **3 sao** · 31 khối
+
+**Xe: Xe buýt: lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa đọc màu áo của khách.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 70 %
+    đặt ô = 0
+    lặp lại 4 lần
+        đi tới 21 cm
+        nếu mắt giữa thấy RED thì
+            đặt đích = 0
+        không thì
+            nếu mắt giữa thấy GREEN thì
+                đặt đích = 1
+            không thì
+                nếu mắt giữa thấy BLUE thì
+                    đặt đích = 2
+                không thì
+                    đặt đích = 3
+        đi tới 7 cm
+        quay động cơ C tới 0 độ, tốc độ 50 %
+        đi lùi 28 cm
+        quay phải 90 độ
+        đi tới (40 * (đích - ô)) cm
+        quay phải 90 độ
+        đi tới 28 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 28 cm
+        quay phải 180 độ
+        đặt ô = đích
+```
+
+Mỗi vòng lặp đón người ở cột đang đứng và chở tới cột của người đó. Dòng "đặt ô = đích" làm chuyến sau bắt đầu ngay tại nơi vừa trả khách.
+
+### Đẩy hàng cấm vào hộp cách li
+
+`14-sang-tao-robotics/03-day-hang-cam` · sân `str-hop-cach-li` · code mẫu đạt **3 sao** · 9 khối
+
+**Xe: Xe an ninh: mũi phẳng, cảm biến màu nhìn xa.** siêu âm trên giá mũi; con quay trên nắp.
+
+Mũi xe phẳng đẩy vào đuôi gậy. Cảm biến màu ở mũi nhìn thẳng ra trước để đọc màu gậy.
+
+```
+khi bắt đầu
+    đặt tốc độ 50 %
+    lặp lại 3 lần
+        nếu mắt giữa thấy RED thì
+            đi tới 35 cm
+            đi lùi 35 cm
+        quay phải 90 độ
+        đi tới 50 cm
+        quay trái 90 độ
+```
+
+Mỗi vòng lặp xử lí một làn: thấy gậy đỏ mới đẩy tới 35 cm rồi lùi về. Lệnh sang làn dùng chung cho cả hai trường hợp.
+
+### Cân hàng bằng đòn bẩy
+
+`14-sang-tao-robotics/04-can-hang-bang-don-bay` · sân `str-can-don-bay` · code mẫu đạt **3 sao** · 27 khối
+
+**Xe: Xe đặt quả cân: nam châm điện trên thanh trượt.** con quay trên nắp.
+
+Động cơ cổng C kéo thanh trượt lên xuống, cổng D bật nam châm điện hút quả cân bằng thép. Con quay giúp quay đúng 90°.
+
+```
+khi bắt đầu
+    quay động cơ C tới 850 độ, tốc độ 60 %
+    đặt i = 1
+    lặp lại 3 lần
+        quay phải 180 độ
+        đi tới 30 cm
+        quay động cơ C tới 360 độ, tốc độ 60 %
+        chạy động cơ D ở 100 %
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi lùi 30 cm
+        quay trái 90 độ
+        đi tới (7 * i) cm
+        quay trái 90 độ
+        đi tới 30 cm
+        quay động cơ C tới 740 độ, tốc độ 60 %
+        dừng động cơ D
+        chờ 0,5 giây
+        quay động cơ C tới 850 độ, tốc độ 60 %
+        đi lùi 30 cm
+        quay phải 90 độ
+        đi tới (60 - (7 * i)) cm
+        quay trái 90 độ
+        thay đổi i thêm 1
+```
+
+Biến i vừa là số thứ tự của cân, vừa là số lần kiện hàng nặng hơn quả cân. Quả cân đặt cách trục 7 × i nên mômen hai bên bằng nhau.
+
+### Kho hàng thông minh
+
+`14-sang-tao-robotics/05-kho-hang-thong-minh` · sân `str-kho-thong-minh` · code mẫu đạt **3 sao** · 45 khối
+
+**Xe: Xe kho: lồng, hai mắt dò line, cảm biến màu dưới gầm.** mắt dò line dưới gầm (x = -3, z = 7 cm); cảm biến màu dưới gầm (x = 0, z = 4 cm); mắt dò line dưới gầm (x = 3, z = 7 cm); con quay trên nắp.
+
+Cánh tay ở mũi mang lồng, động cơ cổng C. Dưới gầm có cảm biến màu ở giữa để đọc thẻ, hai mắt dò line hai bên cách nhau 6 cm để bám vạch rộng 3 cm.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đặt tốc độ 50 %
+    đi tới 14 cm
+    nếu mắt giữa thấy RED thì
+        đặt mã = 1
+    không thì
+        nếu mắt giữa thấy GREEN thì
+            đặt mã = 2
+        không thì
+            nếu mắt giữa thấy BLUE thì
+                đặt mã = 3
+            không thì
+                đặt mã = 4
+    đi tới 14 cm
+    qua vạch (mã)
+    quay trái 90 độ
+    đi tới 28 cm
+    quay động cơ C tới 0 độ, tốc độ 50 %
+    đi lùi 28 cm
+    quay phải 90 độ
+    qua vạch ((5 - mã))
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi lùi 25 cm
+    định nghĩa khối qua vạch (n)
+        lặp lại n lần
+            lặp đến khi (độ sáng trái < 50) và (độ sáng phải < 50)
+                nếu (độ sáng trái < 50) thì
+                    chạy bánh trái -10 % bánh phải 40 %
+                không thì
+                    nếu (độ sáng phải < 50) thì
+                        chạy bánh trái 40 % bánh phải -10 %
+                    không thì
+                        chạy bánh trái 35 % bánh phải 35 %
+            dừng lại
+            đi tới 7 cm
+```
+
+Khối "qua vạch (n)" dò line cho tới khi đếm đủ n vạch ngang. Gọi nó hai lần, với mã và với 5 − mã, là đi hết con đường.
+
 ## Chặng 13 · Thi túi đậu tự động
 
 ### Mỗi chuyến một túi
