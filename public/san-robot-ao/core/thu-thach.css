@@ -166,6 +166,13 @@ body.sra-dang-chia .panels > .panel { pointer-events: none; }
 .sra-khoi-bay svg { max-width: none; }
 body.sra-xe-mau #sraKhung .sra-chon-robot { display: none; }
 
+/* Ô mật khẩu mở code mẫu (code-mau.js) */
+#sraKhung .sra-giao-vien h3 { font-size: 14px; margin: 10px 0 4px; }
+.sra-mat-khau { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; margin-top: 8px; }
+.sra-mat-khau label { flex: 1; min-width: 130px; font-size: 13px; }
+.sra-mat-khau input { display: block; box-sizing: border-box; width: 100%; margin-top: 3px; padding: 8px; font: inherit; font-size: 16px; border: solid 1px #6b7280; border-radius: 6px; }
+.sra-mat-khau p { flex-basis: 100%; }
+
 /* Nút trên xe, bấm được lúc chương trình đang chạy (core/nut-bam.js) */
 .sra-nut-tren-xe {
   position: absolute; right: 12px; bottom: 56px; z-index: 6;

@@ -32,7 +32,7 @@ const chon = process.argv.slice(2).length ? process.argv.slice(2)
     const nhom = await page.evaluate(() => $('.sra-khoi-can-dung h3').get().map((h) => h.textContent + ': ' +
       $(h).next().find('button').get().map((b) => b.getAttribute('aria-label').replace(/^[^:]*: /, '')).join(' | ')));
     if (!nhom.some((n) => /^(Di chuyển|Cảm biến)/.test(n))) sai.push('không có khối di chuyển hay cảm biến');
-    if (await page.locator('.sra-nap-code-mau, .sra-giao-vien').count()) sai.push('học sinh vẫn thấy code mẫu');
+    if (await page.locator('.sra-nap-code-mau').count()) sai.push('học sinh vẫn thấy code mẫu');
     if (/code mẫu|chương trình mẫu/i.test(await page.evaluate(() => $('#sraKhung').text()))) sai.push('khung đề bài còn nhắc code mẫu');
     const [a0, h0] = await demKhoi();
     if (a0 != h0) sai.push('vùng ẩn và vùng hiện lệch nhau: ' + a0 + ' / ' + h0);

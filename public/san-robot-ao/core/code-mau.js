@@ -5,9 +5,8 @@
 // xe/README.md) và một chương trình mẫu viết gọn (xem SRACodeMau.xml bên dưới).
 // Robot của bài được thay bằng xe lắp mô-đun lắp theo cấu hình của mẫu.
 // Học sinh không thấy chương trình mẫu: trên khung đề bài chỉ hiện các khối cần dùng, để rời
-// (khoi-can-dung.js). Chế độ giáo viên (?giaoVien=1, nhớ trên máy đó, ?giaoVien=0 để tắt) có thêm mục
-// "Dành cho giáo viên" với nút "Mở code mẫu". Mở bài với ?xe=mau thì vùng khối nạp sẵn chương trình mẫu
-// (bộ kiểm tra dùng cách này).
+// (khoi-can-dung.js). Mục "Dành cho giáo viên" cuối khung đề bài cần mật khẩu (khoa-code-mau.js), nhập đúng
+// mới có nút "Mở code mẫu". ?xe=mau nạp sẵn chương trình mẫu vào vùng khối, cũng chỉ khi đã nhập mật khẩu.
 //
 // Ở chế độ xe mẫu, bài làm và kết quả lưu riêng (khoá <mã-bài>@xe), không ghi đè bài làm và
 // số sao học sinh làm bằng robot của bài.
@@ -180,7 +179,7 @@
 
 // ---------- Trong trang bài ----------
 // Mọi bài chạy bằng xe lắp mô-đun (xe kiểu mBot): robot ghi trong tệp bài được thay bằng xe lắp theo
-// cấu hình của tệp code mẫu. Thêm ?xe=mau vào địa chỉ thì vùng khối mở sẵn chương trình mẫu.
+// cấu hình của tệp code mẫu.
 (function() {
   if (typeof window == 'undefined' || typeof SRA == 'undefined' || !SRA.napBai) return;
   const C = window.SRACodeMau;
@@ -192,28 +191,37 @@
   SRA.codeMau = {
     mau: null,                             // nội dung tệp code mẫu của bài (null: bài chưa có)
     dangDung: true,                        // bài chạy bằng xe lắp mô-đun (luôn đúng: robot cũ đã bỏ)
-    moCodeMau: thamSo.get('xe') == 'mau',  // mở bài với chương trình mẫu trong vùng khối
+    moCodeMau: thamSo.get('xe') == 'mau' && SRA.khoaCodeMau.dangMo(),  // mở bài với chương trình mẫu trong vùng khối
     xml: function() { return SRA.codeMau.mau ? C.xml(SRA.codeMau.mau.chuongTrinh || []) : null; },
   };
   const CM = SRA.codeMau;
-
-  // Cùng khoá với trang chọn bài (chon-bai.js)
-  const KHOA_GIAO_VIEN = 'sanRobotAo.giaoVien';
-  let giaoVien = thamSo.get('giaoVien');
-  try {
-    if (giaoVien == '1') localStorage.setItem(KHOA_GIAO_VIEN, '1');
-    else if (giaoVien == '0') localStorage.removeItem(KHOA_GIAO_VIEN);
-    else giaoVien = localStorage.getItem(KHOA_GIAO_VIEN);
-  } catch (e) { /* trình duyệt chặn bộ nhớ: chỉ theo địa chỉ trang */ }
-  CM.giaoVien = giaoVien == '1';
 
   function an(s) {
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
 
+  // Đang xem code mẫu thì không ghi chương trình vào bài làm, kẻo người dùng máy sau mở bài ra lại thấy
+  const td = SRA.tienDo, luuMaGoc = td.luuMa, docMaGoc = td.docMa;
+  let dangXemMau = false;
+  td.luuMa = function() { if (!dangXemMau) return luuMaGoc.apply(td, arguments); };
+  function batDauXemMau() {
+    if (dangXemMau) return;
+    dangXemMau = true;
+    // GEARS cũng tự lưu vùng khối (trang lập trình tự do mở lại bản này): rời trang thì trả bản cũ về
+    const KHOA_GEARS = 'blocklyXML';
+    let cu = null;
+    try { cu = localStorage.getItem(KHOA_GEARS); } catch (e) { return; }
+    window.addEventListener('pagehide', function() {
+      if (typeof blockly != 'undefined') blockly.unsaved = false;
+      if (cu == null) localStorage.removeItem(KHOA_GEARS); else localStorage.setItem(KHOA_GEARS, cu);
+    });
+  }
   if (CM.moCodeMau) {
-    const td = SRA.tienDo, docMaGoc = td.docMa;
-    td.docMa = (id) => CM.xml() || docMaGoc.call(td, id);
+    td.docMa = function(id) {
+      if (!CM.mau) return docMaGoc.call(td, id);
+      batDauXemMau();
+      return CM.xml();
+    };
   }
 
   // Robot của bài → xe lắp mô-đun lắp theo cấu hình của mẫu
@@ -273,10 +281,11 @@
   // Nạp chương trình mẫu vào vùng khối (thay chương trình đang có)
   CM.napCodeMau = function() {
     if (!CM.mau || (typeof skulpt != 'undefined' && skulpt.running)) return;
+    if (!dangXemMau) SRA.tienDo.luuMa(SRA.bai.id, blockly.getXmlText());     // giữ bài làm đang dở
+    batDauXemMau();
     blockly.workspace.clear();
     blockly.loadXmlText(CM.xml());
     if (typeof filesManager != 'undefined') filesManager.modified = false;
-    SRA.tienDo.luuMa(SRA.bai.id, blockly.getXmlText());
   };
   // Nút "Mở code mẫu": lắp lại đúng xe của mẫu (cảm biến đúng chỗ, đúng cổng) rồi mới nạp chương trình,
   // để khối cảm biến trong code mẫu ghi cổng theo xe vừa lắp, không theo xe học sinh đã sửa.
@@ -321,20 +330,47 @@
     if (!mau) return;
 
     CM.veKhoiCanDung();
-    if (CM.giaoVien) veMucGiaoVien(mau, $s);
+    veMucGiaoVien();
   }
 
-  // Chỉ máy đã bật chế độ giáo viên mới có mục này
-  function veMucGiaoVien(mau, $sau) {
-    let $gv = $('<details class="sra-giao-vien"><summary>' + sraT('Dành cho giáo viên: code mẫu', 'For teachers: sample code') + '</summary>' +
-      '<p class="sra-nho">' + sraT('Học sinh không thấy mục này.', 'Students do not see this section.') + '</p>' +
+  // Mục cuối khung đề bài: ô mật khẩu; nhập đúng mới có code mẫu
+  function veMucGiaoVien() {
+    let mau = CM.mau, K = SRA.khoaCodeMau, mo = K.dangMo();
+    let ruot = mo ?
+      '<h3>' + sraT('Code mẫu', 'Sample code') + '</h3>' +
       (mau.giaiThichCode ? SRA.giaoDien.vanBan(mau.giaiThichCode) : '') +
       (mau.ghiChu ? '<div class="sra-nho">' + SRA.giaoDien.vanBan(mau.ghiChu) + '</div>' : '') +
-      '<p class="sra-nho">' + sraT('"Mở code mẫu" lắp lại xe của bài rồi thay chương trình đang có trong vùng khối.', '"Open sample code" rebuilds the lesson car, then replaces the program in the coding area.') + '</p>' +
-      '<div class="sra-nut-hang"><button type="button" class="sra-nut phu sra-nap-code-mau">' + sraT('Mở code mẫu', 'Open sample code') + '</button></div>' +
-    '</details>');
-    $sau.after($gv);
+      '<p class="sra-nho">' + sraT('"Mở code mẫu" lắp lại robot mẫu rồi hiện chương trình trong vùng khối. Code mẫu không ghi vào bài làm trên máy này: tải lại trang hoặc bấm "Khóa lại" thì bài làm cũ trở về.',
+        '"Open sample code" rebuilds the sample robot and shows the program in the coding area. It is not saved over the work on this computer: reload the page or press "Lock again" to get that work back.') + '</p>' +
+      '<div class="sra-nut-hang"><button type="button" class="sra-nut phu sra-nap-code-mau">' + sraT('Mở code mẫu', 'Open sample code') + '</button>' +
+      '<button type="button" class="sra-nut phu sra-khoa-lai">' + sraT('Khóa lại', 'Lock again') + '</button></div>' :
+      '<form class="sra-mat-khau"><label>' + sraT('Mật khẩu', 'Password') + ' <input type="password" autocomplete="off" required></label>' +
+      '<button type="submit" class="sra-nut phu">' + sraT('Mở', 'Unlock') + '</button><p class="sra-nho" role="status"></p></form>';
+    let $cu = $('#sraKhung .sra-giao-vien');
+    let $gv = $('<details class="sra-giao-vien"' + (mo && $cu.length ? ' open' : '') + '><summary>' + sraT('Dành cho giáo viên', 'For teachers') + '</summary>' + ruot + '</details>');
+    if ($cu.length) $cu.replaceWith($gv); else $('#sraKhung .sra-than').append($gv);
+    // Mục nằm cuối khung: mở ra hoặc có thông báo thì cuộn tới cho thấy hết
+    const cuon = () => $gv[0].scrollIntoView({ block: 'end' });
+    $gv.on('toggle', function() { if (this.open) { cuon(); $gv.find('input').trigger('focus'); } });
     $gv.on('click', '.sra-nap-code-mau', function() { CM.napLai(); });
+    $gv.on('click', '.sra-khoa-lai', function() {
+      K.khoa();
+      if (typeof blockly != 'undefined') blockly.unsaved = false;
+      if (typeof filesManager != 'undefined') filesManager.unsaved = false;
+      location.reload();
+    });
+    $gv.on('submit', 'form', async function(e) {
+      e.preventDefault();
+      let $bao = $gv.find('[role=status]'), $o = $gv.find('input'), $nut = $gv.find('button');
+      if (!K.dungDuoc()) { $bao.text(sraT('Trình duyệt chỉ kiểm tra được mật khẩu khi trang mở bằng https.', 'The password can only be checked when the page is opened over https.')); return; }
+      $nut.prop('disabled', true);
+      let dung = await K.thu($o.val());
+      $nut.prop('disabled', false);
+      if (dung) { veMucGiaoVien(); $('#sraKhung .sra-nap-code-mau').trigger('focus'); return; }
+      $bao.text(sraT('Mật khẩu chưa đúng.', 'Wrong password.'));
+      cuon();
+      $o.val('').trigger('focus');
+    });
   }
 
   let napBaiGoc = SRA.napBai;
