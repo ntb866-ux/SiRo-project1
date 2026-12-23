@@ -12,6 +12,7 @@
 //  - đích: khung xanh lá có dải ca rô (vùng của điều kiện dungTrongVung);
 //  - vùng cấm: viền sọc đỏ trắng (khongVaoVung);  - ô nút mở cổng: khung vàng có vòng tròn ("cong").
 // Vùng ghi "an": true không được đánh dấu, vì ở nhiều bài chỗ đó là đáp án học sinh phải tìm.
+// Đích in sẵn trong ảnh nền, ai cũng thấy, thì ghi hình chữ nhật của ô in vào "dauDich" của bài.
 //
 // Sân có tường: ốp ngoài tường. Sân không tường (sân treo, mặt bàn): đặt sân vào một khay có đáy chìm.
 
@@ -181,6 +182,7 @@ SRA.khungSan = new function() {
     let coXe = (v) => Math.abs(bd.x - v.x) < v.rong / 2 && Math.abs(bd.y - v.y) < v.dai / 2;
     let tenVung = (loai) => [].concat(...(bai.mucTieu || []).filter((d) => d.loai == loai).map((d) => d.vung));
     tenVung('dungTrongVung').forEach((ten) => ve(ten, 0.16, (v) => veDich(!coXe(v))));
+    if (bai.dauDich) dan(scene, bai.dauDich.x, bai.dauDich.y, bai.dauDich.rong, bai.dauDich.dai, 0, 0.16, veDich(false));
     tenVung('khongVaoVung').forEach((ten) => ve(ten, 0.14, () => veCam));
     (bai.cong || []).forEach((g) => ve(g.vung, 0.14, () => veNut));
     dan(scene, bd.x, bd.y, 24, 25, bd.goc, 0.18, veXuatPhat);
