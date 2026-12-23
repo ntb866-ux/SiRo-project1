@@ -27,7 +27,7 @@ Sinh bài: `python3 scripts/san/tao-bai-wro-2018.py`. Kiểm tra code mẫu: `no
 
 ## Đưa thức ăn về đúng nơi
 
-**Đáp án (23 khối).** Hướng = 0, kệ = −60. Lặp 3 lần { quay tới (kệ); đi 24; đặt đích theo màu; đi 9, hạ lồng, lùi 33; quay tới (đích); đi 36, giơ lồng, lùi 36; kệ tăng 60 }. Khối *quay tới (n)*: quay phải n − hướng, đặt hướng = n.
+**Đáp án (23 khối).** Hướng = 0, kệ = −60. Lặp 3 lần { quay tới (kệ); đi 24; đặt đích theo màu; đi 9, hạ lồng, lùi 33; quay tới (đích); đi 36, giơ lồng, lùi 35,5; kệ tăng 60 }. Khối *quay tới (n)*: quay phải n − hướng, đặt hướng = n.
 
 **Từ nguyên.** *Hướng* là 向, nghĩa gốc là quay mặt về một phía. Tiếng Anh *direction* từ tiếng Latin *dirigere* "chỉnh cho thẳng". *Biogas* ghép *bio-* (Hi Lạp *bios* "sự sống") với *gas*, chữ do Van Helmont đặt ở thế kỉ 17, phỏng theo *chaos* của tiếng Hi Lạp.
 

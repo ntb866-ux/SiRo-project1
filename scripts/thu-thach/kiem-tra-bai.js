@@ -87,7 +87,7 @@ const CA = {
     { ten: 'gyro, tốc độ 50 % (quá đà)', sao: 0, ma: [['goc0'], ['xoay', 'PHAI'], ['choGoc', 90], ['dung']] },
     { ten: 'gyro, tốc độ 10 %', sao: 1, ma: [['tocDo', 10], ['goc0'], ['xoay', 'PHAI'], ['choGoc', 90], ['dung']] },
     { ten: 'gyro, tốc độ 10 %, dừng sớm ở 87°', sao: 2, ma: [['tocDo', 10], ['goc0'], ['xoay', 'PHAI'], ['choGoc', 87], ['dung']] },
-    { ten: 'gyro, nhanh rồi chậm', sao: 3, ma: [['goc0'], ['tocDo', 40], ['xoay', 'PHAI'], ['choGoc', 45], ['tocDo', 10], ['xoay', 'PHAI'], ['choGoc', 88], ['dung']] },
+    { ten: 'gyro, nhanh rồi chậm', sao: 3, ma: [['goc0'], ['tocDo', 40], ['xoay', 'PHAI'], ['choGoc', 45], ['tocDo', 10], ['xoay', 'PHAI'], ['choGoc', 87], ['dung']] },
   ],
   '06-gyro/02-giu-huong-khi-bi-day': [
     { ten: 'gyro, lái bật tắt', sao: 3, ma: [['goc0'], ['lapDenKhiGan', 20, [['neuGocDuong', [['banh', 30, 50]], [['banh', 50, 30]]]]], ['dung']] },

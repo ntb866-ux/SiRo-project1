@@ -7,7 +7,7 @@
 //       ngay trên vật (cách tâm vật không quá `banKinh` cm theo mặt sân), liên tục ít nhất `giay` giây.
 //       Kiểm tra xong thì vật đổi sang màu xanh lá.
 //   { "loai": "khongKeoLeTay", "goc": 30 }
-//       Lúc xe lăn bánh, tay luôn nâng cao hơn `goc` độ (bỏ qua các lần dưới 0,3 giây).
+//       Lúc xe lăn bánh, tay luôn nâng cao hơn `goc` độ (bỏ qua các lần dưới 0,5 giây).
 //
 // Tệp này bọc startSim/render của SRA.world (không sửa challenge-engine.js), dữ liệu lượt chạy ở SRA.tayKiemTra.
 
@@ -19,7 +19,7 @@
   const NGUONG_DUNG = 5;                 // độ/giây, cùng ngưỡng với khung chấm
   const TAM_VOI = 19.2;                  // cm: từ điểm giữa hai bánh tới đầu tay một đoạn lúc nằm ngang (xe/linh-kien.js: CO.tay)
   const MAU_XONG = '#22C55E';
-  const LE_TOI_DA = 0.3;                 // giây
+  const LE_TOI_DA = 0.5;                 // giây: sau khối "dừng" bánh còn trôi khoảng 0,25 giây, hạ tay ngay lúc đó không tính là kéo lê
 
   function moi() { return { lien: {}, max: {}, gan: {}, xong: {}, le: 0, leMax: 0 }; }
   SRA.tayKiemTra = moi();

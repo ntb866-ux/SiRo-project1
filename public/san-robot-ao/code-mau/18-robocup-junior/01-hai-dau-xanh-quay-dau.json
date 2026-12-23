@@ -77,6 +77,9 @@
           ],
           [
             [
+              "dung"
+            ],
+            [
               "neu",
               [
                 "va",
@@ -159,8 +162,8 @@
               [
                 [
                   "banh",
-                  -12,
-                  25
+                  5,
+                  20
                 ]
               ],
               [
@@ -177,15 +180,15 @@
                   [
                     [
                       "banh",
-                      25,
-                      -12
+                      20,
+                      5
                     ]
                   ],
                   [
                     [
                       "banh",
-                      20,
-                      20
+                      15,
+                      15
                     ]
                   ]
                 ]
@@ -199,6 +202,6 @@
       "dung"
     ]
   ],
-  "giaiThichCode": "Dò line bằng hai mắt. Tới ngã tư thì hỏi \"cả hai bên đều có dấu xanh?\" trước tiên. Quay đầu xong xe dò line ngược về ngã tư dưới và đọc dấu dành cho chiều đi xuống.",
+  "giaiThichCode": "Dò line bằng hai mắt. Tới ngã tư thì hỏi \"cả hai bên đều có dấu xanh?\" trước tiên. Quay đầu xong xe dò line ngược về ngã tư dưới và đọc dấu dành cho chiều đi xuống. Gặp ngã tư thì dừng trước rồi mới đọc dấu, để xe không trôi qua dấu trong lúc đọc. Khi chỉ một mắt thấy đen thì bẻ lái nhẹ (bánh trong vẫn lăn tới), để ngay sau đó mắt kia cũng gặp ngã tư và hai cảm biến màu còn nằm trên dấu.",
   "sao": 3
 }

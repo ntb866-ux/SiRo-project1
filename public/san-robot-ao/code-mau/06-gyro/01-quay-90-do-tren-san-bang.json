@@ -54,13 +54,13 @@
         [
           "goc"
         ],
-        88
+        87
       ]
     ],
     [
       "dung"
     ]
   ],
-  "giaiThichCode": "Đặt góc về 0, quay nhanh tới 45°, rồi quay chậm tới 88° và dừng: quay chậm thì quán tính nhỏ, xe dừng gần đúng 90° trên sân trơn.",
+  "giaiThichCode": "Đặt góc về 0, quay nhanh tới 45°, rồi quay chậm tới 87° và dừng: quay chậm thì quán tính nhỏ, xe dừng gần đúng 90° trên sân trơn.",
   "sao": 3
 }

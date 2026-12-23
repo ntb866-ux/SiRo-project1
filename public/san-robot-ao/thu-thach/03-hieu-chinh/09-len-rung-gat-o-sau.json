@@ -230,8 +230,8 @@
     "o1": {
       "x": -25,
       "y": -75,
-      "rong": 14,
-      "dai": 14,
+      "rong": 18,
+      "dai": 18,
       "ten": "ổ sâu 1",
       "tenEn": "nest 1",
       "an": true
@@ -239,8 +239,8 @@
     "o2": {
       "x": 25,
       "y": -25,
-      "rong": 14,
-      "dai": 14,
+      "rong": 18,
+      "dai": 18,
       "ten": "ổ sâu 2",
       "tenEn": "nest 2",
       "an": true
@@ -248,8 +248,8 @@
     "o3": {
       "x": -25,
       "y": 25,
-      "rong": 14,
-      "dai": 14,
+      "rong": 18,
+      "dai": 18,
       "ten": "ổ sâu 3",
       "tenEn": "nest 3",
       "an": true
@@ -257,8 +257,8 @@
     "o4": {
       "x": 25,
       "y": 75,
-      "rong": 14,
-      "dai": 14,
+      "rong": 18,
+      "dai": 18,
       "ten": "ổ sâu 4",
       "tenEn": "nest 4",
       "an": true

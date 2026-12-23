@@ -114,7 +114,7 @@
       ]
     },
     {
-      "moTa": "Vừa chính xác (lệch tối đa 2°) vừa nhanh: tối đa 2 giây",
+      "moTa": "Vừa chính xác (lệch tối đa 2°) vừa nhanh: tối đa 1,8 giây",
       "dieuKien": [
         {
           "loai": "huongCuoi",
@@ -123,7 +123,7 @@
         },
         {
           "loai": "thoiGianDuoi",
-          "giay": 2
+          "giay": 1.8
         }
       ]
     }

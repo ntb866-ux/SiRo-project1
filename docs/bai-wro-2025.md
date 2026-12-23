@@ -45,7 +45,7 @@ Chưa làm thành bài: phóng tên lửa theo ray, tiếp nhiên liệu (Elemen
 
 ## Đưa mẫu đá Sao Hỏa về phòng thí nghiệm
 
-**Đáp án.** x = −30, bên = 1; lặp 3 { lặp 2 { đi 14, ngang = 0, màu nào thì đặt (ngang, dọc) màu đó; nếu ngang = 0 thì lùi 14, không thì { đi 9, hạ lồng, lùi 23, *giao mẫu* }; phải 180, bên = −1 × bên }; phải 90, đi 30, trái 90, x tăng 30 }.
+**Đáp án.** x = −30, bên = 1; lặp 3 { lặp 2 { đi 14, ngang = 0, màu nào thì đặt (ngang, dọc) màu đó; nếu ngang = 0 thì lùi 14, không thì { đi 10, hạ lồng, lùi 24, *giao mẫu* }; phải 180, bên = −1 × bên }; phải 90, đi 30, trái 90, x tăng 30 }.
 
 Khối *giao mẫu* { phải 90 × bên, đi 75 × ngang − x, trái 90 × dọc, đi 23, giơ lồng, lùi 23, phải 90 × dọc, lùi 75 × ngang − x, trái 90 × bên }.
 

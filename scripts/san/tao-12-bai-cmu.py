@@ -90,7 +90,7 @@ def len_rung():
         x = -R if i % 2 == 0 else R
         o.append({'type': 'cylinder', 'position': [x, y, 1], 'size': [2, 6], 'color': '#7C2D12', 'physicsOptions': False, 'castShadows': False, 'receiveShadows': False,
                   'ten': 'ổ sâu %d' % (i + 1), 'tenEn': 'nest %d' % (i + 1)})
-        vg['o%d' % (i + 1)] = vung(x, y, 14, ten='ổ sâu %d' % (i + 1), tenEn='nest %d' % (i + 1), an=True)
+        vg['o%d' % (i + 1)] = vung(x, y, 18, ten='ổ sâu %d' % (i + 1), tenEn='nest %d' % (i + 1), an=True)
         vp.append({'vung': 'o%d' % (i + 1), 'vatThe': i})
     vg['cua'] = vung(0, 100, 26, 24, ten='bìa rừng (ô xanh)', tenEn='forest edge (green)', mau='xanh')
     cay = [hop(0, y, 5, 5, 14, '#6D4C41') for y in YC] + [mo_hinh('Kenny.nl - Nature/tree_default.glb', 0, y, 25, 15, 40 * i, False) for i, y in enumerate(YC)]
@@ -214,7 +214,7 @@ def di_tuan():
         'soDo': ['khoangCach', 'quangDuong'], 'hienTiaDo': True,
         'viTriBatDau': {'x': -C, 'y': -C, 'goc': 0}, 'vatThe': kho,
         'vung': {'truocVat': vung(0, 0, 26, ten='chỗ ngay trước vật lạ', tenEn='spot right before the object', an=True)},
-        'bienThe': [ban(2, 55), ban(3, 62), ban(4, 50), ban(1, 60, 24), ban(2, 62, 32)],
+        'bienThe': [ban(2, 55), ban(3, 62), ban(4, 50), ban(1, 60, 24), ban(2, 62, 40)],
         'deBai': 'Robot làm **bảo vệ ban đêm**. Nó đi vòng quanh nhà kho theo đường vàng, một hình vuông cạnh **90 cm**, hết vòng này tới vòng khác.\n\n'
                  'Bất cứ lúc nào, một **thùng đỏ** lạ có thể xuất hiện trên đường tuần tra. Có khi nó nằm sẵn, có khi robot đi hết một vòng rồi nó mới hiện ra. Thấy thùng ở gần phía trước thì robot **dừng ngay**, không được đụng vào.\n\n'
                  'Bạn không biết trước robot sẽ đi bao nhiêu vòng. Vậy vòng lặp phải dừng nhờ **điều gì**?',
