@@ -1,0 +1,1296 @@
+{
+  "phieu": {
+    "lam-quen-robot": {
+      "mucTieu": [
+        "Đổi số ô trên lưới thành xentimét rồi điền vào khối “đi tới”.",
+        "Nói được mỗi bánh quay thế nào khi robot đi thẳng và khi quay tại chỗ.",
+        "Đọc chương trình từ trên xuống và đoán đúng chỗ robot dừng."
+      ],
+      "nguyenLi": [
+        "Bánh lăn không trượt thì mỗi vòng quay đưa xe đi một đoạn bằng **chu vi bánh**: s = n × π × d. Bánh của xe có d = 6,37 cm nên một vòng là 20 cm, đi 100 cm cần 5 vòng.",
+        "Hai bánh quay **cùng chiều, cùng tốc độ** thì hai bên đi được hai đoạn bằng nhau, xe đi thẳng. Hai bánh quay **ngược chiều, cùng tốc độ** thì mỗi bánh vạch một cung tròn quanh điểm giữa trục bánh, xe đổi hướng mà gần như không rời chỗ."
+      ],
+      "noiVoiHocSinh": [
+        "Bánh xe là cái thước cuộn tròn: lăn một vòng là đo được một đoạn dài bằng vành bánh.",
+        "Quay tại chỗ giống chèo thuyền: một mái chèo tới, một mái chèo lùi, thuyền xoay mà không đi đâu."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Robot nhích lên một chút rồi dừng",
+          "viSao": "Điền số ô (4) thay cho số xentimét (100)",
+          "hoi": "“Khối này hỏi bạn mấy ô hay mấy cm?”"
+        },
+        {
+          "thay": "Robot quay sang trái, ra xa đích",
+          "viSao": "Lấy trái, phải của mình thay cho trái, phải của robot",
+          "hoi": "Cho bạn đó đứng dậy, quay mặt cùng hướng với robot rồi chỉ tay"
+        },
+        {
+          "thay": "Đi thẳng 200 cm rồi mới quay",
+          "viSao": "Xếp hai khối “đi tới” liền nhau, khối quay nằm cuối",
+          "hoi": "Cùng đọc to từng khối từ trên xuống"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "01-di-chuyen/01-tien-toi-o-dich",
+          "muc": [
+            "Từ D2 lên D6 robot bước qua mấy ô?",
+            "Mỗi ô 25 cm. Khối nào đi đúng số cm rồi tự dừng?",
+            "4 × 25 = 100: đi tới 100 cm."
+          ]
+        },
+        {
+          "bai": "01-di-chuyen/02-re-toi-o-dich",
+          "muc": [
+            "Lấy ngón tay vẽ đường tránh hồ. Có mấy đoạn thẳng?",
+            "Hai đoạn thẳng, giữa hai đoạn là một góc vuông.",
+            "Đi tới 100; quay phải 90; đi tới 100."
+          ]
+        }
+      ],
+      "xongSom": "Tìm đường thứ hai tới F6 mà vẫn tránh được hồ. Đường nào ít khối hơn, vì sao?"
+    },
+    "chuoi-lenh-am-thanh-den": {
+      "mucTieu": [
+        "Tính góc ở tâm khi chia đều một vòng 360°.",
+        "Xếp quay, bíp, đợi đúng thứ tự trong một lượt lặp.",
+        "Giải thích vì sao sai số nhỏ của từng lần quay cộng lại thành sai số lớn."
+      ],
+      "nguyenLi": [
+        "Một vòng quay là 360°. Chia đều cho năm bạn, mỗi **góc ở tâm** là 360° : 5 = 72°. Góc này không phụ thuộc bạn ngồi gần hay xa.",
+        "Con quay trong xe đo **vận tốc góc** rất nhiều lần mỗi giây rồi cộng dồn thành góc đã quay. Sai số cũng cộng dồn: mỗi lần quay thiếu 2° thì sau năm lần thiếu 10°.",
+        "Bài làm thêm dùng mã Morse: tin nằm ở **độ dài** của lúc sáng và lúc tắt. Người nhận so các nháy với nhau, nên tỉ lệ 1 : 3 quan trọng hơn số giây."
+      ],
+      "noiVoiHocSinh": [
+        "Cắt bánh sinh nhật tròn cho năm bạn, miếng nào cũng bằng nhau. Mỗi lần quay, robot đi qua đúng một miếng.",
+        "Hai nhà đối diện nháy đèn pin cho nhau: nháy ngắn, nháy dài phải quy ước trước thì mới hiểu."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Robot chỉ mời được vài bạn, có bạn bị bỏ qua",
+          "viSao": "Khối “đợi 1 giây” nằm ngoài vòng lặp nên robot quay liền một mạch",
+          "hoi": "“Bạn heo có kịp lấy bánh không? Robot đợi lúc nào?”"
+        },
+        {
+          "thay": "Hướng nhìn lệch dần, càng về sau càng lệch",
+          "viSao": "Chia nhầm cho 6, ra 60°",
+          "hoi": "Đếm lại số bạn ngồi quanh vòng, rồi đếm số khoảng giữa các bạn"
+        },
+        {
+          "thay": "Morse: ba nháy ngắn dính thành một nháy dài",
+          "viSao": "Quên khối “đợi” giữa hai lần sáng đèn",
+          "hoi": "Vỗ tay nhịp SOS, chú ý chỗ im lặng"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "01-di-chuyen/09-moi-banh-tung-ban",
+          "muc": [
+            "Quay hết một vòng là bao nhiêu độ? Chia cho mấy bạn?",
+            "Với mỗi bạn robot làm ba việc: quay, bíp, đợi. Việc đó lặp lại mấy lần?",
+            "Lặp lại 5 lần { quay phải 72; bíp; đợi 1 giây }."
+          ]
+        },
+        {
+          "bai": "11-nhiem-vu-tham-hiem/18-den-hieu-morse",
+          "muc": [
+            "Vỗ tay SOS. Chỗ nghỉ nào dài hơn?",
+            "S và O chỉ khác độ dài lần sáng. Phần nào viết chung được?",
+            "Khối “phát chữ (dài)”: lặp 3 { sáng đèn báo dài giây; đợi 0,4 }. Đi tới 60; phát chữ 0,4; đợi 0,8; phát chữ 1,2; đợi 0,8; phát chữ 0,4."
+          ]
+        }
+      ],
+      "xongSom": "Có 8 bạn ngồi cách đều thì sửa những số nào? (Quay 45°, lặp 8 lần.)"
+    },
+    "vong-banh-ra-xentimet": {
+      "mucTieu": [
+        "Đo chu vi bánh bằng cách cho bánh quay đúng một vòng.",
+        "Tính số vòng bánh cho một quãng đường, kể cả khi ra số thập phân.",
+        "Tách một chuyến đi dài thành từng chặng và thử từng chặng."
+      ],
+      "nguyenLi": [
+        "Bánh lăn không trượt: **quãng đường = số vòng × chu vi**, với C = π × d. Vậy số vòng = quãng đường : chu vi. Xe này C = 20 cm, đi 90 cm cần 90 : 20 = 4,5 vòng.",
+        "Quãng đường **tỉ lệ thuận** với số vòng: gấp đôi số vòng thì đi xa gấp đôi. Nếu bánh trượt, số vòng vẫn đếm đủ mà xe đi ngắn hơn, nên công thức chỉ đúng khi bánh bám sàn.",
+        "Robot không nhìn thấy điểm đến. Nó chỉ cộng các đoạn đã đi, nên sai ở chặng đầu thì mọi chặng sau đều lệch."
+      ],
+      "noiVoiHocSinh": [
+        "Chấm một vết sơn lên vành bánh rồi lăn. Khoảng cách giữa hai vết in trên sàn chính là chu vi.",
+        "Đồng hồ quãng đường trên xe máy cũng làm vậy: đếm vòng bánh rồi nhân."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Bánh quay mãi, xe chạy quá xa",
+          "viSao": "Điền 90 vào ô số vòng",
+          "hoi": "“90 là cm hay vòng? Một vòng được mấy cm?”"
+        },
+        {
+          "thay": "Xe dừng ở 80 hoặc 100 cm",
+          "viSao": "Làm tròn 4,5 thành 4 hoặc 5 vì nghĩ số vòng phải nguyên",
+          "hoi": "“Nửa vòng bánh đưa xe đi bao nhiêu cm?”"
+        },
+        {
+          "thay": "Ba điểm: xe quay 180° rồi mới chạy về điểm 3",
+          "viSao": "Chưa nghĩ tới đi lùi. Cách này vẫn đúng nhưng thừa một khối",
+          "hoi": "“Muốn về điểm 3 có cần đổi hướng mặt không?”"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "03-hieu-chinh/01-chu-vi-banh",
+          "muc": [
+            "Chạy chương trình có sẵn. Bảng số đo ghi một vòng được mấy cm?",
+            "90 cm gấp mấy lần 20 cm? Ô số nhận cả số thập phân.",
+            "90 : 20 = 4,5: quay bánh trái 4,5 bánh phải 4,5 vòng."
+          ]
+        },
+        {
+          "bai": "01-di-chuyen/04-qua-ba-diem",
+          "muc": [
+            "Chuyến đi có mấy chặng? Làm xong chặng nào thì chạy thử chặng đó.",
+            "Điểm 1, 2, 3 cùng nằm trên hàng 5. Từ điểm 2 về điểm 3 có cần quay đầu không?",
+            "Đi tới 75; quay phải 90; đi tới 75; đi lùi 125."
+          ]
+        }
+      ],
+      "xongSom": "Thay bánh có đường kính gấp đôi thì đi 90 cm cần mấy vòng? (2,25 vòng.)"
+    },
+    "lap-ke-hoach": {
+      "mucTieu": [
+        "Vẽ đường đi ra giấy, ghi số cm và số độ trước khi kéo khối.",
+        "Phân biệt hướng đầu xe với chiều xe chuyển động.",
+        "Nhìn đường gấp khúc, nói ngay cần mấy lần đi, mấy lần quay."
+      ],
+      "nguyenLi": [
+        "Mọi đường gấp khúc đều tách được thành **đoạn thẳng** và **góc quay**. Đường có n đoạn thì có n − 1 lần quay ở giữa.",
+        "**Hướng đầu xe** và **chiều chuyển động** là hai đại lượng khác nhau. Khi đi lùi, công thức quãng đường = số vòng × chu vi vẫn đúng, chỉ có chiều ngược với đầu xe.",
+        "Mỗi lần đi, mỗi lần quay đều sai một chút và các sai số cộng dồn, nên chỗ dễ rơi khỏi tấm đá nhất là cuối đường."
+      ],
+      "noiVoiHocSinh": [
+        "Bạn đi giật lùi trong lớp: mặt vẫn nhìn bảng mà người lại về cuối lớp.",
+        "Chỉ đường cho bạn bịt mắt: “bước 2 bước, quay trái, bước 2 bước”. Sai một số là rơi xuống hố."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Xe chui đầu vào bãi",
+          "viSao": "Quay đầu xe về phía bãi rồi đi tới",
+          "hoi": "“Lúc đỗ xong, đầu xe phải nhìn ra đâu? Vậy phần nào vào bãi trước?”"
+        },
+        {
+          "thay": "Xe lùi quá, chạm tường cuối bãi",
+          "viSao": "Tính quãng đường tới mép bãi hoặc hết bãi, không tính tới giữa bãi",
+          "hoi": "Cho đo trên lưới từ tâm xe tới tâm bãi"
+        },
+        {
+          "thay": "Hầm ngục: quay sai bên và rơi xuống vực",
+          "viSao": "Đọc hướng quay theo màn hình, không theo robot sau khi nó đã quay",
+          "hoi": "Xoay tờ giấy vẽ cho mũi robot luôn chỉ lên trên"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "01-di-chuyen/03-do-xe-vao-bai",
+          "muc": [
+            "Phần nào của xe vào bãi trước?",
+            "Đi lên ngang bãi, quay cho đuôi xe hướng về bãi, rồi lùi.",
+            "Đi tới 75; quay trái 90; đi lùi 85."
+          ]
+        },
+        {
+          "bai": "08-thu-thach-co-ban/dungeon-0-ham-nguc-dau-tien",
+          "muc": [
+            "Đường đi có mấy đoạn thẳng, mỗi đoạn mấy tấm đá?",
+            "Lên 2 tấm, sang trái 2 tấm, xuống 1 tấm. Mỗi tấm 25 cm.",
+            "Đi tới 50; quay trái 90; đi tới 50; quay trái 90; đi tới 25."
+          ]
+        }
+      ],
+      "xongSom": "Từ cửa ra, viết chương trình đưa robot đi lùi về đúng tấm đá ban đầu."
+    },
+    "goc-va-huong": {
+      "mucTieu": [
+        "Giải thích vì sao bánh quay 90° mà thân xe không quay 90°.",
+        "Dùng bảng số đo để chỉnh góc bánh tới khi thân xe quay đúng góc vuông.",
+        "Tính góc cần quay = hướng muốn tới − hướng đang nhìn, kể cả khi ra số âm."
+      ],
+      "nguyenLi": [
+        "Khi xe quay tại chỗ, hai bánh lăn trên đường tròn có đường kính bằng khoảng cách hai bánh b. Muốn thân quay góc θ thì góc bánh = **θ × b : d**. Xe này b = 11,4 cm, d = 6,37 cm nên quay 90° cần 90 × 11,4 : 6,37 ≈ **161°** góc bánh.",
+        "“Quay phải 90°” là **góc tương đối**, kết quả tùy hướng đang nhìn. “Nhìn về bắc” là **hướng tuyệt đối**, ai làm cũng ra một kết quả. Kim la bàn chỉ bắc vì nó xoay dọc theo từ trường Trái Đất."
+      ],
+      "noiVoiHocSinh": [
+        "Hai bạn khoác vai nhau xoay một góc vuông. Đứng càng xa nhau, mỗi bạn càng phải bước nhiều.",
+        "“Rẽ phải” chỉ đúng khi hai người đứng cùng chiều. “Đi về phía mặt trời mọc” thì đứng kiểu gì cũng đi giống nhau."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Thân xe chỉ quay khoảng 50°",
+          "viSao": "Để nguyên góc bánh 90°",
+          "hoi": "“Bảng số đo có hai dòng góc. Dòng nào là của bánh, dòng nào là của thân xe?”"
+        },
+        {
+          "thay": "Lượt này đúng, lượt sau rơi vào núi lửa",
+          "viSao": "Dùng góc tương đối cố định dù mỗi lượt xe nhìn một hướng khác",
+          "hoi": "“Bấm Chạy lại, xe có còn nhìn hướng cũ không?”"
+        },
+        {
+          "thay": "Xe quay ngược phía cần tới",
+          "viSao": "Trừ ngược: góc quay − hướng",
+          "hoi": "Thử số: đang nhìn 60, muốn 90. Phải ra +30 hay −30?"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "03-hieu-chinh/02-quay-goc-vuong",
+          "muc": [
+            "Bánh quay 90° thì thân xe quay được bao nhiêu? Đọc bảng số đo.",
+            "50° là hơn nửa góc vuông. Góc bánh phải tăng gần gấp đôi.",
+            "Quay bánh trái 161 bánh phải −161 độ; quay bánh trái 3 bánh phải 3 vòng."
+          ]
+        },
+        {
+          "bai": "11-nhiem-vu-tham-hiem/10-vong-qua-mieng-nui-lua",
+          "muc": [
+            "Đang nhìn 60, muốn nhìn 90 thì quay bao nhiêu? Muốn nhìn 0 thì sao?",
+            "Tạo khối “quay tới hướng (hướng)”: quay phải (hướng − góc quay) độ.",
+            "Hướng −45, đi tới 70; hướng 45, đi tới 140; hướng −45, đi tới 70; hướng 0."
+          ]
+        }
+      ],
+      "xongSom": "Xe nhìn 170°, muốn tới −170°. Công thức bảo quay bao nhiêu, còn đường ngắn nhất là bao nhiêu? (−340° và 20°.)"
+    },
+    "tay-nang-nam-cham": {
+      "mucTieu": [
+        "Kể đúng thứ tự: nâng, tới nơi, hạ, bật, nâng, chở, hạ, tắt.",
+        "Trừ phần nam châm nhô ra trước khi tính quãng đường xe đi.",
+        "Đổi độ cao cần nâng thành góc quay của động cơ C."
+      ],
+      "nguyenLi": [
+        "**Nam châm điện** là cuộn dây quấn quanh lõi sắt. Có dòng điện thì lõi hút sắt thép, ngắt dòng thì gần như thôi hút. Lực hút **giảm rất nhanh theo khe hở**, nên phải hạ sát nắp thùng rồi mới nâng.",
+        "Bánh răng và thanh răng đổi chuyển động quay thành chuyển động thẳng: một vòng 360° nâng π × 0,8 ≈ 2,5 cm, và độ cao **tỉ lệ thuận** với góc quay.",
+        "Nâng thùng lên cao h phải thực hiện công **A = P × h**. Thùng nhận thêm thế năng đúng bằng phần công đó."
+      ],
+      "noiVoiHocSinh": [
+        "Hút kẹp giấy bằng nam châm: đưa sát mới dính. Nam châm điện có thêm công tắc để thả đúng chỗ.",
+        "Đặt hộp sữa lên kệ: giơ cao hơn mặt kệ, đưa vào, hạ cho chạm rồi mới buông tay."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Nam châm nâng lên mà thùng nằm lại",
+          "viSao": "Bật nam châm khi còn cách nắp 2,5 cm, hoặc quên bật",
+          "hoi": "“Lúc bật, giữa nam châm và nắp thùng có hở không?”"
+        },
+        {
+          "thay": "Thùng húc vào thành bệ",
+          "viSao": "Nâng chưa cao hơn mặt bệ đã lái tới",
+          "hoi": "Lấy hộp bút và quyển sách diễn lại động tác"
+        },
+        {
+          "thay": "Xe đi 75 cm, húc vào thùng",
+          "viSao": "Quên nam châm nằm trước trục bánh 15 cm",
+          "hoi": "Vẽ xe nhìn ngang, ghi số 75 và số 15 lên hình"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "08-thu-thach-co-ban/forklift-0-xe-nang-nam-cham",
+          "muc": [
+            "Lấy tay làm nam châm, diễn lại. Lúc nào giơ cao, lúc nào hạ?",
+            "Xe đi 75 − 15 = 60 cm, tay giơ sẵn ở 720. Hạ 360 mới bật D.",
+            "(C 720 là quay động cơ C tới góc 720 độ.) C 720; đi tới 60; C 360; chạy D 100 %; C 720; đi lùi 45; quay phải 90; đi tới 40; C 360; dừng D."
+          ]
+        },
+        {
+          "bai": "08-thu-thach-co-ban/forklift-1-dat-thung-len-be",
+          "muc": [
+            "So với lúc thùng ở trên sàn, tay phải cao hơn bao nhiêu cm?",
+            "2,4 cm ứng với khoảng 345°. Cộng thêm 360 thì được bao nhiêu?",
+            "C 720; đi tới 60; C 360; chạy D 100 %; C 850; đi lùi 45; quay phải 90; đi tới 40; C 720; dừng D; C 850; đi lùi 40."
+          ]
+        }
+      ],
+      "xongSom": "Bệ cao 1,5 cm thì đặt C ở bao nhiêu độ? (360 + 216 ≈ 576.)"
+    },
+    "giao-hang-ba-be": {
+      "mucTieu": [
+        "Tách phần giống nhau và phần khác nhau của ba lần giao hàng.",
+        "Tạo khối “giao hàng” có một ô nhập là góc của động cơ C.",
+        "Làm chạy đúng một hàng trước, rồi mới dùng lại cho hai hàng sau."
+      ],
+      "nguyenLi": [
+        "**Khối có tham số** viết quy luật một lần, phần thay đổi đưa vào từ ngoài. Công thức P = m × g cũng vậy: đổi m thì dùng được cho mọi vật.",
+        "Bánh răng nâng 2,5 cm sau mỗi 360°, nên 80° ứng với gần 0,56 cm. Ba bệ cao hơn nhau đều từng đó, vì vậy số ghi trên bệ tăng đều: 430, 510, 590. Đây là quan hệ **tỉ lệ thuận**.",
+        "Nhấc thùng nặng 0,3 N lên 3,4 cm cần công A = P × h = 0,3 × 0,034 ≈ 0,01 J. Bệ càng cao, thùng giữ lại càng nhiều thế năng."
+      ],
+      "noiVoiHocSinh": [
+        "Cất ba hộp sữa lên ba ngăn tủ: cách cất như nhau, chỉ khác “ngăn mấy”. Chỉ cần nói tên ngăn.",
+        "Khối tự tạo như công thức nấu ăn: đổi số người ăn thì đổi số, không viết lại công thức."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Hàng 1 đúng, hàng 2 lệch hẳn",
+          "viSao": "Khối “giao hàng” kết thúc mà xe chưa về giữa lối, chưa nhìn lên trên",
+          "hoi": "“Lúc xong hàng 1, xe đứng đâu, nhìn đâu? Có giống lúc bắt đầu không?”"
+        },
+        {
+          "thay": "Từ thùng quay sang nhưng không tới bệ",
+          "viSao": "Quay 90° thay vì 180°. Bệ ở phía đối diện thùng",
+          "hoi": "Cho đứng quay mặt sang trái, rồi hỏi quay thế nào để nhìn sang phải"
+        },
+        {
+          "thay": "Cả ba thùng hạ ở cùng một độ cao",
+          "viSao": "Trong khối vẫn ghi cứng số 430, chưa thay bằng ô nhập",
+          "hoi": "“Đổi số lúc gọi khối thì chỗ nào trong khối thay đổi theo?”"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "11-nhiem-vu-tham-hiem/14-giao-hang-ba-be",
+          "muc": [
+            "Kể bằng lời việc giao thùng thứ nhất. Hai lần sau khác ở đâu?",
+            "(C 850 là quay động cơ C tới góc 850 độ.) Nâng C 850 trước. Lấy hàng: quay trái 90; đi tới 20; C 360; chạy D 100 %; C 850; đi lùi 20. Sang bệ: quay phải 180; đi tới 20; C 430; dừng D; C 850; đi lùi 20; quay trái 90. Chạy đúng rồi mới gom thành khối.",
+            "Trong khối thay 430 bằng ô nhập “độ”. Chương trình chính: C 850; giao hàng (430); đi tới 50; giao hàng (510); đi tới 50; giao hàng (590); đi tới 50."
+          ]
+        }
+      ],
+      "xongSom": "Ba bệ cách đều nhau. Dùng một biến tăng thêm 80 mỗi lượt để thay ba lần gọi bằng một vòng lặp."
+    },
+    "cho-cham-cho-bam": {
+      "mucTieu": [
+        "Giải thích tín hiệu số chỉ có hai trạng thái: có hoặc không.",
+        "Dùng bộ ba “đi tới mãi”, “đợi đến khi”, “dừng lại” khi không biết trước quãng đường.",
+        "Phân biệt “nút đang được bấm” với “một lần bấm mới”."
+      ],
+      "nguyenLi": [
+        "**Cảm biến chạm** là một công tắc. Tấm cản bị ép thì hai lá kim loại chạm nhau, mạch kín, chương trình đọc “có”. Thả ra thì mạch hở, đọc “không”. Nó không cho biết tường còn xa bao nhiêu.",
+        "Một lần bấm nút kéo dài 0,1 đến 0,3 giây, trong khi chương trình hỏi nút nhiều lần mỗi giây. Muốn đếm đúng một lần bấm thì phải đợi nút **thả ra** rồi mới đợi bấm.",
+        "Người thấy rồi bấm mất 0,2 đến 0,3 giây. Trong lúc đó xe đi thêm s = v × t: ở 30 cm/s là 6 đến 9 cm."
+      ],
+      "noiVoiHocSinh": [
+        "Đi trong phòng tối, giơ tay ra trước. Tay chạm tường thì dừng, không cần biết trước tường xa bao nhiêu.",
+        "Trò “đèn xanh đèn đỏ”: nghe hô dừng vẫn bước thêm nửa bước. Chạy càng nhanh, nửa bước đó càng dài."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Robot gần như đứng yên rồi kêu bíp",
+          "viSao": "Quên “đợi đến khi”, nên “dừng lại” chạy ngay sau “đi tới mãi”",
+          "hoi": "“Giữa lúc đi và lúc dừng, robot phải đợi điều gì?”"
+        },
+        {
+          "thay": "Lượt này tới tường, lượt khác dừng giữa đường",
+          "viSao": "Dùng “đi tới … cm” trong khi tường đổi chỗ",
+          "hoi": "Cho chạy ba lượt liền và so chỗ của tường"
+        },
+        {
+          "thay": "Xe thang: bấm một lần, xe làm liền hai việc",
+          "viSao": "Chỉ đợi bấm, không đợi thả",
+          "hoi": "“Lúc xe hỏi lần thứ hai, ngón tay bạn đã nhấc lên chưa?”"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "03-cam-bien-cham-khoang-cach/01-cham-tuong-thi-dung",
+          "muc": [
+            "Robot không biết tường ở đâu. Nó biết được điều gì?",
+            "Ba việc: đi mãi, đợi đến khi bị nhấn, dừng.",
+            "Đi tới mãi; đợi đến khi cảm biến chạm đang bị nhấn; dừng lại; bíp."
+          ]
+        },
+        {
+          "bai": "11-nhiem-vu-tham-hiem/07-xe-thang-nghe-nut-bam",
+          "muc": [
+            "Có bốn việc. Trước mỗi việc xe đợi gì?",
+            "Đợi “không phải nút đang được bấm”, rồi mới đợi “nút đang được bấm”.",
+            "Khối “đợi bấm” gồm hai lần đợi trên. Đợi bấm; động cơ C tới 60 độ; đợi bấm; đi tới mãi; đợi bấm; dừng lại; đợi bấm; động cơ C tới 0 độ."
+          ]
+        }
+      ],
+      "xongSom": "Xe chạy 40 cm/s, người bấm trễ 0,25 giây thì xe đi thêm bao xa? (10 cm.) Vậy nên bấm sớm hay muộn?"
+    },
+    "robot-hut-bui": {
+      "mucTieu": [
+        "Mô tả đường đi “cắt cỏ” và chỉ ra phần lặp lại.",
+        "Dùng công tắc chạm để biết hết làn mà không cần số đo phòng.",
+        "Giải thích vì sao cuối hai làn liền nhau phải quay hai bên khác nhau."
+      ],
+      "nguyenLi": [
+        "Tấm cản ép vào ghế thì ghế ép lại tấm cản một lực **mạnh bằng như vậy, ngược chiều** (định luật III Newton). Chính lực này đóng công tắc.",
+        "Làn đi lên rồi làn đi xuống ngược chiều nhau. Muốn cùng dời sang phải sân, cuối làn lên robot quay **phải**, cuối làn xuống quay **trái**. Một chu kì gồm hai làn, nên sáu làn là lặp 3 lần.",
+        "Bài làm thêm: tay nâng **đến khi** công tắc bị nhấn. Đó là điều khiển theo **phản hồi**, dùng được cho hộp cao hay thấp."
+      ],
+      "noiVoiHocSinh": [
+        "Cắt cỏ trong sân: hết luống thì sang luống bên cạnh, đi ngược lại.",
+        "Tay tìm công tắc đèn trong phòng tối: không biết trước cao bao nhiêu, nhưng đụng tới là biết."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Robot quay lại làn vừa dọn",
+          "viSao": "Cuối làn nào cũng quay phải",
+          "hoi": "Cho đi thử trong lớp hai làn, vừa đi vừa nói “phải” hay “trái”"
+        },
+        {
+          "thay": "Chỉ dọn được ba làn",
+          "viSao": "Lặp 3 lần nhưng trong vòng lặp mới có một làn",
+          "hoi": "“Một lượt lặp dọn mấy làn? Cần mấy làn?”"
+        },
+        {
+          "thay": "Tay dò: có hộp đèn không sáng",
+          "viSao": "Ghi sẵn góc nâng trong khi hộp treo cao thấp khác nhau",
+          "hoi": "“Hộp cao hơn lần trước thì tay có tới không?”"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "11-nhiem-vu-tham-hiem/04-robot-hut-bui",
+          "muc": [
+            "Làm đúng một làn trước. Robot biết hết làn nhờ đâu?",
+            "Sang làn: quay, đi tới 25, quay cùng bên đó. Làn sau đổi bên.",
+            "Lặp 3 { một làn; quay phải 90; đi tới 25; quay phải 90; một làn; quay trái 90; đi tới 25; quay trái 90 }. Một làn: đi tới mãi; đợi đến khi chạm; dừng lại; lùi 5."
+          ]
+        },
+        {
+          "bai": "11-nhiem-vu-tham-hiem/12-tay-do-cong-tac-tren-cao",
+          "muc": [
+            "Có biết trước góc nâng không? Vậy đợi điều gì?",
+            "Chạy động cơ C 30 %, đợi đến khi chạm, dừng động cơ C.",
+            "Lặp 3 { đi tới 45; quay phải 90; ba việc ở mức 2; động cơ C tới 0 độ; quay trái 90 }."
+          ]
+        }
+      ],
+      "xongSom": "Phòng rộng gấp đôi thì sửa số nào? Nếu không biết trước phòng rộng bao nhiêu thì robot nên dừng nhờ dấu hiệu gì?"
+    },
+    "do-khoang-cach-sieu-am": {
+      "mucTieu": [
+        "Giải thích vì sao công thức tính khoảng cách phải chia 2.",
+        "Dừng xe theo số đo và chỉnh ngưỡng khi xe trôi quá.",
+        "Đưa số đo vào phép tính để ra quãng đường cần đi."
+      ],
+      "nguyenLi": [
+        "Cảm biến phát **siêu âm** khoảng 40 000 Hz rồi đo thời gian t tới lúc nghe tiếng vọng. Âm đi tới vật rồi quay về nên **d = v × t : 2**, với v khoảng 343 m/s. Vật cách 20 cm thì tiếng vọng về sau khoảng 1,17 phần nghìn giây.",
+        "Xe đang chạy có **quán tính**, nên sau lệnh dừng còn trôi thêm. Chạy càng nhanh trôi càng xa. Trên sân, đặt ngưỡng 20 cm thì tốc độ 30 % dừng ở khoảng 19 đến 21 cm, tốc độ 100 % dừng ở khoảng 16 đến 17 cm.",
+        "Đỗ giữa hai xe: hở trước d, hở sau 3. Tiến x thì d − x = 3 + x, nên x = (d − 3) : 2."
+      ],
+      "noiVoiHocSinh": [
+        "Con dơi kêu rồi nghe tiếng vọng. Vọng về càng nhanh, vật càng gần.",
+        "Ném bóng vào tường rồi bắt lại: bóng bay gấp đôi khoảng cách tới tường."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Robot dừng ngay tại chỗ xuất phát",
+          "viSao": "Viết ngược dấu: đợi đến khi khoảng cách > 20",
+          "hoi": "“Lúc này đang cách tường 60 cm. Câu 60 > 20 đúng hay sai?”"
+        },
+        {
+          "thay": "Dừng ở 16 đến 18 cm, chỉ được 2 sao",
+          "viSao": "Xe trôi thêm sau lệnh dừng",
+          "hoi": "“Chạy chậm hơn thì sao? Ra lệnh dừng sớm hơn thì sao?”"
+        },
+        {
+          "thay": "Đỗ xe: xe dồn hết lên phía trước",
+          "viSao": "Tính d − 3 nhưng quên chia 2",
+          "hoi": "Đặt hai cục tẩy làm hai xe. Tiến 1 cm thì khe trước, khe sau đổi thế nào?"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "03-cam-bien-cham-khoang-cach/02-dung-cach-tuong-20cm",
+          "muc": [
+            "Bài trước đợi chạm. Bài này đợi điều gì?",
+            "So sánh khoảng cách với 20. Còn xa thì số lớn, tới gần thì số nhỏ dần.",
+            "Đặt tốc độ 30 %; đi tới mãi; đợi đến khi khoảng cách < 20; dừng lại."
+          ]
+        },
+        {
+          "bai": "03-cam-bien-cham-khoang-cach/03-do-xe-giua-hai-xe",
+          "muc": [
+            "Trước hở 40, sau hở 3. Tiến bao nhiêu thì bằng nhau?",
+            "Tiến một nửa phần chênh. Ô số của khối “đi” nhận được cả phép tính.",
+            "Đi tới ((khoảng cách − 3) : 2) cm."
+          ]
+        }
+      ],
+      "xongSom": "Tiếng vọng về sau 2 phần nghìn giây thì vật cách bao xa? (Khoảng 34 cm.) Dưới nước âm đi 1500 m/s thì sao? (1,5 m.)"
+    },
+    "do-sang-mau-nguong": {
+      "mucTieu": [
+        "Giải thích vì sao vạch đen cho số đo thấp, nền trắng cho số đo cao.",
+        "Chọn ngưỡng nằm giữa hai nhóm số đo.",
+        "Phân biệt đợi theo thời gian với đợi theo sự kiện."
+      ],
+      "nguyenLi": [
+        "Cảm biến chiếu đèn xuống sân rồi đo phần ánh sáng **phản xạ**. Mặt trắng phản xạ gần hết nên số cao, mặt đen **hấp thụ** gần hết nên số thấp. **Ngưỡng** đặt giữa hai nhóm số, ví dụ 50.",
+        "Cảm biến màu đo riêng phần đỏ, lục, lam. Ô xanh lá phản xạ chủ yếu ánh sáng lục và hấp thụ phần lớn đỏ, lam.",
+        "“Đợi 5 giây” là điều khiển **vòng hở**, đúng hay sai nhờ may rủi. “Đợi đến khi thấy xanh lá” là **vòng kín**, đúng với mọi thời điểm đèn đổi màu."
+      ],
+      "noiVoiHocSinh": [
+        "Soi đèn pin xuống sàn: chỗ gạch trắng sáng lên, chỗ thảm đen vẫn tối.",
+        "Đứng ở ngã tư: nhìn đèn mà đi, không nhắm mắt đếm tới năm rồi đi."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Robot chạy qua vạch đen, không dừng",
+          "viSao": "Ngưỡng thấp hơn cả số đo trên vạch",
+          "hoi": "Cho đọc số đo trên nền trắng và trên vạch, rồi chọn số ở giữa"
+        },
+        {
+          "thay": "Lượt này dừng đúng vạch, lượt khác trượt",
+          "viSao": "Ghi sẵn số cm trong khi chỗ xuất phát thay đổi",
+          "hoi": "“Ba dấu chữ V màu cam trên sân có ý nghĩa gì?”"
+        },
+        {
+          "thay": "Qua được hai đèn mà chỉ có 2 sao",
+          "viSao": "Đợi sẵn 5 giây, không hỏi màu",
+          "hoi": "“Đèn xanh trễ hơn 5 giây thì sao? Đèn đã xanh sẵn thì mất gì?”"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "03-cam-bien-mau/01-dung-o-vach",
+          "muc": [
+            "Nền trắng đo được bao nhiêu? Vạch đen bao nhiêu?",
+            "Đi mãi, đợi đến khi thấy tối, dừng.",
+            "Đi tới mãi; đợi đến khi độ sáng phản xạ < 50; dừng lại."
+          ]
+        },
+        {
+          "bai": "03-cam-bien-mau/09-den-giao-thong",
+          "muc": [
+            "Robot phải đứng đâu thì cảm biến nằm trên ô đèn?",
+            "Tới ô đèn, đợi đến khi thấy xanh lá. Việc này làm mấy lần?",
+            "Đi tới 40; lặp 2 { đợi đến khi thấy xanh lá; đi tới 70 }."
+          ]
+        }
+      ],
+      "xongSom": "Nền đo được 80, vạch đo được 30. Ngưỡng nào cách đều hai nhóm số? (55.)"
+    },
+    "khao-sat-toa-nha-sap": {
+      "mucTieu": [
+        "So sánh tín hiệu số (chạm hay chưa) với tín hiệu tương tự (còn bao xa).",
+        "Dừng cách tường 8 đến 12 cm ở cả ba tòa nhà mà không ghi sẵn quãng đường.",
+        "Gom ba lần khảo sát thành một vòng lặp."
+      ],
+      "nguyenLi": [
+        "Công tắc chạm chỉ báo 0 hoặc 1: **tín hiệu số**. Siêu âm báo một số đo thay đổi dần theo khoảng cách thật: **tín hiệu tương tự**. Nhờ vậy xe dừng được ở một khoảng chọn trước mà không cần chạm.",
+        "Sau lệnh dừng, xe trôi thêm một đoạn vì **quán tính** và vì chương trình đọc cảm biến từng lần chứ không liên tục. Đặt ngưỡng 10 cm thì xe đứng ở khoảng 8 đến 10 cm, vẫn nằm trong khoảng cho phép.",
+        "Muốn dừng chính xác hơn thì giảm tốc độ, hoặc bù bằng cách tăng ngưỡng lên một chút."
+      ],
+      "noiVoiHocSinh": [
+        "Công tắc chạm: hỏi “tới chưa?”, chỉ nghe “chưa, chưa, rồi”. Siêu âm: hỏi “còn bao xa?”, nghe “30, 20, 10”.",
+        "Lùi xe vào chỗ đỗ: tiếng bíp dồn dần cho biết sắp chạm, không đợi tới lúc chạm."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Chụp đi chụp lại tòa nhà đầu tiên",
+          "viSao": "Quên quay phải 90° ở cuối vòng lặp",
+          "hoi": "“Chụp xong, xe đang nhìn vào đâu?”"
+        },
+        {
+          "thay": "Xe chạm tường",
+          "viSao": "Ngưỡng quá nhỏ, không chừa đoạn trôi",
+          "hoi": "“Xe dừng ở số mấy? Lệch so với ngưỡng bao nhiêu?”"
+        },
+        {
+          "thay": "Tòa 1 đúng, các tòa sau dừng sai chỗ",
+          "viSao": "Dùng “đi tới … cm” đo từ một lượt chạy",
+          "hoi": "Bấm Chạy lại hai lần, cho so khoảng cách tới từng tòa"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "11-nhiem-vu-tham-hiem/05-khao-sat-toa-nha-sap",
+          "muc": [
+            "Bật “Hiện tia đo của cảm biến”. Số cm thay đổi thế nào khi xe tới gần?",
+            "Làm một tòa trước: đi mãi, đợi đến khi đủ gần, dừng, đợi 2 giây, quay sang tòa kế tiếp.",
+            "Lặp lại 3 lần { đi tới mãi; đợi đến khi khoảng cách < 10; dừng lại; đợi 2 giây; quay phải 90 }."
+          ]
+        }
+      ],
+      "xongSom": "Ghi số đo lúc xe đứng ở tốc độ 30 %, 50 %, 80 % rồi lập bảng. Tốc độ tăng thì đoạn trôi thay đổi ra sao?"
+    },
+    "lap-mot-so-lan": {
+      "mucTieu": [
+        "Tìm phần lặp lại trong đường đi và viết nó một lần.",
+        "Kiểm tra cuối mỗi lượt robot có nhìn đúng hướng như lúc đầu lượt không.",
+        "Phân biệt khối nằm trong vòng lặp với khối nằm sau vòng lặp."
+      ],
+      "nguyenLi": [
+        "Chuyển động **có chu kì** là chuyển động lặp lại y hệt. Vòng lặp chỉ cần viết một chu kì và số lần lặp.",
+        "Hình vuông: mỗi chu kì đi 100 cm và quay 90°. Bốn lần quay cộng lại là 4 × 90° = 360°, nên robot về đúng chỗ và đúng hướng cũ.",
+        "Bậc thang: mỗi chu kì robot dời đi như nhau (trái 25 cm, lên 25 cm), còn hướng thì −90° + 90° = 0°. Chỉ khi **hướng trở lại như đầu lượt**, lượt sau mới giống lượt trước."
+      ],
+      "noiVoiHocSinh": [
+        "Bài hát có điệp khúc: thay vì chép lại bốn lần, ta ghi “điệp khúc × 4”.",
+        "Leo cầu thang: chân lặp lại một động tác. Dạy robot một bậc rồi bảo nó làm 3 lần."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Robot đi thẳng một mạch rồi mới quay một lần",
+          "viSao": "Khối quay nằm ngoài vòng lặp",
+          "hoi": "“Khối nào được làm 4 lần? Chỉ cho tôi miệng của khối lặp.”"
+        },
+        {
+          "thay": "Bậc thang: robot đi vòng rồi rơi xuống vực",
+          "viSao": "Quên quay phải 90° để trả lại hướng",
+          "hoi": "“Bắt đầu bậc 2, robot nhìn đâu? Có giống lúc bắt đầu bậc 1 không?”"
+        },
+        {
+          "thay": "Thiếu một cạnh hoặc một bậc",
+          "viSao": "Đếm số góc nhìn thấy thay vì số chu kì",
+          "hoi": "Tô màu từng chu kì trên hình rồi đếm"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "02-vong-lap/01-hinh-vuong-vong-lap",
+          "muc": [
+            "Bốn cạnh có gì giống nhau?",
+            "Một cạnh gồm một khối đi và một khối quay. Đặt cả hai vào trong khối lặp.",
+            "Lặp lại 4 lần { đi tới 100; quay phải 90 }."
+          ]
+        },
+        {
+          "bai": "08-thu-thach-co-ban/loops-1-leo-bac-thang",
+          "muc": [
+            "Một bậc cần mấy động tác?",
+            "Sang trái một ô, lên một ô, và cuối bậc phải nhìn lên trên.",
+            "Lặp lại 3 lần { quay trái 90; đi tới 25; quay phải 90; đi tới 25 }."
+          ]
+        }
+      ],
+      "xongSom": "Đổi hai số để robot đi hình tam giác đều. (Lặp 3 lần, quay 120°.) Vì sao không phải 60°?"
+    },
+    "khoi-cua-toi": {
+      "mucTieu": [
+        "Tạo khối của riêng mình, đặt tên và gọi nó ở nhiều chỗ.",
+        "Viết khối sao cho làm xong robot về đúng chỗ, đúng hướng lúc đầu.",
+        "Thêm ô nhập (n, cạnh) để một khối vẽ được nhiều hình."
+      ],
+      "nguyenLi": [
+        "Đi hết một vòng quanh hình rồi nhìn lại hướng cũ thì tổng các góc quay là **360°**. Đa giác đều n cạnh có n góc quay bằng nhau nên mỗi lần quay **360° : n**. Đây là **góc ngoài**, bằng 180° trừ góc trong.",
+        "Quy luật giống nhau, chỉ khác con số thì con số đó là **tham số**. Công thức s = v × t cũng vậy: thay v, t nào vào cũng dùng được.",
+        "Tua-bin có ba cánh lệch nhau 120°. Ba vectơ dài bằng nhau, lệch nhau 120° thì tổng bằng 0, nên bộ cánh cân quanh trục."
+      ],
+      "noiVoiHocSinh": [
+        "Khắc con dấu một lần, đóng bao nhiêu chỗ cũng được. Muốn đổi hình chỉ sửa con dấu.",
+        "Máy pha nước: một cái máy, chọn vị cam hay vị chanh, cốc to hay cốc nhỏ thì ra ly khác nhau."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Bấm Chạy mà không vẽ gì",
+          "viSao": "Đã tạo khối nhưng chưa gọi nó",
+          "hoi": "“Con dấu khắc xong rồi, bạn đã đóng lần nào chưa?”"
+        },
+        {
+          "thay": "Có nét thừa nối các tua-bin",
+          "viSao": "Quên nhấc bút ở cuối khối",
+          "hoi": "“Lúc đi từ chỗ này sang chỗ kia, bút đang ở đâu?”"
+        },
+        {
+          "thay": "Tam giác không khép kín",
+          "viSao": "Quay 60° (góc trong) thay vì 120°",
+          "hoi": "Cho đi một tam giác trên sàn lớp, chú ý lúc xoay người ở mỗi đỉnh"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "02-vong-lap/02-khoi-tu-tao-tua-bin-gio",
+          "muc": [
+            "Vẽ một tua-bin trước. Vẽ xong robot có về đúng trục không?",
+            "Khối “tua-bin”: hạ bút; lặp 3 { đi tới 25; lùi 25; quay phải 120 }; nhấc bút.",
+            "Tua-bin; đi tới 75; tua-bin; quay phải 90; đi tới 100; tua-bin."
+          ]
+        },
+        {
+          "bai": "07-but-ve/07-khoi-ve-da-giac",
+          "muc": [
+            "Viết ba đoạn lệnh cạnh nhau. Những số nào khác nhau?",
+            "Hai ô nhập: n và cạnh. Góc quay tính từ n.",
+            "Khối: hạ bút; lặp n { đi tới cạnh; quay trái 360 : n }; nhấc bút. Gọi (3, 40); đi tới 60; (4, 30); đi tới 60; (6, 24)."
+          ]
+        }
+      ],
+      "xongSom": "Gọi khối đa giác với n = 36, cạnh 5 cm. Hình giống gì, chu vi bao nhiêu? (Gần như đường tròn, 180 cm.)"
+    },
+    "lap-theo-cam-bien": {
+      "mucTieu": [
+        "Đếm vạch bằng biến, mỗi vạch chỉ tính một lần.",
+        "Đợi ra khỏi chỗ cũ rồi mới đợi dấu hiệu tiếp theo.",
+        "Giải thích vì sao băng cho số đo cao hơn đá sẫm."
+      ],
+      "nguyenLi": [
+        "Qua một vạch, số đo đổi **hai lần**: sáng sang tối, rồi tối sang sáng. Chương trình hỏi cảm biến nhiều lần trong lúc xe còn ở trên vạch, nên phải đếm **lúc chuyển trạng thái**, không đếm “đang tối”.",
+        "Phần ánh sáng một bề mặt hắt lại gọi là **suất phản chiếu** (albedo, từ tiếng Latinh albus là “trắng”). Đá bazan sẫm hắt lại ít, băng sạch hắt lại nhiều. Trên sân, đá đo được khoảng 30, băng gần 100, nên ngưỡng 60 tách được hai nhóm."
+      ],
+      "noiVoiHocSinh": [
+        "Đếm bậc thang: mỗi bậc đếm một lần lúc đặt chân lên. Đứng lại trên bậc bao lâu cũng không đếm thêm.",
+        "Áo trắng hắt nắng đi nên mát hơn áo đen. Xe nhìn xuống và tìm chỗ hắt sáng nhiều."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Xe dừng ngay ở vạch đầu tiên",
+          "viSao": "Quên đợi thấy trắng, một vạch bị đếm nhiều lần",
+          "hoi": "“Xe còn đang ở trên vạch, vòng lặp đã hỏi cảm biến mấy lần?”"
+        },
+        {
+          "thay": "Dừng sớm hơn vạch số 4",
+          "viSao": "Biến chưa đặt về 0 trước khi chạy",
+          "hoi": "“Lúc bấm Chạy, biến đang giữ số mấy?”"
+        },
+        {
+          "thay": "Khoan ba lần ở cùng một mảng băng",
+          "viSao": "Thiếu “đợi đến khi độ sáng < 40”",
+          "hoi": "“Khoan xong, xe đang đứng trên gì? Nó đợi thấy gì?”"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "03-cam-bien-mau/02-dem-vach",
+          "muc": [
+            "Nhìn biểu đồ độ sáng: qua một vạch thì đường đo đổi thế nào?",
+            "Trong một lượt lặp: đợi sáng, đợi tối, tăng số vạch thêm 1.",
+            "Số vạch = 0; đi tới mãi; lặp lại cho đến khi số vạch = 4 { đợi độ sáng > 50; đợi độ sáng < 50; tăng số vạch thêm 1 }; dừng lại."
+          ]
+        },
+        {
+          "bai": "11-nhiem-vu-tham-hiem/01-thu-mau-bang-sao-hoa",
+          "muc": [
+            "Trên đá số đo bao nhiêu? Trên băng bao nhiêu?",
+            "Lấy một mẫu: đi, đợi thấy băng, dừng, đợi 2 giây. Trước đó phải ra khỏi mảng cũ.",
+            "Lặp lại 3 lần { đi tới mãi; đợi độ sáng < 40; đợi độ sáng > 60; dừng lại; đợi 2 giây }."
+          ]
+        }
+      ],
+      "xongSom": "Máy đếm khách ở cửa dùng tia sáng cũng đếm kiểu này. Hai người đi sát nhau thì máy đếm mấy?"
+    },
+    "neu-thi-khong-thi": {
+      "mucTieu": [
+        "Dùng khối “nếu” để robot chọn hướng theo màu dưới gầm.",
+        "Đặt việc chung của các nhánh ra sau khối “nếu”.",
+        "Giải thích vì sao ba trường hợp chỉ cần hai câu hỏi."
+      ],
+      "nguyenLi": [
+        "Cảm biến chiếu ánh sáng trắng rồi đo riêng phần **đỏ, lục, lam** phản xạ lại. Ô đỏ hấp thụ phần lớn lục và lam. Ô xanh lá phản xạ chủ yếu lục. Ô vàng phản xạ cả đỏ lẫn lục, hấp thụ lam.",
+        "Mắt dò line hồng ngoại chỉ đo tổng lượng hồng ngoại dội về, nên thấy ô vàng sáng gần như ô trắng và không phân biệt được màu.",
+        "Khối “nếu … thì … không thì” chỉ chạy **đúng một nhánh**. Có n trường hợp loại trừ nhau thì hỏi lần lượt nhiều nhất n − 1 câu."
+      ],
+      "noiVoiHocSinh": [
+        "Robot nhìn biển báo dưới chân: đỏ quẹo trái, xanh quẹo phải.",
+        "Đoán đồ trong ba hộp: không ở hộp một, không ở hộp hai thì chắc chắn ở hộp ba."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Robot luôn đi ngược phía đích",
+          "viSao": "Đổi điều kiện từ đỏ sang xanh lá mà không đổi hai nhánh",
+          "hoi": "Đọc to: “Nếu thấy … thì quay …” rồi so với đề bài"
+        },
+        {
+          "thay": "Lúc đúng, lúc sai",
+          "viSao": "Chưa hỏi màu, chọn đại một hướng",
+          "hoi": "Cho bấm Chạy năm lần và ghi lại số lần đúng"
+        },
+        {
+          "thay": "Đúng nhưng không đủ 3 sao",
+          "viSao": "Viết khối “đi tới 25” lặp lại trong từng nhánh",
+          "hoi": "“Việc nào nhánh nào cũng làm? Có viết một lần được không?”"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "08-thu-thach-co-ban/conditions-2-do-trai-xanh-phai",
+          "muc": [
+            "Robot cần chạy mới biết màu không? Cảm biến đang ở đâu?",
+            "Hỏi một câu: ô dưới gầm có đỏ không? Hai câu trả lời, hai hướng quay.",
+            "Nếu thấy đỏ thì quay trái 90, không thì quay phải 90. Sau đó đi tới 25."
+          ]
+        },
+        {
+          "bai": "08-thu-thach-co-ban/conditions-7-ba-mau-ba-huong",
+          "muc": [
+            "Màu nào robot không cần quay?",
+            "Hai khối “nếu” nối nhau, mỗi khối lo một màu cần quay.",
+            "Nếu thấy đỏ thì quay trái 90; nếu thấy xanh lá thì quay phải 90; đi tới 25."
+          ]
+        }
+      ],
+      "xongSom": "Thêm màu thứ tư: xanh dương thì quay đầu lại. Cần thêm mấy câu hỏi? (Một.)"
+    },
+    "quyet-dinh-lap-lai": {
+      "mucTieu": [
+        "Đặt khối “nếu” vào trong vòng lặp để một luật dùng cho nhiều chỗ.",
+        "Đưa robot về đúng tư thế để lượt sau hỏi lại được.",
+        "Tính trái, phải theo hướng của robot."
+      ],
+      "nguyenLi": [
+        "Mỗi lượt lặp, robot **đo lại** rồi mới quyết định, nên một khối “nếu” dùng được cho mọi ngã rẽ. Ba ô, mỗi ô ba màu, có 3 × 3 × 3 = 27 trường hợp mà chỉ cần một luật.",
+        "Đường thông thì siêu âm đo từ 70 cm trở lên, bị chặn thì 15 đến 20 cm. **Ngưỡng** 40 nằm giữa hai nhóm số nên an toàn.",
+        "“Rẽ trái” tính theo **hệ quy chiếu gắn với robot**. Robot đang nhìn xuống dưới mà rẽ trái thì trên màn hình nó đi sang phải."
+      ],
+      "noiVoiHocSinh": [
+        "Tìm kho báu: trạm nào cũng làm ba việc như nhau, đọc giấy, quay, đi. Chỉ tờ giấy khác nhau.",
+        "Hét vào vách núi rồi nghe tiếng vọng: vách càng xa, tiếng vọng về càng lâu."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Xe đâm thẳng vào đống đất",
+          "viSao": "Ngưỡng quá nhỏ, ví dụ 10 cm, trong khi đống đất cách 15 đến 20 cm",
+          "hoi": "Đo hai trường hợp, ghi hai số lên trục số rồi chọn ngưỡng"
+        },
+        {
+          "thay": "Đi vòng xong thì lượt sau sai hướng",
+          "viSao": "Thiếu lần quay phải cuối, xe chưa nhìn dọc đường chính",
+          "hoi": "“Bắt đầu lượt 2, xe nhìn đâu? Có giống lượt 1 không?”"
+        },
+        {
+          "thay": "Ba ô màu: đúng ô đầu, sai từ ô thứ hai",
+          "viSao": "Chỉ đọc màu một lần rồi đi hết 75 cm",
+          "hoi": "“Cảm biến có thấy ô thứ hai khi đang đứng ở ô thứ nhất không?”"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "11-nhiem-vu-tham-hiem/02-duong-vong-sau-sat-lo",
+          "muc": [
+            "Tới ngã rẽ 1, đường thông đo được bao nhiêu? Bị chặn đo được bao nhiêu?",
+            "Nếu < 40 thì đi vòng, không thì đi tới 65. Đường nào cũng phải kết thúc ở ngã rẽ kế tiếp.",
+            "Đi tới 25; lặp 2 { nếu khoảng cách < 40 thì [quay phải 90; đi tới 50; quay trái 90; đi tới 65; quay trái 90; đi tới 50; quay phải 90] không thì [đi tới 65] }."
+          ]
+        },
+        {
+          "bai": "08-thu-thach-co-ban/conditions-12-ba-o-mau-lien-tiep",
+          "muc": [
+            "Chỉ nghĩ về một ô: robot làm gì ở đó?",
+            "Đọc màu, quay nếu cần, đi 25. Ô nào cũng vậy.",
+            "Lặp 3 { nếu thấy đỏ thì quay trái 90; nếu thấy xanh lá thì quay phải 90; đi tới 25 }."
+          ]
+        }
+      ],
+      "xongSom": "Có năm ô màu thì có bao nhiêu trường hợp, chương trình dài thêm mấy khối? (243 trường hợp, không thêm khối nào.)"
+    },
+    "vua-di-vua-hoi": {
+      "mucTieu": [
+        "Ghép đợi màu, rẽ nhánh và vòng lặp trong một chương trình.",
+        "Tính đoạn phải đi thêm từ lúc cảm biến chạm mép ô tới lúc trục bánh ở giữa ô.",
+        "Chọn đúng kiểu lặp: n lần, mãi mãi, hay cho đến khi."
+      ],
+      "nguyenLi": [
+        "Cảm biến nằm **trước trục bánh 3 cm**, còn robot xoay quanh trục bánh. Cảm biến vừa chạm mép ô rộng 20 cm thì trục còn cách tâm ô 10 + 3 = 13 cm. Đi thêm 13 cm rồi mới quay thì quay đúng giữa ô.",
+        "Hỏi cảm biến đều đặn gọi là **lấy mẫu**. Đi một mạch 90 cm thì mỗi cạnh chỉ nhìn đường một lần. Chia thành sáu bước 15 cm thì nhìn sáu lần. Ngưỡng dừng phải **lớn hơn một bước**, vì trong lúc bước robot không nhìn."
+      ],
+      "noiVoiHocSinh": [
+        "Đi đường: mắt thấy biển báo, não chọn rẽ, chân đi tới giữa ngã tư rồi mới rẽ.",
+        "Trò nhạc và ghế: không biết đi mấy vòng, vừa đi vừa nghe. Nhạc tắt thì dừng ngay."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Quay ở mép ô, dừng lệch khỏi giữa ô vàng",
+          "viSao": "Rẽ ngay khi vừa thấy màu, quên đi thêm 13 cm",
+          "hoi": "Đặt thước lên hình: cảm biến ở đây, trục bánh ở đây"
+        },
+        {
+          "thay": "Vừa rẽ xong lại rẽ tiếp ngay trên ô đó",
+          "viSao": "Quên đi ra khỏi ô, điều kiện “thấy màu” đúng ngay lập tức",
+          "hoi": "“Sau khi rẽ, cảm biến đang nhìn xuống ô nào?”"
+        },
+        {
+          "thay": "Đi tuần: đâm vào thùng giữa cạnh",
+          "viSao": "Trong vòng lặp là “đi 90 rồi quay”",
+          "hoi": "“Trong lúc đi 90 cm, ai canh phía trước?”"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "03-cam-bien-mau/03-phan-loai-mau",
+          "muc": [
+            "Ở mỗi biển báo robot làm mấy việc?",
+            "Đợi thấy màu, đi vào giữa ô, chọn hướng, đi ra khỏi ô.",
+            "Lặp 2 { đi tới mãi; đợi đến khi thấy đỏ hoặc xanh lá; đi tới 13; nếu thấy đỏ thì quay trái 90 không thì quay phải 90; đi tới 15 }; đi tới mãi; đợi thấy vàng; dừng lại."
+          ]
+        },
+        {
+          "bai": "03-cam-bien-cham-khoang-cach/54-di-tuan-quanh-kho",
+          "muc": [
+            "Không biết đi mấy vòng. Dấu hiệu nào bảo robot dừng?",
+            "Đi từng bước 15 cm, dùng biến đếm. Đủ 6 bước thì quay.",
+            "Bước = 0; lặp lại cho đến khi khoảng cách < 25 { nếu bước = 6 thì [quay phải 90; bước = 0]; đi tới 15; tăng bước thêm 1 }."
+          ]
+        }
+      ],
+      "xongSom": "Ngưỡng 10 cm với bước 15 cm có an toàn không? Vẽ hình để chứng minh."
+    },
+    "me-cung-long-nhau": {
+      "mucTieu": [
+        "Mô tả quy tắc bàn tay phải bằng lời rồi bằng khối.",
+        "Dùng vòng lặp bên trong vòng lặp để thử từng hướng.",
+        "Nêu được loại mê cung mà quy tắc này có thể thất bại."
+      ],
+      "nguyenLi": [
+        "**Quy tắc bàn tay phải**: luôn giữ tay phải chạm tường. Nếu cửa ra và chỗ xuất phát nằm trên cùng một dải tường nối liền thì chắc chắn tới được. Nếu có mảng tường đứng riêng ở giữa, robot có thể đi vòng quanh nó mãi.",
+        "Trên lưới ô vuông, ở mỗi ô robot thử lần lượt: phải, thẳng, trái, quay lại. Quay phải 90° rồi mỗi lần bị chắn lại quay trái 90° cho ra đúng thứ tự này.",
+        "Ô rộng 50 cm, robot đứng giữa ô: vách sát bên cho số đo nhỏ hơn 30, lối mở cho số lớn hơn nhiều. Ngưỡng 30 tách được hai trường hợp."
+      ],
+      "noiVoiHocSinh": [
+        "Vào nhà gương ở hội chợ: đặt tay phải lên tường, không nhấc ra. Đi hơi vòng nhưng chắc chắn ra được.",
+        "Tìm cửa trong phòng tối: lần theo một bức tường, đừng đi lung tung giữa phòng."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Robot húc vách ở ngõ cụt",
+          "viSao": "Dùng “nếu” một lần thay vì lặp cho đến khi thấy lối mở",
+          "hoi": "“Quay trái một lần mà vẫn bị chắn thì làm gì tiếp?”"
+        },
+        {
+          "thay": "Robot bỏ qua lối bên phải",
+          "viSao": "Thử đi thẳng trước, quên quay phải ở đầu lượt",
+          "hoi": "Chơi trên giấy với một đồng xu, đọc to từng bước"
+        },
+        {
+          "thay": "Dừng lệch khỏi giữa ô, càng đi càng sát vách",
+          "viSao": "Bước đi không bằng đúng cạnh ô (50 cm)",
+          "hoi": "“Đi 45 cm mỗi ô thì sau 5 ô lệch bao nhiêu?”"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "03-cam-bien-cham-khoang-cach/05-thoat-me-cung-nho",
+          "muc": [
+            "Đứng giữa một ô, nên thử hướng nào trước?",
+            "Quay phải. Còn bị chắn thì quay trái 90 và nhìn lại. Thấy trống thì đi một ô.",
+            "Lặp mãi { quay phải 90; lặp lại cho đến khi khoảng cách > 30 { quay trái 90 }; đi tới 50 }."
+          ]
+        },
+        {
+          "bai": "12-san-thi-robot/02-me-cung-cuu-ho",
+          "muc": [
+            "Làm bàn tay phải chạy được đã, chưa lo ô hố.",
+            "Đi 15 cm rồi nhìn sàn: thấy đen thì lùi 15, coi hố như tường.",
+            "Dùng biến “vừa gặp hố”: bằng 1 thì lượt sau không thử bên phải, rồi đặt lại về 0."
+          ]
+        }
+      ],
+      "xongSom": "Vẽ một mê cung 4 × 4 mà quy tắc bàn tay phải không tìm được ô đích ở giữa."
+    },
+    "don-duong": {
+      "mucTieu": [
+        "Chọn phía đứng của xe để đẩy thùng đi đúng bên.",
+        "Viết hai nhánh là ảnh gương của nhau.",
+        "Đưa xe về tư thế chuẩn sau mỗi thùng để lặp lại được."
+      ],
+      "nguyenLi": [
+        "Muốn thùng đi sang phải thì **lực đẩy** phải hướng sang phải, nên xe phải đứng bên trái thùng. Đẩy đúng giữa thì thùng trượt thẳng. Đẩy lệch thì lực còn có tác dụng làm quay (**mô-men lực**), thùng vừa trượt vừa xoay.",
+        "Thôi đẩy, thùng dừng lại vì **ma sát trượt** ngược chiều chuyển động.",
+        "Cảm biến nhìn màu bằng ánh sáng phản xạ. Càng xa, ánh sáng dội về càng yếu, nên xe phải tới gần mới đọc chắc."
+      ],
+      "noiVoiHocSinh": [
+        "Muốn đẩy cái tủ sang phải, bạn phải đứng bên trái tủ. Đọc nhãn trên tủ trước rồi mới chọn chỗ đứng.",
+        "Đẩy quyển sách bằng một ngón tay: đẩy giữa thì đi thẳng, đẩy góc thì nó xoay."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Thùng đi ngược bên",
+          "viSao": "Xe đứng cùng phía với nơi cần đẩy tới",
+          "hoi": "Đặt cục tẩy lên bàn, cho học sinh đẩy bằng tay sang phải"
+        },
+        {
+          "thay": "Thùng 1 đúng, thùng 2 xe đứng lệch",
+          "viSao": "Dọn xong không về đúng chỗ thùng vừa đứng",
+          "hoi": "“Mũi xe đang chỉ đâu? Thùng kế tiếp cách xe bao nhiêu?”"
+        },
+        {
+          "thay": "Thùng nào cũng đẩy về một bên",
+          "viSao": "Đọc màu khi còn xa, hoặc chưa có khối “nếu”",
+          "hoi": "Xem ô số đo màu lúc xe cách thùng 20 cm và lúc sát thùng"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "11-nhiem-vu-tham-hiem/09-xe-don-duong",
+          "muc": [
+            "Làm với một thùng xanh lá trước. Xe đứng phía nào để đẩy sang phải?",
+            "Đi tới 28 thì đọc được màu. Nhánh xanh lá: vòng trái, lên ngang thùng, quay phải rồi đẩy. Đẩy xong lùi về chỗ thùng vừa đứng, nhìn lên.",
+            "Lặp 3 { đi tới 28; nếu thấy xanh lá thì [quay trái 90; đi tới 25; quay phải 90; đi tới 22; quay phải 90; đi tới 45; đi lùi 20; quay trái 90] không thì [như trên, đổi trái với phải] }; đi tới 40."
+          ]
+        }
+      ],
+      "xongSom": "Hai nhánh giống nhau như soi gương. Tạo một khối có ô nhập “góc” (90 hoặc −90) để chỉ viết một lần."
+    },
+    "ve-ban-do": {
+      "mucTieu": [
+        "Xác định một điểm bằng góc và khoảng cách.",
+        "Lưu số đo vào biến trước khi robot di chuyển.",
+        "Bù 14 cm từ cảm biến tới tâm robot và giải thích vì sao phải bù."
+      ],
+      "nguyenLi": [
+        "Mỗi lần quét cho hai số: **góc** đang nhìn và **khoảng cách** tới vách. Hai số đó xác định một điểm trên mặt phẳng, gọi là **tọa độ cực**.",
+        "Cảm biến đo từ mặt của nó, nằm trước tâm robot 14 cm, nên khoảng cách từ tâm = số đo + 14. Quên cộng thì tia nào cũng thiếu cùng một đoạn: đó là **sai số hệ thống**. Đo lại nhiều lần cũng không hết, chỉ sửa được bằng cách bù.",
+        "Tỉ lệ 1 : 2 nên chiều dài tia d = (số đo + 14) : 2. Xe tự lái cũng quét như vậy nhưng bằng tia laze (lidar)."
+      ],
+      "noiVoiHocSinh": [
+        "Bịt mắt đứng giữa phòng, đưa gậy chạm tường, xoay một chút rồi chạm tiếp. Mỗi lần chạm chấm một điểm lên giấy.",
+        "Đo chiều cao mà quên bỏ dép: đo mười lần vẫn sai đúng bằng đế dép."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Tia lùi về không trúng tâm, bản đồ rối",
+          "viSao": "Đo lại khoảng cách sau khi đã đi, không lưu vào biến",
+          "hoi": "“Robot đi rồi thì số đo có còn như cũ không?”"
+        },
+        {
+          "thay": "Bản đồ bị bóp vào giữa",
+          "viSao": "Quên cộng 14 cm",
+          "hoi": "Vẽ xe nhìn từ trên, đánh dấu tâm và mắt siêu âm"
+        },
+        {
+          "thay": "Chưa đủ tám tia",
+          "viSao": "Số lần lặp không khớp góc quay",
+          "hoi": "“Một vòng 360°, mỗi lần 45° thì quay mấy lần?”"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "11-nhiem-vu-tham-hiem/67-quet-sieu-am-ve-ban-do-phong",
+          "muc": [
+            "Vẽ một tia rồi về tâm. Robot nhớ độ dài tia bằng cách nào?",
+            "Đặt biến d trước khi đi. Đi tới d và lùi d dùng chung số đó.",
+            "Hạ bút; lặp 8 { d = (khoảng cách + 14) : 2; đi tới d; đi lùi d; quay phải 45 }."
+          ]
+        }
+      ],
+      "xongSom": "Quét mỗi 30° thì sửa những số nào? (12 lần, quay 30°.) Bản đồ rõ hơn nhưng mất gì?"
+    },
+    "vao-hang": {
+      "mucTieu": [
+        "Chia nhiệm vụ lớn thành ba phần, thử xong phần này mới làm phần sau.",
+        "Giao cho mỗi cảm biến một việc: siêu âm tìm lối, mắt dò line tìm ba lô.",
+        "Ghép hai điều kiện bằng “hoặc”."
+      ],
+      "nguyenLi": [
+        "Kĩ sư chia bài toán thành phần nhỏ, làm chạy được một phần, thử, rồi mới thêm phần sau. Cách này gọi là **lặp cải tiến**.",
+        "Sóng vô tuyến là **sóng điện từ**, bị đất đá hấp thụ nên vào sâu trong hang là mất liên lạc. Vì vậy phải thả trạm tiếp sóng ở cửa hầm.",
+        "Siêu âm dùng tiếng vọng nên **không cần ánh sáng**. Mắt dò line tự mang đèn hồng ngoại: ba lô cam dội lại nhiều (khoảng 90), đá tối dội ít (khoảng 20), ngưỡng 60 nằm giữa."
+      ],
+      "noiVoiHocSinh": [
+        "Đi hành lang tối: tay đưa ra trước, đụng tường thì thử bên phải. Bên phải cũng là tường thì quay hẳn sang trái.",
+        "Xây nhà: xong móng mới lên tường. Robot cũng vậy, xong phần 1 mới thêm phần 2."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Tới được ba lô mà chỉ có 1 sao",
+          "viSao": "Quên đợi 2 giây ở cửa hầm, hoặc xe quẹt vào vách",
+          "hoi": "“Phần 1 của nhiệm vụ là gì? Xe đã làm xong chưa?”"
+        },
+        {
+          "thay": "Xe quay phải, quay trái rồi vẫn nhìn vào vách cũ",
+          "viSao": "Quay trái 90° thay vì 180°",
+          "hoi": "Cho học sinh đứng quay phải 90, rồi trái 90. Đang nhìn đâu?"
+        },
+        {
+          "thay": "Chương trình dài, không biết sai ở đâu",
+          "viSao": "Viết hết ba phần rồi mới chạy lần đầu",
+          "hoi": "Tách bớt khối ra, chạy lại từ phần 1"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "11-nhiem-vu-tham-hiem/03-tham-hiem-hang-ngam",
+          "muc": [
+            "Phần 1 cần mấy khối? Chạy thử phần 1 trước đã.",
+            "Phần 2: đi mãi, đợi vách gần hoặc thấy ba lô, dừng. Chưa thấy ba lô thì nhìn thử bên phải.",
+            "Hạ bút; đi tới 50; đợi 2 giây; lặp lại cho đến khi độ sáng > 60 { đi tới mãi; đợi đến khi khoảng cách < 12 hoặc độ sáng > 60; dừng lại; nếu độ sáng < 60 thì [quay phải 90; nếu khoảng cách < 30 thì quay trái 180] }."
+          ]
+        }
+      ],
+      "xongSom": "Bỏ vế “hoặc độ sáng > 60” rồi chạy lại: xe vẫn tới ba lô, vì ba lô nằm sát vách cuối hầm. Đặt ba lô ở đâu thì cách này hỏng? (Giữa một đoạn hầm thẳng.)"
+    },
+    "lam-viec-canh-nguoi": {
+      "mucTieu": [
+        "Đặt ngưỡng dừng lớn hơn đoạn xe trôi khi phanh.",
+        "Dùng nút bấm làm tín hiệu xác nhận giữa người và robot.",
+        "Tính tốc độ từ độ lệch khoảng cách và đoán xe chạy tới, đứng hay lùi."
+      ],
+      "nguyenLi": [
+        "**Điều khiển tỉ lệ**: tốc độ = K × (khoảng cách − 20). Còn xa thì chạy nhanh, tới gần thì chậm dần, đúng 20 cm thì dừng, gần hơn thì số âm nên xe lùi. Với K = 4: ở 30 cm tốc độ 40 %, ở 15 cm tốc độ −20 %.",
+        "Xe trước chạy đều thì xe sau phải giữ một khoảng lệch mới có tốc độ để theo. K lớn thì khoảng lệch nhỏ, nhưng K quá lớn thì xe dễ **giật tới giật lui**.",
+        "Robot nhờ người giúp: xe có quán tính nên ngưỡng 15 cm chừa chỗ cho đoạn trôi và cho tay người."
+      ],
+      "noiVoiHocSinh": [
+        "Sợi dây thun nối hai xe: xe trước đi xa thì dây căng kéo mình nhanh lên, lại gần thì dây chùng.",
+        "Bưng chồng sách tới cửa đóng: đứng lại, đợi người mở cửa nói “đi đi” rồi mới bước."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Xe vẫn húc thùng dù đã thấy thùng",
+          "viSao": "Có “đợi nút” nhưng quên “dừng lại” trước đó",
+          "hoi": "“Trong lúc đợi nút, bánh xe còn quay không?”"
+        },
+        {
+          "thay": "Xe đâm xe trước hoặc bị bỏ lại",
+          "viSao": "Đặt tốc độ cố định",
+          "hoi": "“Xe trước dừng hẳn thì xe bạn làm gì?”"
+        },
+        {
+          "thay": "Xe chạy lùi khi còn ở xa",
+          "viSao": "Trừ ngược: 20 − khoảng cách",
+          "hoi": "Thử số: cách 40 cm thì phép trừ ra số dương hay âm?"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "11-nhiem-vu-tham-hiem/08-robot-nho-nguoi-giup",
+          "muc": [
+            "Không biết có mấy thùng. Lặp cho đến khi thấy gì?",
+            "Trong vòng lặp hỏi một câu: trước mặt có gì gần hơn 15 cm không?",
+            "Lặp lại cho đến khi thấy xanh dương { nếu khoảng cách < 15 thì [dừng lại; đợi đến khi nút được bấm] không thì [đi tới mãi] }; dừng lại."
+          ]
+        },
+        {
+          "bai": "03-cam-bien-cham-khoang-cach/08-xe-bam-duoi",
+          "muc": [
+            "Cách 40, 25, 20, 10 cm thì muốn xe chạy thế nào?",
+            "(Khoảng cách − 20) cho đúng dấu, nhưng còn nhỏ. Nhân thêm một số.",
+            "Lặp mãi { chạy bánh trái (khoảng cách − 20) × 4, bánh phải (khoảng cách − 20) × 4 }."
+          ]
+        }
+      ],
+      "xongSom": "Chạy với K = 1, 4, 50 rồi so khe hở. (K = 1 bị tụt lại, K = 4 bám được, K = 50 thì xe giật mạnh, văng khỏi đường.)"
+    },
+    "do-line": {
+      "mucTieu": [
+        "Giải thích vòng phản hồi: đo, so sánh, sửa, đo lại.",
+        "Nói được vì sao một cảm biến phải bám mép vạch.",
+        "Dùng ba cảm biến và hai khối “nếu” lồng nhau để qua góc vuông."
+      ],
+      "nguyenLi": [
+        "**Điều khiển có phản hồi** (vòng kín): robot đo độ sáng, so với ngưỡng, sửa tốc độ hai bánh, rồi đo lại. Bánh trái nhanh hơn thì xe cong sang phải và ngược lại.",
+        "Giữa vạch, lệch bên nào cũng cho số đo tăng như nhau nên không biết phải sửa về đâu. Ở **mép vạch**, số đo giảm là lệch vào trong, tăng là lệch ra ngoài.",
+        "Ba cảm biến cách nhau 3 cm cho biết vạch lệch **bên nào**. Vạch rộng 2 cm, mỗi mắt nhìn một vòng rộng khoảng 2,6 cm nên vạch không lọt vào giữa hai mắt."
+      ],
+      "noiVoiHocSinh": [
+        "Nhắm mắt đi dọc bờ ruộng: chân chạm nước thì bước sang bên kia, chạm cỏ khô thì bước lại.",
+        "Đi xe đạp: mắt nhìn, tay lái sửa từng chút, không lúc nào ngừng."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Xe rời vạch ngay từ đầu",
+          "viSao": "Lái ngược: cảm biến ở mép trái, thấy đen mà lái sang phải",
+          "hoi": "Đặt ngón tay lên mép trái vạch: đang ở trên đen thì phải đi về đâu?"
+        },
+        {
+          "thay": "Văng khỏi đường ở khúc cua",
+          "viSao": "Tốc độ quá cao, xe đi quá trước khi kịp sửa",
+          "hoi": "“Giữa hai lần đo, xe chạy được bao xa?”"
+        },
+        {
+          "thay": "Cua gắt: một cảm biến thì mất vạch",
+          "viSao": "Một mắt không biết vạch nằm bên nào",
+          "hoi": "Bịt hai mắt còn lại trên hình rồi hỏi: vạch đang ở đâu?"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "03-cam-bien-mau/04-do-line-1-cam-bien",
+          "muc": [
+            "Cảm biến ở mép trái. Thấy đen thì lái về đâu?",
+            "Lái trái: bánh phải nhanh hơn. Lái phải: bánh trái nhanh hơn. Lặp lại cho đến khi thấy xanh lá.",
+            "Lặp lại cho đến khi thấy xanh lá { nếu độ sáng < 50 thì bánh trái 10 %, phải 40 % không thì bánh trái 40 %, phải 10 % }; dừng lại."
+          ]
+        },
+        {
+          "bai": "03-cam-bien-mau/05-do-line-3-cam-bien",
+          "muc": [
+            "Vạch có thể lệch trái, lệch phải hoặc ở giữa. Mỗi trường hợp làm gì?",
+            "Hỏi mắt trái trước. Không thì hỏi mắt phải. Không nữa thì đi thẳng.",
+            "Lặp lại cho đến khi giữa thấy xanh lá { nếu mắt trái < 50 thì bánh trái −20 %, phải 40 %; không thì nếu mắt phải < 50 thì bánh trái 40 %, phải −20 %; không thì hai bánh 35 % }; dừng lại."
+          ]
+        }
+      ],
+      "xongSom": "Bài 1 cảm biến: tăng dần hai số tốc độ để xuống dưới 16 giây. Tới số nào thì xe văng khỏi đường?"
+    },
+    "do-line-tron-vong": {
+      "mucTieu": [
+        "Tìm dấu hiệu chỉ có ở vạch xuất phát.",
+        "Ghép hai điều kiện bằng “và” để dừng vòng lặp.",
+        "Kể một ví dụ điều khiển phản hồi trong nhà."
+      ],
+      "nguyenLi": [
+        "Đường rộng 2 cm, mắt trái và mắt phải cách nhau 6 cm, nên trên đường thường hai mắt **không bao giờ cùng thấy đen**. Chỉ thanh xuất phát dày và rộng làm cả hai cùng đen. Đó là điều kiện thoát vòng lặp.",
+        "**“Và”** đúng khi cả hai vế cùng đúng. **“Hoặc”** đúng khi có ít nhất một vế đúng. Nhầm hai từ này thì xe dừng ngay ở khúc cua đầu tiên.",
+        "Máy điều hòa cũng chạy vòng phản hồi: đo nhiệt độ phòng, so với nhiệt độ đặt, chỉnh máy, rồi đo lại."
+      ],
+      "noiVoiHocSinh": [
+        "Chạy vòng sân trường: không cần đếm bước, thấy lại vạch xuất phát là đủ một vòng.",
+        "Vào rạp phim phải có vé VÀ đúng giờ. Thiếu một trong hai thì chưa được vào."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Xe dừng ở khúc cua đầu tiên",
+          "viSao": "Dùng “hoặc” thay cho “và”",
+          "hoi": "“Ở khúc cua, mấy mắt thấy đen? Điều kiện của bạn có đúng không?”"
+        },
+        {
+          "thay": "Xe chạy mãi không dừng",
+          "viSao": "Vẫn dùng “lặp mãi”",
+          "hoi": "“Vòng lặp này kết thúc nhờ điều gì?”"
+        },
+        {
+          "thay": "Tới vạch xuất phát, xe trôi qua",
+          "viSao": "Quên “dừng lại” sau vòng lặp, bánh vẫn chạy theo lệnh cuối",
+          "hoi": "“Thoát khỏi vòng lặp rồi thì ai bảo bánh xe dừng?”"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "11-nhiem-vu-tham-hiem/06-mot-vong-duong-dua",
+          "muc": [
+            "Lấy lại chương trình dò line ba mắt. Ở vạch xuất phát, các mắt thấy gì khác mọi chỗ?",
+            "Thay điều kiện dừng: trái < 50 và phải < 50.",
+            "Lặp lại cho đến khi (trái < 50 và phải < 50) { nếu mắt trái < 50 thì bánh trái −15 %, phải 30 %; không thì nếu mắt phải < 50 thì bánh trái 30 %, phải −15 %; không thì hai bánh 30 % }; dừng lại."
+          ]
+        }
+      ],
+      "xongSom": "Muốn chạy đúng ba vòng thì thêm gì? (Biến đếm vòng, và đi ra khỏi vạch rồi mới dò tiếp.)"
+    },
+    "do-line-qua-vat-can": {
+      "mucTieu": [
+        "Đặt câu hỏi “có vật cản không?” trước phần bám vạch.",
+        "Đi vòng ba cạnh hình chữ nhật rồi tìm lại vạch bằng cảm biến.",
+        "Nhìn lại cả khóa: chỉ ra vòng lặp, rẽ nhánh, hai cảm biến trong một chương trình."
+      ],
+      "nguyenLi": [
+        "Hai cảm biến làm hai việc. Mắt hồng ngoại nhìn xuống: nền trắng phản xạ mạnh, vạch đen hấp thụ. Siêu âm nhìn trước: d = v × t : 2.",
+        "Trong vòng lặp, điều gì hỏi trước thì được **ưu tiên** trước. An toàn phải đứng đầu.",
+        "Lúc đi vòng, dưới gầm không có vạch nên xe chạy theo số đo sẵn (**vòng hở**), sai số cộng dồn. Vì vậy đoạn cuối phải trở lại **vòng kín**: đi tới khi mắt giữa thấy đen, nhích 4 cm cho trục bánh nằm trên vạch, rồi xoay tới khi mắt giữa lại thấy vạch."
+      ],
+      "noiVoiHocSinh": [
+        "Đi bộ theo vạch kẻ: mắt nhìn vạch dưới chân, vẫn liếc phía trước. Có xe đậu chắn thì bước vòng qua rồi trở lại vạch.",
+        "Học nhạc: hai tay hai việc, nhưng nghe còi báo cháy thì bỏ đàn mà chạy trước."
+      ],
+      "loiHayGap": [
+        {
+          "thay": "Xe húc vào khối tím",
+          "viSao": "Hỏi vật cản sau phần bám vạch, hoặc quên hỏi",
+          "hoi": "“Trong một lượt lặp, xe hỏi câu nào trước?”"
+        },
+        {
+          "thay": "Rẽ tránh khi vật còn ở xa",
+          "viSao": "Ngưỡng quá lớn, ví dụ 60 cm",
+          "hoi": "Đọc số đo khoảng cách ở vài chỗ trên đường, cả lúc gần tường"
+        },
+        {
+          "thay": "Vòng qua xong thì mất vạch",
+          "viSao": "Chạy hết số cm đã định mà không tìm vạch bằng cảm biến",
+          "hoi": "“Làm sao xe biết đã về tới đường?”"
+        }
+      ],
+      "goiY": [
+        {
+          "bai": "09-do-line-nang-cao/obstacles1-vong-qua-vat-can",
+          "muc": [
+            "Cảm biến nào thấy vạch, cảm biến nào thấy khối? Câu nào hỏi trước?",
+            "Nếu khoảng cách < 8 thì đi vòng, không thì bám vạch. Đi vòng: quay phải, đi ngang, quay trái, đi dọc qua khối, quay trái, tìm vạch.",
+            "Đi vòng: dừng lại; đợi 0,3 giây; quay phải 90; đi tới 30; quay trái 90; đi tới 53; quay trái 90; đặt tốc độ 30 %; đi tới mãi; đợi đến khi mắt giữa < 65; đi tới 4; chạy bánh trái 20 %, phải −20 %; đợi đến khi mắt giữa < 65. Chương trình chính: lặp lại cho đến khi mắt trái < 65 và mắt phải < 65 { nếu khoảng cách < 8 thì đi vòng không thì bám vạch như buổi 25 }; dừng lại."
+          ]
+        }
+      ],
+      "xongSom": "Khối dài gấp đôi thì sửa số nào? Làm sao để xe tự biết đã qua hết khối mà không ghi sẵn 53 cm?"
+    }
+  }
+}

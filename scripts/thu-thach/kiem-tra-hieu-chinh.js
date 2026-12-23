@@ -23,8 +23,8 @@ const CA = {
     { ten: 'dùng khối đi 90 cm', sao: 0, ma: [['di', 90]] },
   ],
   '03-hieu-chinh/02-quay-goc-vuong': [
-    { ten: 'quay 230° (đã hiệu chỉnh), đi 3 vòng', sao: 3, ma: [['qbd', 230, -230], ['qb', 3, 3]] },
-    { ten: 'quay 215° (thiếu ~7°)', sao: 1, ma: [['qbd', 215, -215], ['qb', 3, 3]] },
+    { ten: 'quay 161° (tính từ khoảng cách hai bánh), đi 3 vòng', sao: 3, ma: [['qbd', 161, -161], ['qb', 3, 3]] },
+    { ten: 'quay 148° (thiếu ~7°)', sao: 1, ma: [['qbd', 148, -148], ['qb', 3, 3]] },
     { ten: 'quay 90° bánh (nhầm góc bánh với góc xe)', sao: 0, ma: [['qbd', 90, -90], ['qb', 3, 3]] },
   ],
   '03-hieu-chinh/03-banh-to-banh-nho': [

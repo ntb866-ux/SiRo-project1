@@ -1,0 +1,63 @@
+/* Sân Robot Ảo – phiếu dạy A4 cho giáo viên. GPL v3. */
+@page { size: A4 portrait; margin: 0; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: #e6ebf2; color: #1f2937; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif; }
+
+.thanh { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; padding: 10px 16px; background: #fff; border-bottom: 1px solid #cbd5e1; }
+.thanh a { color: #1d4ed8; padding: 6px 0; }
+.thanh label { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.thanh select { font: inherit; padding: 6px 8px; max-width: min(340px, 70vw); border: 1px solid #94a3b8; border-radius: 6px; background: #fff; color: inherit; }
+.thanh .chuyen { display: flex; gap: 18px; }
+.thanh button { font: inherit; font-weight: 600; margin-left: auto; padding: 8px 16px; border: 0; border-radius: 6px; background: #1d4ed8; color: #fff; cursor: pointer; }
+.thanh :focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+.dang-tai, .loi { padding: 24px 16px; text-align: center; }
+.loi { color: #b91c1c; }
+
+.phieu { width: 210mm; min-height: 297mm; margin: 20px auto; padding: 11mm 13mm; background: #fff; box-shadow: 0 1px 6px rgba(15, 23, 42, .18); font-size: 10.4pt; line-height: 1.4; }
+.phieu a { color: inherit; text-decoration-color: #94a3b8; text-underline-offset: 2px; }
+.phieu header { padding-bottom: 2.4mm; border-bottom: 1.5pt solid #1d4ed8; }
+.phieu h1 { margin: 0; font-size: 17pt; line-height: 1.2; text-wrap: balance; }
+.phieu h1 span { color: #1d4ed8; margin-right: .25em; white-space: nowrap; }
+.phieu p { margin: 0; }
+.phieu .chuong { color: #475569; }
+.phieu .bai { margin-top: 1mm; }
+.phieu section { display: grid; grid-template-columns: 28mm minmax(0, 1fr); gap: 4mm; padding: 2.5mm 0; border-bottom: .5pt solid #cbd5e1; }
+.phieu section:last-child { border-bottom: 0; }
+.phieu h2 { margin: 0; font-size: 10.4pt; line-height: 1.4; color: #1d4ed8; }
+.phieu h3 { margin: 0 0 .5mm; font-size: 10.4pt; }
+.phieu ul, .phieu ol { margin: 0; padding-left: 4.6mm; }
+.phieu li + li, .ruot > p + p { margin-top: .9mm; }
+.phieu table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.phieu th { padding: 0 3mm 1mm 0; text-align: left; font-weight: 600; color: #475569; }
+.phieu td { padding: 1.1mm 3mm 1.1mm 0; vertical-align: top; border-top: .5pt solid #cbd5e1; }
+.goi-y + .goi-y, .phieu .xong-som { margin-top: 1.8mm; }
+.goi-y ol { list-style: none; padding: 0; counter-reset: muc; }
+.goi-y li { counter-increment: muc; padding-left: 14mm; position: relative; }
+.goi-y li::before { content: 'Mức ' counter(muc); position: absolute; left: 0; color: #475569; font-weight: 600; }
+
+@media screen and (max-width: 840px) {
+  .phieu { width: auto; min-height: 0; margin: 0; padding: 18px 16px; box-shadow: none; font-size: 15px; line-height: 1.5; }
+  .phieu h1 { font-size: 23px; }
+  .phieu h2 { font-size: 16px; }
+  .phieu h3 { font-size: 15px; }
+  .phieu section { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 14px 0; }
+  .goi-y li { padding-left: 56px; }
+  .phieu + .phieu { border-top: 12px solid #e6ebf2; }
+  .thanh { position: static; }
+  .loi-hay-gap thead { display: none; }
+  .loi-hay-gap, .loi-hay-gap tbody, .loi-hay-gap tr, .loi-hay-gap td { display: block; }
+  .loi-hay-gap td { border: 0; padding: 2px 0; }
+  .loi-hay-gap td:first-child { font-weight: 600; }
+  .loi-hay-gap td:nth-child(2)::before { content: 'Vì sao: '; color: #475569; }
+  .loi-hay-gap td:nth-child(3)::before { content: 'Hỏi hoặc làm: '; color: #475569; }
+  .loi-hay-gap tr { padding: 8px 0; border-top: 1px solid #cbd5e1; }
+  .loi-hay-gap tr:first-child { border-top: 0; padding-top: 0; }
+}
+@media print {
+  body { background: #fff; }
+  .thanh { display: none; }
+  .phieu { margin: 0; box-shadow: none; min-height: 0; break-after: page; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .phieu:last-child { break-after: auto; }
+  .phieu a { text-decoration: none; }
+}

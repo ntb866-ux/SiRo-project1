@@ -5,6 +5,8 @@
 // Giáo viên mở mọi bài bị khóa bằng cách thêm ?moKhoa=1 vào địa chỉ trang.
 // Hai cách xem: theo chặng (mục lục) và theo buổi học (lo-trinh/chinh.json). Gửi học sinh liên kết
 // ?xem=buoi để mở thẳng các buổi; cách xem chọn lần cuối được nhớ trên máy.
+// Giáo viên mở ?giaoVien=1 một lần thì mỗi buổi có thêm liên kết "Phiếu dạy" trên máy đó
+// (phiếu có sẵn lời giải nên học sinh không thấy); ?giaoVien=0 để tắt.
 // Lọc theo lớp, thời lượng, kĩ năng: core/loc-bai.js.
 
 (function() {
@@ -16,6 +18,15 @@
     try { xem = localStorage.getItem(KHOA_XEM); } catch (e) {}
     if (xem != 'buoi') xem = 'chang';
   }
+
+  const KHOA_GIAO_VIEN = 'sanRobotAo.giaoVien';
+  let giaoVien = new URLSearchParams(location.search).get('giaoVien');
+  try {
+    if (giaoVien == '1') localStorage.setItem(KHOA_GIAO_VIEN, '1');
+    else if (giaoVien == '0') localStorage.removeItem(KHOA_GIAO_VIEN);
+    else giaoVien = localStorage.getItem(KHOA_GIAO_VIEN);
+  } catch (e) {}
+  giaoVien = giaoVien == '1';
 
   // Chữ cố định của trang theo ngôn ngữ (cùng khoá LANG với trang chính)
   const CHU = {
@@ -103,7 +114,8 @@
         b.bai.forEach(function(id) { them(id, false); });
         (b.lamThem || []).forEach(function(id) { them(id, true); });
         html += '<div class="buoi" id="buoi-' + soBuoi + '"><div class="dau-chang"><h3>' + sraT('Buổi ', 'Session ') + soBuoi + ' · ' + an(en && b.tenEn || b.ten) + '</h3>' +
-          '<span class="xong-buoi">' + xong + ' / ' + b.bai.length + sraT(' bài đạt', ' passed') + '</span></div>' +
+          '<span class="xong-buoi">' + xong + ' / ' + b.bai.length + sraT(' bài đạt', ' passed') + '</span>' +
+          (giaoVien ? '<a class="phieu-day" href="phieu-day.html?buoi=' + soBuoi + '">' + sraT('Phiếu dạy', 'Teaching sheet (Vietnamese)') + '</a>' : '') + '</div>' +
           '<p class="mo-ta">' + an(b.mucTieu) + '</p><div class="luoi">' + the + '</div></div>';
       });
       html += '</section>';
@@ -179,6 +191,9 @@
     }
     $ds.innerHTML = html;
     if (coBai) SRALocBai.apDung(document.getElementById('locBai'), $ds);
+    // Mở kèm #buoi-5: các buổi vừa mới dựng xong nên phải tự cuộn tới
+    let neo = /^#buoi-\d+$/.test(location.hash) && document.getElementById(location.hash.slice(1));
+    if (neo) neo.scrollIntoView();
     document.getElementById('tongKet').innerHTML = '<span class="to">' + tongSao + '</span> / ' + toiDa + ' ★';
   }
 
