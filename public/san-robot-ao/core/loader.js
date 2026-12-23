@@ -12,7 +12,7 @@
   }
 
   const GOC = 'san-robot-ao/core/';
-  const PB = '?v=7';
+  const PB = '?v=8';
 
   let css = document.createElement('link');
   css.rel = 'stylesheet';
@@ -71,6 +71,7 @@
     .then(() => napScript('gap-nhau.js'))
     .then(() => napScript('bay-roi.js'))
     .then(() => napScript('khoi-can-dung.js'))
+    .then(() => napScript('khoa-code-mau.js'))
     .then(() => napScript('code-mau.js'))
     .then(() => napScript('chon-xe.js'))
     .then(() => napScript('cau-hoi.js'))

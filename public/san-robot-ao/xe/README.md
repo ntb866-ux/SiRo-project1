@@ -11,7 +11,7 @@ Xe này là robot của mọi sân: robot cũ của GEARS (robot chuẩn `co-ban
 ## Dùng thử
 
 - Menu **Robot → Chọn robot → Xe lắp mô-đun (2 bánh)**.
-- Mở một bài: `index.html?baiTap=01-di-chuyen/01-tien-toi-o-dich`. Thêm `&xe=mau` thì vùng khối mở sẵn chương trình mẫu của bài.
+- Mở một bài: `index.html?baiTap=01-di-chuyen/01-tien-toi-o-dich`. Chương trình mẫu cần mật khẩu: mục **Dành cho giáo viên** cuối khung đề bài.
 - Tháo lắp cảm biến: menu **Robot → Lắp ráp xe (kéo thả cảm biến)**.
 - Xem hitbox: menu **Robot → Hiện hitbox của xe** (khung dây xanh lá).
 

@@ -5,6 +5,7 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 const URL = process.env.SIRO_URL || 'http://localhost:1337/index.html';
+const BAM = fs.readFileSync(path.join(__dirname, '../../public/san-robot-ao/core/khoa-code-mau.js'), 'utf8').match(/BAM = '(\w+)'/)[1];
 const BAI = process.argv.slice(2).length ? process.argv.slice(2)
   : ['03-cam-bien-mau/05-do-line-3-cam-bien', '03-cam-bien-cham-khoang-cach/02-dung-cach-tuong-20cm', '03-cam-bien-cham-khoang-cach/01-cham-tuong-thi-dung', '06-gyro/01-quay-90-do-tren-san-bang'];
 
@@ -16,7 +17,9 @@ const BAI = process.argv.slice(2).length ? process.argv.slice(2)
     if (!fs.existsSync(tep)) { console.log(id + ': không có code mẫu, bỏ qua'); continue; }
     const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
     page.on('pageerror', (e) => console.log('  Lỗi trang:', e.message));
-    await page.goto(URL + '?baiTap=' + id + '&giaoVien=1&chonXe=0');
+    // Mở khóa thẳng, không qua ô mật khẩu (mật khẩu không ghi trong kho mã)
+    await page.addInitScript((b) => sessionStorage.setItem('sanRobotAo.moCodeMau', b), BAM);
+    await page.goto(URL + '?baiTap=' + id + '&chonXe=0');
     await page.waitForFunction(() => window.SRA && SRA.daSanSang, null, { timeout: 90000 });
     await page.evaluate(() => { $('.dialogScreen').remove(); });
     await page.waitForTimeout(2000);
