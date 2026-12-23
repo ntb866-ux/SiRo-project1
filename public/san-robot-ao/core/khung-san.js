@@ -7,6 +7,12 @@
 //  - Cảm biến không thấy khung: mọi tấm đều từ chối tia (laze, siêu âm, mắt dò line) và được tạo sau khi
 //    camera của cảm biến đã lập danh sách vật nhìn thấy. Đổi màu khung không làm lệch số đo của bài.
 //
+// Dấu trên mặt sân cũng vẽ ở đây, giống nhau ở mọi bài và cảm biến cũng không thấy:
+//  - xuất phát: khung xanh dương, mũi nhọn chỉ hướng xe (từ viTriBatDau);
+//  - đích: khung xanh lá có dải ca rô (vùng của điều kiện dungTrongVung);
+//  - vùng cấm: viền sọc đỏ trắng (khongVaoVung);  - ô nút mở cổng: khung vàng có vòng tròn ("cong").
+// Vùng ghi "an": true không được đánh dấu, vì ở nhiều bài chỗ đó là đáp án học sinh phải tìm.
+//
 // Sân có tường: ốp ngoài tường. Sân không tường (sân treo, mặt bàn): đặt sân vào một khay có đáy chìm.
 
 var SRA = window.SRA || {};
@@ -88,6 +94,98 @@ SRA.khungSan = new function() {
     chiDeNhin(m);
   }
 
+  // Tấm trong suốt nằm sát mặt sân; ve(c, rong, dai) vẽ theo cm, gốc ở góc trên trái
+  function dan(scene, x, y, rong, dai, goc, cao, ve) {
+    const PX = Math.min(16, 1600 / Math.max(rong, dai));
+    let t = new BABYLON.DynamicTexture('sraKhung_dau', { width: Math.round(rong * PX), height: Math.round(dai * PX) }, scene, true);
+    let c = t.getContext();
+    c.scale(PX, PX);
+    c.lineJoin = 'round';
+    ve(c, rong, dai);
+    t.hasAlpha = true;
+    t.update();
+    let m = BABYLON.MeshBuilder.CreateGround('sraKhung', { width: rong, height: dai }, scene);
+    let vl = new BABYLON.StandardMaterial('sraKhung_dau', scene);
+    vl.emissiveTexture = t;
+    vl.opacityTexture = t;
+    vl.disableLighting = true;
+    m.material = vl;
+    m.position.set(x, cao, y);
+    m.rotation.y = (goc || 0) * Math.PI / 180;
+    chiDeNhin(m);
+  }
+
+  function khungBo(c, r, d, mau, nen) {
+    c.beginPath();
+    c.roundRect(0.7, 0.7, r - 1.4, d - 1.4, 2);
+    if (nen) { c.fillStyle = nen; c.fill(); }
+    c.strokeStyle = mau;
+    c.lineWidth = 1;
+    c.stroke();
+  }
+
+  function veXuatPhat(c, r, d) {
+    c.beginPath();
+    c.moveTo(1, 7); c.lineTo(r / 2, 1); c.lineTo(r - 1, 7); c.lineTo(r - 1, d - 1); c.lineTo(1, d - 1);
+    c.closePath();
+    c.fillStyle = 'rgba(37, 99, 235, 0.14)';
+    c.fill();
+    c.strokeStyle = '#2563EB';
+    c.lineWidth = 1;
+    c.stroke();
+  }
+
+  function veDich(coChu) {
+    return function(c, r, d) {
+      khungBo(c, r, d, '#15803D');
+      let n = Math.floor((r - 4) / 1.6), o = (r - 4) / n;           // hai hàng ca rô ở mép dưới
+      if (d >= 14) for (let i = 0; i < n; i++) for (let j = 0; j < 2; j++) {
+        c.fillStyle = (i + j) % 2 ? '#FFFFFF' : '#15803D';
+        c.fillRect(2 + i * o, d - 2 - (j + 1) * o, o, o);
+      }
+      if (!coChu || r < 16 || d < 16) return;
+      let co = Math.min(6, r / 4.5);
+      c.font = '700 ' + co + 'px "Be Vietnam Pro", "Segoe UI", Roboto, Arial, sans-serif';
+      c.textAlign = 'center';
+      c.textBaseline = 'middle';
+      c.fillStyle = '#14532D';
+      c.fillText(sraT('ĐÍCH', 'GOAL'), r / 2, d / 2 - 0.5);
+    };
+  }
+
+  function veCam(c, r, d) {
+    c.lineWidth = 1.8;
+    c.strokeStyle = '#FFFFFF';
+    c.strokeRect(1, 1, r - 2, d - 2);
+    c.strokeStyle = '#DC2626';
+    c.setLineDash([4, 4]);
+    c.strokeRect(1, 1, r - 2, d - 2);
+  }
+
+  function veNut(c, r, d) {
+    khungBo(c, r, d, '#A16207');
+    let b = Math.min(r, d) * 0.24;
+    c.beginPath(); c.arc(r / 2, d / 2, b, 0, 2 * Math.PI); c.stroke();
+    c.beginPath(); c.arc(r / 2, d / 2, b / 2, 0, 2 * Math.PI); c.fillStyle = '#A16207'; c.fill();
+  }
+
+  function dauTrenSan(scene) {
+    let bai = SRA.baiHienTai(), vung = bai.vung || {}, daVe = {};
+    let bd = Object.assign({ x: 0, y: 0, goc: 0 }, bai.viTriBatDau);
+    let ve = function(ten, cao, kieu) {
+      let v = vung[ten];
+      if (!v || daVe[ten] || v.an || !(v.rong > 0 && v.dai > 0)) return;
+      daVe[ten] = true;
+      dan(scene, v.x, v.y, v.rong, v.dai, 0, cao, kieu(v));
+    };
+    let coXe = (v) => Math.abs(bd.x - v.x) < v.rong / 2 && Math.abs(bd.y - v.y) < v.dai / 2;
+    let tenVung = (loai) => [].concat(...(bai.mucTieu || []).filter((d) => d.loai == loai).map((d) => d.vung));
+    tenVung('dungTrongVung').forEach((ten) => ve(ten, 0.16, (v) => veDich(!coXe(v))));
+    tenVung('khongVaoVung').forEach((ten) => ve(ten, 0.14, () => veCam));
+    (bai.cong || []).forEach((g) => ve(g.vung, 0.14, () => veNut));
+    dan(scene, bd.x, bd.y, 24, 25, bd.goc, 0.18, veXuatPhat);
+  }
+
   this.dung = function(scene) {
     self.kichThuoc = null;
     scene.clearColor = BABYLON.Color4.FromColor3(BABYLON.Color3.FromHexString(MAU.nen), 1);
@@ -117,6 +215,7 @@ SRA.khungSan = new function() {
     }
     if (!coTuong) hop(scene, vatLieu(scene, 'day', 0.3), k.x, DAY_KHAY - 1, DAY_KHAY, k.z, k.rong, k.dai);
     bienTen(scene, k);
+    dauTrenSan(scene);
   };
 
   // Sân trong khay: góc nhìn toàn sân lấy trọn cái khay (sân có tường đã được datCamera chừa lề sẵn)

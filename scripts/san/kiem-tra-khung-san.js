@@ -35,6 +35,12 @@ const GOC = path.join(__dirname, '../../public/san-robot-ao');
           const ray = new BABYLON.Ray(new BABYLON.Vector3(x, y, z), h, 600);
           if ((s.multiPickWithRay(ray, () => true) || []).some((c) => c.hit && c.pickedMesh.sraKhung)) { sai.push('tia chạm khung'); return { sai, kt }; }
         }
+        // Đủ dấu: xuất phát, đích và vùng cấm nhìn thấy được
+        const b = SRA.baiHienTai(), v = b.vung || {}, can = new Set();
+        b.mucTieu.filter((d) => d.loai == 'dungTrongVung' || d.loai == 'khongVaoVung').forEach((d) => [].concat(d.vung).forEach((t) => { if (v[t] && !v[t].an && v[t].rong > 0) can.add(t); }));
+        (b.cong || []).forEach((g) => { if (v[g.vung] && !v[g.vung].an) can.add(g.vung); });
+        const dau = k.filter((m) => m.material && m.material.name == 'sraKhung_dau').length;
+        if (dau != can.size + 1) sai.push('có ' + dau + ' dấu, cần ' + (can.size + 1));
         // Mọi vật và xe nằm trong lòng khung
         const ngoai = s.meshes.filter((m) => /^worldBaseObject_/.test(m.id) && m.isVisible && m.getTotalVertices()).filter((m) => {
           const c = m.getBoundingInfo().boundingBox.centerWorld;
