@@ -31,7 +31,7 @@
       "viSao": "Khoảng cách giữa hai lần nhìn phải nhỏ hơn khoảng an toàn phía trước."
     },
     {
-      "hoi": "Dấu hiệu nào cho biết đã hết đường?",
+      "hoi": "Vạch đen kết thúc nhưng sàn trắng vẫn còn. Dấu hiệu nào cho biết đã hết đường?",
       "dung": "Cả ba mắt cùng thấy sáng",
       "sai": [
         "Cả ba mắt cùng thấy tối",

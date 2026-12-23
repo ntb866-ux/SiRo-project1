@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Một cây vào thùng gần, hai cây vào thùng xa thì được mấy điểm?",
+      "hoi": "Thùng gần 9 điểm một cây, thùng xa 12 điểm một cây. Một cây vào thùng gần, hai cây vào thùng xa thì được mấy điểm?",
       "dung": "33",
       "sai": [
         "36",

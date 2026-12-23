@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Đã giao một món đỏ ở −60. Món đỏ thứ hai đặt ở đâu?",
+      "hoi": "Mỗi khu có hai chỗ, chỗ thứ hai ở bên phải chỗ thứ nhất 20 cm. Đã giao một món đỏ ở −60 thì món đỏ thứ hai đặt ở đâu?",
       "dung": "−40",
       "sai": [
         "−80",

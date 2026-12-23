@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Khóa là 3, gói mang màu xanh lá (2). Hộp thư số mấy?",
+      "hoi": "Số hộp bằng số của gói trừ khóa, ra số âm thì cộng 4. Khóa là 3, gói màu xanh lá (2). Hộp thư số mấy?",
       "dung": "3",
       "sai": [
         "1",

@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Ba ô lần lượt là đen, đen, trắng. Đó là nhà số mấy?",
+      "hoi": "Ô đen là 1, ô trắng là 0. Ba ô lần lượt là đen, đen, trắng. Đó là nhà số mấy?",
       "dung": "6",
       "sai": [
         "3",

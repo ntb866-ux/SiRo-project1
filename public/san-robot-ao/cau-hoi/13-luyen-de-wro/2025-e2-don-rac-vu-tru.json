@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Mảnh rác ở góc quay phải 75°, cách 60 cm. Trục bánh phải đi bao nhiêu để lồng trùm đúng?",
+      "hoi": "Tâm lồng ở trước trục bánh 17 cm. Mảnh rác ở góc quay phải 75°, cách trục bánh 60 cm. Trục bánh phải đi bao nhiêu để lồng trùm đúng?",
       "dung": "43 cm",
       "sai": [
         "60 cm",
@@ -38,7 +38,7 @@
         "Ánh sáng Mặt Trời luôn đẩy nó chạy mãi",
         "Trạm vũ trụ kéo theo nó trên đường bay"
       ],
-      "viSao": "Không có lực cản làm chậm thì theo quán tính nó giữ tốc độ và cứ bay vòng."
+      "viSao": "Không có lực cản làm mất năng lượng thì rác không hạ dần độ cao. Trọng lực cứ giữ cho nó bay vòng quanh Trái Đất."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Thẻ màu đỏ (mã 1). Lấy hàng xong còn mấy vạch ngang nữa thì tới trạm?",
+      "hoi": "Cả đường có 5 vạch ngang, vạch cuối ở ngay trước trạm. Thẻ màu đỏ (mã 1). Lấy hàng xong còn mấy vạch ngang nữa thì tới trạm?",
       "dung": "4 vạch",
       "sai": [
         "1 vạch",

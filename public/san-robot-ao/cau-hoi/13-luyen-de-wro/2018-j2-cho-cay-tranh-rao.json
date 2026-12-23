@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Siêu âm bên hông đo được 15 cm. Đặt biến \"vòng\" bằng bao nhiêu?",
+      "hoi": "Ngưỡng là 40 cm, đường vòng lệch sang phải 30 cm. Siêu âm bên hông đo được 15 cm. Đặt biến \"vòng\" bằng bao nhiêu?",
       "dung": "30, vì có rào nên phải đi vòng",
       "sai": [
         "0, vì đường thẳng đang trống",
@@ -21,7 +21,7 @@
       "viSao": "Nhờ vậy một chương trình dùng được cho cả đường thẳng và đường vòng."
     },
     {
-      "hoi": "Trở về từ đường vòng, xe lệch phải 30 cm. Cột kế tiếp cách cột cũ 60 cm. Đi bao nhiêu nữa?",
+      "hoi": "Trở về từ đường vòng, xe đang ở bên phải cột cũ 30 cm. Cột kế tiếp ở bên phải cột cũ 60 cm. Đi bao nhiêu nữa?",
       "dung": "30 cm",
       "sai": [
         "60 cm",

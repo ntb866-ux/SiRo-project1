@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Từ mép nước tới bóng cọc đo được 20 cm. Sông rộng bao nhiêu?",
+      "hoi": "Đèn lệch cọc 90 cm, robot lệch cọc 30 cm. Từ mép nước tới bóng cọc đo được 20 cm. Sông rộng bao nhiêu?",
       "dung": "60 cm",
       "sai": [
         "23 cm",
@@ -21,7 +21,7 @@
       "viSao": "Phần ánh sáng bị cọc chặn để lại vùng tối ngay sau cọc, thẳng hàng với đèn."
     },
     {
-      "hoi": "Robot đo khoảng cách trên bờ lệch 2 cm. Bề rộng sông tính ra lệch bao nhiêu?",
+      "hoi": "Bề rộng sông bằng 3 lần khoảng cách đo trên bờ. Robot đo trên bờ lệch 2 cm. Bề rộng sông tính ra lệch bao nhiêu?",
       "dung": "6 cm",
       "sai": [
         "2 cm",

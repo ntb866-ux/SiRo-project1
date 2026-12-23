@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Phòng vàng không có bóng cũ. Cần làm gì để biết phòng xanh lá có hay không?",
+      "hoi": "Bên phải có hai phòng, vàng và xanh lá, với đúng một bóng cũ. Phòng vàng không có. Cần làm gì để biết phòng xanh lá có hay không?",
       "dung": "Không cần nhìn, chắc chắn là có",
       "sai": [
         "Phải chạy tới nhìn cho chắc chắn",

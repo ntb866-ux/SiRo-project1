@@ -21,7 +21,7 @@
       "viSao": "30 + 25 = 55, lùi đúng ngần ấy là về lối đi."
     },
     {
-      "hoi": "Tưới nhầm vào một luống đất, thay vì xới đúng thì điểm chênh lệch bao nhiêu?",
+      "hoi": "Xới đúng một luống đất được 5 điểm, tưới nhầm vào đó bị trừ 5 điểm. Hai cách làm chênh nhau bao nhiêu điểm?",
       "dung": "10 điểm",
       "sai": [
         "5 điểm",

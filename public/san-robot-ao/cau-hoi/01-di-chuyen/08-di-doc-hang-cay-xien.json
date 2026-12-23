@@ -21,7 +21,7 @@
       "viSao": "Hàng 2 chỉ là hàng 1 được xoay đi. Khối lệnh \"đi tới\" và \"quay\" tính theo hướng của xe nên không cần sửa."
     },
     {
-      "hoi": "Bạn nhầm, cho robot quay trái 30° thay vì 150° ở cuối hàng 1. Robot sẽ chạy về phía nào?",
+      "hoi": "Cuối hàng 1, robot đang nhìn xuống dưới. Bạn nhầm, cho nó quay trái 30° thay vì 150°. Robot sẽ chạy về phía nào?",
       "dung": "Xuống dưới, hơi lệch sang phải",
       "sai": [
         "Lên trên, hơi lệch sang phải",

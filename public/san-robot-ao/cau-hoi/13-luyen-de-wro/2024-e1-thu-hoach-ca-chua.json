@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Chợ cách lối đi 50 cm thay vì 38 cm. Biến \"xa\" cho quả đỏ đặt bằng bao nhiêu?",
+      "hoi": "Tâm lồng ở trước trục bánh 17 cm. Chợ cách lối đi 50 cm thay vì 38 cm. Biến \"xa\" cho quả đỏ đặt bằng bao nhiêu?",
       "dung": "33",
       "sai": [
         "50",
@@ -21,7 +21,7 @@
       "viSao": "Đi bao nhiêu thì lùi bấy nhiêu, mà mỗi quả một quãng khác nhau."
     },
     {
-      "hoi": "Bốn cột đều gặp quả đỏ và đưa đúng chỗ thì được bao nhiêu điểm? Nếu nhầm một quả thì sao?",
+      "hoi": "Quả đúng chỗ được 10 điểm, nhầm chỗ bị trừ 5 điểm. Đưa đúng cả bốn quả thì được bao nhiêu? Nếu nhầm một quả thì sao?",
       "dung": "40 điểm, nhầm một quả còn 25 điểm",
       "sai": [
         "40 điểm, nhầm một quả còn 30 điểm",

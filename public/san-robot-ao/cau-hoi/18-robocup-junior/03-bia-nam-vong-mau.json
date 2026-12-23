@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Bia: xanh dương, đỏ, đỏ, xanh lá, vàng. Tổng bằng mấy?",
+      "hoi": "Xanh dương +2, xanh lá +1, vàng 0, đỏ −1. Bia gồm xanh dương, đỏ, đỏ, xanh lá, vàng. Tổng bằng mấy?",
       "dung": "1",
       "sai": [
         "0",
@@ -21,7 +21,7 @@
       "viSao": "50 + 35 × 2 = 120."
     },
     {
-      "hoi": "Đang có tổng là 1, vòng kế tiếp màu đen. Tổng mới là bao nhiêu?",
+      "hoi": "Màu đen là −2. Đang có tổng là 1, vòng kế tiếp màu đen. Tổng mới là bao nhiêu?",
       "dung": "−1",
       "sai": [
         "3",

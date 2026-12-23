@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Chỉ đủ giờ cho hai chuyến. Nhiều nhất được bao nhiêu điểm?",
+      "hoi": "Bốn bậc được 3, 6, 12 và 16 điểm, mỗi bậc một túi. Chỉ đủ giờ cho hai chuyến. Nhiều nhất được bao nhiêu điểm?",
       "dung": "28 điểm",
       "sai": [
         "22 điểm",
@@ -21,11 +21,11 @@
       "viSao": "60 + 40 × 3 = 180."
     },
     {
-      "hoi": "Khi nào \"làm việc nhiều điểm trước\" chắc chắn tốt nhất?",
+      "hoi": "Không đủ giờ làm hết mọi việc. Khi nào \"làm việc nhiều điểm trước\" chắc chắn tốt nhất?",
       "dung": "Khi mọi việc tốn thời gian như nhau",
       "sai": [
         "Khi việc nhiều điểm tốn rất lâu",
-        "Khi có dư thời gian làm hết mọi việc",
+        "Khi việc ít điểm làm nhanh hơn hẳn",
         "Khi các việc đều có điểm bằng nhau"
       ],
       "viSao": "Thời gian mỗi việc khác nhau thì phải so điểm trên mỗi giây."

@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Mặt trời ở vị trí số 3. Xe đã quay phải bao nhiêu độ khi thấy màu vàng?",
+      "hoi": "Vị trí 0 ở ngay trước mũi xe, mỗi vị trí kế tiếp cách 45° về bên phải. Mặt trời ở vị trí số 3. Xe đã quay phải bao nhiêu độ khi thấy màu vàng?",
       "dung": "135°",
       "sai": [
         "90°",
@@ -18,7 +18,7 @@
         "Khi tia nắng nghiêng 45° so với mặt pin",
         "Hướng nào cũng nhận như nhau"
       ],
-      "viSao": "Chiếu vuông góc thì chùm nắng dồn vào diện tích nhỏ nhất."
+      "viSao": "Khi vuông góc, tấm pin chắn được phần chùm nắng rộng nhất. Càng nghiêng thì phần nắng rơi vào pin càng hẹp."
     },
     {
       "hoi": "Tia nắng lệch 60° so với đường vuông góc với tấm pin. Pin nhận được khoảng bao nhiêu so với lúc chiếu thẳng?",

@@ -18,7 +18,7 @@
         "Mê cung hoàn hảo không có một ngõ cụt nào",
         "Robot nhớ được mọi ô mà nó đã từng đi qua"
       ],
-      "viSao": "Không có vòng kín nên men theo dải tường liền đó sẽ đi qua mọi ô, kể cả ngõ cụt."
+      "viSao": "Không có vòng kín nên men theo dải tường liền đó thế nào cũng gặp lối ra, dù có lúc phải vào ngõ cụt."
     },
     {
       "hoi": "Vòng lặp bên trong \"lặp cho đến khi khoảng cách > 25 { quay trái 90 }\" làm gì?",

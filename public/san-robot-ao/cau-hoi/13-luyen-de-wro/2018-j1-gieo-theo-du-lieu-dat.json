@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Bốn thẻ đọc được 92, 8, 11, 95. Phải trồng ở những thửa nào?",
+      "hoi": "Thẻ trắng là đất màu mỡ, thẻ đen là đất bạc màu. Bốn thẻ đọc được độ sáng 92, 8, 11, 95. Phải trồng ở những thửa nào?",
       "dung": "Thửa 1 và 4",
       "sai": [
         "Thửa 2 và 3",

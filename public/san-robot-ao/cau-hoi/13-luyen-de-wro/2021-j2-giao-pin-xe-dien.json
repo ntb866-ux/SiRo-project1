@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Danh sách ghi được [0, 2, 1, 0, 2, 1]. Xe điện ở những cột nào?",
+      "hoi": "Số 2 là xe điện, cột đánh số từ 0. Danh sách ghi được [0, 2, 1, 0, 2, 1]. Xe điện ở những cột nào?",
       "dung": "Cột 1 và 4",
       "sai": [
         "Cột 2 và 5",
@@ -11,7 +11,7 @@
       "viSao": "Số 2 là xe điện. Danh sách đếm từ 0 nên hai số 2 nằm ở mục 1 và mục 4."
     },
     {
-      "hoi": "Ba viên pin, giao tốt nhất thì được bao nhiêu điểm?",
+      "hoi": "Có hai xe điện (10 điểm mỗi xe) và hai xe lai (4 điểm mỗi xe). Ba viên pin, giao tốt nhất thì được bao nhiêu điểm?",
       "dung": "24",
       "sai": [
         "30",

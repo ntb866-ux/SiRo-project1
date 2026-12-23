@@ -11,7 +11,7 @@
       "viSao": "Đếm từ 0 thì xe thứ tư là i = 3: 20 + 16 × 3 = 68."
     },
     {
-      "hoi": "Bãi đỏ đã nhận một xe. Quãng đẩy cho xe đỏ thứ hai là bao nhiêu?",
+      "hoi": "Xe đầu tiên vào bãi được đẩy 45 cm, mỗi xe sau bớt 16 cm. Bãi đỏ đã nhận một xe. Quãng đẩy cho xe đỏ thứ hai là bao nhiêu?",
       "dung": "29 cm",
       "sai": [
         "45 cm",

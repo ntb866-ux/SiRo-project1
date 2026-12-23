@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Mỗi bước 5 cm, robot thấy trống 4 bước liền rồi gặp xe. Biến khe lúc này là bao nhiêu?",
+      "hoi": "Mỗi bước 5 cm, robot thấy trống 4 bước liền, tới bước thứ 5 thì thấy xe. Xong bước thứ 5, biến khe bằng bao nhiêu?",
       "dung": "0",
       "sai": [
         "20",

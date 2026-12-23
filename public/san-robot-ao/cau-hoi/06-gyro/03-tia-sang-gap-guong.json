@@ -21,7 +21,7 @@
       "viSao": "Góc tới đo từ pháp tuyến, mà pháp tuyến vuông góc với gương: 90 − 30 = 60°."
     },
     {
-      "hoi": "Robot đang nhìn dọc tia tới, góc tới là 25°. Phải quay trái bao nhiêu để nhìn dọc tia phản xạ?",
+      "hoi": "Robot đứng ở điểm tới, đang nhìn dọc tia tới về phía đèn. Góc tới là 25°. Phải quay trái bao nhiêu để nhìn dọc tia phản xạ?",
       "dung": "50°",
       "sai": [
         "25°",

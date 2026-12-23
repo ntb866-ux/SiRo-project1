@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Cá voi ở vòng 3. Xe đi 35 cm mỗi lần. Quãng về tới ô xuất phát là bao nhiêu?",
+      "hoi": "Cá voi ở vòng thứ 3. Xe đi 35 cm thì tới thêm một vòng. Quãng về tới ô xuất phát là bao nhiêu?",
       "dung": "105 cm",
       "sai": [
         "70 cm",
@@ -31,14 +31,14 @@
       "viSao": "1500 × 0,2 = 300 m là cả đi lẫn về, chia đôi được 150 m."
     },
     {
-      "hoi": "Điều kiện dừng là \"khoảng cách < 45\". Đổi thành \"< 80\" thì sao?",
+      "hoi": "Vòng trống đọc khoảng 74 cm. Điều kiện dừng đang là \"khoảng cách < 45\". Đổi thành \"< 80\" thì sao?",
       "dung": "Xe dừng ngay lần đầu dù vòng đang trống",
       "sai": [
         "Xe đi qua luôn cá voi mà không dừng lại",
         "Xe tìm đúng cá voi nhưng nhanh hơn trước",
         "Xe không bao giờ thoát khỏi vòng lặp"
       ],
-      "viSao": "Vòng trống đọc khoảng 74 cm, cũng nhỏ hơn 80 nên bị nhầm."
+      "viSao": "74 cũng nhỏ hơn 80 nên vòng trống bị nhầm là có cá voi. Ngưỡng 45 thì không."
     }
   ]
 }

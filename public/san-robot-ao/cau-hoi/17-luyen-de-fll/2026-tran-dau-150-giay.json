@@ -1,14 +1,14 @@
 {
   "cauHoi": [
     {
-      "hoi": "Nhiệm vụ được 30 điểm mất 20 giây và nhiệm vụ được 20 điểm mất 8 giây. Còn 25 giây, làm việc nào trước?",
+      "hoi": "Một việc được 30 điểm mất 20 giây, một việc được 20 điểm mất 8 giây. Chưa chắc còn bao nhiêu giờ thì nên làm việc nào trước?",
       "dung": "Việc 20 điểm, vì được 2,5 điểm mỗi giây",
       "sai": [
         "Việc 30 điểm, vì được 1,5 điểm mỗi giây",
         "Việc 30 điểm, vì tổng số điểm lớn hơn",
-        "Việc nào cũng được, vì đủ giờ làm cả hai"
+        "Việc nào cũng được, vì điểm gần bằng nhau"
       ],
-      "viSao": "20 : 8 = 2,5 lớn hơn 30 : 20 = 1,5. Cả hai cần 28 giây nên không đủ giờ làm hết."
+      "viSao": "20 : 8 = 2,5 lớn hơn 30 : 20 = 1,5. Nhưng nếu biết chắc chỉ còn 25 giây, vừa đủ cho một việc, thì chọn việc 30 điểm."
     },
     {
       "hoi": "Vì sao hạt giống thứ tư thường bị bỏ lại?",
