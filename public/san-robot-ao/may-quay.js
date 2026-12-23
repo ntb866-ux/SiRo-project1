@@ -67,7 +67,7 @@ var SRAMayQuay = new function() {
   // Các vật phẳng sát mặt sân (không phải xe): mặt sân, tấm vạch, ô màu
   function matSan(scene) {
     return scene.meshes.filter(function(m) {
-      if (!m.isVisible || laCuaXe(m) || !m.getTotalVertices || m.getTotalVertices() == 0) return false;
+      if (!m.isVisible || m.sraKhung || laCuaXe(m) || !m.getTotalVertices || m.getTotalVertices() == 0) return false;
       let b = m.getBoundingInfo().boundingBox;
       return b.maximumWorld.y <= 0.5 && (b.maximumWorld.x - b.minimumWorld.x) > 2 && (b.maximumWorld.z - b.minimumWorld.z) > 2;
     });
