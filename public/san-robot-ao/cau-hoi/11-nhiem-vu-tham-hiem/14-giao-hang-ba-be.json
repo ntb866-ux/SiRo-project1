@@ -11,7 +11,7 @@
       "viSao": "Mọi bước đều như nhau, chỉ một con số thay đổi: 430, 510 hoặc 590."
     },
     {
-      "hoi": "Vì vậy nên viết chương trình thế nào cho gọn và dễ sửa?",
+      "hoi": "Ba lần giao chỉ khác nhau một con số. Nên viết chương trình thế nào cho gọn và dễ sửa?",
       "dung": "Tạo khối \"giao hàng\" có ô nhập độ cao, gọi ba lần",
       "sai": [
         "Chép cả đoạn ba lần rồi sửa từng con số ở mỗi đoạn",
