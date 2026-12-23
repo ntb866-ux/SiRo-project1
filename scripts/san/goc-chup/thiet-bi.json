@@ -1,5 +1,5 @@
 [
-  {"bai": "12-san-thi-robot/20-thoi-tat-nen", "ban": 1, "a": -70, "b": 55, "r": 78, "t": [24, -16], "xe": {"x": 10, "y": -6, "goc": 125}},
-  {"bai": "12-san-thi-robot/21-con-lan-gom-khoi", "a": 35, "b": 58, "r": 62, "t": [8, -26], "xe": {"x": 0, "y": -48, "goc": 0}},
-  {"bai": "12-san-thi-robot/22-tha-hop-cuu-thuong", "a": -60, "b": 52, "r": 88, "t": [8, -30], "xe": {"x": 0, "y": -30, "goc": 0}}
+  {"bai": "12-san-thi-robot/20-thoi-tat-nen", "ban": 1, "xe": {"x": 10, "y": -6, "goc": 125}, "nhin": [24, -16]},
+  {"bai": "12-san-thi-robot/21-con-lan-gom-khoi", "xe": {"x": 0, "y": -48, "goc": 0}, "nhin": [8, -26]},
+  {"bai": "12-san-thi-robot/22-tha-hop-cuu-thuong", "xe": {"x": 0, "y": -30, "goc": 0}, "nhin": [8, -30]}
 ]

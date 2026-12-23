@@ -1,4 +1,4 @@
 [
-  {"bai": "01-di-chuyen/08-di-doc-hang-cay-xien", "a": -85, "b": 36, "r": 235, "t": [2, -4], "xe": {"x": -5, "y": -14.7, "goc": 30}},
-  {"bai": "03-cam-bien-mau/12-kiem-hang-bang-chuyen", "ban": 0, "a": -75, "b": 44, "r": 165, "t": [-22, -8], "cho": 6}
+  {"bai": "01-di-chuyen/08-di-doc-hang-cay-xien", "xe": {"x": -5, "y": -14.7, "goc": 30}, "nhin": [2, -4], "kieu": 3},
+  {"bai": "03-cam-bien-mau/12-kiem-hang-bang-chuyen", "ban": 0, "cho": 6, "nhin": [-22, -8]}
 ]

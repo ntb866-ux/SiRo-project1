@@ -74,7 +74,7 @@ Bài mẫu đầy đủ: [`thu-thach/01-di-chuyen/01-tien-toi-o-dich.json`](../p
 | `huanLuyenVien` | không | `{ "x": 0, "y": 60, "nhip": 1.5 }`: robot tập mẫu đứng đối diện, làm chuỗi tư thế của điều kiện `chuoiTuThe` như ảnh trong gương. Mã: `core/tu-the.js`. |
 | `tuSang` (trong từng mục `vatThe` là mô hình) | không | Số từ 0 đến 1: mô hình `.glb` màu tối tự sáng thêm chừng đó. |
 | `sieuAmThayHop` | không | `true`: siêu âm thấy hộp bao của các mô hình (xe hơi…) thay cho vỏ cong của chúng, vì vỏ cong làm lệch tiếng vọng. |
-| `anhBai` | nên có | Ảnh nhỏ hiện trên trang chọn bài, đường dẫn tính từ `san-robot-ao/`, ví dụ `san/gears-loops-5/thumb.png`. Ảnh phải là **xe lắp mô-đun trên sân của chính bài đó**: ghi góc chụp vào một tệp riêng `scripts/san/goc-chup/<tên>.json` rồi chạy `node scripts/san/chup-thumb-bai.js <bài>`. |
+| `anhBai` | không cần | Trường cũ. Ảnh thẻ của bài nay nằm ở `san-robot-ao/anh-bai/<chặng>/<bài>.jpg`, trang chọn bài tự lấy theo mã bài. Chụp bằng `node scripts/san/chup-thumb-bai.js <bài>` (xe của code mẫu trên sân của bài, máy quay tự đặt); muốn đổi góc thì ghi một dòng vào tệp riêng `scripts/san/goc-chup/<tên>.json`, các trường ghi ở đầu script. |
 
 ## 4. Điều kiện và cách chấm sao
 

@@ -1,4 +1,4 @@
 [
-  {"bai": "11-nhiem-vu-tham-hiem/67-quet-sieu-am-ve-ban-do-phong", "ban": 0, "a": -80, "b": 40, "r": 255, "t": [2, -4]},
-  {"bai": "11-nhiem-vu-tham-hiem/68-tim-vet-nut-cau", "ban": 1, "a": -62, "b": 50, "r": 150, "t": [0, -52], "xe": {"x": 0, "y": -66, "goc": 0}}
+  {"bai": "11-nhiem-vu-tham-hiem/67-quet-sieu-am-ve-ban-do-phong", "ban": 0, "nhin": [2, -4], "kieu": 2},
+  {"bai": "11-nhiem-vu-tham-hiem/68-tim-vet-nut-cau", "ban": 1, "xe": {"x": 0, "y": -66, "goc": 0}, "nhin": [0, -52]}
 ]

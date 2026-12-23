@@ -1,6 +1,6 @@
 [
-  {"bai": "15-thi-tui-dau/01-moi-chuyen-mot-tui", "a": -75, "b": 40, "r": 165, "t": [0, -12], "xe": {"x": -28, "y": -4, "goc": 180}},
-  {"bai": "15-thi-tui-dau/02-bac-cao-truoc", "a": -80, "b": 42, "r": 165, "t": [4, -6], "xe": {"x": 6, "y": 7, "goc": 40}},
-  {"bai": "15-thi-tui-dau/03-dung-mau-dung-thap", "ban": 0, "a": -90, "b": 40, "r": 165, "t": [4, -6], "xe": {"x": 0, "y": 6, "goc": 0}},
-  {"bai": "15-thi-tui-dau/04-con-kip-mot-chuyen-khong", "ban": 0, "a": -95, "b": 40, "r": 172, "t": [10, -8], "xe": {"x": 0, "y": -10, "goc": 180}}
+  {"bai": "15-thi-tui-dau/01-moi-chuyen-mot-tui", "xe": {"x": -28, "y": -4, "goc": 180}, "nhin": [0, -12]},
+  {"bai": "15-thi-tui-dau/02-bac-cao-truoc", "xe": {"x": 6, "y": 7, "goc": 40}, "nhin": [4, -6]},
+  {"bai": "15-thi-tui-dau/03-dung-mau-dung-thap", "ban": 0, "xe": {"x": 0, "y": 6, "goc": 0}, "nhin": [4, -6], "kieu": 1},
+  {"bai": "15-thi-tui-dau/04-con-kip-mot-chuyen-khong", "ban": 0, "xe": {"x": 0, "y": -10, "goc": 180}, "nhin": [10, -8], "kieu": 1}
 ]

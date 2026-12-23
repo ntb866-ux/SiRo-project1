@@ -1,6 +1,6 @@
 [
-  {"bai": "12-san-thi-robot/16-chuot-me-cung", "a": -90, "b": 28, "r": 390, "t": [-15, -15], "xe": {"x": -140, "y": -20, "goc": 0}},
-  {"bai": "12-san-thi-robot/17-day-bong", "ban": 0, "a": -75, "b": 45, "r": 235, "t": [0, -10], "xe": {"x": -60, "y": -68, "goc": 0}},
-  {"bai": "12-san-thi-robot/18-ruot-duoi", "ban": 0, "a": -80, "b": 38, "r": 265, "t": [12, -6], "xe": {"x": -40, "y": 53, "goc": 90}},
-  {"bai": "12-san-thi-robot/19-ban-gom-hang", "a": -80, "b": 40, "r": 285, "t": [12, -5]}
+  {"bai": "12-san-thi-robot/16-chuot-me-cung", "xe": {"x": -140, "y": -20, "goc": 0}, "nhin": [-15, -15], "kieu": 1},
+  {"bai": "12-san-thi-robot/17-day-bong", "ban": 0, "xe": {"x": -60, "y": -68, "goc": 0}, "nhin": [0, -10], "kieu": 1},
+  {"bai": "12-san-thi-robot/18-ruot-duoi", "ban": 0, "xe": {"x": -40, "y": 53, "goc": 90}, "nhin": [12, -6], "kieu": 2},
+  {"bai": "12-san-thi-robot/19-ban-gom-hang", "nhin": [12, -5]}
 ]

@@ -1,8 +1,8 @@
 [
-  {"bai": "18-robocup-junior/01-hai-dau-xanh-quay-dau", "ban": 0, "a": -80, "b": 42, "r": 170, "t": [0, 12], "xe": {"x": 0, "y": 12, "goc": 0}},
-  {"bai": "18-robocup-junior/02-tim-loi-ra-phong-cuu-nan", "ban": 0, "a": -65, "b": 38, "r": 205, "t": [8, 0], "xe": {"x": 12, "y": 0, "goc": 90}},
-  {"bai": "18-robocup-junior/03-bia-nam-vong-mau", "ban": 3, "a": -90, "b": 40, "r": 235, "t": [-4, -4], "xe": {"x": -62, "y": -42, "goc": 0}},
-  {"bai": "18-robocup-junior/04-kham-pha-roi-ve-nha", "ban": 0, "a": -100, "b": 28, "r": 190, "t": [0, -2]},
-  {"bai": "18-robocup-junior/05-thu-mon-nhin-bong", "ban": 0, "a": -145, "b": 55, "r": 165, "t": [-22, 5], "xe": {"x": -62, "y": 12, "goc": 90}},
-  {"bai": "18-robocup-junior/06-song-vu-dung-nhip", "a": -80, "b": 48, "r": 128, "t": [0, -10]}
+  {"bai": "18-robocup-junior/01-hai-dau-xanh-quay-dau", "ban": 0, "xe": {"x": 0, "y": 12, "goc": 0}, "nhin": [0, 12]},
+  {"bai": "18-robocup-junior/02-tim-loi-ra-phong-cuu-nan", "ban": 0, "xe": {"x": 12, "y": 0, "goc": 90}, "nhin": [8, 0]},
+  {"bai": "18-robocup-junior/03-bia-nam-vong-mau", "ban": 3, "xe": {"x": -62, "y": -42, "goc": 0}, "nhin": [-4, -4], "kieu": 1},
+  {"bai": "18-robocup-junior/04-kham-pha-roi-ve-nha", "ban": 0, "nhin": [0, -2]},
+  {"bai": "18-robocup-junior/05-thu-mon-nhin-bong", "ban": 0, "xe": {"x": -62, "y": 12, "goc": 90}, "nhin": [-22, 5], "kieu": 1},
+  {"bai": "18-robocup-junior/06-song-vu-dung-nhip", "nhin": [0, -10], "kieu": 1}
 ]
