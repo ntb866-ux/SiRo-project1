@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nộp kết quả · Sân Robot Ảo</title>
+  <link rel="icon" href="../favicon-32.png">
+  <link rel="stylesheet" href="core/chon-bai.css?v=3">
+  <link rel="stylesheet" href="core/lop-hoc.css?v=1">
+</head>
+<body>
+  <!-- Sân Robot Ảo – trang học sinh nộp kết quả. Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3. -->
+  <header>
+    <div class="dau-trang">
+      <h1 data-chu="tieuDe">Nộp kết quả</h1>
+      <p data-chu="gioiThieu">Tải kết quả của bạn về rồi gửi cho giáo viên.</p>
+    </div>
+    <div class="ngon-ngu" role="group" aria-label="Ngôn ngữ / Language">
+      <button type="button" data-lang="vi">Tiếng Việt</button><button type="button" data-lang="en">English</button>
+    </div>
+  </header>
+
+  <main class="hep">
+    <p><a class="lien-ket" href="index.html" data-chu="ve">← Danh sách bài</a></p>
+
+    <h2 data-chu="ketQua">Kết quả trên máy này</h2>
+    <div class="hang-so" id="tomTat"></div>
+    <p class="mo-ta" data-chu="nhoMay"></p>
+
+    <div class="hang-nhap">
+      <div class="o-nhap rong">
+        <label for="ten" data-chu="ten">Họ và tên</label>
+        <input id="ten" maxlength="80" autocomplete="name" aria-describedby="ghiChuTen">
+        <small id="ghiChuTen" data-chu="ghiChuTen"></small>
+      </div>
+      <div class="o-nhap">
+        <label for="lop" data-chu="lop">Lớp</label>
+        <input id="lop" maxlength="20" autocomplete="off" placeholder="6A1">
+      </div>
+    </div>
+
+    <h2 data-chu="cachNop">Chọn một cách nộp</h2>
+    <div class="cach-nop">
+      <div><button type="button" class="nut chinh" id="taiTep" data-chu="taiTep">Tải tệp kết quả</button><p data-chu="moTaTep"></p></div>
+      <div><button type="button" class="nut chinh" id="chepMa" data-chu="chepMa">Chép mã kết quả</button><p data-chu="moTaMa"></p></div>
+    </div>
+    <p class="bao" id="bao" role="status"></p>
+    <div class="o-nhap" id="khungMa" hidden>
+      <label for="ma" data-chu="nhanMa">Mã kết quả</label>
+      <textarea id="ma" rows="5" readonly></textarea>
+    </div>
+  </main>
+
+  <script src="ngon-ngu.js?v=1"></script>
+  <script src="core/trang.js?v=1"></script>
+  <script src="core/records.js?v=2"></script>
+  <script src="core/ket-qua.js?v=1"></script>
+  <script src="core/nop-bai.js?v=1"></script>
+</body>
+</html>
