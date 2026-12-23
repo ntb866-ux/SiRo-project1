@@ -60,6 +60,7 @@
   "nguong": 50,
   "deBai": "Đường này có **góc vuông** và **khúc cua hẹp**. Robot dò đường có **ba cảm biến màu** cạnh nhau: trái, giữa, phải (cách nhau 3 cm). Hãy cho robot đi hết đường tới **ô đích xanh lá** rồi dừng.\n\nThử trước: chương trình một cảm biến của bài 4 có qua được góc vuông không? Sau đó dùng thêm cảm biến trái và phải.",
   "nguyenLi": "Một cảm biến chỉ biết \"đang trên đen hay trắng\", không biết vạch nằm **bên nào**. Ở góc vuông, vạch rẽ ngoặt mà cảm biến đã đi quá: robot mất vạch. Ba cảm biến đặt cạnh nhau cho biết **vị trí** của vạch: giữa thấy đen thì đi thẳng, trái thấy đen thì vạch lệch sang trái nên quay trái, phải thấy đen thì quay phải. Khoảng cách 3 cm được chọn để không có \"vùng mù\": vạch rộng 2 cm, mỗi cảm biến nhìn một vòng tròn rộng khoảng 2,6 cm, nên lúc nào ít nhất một cảm biến cũng thấy vạch (thử nghiệm của dự án: cách 6 cm trở lên thì robot hay mất vạch ở khúc cua gắt).\n\nNói với học sinh: một mắt nhắm lại thì khó biết đồ vật ở bên nào, hai ba \"mắt\" thì robot biết vạch đang chạy sang trái hay sang phải.",
+  "dauDich": {"x": 80, "y": -22, "rong": 24, "dai": 24},
   "mucTieu": [
     {
       "loai": "quaCacVung",
