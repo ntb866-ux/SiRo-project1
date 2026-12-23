@@ -31,7 +31,7 @@
       "viSao": "Đếm bắt đầu từ 2, qua hai vạch là thành 4. Vì vậy luôn đặt giá trị ban đầu cho biến đếm."
     },
     {
-      "hoi": "Máy nào cũng đếm theo cách \"đếm lúc chuyển trạng thái\"?",
+      "hoi": "Máy nào sau đây đếm theo cách \"đếm lúc chuyển trạng thái\"?",
       "dung": "Cổng đếm khách đi qua tia sáng ở cửa hàng",
       "sai": [
         "Nhiệt kế đo nhiệt độ phòng suốt cả ngày",
