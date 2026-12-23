@@ -20,6 +20,7 @@ function gt(v) {
     case 'goc': return 'góc quay';
     case 'sang': return 'độ sáng ' + viTri(v[1] || 'GIUA');
     case 'mau': return 'mắt ' + viTri(v[1] || 'GIUA') + ' thấy ' + v[2];
+    case 'lua': return 'độ mạnh ngọn lửa';
     case 'dh': return 'đồng hồ (giây)';
     case 'vongBanh': return 'số vòng bánh ' + (v[1] == 'PHAI' ? 'phải' : 'trái') + ' đã lăn';
     case 'sangPhong': return 'độ sáng phòng';
@@ -69,6 +70,9 @@ function dong(ds, lui) {
       case 'dongCo': r.push(t + 'chạy động cơ ' + l[1] + ' ở ' + gt(l[2]) + ' %'); break;
       case 'dongCoToi': r.push(t + 'quay động cơ ' + l[1] + ' tới ' + gt(l[3]) + ' độ, tốc độ ' + gt(l[2]) + ' %'); break;
       case 'dungDongCo': r.push(t + 'dừng động cơ ' + l[1]); break;
+      case 'quat': r.push(t + (l[1] ? 'bật' : 'tắt') + ' quạt thổi'); break;
+      case 'conLan': r.push(t + 'con lăn: ' + { VAO: 'hút vật vào', RA: 'đẩy vật ra', DUNG: 'đứng yên' }[l[1]]); break;
+      case 'thaHop': r.push(t + 'thả ' + gt(l[1]) + ' hộp cứu thương'); break;
       case 'dinhNghia': r.push(t + 'định nghĩa khối ' + l[1] + (l[3] ? ' (' + l[3].join(', ') + ')' : '')); r.push(...dong(l[2], lui + 1)); break;
       case 'goi': r.push(t + l[1] + (l.length > 2 ? ' (' + l.slice(2).map(gt).join('; ') + ')' : '')); break;
       case 'goc0': r.push(t + 'đặt lại góc quay'); break;
@@ -86,12 +90,16 @@ function dong(ds, lui) {
   }
   return r;
 }
+const TREN_GIA = { sieuAm: 'siêu âm', laze: 'laze', camera: 'camera', mauXa: 'cảm biến màu nhìn xa', lua: 'cảm biến lửa', mang: 'máng thả hộp' };
+const DAU_CO = { quat: 'quạt thổi ở mũi', conLan: 'con lăn hút vật ở mũi' };
 function camBien(x) {
   let ds = [];
-  for (const s of x.sa || []) ds.push('siêu âm trên giá ' + { truoc: 'mũi', trai: 'trái', phai: 'phải', sau: 'đuôi' }[s.gia] + (s.goc ? ' xoay ' + s.goc + '°' : ''));
+  for (const s of x.sa || []) ds.push((TREN_GIA[s.loai] || 'siêu âm') + ' trên giá ' + { truoc: 'mũi', trai: 'trái', phai: 'phải', sau: 'đuôi' }[s.gia] + (s.goc ? ' xoay ' + s.goc + '°' : ''));
   for (const d of x.duoi || []) ds.push((d.loai == 'cham' ? 'công tắc chạm' : 'mắt dò line') + ' dưới mũi (x = ' + so(d.x) + ' cm)');
   for (const g of x.gam || []) ds.push((g.loai == 'mau' ? 'cảm biến màu' : 'mắt dò line') + ' dưới gầm (x = ' + so(g.x) + ', z = ' + so(g.z) + ' cm)');
   for (const t of x.tren || []) ds.push({ gyro: 'con quay', gps: 'GPS', servo: 'servo' }[t.loai] + ' trên nắp');
+  if (x.co && DAU_CO[x.co.dau]) ds.push(DAU_CO[x.co.dau]);
+  if (x.banh == 'to' || x.banh == 'nho') ds.push(x.banh == 'to' ? 'bánh to' : 'bánh nhỏ');
   return ds.length ? ds.join('; ') : 'không gắn cảm biến';
 }
 
