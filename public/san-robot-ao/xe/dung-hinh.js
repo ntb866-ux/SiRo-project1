@@ -346,10 +346,11 @@ var SRAXeDungHinh = (function() {
       let x0 = tt.x, s = tt.ben, day = 0.06;
       let moay = H.chuanHoa({ k: 'tru', d: 1.5, h: day, truc: 'x', vt: [x0 + s * day / 2, 0, 0] });
       luoiTru(g, moay.d, moay.h, phepBien(moay, goc), 0.02, 20);
+      let nanTrong = 0.725, nanNgoai = tt.d / 2 - 0.025;       // nan hoa đi từ trong moay-ơ ra sát mép vành
       for (let i = 0; i < 5; i++) {
-        let nan = H.chuanHoa({ k: 'hop', kt: [day, 0.5, 1.75], vt: [x0 + s * day / 2, 0, 0], xoay: [0, 0, 0] });
+        let nan = H.chuanHoa({ k: 'hop', kt: [day, 0.5, nanNgoai - nanTrong], vt: [x0 + s * day / 2, 0, 0], xoay: [0, 0, 0] });
         let q = Q.truc([1, 0, 0], 72 * i);
-        nan.vt = V.cong([x0 + s * day / 2, 0, 0], Q.quay(q, [0, 0, 1.6])); nan.q = q;
+        nan.vt = V.cong([x0 + s * day / 2, 0, 0], Q.quay(q, [0, 0, (nanTrong + nanNgoai) / 2])); nan.q = q;
         luoiHop(g, nan.kt, 0.02, phepBien(nan, goc));
       }
       let vien = lay('khoi:thep', vatLieu(scene, 'thep')); nhom['khoi:thep'].nhan = false;

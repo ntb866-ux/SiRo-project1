@@ -1,8 +1,9 @@
 {
   "bai": "03-hieu-chinh/03-banh-to-banh-nho",
-  "tenXe": "Xe trần (không cảm biến)",
+  "tenXe": "Xe trần, bánh to (không cảm biến)",
   "giaiThichXe": "Bài hiệu chỉnh động cơ chỉ cần hai motor và bộ đếm vòng (encoder) trong motor, nên tháo hết cảm biến. Không có con quay thì xe đi đúng như bánh quay, sai ở đâu thấy ngay ở đó.",
   "xe": {
+    "banh": "to",
     "sa": [],
     "duoi": [],
     "gam": [],
@@ -14,12 +15,12 @@
   "chuongTrinh": [
     [
       "quayBanh",
-      3,
-      3,
+      2,
+      2,
       "VONG"
     ]
   ],
-  "giaiThichCode": "Chu vi 20 cm, 60 cm ÷ 20 cm = 3 vòng.",
+  "giaiThichCode": "Bánh to có chu vi 30 cm: 60 cm ÷ 30 cm = **2 vòng**. Đổi sang bánh nhỏ, chu vi 15 cm: 60 cm ÷ 15 cm = **4 vòng**.",
   "sao": 2,
-  "ghiChu": "Bài này so robot bánh to với robot bánh nhỏ; xe lắp mô-đun chỉ có một cỡ bánh nên không lấy được sao 2."
+  "ghiChu": "Chương trình mẫu dành cho bánh to. Muốn đủ 3 sao, bấm \"Xe bánh nhỏ\", sửa số vòng thành 4 rồi chạy lại."
 }

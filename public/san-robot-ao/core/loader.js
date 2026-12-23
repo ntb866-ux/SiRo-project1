@@ -12,7 +12,7 @@
   }
 
   const GOC = 'san-robot-ao/core/';
-  const PB = '?v=2';
+  const PB = '?v=3';
 
   let css = document.createElement('link');
   css.rel = 'stylesheet';
@@ -88,6 +88,7 @@
     .then(() => napScript('nap-tui.js'))
     .then(() => napScript('tin-hieu.js'))
     .then(() => napScript('tu-the.js'))
+    .then(() => napScript('ngon-lua.js'))
     .then(choSanSang)
     .then(() => SRA.napBai(id))
     .catch(function(e) {

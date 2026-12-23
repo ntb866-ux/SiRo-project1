@@ -756,9 +756,13 @@ var $builtinmodule = function(name) {
 
   }, 'Plotter', []);
 
-  // Sân Robot Ảo: số đo do trang tính sẵn (độ sáng phòng, camera, vòng bánh) và đèn báo. Xem san-robot-ao/core/tin-hieu.js
+  // Sân Robot Ảo: số đo do trang tính sẵn (độ sáng phòng, camera, vòng bánh) và đèn báo, xem san-robot-ao/core/tin-hieu.js;
+  // cảm biến lửa, quạt, con lăn, máng thả hộp, xem san-robot-ao/xe/thiet-bi-them.js (dùng được cả khi không mở bài nào)
   mod.sraDoc = new Sk.builtin.func(function(ten, thamSo) {
-    return Sk.ffi.remapToPy(SRA.docAo(Sk.ffi.remapToJs(ten), Sk.ffi.remapToJs(thamSo)));
+    let t = Sk.ffi.remapToJs(ten), ts = Sk.ffi.remapToJs(thamSo);
+    let kq = SRAThietBiThem.doc(t, ts);
+    if (kq === undefined) kq = typeof SRA != 'undefined' && SRA.docAo ? SRA.docAo(t, ts) : 0;
+    return Sk.ffi.remapToPy(kq);
   });
 
   return mod;

@@ -8,11 +8,13 @@
   "robotChon": [
     {
       "tep": "banh-to",
-      "ten": "Robot bánh to"
+      "banh": "to",
+      "ten": "Xe bánh to"
     },
     {
       "tep": "banh-nho",
-      "ten": "Robot bánh nhỏ"
+      "banh": "nho",
+      "ten": "Xe bánh nhỏ"
     }
   ],
   "viTriBatDau": {
@@ -37,7 +39,7 @@
     "thoiGian",
     "tocDo"
   ],
-  "deBai": "Có hai robot giống hệt nhau, chỉ khác **cỡ bánh xe**. Vạch đích cách robot **60 cm**.\n\nVới **từng robot** (bấm nút \"Chọn robot\" để đổi):\n1. Chạy chương trình mở sẵn (quay bánh 1 vòng), đọc bảng số đo để biết chu vi bánh.\n2. Tính số vòng cần quay rồi cho robot dừng đúng vạch đích.\n\nGhi lại kết quả: cùng 1 vòng bánh, robot nào đi xa hơn? Ở cùng tốc độ quay, robot nào chạy nhanh hơn?",
+  "deBai": "Cùng một chiếc xe, cùng hai motor, lắp được **bánh to** hoặc **bánh nhỏ**. Vạch đích cách xe **60 cm**.\n\nVới **từng cỡ bánh** (bấm nút ở mục \"Chọn robot\" để đổi):\n1. Chạy chương trình mở sẵn (quay bánh 1 vòng), đọc bảng số đo để biết chu vi bánh.\n2. Tính số vòng cần quay rồi cho robot dừng đúng vạch đích.\n\nGhi lại kết quả: cùng 1 vòng bánh, robot nào đi xa hơn? Ở cùng tốc độ quay, robot nào chạy nhanh hơn?",
   "nguyenLi": "Mỗi vòng bánh xe đi được một chu vi C = π × d, nên **bánh to đi xa hơn sau mỗi vòng**. Bánh quay với tốc độ góc ω (vòng/giây) thì xe đi với tốc độ **v = ω × C = ω × 2πr**, thường viết gọn là **v = ω × r** (ω đo bằng radian/giây). Cùng một motor, cùng ω, bánh có bán kính r gấp đôi thì xe chạy nhanh gấp đôi.\n\nĐổi lại, bánh to khó dừng đúng chỗ hơn: sai 0,1 vòng là sai 3 cm, trong khi bánh nhỏ chỉ sai 1,5 cm. Đó là lí do xe đua dùng bánh to, còn robot cần chính xác thì hay dùng bánh nhỏ (hoặc bộ giảm tốc).\n\nNói với học sinh: bạn đạp xe đạp trẻ con và xe đạp người lớn cùng một nhịp chân, xe bánh to đi nhanh hơn hẳn.",
   "mucTieu": [
     {

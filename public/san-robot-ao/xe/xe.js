@@ -346,7 +346,7 @@ var SRAXe = new function() {
       } else if (td.loai == 'kep') {
         let v = vl.vatPhu[td.vat[0]];
         c = new KhopXe(td.cong, 'SwivelActuator', v.dongCo, v.moTa.dongCo, nut.vatPhu[td.vat[0]], td.moDau, 0, td.moMax);
-      }
+      } else c = SRAThietBiThem.taoDongCo(td, r, scene);      // quạt, con lăn, máng thả
       if (!c) return;
       c.sraXe = true; c.sraLoai = td.loai; c.sraMoTa = td;
       c.componentIndex = r.componentIndex++;

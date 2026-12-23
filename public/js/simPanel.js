@@ -605,6 +605,11 @@ var simPanel = new function() {
           sensor.port + ': ' + i18n.get('#sim-laser#'),
           [i18n.get('#sim-distance#') + ' (cm)']
         );
+      } else if (sensor.type == 'FlameSensor') {
+        tmp = genDiv(
+          sensor.port + ': ' + sraT('Cảm biến lửa', 'Flame sensor'),
+          [sraT('Độ mạnh ngọn lửa', 'Flame level')]
+        );
       } else if (sensor.type == 'LidarSensor') {
         tmp = genDiv(
           sensor.port + ': ' + i18n.get('#sim-lidar#'),
@@ -695,8 +700,8 @@ var simPanel = new function() {
           );
       } else if (motor.type == 'MagnetActuator') {
         tmp = genDiv(
-          motor.port + ': ' + i18n.get('#sim-magnet#'),
-          [i18n.get('#sim-magnet_power#')]
+          motor.port + ': ' + ((SRAThietBiThem.TEN)[motor.sraLoai] || i18n.get('#sim-magnet#')),
+          [motor.sraLoai in SRAThietBiThem.TEN ? sraT('Tốc độ (%)', 'Speed (%)') : i18n.get('#sim-magnet_power#')]
           );
       } else if (motor.type == 'WheelActuator') {
         tmp = genDiv(
@@ -750,6 +755,8 @@ var simPanel = new function() {
         sensor[1][0].text(Math.round(sensor[0].position));
       } else if (sensor[0].type == 'ArmActuator') {
         sensor[1][0].text(Math.round(sensor[0].position));
+      } else if (sensor[0].type == 'FlameSensor') {
+        sensor[1][0].text(Math.round(sensor[0].getFlame()));
       } else if (sensor[0].type == 'LaserRangeSensor') {
         sensor[1][0].text(Math.round(sensor[0].getDistance() * 10) / 10);
       } else if (sensor[0].type == 'TouchSensor') {

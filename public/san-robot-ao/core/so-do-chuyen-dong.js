@@ -156,13 +156,16 @@ SRA.chuyenDong = new function() {
   // -------------------------------------------------------------------------
   // Chọn robot trong bài
   // -------------------------------------------------------------------------
-  this.robotDangDung = null;
+  // Bài chạy bằng xe lắp mô-đun: mỗi mục của "robotChon" ghi "banh" (cỡ bánh, xem LOAI_BANH ở xe/linh-kien.js),
+  // robot đang dùng là mục có cùng cỡ bánh với chiếc xe trên sân (kể cả khi đổi bánh ở bảng Lắp ráp xe).
+  Object.defineProperty(this, 'robotDangDung', { get: function() {
+    let banh = robot.sraBanLap && robot.sraBanLap.cauHinh.banh, r = ((SRA.bai && SRA.bai.robotChon) || []).find((x) => x.banh == banh);
+    return r ? r.tep : null;
+  } });
 
   function veChonRobot(bai) {
     let ds = bai.robotChon;
     if (!Array.isArray(ds) || !ds.length) return;
-    if (SRA.codeMau && SRA.codeMau.dangDung) return;      // bài chạy bằng xe lắp mô-đun: không còn robot cũ để chọn
-    self.robotDangDung = bai.robot;
     let html = '<section class="sra-chon-robot"><h2>' + sraT('Chọn robot', 'Choose robot') + '</h2><div class="sra-nut-hang" style="flex-wrap:wrap">';
     ds.forEach(function(r) {
       html += '<button type="button" class="sra-nut phu" data-tep="' + r.tep + '">' + r.ten + '</button>';
@@ -170,24 +173,22 @@ SRA.chuyenDong = new function() {
     html += '</div></section>';
     let $s = $(html);
     $('#sraKhung .sra-de').after($s);
+    let hien;
     function toMau() {
+      if (!document.body.contains($s[0])) { clearInterval(hen); return; }
+      if (hien === self.robotDangDung) return;
+      hien = self.robotDangDung;
       $s.find('button').each(function() {
-        let chon = $(this).attr('data-tep') == self.robotDangDung;
+        let chon = $(this).attr('data-tep') == hien;
         $(this).toggleClass('chinh', chon).toggleClass('phu', !chon).attr('aria-pressed', chon);
       });
     }
+    let hen = setInterval(toMau, 500);      // xe có thể đổi bánh ở bảng Lắp ráp xe
     toMau();
     $s.on('click', 'button', function() {
       let tep = $(this).attr('data-tep');
       if (tep == self.robotDangDung || skulpt.running) return;
-      self.robotDangDung = tep;
-      toMau();
-      SRA.napRobot(tep).then(function() {
-        simPanel.worldOptionsSetting = SRA.dungOptionsSan(SRA.san, SRA.bai);
-        return simPanel.resetSim();
-      }).then(function() {
-        SRA.datCamera(SRA.kieuCamera || 'toanSan');
-      });
+      SRA.codeMau.datBanh(ds.find((r) => r.tep == tep).banh).then(toMau);
     });
   }
 
@@ -335,10 +336,10 @@ SRA.chuyenDong = new function() {
       kiemTra: function(dk, ctx) {
         let bai = SRA.bai;
         let can = [].concat(dk.robot);
-        let dung = SRA.chuyenDong.robotDangDung || bai.robot;
+        let dung = SRA.chuyenDong.robotDangDung;
         let ban = SRA.tienDo.bai(bai.id);
         let daXong = (ban.robotDaXong || []).slice();
-        if (SRA.kiemTraDanhSach(bai.mucTieu, ctx).dat && daXong.indexOf(dung) == -1) {
+        if (SRA.kiemTraDanhSach(bai.mucTieu, ctx).dat && dung && daXong.indexOf(dung) == -1) {
           daXong.push(dung);
           SRA.tienDo.ghiThem(bai.id, function(b) { b.robotDaXong = daXong; });
         }

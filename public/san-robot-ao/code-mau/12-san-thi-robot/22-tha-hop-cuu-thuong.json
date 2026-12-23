@@ -1,0 +1,61 @@
+{
+  "bai": "12-san-thi-robot/22-tha-hop-cuu-thuong",
+  "tenXe": "Xe cứu thương: máng thả hộp bên phải",
+  "giaiThichXe": "Máng chứa 4 hộp gắn ở giá bên phải, đáy ống cách sân 2 cm nên hộp rơi xuống không nảy. Con quay giữ xe chạy thẳng giữa hành lang.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "phai",
+        "loai": "mang",
+        "u": 0,
+        "goc": 0
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#eceff1"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "di",
+      50
+    ],
+    [
+      "thaHop",
+      1
+    ],
+    [
+      "di",
+      52
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          4
+        ],
+        [
+          "thaHop",
+          1
+        ]
+      ]
+    ],
+    [
+      "di",
+      40
+    ]
+  ],
+  "giaiThichCode": "Dừng giữa ô của bạn A thả 1 hộp. Tới mép ô của bạn B thì lặp 3 lần: nhích 4 cm rồi thả 1 hộp, để ba hộp nằm cạnh nhau.",
+  "sao": 3
+}

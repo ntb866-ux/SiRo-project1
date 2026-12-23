@@ -1,0 +1,70 @@
+{
+  "bai": "12-san-thi-robot/21-con-lan-gom-khoi",
+  "tenXe": "Xe gom khối: hai con lăn ở mũi",
+  "giaiThichXe": "Hai con lăn bọc mút Ø 3,2 cm trên giá cố định, sát mặt sân, nuốt vật rộng 2 đến 3,5 cm. Con quay giúp xe đi thẳng và quay đúng 90°.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ef6c00"
+    },
+    "co": {
+      "loai": "coDinh",
+      "dau": "conLan"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lap",
+      2,
+      [
+        [
+          "conLan",
+          "VAO"
+        ],
+        [
+          "di",
+          36
+        ],
+        [
+          "conLan",
+          "DUNG"
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          46
+        ],
+        [
+          "conLan",
+          "RA"
+        ],
+        [
+          "nghi",
+          1
+        ],
+        [
+          "lui",
+          46
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp lấy một khối: con lăn quay vào trong lúc xe chạy tới, đứng yên để giữ khối, quay ra ở kho. Lùi về đường giữa rồi quay lại hướng cũ là sẵn sàng lấy khối kế tiếp.",
+  "sao": 3
+}

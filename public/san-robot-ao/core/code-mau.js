@@ -37,7 +37,8 @@
   //   ['dsChen', tên, giá trị] chèn vào đầu danh sách, ['dsLap', tên, số mục, giá trị] danh sách gồm nhiều mục giống nhau,
   //   ['dsDat', tên, vị trí, giá trị] thay mục ở vị trí đó (mục đầu tiên là số 0)
   //   ['nhayDen', giây] sáng đèn báo trên xe đúng chừng đó giây rồi tắt
-  // Giá trị: số, ['vongBanh', 'TRAI'|'PHAI'] số vòng bánh đã lăn, ['sangPhong'] độ sáng phòng (%), ['camera', 'GREEN'|…] vị trí ngang của màu trong ảnh, ['ngauNhien', từ, đến] số nguyên ngẫu nhiên, ['dsLay', tên, vị trí] mục của danh sách, ['kc'] khoảng cách siêu âm, ['cham'] đang chạm, ['nut'] nút trên xe đang được bấm, ['goc'] góc quay,
+  //   ['quat', 1|0] bật, tắt quạt thổi, ['conLan', 'VAO'|'RA'|'DUNG'] con lăn hút vật, ['thaHop', số hộp] máng thả hộp cứu thương
+  // Giá trị: số, ['lua'] độ mạnh ngọn lửa, ['vongBanh', 'TRAI'|'PHAI'] số vòng bánh đã lăn, ['sangPhong'] độ sáng phòng (%), ['camera', 'GREEN'|…] vị trí ngang của màu trong ảnh, ['ngauNhien', từ, đến] số nguyên ngẫu nhiên, ['dsLay', tên, vị trí] mục của danh sách, ['kc'] khoảng cách siêu âm, ['cham'] đang chạm, ['nut'] nút trên xe đang được bấm, ['goc'] góc quay,
   //   ['sang', 'GIUA'|'TRAI'|'PHAI'] độ sáng phản xạ, ['mau', vị trí, 'BLACK'|…] thấy màu,
   //   ['dh'] đồng hồ (giây), ['bien', tên], ['<'|'>'|'=', a, b], ['+'|'-'|'*'|'/', a, b], ['va'|'hoac', a, b], ['khong', a]
   function xml(ds) {
@@ -69,6 +70,7 @@
         case 'goc': return '<block type="sra_goc_quay">' + truongCong('gyro') + '</block>';
         case 'sang': return '<block type="sra_do_sang"><field name="CAM_BIEN">' + (v[1] || 'GIUA') + '</field></block>';
         case 'mau': return '<block type="sra_mau_thay"><field name="CAM_BIEN">' + (v[1] || 'GIUA') + '</field><field name="color">' + v[2] + '</field></block>';
+        case 'lua': return '<block type="sra_lua">' + truongCong('lua') + '</block>';
         case 'dh': return '<block type="sra_dong_ho"></block>';
         case 'vongBanh': return '<block type="sra_vong_banh"><field name="BANH">' + v[1] + '</field></block>';
         case 'sangPhong': return '<block type="sra_sang_phong"></block>';
@@ -109,6 +111,9 @@
         case 'cho': return '<block type="wait_until"><value name="value">' + khoiGiaTri(l[1]) + '</value>';
         case 'bip': return '<block type="beep"><field name="block">BLOCK</field>';
         case 'nhayDen': return '<block type="sra_nhay_den">' + vao('GIAY', l[1]);
+        case 'quat': return '<block type="sra_quat"><field name="VIEC">' + (l[1] ? 'BAT' : 'TAT') + '</field>';
+        case 'conLan': return '<block type="sra_con_lan"><field name="VIEC">' + l[1] + '</field>';     // VAO, RA, DUNG
+        case 'thaHop': return '<block type="sra_tha_hop">' + vao('SO', l[1]);
         case 'but': return '<block type="sra_ha_but">';
         case 'nhacBut': return '<block type="sra_nhac_but">';
         case 'goc0': return '<block type="sra_dat_lai_goc">' + truongCong('gyro');
@@ -200,10 +205,11 @@
   }
 
   // Robot của bài → xe lắp mô-đun lắp theo cấu hình của mẫu
-  function datXe(data) {
+  // xe: cấu hình lắp khác thay cho cấu hình của mẫu
+  function datXe(data, xe) {
     let mau = CM.mau || {};
     Object.assign(data, JSON.parse(JSON.stringify(mau.robotThem || {})));
-    data.sraXe = JSON.parse(JSON.stringify(mau.xe || XE_MAC_DINH));
+    data.sraXe = JSON.parse(JSON.stringify(xe || mau.xe || XE_MAC_DINH));
     if (typeof SRALinhKien != 'undefined') {
       let banLap = SRALinhKien.lapXe(data.sraXe);
       Object.assign(data, SRALinhKien.moTaRobot(banLap, SRALinhKien.tinhXe(banLap)));
@@ -213,7 +219,7 @@
     let i = robotTemplates.findIndex((r) => r.name == data.name);
     if (i == -1) robotTemplates.push(JSON.parse(JSON.stringify(data))); else robotTemplates[i] = JSON.parse(JSON.stringify(data));
   }
-  SRA.napRobot = function() { return SRA.docJSON(SRA.GOC + TEP_XE).then(datXe); };
+  SRA.napRobot = function() { return SRA.docJSON(SRA.GOC + TEP_XE).then((d) => datXe(d)); };
 
   // Chỗ xuất phát và các vùng chấm của bài trước đây đo theo tâm quay của robot chuẩn cũ. Xe lắp
   // mô-đun có mũi dài hơn và đuôi ngắn hơn, nên mẫu có thể dời chúng (trường "lechBai", đơn vị cm):
@@ -242,7 +248,14 @@
   CM.napLaiXe = function() {
     if (typeof skulpt != 'undefined' && skulpt.running) return Promise.resolve();
     if (typeof SRABangLapRap != 'undefined' && SRABangLapRap.dangMo) SRABangLapRap.dong();
-    return SRA.docJSON(SRA.GOC + TEP_XE).then(datXe).then(dungLai);
+    return SRA.docJSON(SRA.GOC + TEP_XE).then((d) => datXe(d)).then(dungLai);
+  };
+  // Thay cỡ bánh của xe đang dùng, giữ nguyên mọi thứ khác (bài "Bánh to, bánh nhỏ")
+  CM.datBanh = function(banh) {
+    if (typeof skulpt != 'undefined' && skulpt.running) return Promise.resolve();
+    if (typeof SRABangLapRap != 'undefined' && SRABangLapRap.dangMo) SRABangLapRap.dong();
+    let xe = Object.assign({}, robot.sraBanLap ? robot.sraBanLap.cauHinh : (CM.mau || {}).xe, { banh: banh });
+    return SRA.docJSON(SRA.GOC + TEP_XE).then((d) => datXe(d, xe)).then(dungLai);
   };
   // Nạp chương trình mẫu vào vùng khối (thay chương trình đang có)
   CM.napCodeMau = function() {

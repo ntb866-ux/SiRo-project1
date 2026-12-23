@@ -853,6 +853,7 @@ var SRAXeCamBien = (function() {
     if (cb.loai == 'cham') return cb.vat ? new ChamTay(cb, r, scene) : new Cham(cb, r, scene, banLap);
     if (cb.loai == 'gyro') return new Gyro(cb, r, scene);
     if (cb.loai == 'gps') return new GPS(cb, r, scene);
+    if (cb.loai == 'lua') return new SRAThietBiThem.CamBienLua(cb, r, scene);
     return null;
   }
 

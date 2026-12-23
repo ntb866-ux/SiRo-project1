@@ -1,0 +1,114 @@
+{
+  "tieuDe": "Thổi tắt nến",
+  "tieuDeEn": "Blow out the candle",
+  "thuTu": 200,
+  "san": "phong-toi",
+  "anhBai": "san/phong-toi/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": 0,
+    "goc": 0
+  },
+  "ngonLua": [
+    {
+      "x": 60,
+      "y": 0
+    }
+  ],
+  "bienThe": [
+    {
+      "ngonLua": [
+        {
+          "x": 56.4,
+          "y": 20.5
+        }
+      ]
+    },
+    {
+      "ngonLua": [
+        {
+          "x": 49.1,
+          "y": -34.4
+        }
+      ]
+    },
+    {
+      "ngonLua": [
+        {
+          "x": 0.0,
+          "y": -60.0
+        }
+      ]
+    },
+    {
+      "ngonLua": [
+        {
+          "x": -49.1,
+          "y": -34.4
+        }
+      ]
+    },
+    {
+      "ngonLua": [
+        {
+          "x": -56.4,
+          "y": 20.5
+        }
+      ]
+    }
+  ],
+  "thoiGianToiDa": 60,
+  "deBai": "Xe đứng giữa một căn phòng tối. Đâu đó cách xe **60 cm** có **một cây nến đang cháy**. Hãy cho xe tìm hướng ngọn lửa bằng **cảm biến lửa**, lại gần rồi bật **quạt** thổi tắt.\n\nMỗi lần bấm Chạy, nến ở một hướng khác.\n\nCảm biến lửa cho số từ 0 (không thấy lửa) đến 100 (rất gần). Quạt thổi tắt được nến khi mũi xe cách nến khoảng 20 cm trở lại.",
+  "nguyenLi": "**Cảm biến lửa** là một mắt nhận ánh sáng **hồng ngoại**. Ngọn lửa toả ánh sáng đều ra mọi hướng, nên cùng một lượng ánh sáng phải trải trên mặt cầu 4πr². Ra xa gấp đôi thì mỗi chỗ chỉ còn nhận **một phần tư**: cường độ tỉ lệ nghịch với **bình phương khoảng cách**. Mắt nhìn lệch khỏi ngọn lửa thì số cũng giảm.\n\n**Vì sao tìm hai mép rồi quay về giữa?** Gần đỉnh, số đo thay đổi rất ít nên khó biết đâu là lớn nhất. Ở hai mép, số thay đổi nhanh nên đo được rõ. Hai mép nằm đối xứng qua ngọn lửa, vậy hướng lửa là **trung bình cộng** của hai góc.\n\n**Vì sao quạt tắt được nến?** Thứ đang cháy là hơi sáp bốc lên quanh bấc. Gió thổi hơi sáp nóng đi nhanh hơn tốc độ nó kịp cháy, bấc nguội xuống dưới nhiệt độ cháy nên lửa tắt. Luồng gió loe rộng ra khi đi xa nên yếu dần, đứng xa thì chỉ làm lửa lay động.\n\nNói với học sinh: nhắm mắt xoay người trước bếp than, má bạn thấy nóng nhất khi quay thẳng vào bếp. Xe cũng \"cảm thấy\" ngọn lửa như vậy.",
+  "mucTieu": [
+    {
+      "loai": "dapTatLua",
+      "moTa": "Thổi tắt cây nến",
+      "moTaEn": "Blow out the candle"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Thổi tắt được nến"
+    },
+    {
+      "moTa": "Tìm lửa bằng cảm biến lửa, làm được với hướng bất kì",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_lua"
+          ],
+          "tenKhoi": "độ mạnh ngọn lửa",
+          "tenKhoiEn": "flame level"
+        }
+      ]
+    },
+    {
+      "moTa": "Tối đa 20 khối, xong trong 30 giây",
+      "dieuKien": [
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 20
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 30
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Đặt tốc độ 10 % cho xe xoay chậm và nhìn số đo của cảm biến lửa trên bảng cảm biến. Số lớn nhất khi mũi xe hướng đi đâu?",
+    {
+      "noiDung": "Xoay tới khi số đo vượt 10, nhớ góc quay vào một biến. Xoay tiếp tới khi số đo tụt dưới 10 thì dừng. Ngọn lửa nằm chính giữa hai góc đó.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Quay trái lại (góc quay − mép đầu) ÷ 2. Chạy tới cho đến khi độ mạnh ngọn lửa > 60 thì dừng, bật quạt, chờ độ mạnh ngọn lửa < 5, tắt quạt.",
+      "moSauLanThu": 2
+    }
+  ]
+}
