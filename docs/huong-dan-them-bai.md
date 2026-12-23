@@ -36,7 +36,7 @@ Bài mẫu đầy đủ: [`thu-thach/01-di-chuyen/01-tien-toi-o-dich.json`](../p
 | `mucTieu` | có | Danh sách điều kiện **phải đạt hết** mới tính là hoàn thành (sao 1). |
 | `sao` | có | Đúng 3 mục, xem mục 4. |
 | `nguyenLi` | nên có | Nguyên lí khoa học, hiện trong ô "Vì sao robot làm được vậy?". Nên có một câu nói đơn giản cho học sinh. |
-| `goiY` | nên có | Gợi ý theo bậc, từ nhẹ đến gần đáp án. Mỗi gợi ý là một chuỗi, hoặc `{ "noiDung": "…", "moSauLanThu": 2 }` để chỉ mở sau khi học sinh đã chạy ít nhất 2 lần. |
+| `goiY` | nên có | Ba mức gợi ý, không mức nào chứa lời giải. Cách viết: mục 3b. Mỗi gợi ý là một chuỗi, hoặc `{ "noiDung": "…", "moSauLanThu": 2 }` để chỉ mở sau khi học sinh đã chạy ít nhất 2 lần (bấm Chạy khi chưa xếp khối nào thì không tính). |
 | `thoiGianToiDa` | không | Giây tối đa cho một lượt chạy, hết giờ thì dừng và tính chưa đạt. Mặc định 90. |
 | `vatThe` | không | Vật thể thêm vào sân riêng cho bài này (tường ngăn, khối hộp…), theo định dạng `objects` của GEARS (xem tệp sân). Vật thể có `"physicsOptions": "fixed"` được tính là tường. |
 | `maBatDau` | không | Chương trình khối mở sẵn (XML của Blockly), dùng cho bài "sửa lỗi chương trình". |
@@ -75,6 +75,43 @@ Bài mẫu đầy đủ: [`thu-thach/01-di-chuyen/01-tien-toi-o-dich.json`](../p
 | `tuSang` (trong từng mục `vatThe` là mô hình) | không | Số từ 0 đến 1: mô hình `.glb` màu tối tự sáng thêm chừng đó. |
 | `sieuAmThayHop` | không | `true`: siêu âm thấy hộp bao của các mô hình (xe hơi…) thay cho vỏ cong của chúng, vì vỏ cong làm lệch tiếng vọng. |
 | `anhBai` | không cần | Trường cũ. Ảnh thẻ của bài nay nằm ở `san-robot-ao/anh-bai/<chặng>/<bài>.jpg`, trang chọn bài tự lấy theo mã bài. Chụp bằng `node scripts/san/chup-thumb-bai.js <bài>` (xe của code mẫu trên sân của bài, máy quay tự đặt); muốn đổi góc thì ghi một dòng vào tệp riêng `scripts/san/goc-chup/<tên>.json`, các trường ghi ở đầu script. |
+
+## 3b. Viết gợi ý ba mức
+
+Mỗi bài có đúng ba gợi ý. Đọc hết cả ba, học sinh biết phải nghĩ gì tiếp, nhưng vẫn phải tự ráp chương trình.
+
+| Mức | Viết gì | `moSauLanThu` |
+|---|---|---|
+| 1 | Câu hỏi gợi mở về hiện tượng hoặc nguyên lí, gắn với việc các em làm được bằng tay, bằng chân hay trên giấy. | không ghi (mở ngay) |
+| 2 | Tả việc robot cần làm hoặc cần biết, rồi hỏi một câu để học sinh tự chọn cách làm. | 2 |
+| 3 | Chỉ vào chỗ hay kẹt nhất: dấu hiệu nhìn thấy trên sân, cách tự đo hoặc tự kiểm tra để tìm ra lỗi. | 4 |
+
+Số lần chạy trong bảng là mặc định, bài dài có thể tăng lên. Bấm Chạy khi chưa xếp khối nào dưới khối "khi bắt đầu" thì không tính.
+
+**Không viết:**
+
+- Tên khối theo đúng chữ ghi trên khối. Học sinh hay dò khối theo chữ mà chưa hiểu khối làm gì. Viết "robot vừa chạy vừa canh xem tường còn xa bao nhiêu", đừng viết "chờ đến khi khoảng cách < 20".
+- Dãy lệnh theo thứ tự, kể cả khi chia nhỏ ra nhiều gợi ý.
+- Con số hay công thức là đáp án của bài. Số đã có trong đề thì nhắc lại được. Số cần tìm thì chỉ cách đo hoặc cách tính.
+- Chữ "lời giải", "code mẫu", "chương trình mẫu".
+
+**Tự kiểm:** đóng vai người chép, chỉ ráp đúng những khối và con số mà ba gợi ý viết ra. Qua được bài thì phải viết lại. `nguyenLi` và `deBai` cũng kiểm như vậy, vì học sinh đọc được hai phần đó trước khi chạy lần nào: `nguyenLi` giải thích vì sao, không kể lại chương trình.
+
+Ví dụ (bài "Dừng cách tường 20 cm"):
+
+```json
+"goiY": [
+  "Bạn bịt mắt đi về phía tường, có người đọc to khoảng cách còn lại. Nghe tới đâu thì bạn dừng? Robot nghe con số đó từ cảm biến nào?",
+  {
+    "noiDung": "Robot vừa chạy vừa canh **một con số**: tường còn xa bao nhiêu. Càng gần tường, số đó tăng hay giảm? Tới lúc nào thì robot thôi canh, và lúc đó nó phải làm gì?",
+    "moSauLanThu": 2
+  },
+  {
+    "noiDung": "Robot đứng yên rồi mà số đo vẫn nhỏ hơn 20? Lấy 20 trừ số đo đó, bạn được quãng robot trôi thêm vì **quán tính**. Muốn trôi ít hơn thì đổi con số nào? Muốn bù cho quãng trôi thì đổi con số nào?",
+    "moSauLanThu": 4
+  }
+]
+```
 
 ## 4. Điều kiện và cách chấm sao
 
@@ -212,5 +249,6 @@ Trong `localStorage` của trình duyệt: `sanRobotAo.tienDo.v1` (sao, thời g
 - [ ] Tệp JSON hợp lệ (`python -m json.tool tep.json`).
 - [ ] Mở bài, đọc đề: không lỗi, vùng hiện đúng chỗ, robot xuất phát đúng ô và đúng hướng.
 - [ ] Chạy một lời giải đúng: được 3 sao. Chạy một lời giải sai: thông báo chưa đạt có lí do dễ hiểu.
-- [ ] Gợi ý cuối đủ để học sinh yếu làm được, gợi ý đầu không lộ đáp án.
+- [ ] Gợi ý viết theo mục 3b: chỉ ráp những gì ba gợi ý viết ra thì không qua được bài. `nguyenLi` và `deBai` cũng không kể trọn chương trình.
+- [ ] Con số nêu trong gợi ý, `deBai`, `nguyenLi` đúng với xe hiện tại (chạy thử, đừng chép từ bài cũ).
 - [ ] Không dùng tên, logo hay hình ảnh của VEX.

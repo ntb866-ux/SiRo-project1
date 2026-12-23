@@ -148,7 +148,7 @@ Vì vậy khi thêm một bài cần cảm biến:
 3. **Sao chép một bài gần giống** làm khung, đổi `tieuDe`, `viTriBatDau`, `vung`, `deBai`.
 4. **Khai báo vùng** (`vung`): đích, vùng cấm, điểm kiểm tra. Điểm kiểm tra dùng `"an": true` nếu không muốn vẽ ra sân.
 5. **Viết `mucTieu` và `sao`** theo mục 2 và 3 ở trên. `moTa` ngắn, đọc to lên là học sinh hiểu.
-6. **Viết `nguyenLi` và `goiY`**: nguyên lí một đoạn, rồi giải thích đơn giản cho học sinh; gợi ý đi từ nhẹ tới gần đáp án (dùng `moSauLanThu` để khóa gợi ý cuối).
+6. **Viết `nguyenLi` và `goiY`**: nguyên lí một đoạn, rồi giải thích đơn giản cho học sinh; gợi ý có ba mức, không mức nào chứa lời giải (cách viết: mục 3b của [huong-dan-them-bai.md](huong-dan-them-bai.md)).
 7. **Ghi `"thuTu"`** trong tệp bài để xếp đúng chỗ trong chặng (không có tệp mục lục chung, xem [huong-dan-them-bai.md](huong-dan-them-bai.md) mục 6).
 8. **Viết code mẫu** (và xe nếu cần cảm biến) trong `code-mau/`.
 9. **Chạy kiểm tra**: mở bài kiểm tra bằng tay một lời giải đúng (3 sao) và một lời giải sai (không sao, lí do dễ hiểu). Chạy tự động:

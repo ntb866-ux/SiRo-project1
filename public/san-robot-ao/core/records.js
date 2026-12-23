@@ -51,9 +51,11 @@ SRA.tienDo = new function() {
 
   // Ghi một lượt chạy. Giữ kết quả tốt nhất: số sao cao nhất, từng sao đã từng đạt,
   // thời gian ngắn nhất và số khối ít nhất trong các lượt hoàn thành.
+  // Chưa xếp khối nào mà bấm Chạy thì không tính vào số lần chạy (số này mở khóa gợi ý).
+  // soKhoi là null khi viết Python: vẫn tính.
   this.ghiLuotChay = function(id, kq) {
     return capNhat(id, function(ban) {
-      ban.soLanChay = (ban.soLanChay || 0) + 1;
+      if (kq.soKhoi !== 0) ban.soLanChay = (ban.soLanChay || 0) + 1;
       if (!kq.hoanThanh) return;
       ban.saoDat = (ban.saoDat || [false, false, false]).map((d, i) => d || !!kq.saoDat[i]);
       ban.sao = Math.max(ban.sao || 0, kq.sao);
