@@ -1767,11 +1767,11 @@ khi bắt đầu
     chờ đến khi (góc quay > 45)
     đặt tốc độ 10 %
     quay phải mãi
-    chờ đến khi (góc quay > 88)
+    chờ đến khi (góc quay > 87)
     dừng lại
 ```
 
-Đặt góc về 0, quay nhanh tới 45°, rồi quay chậm tới 88° và dừng: quay chậm thì quán tính nhỏ, xe dừng gần đúng 90° trên sân trơn.
+Đặt góc về 0, quay nhanh tới 45°, rồi quay chậm tới 87° và dừng: quay chậm thì quán tính nhỏ, xe dừng gần đúng 90° trên sân trơn.
 
 ### Giữ hướng khi bị đẩy lệch
 
@@ -3693,14 +3693,14 @@ khi bắt đầu
         quay tới (đích)
         đi tới 36 cm
         quay động cơ C tới 80 độ, tốc độ 50 %
-        đi lùi 36 cm
+        đi lùi 35,5 cm
         thay đổi kệ thêm 60
     định nghĩa khối quay tới (n)
         quay phải (n - hướng) độ
         đặt hướng = n
 ```
 
-Biến "kệ" là hướng của món đang lấy, "đích" là hướng của nơi nhận, "hướng" là hướng xe đang nhìn. Khối "quay tới" quay phải n − hướng độ, số âm thì xe quay trái.
+Biến "kệ" là hướng của món đang lấy, "đích" là hướng của nơi nhận, "hướng" là hướng xe đang nhìn. Khối "quay tới" quay phải n − hướng độ, số âm thì xe quay trái. Đẩy một món tới nơi thì xe đi hụt khoảng nửa cm, nên lúc về chỉ lùi 35,5 để hụt không cộng dồn qua ba món.
 
 ### Gieo cây theo dữ liệu đất
 
@@ -4787,9 +4787,9 @@ khi bắt đầu
             nếu (ngang = 0) thì
                 đi lùi 14 cm
             không thì
-                đi tới 9 cm
+                đi tới 10 cm
                 quay động cơ C tới 0 độ, tốc độ 50 %
-                đi lùi 23 cm
+                đi lùi 24 cm
                 giao mẫu
             quay phải 180 độ
             đặt bên = (-1 * bên)
@@ -5681,7 +5681,7 @@ Xe đi một mạch từ trái sang phải: đẩy nắp hầm, lặp ba lần �
 
 ### Hai dấu xanh: quay đầu!
 
-`18-robocup-junior/01-hai-dau-xanh-quay-dau` · sân `rcj-duong-cut` · code mẫu đạt **3 sao** · 34 khối
+`18-robocup-junior/01-hai-dau-xanh-quay-dau` · sân `rcj-duong-cut` · code mẫu đạt **3 sao** · 35 khối
 
 **Xe: Xe dò line cứu hộ: 2 mắt dò line, 2 cảm biến màu.** mắt dò line dưới mũi (x = -2 cm); mắt dò line dưới mũi (x = 2 cm); cảm biến màu dưới gầm (x = -3,5, z = 9 cm); cảm biến màu dưới gầm (x = 3,5, z = 9 cm); con quay trên nắp.
 
@@ -5691,6 +5691,7 @@ Hai mắt dò line ở mũi cách nhau 4 cm, kẹp vạch 2 cm. Hai cảm biến
 khi bắt đầu
     lặp đến khi (mắt cổng 7 thấy RED hoặc mắt cổng 8 thấy RED)
         nếu (độ sáng trái < 50) và (độ sáng phải < 50) thì
+            dừng lại
             nếu mắt cổng 7 thấy GREEN và mắt cổng 8 thấy GREEN thì
                 quay phải 180 độ
             không thì
@@ -5705,16 +5706,16 @@ khi bắt đầu
                         đi tới 10 cm
         không thì
             nếu (độ sáng trái < 50) thì
-                chạy bánh trái -12 % bánh phải 25 %
+                chạy bánh trái 5 % bánh phải 20 %
             không thì
                 nếu (độ sáng phải < 50) thì
-                    chạy bánh trái 25 % bánh phải -12 %
+                    chạy bánh trái 20 % bánh phải 5 %
                 không thì
-                    chạy bánh trái 20 % bánh phải 20 %
+                    chạy bánh trái 15 % bánh phải 15 %
     dừng lại
 ```
 
-Dò line bằng hai mắt. Tới ngã tư thì hỏi "cả hai bên đều có dấu xanh?" trước tiên. Quay đầu xong xe dò line ngược về ngã tư dưới và đọc dấu dành cho chiều đi xuống.
+Dò line bằng hai mắt. Tới ngã tư thì hỏi "cả hai bên đều có dấu xanh?" trước tiên. Quay đầu xong xe dò line ngược về ngã tư dưới và đọc dấu dành cho chiều đi xuống. Gặp ngã tư thì dừng trước rồi mới đọc dấu, để xe không trôi qua dấu trong lúc đọc. Khi chỉ một mắt thấy đen thì bẻ lái nhẹ (bánh trong vẫn lăn tới), để ngay sau đó mắt kia cũng gặp ngã tư và hai cảm biến màu còn nằm trên dấu.
 
 ### Tìm lối ra khỏi phòng cứu nạn
 
