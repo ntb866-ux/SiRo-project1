@@ -1,7 +1,7 @@
 {
   "cauHoi": [
     {
-      "hoi": "Xe đang nhìn hướng 60°, muốn nhìn hướng 90°. Phải quay thế nào?",
+      "hoi": "Hướng bắc là 0°, hướng đông là 90°. Xe đang nhìn hướng 60°, muốn nhìn hướng 90°. Phải quay thế nào?",
       "dung": "Quay phải 30°",
       "sai": [
         "Quay phải 90°",

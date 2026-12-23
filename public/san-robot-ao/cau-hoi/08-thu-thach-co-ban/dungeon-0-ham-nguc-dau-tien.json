@@ -11,7 +11,7 @@
       "viSao": "Lập kế hoạch bằng lời hoặc hình vẽ trước giúp bạn biết cần mấy đoạn, mấy lần quay. Viết khối chỉ còn là dịch kế hoạch đó sang lệnh."
     },
     {
-      "hoi": "Đường đi có 4 đoạn thẳng nối nhau bằng các góc vuông. Robot cần quay mấy lần?",
+      "hoi": "Robot đã nhìn sẵn dọc theo đoạn đầu. Đường đi có 4 đoạn thẳng nối nhau bằng các góc vuông. Robot cần quay mấy lần?",
       "dung": "3 lần",
       "sai": [
         "4 lần",
