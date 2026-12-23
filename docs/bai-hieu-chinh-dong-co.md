@@ -36,7 +36,7 @@ Mỗi bài chỉ bật những dòng cần cho bài đó.
 
 > Nói với học sinh lớp 6: bánh xe như cái thước cuộn tròn. Lăn một vòng là "in" xuống sàn một đoạn dài bằng vòng ngoài của bánh. Xe đạp trẻ con và xe đạp người lớn đạp cùng nhịp, xe bánh to đi nhanh hơn.
 
-**2. Góc quay của thân xe phụ thuộc khoảng cách hai bánh.** Xe quay tại chỗ thì hai bánh lăn trên một đường tròn có đường kính bằng khoảng cách hai bánh b. Muốn thân xe quay góc θ, mỗi bánh lăn cung s = π × b × θ / 360°. Đổi ra góc bánh: **góc bánh = θ × b / d**. Robot chuẩn có b = 16 cm, d = 6,37 cm, nên quay 90° cần 226° góc bánh (0,63 vòng). Thân xe rộng hơn (b lớn) thì bánh phải quay nhiều hơn cho cùng một góc. Khi hai bánh chạy chênh tốc độ Δv, thân xe quay với tốc độ góc Δv / b: đó là lí do xe có một motor yếu đi cong.
+**2. Góc quay của thân xe phụ thuộc khoảng cách hai bánh.** Xe quay tại chỗ thì hai bánh lăn trên một đường tròn có đường kính bằng khoảng cách hai bánh b. Muốn thân xe quay góc θ, mỗi bánh lăn cung s = π × b × θ / 360°. Đổi ra góc bánh: **góc bánh = θ × b / d**. Robot chuẩn có b = 11,4 cm, d = 6,37 cm, nên quay 90° cần 161° góc bánh (0,45 vòng). Thân xe rộng hơn (b lớn) thì bánh phải quay nhiều hơn cho cùng một góc. Khi hai bánh chạy chênh tốc độ Δv, thân xe quay với tốc độ góc Δv / b: đó là lí do xe có một motor yếu đi cong.
 
 > Nói với học sinh: hai bạn khoác vai nhau xoay tại chỗ. Đứng càng xa nhau thì mỗi bạn phải bước càng nhiều mới xoay được một góc vuông.
 
@@ -49,7 +49,7 @@ Mỗi bài chỉ bật những dòng cần cho bài đó.
 | # | Mã bài | Bài | Robot | Đáp án sau khi hiệu chỉnh |
 |---|---|---|---|---|
 | 1 | `03-hieu-chinh/01-chu-vi-banh` | Một vòng bánh đi bao xa? | chuẩn (C = 20 cm) | quay bánh 4,5 vòng |
-| 2 | `03-hieu-chinh/02-quay-goc-vuong` | Quay đúng một góc vuông | chuẩn | trái 230°, phải −230°, rồi 3 vòng |
+| 2 | `03-hieu-chinh/02-quay-goc-vuong` | Quay đúng một góc vuông | chuẩn | trái 161°, phải −161°, rồi 3 vòng |
 | 3 | `03-hieu-chinh/03-banh-to-banh-nho` | Bánh to, bánh nhỏ | bánh to (C = 30), bánh nhỏ (C = 15) | 2 vòng và 4 vòng |
 | 4 | `03-hieu-chinh/04-bu-motor-lech` | Xe bị lệch: bù cho motor yếu | motor lệch (bánh phải yếu 8 %) | trái 50 %, phải 54,3 % trong 3,5 giây |
 | 5 | `03-hieu-chinh/05-mot-met-bon-giay` | Đi 1 mét trong đúng 4 giây | chuẩn | hai bánh 44 % trong 4 giây |
@@ -61,7 +61,7 @@ Chạy chương trình mở sẵn (1 vòng), bảng số đo báo "Đi tới đ�
 Hoạt động ngoài máy: lăn một cái nắp chai có chấm bút trên tờ giấy, đo đoạn giữa hai vết chấm, so với π × đường kính.
 
 ### Bài 2. Quay đúng một góc vuông
-Chương trình mở sẵn cho mỗi bánh quay 90°: thân xe chỉ quay khoảng 33°, robot đi chệch khỏi ô đích. Đây là chỗ dạy **góc bánh khác góc thân xe** (nguyên lí 2). Tính theo lí thuyết được 226°; chạy thử thì thân xe quay khoảng 87–88° vì lúc quay tại chỗ bánh bị trượt ngang một chút (bi tự do và thân xe cản lại). **Hiệu chỉnh** lên khoảng 230° thì được 89–91°. Ngưỡng sao: sao 2 cần 90° ± 5°, sao 3 cần 90° ± 3° và dừng giữa ô (lệch ngang dưới 5 cm). Lời giải lí thuyết thường đã đủ 2–3 sao; điều quan trọng là học sinh thấy công thức cho con số gần đúng và dùng bảng số đo để chỉnh.
+Chương trình mở sẵn cho mỗi bánh quay 90°: thân xe chỉ quay khoảng 50°, robot đi chệch khỏi ô đích. Đây là chỗ dạy **góc bánh khác góc thân xe** (nguyên lí 2). Tính theo lí thuyết được 161°; chạy thử thì thân xe quay khoảng 90°. Học sinh nào dò bằng cách thử thì **hiệu chỉnh** dần: 155° cho khoảng 86°, 165° cho khoảng 92°. Ngưỡng sao: sao 2 cần 90° ± 5°, sao 3 cần 90° ± 3° và dừng giữa ô (lệch ngang dưới 5 cm). Lời giải lí thuyết thường đã đủ 2–3 sao; điều quan trọng là học sinh thấy công thức cho con số gần đúng và dùng bảng số đo để chỉnh.
 Lưu ý: giả lập dao động khoảng ±1,5° giữa các lần chạy cùng một chương trình (bánh trượt không hoàn toàn giống nhau). Đây cũng là chuyện thật: hãy cho học sinh chạy 3 lần và lấy trung bình trước khi chỉnh.
 Câu hỏi thảo luận: sai 5° thì sau 60 cm lệch bao nhiêu? (khoảng 5 cm; nguyên lí 3). Robot thật thường sai nhiều hơn giả lập vì sàn, bánh và motor không đều.
 

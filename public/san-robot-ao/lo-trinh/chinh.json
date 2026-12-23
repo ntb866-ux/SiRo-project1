@@ -14,6 +14,7 @@
       "tenEn": "Unit 1 · Getting started",
       "buoi": [
         {
+          "ma": "lam-quen-robot",
           "ten": "Làm quen với robot",
           "tenEn": "Meet the robot",
           "mucTieu": "Cho robot đi thẳng và rẽ đúng số đo. Biết robot làm theo thứ tự các khối, từ trên xuống.",
@@ -29,6 +30,7 @@
       "tenEn": "Unit 2 · Programming the brain",
       "buoi": [
         {
+          "ma": "chuoi-lenh-am-thanh-den",
           "ten": "Chuỗi lệnh, âm thanh và đèn",
           "tenEn": "Sequences, sound and light",
           "mucTieu": "Ghép lệnh quay, kêu, sáng đèn và chờ thành một chuỗi đúng nhịp.",
@@ -46,6 +48,7 @@
       "tenEn": "Unit 3 · Robot movement",
       "buoi": [
         {
+          "ma": "vong-banh-ra-xentimet",
           "ten": "Đi thẳng: từ vòng bánh ra xentimét",
           "tenEn": "Moving forward: wheel turns to centimetres",
           "mucTieu": "Đổi số vòng bánh thành quãng đường và chia một chuyến đi dài thành từng chặng.",
@@ -55,6 +58,7 @@
           ]
         },
         {
+          "ma": "lap-ke-hoach",
           "ten": "Lập kế hoạch trước khi viết lệnh",
           "tenEn": "Plan before you program",
           "mucTieu": "Vẽ đường đi, tách thành đoạn thẳng và góc quay, rồi mới kéo khối.",
@@ -64,6 +68,7 @@
           ]
         },
         {
+          "ma": "goc-va-huong",
           "ten": "Quay theo góc, quay theo hướng",
           "tenEn": "Turn by angle, turn to heading",
           "mucTieu": "Hiệu chỉnh góc quay của xe. Phân biệt góc tương đối (quay phải 90°) với hướng tuyệt đối (nhìn về bắc).",
@@ -73,6 +78,7 @@
           ]
         },
         {
+          "ma": "tay-nang-nam-cham",
           "ten": "Tay nâng và nam châm",
           "tenEn": "Arm and magnet",
           "mucTieu": "Điều khiển động cơ nâng hạ và nam châm điện, sắp đúng thứ tự lấy và thả hàng.",
@@ -82,6 +88,7 @@
           ]
         },
         {
+          "ma": "giao-hang-ba-be",
           "ten": "Thử thách chương 3: giao hàng",
           "tenEn": "Unit 3 challenge: deliveries",
           "mucTieu": "Kết hợp đi, quay và nâng hạ để giao ba thùng lên ba bệ cao thấp khác nhau.",
@@ -96,6 +103,7 @@
       "tenEn": "Unit 4 · Digital sensors",
       "buoi": [
         {
+          "ma": "cho-cham-cho-bam",
           "ten": "Chờ chạm, chờ bấm",
           "tenEn": "Wait until touched or pressed",
           "mucTieu": "Dùng khối \"chờ đến khi\" với tín hiệu chỉ có hai trạng thái: có hoặc không.",
@@ -105,6 +113,7 @@
           ]
         },
         {
+          "ma": "robot-hut-bui",
           "ten": "Thử thách chương 4: robot hút bụi",
           "tenEn": "Unit 4 challenge: vacuum",
           "mucTieu": "Cho robot tự phủ kín phòng khi không biết trước kích thước phòng.",
@@ -122,6 +131,7 @@
       "tenEn": "Unit 5 · Analog sensors",
       "buoi": [
         {
+          "ma": "do-khoang-cach-sieu-am",
           "ten": "Đo khoảng cách bằng siêu âm",
           "tenEn": "Measure distance with ultrasound",
           "mucTieu": "Dừng theo số đo khoảng cách và dùng số đo đó trong phép tính.",
@@ -131,6 +141,7 @@
           ]
         },
         {
+          "ma": "do-sang-mau-nguong",
           "ten": "Độ sáng, màu sắc và ngưỡng",
           "tenEn": "Brightness, colour and thresholds",
           "mucTieu": "Chọn ngưỡng để phân biệt sáng với tối, chờ đến khi thấy đúng màu.",
@@ -140,6 +151,7 @@
           ]
         },
         {
+          "ma": "khao-sat-toa-nha-sap",
           "ten": "Thử thách chương 5: khảo sát tòa nhà sập",
           "tenEn": "Unit 5 challenge: collapsed buildings",
           "mucTieu": "Tới gần ba tòa nhà ở khoảng cách không biết trước mà không chạm.",
@@ -154,6 +166,7 @@
       "tenEn": "Unit 6 · Loops",
       "buoi": [
         {
+          "ma": "lap-mot-so-lan",
           "ten": "Lặp lại một số lần",
           "tenEn": "Repeat a number of times",
           "mucTieu": "Tìm phần lặp lại trong đường đi và viết nó một lần.",
@@ -163,6 +176,7 @@
           ]
         },
         {
+          "ma": "khoi-cua-toi",
           "ten": "Khối của tôi và tham số",
           "tenEn": "My Blocks with parameters",
           "mucTieu": "Dạy robot một lệnh mới, dùng lại ở nhiều chỗ, thay đổi được bằng con số đưa vào.",
@@ -175,6 +189,7 @@
           ]
         },
         {
+          "ma": "lap-theo-cam-bien",
           "ten": "Lặp theo cảm biến. Thử thách chương 6",
           "tenEn": "Sensor loops. Unit 6 challenge",
           "mucTieu": "Đếm bằng biến và cảm biến, rồi lấy đủ ba mẫu băng ở chỗ không biết trước.",
@@ -190,6 +205,7 @@
       "tenEn": "Unit 7 · Discrete decisions",
       "buoi": [
         {
+          "ma": "neu-thi-khong-thi",
           "ten": "Nếu … thì … không thì",
           "tenEn": "If … then … else",
           "mucTieu": "Cho robot chọn một trong hai, rồi một trong ba cách làm theo màu.",
@@ -199,6 +215,7 @@
           ]
         },
         {
+          "ma": "quyet-dinh-lap-lai",
           "ten": "Quyết định lặp lại",
           "tenEn": "Looped decisions",
           "mucTieu": "Đặt khối nếu vào trong vòng lặp để một luật dùng cho nhiều ngã rẽ.",
@@ -208,6 +225,7 @@
           ]
         },
         {
+          "ma": "vua-di-vua-hoi",
           "ten": "Vừa đi vừa hỏi cảm biến",
           "tenEn": "Keep asking the sensors",
           "mucTieu": "Ghép chờ màu, rẽ nhánh và lặp đến khi có dấu hiệu dừng.",
@@ -217,6 +235,7 @@
           ]
         },
         {
+          "ma": "me-cung-long-nhau",
           "ten": "Quyết định lồng nhau: mê cung",
           "tenEn": "Nested decisions: mazes",
           "mucTieu": "Dùng quy tắc bàn tay phải để tự tìm lối ra.",
@@ -228,6 +247,7 @@
           ]
         },
         {
+          "ma": "don-duong",
           "ten": "Thử thách chương 7: dọn đường",
           "tenEn": "Unit 7 challenge: clear the road",
           "mucTieu": "Đọc màu từng thùng rồi đẩy sang đúng bên.",
@@ -242,6 +262,7 @@
       "tenEn": "Unit 8 · Capstone: underground expedition",
       "buoi": [
         {
+          "ma": "ve-ban-do",
           "ten": "Dự án, phần 1: vẽ bản đồ",
           "tenEn": "Capstone part 1: mapping",
           "mucTieu": "Quét khoảng cách theo từng hướng để vẽ bản đồ căn phòng tối.",
@@ -250,6 +271,7 @@
           ]
         },
         {
+          "ma": "vao-hang",
           "ten": "Dự án, phần 2: vào hang",
           "tenEn": "Capstone part 2: into the cave",
           "mucTieu": "Chia nhiệm vụ lớn thành ba phần, làm và thử từng phần.",
@@ -264,6 +286,7 @@
       "tenEn": "Unit 9 · Continuous decisions",
       "buoi": [
         {
+          "ma": "lam-viec-canh-nguoi",
           "ten": "Robot làm việc cạnh người và xe khác",
           "tenEn": "Working beside people and vehicles",
           "mucTieu": "Vừa chạy vừa canh vật phía trước, chỉnh tốc độ theo khoảng cách.",
@@ -273,6 +296,7 @@
           ]
         },
         {
+          "ma": "do-line",
           "ten": "Dò line",
           "tenEn": "Line tracking",
           "mucTieu": "Đo, so sánh, sửa hướng, rồi đo lại: điều khiển có phản hồi.",
@@ -282,6 +306,7 @@
           ]
         },
         {
+          "ma": "do-line-tron-vong",
           "ten": "Dò line trọn một vòng",
           "tenEn": "One full lap",
           "mucTieu": "Nhận ra vạch xuất phát để dừng sau đúng một vòng.",
@@ -290,6 +315,7 @@
           ]
         },
         {
+          "ma": "do-line-qua-vat-can",
           "ten": "Thử thách chương 9: dò line qua vật cản",
           "tenEn": "Unit 9 challenge: line tracking with obstacles",
           "mucTieu": "Ưu tiên tránh vật cản, rồi tự tìm lại đường.",

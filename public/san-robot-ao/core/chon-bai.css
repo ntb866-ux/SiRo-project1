@@ -55,6 +55,7 @@ footer a { color: var(--chinh); }
 .buoi { margin: 14px 0 22px; scroll-margin-top: 12px; }
 .buoi h3 { margin: 0; font-size: 18px; }
 .xong-buoi { color: var(--phu); font-size: 14px; white-space: nowrap; }
+.phieu-day { margin-left: auto; color: var(--chinh); white-space: nowrap; }
 .nhan-them { color: var(--phu); font-size: 13px; }
 .nguon { color: var(--phu); font-size: 14px; max-width: 760px; margin-top: 28px; }
 .nguon a { color: var(--chinh); }

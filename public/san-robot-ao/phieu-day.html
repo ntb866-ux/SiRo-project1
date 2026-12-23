@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Phiếu dạy · Sân Robot Ảo</title>
+  <link rel="icon" href="../favicon-32.png">
+  <link rel="stylesheet" href="core/phieu-day.css?v=1">
+</head>
+<body>
+  <!--
+    Sân Robot Ảo – phiếu dạy cho giáo viên, mỗi buổi trong lộ trình một trang A4.
+    Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+  -->
+  <nav class="thanh">
+    <a href="index.html?xem=buoi&amp;giaoVien=1" id="ve">← Các buổi học</a>
+    <label>Buổi <select id="chonBuoi"></select></label>
+    <span class="chuyen">
+      <a id="truoc">Buổi trước</a>
+      <a id="sau">Buổi sau</a>
+    </span>
+    <button type="button" id="nutIn">In phiếu này</button>
+  </nav>
+  <main id="phieu"><p class="dang-tai">Đang tải phiếu dạy…</p></main>
+  <script src="core/lo-trinh.js?v=1"></script>
+  <script src="core/phieu-day.js?v=1"></script>
+</body>
+</html>
