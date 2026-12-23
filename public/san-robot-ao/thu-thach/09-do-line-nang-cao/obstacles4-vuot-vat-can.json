@@ -656,7 +656,7 @@
       "moSauLanThu": 1
     },
     {
-      "noiDung": "Đoạn chéo: siêu âm không thấy góc khối D khi xe đi chéo vào. Cách làm của code mẫu: tới khối C thì **quay trái 90°** (mặt hướng về tường trái), **chạy lùi** cho đến khi siêu âm đọc **trên 79 cm** (lúc đó xe đứng ngay trên khối D). Quay ngay mặt xuống thì mũi xe quét vào khối D, nên trước hết **quay phải 90°** (mặt hướng lên) và **chạy tới** cho đến khi siêu âm đọc **dưới 34 cm** (đủ xa khối D), rồi **quay phải 180°** và **chạy tới** cho đến khi siêu âm đọc **dưới 8 cm**. Giờ khối D ở ngay trước mũi, mặt trên của nó vuông góc với tia đo.",
+      "noiDung": "Đoạn chéo: siêu âm không thấy góc khối D khi xe đi chéo vào. Một cách làm: tới khối C thì **quay trái 90°** (mặt hướng về tường trái), **chạy lùi** cho đến khi siêu âm đọc **trên 79 cm** (lúc đó xe đứng ngay trên khối D). Quay ngay mặt xuống thì mũi xe quét vào khối D, nên trước hết **quay phải 90°** (mặt hướng lên) và **chạy tới** cho đến khi siêu âm đọc **dưới 34 cm** (đủ xa khối D), rồi **quay phải 180°** và **chạy tới** cho đến khi siêu âm đọc **dưới 8 cm**. Giờ khối D ở ngay trước mũi, mặt trên của nó vuông góc với tia đo.",
       "moSauLanThu": 2
     },
     {

@@ -154,6 +154,16 @@ body.sra-dang-chia .panels > .panel { pointer-events: none; }
 #sraKhung .sra-code-mau h2 { margin-top: 8px; }
 #sraKhung .sra-code-mau.dang-dung { background: #ecfdf3; border-left: solid 4px var(--sra-dat); }
 #sraKhung .sra-code-mau details { background: #fff; margin-top: 6px; }
+
+/* Mục "Khối cần dùng" (khoi-can-dung.js) */
+#sraKhung .sra-khoi-can-dung h3 { font-size: 14px; margin: 10px 0 4px; }
+.sra-khoi-hang { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: flex-start; }
+.sra-khoi-hang button { padding: 2px; border: 0; border-radius: 8px; background: none; cursor: grab; touch-action: pan-y; max-width: 100%; }
+.sra-khoi-hang button:hover { background: #e5edff; }
+.sra-khoi-hang button:focus-visible { outline: solid 2px var(--sra-chinh); }
+.sra-khoi-hang svg { display: block; position: static; max-width: 100%; height: auto; background: none; pointer-events: none; }
+.sra-khoi-bay { position: fixed; z-index: 1000; pointer-events: none; opacity: .85; }
+.sra-khoi-bay svg { max-width: none; }
 body.sra-xe-mau #sraKhung .sra-chon-robot { display: none; }
 
 /* Nút trên xe, bấm được lúc chương trình đang chạy (core/nut-bam.js) */

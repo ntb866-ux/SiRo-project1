@@ -16,7 +16,7 @@ const BAI = process.argv.slice(2).length ? process.argv.slice(2)
     if (!fs.existsSync(tep)) { console.log(id + ': không có code mẫu, bỏ qua'); continue; }
     const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
     page.on('pageerror', (e) => console.log('  Lỗi trang:', e.message));
-    await page.goto(URL + '?baiTap=' + id);
+    await page.goto(URL + '?baiTap=' + id + '&giaoVien=1');
     await page.waitForFunction(() => window.SRA && SRA.daSanSang, null, { timeout: 90000 });
     await page.evaluate(() => { $('.dialogScreen').remove(); });
     await page.waitForTimeout(2000);
@@ -29,6 +29,7 @@ const BAI = process.argv.slice(2).length ? process.argv.slice(2)
     });
     await page.waitForTimeout(3000);
     const truoc = await page.evaluate(() => robot.sraBanLap.camBien.map((c) => c.cong + ':' + c.loai).join(' '));
+    await page.click('.sra-giao-vien summary');
     await page.click('.sra-nap-code-mau');
     await page.waitForFunction(() => blockly.workspace.getAllBlocks().length > 1, null, { timeout: 30000 });
     await page.waitForTimeout(1500);
