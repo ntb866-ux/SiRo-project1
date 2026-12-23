@@ -224,7 +224,7 @@ function xml(ds) {
     // Khung nhìn nhỏ để trình duyệt không màn hình vẫn chạy đủ 60 khung hình/giây
     const page = await browser.newPage({ viewport: { width: 480, height: 360 } });
     page.on('pageerror', (e) => console.log('  Lỗi trang:', e.message));
-    await page.goto(URL + '?baiTap=' + ma + ROBOT);
+    await page.goto(URL + '?baiTap=' + ma + ROBOT + '&chonXe=0');
     await page.waitForFunction(() => window.SRA && SRA.daSanSang, null, { timeout: 90000 });
     await page.evaluate(() => { $('.dialogScreen').remove(); $('#navSim').click(); });
     // Đợi GEARS nạp xong chương trình mở đầu, kẻo nó chèn vào sau khi ta đã nạp lời giải
