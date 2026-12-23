@@ -1,0 +1,809 @@
+{
+  "tieuDe": "Đẩy hàng cấm vào hộp cách li",
+  "tieuDeEn": "Push banned goods into the isolation box",
+  "thuTu": 30,
+  "nguonGoc": "Lấy ý từ một nhiệm vụ bảng R2 của cuộc thi Sáng tạo Robotics toàn quốc 2026. Đề bài, sân và luật chấm tự viết.",
+  "san": "str-hop-cach-li",
+  "anhBai": "san/str-hop-cach-li/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": -70,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "box",
+      "position": [
+        -79,
+        83,
+        4.0
+      ],
+      "size": [
+        1.6,
+        18,
+        8
+      ],
+      "color": "#94A3B8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -61,
+        83,
+        4.0
+      ],
+      "size": [
+        1.6,
+        18,
+        8
+      ],
+      "color": "#94A3B8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -70,
+        92.8,
+        4.0
+      ],
+      "size": [
+        19.6,
+        1.6,
+        8
+      ],
+      "color": "#94A3B8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -29,
+        83,
+        4.0
+      ],
+      "size": [
+        1.6,
+        18,
+        8
+      ],
+      "color": "#94A3B8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -11,
+        83,
+        4.0
+      ],
+      "size": [
+        1.6,
+        18,
+        8
+      ],
+      "color": "#94A3B8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        -20,
+        92.8,
+        4.0
+      ],
+      "size": [
+        19.6,
+        1.6,
+        8
+      ],
+      "color": "#94A3B8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        21,
+        83,
+        4.0
+      ],
+      "size": [
+        1.6,
+        18,
+        8
+      ],
+      "color": "#94A3B8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        39,
+        83,
+        4.0
+      ],
+      "size": [
+        1.6,
+        18,
+        8
+      ],
+      "color": "#94A3B8",
+      "physicsOptions": "fixed"
+    },
+    {
+      "type": "box",
+      "position": [
+        30,
+        92.8,
+        4.0
+      ],
+      "size": [
+        19.6,
+        1.6,
+        8
+      ],
+      "color": "#94A3B8",
+      "physicsOptions": "fixed"
+    }
+  ],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -70,
+            41,
+            3.25
+          ],
+          "size": [
+            5,
+            32,
+            6.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "gậy 1",
+          "tenEn": "rod 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -20,
+            41,
+            3.25
+          ],
+          "size": [
+            5,
+            32,
+            6.5
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "gậy 2",
+          "tenEn": "rod 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            41,
+            3.25
+          ],
+          "size": [
+            5,
+            32,
+            6.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "gậy 3",
+          "tenEn": "rod 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            -70,
+            60,
+            3.0
+          ],
+          "size": [
+            5,
+            5,
+            6
+          ],
+          "color": "#7F1D1D",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "món hàng 1",
+          "tenEn": "item 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -20,
+            60,
+            3.0
+          ],
+          "size": [
+            5,
+            5,
+            6
+          ],
+          "color": "#86EFAC",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "món hàng 2",
+          "tenEn": "item 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            60,
+            3.0
+          ],
+          "size": [
+            5,
+            5,
+            6
+          ],
+          "color": "#7F1D1D",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "món hàng 3",
+          "tenEn": "item 3"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 12,
+          "vung": "hop1",
+          "diem": 20
+        },
+        {
+          "vatThe": 13,
+          "vung": "cho2",
+          "diem": 20
+        },
+        {
+          "vatThe": 13,
+          "vung": "hop2",
+          "diem": -20
+        },
+        {
+          "vatThe": 14,
+          "vung": "hop3",
+          "diem": 20
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -70,
+            41,
+            3.25
+          ],
+          "size": [
+            5,
+            32,
+            6.5
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "gậy 1",
+          "tenEn": "rod 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -20,
+            41,
+            3.25
+          ],
+          "size": [
+            5,
+            32,
+            6.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "gậy 2",
+          "tenEn": "rod 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            41,
+            3.25
+          ],
+          "size": [
+            5,
+            32,
+            6.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "gậy 3",
+          "tenEn": "rod 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            -70,
+            60,
+            3.0
+          ],
+          "size": [
+            5,
+            5,
+            6
+          ],
+          "color": "#86EFAC",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "món hàng 1",
+          "tenEn": "item 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -20,
+            60,
+            3.0
+          ],
+          "size": [
+            5,
+            5,
+            6
+          ],
+          "color": "#7F1D1D",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "món hàng 2",
+          "tenEn": "item 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            60,
+            3.0
+          ],
+          "size": [
+            5,
+            5,
+            6
+          ],
+          "color": "#7F1D1D",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "món hàng 3",
+          "tenEn": "item 3"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 12,
+          "vung": "cho1",
+          "diem": 20
+        },
+        {
+          "vatThe": 12,
+          "vung": "hop1",
+          "diem": -20
+        },
+        {
+          "vatThe": 13,
+          "vung": "hop2",
+          "diem": 20
+        },
+        {
+          "vatThe": 14,
+          "vung": "hop3",
+          "diem": 20
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            -70,
+            41,
+            3.25
+          ],
+          "size": [
+            5,
+            32,
+            6.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "gậy 1",
+          "tenEn": "rod 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -20,
+            41,
+            3.25
+          ],
+          "size": [
+            5,
+            32,
+            6.5
+          ],
+          "color": "#E11D48",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "gậy 2",
+          "tenEn": "rod 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            41,
+            3.25
+          ],
+          "size": [
+            5,
+            32,
+            6.5
+          ],
+          "color": "#16C016",
+          "physicsOptions": {
+            "mass": 30,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "gậy 3",
+          "tenEn": "rod 3"
+        },
+        {
+          "type": "box",
+          "position": [
+            -70,
+            60,
+            3.0
+          ],
+          "size": [
+            5,
+            5,
+            6
+          ],
+          "color": "#7F1D1D",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "món hàng 1",
+          "tenEn": "item 1"
+        },
+        {
+          "type": "box",
+          "position": [
+            -20,
+            60,
+            3.0
+          ],
+          "size": [
+            5,
+            5,
+            6
+          ],
+          "color": "#7F1D1D",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "món hàng 2",
+          "tenEn": "item 2"
+        },
+        {
+          "type": "box",
+          "position": [
+            30,
+            60,
+            3.0
+          ],
+          "size": [
+            5,
+            5,
+            6
+          ],
+          "color": "#86EFAC",
+          "physicsOptions": {
+            "mass": 20,
+            "friction": 0.5,
+            "restitution": 0,
+            "dampLinear": 0.4,
+            "dampAngular": 0.9
+          },
+          "ten": "món hàng 3",
+          "tenEn": "item 3"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 12,
+          "vung": "hop1",
+          "diem": 20
+        },
+        {
+          "vatThe": 13,
+          "vung": "hop2",
+          "diem": 20
+        },
+        {
+          "vatThe": 14,
+          "vung": "cho3",
+          "diem": 20
+        },
+        {
+          "vatThe": 14,
+          "vung": "hop3",
+          "diem": -20
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "hop1": {
+      "x": -70,
+      "y": 83,
+      "rong": 16.5,
+      "dai": 17,
+      "ten": "hộp cách li 1",
+      "tenEn": "isolation box 1",
+      "an": true
+    },
+    "cho1": {
+      "x": -70,
+      "y": 60,
+      "rong": 6,
+      "dai": 6,
+      "ten": "chỗ chờ 1",
+      "tenEn": "waiting spot 1",
+      "an": true
+    },
+    "nguy1": {
+      "x": -70,
+      "y": 68,
+      "rong": 40,
+      "dai": 58,
+      "ten": "vùng nguy hiểm 1",
+      "tenEn": "danger zone 1",
+      "an": true
+    },
+    "hop2": {
+      "x": -20,
+      "y": 83,
+      "rong": 16.5,
+      "dai": 17,
+      "ten": "hộp cách li 2",
+      "tenEn": "isolation box 2",
+      "an": true
+    },
+    "cho2": {
+      "x": -20,
+      "y": 60,
+      "rong": 6,
+      "dai": 6,
+      "ten": "chỗ chờ 2",
+      "tenEn": "waiting spot 2",
+      "an": true
+    },
+    "nguy2": {
+      "x": -20,
+      "y": 68,
+      "rong": 40,
+      "dai": 58,
+      "ten": "vùng nguy hiểm 2",
+      "tenEn": "danger zone 2",
+      "an": true
+    },
+    "hop3": {
+      "x": 30,
+      "y": 83,
+      "rong": 16.5,
+      "dai": 17,
+      "ten": "hộp cách li 3",
+      "tenEn": "isolation box 3",
+      "an": true
+    },
+    "cho3": {
+      "x": 30,
+      "y": 60,
+      "rong": 6,
+      "dai": 6,
+      "ten": "chỗ chờ 3",
+      "tenEn": "waiting spot 3",
+      "an": true
+    },
+    "nguy3": {
+      "x": 30,
+      "y": 68,
+      "rong": 40,
+      "dai": 58,
+      "ten": "vùng nguy hiểm 3",
+      "tenEn": "danger zone 3",
+      "an": true
+    }
+  },
+  "soDo": [
+    "mauGiua",
+    "quangDuong",
+    "thoiGian"
+  ],
+  "deBai": "Máy soi vừa kiểm tra ba món hàng. Làn có **gậy đỏ** là **hàng cấm**, làn có **gậy xanh lá** là **hàng an toàn**. Hãy đẩy hàng cấm vào **hộp cách li** ở cuối làn, còn hàng an toàn thì **để yên**.\n\nHàng cấm nguy hiểm nên xe **không được chạm** vào nó và mũi xe không được vượt **vạch vàng**. Hãy đẩy vào **đuôi gậy**, đầu gậy sẽ đẩy món hàng. Mỗi lần bấm Chạy, hàng an toàn lại đổi làn.\n\nMỗi làn xử lí đúng được **20 điểm**. Đẩy nhầm hàng an toàn vào hộp thì bị **trừ 20 điểm**.\n\n**Số đo** (tính từ chỗ xe đứng): mũi xe ở trước trục bánh **13 cm**, đuôi gậy cách **25 cm**, gậy dài **32 cm**, vạch vàng cách **52 cm**. Tâm món hàng cách **60 cm**, tâm hộp cách **83 cm**. Ba làn cách nhau **50 cm**. Đứng ở lối đi, **cảm biến màu** đã đọc được màu gậy.",
+  "nguyenLi": "**Lực truyền qua cây gậy.** Xe đẩy đuôi gậy, đầu gậy đẩy món hàng. Theo **định luật III Newton**, ở mỗi chỗ chạm có một cặp lực bằng nhau và ngược chiều: gậy đẩy hàng tới thì hàng đẩy lại gậy. Nhờ gậy cứng nên xe, gậy và hàng đi **cùng một quãng đường**.\n\n**Tính quãng đẩy.** Từ 13 tới 25 là 12 cm chạy không. Sau đó hàng đi từ 60 tới 83, tức 23 cm. Xe cần đi 12 + 23 = **35 cm**.\n\n**Vì sao gậy không xoay?** Xe đẩy đúng giữa đuôi gậy, lực đi qua trọng tâm nên không có mômen làm xoay. Đẩy lệch thì gậy quay ngang và trượt khỏi món hàng.\n\n**Giữ khoảng cách để an toàn.** Người ta gắp vật nóng bằng kẹp dài, robot dò mìn có cánh tay dài. Với nguồn phóng xạ nhỏ, đứng xa gấp đôi thì lượng tia nhận được chỉ còn một phần tư.\n\nNói với học sinh: dép rơi dưới gầm giường, bạn lấy cây chổi đẩy ra. Tay bạn không chạm dép, nhưng lực của tay vẫn tới được chiếc dép.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 40,
+      "moTa": "Được ít nhất 40 điểm"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Được ít nhất 40 điểm"
+    },
+    {
+      "moTa": "Cả ba làn đúng, xe không vượt vạch vàng, không đụng hộp",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 60,
+          "moTa": "Cả ba làn xử lí đúng (60 điểm)"
+        },
+        {
+          "loai": "khongVaoVung",
+          "vung": [
+            "nguy1",
+            "nguy2",
+            "nguy3"
+          ],
+          "moTa": "Xe không vào vùng nguy hiểm"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Cả ba làn đúng, có vòng lặp, tối đa 9 khối",
+      "dieuKien": [
+        {
+          "loai": "diemToiThieu",
+          "diem": 60,
+          "moTa": "Cả ba làn xử lí đúng (60 điểm)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 9
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Vẽ làn 1 ra giấy và ghi các số 13, 25, 60, 83. Xe chạy bao xa thì mũi mới chạm gậy?",
+    {
+      "noiDung": "Chạm gậy sau 25 − 13 = 12 cm. Món hàng còn phải đi 83 − 60 = 23 cm. Cộng lại rồi đi, sau đó lùi đúng bằng ngần ấy.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Trước khi đẩy phải hỏi: **nếu** cảm biến thấy **đỏ** thì đi 35 rồi lùi 35. Không thấy đỏ thì bỏ qua.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Sang làn kế: quay phải 90, đi 50, quay trái 90. **Lặp 3 lần** tất cả các bước.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 100,
+  "hienTiaDo": false
+}

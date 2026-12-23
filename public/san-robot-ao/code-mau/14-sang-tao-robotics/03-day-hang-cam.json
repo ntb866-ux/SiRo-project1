@@ -1,0 +1,72 @@
+{
+  "bai": "14-sang-tao-robotics/03-day-hang-cam",
+  "tenXe": "Xe an ninh: mũi phẳng, cảm biến màu nhìn xa",
+  "giaiThichXe": "Mũi xe phẳng đẩy vào đuôi gậy. Cảm biến màu ở mũi nhìn thẳng ra trước để đọc màu gậy.",
+  "xe": {
+    "sa": [
+      {
+        "loai": "mauXa",
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#1d4ed8"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      50
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "di",
+              35
+            ],
+            [
+              "lui",
+              35
+            ]
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          50
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp xử lí một làn: thấy gậy đỏ mới đẩy tới 35 cm rồi lùi về. Lệnh sang làn dùng chung cho cả hai trường hợp.",
+  "sao": 3
+}

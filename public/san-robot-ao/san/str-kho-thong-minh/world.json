@@ -1,0 +1,23 @@
+{
+  "worldName": "custom",
+  "tenSan": "Kho hàng thông minh",
+  "moTaSan": "Vạch đen chạy từ ô xuất phát bên trái, qua thẻ mã rồi qua bốn ngã rẽ, mỗi ngã rẽ dẫn lên một kiện hàng. Cuối đường vạch rẽ lên trạm trung chuyển màu xanh lá nhạt. Sân 250 cm × 150 cm có tường.",
+  "options": {
+    "imageURL": "san-robot-ao/san/str-kho-thong-minh/nen.png",
+    "groundType": "box",
+    "imageScale": 2.0,
+    "uScale": 1,
+    "vScale": 1,
+    "wall": true,
+    "wallHeight": 7.7,
+    "wallThickness": 4.5,
+    "wallColor": "#3A4A5A",
+    "groundFriction": 1,
+    "wallFriction": 0.1,
+    "groundRestitution": 0,
+    "wallRestitution": 0.1,
+    "timer": "none",
+    "objects": [],
+    "startPos": "center"
+  }
+}

@@ -125,6 +125,7 @@ Các loại điều kiện (`loai`) có sẵn, dùng được cả trong `mucTie
 | `vatTheRaKhoiVong` | `vatThe` (số thứ tự trong `vatThe` của bài, vật của phiên bản sân nối tiếp sau; số hoặc mảng), `tam` ([x, y], mặc định [0, 0]), `banKinh` | Lúc kết thúc, tâm vật cách `tam` xa hơn `banKinh` cm (bị đẩy ra khỏi võ đài). Vật đẩy được: `physicsOptions` là đối tượng có `mass`. Mã: `core/vat-the-day.js`. |
 | `vatTheConNguyen` | `vatThe` (số hoặc mảng), `saiSo` (cm, mặc định 1.5) | Lúc kết thúc, các vật vẫn ở chỗ ban đầu và chưa đổ. Dùng cho vật xe không được đụng vào. Mã: `core/vat-the-con-nguyen.js`. |
 | `thapDung` | `vatThe` (mảng, từ tầng dưới lên), `saiSo` (cm, mặc định 1.2) | Lúc kết thúc, các vật chồng lên nhau đúng thứ tự, đứng thẳng, hai tầng kề nhau lệch không quá `saiSo`. Mã: `core/vat-the-con-nguyen.js`. |
+| `canThangBang` | `vatThe` (số hoặc mảng), `saiSo` (độ, mặc định 1.5) | Lúc kết thúc, đòn của từng cái cân (vật ghép có bản lề trục nằm ngang) nằm ngang, nghiêng không quá `saiSo` độ. Mã: `core/can-don-bay.js`, bài `14-sang-tao-robotics/04-can-hang-bang-don-bay`. |
 | `diemToiThieu` | `diem` | Lúc kết thúc, tổng điểm theo trường `diemSo` ít nhất bằng `diem`. Mã: `core/diem-so.js`. |
 | `xongTrongKhoang` | `tu`, `den` | Xe tự làm xong trong khoảng từ giây `tu` đến giây `den`: sớm hơn là bỏ phí thời gian, muộn hơn là quá giờ. Mã: `core/nap-tui.js`. |
 | `duoiKip` | `khe` | Trong lượt chạy có lúc khe hở giữa mũi xe và vật chuyển động đầu tiên (`chuyenDong`) không quá `khe` cm. Mã: `core/vat-chuyen-dong.js`. |

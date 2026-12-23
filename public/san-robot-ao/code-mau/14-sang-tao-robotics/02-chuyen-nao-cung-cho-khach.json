@@ -1,0 +1,177 @@
+{
+  "bai": "14-sang-tao-robotics/02-chuyen-nao-cung-cho-khach",
+  "tenXe": "Xe buýt: lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa đọc màu áo của khách.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#c2410c"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      70
+    ],
+    [
+      "datBien",
+      "ô",
+      0
+    ],
+    [
+      "lap",
+      4,
+      [
+        [
+          "di",
+          21
+        ],
+        [
+          "neu",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ],
+          [
+            [
+              "datBien",
+              "đích",
+              0
+            ]
+          ],
+          [
+            [
+              "neu",
+              [
+                "mau",
+                "GIUA",
+                "GREEN"
+              ],
+              [
+                [
+                  "datBien",
+                  "đích",
+                  1
+                ]
+              ],
+              [
+                [
+                  "neu",
+                  [
+                    "mau",
+                    "GIUA",
+                    "BLUE"
+                  ],
+                  [
+                    [
+                      "datBien",
+                      "đích",
+                      2
+                    ]
+                  ],
+                  [
+                    [
+                      "datBien",
+                      "đích",
+                      3
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        [
+          "di",
+          7
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          28
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          [
+            "*",
+            40,
+            [
+              "-",
+              [
+                "bien",
+                "đích"
+              ],
+              [
+                "bien",
+                "ô"
+              ]
+            ]
+          ]
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          28
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          28
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "datBien",
+          "ô",
+          [
+            "bien",
+            "đích"
+          ]
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp đón người ở cột đang đứng và chở tới cột của người đó. Dòng \"đặt ô = đích\" làm chuyến sau bắt đầu ngay tại nơi vừa trả khách.",
+  "sao": 3
+}
