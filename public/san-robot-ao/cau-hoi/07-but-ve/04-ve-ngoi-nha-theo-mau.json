@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Chân mái gồm góc vuông của thân nhà ghép với một góc của tam giác đều. Góc trong ở đó là bao nhiêu?",
+      "dung": "150°",
+      "sai": [
+        "120°",
+        "90°",
+        "135°"
+      ],
+      "viSao": "90° + 60° = 150°. Vì vậy robot chỉ quay 180° − 150° = 30° ở chân mái."
+    },
+    {
+      "hoi": "Ở đỉnh mái góc trong 60°. Robot quay bao nhiêu độ?",
+      "dung": "120°",
+      "sai": [
+        "60°",
+        "30°",
+        "90°"
+      ],
+      "viSao": "Góc ngoài = 180° − 60° = 120°."
+    },
+    {
+      "hoi": "Bạn tính các góc quay là 30, 120, 30, 90, 60. Làm sao biết có số sai trước khi chạy?",
+      "dung": "Cộng lại được 330°, chưa đủ 360°",
+      "sai": [
+        "Các góc quay phải bằng nhau hết",
+        "Số nào cũng phải lớn hơn 30°",
+        "Tổng các góc phải bằng 540°"
+      ],
+      "viSao": "Đi hết một vòng đa giác lồi thì tổng góc quay là 360°. Thiếu 30° nghĩa là có góc tính sai."
+    },
+    {
+      "hoi": "Đổi mái nhà thành tam giác vuông cân (góc đỉnh mái 90°). Ở đỉnh mái robot quay bao nhiêu?",
+      "dung": "90°",
+      "sai": [
+        "120°",
+        "45°",
+        "135°"
+      ],
+      "viSao": "180° − 90° = 90°. Mái bớt nhọn thì robot quay ít hơn ở đỉnh."
+    }
+  ]
+}

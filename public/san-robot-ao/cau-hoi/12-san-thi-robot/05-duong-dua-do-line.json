@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Độ sáng đọc được 70, mốc là 50, k = 0,6, tốc độ 60. Bánh trái = 60 − k × lệch bằng bao nhiêu?",
+      "dung": "48",
+      "sai": [
+        "72",
+        "40",
+        "60"
+      ],
+      "viSao": "Lệch = 70 − 50 = 20. 60 − 0,6 × 20 = 48. Bánh phải là 72 nên xe cong sang trái, về phía vạch."
+    },
+    {
+      "hoi": "Lái tỉ lệ hơn lái bật/tắt ở điểm nào?",
+      "dung": "Lệch ít thì sửa nhẹ nên xe ít lắc và chạy nhanh hơn",
+      "sai": [
+        "Không cần đọc cảm biến liên tục trong lúc xe chạy",
+        "Xe luôn chạy đúng giữa nền trắng, xa khỏi vạch",
+        "Bánh xe chỉ cần hai mức tốc độ là nhanh và chậm"
+      ],
+      "viSao": "Số đo cho biết lệch bao nhiêu, không chỉ lệch bên nào, nên sửa vừa đủ."
+    },
+    {
+      "hoi": "Hệ số k quá lớn thì xe thế nào?",
+      "dung": "Lắc mạnh qua lại giống như lái bật/tắt",
+      "sai": [
+        "Không kịp ôm cua nên văng khỏi vạch",
+        "Chạy thẳng tắp dù đường đang cong",
+        "Chạy chậm dần rồi dừng hẳn giữa đường"
+      ],
+      "viSao": "Lệch một chút cũng bẻ lái mạnh. Ngược lại, k quá nhỏ thì không kịp ôm cua."
+    },
+    {
+      "hoi": "Vòng lặp mất 0,03 giây mỗi lượt, xe chạy 40 cm/s. Giữa hai lần đọc xe đi được bao xa?",
+      "dung": "1,2 cm",
+      "sai": [
+        "0,12 cm",
+        "12 cm",
+        "13 cm"
+      ],
+      "viSao": "40 × 0,03 = 1,2 cm. Chạy nhanh gấp đôi thì \"nhắm mắt\" xa gấp đôi, dễ lỡ khúc cua."
+    }
+  ]
+}

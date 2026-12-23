@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Mỗi khối \"tưới\" và \"xới\" đều kết thúc ở lối đi, nhìn lên. Để làm gì?",
+      "dung": "Để lệnh sang luống kế dùng chung cho cả hai",
+      "sai": [
+        "Để cây rau không bị xe che mất ánh nắng",
+        "Để giọt nước kịp thấm xuống đất trước khi đi",
+        "Để khối tự tạo chạy nhanh hơn khối thường"
+      ],
+      "viSao": "Hai việc khác nhau nhưng kết thúc giống nhau thì bước tiếp theo chỉ viết một lần."
+    },
+    {
+      "hoi": "Việc xới: đã đi tới 30, đi thêm 25 rồi lùi bao nhiêu?",
+      "dung": "55 cm",
+      "sai": [
+        "25 cm",
+        "30 cm",
+        "5 cm"
+      ],
+      "viSao": "30 + 25 = 55, lùi đúng ngần ấy là về lối đi."
+    },
+    {
+      "hoi": "Xới đúng một luống đất được 5 điểm, tưới nhầm vào đó bị trừ 5 điểm. Hai cách làm chênh nhau bao nhiêu điểm?",
+      "dung": "10 điểm",
+      "sai": [
+        "5 điểm",
+        "15 điểm",
+        "0 điểm"
+      ],
+      "viSao": "Xới đúng được 5, tưới nhầm bị trừ 5: chênh nhau 10 điểm."
+    },
+    {
+      "hoi": "Trời nắng, lá cây đỡ nóng nhờ đâu?",
+      "dung": "Nước bay hơi qua lỗ khí lấy bớt nhiệt đi",
+      "sai": [
+        "Lá phản xạ hết toàn bộ ánh nắng chiếu tới",
+        "Rễ bơm khí lạnh từ dưới đất lên tới lá",
+        "Quang hợp làm cho không khí quanh lá lạnh"
+      ],
+      "viSao": "Nước bay hơi cần nhiệt, giống mồ hôi bay hơi làm mát da."
+    }
+  ]
+}

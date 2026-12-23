@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Phòng có ngang = 1, dọc = −1 nằm ở góc nào?",
+      "dung": "Dưới phải",
+      "sai": [
+        "Trên phải",
+        "Dưới trái",
+        "Trên trái"
+      ],
+      "viSao": "Ngang 1 là phải, dọc −1 là dưới. Đó là phòng xanh dương."
+    },
+    {
+      "hoi": "Xe ở x = 30, phòng ở 75 × ngang với ngang = −1. Độ dời là bao nhiêu?",
+      "dung": "−105",
+      "sai": [
+        "−45",
+        "105",
+        "−75"
+      ],
+      "viSao": "75 × (−1) − 30 = −105. Khối \"đi tới\" gặp số âm thì chạy lùi."
+    },
+    {
+      "hoi": "Đường đi là: đi tới 50, quay trái 90, đi tới 20. Muốn về chỗ cũ, đúng hướng cũ thì làm gì?",
+      "dung": "Lùi 20, quay phải 90, lùi 50",
+      "sai": [
+        "Lùi 50, quay phải 90, lùi 20",
+        "Lùi 20, quay trái 90, lùi 50",
+        "Đi 20, quay phải 90, đi 50"
+      ],
+      "viSao": "Làm ngược thứ tự và đổi chiều từng bước."
+    },
+    {
+      "hoi": "Đất Sao Hỏa có màu đỏ gạch vì chứa nhiều chất gì?",
+      "dung": "Sắt oxit, giống gỉ sắt",
+      "sai": [
+        "Đồng oxit, giống gỉ đồng",
+        "Muối ăn, giống nước biển",
+        "Than đá, giống tro bếp"
+      ],
+      "viSao": "Sắt oxit phản xạ nhiều ánh sáng đỏ nên cả hành tinh trông đỏ."
+    }
+  ]
+}

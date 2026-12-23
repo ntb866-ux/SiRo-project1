@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao quy tắc bàn tay phải thất bại ở mê cung này?",
+      "dung": "Robot men theo một cụm tường rời nên đi vòng mãi",
+      "sai": [
+        "Robot gặp quá nhiều ngõ cụt nên hết pin giữa đường",
+        "Siêu âm không đo được khoảng cách ở các vòng kín",
+        "Mê cung có vòng kín thì không có đường ra ngoài"
+      ],
+      "viSao": "Cụm tường không nối với tường bao, giống đi quanh bờ một hòn đảo."
+    },
+    {
+      "hoi": "Quay phải cộng 90, quay trái trừ 90. Robot quay trái, trái, phải thì biến t bằng bao nhiêu?",
+      "dung": "−90",
+      "sai": [
+        "90",
+        "−270",
+        "0"
+      ],
+      "viSao": "−90 − 90 + 90 = −90."
+    },
+    {
+      "hoi": "Trong thuật toán Pledge, khi nào robot rời bức tường đang men để đi thẳng?",
+      "dung": "Khi tổng góc đã quay trở về đúng 0",
+      "sai": [
+        "Khi tổng góc đã quay bằng đúng 360°",
+        "Khi đã đi hết đúng một vòng quanh tường",
+        "Khi gặp ngã rẽ đầu tiên ở bên phải"
+      ],
+      "viSao": "t = 0 nghĩa là đã nhìn lại đúng hướng ban đầu mà không bị quấn vòng nào quanh đảo."
+    },
+    {
+      "hoi": "Robot đi trọn một vòng quanh cụm tường thì t bằng bao nhiêu?",
+      "dung": "360 hoặc −360",
+      "sai": [
+        "Luôn bằng 0",
+        "180 hoặc −180",
+        "90 hoặc −90"
+      ],
+      "viSao": "Hướng nhìn thì giống lúc đầu, nhưng t khác 0. Nhờ vậy robot không bị nhầm vòng kín với đường thẳng."
+    }
+  ]
+}

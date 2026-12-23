@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xanh dương +2, xanh lá +1, vàng 0, đỏ −1. Bia gồm xanh dương, đỏ, đỏ, xanh lá, vàng. Tổng bằng mấy?",
+      "dung": "1",
+      "sai": [
+        "0",
+        "2",
+        "−1"
+      ],
+      "viSao": "2 − 1 − 1 + 1 + 0 = 1."
+    },
+    {
+      "hoi": "Trạm n cách bia 50 + 35 × n. Tổng là 2 thì đi bao nhiêu?",
+      "dung": "120 cm",
+      "sai": [
+        "85 cm",
+        "170 cm",
+        "87 cm"
+      ],
+      "viSao": "50 + 35 × 2 = 120."
+    },
+    {
+      "hoi": "Màu đen là −2. Đang có tổng là 1, vòng kế tiếp màu đen. Tổng mới là bao nhiêu?",
+      "dung": "−1",
+      "sai": [
+        "3",
+        "−2",
+        "0"
+      ],
+      "viSao": "1 + (−2) = −1. Robot chỉ cần nhớ tổng, không cần nhớ các màu đã qua."
+    },
+    {
+      "hoi": "Vì sao màu vàng không cần khối \"nếu\" nào?",
+      "dung": "Vì cộng 0 thì tổng không thay đổi",
+      "sai": [
+        "Vì cảm biến không đọc được màu vàng",
+        "Vì vàng luôn là vòng nằm ở cuối cùng",
+        "Vì vàng bằng đen cộng với xanh dương"
+      ],
+      "viSao": "Vàng là số 0, gặp nó thì cứ đi tiếp."
+    }
+  ]
+}

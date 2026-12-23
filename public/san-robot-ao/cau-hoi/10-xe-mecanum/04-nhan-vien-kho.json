@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Mũi xe đi từ trước kiện hàng sang trước ô trống thì số đo siêu âm thế nào?",
+      "dung": "Tăng vọt lên",
+      "sai": [
+        "Giảm về số 0",
+        "Không thay đổi",
+        "Tăng rồi giảm ngay"
+      ],
+      "viSao": "Âm phải đi thêm 25 cm vào tận lưng kệ rồi mới dội lại."
+    },
+    {
+      "hoi": "Số đo trước kiện hàng khoảng 10 cm, trước ô trống khoảng 35 cm. Ngưỡng nào hợp lí nhất?",
+      "dung": "25 cm",
+      "sai": [
+        "8 cm",
+        "40 cm",
+        "11 cm"
+      ],
+      "viSao": "Ngưỡng nằm giữa hai nhóm số và cách xa cả hai. Số 11 quá sát 10 nên dễ nhầm."
+    },
+    {
+      "hoi": "Vừa thấy ô trống, vì sao còn phải đi ngang thêm khoảng 11 cm?",
+      "dung": "Vì lúc đó xe mới ở gần mép ô, chưa vào giữa",
+      "sai": [
+        "Vì ô trống nằm cách kiện hàng cuối đúng 11 cm",
+        "Vì siêu âm cần thêm 11 cm nữa mới đo lần hai",
+        "Vì mũi xe dài 11 cm nên phải bù thêm đoạn đó"
+      ],
+      "viSao": "Ô rộng 30 cm, giữa ô cách mép 15 cm. Tiến vào ngay thì xe quẹt kiện hàng bên cạnh."
+    },
+    {
+      "hoi": "Vì sao kho hàng thật thích dùng xe mecanum?",
+      "dung": "Xe trượt ngang được nên chỉ cần lối đi hẹp",
+      "sai": [
+        "Xe chở được hàng nặng gấp bốn lần xe thường",
+        "Xe không cần cảm biến để tìm được ô trống",
+        "Xe chạy êm hơn vì bánh có nhiều con lăn cao su"
+      ],
+      "viSao": "Xe hai bánh phải quay ra, chạy, quay vào trước mỗi ô, vừa lâu vừa cần chỗ rộng."
+    }
+  ]
+}

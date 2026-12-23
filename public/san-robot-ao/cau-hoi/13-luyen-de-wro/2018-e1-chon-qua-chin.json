@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Nhánh lấy quả: tới 24, tới 9, rồi phải lùi bao nhiêu để về đúng lối đi?",
+      "dung": "33 cm",
+      "sai": [
+        "24 cm",
+        "9 cm",
+        "15 cm"
+      ],
+      "viSao": "24 + 9 = 33. Lùi đúng bằng tổng quãng đã tới thì độ dời bằng 0."
+    },
+    {
+      "hoi": "Vì sao cả hai nhánh \"đỏ\" và \"không đỏ\" đều phải đưa xe về lối đi, mũi nhìn lên?",
+      "dung": "Để lượt lặp sau bắt đầu giống hệt lượt trước",
+      "sai": [
+        "Để cảm biến màu kịp nguội trước quả kế tiếp",
+        "Để quả vừa lấy không bị rơi ra khỏi cái lồng",
+        "Để xe đi qua hết năm chỗ nhanh gấp đôi"
+      ],
+      "viSao": "Vòng lặp chạy cùng một đoạn lệnh, nên chỗ đứng và hướng đầu mỗi lượt phải như nhau."
+    },
+    {
+      "hoi": "Quả non thường có màu xanh vì chứa nhiều chất gì?",
+      "dung": "Diệp lục",
+      "sai": [
+        "Lycopen",
+        "Nước",
+        "Tinh bột"
+      ],
+      "viSao": "Diệp lục phản xạ ánh sáng lục. Khi chín, diệp lục bị phân huỷ và các sắc tố khác lộ ra."
+    },
+    {
+      "hoi": "Siêu thị muốn lấy cả quả đỏ lẫn quả vàng. Sửa chương trình ở đâu?",
+      "dung": "Ở khối \"nếu\": thấy đỏ hoặc thấy vàng",
+      "sai": [
+        "Ở số lần lặp: đổi 5 lần thành 10 lần",
+        "Ở quãng đi tới: đổi 24 cm thành 33 cm",
+        "Ở góc của lồng: đổi góc 80 thành góc 0"
+      ],
+      "viSao": "Các bước lấy quả vẫn vậy, chỉ điều kiện chọn quả thay đổi."
+    }
+  ]
+}

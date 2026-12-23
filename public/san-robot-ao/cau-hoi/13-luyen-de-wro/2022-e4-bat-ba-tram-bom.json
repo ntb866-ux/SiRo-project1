@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Muốn trụ đổ chứ không trượt thì đẩy ở đâu?",
+      "dung": "Gần đỉnh trụ",
+      "sai": [
+        "Sát chân trụ",
+        "Đúng giữa trụ hoặc thấp hơn",
+        "Ở đâu cũng như nhau"
+      ],
+      "viSao": "Đẩy càng cao thì cánh tay đòn quanh cạnh đáy càng dài, cần ít lực hơn để lật."
+    },
+    {
+      "hoi": "Trụ lật khi h > 3 : μ. Mặt bệ trơn hơn, μ chỉ còn 0,5 thì h phải lớn hơn bao nhiêu?",
+      "dung": "6 cm",
+      "sai": [
+        "1,5 cm",
+        "3,5 cm",
+        "2,5 cm"
+      ],
+      "viSao": "3 : 0,5 = 6. Mặt càng trơn thì trụ càng dễ trượt, nên phải đẩy cao hơn."
+    },
+    {
+      "hoi": "Khi nào trụ tự đổ nốt mà không cần đẩy nữa?",
+      "dung": "Khi trọng tâm vượt qua phía trên cạnh đáy",
+      "sai": [
+        "Khi trụ vừa nghiêng được một chút xíu",
+        "Khi đầu đẩy hạ xuống tới gần chân trụ",
+        "Khi trụ trượt đi được nửa bề rộng đáy"
+      ],
+      "viSao": "Qua khỏi cạnh đáy thì trọng lực đổi vai, từ giữ trụ thành kéo trụ đổ."
+    },
+    {
+      "hoi": "Xe tải chở hàng chất thật cao dễ lật khi vào cua vì sao?",
+      "dung": "Trọng tâm cao nên dễ vượt ra ngoài bánh xe",
+      "sai": [
+        "Hàng cao nên cản gió làm xe chạy chậm lại",
+        "Hàng cao làm lốp xe bám đường tốt hơn hẳn",
+        "Trọng tâm thấp nên xe không giữ được thăng bằng"
+      ],
+      "viSao": "Cùng độ nghiêng, trọng tâm càng cao thì lệch sang ngang càng nhiều."
+    }
+  ]
+}

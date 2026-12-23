@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Robot xuất phát nhìn lên trên. Qua các lệnh thẳng, phải, thẳng, trái, phải thì cuối cùng nó nhìn về đâu?",
+      "dung": "Sang phải",
+      "sai": [
+        "Lên trên",
+        "Sang trái",
+        "Xuống dưới"
+      ],
+      "viSao": "Phải: nhìn sang phải. Trái: lại nhìn lên. Phải lần nữa: nhìn sang phải, đúng hướng của vạch đích."
+    },
+    {
+      "hoi": "Vì sao viết một chương trình chung tốt hơn viết 5 đoạn lệnh riêng cho 5 ngã tư?",
+      "dung": "Đổi lộ trình chỉ cần sửa bảng việc theo số đếm",
+      "sai": [
+        "Robot chạy trên đường thẳng sẽ nhanh gấp 5 lần",
+        "Robot không cần cảm biến ở các ngã tư nữa",
+        "Chương trình chung thì không bao giờ có lỗi"
+      ],
+      "viSao": "Phần bám vạch và nhận ngã tư dùng chung. Mỗi lộ trình chỉ khác nhau ở bảng \"số đếm → việc làm\"."
+    },
+    {
+      "hoi": "Biến đếm phải tăng trước hay sau khi hỏi \"đếm bằng mấy\"?",
+      "dung": "Trước, để ngã tư đầu tiên ứng với số 1",
+      "sai": [
+        "Sau, để ngã tư đầu tiên ứng với số 1",
+        "Trước hay sau đều cho cùng một kết quả",
+        "Không cần tăng vì robot tự nhớ ngã tư"
+      ],
+      "viSao": "Biến bắt đầu từ 0. Tăng trước thì tới ngã tư 1 biến bằng 1, khớp với bảng lộ trình."
+    },
+    {
+      "hoi": "Robot đọc nhầm, đếm thiếu ngã tư 1. Hậu quả là gì?",
+      "dung": "Mọi lệnh sau đó đều bị làm trễ một ngã tư",
+      "sai": [
+        "Chỉ ngã tư 1 sai, các ngã tư sau vẫn đúng",
+        "Robot tự sửa lại số đếm ở ngã tư kế tiếp",
+        "Robot tới vạch đích sớm hơn một ngã tư"
+      ],
+      "viSao": "Robot tra bảng theo số đếm. Số đếm sai một thì mọi việc sau đều lệch, nên cần nhận ngã tư thật chắc."
+    }
+  ]
+}

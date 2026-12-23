@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe đi trên đường cong, bánh trái lăn 5,2 vòng, bánh phải 4,4 vòng. Điểm giữa xe đi bao nhiêu vòng bánh?",
+      "dung": "4,8 vòng",
+      "sai": [
+        "9,6 vòng",
+        "5,2 vòng",
+        "0,8 vòng"
+      ],
+      "viSao": "Lấy trung bình cộng: (5,2 + 4,4) : 2 = 4,8."
+    },
+    {
+      "hoi": "Vì sao điều kiện dừng là \"trái + phải > 8\" mà không phải \"trái + phải > 4\"?",
+      "dung": "Vì trung bình hai bánh bằng 4 thì tổng bằng 8",
+      "sai": [
+        "Vì mỗi bánh phải lăn đủ 8 vòng mới tới chỗ dừng",
+        "Vì bộ đếm của robot đếm mỗi vòng thành hai lần",
+        "Vì xe trượt mất một nửa số vòng trên đường cong"
+      ],
+      "viSao": "(trái + phải) : 2 = 4 suy ra trái + phải = 8."
+    },
+    {
+      "hoi": "Chỉ đọc bánh phía ngoài để dừng ở 4 vòng thì xe dừng ở đâu?",
+      "dung": "Sớm hơn chỗ cần dừng",
+      "sai": [
+        "Muộn hơn chỗ cần dừng",
+        "Đúng ngay chỗ cần dừng",
+        "Lệch hẳn ra ngoài vạch"
+      ],
+      "viSao": "Bánh ngoài lăn nhiều hơn điểm giữa xe nên đủ 4 vòng trước khi xe đi đủ 80 cm."
+    },
+    {
+      "hoi": "Bánh lăn một vòng được 20 cm. Bộ đếm báo trung bình 6,5 vòng thì xe đã đi bao xa?",
+      "dung": "130 cm",
+      "sai": [
+        "26,5 cm",
+        "120 cm",
+        "65 cm"
+      ],
+      "viSao": "6,5 × 20 = 130 cm. Đồng hồ quãng đường của ô tô cũng đếm vòng quay như vậy."
+    }
+  ]
+}

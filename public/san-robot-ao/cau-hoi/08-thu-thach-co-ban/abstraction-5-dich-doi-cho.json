@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vị trí ô vàng thay đổi mỗi lượt. Vì sao chương trình không cần kiểm tra nó ở đâu?",
+      "dung": "Vì đường tới cổng đi qua cả hai chỗ nó có thể nằm",
+      "sai": [
+        "Vì cổng tự mở ra sau khi robot chạy được vài giây",
+        "Vì cảm biến màu không đọc được màu vàng của ô đó",
+        "Vì ô vàng luôn nằm ở góc dưới mỗi khi bấm Chạy"
+      ],
+      "viSao": "Ở đâu thì robot cũng giẫm lên. Điều không làm đổi lời giải thì không cần hỏi."
+    },
+    {
+      "hoi": "Có 2 chỗ cho ô vàng và 2 chỗ cho cửa ra. Tất cả có bao nhiêu trường hợp?",
+      "dung": "4",
+      "sai": [
+        "2",
+        "3",
+        "8"
+      ],
+      "viSao": "2 × 2 = 4. Nhưng chương trình chỉ cần hỏi một câu, về màu của ô trước cửa ra."
+    },
+    {
+      "hoi": "Vì sao vị trí cửa ra thì phải dùng cảm biến màu để hỏi?",
+      "dung": "Vì tới ngã ba robot buộc phải chọn lên hay xuống",
+      "sai": [
+        "Vì cửa ra chỉ mở khi cảm biến màu đang được bật",
+        "Vì cửa ra nằm quá xa nên robot không đi tới được",
+        "Vì màu của cửa ra cho biết còn phải đi bao nhiêu"
+      ],
+      "viSao": "Hai trường hợp cần hai hành động khác nhau, nên robot phải có thông tin để chọn."
+    },
+    {
+      "hoi": "Ô màu đỏ nghĩa là cửa ra ở phía dưới. Robot đang nhìn sang trái thì phải quay thế nào?",
+      "dung": "Quay trái 90°",
+      "sai": [
+        "Quay phải 90°",
+        "Quay phải 180°",
+        "Không cần quay"
+      ],
+      "viSao": "Đang nhìn sang trái mà quay trái thêm 90° thì nhìn xuống dưới."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Góc quay đang là +8° (lệch phải). Robot phải lái thế nào?",
+      "dung": "Bánh phải chạy nhanh hơn bánh trái",
+      "sai": [
+        "Bánh trái chạy nhanh hơn bánh phải",
+        "Hai bánh chạy nhanh bằng nhau",
+        "Dừng cả hai bánh lại rồi chờ"
+      ],
+      "viSao": "Bánh phải nhanh hơn thì xe cong sang trái, đưa góc quay về gần 0."
+    },
+    {
+      "hoi": "Vì sao phải đo và sửa liên tục trong vòng lặp thay vì sửa một lần?",
+      "dung": "Vì sau mỗi lần sửa xe vẫn có thể lệch tiếp",
+      "sai": [
+        "Vì gyro chỉ đo đúng khi được đọc hai lần",
+        "Vì một lần sửa thì động cơ chưa kịp nóng lên",
+        "Vì vòng lặp làm cho xe chạy nhanh hơn hẳn"
+      ],
+      "viSao": "Đó là điều khiển phản hồi, giống giữ tay lái xe đạp khi có gió."
+    },
+    {
+      "hoi": "Robot đã nhìn thẳng trở lại nhưng vẫn lệch khỏi giữa làn vài xentimét. Vì sao?",
+      "dung": "Gyro đo được phần xoay, không đo được phần trượt ngang",
+      "sai": [
+        "Gyro cần được đặt lại về 0 ngay sau khi robot bị đẩy",
+        "Vùng xanh dương làm cho gyro đo sai mất vài xentimét",
+        "Hai bánh chạy không đều nên robot không thể đi thẳng"
+      ],
+      "viSao": "Cú đẩy vừa làm xe xoay vừa đẩy xe sang ngang. Muốn sửa phần ngang thì phải có cảm biến khác, ví dụ dò line."
+    },
+    {
+      "hoi": "Bạn viết nhầm: lệch phải thì cho bánh trái chạy nhanh hơn. Xe sẽ ra sao?",
+      "dung": "Càng lệch phải nhiều hơn rồi lấn ra lề",
+      "sai": [
+        "Vẫn về hướng thẳng nhưng lâu hơn một chút",
+        "Lắc qua lắc lại quanh hướng thẳng ban đầu",
+        "Đứng yên một chỗ vì hai lệnh triệt tiêu"
+      ],
+      "viSao": "Sửa sai chiều thì mỗi lần \"sửa\" lại làm lệch thêm. Vòng phản hồi phải luôn chống lại sai lệch."
+    }
+  ]
+}

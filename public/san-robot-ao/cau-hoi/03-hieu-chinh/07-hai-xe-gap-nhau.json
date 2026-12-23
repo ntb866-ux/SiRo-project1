@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Hai xe cách nhau 180 cm, chạy ngược chiều lại gần nhau, 20 cm/s và 10 cm/s. Sau bao lâu thì gặp?",
+      "dung": "6 giây",
+      "sai": [
+        "9 giây",
+        "18 giây",
+        "12 giây"
+      ],
+      "viSao": "Mỗi giây khoảng cách giảm 20 + 10 = 30 cm. 180 : 30 = 6 giây."
+    },
+    {
+      "hoi": "\"Hai xe gặp nhau\" nghĩa là gì trong phương trình chuyển động?",
+      "dung": "Cùng một vị trí tại cùng một thời điểm",
+      "sai": [
+        "Cùng một tốc độ tại cùng một thời điểm",
+        "Cùng đi hết một quãng đường như nhau",
+        "Cùng tới một vị trí, sớm muộn đều được"
+      ],
+      "viSao": "Phải thỏa cả hai: x₁ = x₂ ở cùng giá trị t. Tới cùng chỗ nhưng khác giờ thì không gặp."
+    },
+    {
+      "hoi": "Trong phương trình của taxi x = 200 − 15t, dấu trừ cho biết điều gì?",
+      "dung": "Taxi chạy ngược chiều dương đã chọn",
+      "sai": [
+        "Taxi đang chạy chậm dần rồi dừng lại",
+        "Taxi xuất phát trễ hơn robot 15 giây",
+        "Taxi ở phía sau chỗ robot xuất phát"
+      ],
+      "viSao": "Vị trí taxi giảm dần từ 200 về 0. Tốc độ của nó vẫn đều 15 cm/s."
+    },
+    {
+      "hoi": "Muốn gặp nhau ở trạm cách taxi 90 cm và cách robot 60 cm, taxi chạy 15 cm/s. Robot chạy bao nhiêu?",
+      "dung": "10 cm/s",
+      "sai": [
+        "15 cm/s",
+        "6 cm/s",
+        "22,5 cm/s"
+      ],
+      "viSao": "Taxi mất 90 : 15 = 6 giây. Robot có đúng 6 giây để đi 60 cm nên cần 10 cm/s."
+    }
+  ]
+}

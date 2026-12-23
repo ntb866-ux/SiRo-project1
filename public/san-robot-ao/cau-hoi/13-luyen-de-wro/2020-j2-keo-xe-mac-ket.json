@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Robot tiến 3 bước, mỗi bước 20 cm, rồi đi thêm 9 cm lấy xe. Phải lùi bao nhiêu?",
+      "dung": "69 cm",
+      "sai": [
+        "60 cm",
+        "29 cm",
+        "51 cm"
+      ],
+      "viSao": "9 + 20 × 3 = 69. Đi bao nhiêu thì về bấy nhiêu."
+    },
+    {
+      "hoi": "Vì sao dùng \"lặp đến khi thấy đỏ\" thay cho \"lặp 3 lần\"?",
+      "dung": "Vì không biết trước xe kẹt ở chỗ thứ mấy",
+      "sai": [
+        "Vì \"lặp 3 lần\" không chứa được cảm biến",
+        "Vì robot chỉ được tiến nhiều nhất hai bước",
+        "Vì màu đỏ chỉ hiện ra sau ba bước đi tới"
+      ],
+      "viSao": "Số lần lặp do cảm biến quyết định, mỗi lượt có thể khác nhau."
+    },
+    {
+      "hoi": "Bánh xe quay tít trên tuyết mà xe không nhúc nhích vì sao?",
+      "dung": "Ma sát quá nhỏ, không đủ đẩy xe tới",
+      "sai": [
+        "Động cơ quá yếu nên không quay bánh được",
+        "Tuyết quá nặng nên giữ chặt lấy bánh xe",
+        "Bánh xe quay ngược chiều với hướng đi"
+      ],
+      "viSao": "Xe tiến được nhờ mặt đường đẩy lại qua ma sát. Tuyết trơn nên lực này rất nhỏ."
+    },
+    {
+      "hoi": "Quên đặt lại \"bước = 0\" khi sang phố thứ hai thì sao?",
+      "dung": "Robot lùi quá xa, qua khỏi làn xe",
+      "sai": [
+        "Robot dừng ngay trước phố thứ hai",
+        "Robot lùi thiếu, còn đứng giữa phố",
+        "Không sao, biến tự về 0 khi sang phố"
+      ],
+      "viSao": "Số bước cũ cộng dồn vào số bước mới nên quãng lùi lớn hơn quãng đã tiến."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Kiện hàng nặng gấp 4 quả cân, cách trục 5 cm. Quả cân phải cách trục bao nhiêu?",
+      "dung": "20 cm",
+      "sai": [
+        "9 cm",
+        "5 cm",
+        "1,25 cm"
+      ],
+      "viSao": "4 × 5 = 1 × d nên d = 20."
+    },
+    {
+      "hoi": "Bạn nặng 60 kg và em nặng 30 kg chơi bập bênh. Muốn cân bằng thì ngồi thế nào?",
+      "dung": "Em ngồi xa trục gấp đôi bạn",
+      "sai": [
+        "Bạn ngồi xa trục gấp đôi em",
+        "Hai người ngồi cách trục bằng nhau",
+        "Em ngồi xa trục gấp bốn lần bạn"
+      ],
+      "viSao": "Bạn nặng gấp đôi nên cánh tay đòn của em phải dài gấp đôi."
+    },
+    {
+      "hoi": "Mômen lực được tính thế nào?",
+      "dung": "Lực nhân với cánh tay đòn",
+      "sai": [
+        "Lực chia cho cánh tay đòn",
+        "Lực cộng với cánh tay đòn",
+        "Lực nhân với thời gian"
+      ],
+      "viSao": "M = F × d. Cùng một lực, đặt càng xa trục thì tác dụng làm quay càng lớn."
+    },
+    {
+      "hoi": "Xe ở vị trí 7 × i bên phải trục của cân thứ i. Vì sao sang cân kế chỉ đi 60 − 7 × i?",
+      "dung": "Vì đã đi được một đoạn 7 × i về phía cân kế",
+      "sai": [
+        "Vì các cân sau đặt gần nhau hơn các cân trước",
+        "Vì quả cân nặng làm cho xe trôi đi một đoạn",
+        "Vì nam châm nhô ra trước trục bánh 7 × i cm"
+      ],
+      "viSao": "Hai trục cân cách nhau 60 cm. Đi rồi 7 × i thì chỉ còn phần còn lại."
+    }
+  ]
+}

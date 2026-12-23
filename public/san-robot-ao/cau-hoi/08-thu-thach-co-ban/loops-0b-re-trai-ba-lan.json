@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Robot lúc đầu nhìn lên trên. Sau ba lần quay trái 90°, nó nhìn về đâu?",
+      "dung": "Sang phải",
+      "sai": [
+        "Sang trái",
+        "Xuống dưới",
+        "Lên trên"
+      ],
+      "viSao": "Trái, xuống, rồi sang phải. Quay trái 270° cũng giống quay phải 90°."
+    },
+    {
+      "hoi": "Vì sao khối quay phải đứng trước khối đi trong vòng lặp?",
+      "dung": "Vì lúc xuất phát robot chưa nhìn về phía lối đi",
+      "sai": [
+        "Vì khối quay chạy nhanh hơn khối đi nên xếp trước",
+        "Vì vòng lặp chỉ nhận khối quay ở vị trí đầu tiên",
+        "Vì đi trước rồi quay sau thì robot quay sai góc"
+      ],
+      "viSao": "Đi trước là robot tiến lên và rơi xuống vực. Đặt quay trước thì ba chu kì giống hệt nhau."
+    },
+    {
+      "hoi": "\"Lặp lại 3 lần { quay trái 90, đi 50 }\" gồm 3 khối. Robot thực hiện mấy động tác?",
+      "dung": "6",
+      "sai": [
+        "2",
+        "3",
+        "9"
+      ],
+      "viSao": "3 lần × 2 động tác = 6. Vòng lặp chỉ viết gọn lại, robot vẫn làm đủ việc."
+    },
+    {
+      "hoi": "Vì sao không cho robot đi thẳng xuống ô đích dù chỉ cách 50 cm?",
+      "dung": "Vì giữa hai ô là khoảng trống, đi vào là rơi",
+      "sai": [
+        "Vì robot hai bánh không đi xuống dưới được",
+        "Vì đi thẳng thì không dùng được khối lặp lại",
+        "Vì 50 cm dài hơn một lần đi tối đa của xe"
+      ],
+      "viSao": "Quãng ngắn nhất trên giấy chưa chắc đi được. Robot phải ở trên các viên gạch."
+    }
+  ]
+}

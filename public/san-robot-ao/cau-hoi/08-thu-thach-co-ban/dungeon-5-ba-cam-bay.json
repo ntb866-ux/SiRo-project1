@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Cách làm nào hợp lí nhất với một bài gộp ba cạm bẫy?",
+      "dung": "Chia thành ba chặng, chạy thử từng chặng một",
+      "sai": [
+        "Viết đủ 14 khối xong rồi mới chạy lần đầu tiên",
+        "Làm chặng cuối trước vì chặng đó khó nhất",
+        "Tăng tốc độ thật cao để vượt qua các cạm bẫy"
+      ],
+      "viSao": "Mỗi chặng là một bài nhỏ đã biết cách giải. Chạy thử từng chặng thì có lỗi là biết ngay ở đâu."
+    },
+    {
+      "hoi": "Ghép chặng sau vào chặng trước, điều gì phải kiểm tra kĩ nhất?",
+      "dung": "Vị trí và hướng của robot lúc kết thúc chặng trước",
+      "sai": [
+        "Số khối lệnh của hai chặng phải bằng nhau hoàn toàn",
+        "Hai chặng phải cùng dùng một loại cảm biến như nhau",
+        "Thời gian chạy của chặng trước phải ngắn hơn chặng sau"
+      ],
+      "viSao": "Chặng sau bắt đầu từ đúng chỗ và đúng hướng mà chặng trước để lại. Lệch ở đây thì chặng sau sai hết."
+    },
+    {
+      "hoi": "Quái vật có chu kì 6 giây, hành lang trống khoảng 4 giây, robot cần 3 giây. Đi trễ 2 giây sau khi quái vật rời đi thì sao?",
+      "dung": "Dễ đụng quái vật vì chỉ còn khoảng 2 giây trống",
+      "sai": [
+        "Vẫn an toàn vì robot chỉ cần có 3 giây để qua",
+        "An toàn hơn vì quái vật khi đó đã đi thật xa rồi",
+        "Không ảnh hưởng gì vì chu kì sẽ tự dài thêm ra"
+      ],
+      "viSao": "4 − 2 = 2 giây, ít hơn 3 giây robot cần. Vì vậy phải đi ngay khi vừa trống."
+    },
+    {
+      "hoi": "Đi lùi từ ô vàng 50 cm qua cổng xong, robot đang nhìn về hướng nào?",
+      "dung": "Vẫn hướng cũ như lúc ở ô vàng",
+      "sai": [
+        "Ngược lại với lúc ở ô vàng",
+        "Lệch 90° sang trái so với trước",
+        "Lệch 90° sang phải so với trước"
+      ],
+      "viSao": "Đi lùi không làm thân xe quay. Nhớ điều này để tính đúng lần quay kế tiếp."
+    }
+  ]
+}

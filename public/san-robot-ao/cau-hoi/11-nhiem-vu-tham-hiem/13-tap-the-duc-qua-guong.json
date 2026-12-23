@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Hai robot đứng đối diện. Huấn luyện viên quay trái 45° theo người nó. Robot của bạn quay thế nào để giống soi gương?",
+      "dung": "Quay phải 45°",
+      "sai": [
+        "Quay trái 45°",
+        "Quay phải 90°",
+        "Quay trái 135°"
+      ],
+      "viSao": "Hai bên quay mặt vào nhau nên trái của người này đối diện phải của người kia. Góc bằng nhau, chiều ngược nhau."
+    },
+    {
+      "hoi": "Đang quay chéo phải 45°, muốn chuyển sang chéo trái 45° thì phải quay bao nhiêu?",
+      "dung": "Trái 90°",
+      "sai": [
+        "Trái 45°",
+        "Phải 90°",
+        "Trái 180°"
+      ],
+      "viSao": "Quay 45° mới về nhìn thẳng, thêm 45° nữa mới sang bên kia."
+    },
+    {
+      "hoi": "Bạn đứng cách gương phẳng 2 m. Ảnh của bạn cách bạn bao xa?",
+      "dung": "4 m",
+      "sai": [
+        "2 m",
+        "1 m",
+        "3 m"
+      ],
+      "viSao": "Ảnh ở sau gương 2 m, bằng khoảng cách từ bạn tới gương: 2 + 2 = 4 m."
+    },
+    {
+      "hoi": "Vì sao nên tạo khối \"vươn tay\" trong bài này?",
+      "dung": "Vì động tác giơ, giữ, hạ được dùng lại y hệt",
+      "sai": [
+        "Vì động cơ C chỉ chạy được trong khối tự tạo",
+        "Vì khối tự tạo làm cho cánh tay giơ cao hơn",
+        "Vì không có khối tự tạo thì tay không hạ xuống"
+      ],
+      "viSao": "Phần giống nhau viết một lần, dùng nhiều lần. Chương trình ngắn và dễ đọc hơn."
+    }
+  ]
+}

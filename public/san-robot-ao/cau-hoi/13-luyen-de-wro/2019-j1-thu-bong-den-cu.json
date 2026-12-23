@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Bên phải có hai phòng, vàng và xanh lá, với đúng một bóng cũ. Phòng vàng không có. Cần làm gì để biết phòng xanh lá có hay không?",
+      "dung": "Không cần nhìn, chắc chắn là có",
+      "sai": [
+        "Phải chạy tới nhìn cho chắc chắn",
+        "Quay lại nhìn phòng vàng thêm lần nữa",
+        "Sang bên trái nhìn phòng đỏ trước đã"
+      ],
+      "viSao": "Bên phải có đúng một bóng ở một trong hai phòng. Loại một phòng thì còn phòng kia."
+    },
+    {
+      "hoi": "Nếu bên phải có 3 phòng và đúng một bóng cũ, nhiều nhất phải ngó mấy phòng?",
+      "dung": "2 phòng",
+      "sai": [
+        "3 phòng",
+        "1 phòng",
+        "4 phòng"
+      ],
+      "viSao": "Hai phòng đầu trống thì bóng chắc chắn ở phòng thứ ba."
+    },
+    {
+      "hoi": "Quãng vào thùng rác là 34 + 6 × bên. Với bên = −1 thì đi bao nhiêu?",
+      "dung": "28 cm",
+      "sai": [
+        "40 cm",
+        "34 cm",
+        "27 cm"
+      ],
+      "viSao": "34 + 6 × (−1) = 28. Bóng sau vào nông hơn nên không húc bóng trước."
+    },
+    {
+      "hoi": "Vì sao không được vứt bóng huỳnh quang cũ chung với rác thường?",
+      "dung": "Trong bóng có một ít thủy ngân độc",
+      "sai": [
+        "Trong bóng vẫn còn rất nhiều điện",
+        "Thủy tinh của bóng không thể vỡ được",
+        "Bóng tiếp tục phát sáng trong bãi rác"
+      ],
+      "viSao": "Vỡ ra thì hơi thủy ngân thoát vào không khí, nên phải thu gom riêng."
+    }
+  ]
+}

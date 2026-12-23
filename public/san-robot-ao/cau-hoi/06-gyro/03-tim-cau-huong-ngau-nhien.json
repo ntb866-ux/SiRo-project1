@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vừa thấy tường ở góc 70°, vừa hết thấy ở góc 110°. Tâm tường ở hướng nào?",
+      "dung": "90°",
+      "sai": [
+        "70°",
+        "110°",
+        "40°"
+      ],
+      "viSao": "Trung bình cộng của hai góc: (70 + 110) : 2 = 90°."
+    },
+    {
+      "hoi": "Robot đang ở góc 110° (vừa hết thấy tường), lúc bắt đầu thấy là 70°. Phải quay trái bao nhiêu để ngắm giữa tường?",
+      "dung": "20°",
+      "sai": [
+        "40°",
+        "90°",
+        "10°"
+      ],
+      "viSao": "Góc quét là 110 − 70 = 40°. Quay ngược lại một nửa là 20°."
+    },
+    {
+      "hoi": "Vì sao dừng quay ngay khi vừa thấy tường là sai?",
+      "dung": "Vì mũi xe mới chỉ vào mép tường, đi sẽ rơi khỏi cầu",
+      "sai": [
+        "Vì lúc đó siêu âm chưa đo xong khoảng cách tới tường",
+        "Vì xe phải quay đủ 360° thì con quay mới có số đo",
+        "Vì tường còn ở quá xa nên xe không thể đi tới được"
+      ],
+      "viSao": "Lệch 15° mà đi 90 cm thì lệch ngang hơn 23 cm, trong khi từ giữa cầu ra mép chỉ có 18 cm."
+    },
+    {
+      "hoi": "Mẹo \"lấy chính giữa hai mép\" đúng được là nhờ điều gì?",
+      "dung": "Bức tường và chùm siêu âm đều đối xứng",
+      "sai": [
+        "Bức tường có màu đỏ nên dễ thấy hơn",
+        "Robot quay nhanh dần trong lúc quét",
+        "Cầu luôn nằm ở bên phải của robot"
+      ],
+      "viSao": "Thấy sớm bao nhiêu ở mép này thì hết thấy muộn bấy nhiêu ở mép kia, nên hai sai lệch triệt tiêu nhau."
+    }
+  ]
+}

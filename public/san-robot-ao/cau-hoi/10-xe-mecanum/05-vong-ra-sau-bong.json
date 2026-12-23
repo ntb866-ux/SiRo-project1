@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Muốn bóng lăn về phía gôn, xe phải đứng ở đâu?",
+      "dung": "Sau bóng, phía xa gôn, thẳng hàng với gôn",
+      "sai": [
+        "Giữa bóng và gôn, mũi xe hướng về phía gôn",
+        "Bên cạnh bóng, mũi xe hướng ngang vào bóng",
+        "Ở đâu cũng được, miễn mũi xe hướng về gôn"
+      ],
+      "viSao": "Bóng đi theo hướng lực đẩy, nên lực phải hướng về gôn."
+    },
+    {
+      "hoi": "Xe đi phải 22, lùi 50, trái 22. Độ dời của xe là gì?",
+      "dung": "50 cm về phía sau",
+      "sai": [
+        "94 cm về phía sau",
+        "22 cm sang bên phải",
+        "72 cm chéo về sau"
+      ],
+      "viSao": "Hai đoạn ngang triệt tiêu nhau. Quãng đường thì là 22 + 50 + 22 = 94 cm."
+    },
+    {
+      "hoi": "Vì sao phải đo khoảng cách tới bóng trước khi đi ngang?",
+      "dung": "Đi ngang rồi thì bóng không còn nằm trước siêu âm",
+      "sai": [
+        "Đi ngang làm cho bóng tự lăn ra xa khỏi xe hơn",
+        "Siêu âm chỉ đo được đúng một lần trong cả lượt chạy",
+        "Đo sau khi đi ngang thì số đo sẽ lớn gấp đôi"
+      ],
+      "viSao": "Đo xong thì cất vào biến để dùng sau, lúc cần tính đoạn lùi."
+    },
+    {
+      "hoi": "Xe dừng ở vạch đen nhưng bóng vẫn lăn vào gôn. Vì sao?",
+      "dung": "Bóng giữ vận tốc của nó nhờ quán tính",
+      "sai": [
+        "Xe vẫn còn truyền lực đẩy cho bóng từ xa",
+        "Gôn hút quả bóng về phía bên trong lưới",
+        "Bóng nhẹ nên tự tăng tốc khi rời khỏi xe"
+      ],
+      "viSao": "Rời xe thì không còn lực đẩy. Bóng lăn tiếp và chậm dần vì lực cản."
+    }
+  ]
+}

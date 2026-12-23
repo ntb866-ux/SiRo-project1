@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Việc P: 30 điểm, 15 giây. Việc Q: 20 điểm, 5 giây. Việc nào đáng làm hơn tính theo mỗi giây?",
+      "dung": "Việc Q, được 4 điểm mỗi giây",
+      "sai": [
+        "Việc P, được 2 điểm mỗi giây",
+        "Việc P, vì được nhiều điểm hơn",
+        "Hai việc đáng giá như nhau"
+      ],
+      "viSao": "P: 30 : 15 = 2. Q: 20 : 5 = 4."
+    },
+    {
+      "hoi": "Vệ tinh nào nên để làm cuối cùng?",
+      "dung": "Cái ở xa, vì khỏi phải chạy về",
+      "sai": [
+        "Cái ở gần, vì khỏi phải chạy về",
+        "Cái ít điểm, vì có thể bỏ sót",
+        "Thứ tự nào cũng tốn giờ như nhau"
+      ],
+      "viSao": "Việc cuối không cần đường về. Bỏ được đoạn về dài nhất thì tiết kiệm nhất, miễn là vẫn kịp giờ."
+    },
+    {
+      "hoi": "Vì sao vệ tinh gần nhất chưa chắc là món hời nhất?",
+      "dung": "Việc nào cũng mất giờ để tăng tốc, phanh và quay",
+      "sai": [
+        "Vệ tinh ở gần luôn nặng hơn vệ tinh ở phía xa",
+        "Vệ tinh ở gần không được tính điểm khi hết giờ",
+        "Xe chạy ở gần thì chậm hơn nên luôn bị trễ giờ"
+      ],
+      "viSao": "Phần thời gian cố định đó lớn, nên việc ít điểm dù gần vẫn có điểm mỗi giây thấp."
+    },
+    {
+      "hoi": "Đẩy vệ tinh cần đi 45 cm rồi về giữa sân. Cả đi lẫn về dài bao nhiêu?",
+      "dung": "90 cm",
+      "sai": [
+        "45 cm",
+        "135 cm",
+        "60 cm"
+      ],
+      "viSao": "45 × 2 = 90 cm. So các vệ tinh phải tính cả đoạn về."
+    }
+  ]
+}

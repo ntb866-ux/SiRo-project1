@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Mê cung không có vòng kín, 16 ô. Có bao nhiêu lối đi nối các ô?",
+      "dung": "15",
+      "sai": [
+        "16",
+        "32",
+        "8"
+      ],
+      "viSao": "Mê cung dạng cây: số lối nối bằng số ô trừ 1."
+    },
+    {
+      "hoi": "Đi hết mê cung 9 ô rồi về nhà bằng quy tắc tay phải thì đi qua mấy đoạn, mỗi đoạn 40 cm? Dài bao nhiêu?",
+      "dung": "16 đoạn, dài 640 cm",
+      "sai": [
+        "8 đoạn, dài 320 cm",
+        "9 đoạn, dài 360 cm",
+        "18 đoạn, dài 720 cm"
+      ],
+      "viSao": "8 đoạn nối, mỗi đoạn đi hai lần: 16 × 40 = 640 cm."
+    },
+    {
+      "hoi": "Vì sao gọi \"đi một ô\" trước rồi mới vào vòng lặp \"cho đến khi thấy vàng\"?",
+      "dung": "Vì lúc đầu xe đang đứng trên ô vàng",
+      "sai": [
+        "Vì ô đầu tiên luôn có một nạn nhân",
+        "Vì cảm biến màu cần đi một ô mới bật",
+        "Vì vòng lặp không chứa được khối tự tạo"
+      ],
+      "viSao": "Vào vòng lặp ngay thì điều kiện dừng đúng liền, robot tưởng đã về nhà."
+    },
+    {
+      "hoi": "Khi nào quy tắc bám tường có thể bỏ sót chỗ trong mê cung?",
+      "dung": "Khi có cụm tường đứng riêng, không nối tường ngoài",
+      "sai": [
+        "Khi mê cung có quá nhiều ngõ cụt nằm cạnh nhau",
+        "Khi robot bám tay trái thay cho bám tay phải",
+        "Khi ô xuất phát nằm ở góc ngoài của mê cung"
+      ],
+      "viSao": "Tay lướt dọc một mặt tường liền thì không bao giờ chạm được cụm tường tách rời."
+    }
+  ]
+}

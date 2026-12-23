@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Mỗi khu có hai chỗ, chỗ thứ hai ở bên phải chỗ thứ nhất 20 cm. Đã giao một món đỏ ở −60 thì món đỏ thứ hai đặt ở đâu?",
+      "dung": "−40",
+      "sai": [
+        "−80",
+        "−60",
+        "−10"
+      ],
+      "viSao": "Giao xong một món thì biến của bệnh viện cộng thêm 20: −60 + 20 = −40."
+    },
+    {
+      "hoi": "Đọc màu xong mà đích vẫn là 999. Món hàng đó là gì?",
+      "dung": "Máy phát điện, cứ để yên",
+      "sai": [
+        "Bình nước, đem tới trường học",
+        "Thùng thuốc, đem tới bệnh viện",
+        "Hàng ở quá xa, phải đi 999 cm"
+      ],
+      "viSao": "999 là giá trị báo hiệu: không khu nào nhận món này."
+    },
+    {
+      "hoi": "Xe ở vị trí 60, cần tới −10. Khối \"tới (n)\" đi bao nhiêu?",
+      "dung": "−70 cm",
+      "sai": [
+        "70 cm",
+        "50 cm",
+        "−50 cm"
+      ],
+      "viSao": "−10 − 60 = −70, tức là sang trái 70 cm."
+    },
+    {
+      "hoi": "Nếu quên cộng 20 sau khi giao thì chuyện gì xảy ra với hai món cùng loại?",
+      "dung": "Món sau húc vào món trước ở cùng một chỗ",
+      "sai": [
+        "Món sau tự động sang chỗ trống bên cạnh",
+        "Món sau bị đưa nhầm sang khu của màu khác",
+        "Xe bỏ qua món sau vì đã giao đủ loại đó"
+      ],
+      "viSao": "Biến vẫn chỉ vào chỗ cũ, nơi đã có hàng."
+    }
+  ]
+}

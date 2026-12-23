@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Muốn đẩy kiện hàng sang trái, xe phải đứng ở đâu?",
+      "dung": "Bên phải kiện hàng, mũi quay sang trái",
+      "sai": [
+        "Bên trái kiện hàng, mũi quay sang phải",
+        "Phía sau kiện hàng, mũi quay lên trên",
+        "Bên phải kiện hàng, mũi quay sang phải"
+      ],
+      "viSao": "Vật đi theo hướng lực đẩy, nên xe đứng ở phía ngược lại với nơi muốn đẩy tới."
+    },
+    {
+      "hoi": "Có ba màu đỏ, xanh lá, xanh dương. Hỏi \"đỏ?\" rồi \"xanh lá?\" đều sai thì sao?",
+      "dung": "Chắc chắn là xanh dương, khỏi hỏi thêm",
+      "sai": [
+        "Phải hỏi lại câu \"đỏ?\" thêm một lần nữa",
+        "Cảm biến bị hỏng nên phải dừng chương trình",
+        "Chưa biết màu gì, cần thêm hai câu hỏi nữa"
+      ],
+      "viSao": "Còn đúng một khả năng nên để ở nhánh \"không thì\" cuối cùng."
+    },
+    {
+      "hoi": "Vật màu đỏ thì kênh nào của cảm biến cho số lớn nhất?",
+      "dung": "Kênh đỏ (R)",
+      "sai": [
+        "Kênh lục (G)",
+        "Kênh lam (B)",
+        "Cả ba kênh bằng nhau"
+      ],
+      "viSao": "Vật đỏ hắt lại ánh sáng đỏ, hấp thụ gần hết lục và lam. Ba kênh bằng nhau là vật trắng hoặc xám."
+    },
+    {
+      "hoi": "Mũi xe đẩy lệch sang một góc của kiện hàng thì sao?",
+      "dung": "Kiện hàng xoay rồi trượt khỏi mũi xe",
+      "sai": [
+        "Kiện hàng vẫn đi thẳng nhưng chậm hơn",
+        "Kiện hàng đứng yên không nhúc nhích",
+        "Kiện hàng dính chặt hơn vào mũi xe"
+      ],
+      "viSao": "Lực không đi qua tâm vật thì tạo tác dụng làm quay."
+    }
+  ]
+}

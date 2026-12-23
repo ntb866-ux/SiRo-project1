@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Robot vẽ xong hình vuông cạnh 75 cm và về đúng chỗ xuất phát. Nó đã đi tổng cộng bao nhiêu?",
+      "dung": "300 cm",
+      "sai": [
+        "225 cm",
+        "150 cm",
+        "375 cm"
+      ],
+      "viSao": "Hình vuông có 4 cạnh bằng nhau: 4 × 75 = 300 cm."
+    },
+    {
+      "hoi": "Robot đi đủ bốn cạnh nhưng bỏ lần quay phải thứ tư. Kết quả thế nào?",
+      "dung": "Về đúng chỗ cũ, nhưng nhìn sang trái",
+      "sai": [
+        "Về đúng chỗ cũ và nhìn đúng hướng cũ",
+        "Dừng cách chỗ cũ một cạnh hình vuông",
+        "Vết bút thiếu mất một cạnh hình vuông"
+      ],
+      "viSao": "Lần quay cuối không làm đổi vị trí, chỉ đổi hướng. Cạnh cuối đi sang trái nên xe dừng lại vẫn nhìn sang trái."
+    },
+    {
+      "hoi": "Đổi cả bốn khối \"quay phải 90\" thành \"quay trái 90\". Robot vẽ ra hình gì?",
+      "dung": "Hình vuông nằm ở phía bên kia của ô xuất phát",
+      "sai": [
+        "Hình vuông cũ, chỉ khác là vẽ nhanh hơn",
+        "Một đường gấp khúc không khép kín",
+        "Một hình thoi có hai góc nhọn"
+      ],
+      "viSao": "Độ dài cạnh và góc không đổi nên vẫn là hình vuông. Đổi chiều quay thì hình lật sang bên trái."
+    },
+    {
+      "hoi": "Vết bút trên sân cho bạn biết điều gì về chuyến đi?",
+      "dung": "Đường mà robot đã đi qua",
+      "sai": [
+        "Tốc độ của robot ở từng đoạn",
+        "Thời gian robot đi hết mỗi cạnh",
+        "Hướng đầu xe lúc robot dừng hẳn"
+      ],
+      "viSao": "Vết bút là quỹ đạo: tập hợp các chỗ robot đã qua. Nó không ghi lại xe đi nhanh hay chậm."
+    }
+  ]
+}

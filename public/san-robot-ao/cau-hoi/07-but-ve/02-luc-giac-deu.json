@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vẽ ngũ giác đều (5 cạnh), mỗi đỉnh robot quay bao nhiêu độ?",
+      "dung": "72°",
+      "sai": [
+        "108°",
+        "60°",
+        "75°"
+      ],
+      "viSao": "360° : 5 = 72°. Số 108° là góc trong của ngũ giác đều."
+    },
+    {
+      "hoi": "Góc trong của lục giác đều là 120°, sao robot chỉ quay 60°?",
+      "dung": "Vì robot quay góc ngoài: 180° − 120°",
+      "sai": [
+        "Vì robot chỉ cần quay nửa góc trong",
+        "Vì robot quay hai lần ở mỗi đỉnh",
+        "Vì bút vẽ đặt lệch so với tâm xe"
+      ],
+      "viSao": "Robot đang nhìn thẳng theo cạnh cũ. Nó chỉ quay phần chênh giữa hướng cũ và hướng mới."
+    },
+    {
+      "hoi": "Lục giác cạnh 50 cm. Robot đi hết hình được bao nhiêu xentimét?",
+      "dung": "300 cm",
+      "sai": [
+        "250 cm",
+        "360 cm",
+        "56 cm"
+      ],
+      "viSao": "6 cạnh × 50 cm = 300 cm. Số 360 là tổng góc quay tính bằng độ, không phải quãng đường."
+    },
+    {
+      "hoi": "Một đa giác đều cần robot quay 40° ở mỗi đỉnh. Hình có mấy cạnh?",
+      "dung": "9",
+      "sai": [
+        "8",
+        "10",
+        "40"
+      ],
+      "viSao": "360 : 40 = 9 cạnh."
+    }
+  ]
+}

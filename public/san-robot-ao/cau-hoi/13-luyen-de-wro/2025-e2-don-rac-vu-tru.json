@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Tâm lồng ở trước trục bánh 17 cm. Mảnh rác ở góc quay phải 75°, cách trục bánh 60 cm. Trục bánh phải đi bao nhiêu để lồng trùm đúng?",
+      "dung": "43 cm",
+      "sai": [
+        "60 cm",
+        "77 cm",
+        "75 cm"
+      ],
+      "viSao": "60 − 17 = 43, vì tâm lồng ở trước trục bánh 17 cm."
+    },
+    {
+      "hoi": "Khối \"lấy rác\" có ô góc quay phải. Mảnh rác ở bên trái 30° thì điền số nào?",
+      "dung": "−30",
+      "sai": [
+        "30",
+        "150",
+        "0"
+      ],
+      "viSao": "Quay trái 30° là quay phải −30°, không cần viết khối khác."
+    },
+    {
+      "hoi": "Một mảnh rác bay nhanh gấp 3 lần mảnh khác cùng khối lượng. Động năng gấp mấy?",
+      "dung": "9 lần",
+      "sai": [
+        "3 lần",
+        "6 lần",
+        "27 lần"
+      ],
+      "viSao": "Động năng tăng theo bình phương tốc độ: 3 × 3 = 9."
+    },
+    {
+      "hoi": "Rác ở quỹ đạo cao có thể bay hàng trăm năm vì sao?",
+      "dung": "Ở đó gần như không có không khí cản lại",
+      "sai": [
+        "Mỗi mảnh rác có một động cơ nhỏ đẩy tới",
+        "Ánh sáng Mặt Trời luôn đẩy nó chạy mãi",
+        "Trạm vũ trụ kéo theo nó trên đường bay"
+      ],
+      "viSao": "Không có lực cản làm mất năng lượng thì rác không hạ dần độ cao. Trọng lực cứ giữ cho nó bay vòng quanh Trái Đất."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Tốc độ 44 thì máy trượt 10 cm. Tốc độ 88 thì trượt khoảng bao xa?",
+      "dung": "40 cm",
+      "sai": [
+        "20 cm",
+        "88 cm",
+        "30 cm"
+      ],
+      "viSao": "Quãng trượt tỉ lệ với bình phương tốc độ: gấp 2 tốc độ thì gấp 4 quãng."
+    },
+    {
+      "hoi": "Máy quay nặng gấp đôi, rời xe cùng tốc độ. Nó trượt thế nào?",
+      "dung": "Xa như cũ",
+      "sai": [
+        "Xa gấp đôi",
+        "Gần bằng một nửa",
+        "Không trượt được"
+      ],
+      "viSao": "s = v² : (2μg), khối lượng không có trong công thức."
+    },
+    {
+      "hoi": "Vì sao xe đã phanh mà máy quay vẫn đi tiếp?",
+      "dung": "Do quán tính, máy giữ vận tốc đang có",
+      "sai": [
+        "Do xe vẫn còn đẩy máy từ phía sau tới",
+        "Do ma sát đẩy máy đi về phía trước",
+        "Do vạch đỏ làm mặt đường dốc xuống"
+      ],
+      "viSao": "Rời mũi xe rồi thì chỉ còn ma sát, và ma sát làm máy chậm dần."
+    },
+    {
+      "hoi": "Muốn máy trượt xa gấp 4 lần thì tốc độ phải gấp mấy?",
+      "dung": "2 lần",
+      "sai": [
+        "4 lần",
+        "16 lần",
+        "1,41 lần"
+      ],
+      "viSao": "√4 = 2."
+    }
+  ]
+}

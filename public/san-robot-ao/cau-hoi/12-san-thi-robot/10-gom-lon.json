@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao siêu âm bên hông vừa báo có lon mà xe phải đi thêm vài xentimét mới quay?",
+      "dung": "Chùm âm loe ra nên báo lon trước khi xe ngang lon",
+      "sai": [
+        "Siêu âm đo chậm nên lon đã nằm ở phía sau lưng xe",
+        "Lon tự lăn về phía trước thêm vài xentimét nữa",
+        "Bánh xe cần chạy thêm một đoạn mới quay được góc"
+      ],
+      "viSao": "Xe chưa thẳng hàng với lon mà quay ngay thì đẩy lệch, lon xoay và trượt khỏi mũi."
+    },
+    {
+      "hoi": "Lon chưa gom cách dưới 55 cm, lon đã vào gôn cách trên 100 cm. Ngưỡng nào tránh đẩy lại lon cũ?",
+      "dung": "60 cm",
+      "sai": [
+        "120 cm",
+        "30 cm",
+        "105 cm"
+      ],
+      "viSao": "Ngưỡng 60 thấy mọi lon chưa gom mà bỏ qua lon trong gôn. Số 30 thì sót lon ở xa."
+    },
+    {
+      "hoi": "Chạy dọc một đường thẳng và nhìn sang bên có lợi gì so với chạy lung tung tìm lon?",
+      "dung": "Quét hết sân một lượt nên chắc chắn không sót lon",
+      "sai": [
+        "Các lon tự xếp thành hàng khi thấy xe chạy qua",
+        "Xe không cần cảm biến nào mà vẫn tìm được lon",
+        "Lon nằm gần nhau hơn nên chỉ cần đẩy một lần"
+      ],
+      "viSao": "Đó là quét có hệ thống. Mỗi chỗ trên sân được nhìn đúng một lần."
+    },
+    {
+      "hoi": "Đẩy xong một lon, vì sao phải lùi về đúng đường chạy cũ và quay lại hướng cũ?",
+      "dung": "Để lượt lặp sau tìm lon kế tiếp y như lượt trước",
+      "sai": [
+        "Để lon vừa đẩy không lăn ngược trở lại về sân",
+        "Để mắt dò line đọc lại được vạch gôn lần nữa",
+        "Để siêu âm có thời gian nguội trước khi đo tiếp"
+      ],
+      "viSao": "Cuối mỗi lượt giống đầu mỗi lượt thì mới đặt vào vòng lặp được."
+    }
+  ]
+}

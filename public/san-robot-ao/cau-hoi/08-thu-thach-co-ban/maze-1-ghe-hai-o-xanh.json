@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao nên ghé ô B1 trước ô A2?",
+      "dung": "Vì giữa A1 và A2 có tường, đi qua B1 thì thuận đường",
+      "sai": [
+        "Vì ô B1 nằm gần robot hơn ô A2 đúng một nửa quãng",
+        "Vì đề bài bắt buộc phải ghé các ô theo thứ tự chữ cái",
+        "Vì ô A2 chỉ đổi màu sau khi robot đã vào ô B1 trước"
+      ],
+      "viSao": "Đường tới A2 phải vòng qua B1 và B2, nên ghé B1 trên đường đi luôn."
+    },
+    {
+      "hoi": "Đường đi A1 → B1 → B2 → A2 dài bao nhiêu, biết mỗi ô 50 cm?",
+      "dung": "150 cm",
+      "sai": [
+        "50 cm",
+        "100 cm",
+        "200 cm"
+      ],
+      "viSao": "Ba lần chuyển ô, mỗi lần 50 cm."
+    },
+    {
+      "hoi": "Robot đi từ B1 lên B2 rồi muốn sang A2 (bên trái B2). Phải quay thế nào?",
+      "dung": "Trái 90°",
+      "sai": [
+        "Phải 90°",
+        "180°",
+        "Không quay"
+      ],
+      "viSao": "Đang nhìn lên trên, A2 nằm bên trái nên quay trái 90°."
+    },
+    {
+      "hoi": "Khối \"nghỉ 1 giây\" ở ô xanh thực ra làm gì?",
+      "dung": "Giữ chương trình chờ 1 giây rồi mới chạy lệnh sau",
+      "sai": [
+        "Làm robot chạy chậm lại trong 1 giây kế tiếp",
+        "Tắt hẳn chương trình sau khi hết 1 giây",
+        "Cho robot quay tại chỗ trong vòng 1 giây"
+      ],
+      "viSao": "Lệnh \"đi\" trước đó đã phanh xe lại, nên trong lúc chờ xe đứng yên trong ô."
+    }
+  ]
+}

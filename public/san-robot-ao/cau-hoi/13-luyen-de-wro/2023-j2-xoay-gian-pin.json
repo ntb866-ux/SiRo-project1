@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Mũi xe đẩy cách trục 10 cm. Phải đẩy bao nhiêu để cần xoay 45°?",
+      "dung": "10 cm",
+      "sai": [
+        "5 cm",
+        "20 cm",
+        "45 cm"
+      ],
+      "viSao": "Tam giác vuông có góc 45° là vuông cân, hai cạnh góc vuông bằng nhau."
+    },
+    {
+      "hoi": "Cả ba giàn đều đẩy 8 cm thì giàn 3 (cách trục 16 cm) xoay thế nào?",
+      "dung": "Xoay ít hơn 45°",
+      "sai": [
+        "Xoay đúng 45°",
+        "Xoay nhiều hơn 45°",
+        "Không xoay chút nào"
+      ],
+      "viSao": "tan(góc) = 8 : 16 = 0,5, góc chỉ khoảng 27°."
+    },
+    {
+      "hoi": "Vì sao tay nắm cửa gắn xa bản lề?",
+      "dung": "Cánh tay đòn dài nên chỉ cần đẩy nhẹ",
+      "sai": [
+        "Để cửa xoay được góc lớn hơn khi mở",
+        "Để cửa nặng đều cả hai bên bản lề",
+        "Vì gần bản lề thì cửa mở nhanh quá"
+      ],
+      "viSao": "Moment = lực × cánh tay đòn. Đẩy càng xa trục thì lực càng nhỏ, đổi lại tay đi dài hơn."
+    },
+    {
+      "hoi": "Vì sao ba giàn pin phải xoay cùng một góc dù đứng ở ba chỗ khác nhau?",
+      "dung": "Các tia nắng tới sân gần như song song",
+      "sai": [
+        "Ba giàn được nối với nhau bằng một cần",
+        "Mặt Trời quay theo hướng của từng giàn",
+        "Xe đẩy ba giàn với cùng một tốc độ"
+      ],
+      "viSao": "Mặt Trời ở rất xa so với khoảng cách giữa các giàn."
+    }
+  ]
+}

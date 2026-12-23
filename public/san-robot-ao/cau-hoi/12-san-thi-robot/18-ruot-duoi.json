@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Hai xe cách nhau 240 cm, xe sau 32 cm/s, xe trước 12 cm/s. Bao lâu thì đuổi kịp?",
+      "dung": "12 giây",
+      "sai": [
+        "7,5 giây",
+        "20 giây",
+        "5,5 giây"
+      ],
+      "viSao": "Mỗi giây gần thêm 32 − 12 = 20 cm. 240 : 20 = 12 giây."
+    },
+    {
+      "hoi": "Hai xe chạy cùng chiều, nhanh bằng nhau. Khoảng cách giữa chúng thế nào?",
+      "dung": "Không đổi, nên không bao giờ đuổi kịp",
+      "sai": [
+        "Giảm dần, nên lâu sau sẽ đuổi kịp",
+        "Tăng dần, vì xe trước đi trước một đoạn",
+        "Lúc tăng lúc giảm tùy theo khúc đường cong"
+      ],
+      "viSao": "Hiệu hai tốc độ bằng 0 thì mỗi giây không gần thêm được chút nào."
+    },
+    {
+      "hoi": "Ngồi trên xe trước chạy 10 cm/s, bạn thấy xe sau chạy 30 cm/s tiến lại gần với tốc độ bao nhiêu?",
+      "dung": "20 cm/s",
+      "sai": [
+        "30 cm/s",
+        "40 cm/s",
+        "10 cm/s"
+      ],
+      "viSao": "Đó là tốc độ tương đối: 30 − 10 = 20 cm/s. Nhanh hay chậm phụ thuộc vào chỗ đứng quan sát."
+    },
+    {
+      "hoi": "Vì sao xe trước kéo theo một thùng tròn?",
+      "dung": "Mặt tròn luôn có chỗ dội sóng siêu âm về xe sau",
+      "sai": [
+        "Thùng tròn làm xe trước chạy chậm lại cho dễ đuổi",
+        "Thùng tròn hút sóng siêu âm nên số đo ổn định hơn",
+        "Mặt tròn sáng hơn nên mắt dò line nhìn thấy được"
+      ],
+      "viSao": "Ở khúc cua, đuôi xe phẳng nằm xiên làm sóng dội sang bên, như gương đặt nghiêng."
+    }
+  ]
+}

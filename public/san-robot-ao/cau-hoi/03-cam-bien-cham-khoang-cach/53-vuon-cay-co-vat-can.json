@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao chia lối 140 cm thành 7 bước 20 cm?",
+      "dung": "Để trước mỗi bước robot kịp nhìn xem có thùng không",
+      "sai": [
+        "Để robot chạy hết lối nhanh hơn so với đi một mạch",
+        "Để bánh xe quay đúng một vòng trong mỗi bước đi",
+        "Để số khối lệnh trong chương trình giảm đi một nửa"
+      ],
+      "viSao": "Khối \"đi tới 140\" không nhìn gì trong lúc chạy. Chia nhỏ ra thì robot có phản hồi từ môi trường."
+    },
+    {
+      "hoi": "Mỗi bước dài 20 cm. Ngưỡng phát hiện thùng nào dễ gây đâm thùng?",
+      "dung": "15 cm",
+      "sai": [
+        "22 cm",
+        "25 cm",
+        "28 cm"
+      ],
+      "viSao": "Thùng cách 18 cm thì ngưỡng 15 chưa thấy, robot đi tiếp 20 cm và đâm vào. Ngưỡng phải lớn hơn một bước."
+    },
+    {
+      "hoi": "Vòng tránh gồm ra ngoài 20, đi song song 60, trở vào 20. Biến bước phải tăng thêm bao nhiêu?",
+      "dung": "3",
+      "sai": [
+        "1",
+        "5",
+        "60"
+      ],
+      "viSao": "Hai đoạn 20 ngược hướng nên triệt tiêu. Robot tiến thêm 60 cm dọc lối, bằng 60 : 20 = 3 bước."
+    },
+    {
+      "hoi": "Quên tăng biến bước sau khi vòng tránh thì sao?",
+      "dung": "Robot đi quá cuối lối 60 cm",
+      "sai": [
+        "Robot dừng sớm trước cuối lối",
+        "Robot vòng tránh mãi một chỗ",
+        "Robot quay lại đầu lối đi"
+      ],
+      "viSao": "Biến bước cho rằng xe chưa đi 60 cm đó, nên xe đi đủ 7 bước nữa tính cả phần đã đi, và vượt quá cuối lối."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Khi vẽ lại hầm ngục ra giấy để tìm đường, cần giữ lại điều gì?",
+      "dung": "Ô nào có sàn và ô nào bị nứt",
+      "sai": [
+        "Màu sắc của các đèn và cổng sắt",
+        "Số quái vật đang có trên sân",
+        "Hình dáng của từng ô sàn đá"
+      ],
+      "viSao": "Chỉ hai điều đó quyết định robot đi được hay không. Bỏ phần còn lại đi thì bài toán đơn giản hẳn."
+    },
+    {
+      "hoi": "Bản đồ nào cũng là một ví dụ của trừu tượng hóa?",
+      "dung": "Sơ đồ tàu điện chỉ vẽ các ga và đường nối",
+      "sai": [
+        "Ảnh chụp từ vệ tinh thấy rõ từng mái nhà",
+        "Đoạn phim quay lại cả chuyến đi từ đầu",
+        "Bức tranh vẽ thật giống một góc phố đông"
+      ],
+      "viSao": "Sơ đồ bỏ hết nhà cửa, đường phố, chỉ giữ thứ cần cho việc chọn tuyến."
+    },
+    {
+      "hoi": "Ô sàn rộng 30 cm. Robot đi từ giữa một ô tới giữa ô cách đó 2 ô thì ghi bao nhiêu xentimét?",
+      "dung": "60 cm",
+      "sai": [
+        "30 cm",
+        "75 cm",
+        "90 cm"
+      ],
+      "viSao": "Từ tâm ô này sang tâm ô kế là một cạnh ô: 2 × 30 = 60 cm."
+    },
+    {
+      "hoi": "Ô sàn bình thường đứng yên dưới robot vì sao?",
+      "dung": "Lực nâng cân bằng với trọng lực",
+      "sai": [
+        "Trên ô sàn không có trọng lực",
+        "Robot đứng yên nên không có lực",
+        "Ô sàn nặng hơn robot rất nhiều"
+      ],
+      "viSao": "Hai lực bằng nhau và ngược chiều nên triệt tiêu. Ô nứt mất chỗ đỡ, chỉ còn trọng lực nên rơi."
+    }
+  ]
+}

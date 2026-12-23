@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Lượt thi dài 120 giây, chuyến chậm nhất 33 giây. Đồng hồ quá mốc nào thì không đi nữa?",
+      "dung": "87 giây",
+      "sai": [
+        "97 giây",
+        "72 giây",
+        "33 giây"
+      ],
+      "viSao": "120 − 33 = 87."
+    },
+    {
+      "hoi": "Vì sao tính theo chuyến chậm nhất, không theo chuyến nhanh?",
+      "dung": "Để dù gặp lúc chậm vẫn về kịp giờ",
+      "sai": [
+        "Để làm được nhiều chuyến hơn bình thường",
+        "Vì chuyến nào cũng mất đúng 33 giây",
+        "Vì chuyến nhanh được ít điểm hơn hẳn"
+      ],
+      "viSao": "Đó là chừa hệ số an toàn. Tính sát thì gặp chuyến chậm là hết giờ giữa đường."
+    },
+    {
+      "hoi": "Đồng hồ đang chỉ 60 giây trên lượt 105 giây. Xe có nên đi chuyến nữa không?",
+      "dung": "Nên, vì còn 45 giây, hơn 33 giây",
+      "sai": [
+        "Không, vì đã quá nửa thời gian rồi",
+        "Không, vì còn 45 giây là quá ít",
+        "Nên, vì còn tới 60 giây nữa mới hết"
+      ],
+      "viSao": "105 − 60 = 45 giây, đủ cho cả chuyến chậm nhất."
+    },
+    {
+      "hoi": "Dùng \"lặp 4 lần\" trong bài này thì rủi ro là gì?",
+      "dung": "Người nạp chậm thì xe hết giờ giữa đường",
+      "sai": [
+        "Xe luôn về sớm và đứng chờ rất lâu",
+        "Các túi đều bị đặt lên cùng một chỗ",
+        "Đồng hồ bị đặt lại sau mỗi vòng lặp"
+      ],
+      "viSao": "Số chuyến làm được thay đổi mỗi lượt, nên phải hỏi đồng hồ trước mỗi chuyến."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Bê tông đọc 76, gỗ 62, nhựa đường 39, vết nứt 10. Ngưỡng nào dùng được cho cả ba cầu?",
+      "dung": "25",
+      "sai": [
+        "50",
+        "70",
+        "5"
+      ],
+      "viSao": "Ngưỡng phải dưới mặt cầu sẫm nhất (39) và trên vết nứt (10). Số 50 làm cả cầu nhựa đường thành vết nứt."
+    },
+    {
+      "hoi": "Trên biểu đồ độ sáng, vết nứt trông thế nào?",
+      "dung": "Một hố sâu và hẹp",
+      "sai": [
+        "Một bậc thang rộng",
+        "Một chỗ lõm nông và rộng",
+        "Một đỉnh nhọn vọt lên cao"
+      ],
+      "viSao": "Bậc thang là sang cầu khác, lõm nông là vệt bẩn. Vết nứt gần như không phản xạ ánh sáng."
+    },
+    {
+      "hoi": "Với việc kiểm tra cầu, lỗi nào nguy hiểm hơn?",
+      "dung": "Bỏ sót, vì vết nứt thật không được sửa",
+      "sai": [
+        "Báo nhầm, vì tốn thêm một ít keo bơm",
+        "Báo nhầm, vì robot phải dừng nhiều hơn",
+        "Hai lỗi luôn nguy hiểm như nhau"
+      ],
+      "viSao": "Báo nhầm chỉ tốn thời gian và keo. Bỏ sót thì cầu có thể hỏng thêm mà không ai biết."
+    },
+    {
+      "hoi": "Vì sao chạy quá nhanh thì dễ lướt qua vết nứt hẹp?",
+      "dung": "Vết nứt có thể lọt vào giữa hai lần đọc cảm biến",
+      "sai": [
+        "Chạy nhanh làm cho tia hồng ngoại bị cong đi",
+        "Chạy nhanh thì vết nứt phản xạ nhiều ánh sáng hơn",
+        "Bánh xe chạy nhanh che mất mắt dò ở dưới gầm"
+      ],
+      "viSao": "Cảm biến đọc từng lần cách nhau một chút. Xe càng nhanh thì khoảng cách giữa hai chỗ đọc càng xa."
+    }
+  ]
+}

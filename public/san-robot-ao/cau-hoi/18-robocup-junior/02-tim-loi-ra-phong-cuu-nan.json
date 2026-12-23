@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Sàn xám đọc khoảng 47, vạch đen khoảng 10. Mắt dò line bỗng đọc 84. Xe đang ở trên gì?",
+      "dung": "Vạch bạc của lối vào",
+      "sai": [
+        "Vạch đen của lối ra",
+        "Sàn phòng màu xám",
+        "Ô cửa đã bị bịt kín"
+      ],
+      "viSao": "Bạc khoảng 85, sàn xám khoảng 47, vạch đen khoảng 10."
+    },
+    {
+      "hoi": "Cần phân biệt 5 mức sáng khác nhau thì phải đặt mấy ngưỡng?",
+      "dung": "4 ngưỡng",
+      "sai": [
+        "5 ngưỡng",
+        "2 ngưỡng",
+        "10 ngưỡng"
+      ],
+      "viSao": "Mỗi ngưỡng nằm giữa hai mức cạnh nhau, 5 mức thì có 4 khoảng giữa."
+    },
+    {
+      "hoi": "Vì sao gặp vạch bạc phải lùi về đúng giữa phòng?",
+      "dung": "Để phép đo và quãng đi ở cửa sau vẫn đúng",
+      "sai": [
+        "Để vạch bạc không làm cảm biến bị lóa hỏng",
+        "Để cửa bị bịt kín có thời gian mở ra lại",
+        "Để siêu âm nhìn được xuyên qua cả hai cửa"
+      ],
+      "viSao": "Mọi khoảng cách đều tính từ giữa phòng. Đứng lệch thì số nào cũng lệch."
+    },
+    {
+      "hoi": "Gương và tờ giấy trắng đều dội nhiều ánh sáng. Khác nhau ở đâu?",
+      "dung": "Gương dội theo một hướng, giấy tỏa ra mọi hướng",
+      "sai": [
+        "Gương dội mọi màu, giấy chỉ dội được ánh sáng trắng",
+        "Gương phát ra ánh sáng, giấy thì hấp thụ ánh sáng",
+        "Gương dội chậm hơn nên ảnh nhìn thấy rõ hơn giấy"
+      ],
+      "viSao": "Mặt nhẵn cho phản xạ gương, mặt nhám cho phản xạ khuếch tán."
+    }
+  ]
+}

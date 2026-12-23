@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Mỗi bước 5 cm, robot thấy trống 4 bước liền, tới bước thứ 5 thì thấy xe. Xong bước thứ 5, biến khe bằng bao nhiêu?",
+      "dung": "0",
+      "sai": [
+        "20",
+        "4",
+        "25"
+      ],
+      "viSao": "Bốn bước trống làm khe tăng lên 20, nhưng gặp xe thì biến được đặt lại về 0 để đo khe sau."
+    },
+    {
+      "hoi": "Quên khối đặt khe về 0 khi gặp xe thì lỗi gì xảy ra?",
+      "dung": "Các khe hẹp bị cộng dồn, xe rẽ nhầm vào khe hẹp",
+      "sai": [
+        "Robot chạy hết dãy xe mà không rẽ vào khe nào",
+        "Siêu âm bên hông không đo được khoảng cách nữa",
+        "Robot chỉ nhận ra được khe đầu tiên trên đường"
+      ],
+      "viSao": "Hai khe 15 cm cộng lại thành 30, vượt ngưỡng 25, dù không khe nào đủ rộng."
+    },
+    {
+      "hoi": "Khe hẹp tối đa gần 20 cm, khe đúng 40 cm. Vì sao chọn ngưỡng 25 chứ không chọn 40?",
+      "dung": "Vì chùm siêu âm loe ra nên khe trông hẹp hơn thật",
+      "sai": [
+        "Vì xe chỉ rộng 25 cm nên khe 25 cm là vừa khít",
+        "Vì số 40 không chia hết cho mỗi bước đi 5 cm",
+        "Vì ngưỡng nhỏ hơn thì robot chạy được nhanh hơn"
+      ],
+      "viSao": "Khe 40 cm có thể chỉ đo được khoảng 30 đến 35 cm. Ngưỡng 25 vẫn lớn hơn mọi khe hẹp mà không bỏ sót khe đúng."
+    },
+    {
+      "hoi": "Đổi mỗi bước từ 5 cm thành 1 cm thì phép đo thay đổi thế nào?",
+      "dung": "Đo mịn hơn nhưng chạy lâu hơn",
+      "sai": [
+        "Đo mịn hơn và chạy cũng nhanh hơn",
+        "Đo kém đi vì có quá nhiều số liệu",
+        "Không đổi gì vì khe vẫn rộng như cũ"
+      ],
+      "viSao": "Sai số cỡ một bước, bước nhỏ thì sai số nhỏ. Đổi lại robot phải dừng đo nhiều lần hơn."
+    }
+  ]
+}

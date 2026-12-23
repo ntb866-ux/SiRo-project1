@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Sau \"lặp 3 lần { đi 100, trái 90 }\", robot lúc đầu nhìn lên giờ nhìn về đâu?",
+      "dung": "Sang phải",
+      "sai": [
+        "Xuống dưới",
+        "Sang trái",
+        "Lên trên"
+      ],
+      "viSao": "Quay trái 270° tương đương quay phải 90°, nên robot nhìn sang phải."
+    },
+    {
+      "hoi": "Vì sao phải thêm một khối \"phải 90\" giữa hai vòng lặp?",
+      "dung": "Để bù lần quay dư ở cuối vòng lặp thứ nhất",
+      "sai": [
+        "Để robot dừng lại nghỉ trước khung vuông nhỏ",
+        "Để khung vuông nhỏ có đủ bốn góc như khung lớn",
+        "Để đổi cạnh từ 100 cm xuống còn 50 cm"
+      ],
+      "viSao": "Vòng lặp quay cả sau cạnh thứ ba, trong khi đường ở chỗ nối đi thẳng."
+    },
+    {
+      "hoi": "Hai đoạn lệnh của hai khung khác nhau ở điều gì?",
+      "dung": "Độ dài cạnh và chiều quay",
+      "sai": [
+        "Số lần lặp và góc quay",
+        "Góc quay và loại khối lệnh",
+        "Số lần lặp và độ dài cạnh"
+      ],
+      "viSao": "Cả hai đều lặp 3 lần và quay 90°. Khung lớn cạnh 100 rẽ trái, khung nhỏ cạnh 50 rẽ phải."
+    },
+    {
+      "hoi": "Khi ghép hai đoạn chương trình, bạn cần biết điều gì ở chỗ nối?",
+      "dung": "Robot đang ở đâu và nhìn về hướng nào",
+      "sai": [
+        "Robot đã dùng hết bao nhiêu khối lệnh",
+        "Robot còn lại bao nhiêu phần trăm pin",
+        "Robot đã chạy được tổng cộng mấy giây"
+      ],
+      "viSao": "Đoạn sau bắt đầu từ trạng thái đoạn trước để lại, như chạy tiếp sức phải nhận gậy đúng chỗ."
+    }
+  ]
+}

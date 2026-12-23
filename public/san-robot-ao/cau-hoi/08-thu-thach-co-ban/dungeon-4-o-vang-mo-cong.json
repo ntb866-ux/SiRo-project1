@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao phải vào ô vàng trước khi tới cổng?",
+      "dung": "Vì cổng chỉ mở sau khi có robot vào ô vàng",
+      "sai": [
+        "Vì ô vàng nằm gần robot hơn so với ô xanh",
+        "Vì ô vàng làm cho robot chạy nhanh hơn lên",
+        "Vì đi qua cổng rồi thì ô vàng sẽ sập xuống"
+      ],
+      "viSao": "Điều kiện phải xảy ra trước thì kết quả mới có. Đổi thứ tự lệnh thì robot húc vào cổng đóng."
+    },
+    {
+      "hoi": "Từ ô vàng, đi lùi thẳng về ô xanh có lợi gì so với quay đầu 180°?",
+      "dung": "Bớt được một khối lệnh quay",
+      "sai": [
+        "Quãng đường ngắn hơn 25 cm",
+        "Cổng mở rộng hơn khi đi lùi",
+        "Bánh xe không bị trượt trên đá"
+      ],
+      "viSao": "Quãng đường như nhau. Đổi chiều quay của cả hai bánh thì xe đi ngược lại mà thân vẫn giữ hướng."
+    },
+    {
+      "hoi": "Ô vàng trong bài hoạt động giống thứ nào nhất?",
+      "dung": "Tấm thảm mở cửa tự động ở siêu thị",
+      "sai": [
+        "Bóng đèn sáng liên tục trong phòng",
+        "Cây thước dùng để đo chiều dài đường",
+        "Chiếc quạt quay đều cả ngày lẫn đêm"
+      ],
+      "viSao": "Cả hai là công tắc: có sự kiện bước lên thì trạng thái của cửa mới đổi."
+    },
+    {
+      "hoi": "Từ ô vàng tới ô xanh là 5 phiến, mỗi phiến 25 cm. Khối đi lùi ghi bao nhiêu?",
+      "dung": "125 cm",
+      "sai": [
+        "100 cm",
+        "150 cm",
+        "30 cm"
+      ],
+      "viSao": "5 × 25 = 125 cm, tính từ giữa ô vàng tới giữa ô xanh."
+    }
+  ]
+}

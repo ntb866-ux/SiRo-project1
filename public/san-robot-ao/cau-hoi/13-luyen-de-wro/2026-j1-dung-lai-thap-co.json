@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Góc động cơ C là 360 + 60 × i. Có thêm đế số 4 với 4 bậc thì dừng ở góc nào?",
+      "dung": "600°",
+      "sai": [
+        "540°",
+        "240°",
+        "420°"
+      ],
+      "viSao": "360 + 60 × 4 = 600."
+    },
+    {
+      "hoi": "Vì sao phải tắt nam châm rồi mới nâng lên?",
+      "dung": "Còn điện thì nam châm kéo đỉnh tháp lên theo",
+      "sai": [
+        "Tắt điện thì động cơ C mới nâng lên nổi",
+        "Còn điện thì nam châm đẩy đỉnh tháp đổ ra",
+        "Tắt điện thì đỉnh tháp dính chặt vào đế"
+      ],
+      "viSao": "Nam châm điện mất gần hết từ tính khi ngắt dòng, lúc đó đỉnh mới được nhả."
+    },
+    {
+      "hoi": "Đỉnh tháp đặt lệch mà vẫn đứng được khi nào?",
+      "dung": "Khi trọng tâm còn nằm phía trên mặt đế",
+      "sai": [
+        "Khi đỉnh tháp nặng hơn hẳn cái đế tháp",
+        "Khi hơn nửa đỉnh tháp ra ngoài mặt đế",
+        "Khi mặt đế có số bậc bằng số của tháp"
+      ],
+      "viSao": "Đường thẳng đứng qua trọng tâm còn rơi vào mặt tựa thì vật chưa đổ."
+    },
+    {
+      "hoi": "Mỗi lượt xe quay 240°. Sau ba lượt xe nhìn hướng nào?",
+      "dung": "Đúng hướng ban đầu",
+      "sai": [
+        "Ngược hướng ban đầu",
+        "Lệch phải 60°",
+        "Lệch trái 120°"
+      ],
+      "viSao": "3 × 240 = 720°, đúng hai vòng."
+    }
+  ]
+}

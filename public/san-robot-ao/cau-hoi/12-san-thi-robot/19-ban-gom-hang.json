@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Kiện A được 5 điểm mất 20 giây, kiện B được 3 điểm mất 6 giây. Kiện nào đáng lấy trước?",
+      "dung": "Kiện B, vì được 0,5 điểm mỗi giây",
+      "sai": [
+        "Kiện A, vì tổng số điểm lớn hơn",
+        "Kiện A, vì được 0,25 điểm mỗi giây",
+        "Như nhau, vì kiện nào cũng có điểm"
+      ],
+      "viSao": "A: 5 : 20 = 0,25 điểm mỗi giây. B: 3 : 6 = 0,5 điểm mỗi giây."
+    },
+    {
+      "hoi": "Lồng trùm được hàng cách trục bánh 17 cm. Kiện hàng cách 65 cm thì xe đi tới bao nhiêu?",
+      "dung": "48 cm",
+      "sai": [
+        "65 cm",
+        "82 cm",
+        "17 cm"
+      ],
+      "viSao": "65 − 17 = 48 cm. Lùi về cũng đúng 48 cm thì xe lại ở cột cũ."
+    },
+    {
+      "hoi": "Bài toán \"chọn món nào để đáng giá nhất khi sức chứa có hạn\" gọi là gì?",
+      "dung": "Bài toán cái túi",
+      "sai": [
+        "Bài toán con gà và quả trứng",
+        "Bài toán người giao hàng",
+        "Bài toán đuổi nhau"
+      ],
+      "viSao": "Ở đây \"sức chứa\" là 75 giây, \"đồ vật\" là các kiện hàng với số điểm khác nhau."
+    },
+    {
+      "hoi": "Vì sao nên tạo khối \"lấy (xa)\" có ô nhập?",
+      "dung": "Mỗi kiện chỉ khác khoảng cách, bốn lệnh thì giống nhau",
+      "sai": [
+        "Khối có ô nhập làm cho xe chạy nhanh hơn bình thường",
+        "Mỗi chương trình chỉ được dùng động cơ C trong khối riêng",
+        "Ô nhập cho biết kiện hàng đó được cộng bao nhiêu điểm"
+      ],
+      "viSao": "Phần khác nhau đưa vào ô nhập, phần giống nhau viết một lần."
+    }
+  ]
+}

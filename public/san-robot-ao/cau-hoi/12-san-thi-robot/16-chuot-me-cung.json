@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Đang ở ô số 9 trong bản đồ loang nước. Bước kế tiếp nên sang ô nào?",
+      "dung": "Ô thông với nó và mang số 8",
+      "sai": [
+        "Ô thông với nó và mang số 10",
+        "Ô bất kì ở gần đích theo đường thẳng",
+        "Ô thông với nó và mang số nhỏ nhất là 0"
+      ],
+      "viSao": "Mỗi bước giảm đúng 1 thì sau 9 bước là tới đích, không thể ngắn hơn."
+    },
+    {
+      "hoi": "Ô xuất phát mang số 14, mỗi ô 40 cm. Đường ngắn nhất dài bao nhiêu?",
+      "dung": "560 cm",
+      "sai": [
+        "54 cm",
+        "600 cm",
+        "280 cm"
+      ],
+      "viSao": "14 bước × 40 cm = 560 cm."
+    },
+    {
+      "hoi": "Vì sao bám tay vào tường không bao giờ vào được giữa mê cung này?",
+      "dung": "Tường quanh đích đứng riêng, không nối với tường ngoài",
+      "sai": [
+        "Tường quanh đích quá cao nên cảm biến không nhìn tới",
+        "Mê cung có quá nhiều ô nên xe hết giờ ở giữa đường",
+        "Đích nằm ở giữa nên không có đường nào đi vào được"
+      ],
+      "viSao": "Tay sờ hết tường ngoài mà không chạm được cụm tường ở giữa."
+    },
+    {
+      "hoi": "Robot chuột thật thường chạy hai lượt. Lượt đầu để làm gì?",
+      "dung": "Đi chậm để vẽ bản đồ các bức tường",
+      "sai": [
+        "Chạy thật nhanh để lập kỉ lục thời gian",
+        "Làm nóng động cơ cho lượt chạy thứ hai",
+        "Kiểm tra xem pin còn đủ dùng hay không"
+      ],
+      "viSao": "Chưa biết bản đồ thì chưa tính được đường ngắn nhất. Lượt hai mới chạy nhanh."
+    }
+  ]
+}

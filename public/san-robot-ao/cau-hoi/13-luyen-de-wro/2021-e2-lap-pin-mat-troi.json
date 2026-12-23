@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vị trí 0 ở ngay trước mũi xe, mỗi vị trí kế tiếp cách 45° về bên phải. Mặt trời ở vị trí số 3. Xe đã quay phải bao nhiêu độ khi thấy màu vàng?",
+      "dung": "135°",
+      "sai": [
+        "90°",
+        "180°",
+        "48°"
+      ],
+      "viSao": "Mỗi nấc 45°: 45 × 3 = 135."
+    },
+    {
+      "hoi": "Khi nào tấm pin nhận nhiều năng lượng nhất?",
+      "dung": "Khi tia nắng chiếu vuông góc với mặt pin",
+      "sai": [
+        "Khi tia nắng chiếu dọc theo mặt pin",
+        "Khi tia nắng nghiêng 45° so với mặt pin",
+        "Hướng nào cũng nhận như nhau"
+      ],
+      "viSao": "Khi vuông góc, tấm pin chắn được phần chùm nắng rộng nhất. Càng nghiêng thì phần nắng rơi vào pin càng hẹp."
+    },
+    {
+      "hoi": "Tia nắng lệch 60° so với đường vuông góc với tấm pin. Pin nhận được khoảng bao nhiêu so với lúc chiếu thẳng?",
+      "dung": "Một nửa",
+      "sai": [
+        "Một phần ba",
+        "Hai phần ba",
+        "Một phần tư"
+      ],
+      "viSao": "Tỉ lệ với cos θ, mà cos 60° = 0,5."
+    },
+    {
+      "hoi": "Vì sao hướng nắng đo ở vòng quan sát dùng lại được ở ngôi nhà?",
+      "dung": "Mặt Trời rất xa nên các tia nắng gần như song song",
+      "sai": [
+        "Ngôi nhà quay theo xe nên hướng luôn giống nhau",
+        "Biến n tự đo lại hướng nắng khi xe tới ngôi nhà",
+        "Mặt Trời ở ngay phía trên khoảng giữa hai chỗ đó"
+      ],
+      "viSao": "Cách ta khoảng 150 triệu km thì vài mét trên sân không làm hướng nắng đổi."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Robot đang nhìn thẳng xuống dưới. Hàng cây kế tiếp nghiêng 40° so với phương thẳng đứng, về bên phải. Phải quay trái bao nhiêu độ để chạy lên song song với nó?",
+      "dung": "140°",
+      "sai": [
+        "40°",
+        "180°",
+        "220°"
+      ],
+      "viSao": "Quay trái 180° thì nhìn thẳng lên. Hàng cây nghiêng sang phải 40° nên quay bớt đi 40°: 180 − 40 = 140."
+    },
+    {
+      "hoi": "Vì sao dùng lại được nguyên đoạn \"140, rẽ, 50, rẽ, 140\" cho hàng cây xiên?",
+      "dung": "Vì xoay một hình thì độ dài và góc vẫn giữ nguyên",
+      "sai": [
+        "Vì hai hàng cây có cùng số cây và cùng loại cây",
+        "Vì robot tự nhận ra hàng cây rồi chỉnh lại đường đi",
+        "Vì góc 30° quá nhỏ nên không ảnh hưởng tới đường đi"
+      ],
+      "viSao": "Hàng 2 chỉ là hàng 1 được xoay đi. Khối lệnh \"đi tới\" và \"quay\" tính theo hướng của xe nên không cần sửa."
+    },
+    {
+      "hoi": "Cuối hàng 1, robot đang nhìn xuống dưới. Bạn nhầm, cho nó quay trái 30° thay vì 150°. Robot sẽ chạy về phía nào?",
+      "dung": "Xuống dưới, hơi lệch sang phải",
+      "sai": [
+        "Lên trên, hơi lệch sang phải",
+        "Lên trên, đúng dọc theo hàng 2",
+        "Thẳng sang phải, cắt ngang hàng 2"
+      ],
+      "viSao": "Đang nhìn xuống mà chỉ quay 30° thì xe vẫn đi xuống, lệch một ít. Muốn đi ngược lên phải quay gần nửa vòng."
+    },
+    {
+      "hoi": "Hai góc nào sau đây kề bù với nhau?",
+      "dung": "150° và 30°",
+      "sai": [
+        "150° và 90°",
+        "60° và 30°",
+        "180° và 30°"
+      ],
+      "viSao": "Hai góc kề bù ghép lại thành góc bẹt 180°. 150 + 30 = 180."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Trên đồ thị vị trí theo thời gian, đoạn nằm ngang nghĩa là gì?",
+      "dung": "Robot đứng yên",
+      "sai": [
+        "Robot chạy đều sang phải",
+        "Robot đã hết chương trình",
+        "Robot chạy trên đường bằng"
+      ],
+      "viSao": "Vị trí không đổi trong khi thời gian vẫn trôi, nên vận tốc bằng 0."
+    },
+    {
+      "hoi": "Đoạn đồ thị đi từ 20 cm lên 80 cm trong 3 giây. Vận tốc là bao nhiêu?",
+      "dung": "20 cm/s",
+      "sai": [
+        "27 cm/s",
+        "60 cm/s",
+        "180 cm/s"
+      ],
+      "viSao": "Δs = 80 − 20 = 60 cm. v = 60 : 3 = 20 cm/s. Lấy 80 : 3 là quên trừ vị trí đầu."
+    },
+    {
+      "hoi": "Hai đoạn đồ thị đều đi lên, đoạn B dốc hơn đoạn A. Điều đó cho biết gì?",
+      "dung": "Ở đoạn B robot chạy nhanh hơn",
+      "sai": [
+        "Ở đoạn B robot phải leo dốc",
+        "Ở đoạn B robot đi lâu hơn",
+        "Ở đoạn B robot đổi hướng rẽ"
+      ],
+      "viSao": "Độ dốc là vận tốc. Đồ thị không phải hình con đường, robot vẫn chạy trên một đường thẳng."
+    },
+    {
+      "hoi": "Đồ thị dốc xuống thì phải đặt phần trăm hai bánh thế nào?",
+      "dung": "Cả hai số âm bằng nhau",
+      "sai": [
+        "Cả hai số bằng 0",
+        "Một số âm, một số dương",
+        "Hai số dương nhưng nhỏ hơn"
+      ],
+      "viSao": "Dốc xuống là vận tốc âm: robot chạy lùi về vị trí nhỏ hơn. Một âm một dương thì xe quay tại chỗ."
+    }
+  ]
+}

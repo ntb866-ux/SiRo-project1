@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xếp vào chồng lần lượt A, B, C. Lấy ra thì cái nào ra trước?",
+      "dung": "C",
+      "sai": [
+        "A",
+        "B",
+        "Cái nào cũng được"
+      ],
+      "viSao": "Ngăn xếp: vào sau, ra trước. C nằm trên cùng."
+    },
+    {
+      "hoi": "Góc C để lấy vòng thứ i là 870 − 200 × i. Vòng thứ 3 lấy ở góc nào?",
+      "dung": "270",
+      "sai": [
+        "470",
+        "670",
+        "600"
+      ],
+      "viSao": "870 − 200 × 3 = 270."
+    },
+    {
+      "hoi": "Vì sao nam châm chỉ nhấc vòng trên cùng?",
+      "dung": "Lực hút giảm rất nhanh khi ra xa nam châm",
+      "sai": [
+        "Các vòng bên dưới làm bằng nhựa, không hút",
+        "Vòng trên cùng nhẹ hơn hẳn các vòng còn lại",
+        "Các vòng bên dưới được dán chặt xuống sàn"
+      ],
+      "viSao": "Vòng thứ hai xa hơn 1,4 cm nên lực hút không thắng nổi trọng lượng của nó."
+    },
+    {
+      "hoi": "Việc nào ngoài đời cũng là \"vào sau, ra trước\"?",
+      "dung": "Lấy đĩa từ chồng đĩa trong bếp",
+      "sai": [
+        "Xếp hàng mua vé xem phim",
+        "Xe chạy qua trạm thu phí",
+        "Đọc lần lượt các trang sách"
+      ],
+      "viSao": "Đĩa đặt lên sau cùng được lấy ra đầu tiên. Xếp hàng mua vé thì ai tới trước ra trước."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Danh sách ô cây là [0, 2, 3, 5]. Gặp cây thứ ba thì đặt vào ô nào?",
+      "dung": "Ô 3",
+      "sai": [
+        "Ô 2",
+        "Ô 5",
+        "Ô 4"
+      ],
+      "viSao": "Đếm từ 0 nên cây thứ ba lấy mục số 2, đó là ô 3."
+    },
+    {
+      "hoi": "Xe ở cột 4, chỗ đặt là ô 1. Độ dời 30 × (chỗ − cột) là bao nhiêu?",
+      "dung": "−90 cm",
+      "sai": [
+        "90 cm",
+        "150 cm",
+        "−30 cm"
+      ],
+      "viSao": "30 × (1 − 4) = −90. Số âm thì xe tự lùi."
+    },
+    {
+      "hoi": "Vì sao biết màu thôi thì chưa đủ để đặt cây?",
+      "dung": "Bốn cây giống hệt nhau mà phải vào bốn ô khác nhau",
+      "sai": [
+        "Cảm biến màu hay nhầm giữa cây xanh lá và hồ nước",
+        "Ô cây và ô hồ ở hàng dưới có cùng một màu với nhau",
+        "Màu của cây đổi khi nó được đưa vào trong lồng"
+      ],
+      "viSao": "Phải nhớ thêm đã trồng mấy cây để biết ô nào còn trống."
+    },
+    {
+      "hoi": "Vì sao khu có hồ nước và cây xanh mát hơn khu toàn bê tông?",
+      "dung": "Nước nóng lên chậm và hơi nước bay đi lấy bớt nhiệt",
+      "sai": [
+        "Nước và lá cây phát ra khí lạnh suốt cả ngày nắng",
+        "Bê tông phản xạ hết nắng nên không khí nóng lên",
+        "Hồ nước hút không khí nóng rồi giữ ở dưới đáy"
+      ],
+      "viSao": "Nước có nhiệt dung riêng lớn, còn bay hơi thì thu nhiệt. Bê tông không làm được hai việc này."
+    }
+  ]
+}

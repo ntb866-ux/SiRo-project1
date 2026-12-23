@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Quy tắc bám tay trái thử các hướng theo thứ tự nào?",
+      "dung": "Trái, thẳng, phải, quay lại",
+      "sai": [
+        "Phải, thẳng, trái, quay lại",
+        "Thẳng, trái, phải, quay lại",
+        "Trái, phải, thẳng, quay lại"
+      ],
+      "viSao": "Quay trái rồi mỗi lần thử tiếp là quay phải 90°, nên lần lượt nhìn trái, thẳng, phải, sau."
+    },
+    {
+      "hoi": "Xe đứng trên nút, quay trái 90° rồi mắt thấy trắng. Điều đó nghĩa là gì?",
+      "dung": "Bên trái không có đường",
+      "sai": [
+        "Bên trái là ô đỏ đích đến",
+        "Xe đã đi lạc khỏi mê cung",
+        "Bên trái có đường dài 40 cm"
+      ],
+      "viSao": "Mắt nằm trước trục bánh 12 cm nên soi đúng chỗ bắt đầu của nhánh đường. Trắng là không có vạch."
+    },
+    {
+      "hoi": "Trong mê cung không có vòng kín, mỗi đoạn đường bị đi nhiều nhất mấy lần?",
+      "dung": "Hai lần: một lần vào, một lần ra",
+      "sai": [
+        "Một lần: đi rồi thì không quay lại",
+        "Bốn lần: mỗi hướng nhìn một lần",
+        "Không giới hạn: có thể đi mãi mãi"
+      ],
+      "viSao": "Vào ngõ cụt rồi trở ra là hai lần. Sau đó quy tắc luôn đưa xe sang nhánh khác."
+    },
+    {
+      "hoi": "Vì sao vòng lặp chỉ cần khối \"quay phải 90\" là thử được các hướng còn lại?",
+      "dung": "Mỗi lần quay phải thêm 90° là nhìn sang hướng kế tiếp",
+      "sai": [
+        "Quay phải thì nhanh hơn quay trái nên tiết kiệm thời gian",
+        "Đường ra khỏi mê cung lúc nào cũng nằm ở bên phải xe",
+        "Mắt dò line chỉ đọc được vạch khi xe đang quay phải"
+      ],
+      "viSao": "Bắt đầu từ hướng trái, ba lần quay phải lần lượt cho hướng thẳng, phải và quay lại."
+    }
+  ]
+}

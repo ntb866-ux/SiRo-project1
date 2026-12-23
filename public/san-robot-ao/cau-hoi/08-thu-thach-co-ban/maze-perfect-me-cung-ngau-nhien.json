@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao không chép sẵn các lệnh \"đi, rẽ\" cho mê cung này?",
+      "dung": "Vì mỗi lần bấm Chạy mê cung lại đổi khác",
+      "sai": [
+        "Vì mê cung dài hơn số khối được phép dùng",
+        "Vì khối \"đi tới\" không chạy trong mê cung",
+        "Vì robot không quay được góc vuông ở đây"
+      ],
+      "viSao": "Phải viết một quy tắc chung để robot tự dò đường bằng cảm biến."
+    },
+    {
+      "hoi": "Vì sao ở mê cung hoàn hảo, bàn tay phải chắc chắn tới lối ra?",
+      "dung": "Mọi bức tường đều dính liền với tường bao",
+      "sai": [
+        "Lối ra luôn nằm ngay bên phải của robot",
+        "Mê cung hoàn hảo không có một ngõ cụt nào",
+        "Robot nhớ được mọi ô mà nó đã từng đi qua"
+      ],
+      "viSao": "Không có vòng kín nên men theo dải tường liền đó thế nào cũng gặp lối ra, dù có lúc phải vào ngõ cụt."
+    },
+    {
+      "hoi": "Vòng lặp bên trong \"lặp cho đến khi khoảng cách > 25 { quay trái 90 }\" làm gì?",
+      "dung": "Quay dần sang trái cho tới khi thấy lối trống",
+      "sai": [
+        "Quay trái đúng một vòng rồi mới bắt đầu đi",
+        "Đi tới cho đến khi cách tường đúng 25 cm",
+        "Quay trái mãi mãi nếu phía trước đang trống"
+      ],
+      "viSao": "Mỗi lần quay là đo lại. Phía trước trống sẵn thì vòng lặp này không quay lần nào."
+    },
+    {
+      "hoi": "Trong mê cung hoàn hảo, giữa hai ô bất kì có mấy đường đi (không quay lui)?",
+      "dung": "Đúng một đường",
+      "sai": [
+        "Ít nhất hai đường",
+        "Không có đường nào",
+        "Tùy theo robot đi"
+      ],
+      "viSao": "Mê cung là một \"cây\": không có vòng, không có ô bị bịt kín."
+    }
+  ]
+}

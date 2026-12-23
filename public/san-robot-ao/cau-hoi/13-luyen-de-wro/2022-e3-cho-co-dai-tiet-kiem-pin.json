@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Thùng gần 9 điểm một cây, thùng xa 12 điểm một cây. Một cây vào thùng gần, hai cây vào thùng xa thì được mấy điểm?",
+      "dung": "33",
+      "sai": [
+        "36",
+        "30",
+        "27"
+      ],
+      "viSao": "9 + 12 + 12 = 33. Ba cây vào thùng xa được 36 nhưng không đủ pin."
+    },
+    {
+      "hoi": "Đường đi dọc lối: −60 → −90 → −60 → −30. Dài bao nhiêu?",
+      "dung": "90 cm",
+      "sai": [
+        "30 cm",
+        "60 cm",
+        "120 cm"
+      ],
+      "viSao": "30 + 30 + 30 = 90. Cộng khoảng cách từng đoạn, không trừ khi quay lại."
+    },
+    {
+      "hoi": "Vì sao cho cây A vào thùng gần?",
+      "dung": "A ở sát thùng gần và xa thùng xa nhất",
+      "sai": [
+        "A nhẹ hơn hai cây B và C rất nhiều",
+        "A vào thùng gần được nhiều điểm hơn",
+        "A nằm ngay cạnh thùng ở phía bên phải"
+      ],
+      "viSao": "Đưa A tới thùng xa tốn đường nhất, nên cho A vào thùng gần thì tiết kiệm nhất."
+    },
+    {
+      "hoi": "Bài toán tìm cách tốt nhất khi tài nguyên có hạn gọi là gì?",
+      "dung": "Bài toán tối ưu",
+      "sai": [
+        "Bài toán ngẫu nhiên",
+        "Bài toán đối xứng",
+        "Bài toán hoán vị"
+      ],
+      "viSao": "Ở đây tài nguyên là 580 cm quãng đường mà pin cho phép."
+    }
+  ]
+}

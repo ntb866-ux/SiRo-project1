@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao một biến thường không đủ để nhớ bốn thẻ?",
+      "dung": "Vì ghi giá trị mới thì giá trị cũ mất đi",
+      "sai": [
+        "Vì biến chỉ nhớ được số, không nhớ được góc",
+        "Vì biến tự xóa sau khi robot đi được 18 cm",
+        "Vì mỗi chương trình chỉ có tối đa ba biến"
+      ],
+      "viSao": "Danh sách có nhiều ô nhớ theo thứ tự, thẻ sau thêm vào cuối nên không đè lên thẻ trước."
+    },
+    {
+      "hoi": "Đọc thẻ đỏ, vàng, xanh lá (đỏ −90, vàng 0, xanh lá 90). Danh sách lệnh là gì?",
+      "dung": "−90, 0, 90",
+      "sai": [
+        "90, 0, −90",
+        "0, −90, 90",
+        "−90, 90, 0"
+      ],
+      "viSao": "Mỗi lần thêm vào cuối, nên danh sách giữ đúng thứ tự đã đọc."
+    },
+    {
+      "hoi": "Cất sẵn góc quay thay vì cất tên màu có lợi gì?",
+      "dung": "Lúc làm chỉ cần \"quay phải (mục đó)\", khỏi hỏi màu",
+      "sai": [
+        "Danh sách chứa được nhiều mục hơn so với cất tên màu",
+        "Cảm biến đọc màu của các thẻ được nhanh hơn trước",
+        "Robot không cần đi hết bốn thẻ mới biết đường đi"
+      ],
+      "viSao": "Quay phải −90° chính là quay trái 90°, quay 0° là đi thẳng. Một khối dùng được cho cả ba lệnh."
+    },
+    {
+      "hoi": "Có 5 thẻ, mỗi thẻ ba màu. Có bao nhiêu bộ thẻ khác nhau?",
+      "dung": "243",
+      "sai": [
+        "15",
+        "125",
+        "81"
+      ],
+      "viSao": "3 × 3 × 3 × 3 × 3 = 243. Nhiều như vậy nên phải viết chương trình chung, không viết sẵn từng trường hợp."
+    }
+  ]
+}

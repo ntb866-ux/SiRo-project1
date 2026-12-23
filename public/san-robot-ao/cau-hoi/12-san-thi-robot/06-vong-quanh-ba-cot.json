@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Hai bánh chạy 24 và 40. Tăng thành 30 và 50 thì vòng tròn thay đổi thế nào?",
+      "dung": "Gần như không đổi, chỉ chạy nhanh hơn",
+      "sai": [
+        "To ra hẳn vì cả hai bánh cùng nhanh hơn",
+        "Nhỏ lại vì chênh lệch hai bánh tăng lên",
+        "Thành đường thẳng vì hai bánh đều nhanh"
+      ],
+      "viSao": "24 : 40 = 30 : 50 = 0,6. Tỉ số quyết định vòng to hay nhỏ, không phải hiệu số."
+    },
+    {
+      "hoi": "Muốn vòng to hơn thì chỉnh hai tốc độ thế nào?",
+      "dung": "Cho hai tốc độ gần nhau hơn",
+      "sai": [
+        "Cho hai tốc độ xa nhau hơn",
+        "Cho một bánh đứng yên hẳn",
+        "Cho một bánh quay ngược lại"
+      ],
+      "viSao": "Hai bánh càng gần bằng nhau thì xe càng đi gần thẳng, vòng càng to."
+    },
+    {
+      "hoi": "Con quay tính quay phải là số dương. Vòng quanh cột 1 sang trái đủ 270° thì góc quay đọc được là số nào?",
+      "dung": "Khoảng −270",
+      "sai": [
+        "Khoảng 270",
+        "Khoảng −90",
+        "Khoảng 90"
+      ],
+      "viSao": "Quay trái tính số âm. Vì vậy điều kiện chờ viết là \"góc < −264\", dừng sớm một chút vì quán tính."
+    },
+    {
+      "hoi": "Vì sao sau mỗi cung tròn phải quay bù phần góc còn thiếu?",
+      "dung": "Để sai số không cộng dồn qua các đoạn sau",
+      "sai": [
+        "Để con quay không bị nóng quá sau mỗi vòng",
+        "Để bánh ngoài lăn nhiều vòng bằng bánh trong",
+        "Để xe chạm được vào cột thì mới tính là xong"
+      ],
+      "viSao": "Thiếu 5° rồi chạy thẳng 100 cm là lệch gần 9 cm, dễ chạm cột kế tiếp."
+    }
+  ]
+}

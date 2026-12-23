@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe chạy vòng về bên phải. Bánh nào phải lăn nhanh hơn?",
+      "dung": "Bánh trái, vì đi vòng ngoài dài hơn",
+      "sai": [
+        "Bánh phải, vì ở gần tâm quay hơn",
+        "Hai bánh lăn nhanh bằng nhau",
+        "Bánh phải, vì phải kéo cả xe theo"
+      ],
+      "viSao": "Hai bánh đi hết vòng trong cùng thời gian, vòng ngoài dài hơn nên phải nhanh hơn."
+    },
+    {
+      "hoi": "Vòng bán kính 30 cm, hai bánh cách tâm xe 5,7 cm. Tỉ số tốc độ bánh ngoài : bánh trong khoảng bao nhiêu?",
+      "dung": "1,47",
+      "sai": [
+        "1,7",
+        "1,19",
+        "2,0"
+      ],
+      "viSao": "35,7 : 24,3 ≈ 1,47. Vòng càng to thì hai bánh càng gần bằng nhau."
+    },
+    {
+      "hoi": "Vì sao đo góc quay của xe là biết góc của kim?",
+      "dung": "Xe chạy tròn quanh trục kim nên hai góc quay bằng nhau",
+      "sai": [
+        "Kim gắn sẵn một con quay nối dây tới bộ điều khiển",
+        "Xe luôn quay nhanh gấp đôi kim nên chỉ cần chia đôi",
+        "Cảm biến màu nhìn thấy kim suốt cả thời gian đẩy"
+      ],
+      "viSao": "Hướng xe luôn vuông góc với bán kính, bán kính quay bao nhiêu thì hướng xe quay bấy nhiêu."
+    },
+    {
+      "hoi": "Vì sao ra lệnh dừng sớm khoảng 5°?",
+      "dung": "Xe và kim còn trôi thêm một chút do quán tính",
+      "sai": [
+        "Con quay luôn đo thiếu đúng 5° ở mọi góc quay",
+        "Kim bật ngược trở lại 5° sau khi xe đã dừng",
+        "Bánh trong luôn dừng trễ hơn bánh ngoài 5°"
+      ],
+      "viSao": "Vật đang chuyển động không dừng ngay được, nên phải tính trước đoạn trôi."
+    }
+  ]
+}

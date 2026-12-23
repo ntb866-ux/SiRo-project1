@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Chương trình có nhiều lỗi. Nên sửa lỗi nào trước?",
+      "dung": "Lỗi làm robot sai sớm nhất",
+      "sai": [
+        "Lỗi nằm ở khối cuối chương trình",
+        "Lỗi trông có vẻ dễ sửa nhất",
+        "Sửa tất cả các lỗi cùng một lúc"
+      ],
+      "viSao": "Các bước sau dựa vào vị trí và hướng của bước trước. Một lỗi ở đầu làm mọi thứ phía sau trông đều sai."
+    },
+    {
+      "hoi": "Vì sao mỗi lượt chỉ nên đổi một chỗ rồi chạy lại?",
+      "dung": "Để biết chắc chỗ nào đã tạo ra thay đổi",
+      "sai": [
+        "Để chương trình chạy nhanh hơn lượt trước",
+        "Để robot không bị quá tải vì nhiều lệnh mới",
+        "Để số khối trong chương trình không tăng lên"
+      ],
+      "viSao": "Đổi hai thứ cùng lúc thì không biết thứ nào có tác dụng. Làm thí nghiệm vật lí cũng theo nguyên tắc này."
+    },
+    {
+      "hoi": "Trong một vòng lặp robot quay phải 60, quay trái 90, quay phải 30. Hết mỗi vòng, hướng của robot thế nào?",
+      "dung": "Nhìn đúng hướng ban đầu",
+      "sai": [
+        "Lệch sang phải 180 độ",
+        "Lệch sang trái 30 độ",
+        "Lệch sang phải 60 độ"
+      ],
+      "viSao": "Quay phải tính dương, quay trái tính âm: 60 − 90 + 30 = 0. Tổng bằng 0 thì hướng không đổi."
+    },
+    {
+      "hoi": "Mỗi vòng lặp robot ghé 2 luống hoa. Có 6 luống mà robot chỉ ghé 4 luống rồi dừng. Lỗi khả nghi nhất là gì?",
+      "dung": "Số lần lặp bị thiếu một lần",
+      "sai": [
+        "Một góc quay bị sai chiều",
+        "Một đoạn đường bị quá dài",
+        "Vòng lặp chứa thừa một khối"
+      ],
+      "viSao": "Đường đi vẫn đúng, chỉ dừng sớm. 6 luống cần 6 : 2 = 3 vòng, nhưng chương trình mới lặp 2 vòng."
+    }
+  ]
+}

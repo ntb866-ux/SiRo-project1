@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Bánh phải quay chậm hơn bánh trái. Xe đi thế nào?",
+      "dung": "Cong dần sang phải",
+      "sai": [
+        "Cong dần sang trái",
+        "Thẳng nhưng chậm hơn",
+        "Quay tròn tại chỗ"
+      ],
+      "viSao": "Bên phải tụt lại, bên trái vượt lên, nên đầu xe quay dần về phía bánh chậm."
+    },
+    {
+      "hoi": "Bánh yếu chỉ đạt 80 % tốc độ được lệnh. Muốn nó thật sự chạy 40 % thì phải lệnh bao nhiêu?",
+      "dung": "50 %",
+      "sai": [
+        "32 %",
+        "48 %",
+        "60 %"
+      ],
+      "viSao": "40 : 0,8 = 50. Thử lại: 50 × 0,8 = 40. Cộng thêm 20 % thành 48 là chưa đủ."
+    },
+    {
+      "hoi": "Con số nào trên bảng số đo cho biết hai bánh đã được bù cân nhau?",
+      "dung": "Số vòng quay của hai bánh gần bằng nhau",
+      "sai": [
+        "Tốc độ phần trăm của hai bánh bằng nhau",
+        "Thời gian chạy của robot đúng 3,5 giây",
+        "Góc quay của xe lúc xuất phát bằng 0"
+      ],
+      "viSao": "Phần trăm là lệnh đưa ra, còn số vòng là kết quả thật. Muốn đi thẳng thì hai số vòng phải bằng nhau."
+    },
+    {
+      "hoi": "Xe lệch hướng một góc nhỏ rồi cứ chạy tiếp. Độ lệch ngang thay đổi thế nào theo quãng đường?",
+      "dung": "Càng đi xa thì càng lệch nhiều",
+      "sai": [
+        "Giữ nguyên dù xe đi xa hay gần",
+        "Giảm dần vì xe tự thẳng lại",
+        "Chỉ xuất hiện lúc xe dừng hẳn"
+      ],
+      "viSao": "Sai số tích lũy theo quãng đường. Chênh vài phần trăm mà đi 1 m đã lệch cả chục xentimét."
+    }
+  ]
+}

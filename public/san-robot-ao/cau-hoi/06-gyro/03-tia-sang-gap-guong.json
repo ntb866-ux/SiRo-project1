@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Tia sáng tới gương, tạo với pháp tuyến góc 35°. Tia phản xạ tạo với pháp tuyến góc bao nhiêu?",
+      "dung": "35°",
+      "sai": [
+        "55°",
+        "70°",
+        "145°"
+      ],
+      "viSao": "Góc phản xạ bằng góc tới, và cả hai đều đo từ pháp tuyến."
+    },
+    {
+      "hoi": "Tia tới tạo với mặt gương góc 30°. Góc tới là bao nhiêu?",
+      "dung": "60°",
+      "sai": [
+        "30°",
+        "120°",
+        "15°"
+      ],
+      "viSao": "Góc tới đo từ pháp tuyến, mà pháp tuyến vuông góc với gương: 90 − 30 = 60°."
+    },
+    {
+      "hoi": "Robot đứng ở điểm tới, đang nhìn dọc tia tới về phía đèn. Góc tới là 25°. Phải quay trái bao nhiêu để nhìn dọc tia phản xạ?",
+      "dung": "50°",
+      "sai": [
+        "25°",
+        "65°",
+        "90°"
+      ],
+      "viSao": "Quay 25° thì về pháp tuyến, thêm 25° nữa thì tới tia phản xạ: 2 × 25 = 50°."
+    },
+    {
+      "hoi": "Vì sao nên cho robot quay thật chậm khi tìm tia đỏ?",
+      "dung": "Để xe trôi thêm ít sau lúc thấy tia, góc đo sát hơn",
+      "sai": [
+        "Để tia sáng có đủ thời gian đi từ đèn tới mặt gương",
+        "Để mắt nhìn màu không bị chói bởi ánh sáng đỏ mạnh",
+        "Để góc phản xạ nhỏ lại và robot phải quay ít hơn"
+      ],
+      "viSao": "Đo lệch 1° thì sau 100 cm đã lệch khoảng 1,7 cm, mà góc lại được nhân 2 nên càng cần chính xác."
+    }
+  ]
+}

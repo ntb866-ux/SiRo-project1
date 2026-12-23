@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Bỏ các khối \"đợi 1 giây\" thì robot làm gì ở mỗi ô?",
+      "dung": "Chạy lệnh kế ngay, không ở lại đủ 1 giây",
+      "sai": [
+        "Vẫn tự dừng đủ 1 giây vì ô có màu đỏ",
+        "Đứng luôn ở ô đầu tiên và không đi nữa",
+        "Bỏ qua ô đó và chạy thẳng tới ô cuối cùng"
+      ],
+      "viSao": "Máy làm xong lệnh này là sang lệnh khác ngay. Muốn đứng lại phải ra lệnh chờ."
+    },
+    {
+      "hoi": "Trong lúc khối \"đợi\" chạy, đại lượng nào của robot bằng 0?",
+      "dung": "Vận tốc",
+      "sai": [
+        "Khối lượng",
+        "Trọng lượng",
+        "Thời gian"
+      ],
+      "viSao": "Vị trí không đổi theo thời gian nên vận tốc bằng 0. Thời gian thì vẫn trôi."
+    },
+    {
+      "hoi": "Robot chờ 1 giây ở mỗi ô trong 4 ô, và mất 9 giây để di chuyển. Cả lượt hết bao lâu?",
+      "dung": "13 giây",
+      "sai": [
+        "9 giây",
+        "10 giây",
+        "36 giây"
+      ],
+      "viSao": "9 giây chạy cộng 4 × 1 giây chờ là 13 giây."
+    },
+    {
+      "hoi": "Đặt nhầm khối \"đợi 1 giây\" lên trước khối \"đi tới 25\" đầu tiên, và quên khối đợi ở ô 1. Kết quả là gì?",
+      "dung": "Robot nghỉ ở ô xuất phát, còn ô 1 thì chỉ ghé qua",
+      "sai": [
+        "Robot nghỉ ở ô 1 đúng như yêu cầu của đề bài",
+        "Robot nghỉ hai lần, ở ô xuất phát và ở ô 1",
+        "Robot không chạy vì khối đợi không đứng đầu được"
+      ],
+      "viSao": "Khối chờ giữ robot ở chỗ nó đang đứng. Muốn nghỉ ở ô 1 thì phải đi tới ô 1 rồi mới chờ."
+    }
+  ]
+}

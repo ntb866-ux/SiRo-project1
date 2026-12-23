@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao xe bánh mecanum đi ngang được?",
+      "dung": "Các con lăn chéo làm mỗi bánh đẩy xe theo hướng chéo",
+      "sai": [
+        "Bốn bánh xe tự xoay ngang ra 90 độ khi có lệnh đi ngang",
+        "Bánh mecanum rất trơn nên xe trượt ngang theo quán tính",
+        "Xe có thêm một bánh phụ nằm ngang ở dưới gầm xe"
+      ],
+      "viSao": "Cộng bốn lực chéo lại: phần tới và lùi triệt tiêu, chỉ còn phần sang ngang."
+    },
+    {
+      "hoi": "Khi xe đi ngang sang phải, phần lực \"tới\" và \"lùi\" của bốn bánh thế nào?",
+      "dung": "Bằng nhau, ngược chiều nên triệt tiêu",
+      "sai": [
+        "Cộng lại với nhau nên xe đi nhanh hơn",
+        "Không bánh nào sinh ra lực tới hay lùi",
+        "Phần tới lớn hơn nên xe đi hơi chéo"
+      ],
+      "viSao": "Hai bánh quay tới, hai bánh quay lùi. Chỉ còn phần sang phải của cả bốn bánh cộng lại."
+    },
+    {
+      "hoi": "Khe dài 26 cm, xe dài gần 19 cm, đỗ đúng giữa khe. Mỗi đầu còn hở khoảng bao nhiêu?",
+      "dung": "3,5 cm",
+      "sai": [
+        "7 cm",
+        "13 cm",
+        "1 cm"
+      ],
+      "viSao": "(26 − 19) : 2 = 3,5 cm. Vì vậy phải dừng đúng hàng với khe trước khi đi ngang."
+    },
+    {
+      "hoi": "Xe đang ở x = 40, cần tới x = 91. Khối đi ngang sang phải ghi bao nhiêu?",
+      "dung": "51 cm",
+      "sai": [
+        "91 cm",
+        "131 cm",
+        "40 cm"
+      ],
+      "viSao": "Quãng đường là hiệu hai vị trí: 91 − 40 = 51 cm."
+    }
+  ]
+}

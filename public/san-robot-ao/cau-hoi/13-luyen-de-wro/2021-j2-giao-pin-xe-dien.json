@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Số 2 là xe điện, cột đánh số từ 0. Danh sách ghi được [0, 2, 1, 0, 2, 1]. Xe điện ở những cột nào?",
+      "dung": "Cột 1 và 4",
+      "sai": [
+        "Cột 2 và 5",
+        "Cột 0 và 3",
+        "Cột 2 và 4"
+      ],
+      "viSao": "Số 2 là xe điện. Danh sách đếm từ 0 nên hai số 2 nằm ở mục 1 và mục 4."
+    },
+    {
+      "hoi": "Có hai xe điện (10 điểm mỗi xe) và hai xe lai (4 điểm mỗi xe). Ba viên pin, giao tốt nhất thì được bao nhiêu điểm?",
+      "dung": "24",
+      "sai": [
+        "30",
+        "18",
+        "12"
+      ],
+      "viSao": "Hai xe điện 10 + 10, viên còn lại cho xe lai 4: tổng 24."
+    },
+    {
+      "hoi": "Vì sao phải đi xem hết một lượt rồi mới giao?",
+      "dung": "Giao ngay thì có thể hết pin trước khi gặp xe điện",
+      "sai": [
+        "Xem trước thì pin sẽ được sạc đầy hơn khi giao",
+        "Xe xăng sẽ đổi thành xe điện sau lượt xem đầu",
+        "Danh sách chỉ dùng được sau khi xe đã quay đầu"
+      ],
+      "viSao": "Chưa biết đủ sáu xe thì chưa thể chắc món nào đáng giao nhất."
+    },
+    {
+      "hoi": "Một bộ sạc công suất 2000 W chạy trong 3 giờ. Điện năng là bao nhiêu?",
+      "dung": "6 kWh",
+      "sai": [
+        "6000 kWh",
+        "0,67 kWh",
+        "2 kWh"
+      ],
+      "viSao": "2 kW × 3 h = 6 kWh."
+    }
+  ]
+}

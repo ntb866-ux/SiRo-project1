@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe chạy nửa đường tròn, rẽ trái. Bánh nào lăn nhiều vòng hơn?",
+      "dung": "Bánh phải, vì ở phía ngoài",
+      "sai": [
+        "Bánh trái, vì ở phía trong",
+        "Hai bánh lăn bằng nhau",
+        "Bánh trái, vì gần tâm hơn"
+      ],
+      "viSao": "Đường tròn phía ngoài dài hơn mà hai bánh phải xong cùng lúc."
+    },
+    {
+      "hoi": "Bánh đường kính d lăn hết nửa đường tròn bán kính R thì quay bao nhiêu vòng?",
+      "dung": "R : d",
+      "sai": [
+        "2R : d",
+        "πR : d",
+        "d : R"
+      ],
+      "viSao": "Nửa đường tròn dài πR, một vòng bánh dài πd, chia nhau thì π mất đi."
+    },
+    {
+      "hoi": "Bán kính bốn nửa đường tròn là 25, 35, 45, 55. Nửa thứ năm (nếu có) bán kính bao nhiêu?",
+      "dung": "65 cm",
+      "sai": [
+        "60 cm",
+        "70 cm",
+        "110 cm"
+      ],
+      "viSao": "Mỗi nửa vòng tăng thêm 10 cm."
+    },
+    {
+      "hoi": "Vì sao ô tô khi vào cua cần bánh ngoài và bánh trong quay khác tốc độ?",
+      "dung": "Bánh ngoài phải đi quãng đường dài hơn",
+      "sai": [
+        "Bánh trong lớn hơn bánh ngoài một chút",
+        "Bánh ngoài chịu ít trọng lượng của xe hơn",
+        "Bánh trong cần dừng hẳn để xe đổi hướng"
+      ],
+      "viSao": "Nếu hai bánh buộc quay bằng nhau thì một bánh sẽ bị trượt trên đường."
+    }
+  ]
+}

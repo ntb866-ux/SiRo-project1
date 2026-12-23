@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe đang nhìn hướng 60°, muốn nhìn hướng 240°. Khối \"quay phải (n − hướng)\" quay bao nhiêu?",
+      "dung": "180°",
+      "sai": [
+        "300°",
+        "240°",
+        "60°"
+      ],
+      "viSao": "240 − 60 = 180. Luôn lấy hướng mới trừ hướng cũ."
+    },
+    {
+      "hoi": "Xe ở hướng 180°, cần nhìn hướng 0°. Phép tính ra −180. Xe làm gì?",
+      "dung": "Quay trái 180°",
+      "sai": [
+        "Quay phải 180° rồi lùi",
+        "Đứng yên tại chỗ",
+        "Báo lỗi rồi dừng"
+      ],
+      "viSao": "Quay phải một góc âm là quay trái. Biến \"hướng\" sau đó phải đặt lại bằng 0."
+    },
+    {
+      "hoi": "Quên lệnh đặt \"hướng = n\" ở cuối khối quay thì sao?",
+      "dung": "Từ lần quay thứ hai xe tính góc sai",
+      "sai": [
+        "Xe vẫn đúng vì con quay tự ghi nhớ",
+        "Xe quay chậm hơn nhưng vẫn đúng hướng",
+        "Ngay lần quay đầu tiên xe đã sai góc"
+      ],
+      "viSao": "Biến vẫn giữ hướng cũ nên phép trừ lần sau dùng số sai."
+    },
+    {
+      "hoi": "Thức ăn hỏng vào bể khí sinh học, vi khuẩn phân huỷ sinh ra khí gì để đun nấu?",
+      "dung": "Khí metan",
+      "sai": [
+        "Khí oxi",
+        "Khí nitơ",
+        "Khí etilen"
+      ],
+      "viSao": "Trong môi trường không có oxi, vi khuẩn sinh ra metan. Etilen là khí giúp quả mau chín."
+    }
+  ]
+}

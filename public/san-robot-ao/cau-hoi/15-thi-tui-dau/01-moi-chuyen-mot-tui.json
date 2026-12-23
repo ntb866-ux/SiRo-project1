@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Một chuyến mất 20 giây. Rút xuống còn 15 giây thì 95 giây chở được mấy túi?",
+      "dung": "6 túi",
+      "sai": [
+        "5 túi",
+        "4 túi",
+        "7 túi"
+      ],
+      "viSao": "95 : 15 ≈ 6,3, lấy phần nguyên là 6. Trước đó 95 : 20 chỉ được 4."
+    },
+    {
+      "hoi": "Quãng đi của bốn chuyến là 42, 36, 30, 24. Nếu có chuyến thứ năm thì đi bao nhiêu?",
+      "dung": "18 cm",
+      "sai": [
+        "20 cm",
+        "24 cm",
+        "12 cm"
+      ],
+      "viSao": "Dãy số cách đều, mỗi chuyến bớt 6: 24 − 6 = 18."
+    },
+    {
+      "hoi": "Vì sao túi đầu tiên phải đặt xa nhất?",
+      "dung": "Để không chặn đường của các túi sau",
+      "sai": [
+        "Để nam châm nguội bớt trong lúc đi",
+        "Vì túi đầu tiên nhẹ nhất trong bốn túi",
+        "Vì đặt xa thì túi được nhiều điểm hơn"
+      ],
+      "viSao": "Xếp từ trong ra ngoài thì túi nào cũng có chỗ trống phía trước."
+    },
+    {
+      "hoi": "Vì sao nâng nam châm lên 500° mà không lên hẳn 850°?",
+      "dung": "Vừa đủ cao và đỡ tốn thời gian mỗi chuyến",
+      "sai": [
+        "Lên 850° thì nam châm mất từ tính, rơi túi",
+        "Lên 850° thì xe bị lật ngửa ra phía sau",
+        "Góc 500° là cao nhất động cơ C lên được"
+      ],
+      "viSao": "Bớt động tác thừa trong một chuyến là mọi chuyến đều nhanh hơn."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao đếm vòng bánh lại cho góc quay sai trên sân băng?",
+      "dung": "Bánh trượt: bánh quay đủ mà thân xe quay chưa đủ",
+      "sai": [
+        "Bánh xe bị co nhỏ lại vì lạnh nên chu vi giảm đi",
+        "Bộ đếm vòng bánh bị hỏng khi ở trên mặt sân trơn",
+        "Thân xe quay nhanh hơn bánh nên bị quay quá đà"
+      ],
+      "viSao": "Bộ đếm chỉ biết chuyện của bánh. Khi bánh trượt thì chuyện của bánh và của thân xe không còn khớp nhau."
+    },
+    {
+      "hoi": "Gyro đo được thân xe quay đều 40 độ mỗi giây trong 1,5 giây. Xe đã quay bao nhiêu độ?",
+      "dung": "60°",
+      "sai": [
+        "40°",
+        "26,7°",
+        "90°"
+      ],
+      "viSao": "Góc quay = tốc độ quay × thời gian = 40 × 1,5 = 60°."
+    },
+    {
+      "hoi": "Ra lệnh dừng đúng lúc góc quay bằng 90°, nhưng robot dừng ở 97°. Vì sao?",
+      "dung": "Xe còn đang quay nên trôi thêm vì quán tính",
+      "sai": [
+        "Gyro đo sai 7° khi xe đứng trên sân băng",
+        "Lệnh dừng làm hai bánh quay ngược trở lại",
+        "Bánh xe quay thiếu nên thân xe quay bù thêm"
+      ],
+      "viSao": "Trên sân trơn, lực cản nhỏ nên trôi càng xa. Muốn trôi ít thì quay chậm lại hoặc ra lệnh dừng sớm hơn."
+    },
+    {
+      "hoi": "Muốn quay vừa nhanh vừa chính xác thì làm thế nào?",
+      "dung": "Quay nhanh lúc đầu, tới gần 90° thì quay chậm",
+      "sai": [
+        "Quay chậm lúc đầu, tới gần 90° thì quay nhanh",
+        "Quay nhanh nhất có thể suốt từ đầu tới cuối",
+        "Quay nhiều lần, mỗi lần đúng một vòng tròn"
+      ],
+      "viSao": "Đoạn đầu tiết kiệm thời gian, đoạn cuối chậm nên quán tính nhỏ và dừng được đúng chỗ."
+    }
+  ]
+}

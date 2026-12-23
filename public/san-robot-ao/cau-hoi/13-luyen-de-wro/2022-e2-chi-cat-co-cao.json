@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao cảm biến ở độ cao 10,6 cm thấy cỏ mà không thấy hoa?",
+      "dung": "Chùm sóng bay qua phía trên bông hoa cao 6 cm",
+      "sai": [
+        "Hoa có màu sáng nên hút hết sóng siêu âm",
+        "Hoa mềm hơn cỏ nên sóng đi xuyên qua được",
+        "Cảm biến tự bỏ qua những vật có màu hoa"
+      ],
+      "viSao": "Cỏ cao 11,5 cm chắn đúng tầm sóng. Hoa thấp nên nằm hẳn bên dưới."
+    },
+    {
+      "hoi": "Động cơ C quay 360° thì lưỡi lên 2,51 cm. Quay 720° thì lưỡi lên thêm bao nhiêu?",
+      "dung": "5,02 cm",
+      "sai": [
+        "2,51 cm",
+        "7,2 cm",
+        "1,26 cm"
+      ],
+      "viSao": "Mỗi 360° lên 2,51 cm, hai vòng là 5,02 cm."
+    },
+    {
+      "hoi": "Để lưỡi cao đúng 3 cm (thấp hơn gốc 3,5 cm) thì chuyện gì xảy ra?",
+      "dung": "Lưỡi đẩy trúng gốc cây",
+      "sai": [
+        "Lưỡi bay qua trên ngọn cỏ",
+        "Lưỡi vẫn chỉ đẩy phần ngọn",
+        "Lưỡi cắt được cỏ nhanh hơn"
+      ],
+      "viSao": "Muốn ngọn trượt khỏi gốc thì lưỡi phải ở cao hơn mặt trên của gốc."
+    },
+    {
+      "hoi": "Ngọn cỏ rơi khỏi gốc khi nào?",
+      "dung": "Khi trọng tâm của ngọn ra ngoài mặt gốc",
+      "sai": [
+        "Khi ngọn vừa bị lưỡi chạm nhẹ vào",
+        "Khi ma sát giữa ngọn và gốc tăng lên",
+        "Khi lưỡi cắt được nâng lên cao nhất"
+      ],
+      "viSao": "Còn trọng tâm phía trên mặt gốc thì ngọn vẫn được đỡ, chưa đổ."
+    }
+  ]
+}

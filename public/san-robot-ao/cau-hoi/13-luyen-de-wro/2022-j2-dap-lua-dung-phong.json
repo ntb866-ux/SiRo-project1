@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Đám cháy ở phòng 1 và phòng 3. \"Lặp cho đến khi đã dập = 2\" thì xe xem mấy phòng?",
+      "dung": "3 phòng",
+      "sai": [
+        "4 phòng",
+        "2 phòng",
+        "1 phòng"
+      ],
+      "viSao": "Dập xong phòng 3 là đủ hai đám, không cần xem phòng 4."
+    },
+    {
+      "hoi": "Vì sao phải đặt \"cháy = 0\" trước khi nhìn phòng mới?",
+      "dung": "Để kết quả của phòng cũ không còn sót lại",
+      "sai": [
+        "Để đám cháy ở phòng trước tắt hẳn đi",
+        "Để đếm lại từ đầu số đám cháy đã dập",
+        "Để cảm biến màu bật lên và đo chính xác"
+      ],
+      "viSao": "Không xóa thì phòng trống sau một phòng cháy vẫn bị coi là đang cháy."
+    },
+    {
+      "hoi": "Lửa cần ba thứ gì?",
+      "dung": "Chất cháy, khí oxygen, nhiệt độ đủ cao",
+      "sai": [
+        "Chất cháy, hơi nước, ánh sáng mạnh",
+        "Khí oxygen, gió mạnh, ánh sáng mạnh",
+        "Chất cháy, khí cacbonic, gió mạnh"
+      ],
+      "viSao": "Bỏ được một trong ba thứ là lửa tắt."
+    },
+    {
+      "hoi": "Chảo dầu trên bếp bốc cháy. Cách nào đúng?",
+      "dung": "Tắt bếp rồi đậy kín bằng nắp kim loại",
+      "sai": [
+        "Đổ ngay một ca nước lạnh vào giữa chảo",
+        "Bê chảo chạy nhanh ra ngoài sân cho nguội",
+        "Dùng quạt thổi mạnh cho ngọn lửa tắt đi"
+      ],
+      "viSao": "Đậy nắp làm lửa hết oxygen. Nước gặp dầu nóng sôi bùng lên và bắn dầu cháy ra khắp nơi."
+    }
+  ]
+}

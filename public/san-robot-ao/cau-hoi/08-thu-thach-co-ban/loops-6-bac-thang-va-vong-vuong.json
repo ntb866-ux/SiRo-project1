@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Hai vòng lặp nối tiếp, chạy 3 lần và 4 lần. Tổng số lượt lặp là bao nhiêu?",
+      "dung": "7",
+      "sai": [
+        "12",
+        "4",
+        "1"
+      ],
+      "viSao": "Nối tiếp thì cộng: 3 + 4 = 7. Lồng nhau mới nhân thành 12."
+    },
+    {
+      "hoi": "Vì sao bậc thang và vòng vuông không gộp chung vào một vòng lặp đơn giản được?",
+      "dung": "Vì hai đoạn đường có quy luật lặp khác nhau",
+      "sai": [
+        "Vì mỗi chương trình phải có ít nhất hai vòng lặp",
+        "Vì vòng lặp không thể chứa khối quay trái 90",
+        "Vì tổng số bậc và số cạnh là một số lẻ"
+      ],
+      "viSao": "Một bậc thang quay phải rồi quay trái, một cạnh hình vuông chỉ quay phải. Mỗi quy luật cần vòng lặp riêng."
+    },
+    {
+      "hoi": "Sau một bậc thang \"đi 25, phải 90, đi 25, trái 90\", hướng robot thế nào?",
+      "dung": "Giữ nguyên như trước khi leo bậc",
+      "sai": [
+        "Lệch 90° sang bên phải so với trước",
+        "Lệch 90° sang bên trái so với trước",
+        "Quay ngược hẳn lại so với lúc đầu"
+      ],
+      "viSao": "+90° rồi −90° bằng 0. Nhờ vậy bậc sau làm y như bậc trước được."
+    },
+    {
+      "hoi": "Vòng lặp thứ hai bắt đầu chạy khi nào?",
+      "dung": "Khi vòng lặp thứ nhất đã chạy xong hết",
+      "sai": [
+        "Cùng lúc với vòng lặp thứ nhất",
+        "Sau mỗi lượt của vòng lặp thứ nhất",
+        "Khi robot nhặt được đồng xu đầu tiên"
+      ],
+      "viSao": "Chương trình chạy từ trên xuống. Xong hẳn khối trên thì mới tới khối dưới."
+    }
+  ]
+}

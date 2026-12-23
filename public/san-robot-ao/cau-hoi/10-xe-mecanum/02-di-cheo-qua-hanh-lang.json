@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe vừa đi tới vừa đi sang phải với hai vận tốc bằng nhau. Nó đi theo hướng nào?",
+      "dung": "Chéo 45° về phía trước bên phải",
+      "sai": [
+        "Thẳng tới rồi sau đó sang phải",
+        "Chéo 90° về phía bên phải",
+        "Theo một đường cong sang phải"
+      ],
+      "viSao": "Hai vận tốc vuông góc và bằng nhau cộng lại thành đường chéo của hình vuông."
+    },
+    {
+      "hoi": "Đường chéo của ô vuông cạnh 40 cm dài khoảng bao nhiêu?",
+      "dung": "56,6 cm",
+      "sai": [
+        "80 cm",
+        "40 cm",
+        "45 cm"
+      ],
+      "viSao": "40 × 1,414 ≈ 56,6 cm, theo định lí Pythagore: √(40² + 40²)."
+    },
+    {
+      "hoi": "Khi đi chéo 45°, có mấy bánh mecanum quay?",
+      "dung": "Hai bánh nằm chéo nhau",
+      "sai": [
+        "Cả bốn bánh cùng quay",
+        "Chỉ một bánh ở phía trước",
+        "Hai bánh cùng một bên"
+      ],
+      "viSao": "Mỗi bánh đẩy theo phương chéo, nên hai bánh có phương trùng với đường đi là đủ, hai bánh kia đứng yên."
+    },
+    {
+      "hoi": "Vì sao đi chéo ở đây tốt hơn là quay 45° rồi chạy thẳng?",
+      "dung": "Vì thân xe không quay nên chồng hàng không đổ",
+      "sai": [
+        "Vì đi chéo thì quãng đường ngắn đi một nửa",
+        "Vì đi chéo thì xe chạy nhanh gấp đôi bình thường",
+        "Vì quay 45° thì xe mecanum không làm được"
+      ],
+      "viSao": "Quãng đường như nhau và đi chéo còn chậm hơn. Cái lợi là giữ nguyên hướng thân xe."
+    }
+  ]
+}

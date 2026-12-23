@@ -8,7 +8,7 @@
         "Không, thân xe quay nhiều hơn",
         "Có, nhưng chỉ khi xe chạy chậm"
       ],
-      "viSao": "Đường kính bánh 6,37 cm, còn vòng tròn hai bánh vạch ra rộng 16 cm. Bánh phải quay nhiều hơn thì mới đi hết cung cần thiết."
+      "viSao": "Đường kính bánh 6,37 cm, còn vòng tròn hai bánh vạch ra rộng 11,4 cm. Bánh phải quay nhiều hơn thì mới đi hết cung cần thiết."
     },
     {
       "hoi": "Hai bánh đặt xa nhau hơn. Để thân xe quay đủ 90°, mỗi bánh phải quay thế nào?",
@@ -21,14 +21,14 @@
       "viSao": "Hai bánh xa nhau thì vòng tròn chúng chạy theo to hơn, cung ứng với 90° dài hơn."
     },
     {
-      "hoi": "Tính lí thuyết ra 226° góc bánh nhưng thân xe chỉ quay được 87°. Bạn nên làm gì?",
+      "hoi": "Bạn cho mỗi bánh quay 155° rồi đo thử, thân xe chỉ quay được 86°. Bạn nên làm gì?",
       "dung": "Đo thử rồi tăng số độ bánh lên một chút",
       "sai": [
-        "Giữ nguyên 226° vì công thức luôn đúng",
-        "Giảm xuống 220°",
+        "Giữ nguyên 155° vì 86° cũng là góc vuông",
+        "Giảm số độ bánh xuống còn 150°",
         "Đổi sang bánh to hơn"
       ],
-      "viSao": "Bánh trượt một chút khi quay nên thực tế thiếu vài độ. Tính trước, đo thật, rồi chỉnh lại: đó là hiệu chỉnh."
+      "viSao": "Lí thuyết cho 90 × 11,4 : 6,37 ≈ 161°. Tính trước, đo thật, rồi chỉnh lại: đó là hiệu chỉnh."
     },
     {
       "hoi": "Xe quay lệch 3° rồi đi thẳng. Đi 60 cm thì trượt ngang khoảng 3 cm. Đi 120 cm thì trượt ngang khoảng bao nhiêu?",

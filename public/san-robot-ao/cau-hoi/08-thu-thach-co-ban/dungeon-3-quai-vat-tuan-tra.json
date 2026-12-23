@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao thấy đường trống vẫn chưa nên đi ngay?",
+      "dung": "Vì không biết đường đã trống được bao lâu",
+      "sai": [
+        "Vì siêu âm báo sai khi phía trước trống",
+        "Vì quái vật tàng hình khi đường đang trống",
+        "Vì robot cần 7 giây để khởi động động cơ"
+      ],
+      "viSao": "Có thể quái vật sắp quay lại. Lúc nó vừa rời đi mới là lúc còn nhiều thời gian nhất."
+    },
+    {
+      "hoi": "Chu kì của quái vật là 7 giây, nó chắn đường khoảng 2 giây. Đường trống bao lâu mỗi chu kì?",
+      "dung": "Khoảng 5 giây",
+      "sai": [
+        "Khoảng 9 giây",
+        "Khoảng 7 giây",
+        "Khoảng 3,5 giây"
+      ],
+      "viSao": "7 − 2 = 5 giây. Robot cần 3 đến 4 giây để qua nên phải đi ngay khi vừa trống."
+    },
+    {
+      "hoi": "Thứ tự hai khối chờ đúng là gì?",
+      "dung": "Chờ thấy quái vật, rồi chờ nó đi khỏi",
+      "sai": [
+        "Chờ đường trống, rồi chờ thấy quái vật",
+        "Chờ thấy quái vật hai lần liên tiếp nhau",
+        "Chờ đường trống hai lần liên tiếp nhau"
+      ],
+      "viSao": "Hai lần chờ bắt được đúng lúc trạng thái đổi từ \"bị chắn\" sang \"trống\"."
+    },
+    {
+      "hoi": "Ví dụ nào dùng cùng cách chọn thời điểm như trong bài?",
+      "dung": "Đợi dây vừa quất qua rồi mới nhảy vào nhảy dây",
+      "sai": [
+        "Đếm tới mười rồi nhắm mắt nhảy vào nhảy dây",
+        "Nhảy vào ngay khi vừa bước tới chỗ nhảy dây",
+        "Đứng xa nhìn dây quay cho tới khi dây dừng lại"
+      ],
+      "viSao": "Dây vừa qua thì còn gần trọn một vòng nữa mới quay lại."
+    }
+  ]
+}

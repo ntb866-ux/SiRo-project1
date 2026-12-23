@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao bài này cần con quay chứ không chỉ ba mắt dò?",
+      "dung": "Khoảng trống dài, hết vạch thì cần giữ đúng hướng",
+      "sai": [
+        "Ba mắt dò không nhìn thấy được các góc vuông",
+        "Con quay cho biết khoảng cách tới mảnh vạch sau",
+        "Ba mắt dò bị nhiễu khi sân có tới 11 mảnh vạch"
+      ],
+      "viSao": "Bám vạch giữ xe trên vạch nhưng không giữ được hướng. Đi 20 cm mà lệch 10° là trượt ngang 3,5 cm."
+    },
+    {
+      "hoi": "Hướng chuẩn đang là 90°. Robot gặp góc vuông rẽ trái. Hướng chuẩn mới là bao nhiêu?",
+      "dung": "0°",
+      "sai": [
+        "180°",
+        "−90°",
+        "45°"
+      ],
+      "viSao": "Rẽ trái thì trừ 90: 90 − 90 = 0°."
+    },
+    {
+      "hoi": "Góc quay là 94°, hướng chuẩn là 90°. Robot phải lái thế nào?",
+      "dung": "Lái nhẹ sang trái",
+      "sai": [
+        "Lái nhẹ sang phải",
+        "Quay hẳn 90° sang trái",
+        "Giữ nguyên tay lái"
+      ],
+      "viSao": "Lệch = 94 − 90 = +4°, tức là lệch sang phải một ít, nên lái nhẹ ngược lại."
+    },
+    {
+      "hoi": "Lái theo tỉ lệ nghĩa là gì?",
+      "dung": "Lệch càng nhiều thì lái càng mạnh",
+      "sai": [
+        "Lệch bao nhiêu cũng lái mạnh như nhau",
+        "Lệch càng nhiều thì lái càng nhẹ",
+        "Chỉ lái khi đã lệch quá 90 độ"
+      ],
+      "viSao": "Lệch ít thì sửa nhẹ nên xe không lắc, lệch nhiều thì sửa mạnh để kịp về hướng cũ."
+    }
+  ]
+}

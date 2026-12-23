@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Lá đọc 60, bọ đọc 24. Ngưỡng nào chắc nhất?",
+      "dung": "42",
+      "sai": [
+        "58",
+        "26",
+        "84"
+      ],
+      "viSao": "Chính giữa hai số: (60 + 24) : 2 = 42."
+    },
+    {
+      "hoi": "Vì sao hỏi \"có phải xanh lá không?\" thì không tìm ra con bọ?",
+      "dung": "Vì lá và bọ đều được gọi là xanh lá",
+      "sai": [
+        "Vì con bọ không phản xạ chút ánh sáng nào",
+        "Vì cảm biến không đọc được màu xanh lá",
+        "Vì con bọ đổi màu khi có xe lại gần nó"
+      ],
+      "viSao": "Tên màu gom nhiều sắc độ vào một. Phải dùng số đo độ sáng mới tách được."
+    },
+    {
+      "hoi": "Mười vật cách đều nhau thành vòng tròn. Mỗi lần quay bao nhiêu độ?",
+      "dung": "36°",
+      "sai": [
+        "60°",
+        "10°",
+        "40°"
+      ],
+      "viSao": "360 : 10 = 36."
+    },
+    {
+      "hoi": "Vì sao qua nhiều thế hệ loài bọ ngày càng giống lá?",
+      "dung": "Con giống lá ít bị ăn nên sinh con nhiều hơn",
+      "sai": [
+        "Mỗi con bọ tự tập đổi màu cho giống lá cây",
+        "Con bọ ăn lá nhiều nên thân biến thành lá",
+        "Chim chỉ thích ăn những con giống lá nhất"
+      ],
+      "viSao": "Đó là chọn lọc tự nhiên: con sống sót truyền lại đặc điểm của mình."
+    }
+  ]
+}

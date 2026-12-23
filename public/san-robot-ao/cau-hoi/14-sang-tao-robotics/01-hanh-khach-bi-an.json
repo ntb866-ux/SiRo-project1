@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Có 6 trạm thay vì 4. Trung bình phải tìm mấy lần mới gặp khách?",
+      "dung": "3,5 lần",
+      "sai": [
+        "3 lần",
+        "6 lần",
+        "2,5 lần"
+      ],
+      "viSao": "(1 + 2 + 3 + 4 + 5 + 6) : 6 = 3,5."
+    },
+    {
+      "hoi": "Trạm thứ nhất cách ga 36 cm, các trạm cách nhau 36 cm. Khách ở trạm thứ 3. Quãng về là bao nhiêu?",
+      "dung": "108 cm",
+      "sai": [
+        "72 cm",
+        "144 cm",
+        "39 cm"
+      ],
+      "viSao": "36 × 3 = 108. Biến \"trạm\" cho biết đã qua bao nhiêu trạm."
+    },
+    {
+      "hoi": "Vì sao đặt \"thấy = −1\" trước vòng lặp?",
+      "dung": "Để chắc chắn lúc đầu \"thấy\" khác mọi mã màu",
+      "sai": [
+        "Để xe lùi lại một trạm trước khi bắt đầu tìm",
+        "Để màu của thẻ được đọc thêm một lần nữa",
+        "Để vòng lặp dừng lại ngay ở trạm đầu tiên"
+      ],
+      "viSao": "Các mã màu là 0, 1, 2, 3. Đặt −1 thì vòng lặp không dừng khi chưa nhìn ai."
+    },
+    {
+      "hoi": "Khi nào nên dùng \"lặp cho đến khi\" thay cho \"lặp n lần\"?",
+      "dung": "Khi biết lúc nào dừng nhưng không biết mấy lần",
+      "sai": [
+        "Khi biết chính xác số lần cần phải lặp lại",
+        "Khi muốn các lệnh chạy cùng lúc với nhau",
+        "Khi chương trình không có cảm biến nào cả"
+      ],
+      "viSao": "Ở đây điều kiện dừng là gặp đúng khách, còn số lần thì mỗi lượt một khác."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao đi chéo 45° vào góc khối thì siêu âm không báo có vật?",
+      "dung": "Hai mặt khối đều nghiêng nên âm dội sang bên",
+      "sai": [
+        "Góc khối quá nhọn nên âm thanh bị cắt đôi",
+        "Khối đứng quá gần nên âm chưa kịp phát ra",
+        "Khối ở góc hấp thụ âm nhiều hơn các khối khác"
+      ],
+      "viSao": "Âm phản xạ như trên gương. Mặt nghiêng 45° thì tiếng vọng bay sang hướng khác."
+    },
+    {
+      "hoi": "Muốn siêu âm thấy khối đó, robot nên tới gần theo hướng nào?",
+      "dung": "Vuông góc với một mặt của khối",
+      "sai": [
+        "Song song với một mặt của khối",
+        "Đúng theo đường chéo của khối",
+        "Hướng nào cũng được, miễn đi chậm"
+      ],
+      "viSao": "Đứng đối diện vách núi mà hét thì nghe tiếng vang rõ nhất, đứng xiên thì không."
+    },
+    {
+      "hoi": "Tiếng vọng về sau 0,002 giây, âm đi khoảng 340 m/s. Vật cách bao xa?",
+      "dung": "34 cm",
+      "sai": [
+        "68 cm",
+        "17 cm",
+        "340 cm"
+      ],
+      "viSao": "Âm đi 340 × 0,002 = 0,68 m cả lượt đi và về, nên vật cách 0,34 m."
+    },
+    {
+      "hoi": "Cỡ khối đổi từ 10 đến 40 cm mỗi lượt. Vì sao đi ngang 32 cm thì khối nào cũng qua được?",
+      "dung": "Vì đủ cho khối to nhất thì các khối nhỏ hơn cũng đủ",
+      "sai": [
+        "Vì 32 cm là trung bình cộng các cỡ khối trên sân",
+        "Vì robot tự rút ngắn quãng đi khi gặp khối nhỏ hơn",
+        "Vì mọi khối trên sân đều có chiều rộng là 32 cm"
+      ],
+      "viSao": "Nửa khối to nhất là 20 cm, cộng nửa thân xe và một khoảng chừa. Tính cho trường hợp khó nhất là đủ."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe đi tới 65 cm rồi lùi 5 cm. Quãng đường và độ dời là bao nhiêu?",
+      "dung": "Quãng đường 70 cm, độ dời 60 cm",
+      "sai": [
+        "Quãng đường 60 cm, độ dời 70 cm",
+        "Quãng đường 70 cm, độ dời 65 cm",
+        "Quãng đường 65 cm, độ dời 60 cm"
+      ],
+      "viSao": "Quãng đường cộng mọi đoạn đã đi. Độ dời chỉ tính từ chỗ đầu tới chỗ cuối."
+    },
+    {
+      "hoi": "Chỉ đi 60 cm rồi quay luôn thì sao?",
+      "dung": "Bọ rùa vẫn còn chạm lối đi",
+      "sai": [
+        "Bọ rùa bị ép vào hàng rào",
+        "Bọ rùa nằm trọn trên bãi cỏ",
+        "Bọ rùa bị cuốn theo xe đi vòng"
+      ],
+      "viSao": "Mũi xe mới tới 73 cm, còn mép ngoài lối đi ở 75 cm."
+    },
+    {
+      "hoi": "Rào cách chỗ xe xuất phát 87 cm, mũi xe nhô trước trục bánh 13 cm. Nếu bọ rùa rộng 8 cm thì trục bánh được đi xa nhất bao nhiêu trước khi ép vào rào?",
+      "dung": "66 cm",
+      "sai": [
+        "69 cm",
+        "72 cm",
+        "74 cm"
+      ],
+      "viSao": "Rào ở 87 cm: 87 − 8 − 13 = 66."
+    },
+    {
+      "hoi": "Vì sao khi xe lùi, bọ rùa không bị kéo theo?",
+      "dung": "Mũi xe chỉ đẩy được, không móc vào bọ rùa",
+      "sai": [
+        "Bọ rùa nặng hơn xe nên xe không kéo nổi",
+        "Ma sát với cỏ đẩy bọ rùa ra xa khỏi xe",
+        "Xe lùi quá nhanh nên bọ rùa không theo kịp"
+      ],
+      "viSao": "Xe lùi thì hết tiếp xúc, bọ rùa chỉ còn ma sát với cỏ làm nó dừng lại."
+    }
+  ]
+}

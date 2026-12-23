@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Camera báo vị trí ngang của màu xanh lá là 0. Điều đó nghĩa là gì?",
+      "dung": "Tấm biển ở ngay chính giữa ảnh",
+      "sai": [
+        "Camera không nhìn thấy tấm biển",
+        "Tấm biển ở sát mép trái của ảnh",
+        "Xe đang cách tấm biển 0 cm"
+      ],
+      "viSao": "Theo thang của bài, 50 là mép phải, −50 là mép trái, còn 100 mới là không thấy."
+    },
+    {
+      "hoi": "Xe chạy tới, camera nhìn sang trái. Biển xanh hiện ra ở mép phải ảnh rồi trôi về đâu?",
+      "dung": "Trôi dần sang trái, về giữa ảnh",
+      "sai": [
+        "Đứng yên ở mép phải của ảnh",
+        "Trôi lên phía trên của ảnh",
+        "Trôi dần ra khỏi mép phải ảnh"
+      ],
+      "viSao": "Giống ngồi bên cửa sổ xe buýt: vật hiện ra ở phía trước rồi trôi dần về phía sau."
+    },
+    {
+      "hoi": "Xe hay chạy lố qua giữa ô. Cách sửa nào hợp lí?",
+      "dung": "Chạy chậm lại hoặc dừng sớm hơn một chút",
+      "sai": [
+        "Chạy nhanh hơn để camera chụp rõ hơn",
+        "Đổi sang tìm biển màu đỏ thay cho xanh",
+        "Quay camera về phía sau rồi chạy lùi lại"
+      ],
+      "viSao": "Từ lúc chụp tới lúc bánh đứng hẳn có độ trễ. Quãng lố s = v·t nên chạy chậm thì lố ít."
+    },
+    {
+      "hoi": "Máy tính tìm chỗ giữa của tấm biển trong ảnh bằng cách nào?",
+      "dung": "Lấy trung bình vị trí của mọi điểm ảnh xanh lá",
+      "sai": [
+        "Tìm chữ viết trên tấm biển rồi đọc nội dung",
+        "Đo khoảng cách tới tấm biển bằng siêu âm",
+        "Chọn điểm ảnh xanh lá đầu tiên nó gặp được"
+      ],
+      "viSao": "Các điểm xanh phân bố đều quanh tâm biển, nên trung bình vị trí của chúng chính là tâm."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Hai lần quả nặng đi qua giữa liên tiếp cách nhau 1,2 giây. Chu kì là bao nhiêu?",
+      "dung": "2,4 giây",
+      "sai": [
+        "1,2 giây",
+        "0,6 giây",
+        "3,6 giây"
+      ],
+      "viSao": "Hai lần đi qua liên tiếp chỉ cách nhau nửa chu kì, vì chiều chuyển động ngược nhau. Cả chu kì là 2 × 1,2."
+    },
+    {
+      "hoi": "Muốn đo đủ một chu kì, tính từ lần đi qua thứ nhất phải đợi tới lần thứ mấy?",
+      "dung": "Lần thứ ba",
+      "sai": [
+        "Lần thứ hai",
+        "Lần thứ tư",
+        "Lần thứ năm"
+      ],
+      "viSao": "Lần thứ hai quả nặng đi ngược chiều. Tới lần thứ ba nó mới vừa ở chỗ cũ vừa đi cùng chiều như lần đầu."
+    },
+    {
+      "hoi": "Vì sao sau khi thấy quả nặng phải chờ nó đi khỏi (khoảng cách > 60) rồi mới chờ lần sau?",
+      "dung": "Để không đếm một lần đi qua thành nhiều lần",
+      "sai": [
+        "Để cảm biến siêu âm có thời gian nguội bớt",
+        "Để quả nặng kịp đung đưa nhanh hơn lần trước",
+        "Để đồng hồ tự đặt lại về 0 sau mỗi lần đếm"
+      ],
+      "viSao": "Quả nặng còn ở trước mặt thì điều kiện \"< 60\" vẫn đúng. Không chờ nó đi khỏi thì vòng lặp đếm tiếp ngay."
+    },
+    {
+      "hoi": "Bạn bấm đồng hồ bằng tay, mỗi lần sai chừng 0,2 giây. Cách nào đo chu kì chính xác nhất?",
+      "dung": "Đo 10 chu kì liền rồi chia cho 10",
+      "sai": [
+        "Đo đúng một chu kì thật cẩn thận",
+        "Đo nửa chu kì rồi nhân đôi lên",
+        "Dùng quả nặng có khối lượng lớn hơn"
+      ],
+      "viSao": "Sai số bấm giờ cũng được chia cho 10, còn 0,02 giây. Đo nửa chu kì rồi nhân đôi thì sai số lại tăng gấp đôi."
+    }
+  ]
+}

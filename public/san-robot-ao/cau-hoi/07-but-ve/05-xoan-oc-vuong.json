@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Cạnh đầu 10 cm, mỗi cạnh sau dài thêm 10 cm. Cạnh thứ bảy dài bao nhiêu?",
+      "dung": "70 cm",
+      "sai": [
+        "60 cm",
+        "80 cm",
+        "17 cm"
+      ],
+      "viSao": "10 + 6 lần tăng 10 = 70 cm."
+    },
+    {
+      "hoi": "Quên khối \"tăng canh thêm 10\" trong vòng lặp thì robot vẽ gì?",
+      "dung": "Một hình vuông nhỏ, vẽ đè lên nhiều lần",
+      "sai": [
+        "Một xoắn ốc có các vòng sít nhau hơn",
+        "Một đường thẳng dài đúng 100 cm",
+        "Một xoắn ốc nhỏ dần vào trong tâm"
+      ],
+      "viSao": "Cạnh lúc nào cũng 10 cm và quay 90° nên robot chạy mãi trên một hình vuông."
+    },
+    {
+      "hoi": "Bạn đặt nhầm khối \"đặt canh = 10\" vào trong vòng lặp. Chuyện gì xảy ra?",
+      "dung": "Cạnh nào cũng dài 10 cm vì biến bị đặt lại",
+      "sai": [
+        "Cạnh thứ hai dài gấp đôi so với bình thường",
+        "Chương trình báo lỗi rồi dừng ngay từ đầu",
+        "Hình vẫn đúng vì phép tăng nằm phía sau"
+      ],
+      "viSao": "Mỗi vòng, biến được tăng rồi lại bị đưa về 10. Giá trị ban đầu phải đặt trước vòng lặp."
+    },
+    {
+      "hoi": "Tổng 10 + 20 + 30 + … + 100 bằng bao nhiêu?",
+      "dung": "550",
+      "sai": [
+        "500",
+        "1000",
+        "110"
+      ],
+      "viSao": "Ghép cặp số đầu với số cuối: (10 + 100) × 10 : 2 = 550."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Ngưỡng là 40 cm, đường vòng lệch sang phải 30 cm. Siêu âm bên hông đo được 15 cm. Đặt biến \"vòng\" bằng bao nhiêu?",
+      "dung": "30, vì có rào nên phải đi vòng",
+      "sai": [
+        "0, vì đường thẳng đang trống",
+        "15, vì rào cách xe 15 cm",
+        "40, vì đó là ngưỡng đã chọn"
+      ],
+      "viSao": "15 nhỏ hơn ngưỡng 40 nên đường thẳng có rào. Đường vòng lệch sang phải 30 cm."
+    },
+    {
+      "hoi": "Vòng = 0 thì các khối \"đi (vòng)\" làm gì?",
+      "dung": "Xe đi 0 cm, tức là đứng yên ở bước đó",
+      "sai": [
+        "Xe báo lỗi vì không thể đi 0 cm",
+        "Xe chạy mãi vì không có giới hạn",
+        "Xe bỏ qua luôn cả các khối quay"
+      ],
+      "viSao": "Nhờ vậy một chương trình dùng được cho cả đường thẳng và đường vòng."
+    },
+    {
+      "hoi": "Trở về từ đường vòng, xe đang ở bên phải cột cũ 30 cm. Cột kế tiếp ở bên phải cột cũ 60 cm. Đi bao nhiêu nữa?",
+      "dung": "30 cm",
+      "sai": [
+        "60 cm",
+        "90 cm",
+        "0 cm"
+      ],
+      "viSao": "60 − 30 = 30. Phần đã lệch sang phải chính là một đoạn đường tới cột kế."
+    },
+    {
+      "hoi": "Tiếng siêu âm đi và về mất 0,002 giây, âm chạy 340 m/s. Vật cách bao xa?",
+      "dung": "34 cm",
+      "sai": [
+        "68 cm",
+        "17 cm",
+        "340 cm"
+      ],
+      "viSao": "340 × 0,002 = 0,68 m là cả đi lẫn về. Chia đôi được 34 cm."
+    }
+  ]
+}

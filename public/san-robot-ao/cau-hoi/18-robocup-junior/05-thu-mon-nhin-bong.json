@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Lực = 8 × camera. Bóng ở vị trí −6 trong ảnh. Lực bằng mấy, xe trượt sang đâu?",
+      "dung": "−48, trượt sang trái",
+      "sai": [
+        "48, trượt sang phải",
+        "−48, trượt sang phải",
+        "2, trượt sang phải"
+      ],
+      "viSao": "8 × (−6) = −48. Số âm là bóng ở bên trái nên xe trượt sang trái."
+    },
+    {
+      "hoi": "Hệ số 8 đổi thành 80 thì dễ xảy ra chuyện gì?",
+      "dung": "Xe lao quá đà rồi lắc qua lắc lại",
+      "sai": [
+        "Xe đuổi theo bóng không kịp nữa",
+        "Xe đứng yên vì lực quá nhỏ",
+        "Xe chỉ trượt được về bên phải"
+      ],
+      "viSao": "Lệch một chút cũng chạy hết tốc độ nên vượt qua bóng, rồi lại phải quay về."
+    },
+    {
+      "hoi": "Ví dụ nào là phản hồi âm?",
+      "dung": "Tủ lạnh nóng lên thì máy chạy, đủ lạnh thì ngắt",
+      "sai": [
+        "Micro để gần loa thì tiếng hú càng lúc càng to",
+        "Quả cầu tuyết lăn xuống dốc càng lúc càng lớn",
+        "Đẩy xích đu đúng nhịp thì nó bay càng lúc càng cao"
+      ],
+      "viSao": "Kết quả làm bớt chính nguyên nhân. Ba ví dụ kia thì kết quả làm mạnh thêm."
+    },
+    {
+      "hoi": "Vì sao xe mecanum trượt ngang được khi A, D lùi và B, C tới?",
+      "dung": "Phần dọc của bốn lực khử nhau, phần ngang cộng lại",
+      "sai": [
+        "Bốn bánh xe cùng quay sang ngang như bánh xe đẩy",
+        "Hai bánh lùi kéo xe lệch, hai bánh tới thì đứng yên",
+        "Con lăn trên bánh có động cơ riêng đẩy xe đi ngang"
+      ],
+      "viSao": "Con lăn nghiêng 45° nên lực ở mỗi bánh chéo 45°, có cả phần dọc lẫn phần ngang."
+    }
+  ]
+}
