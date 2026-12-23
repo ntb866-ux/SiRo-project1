@@ -151,7 +151,7 @@ def tao_bai():
                      'vẫn nằm trong tầm hai mắt ngoài (cách mắt giữa 3 cm). Khoảng hở càng dài hoặc hướng lệch càng nhiều thì càng dễ trượt khỏi vạch: đó là lí do bản khó (Gaps 2) có khoảng hở rộng hơn.\n\n'
                      'Một điều nữa: mỗi lần đọc cảm biến mất một chút thời gian (khoảng 1/40 giây). Nếu điều kiện vòng lặp và từng khối \"nếu\" đều tự đọc lại cảm biến thì mỗi vòng mất gấp đôi thời gian; '
                      'lệnh quay cũ được giữ lâu hơn, xe lắc mạnh hơn, và lúc tới khoảng hở hướng xe có thể lệch tới 20°: sau 10 cm xe trôi ngang 3,6 cm, ra khỏi tầm mắt. '
-                     'Vì vậy chương trình mẫu **đọc mỗi mắt một lần** mỗi vòng, lưu vào biến \"trái\", \"phải\", rồi mọi phép so sánh dùng biến. Vòng lặp nhanh hơn thì robot phản ứng sớm hơn: đây là ý tưởng **tần số lấy mẫu** của mọi bộ điều khiển.\n\n'
+                     'Vì vậy nên **đọc mỗi mắt một lần** mỗi vòng, lưu vào biến \"trái\", \"phải\", rồi mọi phép so sánh dùng biến. Vòng lặp nhanh hơn thì robot phản ứng sớm hơn: đây là ý tưởng **tần số lấy mẫu** của mọi bộ điều khiển.\n\n'
                      'Vạch đích là thanh ngang (dày 4 cm) nên hai mắt ngoài **cùng** thấy đen, điều không bao giờ xảy ra trên đường rộng 2 cm. Robot lặp bám vạch **cho đến khi** gặp dấu hiệu đó thì dừng.\n\n'
                      'Nói với học sinh: giống như đi trên vạch kẻ đường bị mờ: mất vạch thì cứ **đi thẳng theo hướng đang đi**, đừng quay đầu tìm, vài bước sau sẽ gặp lại vạch.'),
         'mucTieu': [

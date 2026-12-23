@@ -3,9 +3,11 @@
 //
 // Mỗi bài có thể có một tệp code-mau/<mã-bài>.json: một cấu hình xe (trường sraXe, xem
 // xe/README.md) và một chương trình mẫu viết gọn (xem SRACodeMau.xml bên dưới).
-// Trên khung đề bài hiện mục "Xe lắp ráp và code mẫu". Bấm "Dùng xe và code mẫu" thì trang
-// mở lại bài với ?xe=mau: robot của bài được thay bằng xe lắp mô-đun lắp theo cấu hình của
-// mẫu, chương trình mẫu được nạp vào vùng khối.
+// Robot của bài được thay bằng xe lắp mô-đun lắp theo cấu hình của mẫu.
+// Học sinh không thấy chương trình mẫu: trên khung đề bài chỉ hiện các khối cần dùng, để rời
+// (khoi-can-dung.js). Chế độ giáo viên (?giaoVien=1, nhớ trên máy đó, ?giaoVien=0 để tắt) có thêm mục
+// "Dành cho giáo viên" với nút "Mở code mẫu". Mở bài với ?xe=mau thì vùng khối nạp sẵn chương trình mẫu
+// (bộ kiểm tra dùng cách này).
 //
 // Ở chế độ xe mẫu, bài làm và kết quả lưu riêng (khoá <mã-bài>@xe), không ghi đè bài làm và
 // số sao học sinh làm bằng robot của bài.
@@ -195,6 +197,16 @@
   };
   const CM = SRA.codeMau;
 
+  // Cùng khoá với trang chọn bài (chon-bai.js)
+  const KHOA_GIAO_VIEN = 'sanRobotAo.giaoVien';
+  let giaoVien = thamSo.get('giaoVien');
+  try {
+    if (giaoVien == '1') localStorage.setItem(KHOA_GIAO_VIEN, '1');
+    else if (giaoVien == '0') localStorage.removeItem(KHOA_GIAO_VIEN);
+    else giaoVien = localStorage.getItem(KHOA_GIAO_VIEN);
+  } catch (e) { /* trình duyệt chặn bộ nhớ: chỉ theo địa chỉ trang */ }
+  CM.giaoVien = giaoVien == '1';
+
   function an(s) {
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   }
@@ -277,25 +289,40 @@
     $('body').addClass('sra-xe-mau');
     let html = '<section class="sra-code-mau dang-dung"><h2>' + sraT('Xe của bài', 'Lesson car') + '</h2>';
     if (mau) {
-      html +=
-        '<p><b>' + an(mau.tenXe) + '.</b> ' + SRA.giaoDien.vanBan(mau.giaiThichXe).replace(/^<p>|<\/p>$/g, '') + '</p>' +
-        (mau.giaiThichCode ? '<details><summary>' + sraT('Chương trình mẫu làm gì?', 'What does the sample program do?') + '</summary>' + SRA.giaoDien.vanBan(mau.giaiThichCode) + '</details>' : '') +
-        (mau.ghiChu ? '<p class="sra-nho">' + SRA.giaoDien.vanBan(mau.ghiChu).replace(/^<p>|<\/p>$/g, '') + '</p>' : '');
+      html += '<p><b>' + an(mau.tenXe) + '.</b> ' + SRA.giaoDien.vanBan(mau.giaiThichXe).replace(/^<p>|<\/p>$/g, '') + '</p>';
     } else {
       html += '<p>' + sraT('Xe lắp mô-đun kiểu mBot với cảm biến mặc định và bút vẽ.', 'mBot-style modular car with the default sensors and a pen.') + '</p>';
     }
     html +=
-        '<p class="sra-nho">' + sraT('Sửa xe: menu Robot → Lắp ráp xe (kéo thả cảm biến).', 'To change the car: Robot menu → Build car (drag and drop sensors).') +
-          (mau ? ' ' + sraT('"Mở code mẫu" lắp lại xe đúng như xe của mẫu rồi mới mở chương trình.', '"Open sample code" rebuilds the car exactly as the sample car, then opens the program.') : '') + '</p>' +
+        '<p class="sra-nho">' + sraT('Sửa xe: menu Robot → Lắp ráp xe (kéo thả cảm biến).', 'To change the car: Robot menu → Build car (drag and drop sensors).') + '</p>' +
         '<div class="sra-nut-hang">' +
-          (mau ? '<button type="button" class="sra-nut phu sra-nap-code-mau">' + sraT('Mở code mẫu', 'Open sample code') + '</button>' : '') +
           '<button type="button" class="sra-nut phu sra-nap-lai-mau">↺ ' + sraT('Lắp lại xe của bài', 'Rebuild lesson car') + '</button>' +
         '</div>' +
       '</section>';
     let $s = $(html);
     $('#sraKhung .sra-de').after($s);
-    $s.on('click', '.sra-nap-code-mau', function() { CM.napLai(); });
     $s.on('click', '.sra-nap-lai-mau', function() { CM.napLaiXe(); });
+    if (!mau) return;
+
+    // Vẽ hình khối bị lỗi thì bài vẫn phải mở được
+    try {
+      let khoi = SRA.khoiCanDung.ve(CM.xml());
+      if (khoi) $('#sraKhung .sra-de').after(khoi);
+    } catch (e) { console.error('[Sân Robot Ảo] Khối cần dùng:', e); }
+    if (CM.giaoVien) veMucGiaoVien(mau, $s);
+  }
+
+  // Chỉ máy đã bật chế độ giáo viên mới có mục này
+  function veMucGiaoVien(mau, $sau) {
+    let $gv = $('<details class="sra-giao-vien"><summary>' + sraT('Dành cho giáo viên: code mẫu', 'For teachers: sample code') + '</summary>' +
+      '<p class="sra-nho">' + sraT('Học sinh không thấy mục này.', 'Students do not see this section.') + '</p>' +
+      (mau.giaiThichCode ? SRA.giaoDien.vanBan(mau.giaiThichCode) : '') +
+      (mau.ghiChu ? '<div class="sra-nho">' + SRA.giaoDien.vanBan(mau.ghiChu) + '</div>' : '') +
+      '<p class="sra-nho">' + sraT('"Mở code mẫu" lắp lại xe của bài rồi thay chương trình đang có trong vùng khối.', '"Open sample code" rebuilds the lesson car, then replaces the program in the coding area.') + '</p>' +
+      '<div class="sra-nut-hang"><button type="button" class="sra-nut phu sra-nap-code-mau">' + sraT('Mở code mẫu', 'Open sample code') + '</button></div>' +
+    '</details>');
+    $sau.after($gv);
+    $gv.on('click', '.sra-nap-code-mau', function() { CM.napLai(); });
   }
 
   let napBaiGoc = SRA.napBai;
