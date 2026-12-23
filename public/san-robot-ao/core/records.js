@@ -100,9 +100,4 @@ SRA.tienDo = new function() {
   this.docMa = function(id) {
     try { return localStorage.getItem(KHOA_MA + id); } catch (e) { return null; }
   };
-
-  // Xuất tiến độ thành chuỗi JSON để học sinh nộp cho giáo viên
-  this.xuat = function() {
-    return JSON.stringify({ ung: 'san-robot-ao', phienBan: 1, ngay: new Date().toISOString(), tienDo: doc() }, null, 2);
-  };
 };
