@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kết quả cả lớp · Sân Robot Ảo</title>
+  <link rel="icon" href="../favicon-32.png">
+  <link rel="stylesheet" href="core/chon-bai.css?v=2">
+  <link rel="stylesheet" href="core/lop-hoc.css?v=1">
+</head>
+<body>
+  <!-- Sân Robot Ảo – trang giáo viên tổng hợp kết quả cả lớp. Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3. -->
+  <header>
+    <div class="dau-trang">
+      <h1 data-chu="tieuDe">Kết quả cả lớp</h1>
+      <p data-chu="gioiThieu">Thêm tệp hoặc mã học sinh nộp để xem bảng của cả lớp.</p>
+    </div>
+    <div class="ngon-ngu" role="group" aria-label="Ngôn ngữ / Language">
+      <button type="button" data-lang="vi">Tiếng Việt</button><button type="button" data-lang="en">English</button>
+    </div>
+  </header>
+
+  <main class="rong">
+    <p><a class="lien-ket" href="index.html" data-chu="ve">← Danh sách bài</a></p>
+
+    <section class="nhan" id="nhan">
+      <div class="nhan-tep">
+        <h2 data-chu="themTep">Thêm tệp</h2>
+        <p class="mo-ta" data-chu="moTaTep"></p>
+        <button type="button" class="nut chinh" id="chonTep" data-chu="chonTep">Chọn tệp</button>
+        <input type="file" id="tep" accept=".json,application/json" multiple hidden>
+      </div>
+      <div class="nhan-ma">
+        <h2><label for="ma" data-chu="themMa">Dán mã</label></h2>
+        <textarea id="ma" rows="3" spellcheck="false" aria-describedby="moTaMa"></textarea>
+        <div class="hang-ma">
+          <button type="button" class="nut chinh" id="themMa" data-chu="nutThemMa">Thêm mã</button>
+          <small id="moTaMa" data-chu="moTaMa"></small>
+        </div>
+      </div>
+    </section>
+    <div class="bao" id="bao" role="status"></div>
+
+    <div id="vungBang" hidden>
+      <div class="thanh-loc">
+        <div class="o-nhap"><label for="locLop" data-chu="lop">Lớp</label><select id="locLop"></select></div>
+        <div class="o-nhap"><label for="locBai" data-chu="bai">Bài</label><select id="locBai"></select></div>
+        <button type="button" class="nut" id="taiExcel" data-chu="taiExcel">Tải bảng Excel</button>
+        <button type="button" class="nut nguy-hiem" id="xoaLop"></button>
+      </div>
+      <div class="hang-so" id="tomTat"></div>
+      <p class="mo-ta" data-chu="chuGiai"></p>
+      <div class="cuon" id="cuon" tabindex="0" role="region"><table id="bang"></table></div>
+    </div>
+    <p class="mo-ta" data-chu="luuY"></p>
+  </main>
+
+  <dialog id="chiTiet" aria-labelledby="ctTen"></dialog>
+
+  <script src="ngon-ngu.js?v=1"></script>
+  <script src="core/trang.js?v=1"></script>
+  <script src="core/danh-sach.js?v=1"></script>
+  <script src="core/lo-trinh.js?v=1"></script>
+  <script src="core/ket-qua.js?v=1"></script>
+  <script src="../jszip/3.5.0/jszip.min.js"></script>
+  <script src="core/xuat-excel.js?v=1"></script>
+  <script src="core/lop-hoc.js?v=1"></script>
+</body>
+</html>

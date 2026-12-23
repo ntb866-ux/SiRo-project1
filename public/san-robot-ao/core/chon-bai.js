@@ -23,7 +23,8 @@
     theoChang: ['Theo chặng', 'By stage'],
     theoBuoi: ['Theo buổi học', 'By session'],
     dangTai: ['Đang tải danh sách bài…', 'Loading lessons…'],
-    xuat: ['Tải tiến độ về máy (.json)', 'Download progress (.json)'],
+    nopBai: ['Nộp kết quả', 'Submit results'],
+    lopHoc: ['Giáo viên: tổng hợp kết quả lớp', 'Teachers: class results'],
     xoa: ['Xóa tiến độ trên máy này', 'Clear progress on this device'],
     tuDo: ['Lập trình tự do', 'Free programming'],
     chuThich: ['Tiến độ chỉ lưu trong trình duyệt này. Đổi máy, dùng chế độ ẩn danh hoặc xóa dữ liệu trình duyệt thì tiến độ sẽ mất. ' +
@@ -192,13 +193,6 @@
     });
   });
   veNutXem();
-
-  document.getElementById('nutXuat').addEventListener('click', function() {
-    let a = document.createElement('a');
-    a.href = 'data:application/json;charset=utf-8,' + encodeURIComponent(SRA.tienDo.xuat());
-    a.download = 'tien-do-san-robot-ao.json';
-    a.click();
-  });
 
   document.getElementById('nutXoa').addEventListener('click', function() {
     if (confirm(sraT('Xóa toàn bộ sao và bài làm đã lưu trên máy này? Không thể hoàn tác.', 'Delete all stars and saved work on this device? This cannot be undone.'))) {

@@ -1,0 +1,72 @@
+/* Sân Robot Ảo – trang nộp kết quả và trang tổng hợp lớp (dùng thêm màu của chon-bai.css). GPL v3. */
+@media (prefers-color-scheme: dark) { :root { --nguy: #f87171; } }
+[hidden] { display: none !important; }
+main.hep { max-width: 720px; }
+main.rong { max-width: 1400px; }
+main h2 { font-size: 18px; margin: 24px 0 6px; }
+.lien-ket { color: var(--chinh); }
+.nut.chinh { background: #2563eb; border-color: #2563eb; color: #fff; font-weight: 600; }
+.nut:disabled { opacity: .5; cursor: default; }
+
+.hang-so { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0; }
+.o-so { background: var(--the); border: solid 1px var(--vien); border-radius: 10px; padding: 8px 14px; min-width: 130px; }
+.o-so b { display: block; font-size: 24px; line-height: 1.2; }
+.o-so span { color: var(--phu); font-size: 14px; }
+
+.hang-nhap { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-start; }
+#ctSua { align-items: flex-end; }
+.o-nhap { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.o-nhap.rong { flex: 1; min-width: 220px; }
+.o-nhap label { font-weight: 600; font-size: 14px; }
+.o-nhap small, .hang-ma small { color: var(--phu); }
+input, select, textarea { font: inherit; color: var(--chu); background: var(--the); border: solid 1px var(--vien); border-radius: 8px; padding: 8px 10px; max-width: 100%; }
+#lop, #ctNhapLop { width: 110px; }
+textarea { width: 100%; font-family: ui-monospace, Consolas, monospace; font-size: 13px; resize: vertical; }
+
+.cach-nop { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.cach-nop > div { background: var(--the); border: solid 1px var(--vien); border-radius: 12px; padding: 14px; }
+.cach-nop p { margin: 8px 0 0; color: var(--phu); font-size: 14px; }
+.bao { min-height: 24px; margin: 12px 0; font-weight: 600; }
+.bao p { margin: 0; }
+.bao ul { margin: 4px 0; padding-left: 20px; font-weight: 400; }
+
+.nhan { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.nhan > div { background: var(--the); border: solid 1px var(--vien); border-radius: 12px; padding: 14px; }
+.nhan h2 { margin: 0 0 4px; }
+.nhan .nhan-tep { border-style: dashed; border-width: 2px; }
+.nhan.dang-keo .nhan-tep { border-color: var(--chinh); }
+.hang-ma { display: flex; gap: 10px; align-items: center; margin-top: 6px; }
+.hang-ma .nut { flex: none; }
+
+.thanh-loc { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; margin-top: 16px; }
+.thanh-loc #locBai { width: 340px; }
+
+/* Bảng: ghim hàng tên bài và cột tên học sinh */
+.cuon { overflow: auto; max-height: 75vh; border: solid 1px var(--vien); border-radius: 10px; background: var(--the); }
+.cuon table { border-collapse: separate; border-spacing: 0; font-size: 14px; }
+.cuon th, .cuon td { padding: 6px 10px; border-bottom: solid 1px var(--vien); text-align: left; white-space: nowrap; background: var(--the); }
+.cuon thead th { position: sticky; top: 0; z-index: 2; vertical-align: bottom; }
+.cuon tbody th { font-weight: 400; }
+.cuon tfoot th, .cuon tfoot td { position: sticky; bottom: 0; z-index: 1; font-weight: 600; border-top: solid 1px var(--vien); border-bottom: 0; }
+#bang .c-ten { position: sticky; left: 0; z-index: 1; border-right: solid 1px var(--vien); min-width: 170px; max-width: 210px; white-space: normal; }
+#bang thead .c-ten, #bang tfoot .c-ten { z-index: 3; }
+#bang .c-bai { width: 96px; min-width: 96px; white-space: normal; font-weight: 600; font-size: 12px; line-height: 1.3; }
+#bang .c-bai span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+#bang button { font: inherit; background: none; border: 0; padding: 0; text-align: left; cursor: pointer; color: var(--chinh); }
+#bang thead button { color: inherit; font-weight: 600; }
+.so-phai { font-variant-numeric: tabular-nums; }
+/* Càng nhiều sao nền càng đậm; con số vẫn ghi trong ô nên không phụ thuộc màu */
+.cuon td.o { font-variant-numeric: tabular-nums; }
+.cuon td.o small { display: block; font-size: 12px; opacity: .8; }
+.cuon td.s0 { color: var(--phu); }
+.cuon td.s1 { background: color-mix(in srgb, #2563eb 14%, var(--the)); }
+.cuon td.s2 { background: color-mix(in srgb, #2563eb 28%, var(--the)); }
+.cuon td.s3 { background: color-mix(in srgb, #2563eb 44%, var(--the)); }
+
+dialog { width: min(960px, calc(100vw - 24px)); max-height: calc(100vh - 24px); overflow: auto; border: solid 1px var(--vien); border-radius: 14px; background: var(--nen); color: var(--chu); padding: 16px 20px; }
+dialog::backdrop { background: rgba(15, 23, 42, .5); }
+dialog .cuon { max-height: 50vh; }
+dialog tbody th { white-space: normal !important; min-width: 180px; }
+.ct-dau { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; margin-bottom: 12px; }
+.ct-dau h2 { margin: 0; font-size: 20px; }
+@media (max-width: 600px) { .cuon th, .cuon td { padding: 6px 8px; } #bang .c-ten { min-width: 120px; max-width: 130px; } }
