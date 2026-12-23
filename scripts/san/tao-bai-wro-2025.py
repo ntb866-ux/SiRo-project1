@@ -200,7 +200,7 @@ def mau_da():
     qua = ['-', ['*', XL, n], x]
     ct = [GIO, ['toc', 70], ['datBien', 'x', XM[0]], ['datBien', 'bên', 1],
           ['lap', 3, [['lap', 2, [['di', 14], ['datBien', 'ngang', 0]] + [nhan_mau(m[0], ['ngang', 'dọc'], l) for m, l in zip(MAU, LAB)] +
-                      [['neu', ['=', n, 0], [['lui', 14]], [['di', 9], HA, ['lui', 23], ['goi', 'giao mẫu']]], ['phai', 180], ['datBien', 'bên', ['*', -1, b]]]],
+                      [['neu', ['=', n, 0], [['lui', 14]], [['di', 10], HA, ['lui', 24], ['goi', 'giao mẫu']]], ['phai', 180], ['datBien', 'bên', ['*', -1, b]]]],
                       ['phai', 90], ['di', 30], ['trai', 90], ['tangBien', 'x', 30]]],
           ['dinhNghia', 'giao mẫu', [['phai', ['*', 90, b]], ['di', qua], ['trai', ['*', 90, d]], ['di', 23], GIO, ['lui', 23],
                                      ['phai', ['*', 90, d]], ['lui', qua], ['trai', ['*', 90, b]]], []]]

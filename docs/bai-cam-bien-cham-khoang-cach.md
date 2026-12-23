@@ -40,11 +40,11 @@ Vài điều học sinh khá giỏi có thể bàn: vận tốc âm tăng khoả
 
 | Tốc độ | Vận tốc đi | Robot trôi thêm sau lệnh dừng | Muốn dừng ở 20 cm thì đặt ngưỡng |
 |---|---|---|---|
-| 30% | ≈ 17 cm/s | ≈ 0–0,5 cm | < 20,5 |
-| 50% (mặc định) | ≈ 29 cm/s | ≈ 1–2 cm | < 21,5 |
-| 100% | ≈ 44 cm/s | ≈ 6–7 cm | < 27 |
+| 30% | ≈ 18 cm/s | ≈ 0,5–1 cm | < 20,5 |
+| 50% (mặc định) | ≈ 30 cm/s | ≈ 1–2,5 cm | < 21,5 |
+| 100% | ≈ 46 cm/s | ≈ 3–5 cm | < 24 |
 
-Tỉ lệ khớp với v²: (44 ÷ 29)² ≈ 2,3 và (44 ÷ 17)² ≈ 6,7. Ngoài ra chương trình chỉ đọc cảm biến vài chục lần mỗi giây, nên lúc nhận ra "< 20" thì robot đã đi quá thêm một chút; đi càng nhanh, đoạn này càng dài.
+Số đo gần khớp với v²: (46 ÷ 30)² ≈ 2,3 và (46 ÷ 18)² ≈ 6,5. Ngoài ra chương trình chỉ đọc cảm biến vài chục lần mỗi giây, nên lúc nhận ra "< 20" thì robot đã đi quá thêm một chút; đi càng nhanh, đoạn này càng dài.
 
 Hai cách xử lí, cả hai đều dùng trong kĩ thuật thật: **phanh sớm** (đặt ngưỡng lớn hơn đích một khoảng bằng quãng trôi) hoặc **đi chậm lại** khi gần tới (ô tô tự lái cũng giảm tốc dần trước vật cản).
 
@@ -72,7 +72,7 @@ Tường ở ba vị trí. Vạch xanh lam trên sân cách tường đúng 20 c
 Đây là bài để dạy quán tính. Gợi ý tiến trình:
 1. Học sinh viết "chạy tới, chờ đến khi kc < 20, dừng" ở tốc độ mặc định: thường dừng ở 18–19 cm (2 sao).
 2. Đổi sang tốc độ 100: robot dừng còn khoảng 14 cm, không đạt. Hỏi: "Lệnh dừng chạy đúng lúc 20 cm, vì sao robot lại dừng ở 14?"
-3. Cho học sinh ghi bảng: tốc độ → số đo lúc dừng → quãng trôi. Từ bảng, em tự chọn ngưỡng phanh sớm (< 27 ở tốc độ 100) hoặc giảm tốc độ.
+3. Cho học sinh ghi bảng: tốc độ → số đo lúc dừng → quãng trôi. Từ bảng, em tự chọn ngưỡng phanh sớm (< 24 ở tốc độ 100) hoặc giảm tốc độ.
 Mở rộng (nhóm B): đi nhanh khi còn xa, đến gần thì chậm lại (hai khối "chờ đến khi" với hai ngưỡng), vừa nhanh vừa chính xác.
 
 ### Bài 3. Đỗ xe giữa hai xe

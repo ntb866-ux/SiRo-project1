@@ -114,7 +114,7 @@ def dung_noi():
     xet = [['neu', ['mau', 'GIUA', m], [['datBien', 'đích', g]]] for m, g in (('GREEN', 120), ('YELLOW', 180), ('BLUE', 240))]
     ct = [GIO, ['toc', 70], ['datBien', 'hướng', 0], ['datBien', 'kệ', -60],
           ['lap', 3, [['goi', 'quay tới', BIEN('kệ')], ['di', 24]] + xet + [['di', 9], HA, ['lui', 33], ['goi', 'quay tới', BIEN('đích')],
-                      ['di', 36], GIO, ['lui', 36], ['tangBien', 'kệ', 60]]],
+                      ['di', 36], GIO, ['lui', 35.5], ['tangBien', 'kệ', 60]]],
           ['dinhNghia', 'quay tới', [['phai', ['-', BIEN('n'), BIEN('hướng')]], ['datBien', 'hướng', BIEN('n')]], ['n']]]
     W.luu_wro(NAM, 'e', 2, 'thuc-an-dung-noi', san, {
         'tieuDe': 'Đưa thức ăn về đúng nơi', 'tieuDeEn': 'Send each food to the right place', 'cheDo': 'nang-cao',
@@ -145,7 +145,7 @@ def dung_noi():
         'tenXe': 'Xe phân loại thức ăn: lồng và cảm biến màu',
         'giaiThichXe': 'Cánh tay ở mũi mang lồng, động cơ cổng C. Cảm biến màu nhìn xa đọc màu món ăn. Con quay giúp quay đúng góc.',
         'xe': W.xe_long('#f9a825', True), 'chuongTrinh': ct,
-        'giaiThichCode': 'Biến "kệ" là hướng của món đang lấy, "đích" là hướng của nơi nhận, "hướng" là hướng xe đang nhìn. Khối "quay tới" quay phải n − hướng độ, số âm thì xe quay trái.',
+        'giaiThichCode': 'Biến "kệ" là hướng của món đang lấy, "đích" là hướng của nơi nhận, "hướng" là hướng xe đang nhìn. Khối "quay tới" quay phải n − hướng độ, số âm thì xe quay trái. Đẩy một món tới nơi thì xe đi hụt khoảng nửa cm, nên lúc về chỉ lùi 35,5 để hụt không cộng dồn qua ba món.',
         'sao': 3,
     })
 

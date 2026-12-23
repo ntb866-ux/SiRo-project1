@@ -37,7 +37,7 @@ Thứ tự dạy gợi ý, từ dễ tới khó: 3, 6, 2, 1, 5, 4.
 
 ### 1. Hai dấu xanh: quay đầu!
 
-**Đáp án.** Ở ngã tư (hai mắt cùng thấy đen): nếu cổng 7 **và** cổng 8 thấy xanh lá thì quay 180; không thì nếu cổng 7 thì đi 12, trái 90; không thì nếu cổng 8 thì đi 12, phải 90; không thì đi 10.
+**Đáp án.** Ở ngã tư (hai mắt cùng thấy đen): dừng để đọc dấu cho chắc, rồi nếu cổng 7 **và** cổng 8 thấy xanh lá thì quay 180; không thì nếu cổng 7 thì đi 12, trái 90; không thì nếu cổng 8 thì đi 12, phải 90; không thì đi 10.
 
 **Lỗi hay gặp.** Hỏi "bên trái có dấu?" trước: xe rẽ trái ở đường cụt.
 

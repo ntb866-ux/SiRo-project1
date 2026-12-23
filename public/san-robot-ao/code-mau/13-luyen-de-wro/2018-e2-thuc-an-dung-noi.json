@@ -139,7 +139,7 @@
         ],
         [
           "lui",
-          36
+          35.5
         ],
         [
           "tangBien",
@@ -180,6 +180,6 @@
       ]
     ]
   ],
-  "giaiThichCode": "Biến \"kệ\" là hướng của món đang lấy, \"đích\" là hướng của nơi nhận, \"hướng\" là hướng xe đang nhìn. Khối \"quay tới\" quay phải n − hướng độ, số âm thì xe quay trái.",
+  "giaiThichCode": "Biến \"kệ\" là hướng của món đang lấy, \"đích\" là hướng của nơi nhận, \"hướng\" là hướng xe đang nhìn. Khối \"quay tới\" quay phải n − hướng độ, số âm thì xe quay trái. Đẩy một món tới nơi thì xe đi hụt khoảng nửa cm, nên lúc về chỉ lùi 35,5 để hụt không cộng dồn qua ba món.",
   "sao": 3
 }

@@ -54,11 +54,11 @@ def hai_dau_xanh():
         return {'x': b * 62, 'y': N1, 'rong': 24, 'dai': 30}
     ct = [['lapDen', ['hoac', ['mau', 'CONG7', 'RED'], ['mau', 'CONG8', 'RED']], [
         ['neu', ['va', ['<', ['sang', 'TRAI'], 50], ['<', ['sang', 'PHAI'], 50]],
-         [['neu', ['va', ['mau', 'CONG7', 'GREEN'], ['mau', 'CONG8', 'GREEN']], [['phai', 180]],
+         [['dung'], ['neu', ['va', ['mau', 'CONG7', 'GREEN'], ['mau', 'CONG8', 'GREEN']], [['phai', 180]],
            [['neu', ['mau', 'CONG7', 'GREEN'], [['di', 12], ['trai', 90]],
              [['neu', ['mau', 'CONG8', 'GREEN'], [['di', 12], ['phai', 90]], [['di', 10]]]]]]]],
-         [['neu', ['<', ['sang', 'TRAI'], 50], [['banh', -12, 25]],
-           [['neu', ['<', ['sang', 'PHAI'], 50], [['banh', 25, -12]], [['banh', 20, 20]]]]]]]]],
+         [['neu', ['<', ['sang', 'TRAI'], 50], [['banh', 5, 20]],
+           [['neu', ['<', ['sang', 'PHAI'], 50], [['banh', 20, 5]], [['banh', 15, 15]]]]]]]]],
           ['dung']]
     luu(1, 'hai-dau-xanh-quay-dau', 'Rescue Line', san, {
         'tieuDe': 'Hai dấu xanh: quay đầu!', 'tieuDeEn': 'Two green markers: turn around!', 'cheDo': 'co-ban',
@@ -94,7 +94,7 @@ def hai_dau_xanh():
         'xe': {'sa': [], 'duoi': [{'loai': 'doLine', 'x': -2}, {'loai': 'doLine', 'x': 2}],
                'gam': [{'loai': 'mau', 'x': -3.5, 'z': 9}, {'loai': 'mau', 'x': 3.5, 'z': 9}], 'tren': [XE_GYRO], 'son': {'khung': '#b91c1c'}},
         'chuongTrinh': ct,
-        'giaiThichCode': 'Dò line bằng hai mắt. Tới ngã tư thì hỏi "cả hai bên đều có dấu xanh?" trước tiên. Quay đầu xong xe dò line ngược về ngã tư dưới và đọc dấu dành cho chiều đi xuống.',
+        'giaiThichCode': 'Dò line bằng hai mắt. Tới ngã tư thì hỏi "cả hai bên đều có dấu xanh?" trước tiên. Quay đầu xong xe dò line ngược về ngã tư dưới và đọc dấu dành cho chiều đi xuống. Gặp ngã tư thì dừng trước rồi mới đọc dấu, để xe không trôi qua dấu trong lúc đọc. Khi chỉ một mắt thấy đen thì bẻ lái nhẹ (bánh trong vẫn lăn tới), để ngay sau đó mắt kia cũng gặp ngã tư và hai cảm biến màu còn nằm trên dấu.',
         'sao': 3,
     })
 

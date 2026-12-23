@@ -92,7 +92,7 @@ dừng lại
 Ở tốc độ mặc định 50% robot trôi quá đà, dừng ở khoảng **135°**: gyro đo đúng nhưng robot không phanh kịp trên băng (quán tính). Hai cách sửa, cũng là hai bậc sao:
 
 - **Sao 1–2 (lệch ≤ 5° / ≤ 2°):** quay chậm lại (đặt tốc độ 10%, robot dừng ở khoảng 93°), hoặc ra lệnh dừng sớm hơn (chờ đến khi góc > 80) rồi chỉnh dần theo số đo. Cả hai đều là **bù sai số bằng thực nghiệm**.
-- **Sao 3 (lệch ≤ 2° trong tối đa 2 giây):** tốc độ 10% thì chính xác nhưng chậm (khoảng 2,7 giây). Phải **quay nhanh rồi chậm dần**: tốc độ 40% đến 45°, rồi 10% đến 88° (khoảng 1,5 giây). Đây đúng là cách các bộ điều khiển thật làm (khối "quay … độ" của Sân Robot Ảo cũng giảm tốc khi gần tới góc đích).
+- **Sao 3 (lệch ≤ 2° trong tối đa 1,8 giây):** tốc độ 10% thì chính xác nhưng chậm (khoảng 2 giây). Phải **quay nhanh rồi chậm dần**: tốc độ 40% đến 45°, rồi 10% đến 87° (khoảng 1,5 giây). Đây đúng là cách các bộ điều khiển thật làm (khối "quay … độ" của Sân Robot Ảo cũng giảm tốc khi gần tới góc đích).
 
 Câu hỏi thảo luận: vì sao sân càng trơn robot càng trôi xa sau khi dừng? (Lực ma sát là lực hãm; ma sát nhỏ thì lực hãm nhỏ, động năng quay mất lâu hơn mới hết.)
 
@@ -175,9 +175,9 @@ Kết quả lần chạy ngày 13/11/2026 (38/38 trường hợp đúng số sao
 | Ngôi nhà | mái quay 60° | 0 | phủ 42% |
 | Sân băng | đếm vòng bánh (chương trình có sẵn) | 0 | robot dừng ở 80° |
 | Sân băng | gyro, tốc độ 50% | 0 | quá đà tới 136° |
-| Sân băng | gyro, tốc độ 10% | 1 | 93°, 2,7 giây |
+| Sân băng | gyro, tốc độ 10% | 1 | 94°, 2,1 giây |
 | Sân băng | gyro 10%, dừng khi góc > 87 | 2 | 90°, 2,5 giây |
-| Sân băng | 40% tới 45°, rồi 10% tới 88° | 3 | 91°, 1,5 giây |
+| Sân băng | 40% tới 45°, rồi 10% tới 87° | 3 | 91°, 1,5 giây |
 | Bị đẩy | lái bật/tắt theo gyro | 3 | lệch 23–27° sau cú đẩy, về hướng 0–2°, tới đích |
 | Bị đẩy | bánh 50/50, không sửa | 0 | "Robot đã đi vào lề phải", hướng cuối 26° |
 

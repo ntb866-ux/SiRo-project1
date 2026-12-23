@@ -29,8 +29,8 @@ const CA = {
   [C + '02-dung-cach-tuong-20cm']: [
     { ten: 'chậm 30%, dừng khi < 20.5', sao: 3, ma: [['toc', 30], ['chay'], ['cho', ['<', ['kc'], 20.5]], ['dung']] },
     { ten: 'tốc độ mặc định 50%, dừng khi < 20', sao: [2, 3], ma: [['chay'], ['cho', ['<', ['kc'], 20]], ['dung']] },
-    { ten: 'tốc độ 100%, dừng khi < 20 (trôi lố)', sao: 0, bienThe: [2], ma: [['toc', 100], ['chay'], ['cho', ['<', ['kc'], 20]], ['dung']] },
-    { ten: 'tốc độ 100%, phanh sớm khi < 27', sao: 3, ma: [['toc', 100], ['chay'], ['cho', ['<', ['kc'], 27]], ['dung']] },
+    { ten: 'tốc độ 100%, dừng khi < 20 (trôi lố)', sao: 2, bienThe: [2], ma: [['toc', 100], ['chay'], ['cho', ['<', ['kc'], 20]], ['dung']] },
+    { ten: 'tốc độ 100%, phanh sớm khi < 24', sao: [2, 3], ma: [['toc', 100], ['chay'], ['cho', ['<', ['kc'], 24]], ['dung']] },
     { ten: 'chờ chạm rồi dừng', sao: 0, bienThe: [1], ma: [['chay'], ['cho', ['cham']], ['dung']] },
   ],
   [C + '03-do-xe-giua-hai-xe']: [
