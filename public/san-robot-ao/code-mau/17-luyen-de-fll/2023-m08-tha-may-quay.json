@@ -1,0 +1,97 @@
+{
+  "bai": "17-luyen-de-fll/2023-m08-tha-may-quay",
+  "tenXe": "Xe đẩy máy quay: mũi phẳng, cảm biến màu dưới gầm",
+  "giaiThichXe": "Mũi xe phẳng đẩy máy quay lấy đà. Cảm biến màu dưới gầm nhìn thấy vạch đỏ để biết lúc phanh.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [
+      {
+        "loai": "mau",
+        "x": 0,
+        "z": 4
+      }
+    ],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#be123c"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dsMoi",
+      "tốc độ"
+    ],
+    [
+      "dsThem",
+      "tốc độ",
+      44
+    ],
+    [
+      "dsThem",
+      "tốc độ",
+      62
+    ],
+    [
+      "dsThem",
+      "tốc độ",
+      76
+    ],
+    [
+      "moi",
+      "v",
+      "tốc độ",
+      [
+        [
+          "toc",
+          [
+            "bien",
+            "v"
+          ]
+        ],
+        [
+          "chay"
+        ],
+        [
+          "cho",
+          [
+            "mau",
+            "GIUA",
+            "RED"
+          ]
+        ],
+        [
+          "dung"
+        ],
+        [
+          "lui",
+          40
+        ],
+        [
+          "toc",
+          50
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          50
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Danh sách giữ ba tốc độ. Mỗi lượt, xe chạy tới vạch đỏ rồi phanh gấp cho máy quay trượt đi, lùi về và sang đường kế tiếp.",
+  "sao": 3
+}

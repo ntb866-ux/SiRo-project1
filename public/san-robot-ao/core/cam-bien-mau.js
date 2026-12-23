@@ -25,7 +25,7 @@ SRA.camBienMau = new function() {
     if (typeof sanRobotAo == 'undefined' || typeof robot == 'undefined' || !robot.getComponentByPort) return null;
     let cong = sanRobotAo.congCamBienMau ? sanRobotAo.congCamBienMau()[viTri] : (viTri == 'GIUA' ? '1' : null);
     let c = cong ? robot.getComponentByPort('in' + cong) : null;
-    return (c && c.type == 'ColorSensor' && c.renderTarget) ? c : null;
+    return (c && c.type == 'ColorSensor' && (c.renderTarget || c.sraLoai == 'mauXa')) ? c : null;
   };
 
   // Cùng công thức với thư viện Python ev3dev2: kênh đỏ / 2,55 (đèn của cảm biến EV3 màu đỏ)

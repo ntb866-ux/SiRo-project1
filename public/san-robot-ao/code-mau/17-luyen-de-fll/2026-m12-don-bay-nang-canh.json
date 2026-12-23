@@ -1,0 +1,97 @@
+{
+  "bai": "17-luyen-de-fll/2026-m12-don-bay-nang-canh",
+  "tenXe": "Xe ấn đòn bẩy: thanh trượt nâng hạ",
+  "giaiThichXe": "Thanh trượt ở mũi chạy lên xuống bằng động cơ cổng C. Đầu thanh trượt mang nam châm điện, bài này không bật nam châm, chỉ dùng nó để ấn.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "truot",
+      "dau": "namCham"
+    },
+    "son": {
+      "khung": "#7c2d12"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      60,
+      850
+    ],
+    [
+      "toc",
+      50
+    ],
+    [
+      "datBien",
+      "k",
+      2
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          15
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          [
+            "-",
+            618,
+            [
+              "/",
+              860,
+              [
+                "bien",
+                "k"
+              ]
+            ]
+          ]
+        ],
+        [
+          "dongCoToi",
+          "C",
+          60,
+          850
+        ],
+        [
+          "lui",
+          15
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          55
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "tangBien",
+          "k",
+          1
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Biến k là tỉ số hai tay đòn, tăng từ 2 đến 4. Góc của động cơ C tính bằng 618 − 860 : k, nên đòn càng dài thì xe ấn càng nông.",
+  "sao": 3
+}

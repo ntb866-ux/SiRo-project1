@@ -117,7 +117,7 @@ Các loại điều kiện (`loai`) có sẵn, dùng được cả trong `mucTie
 | `nguoiGiupDoiHet` | | Mọi vật trong `nguoiGiup` đã được người dời đi. Mã: `core/nut-bam.js`. |
 | `soLanBamToiDa` | `lan` | Nút trên xe được bấm không quá `lan` lần. |
 | `moiLanBamMotViec` | `viec` | Sau lần bấm thứ k xe làm đúng việc thứ k trong danh sách (`nangTay`, `haTay`, `chay`, `dung`), không làm thêm việc khác. Dùng trong `sao`. |
-| `vatTheNhacCao` | `vatThe`, `cao` | Có lúc vật thể được nhấc lên ít nhất `cao` cm so với lúc đầu. Dùng trong `sao`. |
+| `vatTheNhacCao` | `vatThe`, `cao`, `toiDa` (không bắt buộc) | Có lúc vật thể được nhấc lên ít nhất `cao` cm so với lúc đầu. Có `toiDa` thì nâng quá số đó cũng không đạt. Dùng trong `sao`. |
 | `quangDuongToiDa` | `cm` | Tổng quãng đường robot đã đi không quá `cm`. Dùng khi chấm đường đi ngắn. Mã: `core/so-do-chuyen-dong.js`. |
 | `giuHuong` | `saiSo` (mặc định 10), `goc` (không bắt buộc) | Suốt lượt chạy (mọi khung hình), thân xe lệch khỏi hướng `goc` (không ghi thì hướng lúc xuất phát) không quá `saiSo` độ. Quay đi rồi quay về vẫn không đạt. Dùng cho bài xe mecanum (đi ngang, đi chéo mà không quay thân). Mã: `core/giu-huong.js`. |
 | `kiemTraBangTay` | `vatThe` (số hoặc mảng), `banKinh` (mặc định 5), `goc` (mặc định 10), `giay` (mặc định 0,8) | Với từng vật: xe đứng yên, hạ cánh tay một đoạn xuống ngay trên vật đủ `giay` giây. Đo xong vật đổi màu xanh lá. Mã: `core/kiem-tra-bang-tay.js`, bài `11-nhiem-vu-tham-hiem/11-kiem-tra-ba-moi-han`. |

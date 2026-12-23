@@ -1,0 +1,165 @@
+{
+  "bai": "17-luyen-de-fll/2026-tran-dau-150-giay",
+  "tenXe": "Xe thi đấu: lồng và mũi phẳng",
+  "giaiThichXe": "Cánh tay mang lồng kéo được hạt giống và loài chủ chốt, động cơ cổng C. Khi giơ lồng, mũi xe phẳng đẩy được nắp hầm và cửa sổ trời. Một xe làm được mọi nhiệm vụ nên không phải về đổi đồ.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long"
+    },
+    "son": {
+      "khung": "#1d4ed8"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "toc",
+      70
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "di",
+      30.5
+    ],
+    [
+      "lui",
+      30.5
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      40
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "lap",
+      3,
+      [
+        [
+          "di",
+          21
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          21
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "di",
+          15
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          15
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          30
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      10
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      21
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      0
+    ],
+    [
+      "lui",
+      21
+    ],
+    [
+      "phai",
+      90
+    ],
+    [
+      "di",
+      33
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "lui",
+      13
+    ],
+    [
+      "trai",
+      90
+    ],
+    [
+      "di",
+      30.5
+    ],
+    [
+      "lui",
+      20
+    ]
+  ],
+  "giaiThichCode": "Xe đi một mạch từ trái sang phải: đẩy nắp hầm, lặp ba lần để trồng ba hạt giống, đưa loài chủ chốt lên bệ, rồi lùi lại đẩy cửa sổ trời. Chương trình bỏ qua hạt giống thứ tư và được 100 điểm.",
+  "sao": 3
+}

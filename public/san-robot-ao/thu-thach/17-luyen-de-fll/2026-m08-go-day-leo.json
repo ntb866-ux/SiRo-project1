@@ -1,0 +1,598 @@
+{
+  "tieuDe": "Gỡ dây leo quấn cây",
+  "tieuDeEn": "Unwind the vine",
+  "thuTu": 50,
+  "nguonGoc": "Lấy ý từ nhiệm vụ gỡ dây leo khỏi thân cây của FIRST LEGO League Challenge mùa 2026–2027. Đề bài, sân và luật chấm tự viết.",
+  "san": "fll-cay-co-thu",
+  "anhBai": "san/fll-cay-co-thu/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 25,
+    "y": 0,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        21.65,
+        12.5,
+        1.2
+      ],
+      "size": [
+        2.4,
+        5
+      ],
+      "color": "#16A34A",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đoạn dây 1",
+      "tenEn": "vine piece 1"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        0.0,
+        25.0,
+        1.2
+      ],
+      "size": [
+        2.4,
+        5
+      ],
+      "color": "#16A34A",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đoạn dây 2",
+      "tenEn": "vine piece 2"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -21.65,
+        12.5,
+        1.2
+      ],
+      "size": [
+        2.4,
+        5
+      ],
+      "color": "#16A34A",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đoạn dây 3",
+      "tenEn": "vine piece 3"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -20.31,
+        -17.5,
+        1.2
+      ],
+      "size": [
+        2.4,
+        5
+      ],
+      "color": "#16A34A",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đoạn dây 4",
+      "tenEn": "vine piece 4"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        10.0,
+        -35.0,
+        1.2
+      ],
+      "size": [
+        2.4,
+        5
+      ],
+      "color": "#16A34A",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đoạn dây 5",
+      "tenEn": "vine piece 5"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        40.31,
+        -17.5,
+        1.2
+      ],
+      "size": [
+        2.4,
+        5
+      ],
+      "color": "#16A34A",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đoạn dây 6",
+      "tenEn": "vine piece 6"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        38.97,
+        22.5,
+        1.2
+      ],
+      "size": [
+        2.4,
+        5
+      ],
+      "color": "#16A34A",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đoạn dây 7",
+      "tenEn": "vine piece 7"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        0.0,
+        45.0,
+        1.2
+      ],
+      "size": [
+        2.4,
+        5
+      ],
+      "color": "#16A34A",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đoạn dây 8",
+      "tenEn": "vine piece 8"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -38.97,
+        22.5,
+        1.2
+      ],
+      "size": [
+        2.4,
+        5
+      ],
+      "color": "#16A34A",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đoạn dây 9",
+      "tenEn": "vine piece 9"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        -37.63,
+        -27.5,
+        1.2
+      ],
+      "size": [
+        2.4,
+        5
+      ],
+      "color": "#16A34A",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đoạn dây 10",
+      "tenEn": "vine piece 10"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        10.0,
+        -55.0,
+        1.2
+      ],
+      "size": [
+        2.4,
+        5
+      ],
+      "color": "#16A34A",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đoạn dây 11",
+      "tenEn": "vine piece 11"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        57.63,
+        -27.5,
+        1.2
+      ],
+      "size": [
+        2.4,
+        5
+      ],
+      "color": "#16A34A",
+      "physicsOptions": false,
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "đoạn dây 12",
+      "tenEn": "vine piece 12"
+    },
+    {
+      "type": "cylinder",
+      "position": [
+        0,
+        0,
+        13.0
+      ],
+      "size": [
+        26,
+        12
+      ],
+      "color": "#7C4A21",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "thân cây",
+      "tenEn": "tree trunk"
+    },
+    {
+      "type": "model",
+      "position": [
+        -88,
+        72,
+        2.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/mushroom_tanGroup.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        88,
+        72,
+        3.0
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/plant_bushLarge.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    },
+    {
+      "type": "model",
+      "position": [
+        -88,
+        -72,
+        2.5
+      ],
+      "rotationMode": "degrees",
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "modelURL": "models/Kenny.nl - Nature/plant_bush.glb",
+      "modelScale": 14,
+      "physicsOptions": false,
+      "receiveShadows": false,
+      "castShadows": false
+    }
+  ],
+  "vatPham": [
+    {
+      "vung": "d1",
+      "vatThe": 0
+    },
+    {
+      "vung": "d2",
+      "vatThe": 1
+    },
+    {
+      "vung": "d3",
+      "vatThe": 2
+    },
+    {
+      "vung": "d4",
+      "vatThe": 3
+    },
+    {
+      "vung": "d5",
+      "vatThe": 4
+    },
+    {
+      "vung": "d6",
+      "vatThe": 5
+    },
+    {
+      "vung": "d7",
+      "vatThe": 6
+    },
+    {
+      "vung": "d8",
+      "vatThe": 7
+    },
+    {
+      "vung": "d9",
+      "vatThe": 8
+    },
+    {
+      "vung": "d10",
+      "vatThe": 9
+    },
+    {
+      "vung": "d11",
+      "vatThe": 10
+    },
+    {
+      "vung": "d12",
+      "vatThe": 11
+    }
+  ],
+  "vung": {
+    "d1": {
+      "x": 21.65,
+      "y": 12.5,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đoạn dây 1",
+      "tenEn": "vine piece 1",
+      "an": true
+    },
+    "d2": {
+      "x": 0.0,
+      "y": 25.0,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đoạn dây 2",
+      "tenEn": "vine piece 2",
+      "an": true
+    },
+    "d3": {
+      "x": -21.65,
+      "y": 12.5,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đoạn dây 3",
+      "tenEn": "vine piece 3",
+      "an": true
+    },
+    "d4": {
+      "x": -20.31,
+      "y": -17.5,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đoạn dây 4",
+      "tenEn": "vine piece 4",
+      "an": true
+    },
+    "d5": {
+      "x": 10.0,
+      "y": -35.0,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đoạn dây 5",
+      "tenEn": "vine piece 5",
+      "an": true
+    },
+    "d6": {
+      "x": 40.31,
+      "y": -17.5,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đoạn dây 6",
+      "tenEn": "vine piece 6",
+      "an": true
+    },
+    "d7": {
+      "x": 38.97,
+      "y": 22.5,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đoạn dây 7",
+      "tenEn": "vine piece 7",
+      "an": true
+    },
+    "d8": {
+      "x": 0.0,
+      "y": 45.0,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đoạn dây 8",
+      "tenEn": "vine piece 8",
+      "an": true
+    },
+    "d9": {
+      "x": -38.97,
+      "y": 22.5,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đoạn dây 9",
+      "tenEn": "vine piece 9",
+      "an": true
+    },
+    "d10": {
+      "x": -37.63,
+      "y": -27.5,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đoạn dây 10",
+      "tenEn": "vine piece 10",
+      "an": true
+    },
+    "d11": {
+      "x": 10.0,
+      "y": -55.0,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đoạn dây 11",
+      "tenEn": "vine piece 11",
+      "an": true
+    },
+    "d12": {
+      "x": 57.63,
+      "y": -27.5,
+      "rong": 14,
+      "dai": 14,
+      "ten": "đoạn dây 12",
+      "tenEn": "vine piece 12",
+      "an": true
+    },
+    "cuoi": {
+      "x": 65,
+      "y": 0,
+      "rong": 20,
+      "dai": 12,
+      "ten": "ô xanh dương",
+      "tenEn": "blue box",
+      "an": true
+    }
+  },
+  "hienTiaDo": false,
+  "soDo": [
+    "vongTrai",
+    "vongPhai",
+    "quayThan",
+    "thoiGian"
+  ],
+  "deBai": "Dây leo quấn quanh **thân cây cổ thụ** thành hình xoắn ốc và đang siết chặt nó. Hãy cho xe chạy dọc theo dây, **từ trong ra ngoài**, để gỡ lần lượt **mười hai mấu dây**, rồi dừng ở **ô xanh dương**.\n\nĐường xoắn ốc gồm **bốn nửa đường tròn** nối nhau. Bán kính lần lượt là **25, 35, 45, 55 cm**. Xe luôn rẽ về bên **trái**.\n\n**Số đo**: hai bánh xe cách nhau **11,4 cm**, nên mỗi bánh cách tâm xe **5,7 cm**. Đường kính bánh là **6,37 cm**. Khối \"quay bánh trái … bánh phải … vòng\" cho hai bánh lăn số vòng khác nhau và xong cùng lúc.\n\nTrên một nửa đường tròn, bánh nào phải lăn nhiều hơn?",
+  "nguyenLi": "**Hai bánh đi trên hai đường tròn đồng tâm.** Khi tâm xe vạch nửa đường tròn bán kính r, bánh trái ở phía trong có bán kính **r − 5,7**, bánh phải ở phía ngoài có bán kính **r + 5,7**.\n\n**Số π tự biến mất.** Nửa đường tròn bán kính R dài πR. Bánh đường kính d lăn một vòng được πd. Số vòng cần lăn là πR : πd = **R : d**. Vậy bánh trái lăn (r − 5,7) : 6,37 vòng, bánh phải lăn (r + 5,7) : 6,37 vòng.\n\n**Xoắn ốc từ các nửa đường tròn.** Mỗi nửa vòng, bán kính tăng 10 cm. Chỗ nối, hai cung có **chung tiếp tuyến** nên xe đi trơn tru, không phải dừng lại quay.\n\n**Vì sao phải gỡ dây?** Dây leo quấn chặt ép lên lớp vỏ, nơi có mạch rây đưa chất dinh dưỡng từ lá xuống rễ. Dây còn che nắng của lá cây chủ. Khi gỡ, người ta đi ngược chiều quấn, kéo mạnh thì vỏ cây sẽ rách.\n\nNói với học sinh: hai người nắm tay nhau chạy vòng quanh cột cờ. Người ở ngoài phải chạy nhanh hơn mới giữ được hàng.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5",
+        "d6"
+      ],
+      "theoThuTu": true,
+      "moTa": "Gỡ 6 mấu dây đầu tiên theo đúng thứ tự từ trong ra ngoài"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Gỡ sáu mấu dây đầu tiên theo đúng thứ tự"
+    },
+    {
+      "moTa": "Gỡ hết mười hai mấu dây, không đụng thân cây, dừng ở ô xanh dương",
+      "dieuKien": [
+        {
+          "loai": "quaCacVung",
+          "vung": [
+            "d1",
+            "d2",
+            "d3",
+            "d4",
+            "d5",
+            "d6",
+            "d7",
+            "d8",
+            "d9",
+            "d10",
+            "d11",
+            "d12"
+          ],
+          "theoThuTu": true,
+          "moTa": "Gỡ 12 mấu dây theo đúng thứ tự từ trong ra ngoài"
+        },
+        {
+          "loai": "khongChamTuong"
+        },
+        {
+          "loai": "dungTrongVung",
+          "vung": "cuoi"
+        }
+      ]
+    },
+    {
+      "moTa": "Gỡ hết, có vòng lặp và biến, tối đa 8 khối",
+      "dieuKien": [
+        {
+          "loai": "quaCacVung",
+          "vung": [
+            "d1",
+            "d2",
+            "d3",
+            "d4",
+            "d5",
+            "d6",
+            "d7",
+            "d8",
+            "d9",
+            "d10",
+            "d11",
+            "d12"
+          ],
+          "theoThuTu": true,
+          "moTa": "Gỡ 12 mấu dây theo đúng thứ tự từ trong ra ngoài"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "controls_repeat_ext",
+            "controls_repeat"
+          ],
+          "tenKhoi": "lặp lại"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "variables_set",
+            "math_change"
+          ],
+          "tenKhoi": "biến (đặt hoặc tăng)",
+          "tenKhoiEn": "a variable"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 8
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Lấy compa vẽ nửa đường tròn bán kính 25. Vẽ thêm hai nửa đường tròn cho hai bánh xe. Bán kính của chúng là bao nhiêu?",
+    {
+      "noiDung": "Nửa vòng đầu: bánh trái (25 − 5,7) : 6,37 ≈ **3,03** vòng, bánh phải (25 + 5,7) : 6,37 ≈ **4,82** vòng.",
+      "moSauLanThu": 1
+    },
+    {
+      "noiDung": "Làm thêm nửa vòng thứ hai với bán kính 35. Hai lần tính khác nhau ở con số nào? Cất con số đó vào biến **r**.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Đặt **r** = 25. **Lặp 4 lần** { quay bánh trái **(r − 5,7) : 6,37**, bánh phải **(r + 5,7) : 6,37** vòng; tăng r thêm 10 }.",
+      "moSauLanThu": 3
+    }
+  ],
+  "thoiGianToiDa": 120
+}

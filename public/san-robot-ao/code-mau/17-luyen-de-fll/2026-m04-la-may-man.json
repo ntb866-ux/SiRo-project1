@@ -1,0 +1,71 @@
+{
+  "bai": "17-luyen-de-fll/2026-m04-la-may-man",
+  "tenXe": "Xe dọn tổ: cảm biến màu nhìn xa",
+  "giaiThichXe": "Cảm biến màu ở mũi nhìn chúc xuống phía trước. Cánh tay mang lồng luôn giơ cao, xe đẩy lá bằng mũi phẳng.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#a16207"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "toc",
+      60
+    ],
+    [
+      "lap",
+      6,
+      [
+        [
+          "neu",
+          [
+            ">",
+            [
+              "sang",
+              "GIUA"
+            ],
+            20
+          ],
+          [
+            [
+              "di",
+              30
+            ],
+            [
+              "lui",
+              30
+            ]
+          ]
+        ],
+        [
+          "phai",
+          60
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Sáu lần, mỗi lần đọc độ sáng của vật trước mặt. Sáng hơn ngưỡng là lá thì đẩy ra rồi lùi về tâm. Tối hơn là bọ thì bỏ qua.",
+  "sao": 3
+}
