@@ -2,11 +2,12 @@
 
 Tài liệu cho người viết bài (giáo viên và các gói G4–G9). Cách chọn tiêu chí, đặt ngưỡng và thiết kế ba sao: xem [huong-dan-dat-tieu-chi.md](huong-dan-dat-tieu-chi.md). Thêm bài **không cần sửa mã JS** và **không sửa tệp dùng chung nào**: chỉ thêm tệp mới, nên nhiều PR thêm bài chạy song song không xung đột với nhau.
 
-## 1. Ba bước
+## 1. Bốn bước
 
 1. **Chọn sân** trong `public/san-robot-ao/san/`. Hiện có `luoi-toa-do` (200 × 200 cm, lưới 8 × 8 ô, mỗi ô 25 cm). Cần sân mới thì xem mục 5.
 2. **Viết tệp bài** `public/san-robot-ao/thu-thach/<chặng>/<số>-<tên-bài>.json`, ví dụ `01-di-chuyen/02-lui-ve-cho-cu.json`. Tên viết thường, không dấu, nối bằng gạch ngang.
 3. **Ghi thứ tự bài** bằng trường `"thuTu"` ngay trong tệp bài (số nguyên, bài nhỏ hơn đứng trước). Các bài cũ đánh 10, 20, 30…, nên chen giữa thì chọn số ở giữa (ví dụ 25), thêm cuối thì lấy số lớn nhất + 10. Không có tệp mục lục chung để sửa: trang chọn bài tự dựng mục lục từ các thư mục (mục 6). Mã bài là đường dẫn bỏ `.json`: `01-di-chuyen/02-lui-ve-cho-cu`.
+4. **Gắn nhãn** để trang chọn bài lọc được (sau khi đã có code mẫu): `node scripts/thu-thach/gan-nhan.js <chặng>/<bài> <lớp>`. Xem [nhan-bai.md](nhan-bai.md).
 
 Mở thử: `http://localhost:1337/san-robot-ao/` (chạy `python -m http.server 1337` trong `public/`), hoặc mở thẳng bài: `http://localhost:1337/index.html?baiTap=01-di-chuyen/02-lui-ve-cho-cu`.
 

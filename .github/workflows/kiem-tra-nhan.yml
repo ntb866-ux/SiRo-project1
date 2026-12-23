@@ -1,0 +1,23 @@
+name: Kiểm tra nhãn lọc bài
+
+# Bài nào cũng phải có nhãn lớp, thời lượng, kĩ năng (docs/nhan-bai.md).
+on:
+  pull_request:
+    paths:
+      - 'public/san-robot-ao/thu-thach/**'
+      - 'public/san-robot-ao/nhan/**'
+      - 'public/san-robot-ao/core/nhan-bai.js'
+      - 'scripts/thu-thach/kiem-tra-nhan.js'
+
+permissions:
+  contents: read
+
+jobs:
+  nhan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/thu-thach/kiem-tra-nhan.js

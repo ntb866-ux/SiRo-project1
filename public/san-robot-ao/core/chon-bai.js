@@ -5,6 +5,7 @@
 // Giáo viên mở mọi bài bị khóa bằng cách thêm ?moKhoa=1 vào địa chỉ trang.
 // Hai cách xem: theo chặng (mục lục) và theo buổi học (lo-trinh/chinh.json). Gửi học sinh liên kết
 // ?xem=buoi để mở thẳng các buổi; cách xem chọn lần cuối được nhớ trên máy.
+// Lọc theo lớp, thời lượng, kĩ năng: core/loc-bai.js.
 
 (function() {
   const moKhoaTatCa = new URLSearchParams(location.search).get('moKhoa') == '1';
@@ -68,10 +69,10 @@
   }
 
   // Nội dung thẻ của một bài: số thứ tự, tên, sao, ảnh; khoa = true thì chưa mở được
-  function ruotThe(so, d, td, khoa) {
+  function ruotThe(so, id, d, td, khoa) {
     let ch = td.cauHoi;
     return '<div class="so">' + so + '</div>' +
-      '<div class="chu"><div class="ten">' + an(en && d.tieuDeEn || d.tieuDe) + '</div>' +
+      '<div class="chu"><div class="ten">' + an(en && d.tieuDeEn || d.tieuDe) + '</div>' + SRALocBai.dongNhan(id) +
       (khoa ? '<div class="phu">🔒 ' + sraT('Đạt ít nhất 1 sao ở bài trước để mở', 'Earn at least 1 star in the previous lesson to unlock') + '</div>'
             : '<div class="phu">' + sao(td.sao || 0) + (td.soLanChay ? ' · ' + td.soLanChay + sraT(' lần chạy', td.soLanChay == 1 ? ' run' : ' runs') : '') + '</div>' +
               (ch ? '<div class="phu">' + sraT('Câu hỏi: đúng ', 'Questions: ') + ch.dung + ' / ' + ch.tong + '</div>' : '')) +
@@ -80,7 +81,7 @@
   }
 
   function theLoi(so, id) {
-    return '<div class="the loi-bai"><div class="so">' + so + '</div><div><b>' + an(id) + '</b><br>' + sraT('Không đọc được tệp bài.', 'Could not read the lesson file.') + '</div></div>';
+    return '<div class="the loi-bai" data-bai="' + an(id) + '"><div class="so">' + so + '</div><div><b>' + an(id) + '</b><br>' + sraT('Không đọc được tệp bài.', 'Could not read the lesson file.') + '</div></div>';
   }
 
   function veTheoBuoi(lt, bai, tienDo) {
@@ -96,8 +97,8 @@
           let d = bai[id], td = tienDo[id] || {};
           if (!d) { the += theLoi(so, id); return; }
           if (!lamThem && td.sao) xong++;
-          the += '<a class="the' + (td.sao == 3 ? ' du-sao' : '') + '" href="../index.html?baiTap=' + encodeURIComponent(id) + '&amp;loTrinh=1">' +
-            ruotThe(so, d, td, false).replace('<div class="ten">', (lamThem ? '<div class="nhan-them">' + sraT('Làm thêm', 'Extra') + '</div>' : '') + '<div class="ten">') + '</a>';
+          the += '<a class="the' + (td.sao == 3 ? ' du-sao' : '') + '" data-bai="' + an(id) + '" href="../index.html?baiTap=' + encodeURIComponent(id) + '&amp;loTrinh=1">' +
+            ruotThe(so, id, d, td, false).replace('<div class="ten">', (lamThem ? '<div class="nhan-them">' + sraT('Làm thêm', 'Extra') + '</div>' : '') + '<div class="ten">') + '</a>';
         };
         b.bai.forEach(function(id) { them(id, false); });
         (b.lamThem || []).forEach(function(id) { them(id, true); });
@@ -137,11 +138,11 @@
       docJSON('thu-thach/' + id + '.json')
         .then(d => { bai[id] = d; })
         .catch(() => { bai[id] = null; })
-    ));
+    ).concat(SRALocBai.doc(danhSach)));
 
     let tienDo = SRA.tienDo.tatCa();
     let tongSao = 0, toiDa = 0;
-    let html = '';
+    let html = '', coBai = true;
     danhSach.chang.forEach(function(c, ci) {
       let saoChang = 0;
       let the = '';
@@ -157,9 +158,9 @@
           return;
         }
         let lop = 'the' + (khoa ? ' khoa' : '') + (n == 3 ? ' du-sao' : '');
-        let noiDung = ruotThe(bi + 1, d, td, khoa);
-        if (khoa) the += '<div class="' + lop + '">' + noiDung + '</div>';
-        else the += '<a class="' + lop + '" href="../index.html?baiTap=' + encodeURIComponent(id) + '">' + noiDung + '</a>';
+        let noiDung = ruotThe(bi + 1, id, d, td, khoa);
+        if (khoa) the += '<div class="' + lop + '" data-bai="' + an(id) + '">' + noiDung + '</div>';
+        else the += '<a class="' + lop + '" data-bai="' + an(id) + '" href="../index.html?baiTap=' + encodeURIComponent(id) + '">' + noiDung + '</a>';
       });
       html +=
         '<section class="chang">' +
@@ -173,9 +174,11 @@
         html = veTheoBuoi(await SRALoTrinh.doc(''), bai, tienDo);
       } catch (e) {
         html = '<p class="loi">' + sraT('Không tải được lộ trình: ', 'Could not load the course: ') + an(e.message) + '</p>';
+        coBai = false;
       }
     }
     $ds.innerHTML = html;
+    if (coBai) SRALocBai.apDung(document.getElementById('locBai'), $ds);
     document.getElementById('tongKet').innerHTML = '<span class="to">' + tongSao + '</span> / ' + toiDa + ' ★';
   }
 
