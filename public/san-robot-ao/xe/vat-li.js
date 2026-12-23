@@ -458,7 +458,7 @@ var SRAXeVatLi = (function() {
     }
 
     // Cơ cấu công tác: đoạn tay (bản lề có motor N20), xe trượt (khớp trượt, motor N20 qua bánh răng – thanh răng),
-    // hai hàm kẹp (bản lề, servo SG90 chia mô-men cho hai hàm qua cặp bánh răng). Mỗi vật nối với vật mang nó.
+    // hai hàm kẹp (khớp trượt, servo SG90 chia mô-men cho hai hàm qua bánh răng và hai thanh răng). Mỗi vật nối với vật mang nó.
     this.vatPhu = {};
     (banLap.vatPhu || []).forEach(function(v) {
       let k = kl.vatPhu[v.id], I = k.I, a = v.truc;
@@ -523,7 +523,7 @@ var SRAXeVatLi = (function() {
             let vt = vTruot(truc), x = doDoi(qA, truc), P;
             // vị trí bánh răng (quy ra cm) kéo xe trượt theo: bù trọng lực trong bước tới và phần lệch còn lại
             let vd = r * wP + Math.max(-5, Math.min(5, 0.3 * (xP - x) / hBuoc)), chan = false;
-            let bu = m * 981 * hBuoc * truc[1];
+            let bu = (m + (ghi.taiKep || 0)) * 981 * hBuoc * truc[1];         // taiKep: gam vật đang nằm trong kẹp
             // hai đầu ray: chặn cứng (va chạm không nảy), kéo xe trượt về nếu lỡ vượt
             if (x <= S0 && vd <= 0) { vd = Math.min(0.5 * (S0 - x) / hBuoc, 20); chan = true; }
             else if (x >= S1 && vd >= 0) { vd = Math.max(0.5 * (S1 - x) / hBuoc, -20); chan = true; }
@@ -536,9 +536,41 @@ var SRAXeVatLi = (function() {
             me.body.applyImpulse(nguoc, rel); Ammo.destroy(nguoc); Ammo.destroy(rel);
           }
         };
-        let dc = new DongCo(v.dongCo, khopGia, 1);
+        // Hàm kẹp: khối lượng rất nhỏ so với quán tính rôto, và phải ép được vào vật. Nối bánh răng ảo như trên thì lúc
+        // bị vật chặn, hàm chỉ ép được vài chục gam còn rôto ảo vẫn quay. Ở đây rôto đi cứng theo hàm (ω đo từ hàm thật):
+        // chạy tự do thì đặt đúng vận tốc rôto cho phép; bị chặn thì tăng dần lực ép, tối đa bằng lực của servo và
+        // EP_TOI_DA (lớn hơn nữa thì hàm nhẹ sẽ nảy). Hai hàm chung một bánh răng: hàm đi trước chờ hàm kia.
+        const EP_TOI_DA = 160;                 // cm/s mỗi bước, nhân khối lượng hàm (5 g): khoảng 200 gam lực
+        let ep = 0, vLenh = 0, W0 = v.dongCo.tocDoKhongTai * RAD;
+        let khopHam = {
+          enableAngularMotor: function(bat, wDich, xungMax) {
+            let qA = docQuay(me.body), truc = Q.quay(qA, a), vt = vTruot(truc), x = ghi.viTri, w = vt / r;
+            let chieu = wDich > w ? 1 : -1, xm = chieu * Math.min(xungMax, Ip * Math.abs(wDich - w));
+            let biChan = xungMax > 1 && (vLenh - vt) * chieu > 0.5 * Math.abs(vLenh) && Math.abs(vt) < 5;
+            if (ghi.dangGiu && chieu < 0) ep = Math.min(10 * m, xungMax / r);       // vật đã được dẫn theo kẹp: chỉ cần áp nhẹ cho êm
+            else ep = biChan ? Math.min(ep + 10 * m, xungMax / r, EP_TOI_DA * m) : 0;
+            vLenh = r * Math.max(-W0, Math.min(W0, w + xm / Ip));
+            let kia = Object.keys(self.vatPhu).map((i) => self.vatPhu[i]).find((g) => g !== ghi && g.moTa.kep);
+            if (kia && kia.viTri != null && chieu * (x - kia.viTri) > 0.03) { vLenh = 0; ep = 0; }
+            if (x <= S0 && vLenh <= 0) { vLenh = Math.min(0.5 * (S0 - x) / hBuoc, 20); ep = 0; }
+            else if (x >= S1 && vLenh >= 0) { vLenh = Math.max(0.5 * (S1 - x) / hBuoc, -20); ep = 0; }
+            let P = m * (vLenh - vt) + chieu * ep + m * 981 * hBuoc * truc[1];
+            if (Math.abs(P) < 1e-9) return;
+            body.activate();
+            let xung = bv(V.nhan(truc, P)); body.applyCentralImpulse(xung); Ammo.destroy(xung);
+            let nguoc = bv(V.nhan(truc, -P)), rel = bv(V.tru(viTriVat(body), viTriVat(me.body)));
+            me.body.applyImpulse(nguoc, rel); Ammo.destroy(nguoc); Ammo.destroy(rel);
+          }
+        };
+        let dc = new DongCo(v.dongCo, v.kep ? khopHam : khopGia, 1);
         ghi.dongCo = dc;
-        self.truocBuoc.push(function(h) {
+        if (v.kep) self.truocBuoc.push(function(h) {
+          let qA = docQuay(me.body), truc = Q.quay(qA, a), w = vTruot(truc) / r;
+          hBuoc = h; ghi.viTri = doDoi(qA, truc);
+          dc.goc = ghi.viTri / r - w * h;
+          dc.buoc(h, w);
+        });
+        else self.truocBuoc.push(function(h) {
           let qA = docQuay(me.body), truc = Q.quay(qA, a);
           hBuoc = h;
           // encoder đọc theo vị trí thật của xe trượt
@@ -550,7 +582,8 @@ var SRAXeVatLi = (function() {
       }
     });
 
-    // Kẹp gắp: hàm phải chạy theo lệnh của hàm trái (cặp bánh răng), mỗi hàm tự đo góc của mình
+    this.kep = [];
+    // Kẹp gắp: hàm phải chạy theo lệnh của hàm trái (chung một bánh răng), mỗi hàm tự đo vị trí của mình
     (banLap.tacDong || []).forEach(function(td) {
       if (td.loai != 'kep') return;
       let trai = self.vatPhu[td.vat[0]].dongCo, phai = self.vatPhu[td.vat[1]].dongCo;
@@ -558,6 +591,7 @@ var SRAXeVatLi = (function() {
         phai.cheDo = trai.cheDo; phai.dich = trai.dich; phai.gocDung = trai.gocDung; phai.heSo = trai.heSo;
       });
       td.dongCo = trai;
+      self.kep.push({ moTa: td, ham: td.vat.map((id) => self.vatPhu[id]), me: self.vatPhu[td.vat[0]].me, giu: [], F: 0 });
     });
 
     // Nam châm điện: lực hút lên vật nhiễm từ (mesh.isMagnetic), phản lực lên vật mang nam châm
@@ -600,14 +634,14 @@ var SRAXeVatLi = (function() {
     // được dẫn theo đúng chỗ của nó so với nam châm bằng cách đặt vận tốc trước mỗi bước con. Bị vật khác chặn
     // lại quá LECH_BUNG cm, hoặc ngắt điện, thì hết dính và trở về mô hình lực.
     const LECH_BUNG = 0.4, TREO_TOI_DA = 0.1;              // cm; phần lực giữ được dùng để treo vật
-    function danTheo(nc, m, b, pMe, qMe, h) {
+    function danTheo(nc, m, b, pMe, qMe, h, lech) {
       let g = nc.dinh, qd = Q.lienHop(qMe), pB = viTriVat(b), qB = docQuay(b);
       if (!g || g.mesh !== m) {
         nc.dinh = { mesh: m, p: Q.quay(qd, V.tru(pB, pMe)), q: Q.nhan(qd, qB) };
         return true;
       }
       let dp = V.tru(V.cong(pMe, Q.quay(qMe, g.p)), pB);
-      if (V.dai(dp) > LECH_BUNG) { nc.dinh = null; return false; }
+      if ((lech == null ? V.dai(dp) : lech) > LECH_BUNG) { nc.dinh = null; return false; }
       let dq = Q.nhan(Q.nhan(qMe, g.q), Q.lienHop(qB)), dau = dq[3] < 0 ? -2 : 2;
       let v = bv(V.nhan(dp, 1 / h)), w = bv([dq[0] * dau / h, dq[1] * dau / h, dq[2] * dau / h]);
       b.activate(); b.setLinearVelocity(v); b.setAngularVelocity(w);
@@ -622,6 +656,72 @@ var SRAXeVatLi = (function() {
       let qB = docQuay(b);
       return [[1, 0, 0], [0, 1, 0], [0, 0, 1]].some((t) => Math.abs(V.cham(Q.quay(qB, t), n)) > 0.998);
     }
+    // Vật bị kẹp: để bộ giải tự cân ma sát ở hai má thì vật trôi dần rồi rơi sau khoảng 1 giây dù servo ép hết sức
+    // (ma sát của Bullet chỉ kéo vận tốc trượt về 0, không kéo vật về chỗ cũ). Kẹp thật giữ được khi 2·μ·F ≥ trọng
+    // lượng, F là lực ép của mỗi má. Vì vậy vật đang bị cả hai má ép mà đủ điều kiện đó thì được dẫn theo kẹp như
+    // vật dính nam châm; không đủ (vật nặng, trơn, servo không ép) thì để Bullet cho nó tuột.
+    const DU_KEP = 1.2;                                     // ma sát phải dư chừng này so với trọng lượng
+    let vatTheoBody = new Map();
+    function luoiCua(body) {
+      let ptr = Ammo.getPointer(body), m = vatTheoBody.get(ptr);
+      if (m && m.physicsImpostor && m.physicsImpostor.physicsBody === body && !m.isDisposed()) return m;
+      m = scene.meshes.find((x) => x.physicsImpostor && x.physicsImpostor.physicsBody && Ammo.getPointer(x.physicsImpostor.physicsBody) == ptr);
+      if (m) vatTheoBody.set(ptr, m);
+      return m;
+    }
+    // Các vật động đang bị cả hai má ép (pháp tuyến chạm gần song song với phương kẹp n)
+    function vatGiuaMa(kp, n) {
+      let dsPtr = kp.ham.map((v) => Ammo.getPointer(v.body)), ds = new Map();
+      let disp = world.getDispatcher(), soCap = disp.getNumManifolds();
+      for (let i = 0; i < soCap; i++) {
+        let mf = disp.getManifoldByIndexInternal(i);
+        if (!mf.getNumContacts()) continue;
+        let p0 = Ammo.getPointer(mf.getBody0()), p1 = Ammo.getPointer(mf.getBody1());
+        let h0 = dsPtr.indexOf(p0), h1 = dsPtr.indexOf(p1);
+        if ((h0 < 0) == (h1 < 0)) continue;
+        let b = Ammo.castObject(h0 >= 0 ? mf.getBody1() : mf.getBody0(), Ammo.btRigidBody);
+        if (b.isStaticOrKinematicObject()) continue;
+        for (let j = 0; j < mf.getNumContacts(); j++) {
+          let cp = mf.getContactPoint(j), nB = cp.get_m_normalWorldOnB();
+          if (cp.getDistance() > 0.03 || Math.abs(V.cham([nB.x(), nB.y(), nB.z()], n)) < 0.9) continue;
+          let p = Ammo.getPointer(b), x = ds.get(p) || { b: b, ben: [false, false] };
+          x.ben[h0 >= 0 ? h0 : h1] = true; ds.set(p, x);
+          break;
+        }
+      }
+      return Array.from(ds.values()).filter((x) => x.ben[0] && x.ben[1]).map((x) => luoiCua(x.b)).filter((m) => m && !m.sraXe && m.physicsImpostor.mass > 0);
+    }
+    if (this.kep.length) this.truocBuoc.push(function(h) {
+      for (let kp of self.kep) {
+        let dc = kp.ham.map((v) => v.dongCo), r = kp.ham[0].moTa.banKinh;
+        // lực ép của mỗi má (dyn), lấy trung bình trượt 20 ms: xe quay nhanh thì có bước hàm bị hất, mô-men đọc ra bằng 0
+        kp.F += (Math.max(0, Math.min(-dc[0].momen, -dc[1].momen)) / r - kp.F) * Math.min(1, h / 0.02);
+        let mo = dc[0].goc + dc[1].goc;
+        // chỗ của vật mang kẹp ở cuối bước này: xe quay nhanh thì kẹp ở xa đi tới 0,5 cm mỗi bước, dẫn theo chỗ cũ sẽ trễ
+        const buocToi = (p, q, body) => { let w = docVanTocGoc(body); return [V.cong(p, V.nhan(docVanToc(body), h)), Q.nhan(Q.truc(V.dai(w) > 1e-9 ? w : [0, 1, 0], V.dai(w) * h / RAD), q)]; };
+        kp.ham.forEach((v) => { v.dangGiu = false; });
+        if (kp.F < 981) { kp.giu = []; kp.me.taiKep = 0; continue; }
+        let qMe = docQuay(kp.me.body), pMe = viTriVat(kp.me.body), [pToi, qToi] = buocToi(pMe, qMe, kp.me.body);
+        // hàm đang chạy thì chưa kẹp xong: chỉ dò vật khi hai hàm đã bị chặn lại
+        if (Math.abs(dc[0].omega) < 0.5 && Math.abs(dc[1].omega) < 0.5) {
+          for (let m of vatGiuaMa(kp, Q.quay(qMe, kp.ham[1].moTa.truc))) {
+            if (!kp.giu.some((g) => g.mesh === m)) kp.giu.push({ mesh: m, me: kp.me, dinh: null, mo: mo });
+          }
+        }
+        kp.giu = kp.giu.filter(function(g) {
+          let m = g.mesh, imp = m.physicsImpostor;
+          if (m.isDisposed() || !imp || !imp.physicsBody || Math.abs(mo - g.mo) * r > 0.15) return false;
+          let mu = kp.ham[0].imp.friction * imp.friction;                             // Bullet nhân hai hệ số ma sát
+          if (2 * mu * kp.F < DU_KEP * imp.mass * 981) return false;
+          if (!g.dinh) return danTheo(g, m, imp.physicsBody, pMe, qMe, h);
+          // độ lệch để biết vật bị giật ra thì so với chỗ kẹp hiện giờ, không tính quãng xe sắp đi trong bước này
+          let lech = V.dai(V.tru(V.cong(pMe, Q.quay(qMe, g.dinh.p)), viTriVat(imp.physicsBody)));
+          return danTheo(g, m, imp.physicsBody, pToi, qToi, h, lech);
+        });
+        if (kp.giu.length) kp.ham.forEach((v) => { v.dangGiu = true; });
+        kp.me.taiKep = kp.giu.reduce((t, g) => t + (g.dinh ? g.mesh.physicsImpostor.mass : 0), 0);
+      }
+    });
     if (this.namCham.length) this.truocBuoc.push(function(h) {
       if (self.thoiGian - lanQuet > 0.25) { quetVatTu(); lanQuet = self.thoiGian; }
       for (let nc of self.namCham) {
