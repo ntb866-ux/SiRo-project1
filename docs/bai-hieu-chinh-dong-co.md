@@ -94,5 +94,6 @@ Câu hỏi thảo luận: tại sao không nhân đôi thời gian thì đi gấ
 - Khối mới: `sra_quay_banh`, `sra_chay_banh` trong `public/san-robot-ao/giao-dien.js` (sinh mã cho cả ev3dev và Pybricks).
 - Bảng số đo dùng chung: `public/san-robot-ao/core/so-do.js` (API `SRA.soDo.them({ id, ten, doc, donVi, soLe, nhom })`, bài bật bằng trường `soDo`). Các dòng chuyển động và điều kiện chấm sao mới ở `core/so-do-chuyen-dong.js`.
 - Motor yếu và gia tốc bánh: `public/san-robot-ao/dong-co.js`, chạy cả ở chế độ tự do. Tệp robot có `"sraMotorYeu": { "banh": "phai", "phanTram": 8 }`; tệp bài ghi đè bằng `motorYeu`. Robot `lech-motor` sinh từ `scripts/robot/tao-robot.js`.
+- Chỉ chặng này (và robot có motor yếu) cho xe đi lệch. Ở mọi bài khác, xe coi như đã hiệu chỉnh: hai bánh cùng tốc độ thì xe đi thẳng (mục 3 của `dong-co.js`, kiểm tra bằng `scripts/xe/kiem-tra-di-thang.js`).
 - Các trường bài và điều kiện mới ghi ở [huong-dan-them-bai.md](huong-dan-them-bai.md).
 - Kiểm tra tự động: chạy `python3 -m http.server 1337` trong `public/`, rồi `node scripts/thu-thach/kiem-tra-hieu-chinh.js` ở thư mục gốc. Lệnh chạy lời giải đúng và sai của cả năm bài, so số sao và in bảng số đo cuối mỗi lượt.
