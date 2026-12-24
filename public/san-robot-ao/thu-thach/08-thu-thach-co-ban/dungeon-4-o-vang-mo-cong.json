@@ -68,8 +68,8 @@
       "mau": "vang"
     }
   },
-  "deBai": "Robot đứng trên phiến đá đầu tiên, mặt hướng **lên trên**. Mỗi phiến rộng **25 cm**, ngoài các phiến đá là vực sâu.\n\nCửa ra (**ô xanh**) ở đầu trái hành lang phía trên, nhưng một **cánh cổng** chặn lối. Cổng chỉ mở khi robot đi vào **ô vàng** ở đầu phải.\n\nHãy đưa robot tới ô vàng trước, rồi quay lại đi qua cổng và **dừng trên ô xanh**.",
-  "nguyenLi": "Ô vàng hoạt động như một **công tắc**: sức nặng của robot ép nút xuống, đóng mạch điện và cơ cấu hạ cổng. Cổng có hai **trạng thái** (đóng, mở), và trạng thái chỉ đổi khi có **sự kiện** robot vào ô vàng. Muốn qua cổng thì điều kiện phải xảy ra trước, nên **thứ tự lệnh** quyết định kết quả: cùng những lệnh ấy mà đổi thứ tự thì robot húc vào cổng đóng.\n\nRobot hai bánh chạy lùi được như chạy tới: đổi chiều quay của cả hai bánh thì vận tốc đổi chiều, còn thân xe giữ nguyên hướng. Vì vậy từ ô vàng không cần quay đầu 180°, chỉ cần **đi lùi** dọc hành lang, bớt được một khối lệnh.\n\nNói với học sinh: giống cửa tự động ở siêu thị. Bạn phải bước lên thảm thì cửa mới mở, đứng ngoài đẩy cửa thì không được. Đi vào hành lang hẹp rồi thì cứ đi giật lùi ra, khỏi mất công quay người.",
+  "deBai": "Robot đứng trên phiến đá đầu tiên, mặt hướng **lên trên**; phiến đá kế tiếp nằm ở **bên phải** nó. Mỗi phiến rộng **25 cm**, ngoài các phiến đá là vực sâu. Số ghi sẵn trong khối lệnh chỉ là số mẫu, chưa chắc hợp với sân này.\n\nCửa ra (**ô xanh**) ở đầu trái hành lang phía trên, nhưng một **cánh cổng** chặn lối. Cổng chỉ mở khi robot đi vào **ô vàng** ở đầu phải.\n\nHãy đưa robot tới ô vàng trước, rồi quay lại đi qua cổng và **dừng trên ô xanh**.",
+  "nguyenLi": "Ô vàng hoạt động như một **công tắc**: sức nặng của robot ép nút xuống, đóng mạch điện và cơ cấu hạ cổng. Cổng có hai **trạng thái** (đóng, mở), và trạng thái chỉ đổi khi có **sự kiện** robot vào ô vàng. Muốn qua cổng thì điều kiện phải xảy ra trước, nên **thứ tự lệnh** quyết định kết quả: cùng những lệnh ấy mà đổi thứ tự thì robot húc vào cổng đóng.\n\nRobot hai bánh không bắt buộc phải đi theo hướng mũi: đổi chiều quay của cả hai bánh thì vận tốc đổi chiều, còn thân xe giữ nguyên hướng.\n\nNói với học sinh: giống cửa tự động ở siêu thị. Bạn phải bước lên thảm thì cửa mới mở, đứng ngoài đẩy cửa thì không được.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -101,14 +101,14 @@
     }
   ],
   "goiY": [
-    "Lấy ngón tay dò đường: từ chỗ robot tới ô vàng phải rẽ mấy lần? Sau đó đi về ô xanh theo hướng nào?",
+    "Dùng ngón tay đi thử từ chỗ robot tới ô vàng: ngón tay đổi hướng mấy lần, mỗi đoạn mấy phiến? Rồi từ ô vàng tới ô xanh: đoạn này có phải rẽ không?",
     {
-      "noiDung": "Tới ô vàng có 3 đoạn, mỗi đoạn 2 phiến = 50 cm, trước mỗi đoạn là một lần quay 90°: phải, trái, phải. Từ ô vàng tới ô xanh là 5 phiến = 125 cm.",
-      "moSauLanThu": 1
+      "noiDung": "Làm riêng chặng tới ô vàng trước. Robot phải đứng **hẳn trên ô vàng** và bạn thấy cổng mở ra, lúc đó mới làm chặng hai. Đứng trên ô vàng, mũi robot chỉ về đâu, ô xanh ở phía nào của nó? Có cách nào ra ô xanh mà không cần xoay đầu lại không?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 7 khối: **quay phải 90**, **đi tới 50**, **quay trái 90**, **đi tới 50**, **quay phải 90**, **đi tới 50**, **đi lùi 125**. Đi lùi nên không phải quay đầu.",
-      "moSauLanThu": 2
+      "noiDung": "Cổng không mở là robot chưa vào hẳn ô vàng: đếm số phiến của từng đoạn, rồi so với quãng đường bạn ra lệnh. Cổng mở mà robot dừng giữa hành lang thì đếm lại số phiến từ ô vàng tới ô xanh, nhớ là hành lang dài hơn các đoạn trước.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

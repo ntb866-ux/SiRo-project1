@@ -35,7 +35,7 @@
   },
   "ketThucKhiVao": "loiRa",
   "deBai": "Mê cung có **5 × 5 ô**, mỗi ô rộng **40 cm**. Robot ở góc dưới bên trái, **lối ra** (ô xanh) ở góc trên bên phải.\n\n**Mỗi lần bấm Chạy, mê cung đổi khác**: có 100 mê cung, số của mê cung hiện ở khung đề. Bạn không thể chép sẵn đường đi, robot phải **tự dò đường** bằng cảm biến siêu âm.\n\nHãy viết **một** chương trình ra được mọi mê cung. Robot chạm vào ô lối ra là xong.",
-  "nguyenLi": "Đây là mê cung **hoàn hảo**: giữa hai ô bất kì có đúng **một** đường đi, không có vòng lặp, không có ô bị bịt kín. Nếu coi mỗi ô là một điểm và mỗi lối thông là một đoạn nối, mê cung là một **cây**: 25 ô thì có đúng 24 lối thông.\n\nVì không có vòng lặp nên mọi bức tường đều dính liền với tường bao. **Quy tắc bàn tay phải** (luôn thử rẽ phải trước, rồi đi thẳng, rồi rẽ trái, cuối cùng quay đầu) làm robot men theo đúng một dải tường liền đó, nên chắc chắn đi qua mọi ô, trong đó có lối ra. Mỗi lối thông được đi nhiều nhất hai lần (một lượt vào, một lượt ra), nên robot đi không quá 2 × 24 = 48 bước ô.\n\nCảm biến siêu âm phát xung âm, đo thời gian t tới khi nghe tiếng dội rồi tính khoảng cách d = v·t/2. Số đo nhỏ là có tường trước mặt, số đo lớn là lối trống.\n\nNói với học sinh: bạn vào một căn nhà tối, đặt tay phải lên tường và cứ đi mà không nhấc tay. Đi hết các phòng cụt rồi bạn cũng ra tới cửa.",
+  "nguyenLi": "Đây là mê cung **hoàn hảo**: giữa hai ô bất kì có đúng **một** đường đi, không có vòng lặp, không có ô bị bịt kín. Nếu coi mỗi ô là một điểm và mỗi lối thông là một đoạn nối, mê cung là một **cây**: 25 ô thì có đúng 24 lối thông.\n\nVì không có vòng lặp nên mọi bức tường đều dính liền với tường bao. Ai đi mà **tay phải luôn chạm tường** thì men theo đúng một dải tường liền đó, nên chắc chắn đi qua mọi ô, trong đó có lối ra. Mỗi lối thông được đi nhiều nhất hai lần (một lượt vào, một lượt ra), nên robot đi không quá 2 × 24 = 48 bước ô.\n\nCảm biến siêu âm phát xung âm, đo thời gian t tới khi nghe tiếng dội rồi tính khoảng cách d = v·t/2. Số đo nhỏ là có vật ở gần, số đo lớn là lối trống. Nó chỉ đo được phía mà nó đang hướng tới.\n\nNói với học sinh: bạn vào một căn nhà tối, đặt tay phải lên tường và cứ đi mà không nhấc tay. Đi hết các phòng cụt rồi bạn cũng ra tới cửa.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -66,14 +66,14 @@
     }
   ],
   "goiY": [
-    "Tưởng tượng bạn đi trong mê cung và luôn đặt tay phải lên tường. Ở mỗi ô, bạn thử hướng nào trước?",
+    "Vẽ một mê cung nhỏ ra giấy rồi đi bằng đầu bút, tưởng tượng tay phải luôn chạm tường. Tới mỗi ô, bạn thử hướng nào trước? Hướng đó bị chắn thì bạn thử hướng nào kế tiếp?",
     {
-      "noiDung": "Ở mỗi ô: **quay phải 90 độ** để nhìn sang phải. Nếu trước mặt là tường thì **quay trái 90 độ** và nhìn lại, cho tới khi thấy trống. Sau đó **đi tới 40 cm** sang ô kế. Đứng giữa ô, tường cách cảm biến chưa tới 25 cm.",
-      "moSauLanThu": 1
+      "noiDung": "Robot chỉ biết phía trước mặt còn trống bao xa, nên muốn biết một hướng khác có trống không thì nó phải xoay mặt sang hướng đó. Hướng đầu bị chắn thì thử hướng kế, mà hướng kế **cũng có thể bị chắn**: robot chỉ được rời ô khi trước mặt thật sự trống. Trong một ô, việc nào làm đúng một lần, việc nào phải làm lại cho tới khi được?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 5 khối: **lặp mãi** { **quay phải 90 độ**; **lặp cho đến khi** ⟨khoảng cách (cm) đo bởi cảm biến siêu âm > 25⟩ { **quay trái 90 độ** }; **đi tới 40 cm** }.",
-      "moSauLanThu": 3
+      "noiDung": "Dừng chương trình khi robot vừa sang ô mới: nó đứng **giữa ô** hay trên ranh giới hai ô? Lệch dần thì xem lại quãng đường của một bước. Đứng đúng giữa mà vẫn húc tường hoặc xoay mãi thì đọc bảng số đo khi trước mặt là tường, rồi khi là lối trống: con số bạn đem so sánh đã nằm giữa hai số đó chưa?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 600

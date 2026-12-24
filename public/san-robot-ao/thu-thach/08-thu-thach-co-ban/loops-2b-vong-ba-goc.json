@@ -30,8 +30,8 @@
       "mau": "xanh"
     }
   },
-  "deBai": "Con đường gồm các ô vuông **25 cm** treo trên vực. Robot đứng ở ô đầu, mặt hướng **lên trên**. Đường đi vòng qua **ba góc**, lần nào cũng rẽ phải, rồi tới **ô đích xanh**.\n\nĐưa robot tới ô xanh và dừng ở đó, không rơi xuống vực.\n\nRobot không xuất phát từ một góc mà từ **giữa cạnh**. Bạn có tìm được phần lặp lại để chỉ dùng **4 khối** không?",
-  "nguyenLi": "Nhìn theo cách thông thường, các đoạn thẳng dài không đều: 25, 50, 50 rồi 25 cm, nên có vẻ không lặp được. Nhưng nếu **chia mỗi đoạn 50 cm thành hai nửa 25 cm**, cả con đường trở thành ba phần giống hệt nhau: đi 25 cm, quay phải 90°, đi 25 cm. Phần nào cũng bắt đầu ở giữa một cạnh và kết thúc ở giữa cạnh kế tiếp.\n\nĐây là ý tưởng **chọn chu kì**: cùng một chuyển động tuần hoàn, ta có thể bắt đầu đếm chu kì từ vị trí nào cũng được, miễn là sau mỗi chu kì hệ trở về trạng thái tương đương. Ở đây sau mỗi chu kì robot lại đứng ở giữa cạnh, chỉ khác là đã quay thêm 90°.\n\nNói với học sinh: hoa văn trên dải giấy lặp lại thì bạn cắt ở đâu cũng được, miễn là mảnh nào cũng giống mảnh nào.",
+  "deBai": "Con đường gồm các ô vuông **25 cm** treo trên vực. Robot đứng ở ô đầu, mặt hướng **lên trên**. Đường đi vòng qua **ba góc**, lần nào cũng rẽ phải, rồi tới **ô đích xanh**. Các đoạn thẳng **không dài bằng nhau**: hãy đếm số ô của từng đoạn. Số ghi sẵn trong khối lệnh chỉ là số mẫu, chưa chắc hợp với sân này.\n\nĐưa robot tới ô xanh và dừng ở đó, không rơi xuống vực.\n\nRobot không xuất phát từ một góc mà từ **giữa cạnh**. Bạn có tìm được phần lặp lại để chỉ dùng **4 khối** không?",
+  "nguyenLi": "Nhìn theo cách thông thường, các đoạn thẳng dài không đều nhau nên có vẻ không lặp được. Nhưng nếu đổi chỗ bắt đầu đếm, ta có thể cắt con đường thành những phần giống hệt nhau.\n\nĐây là ý tưởng **chọn chu kì**: cùng một chuyển động tuần hoàn, ta có thể bắt đầu đếm chu kì từ vị trí nào cũng được, miễn là sau mỗi chu kì hệ trở về trạng thái tương đương.\n\nNói với học sinh: hoa văn trên dải giấy lặp lại thì bạn cắt ở đâu cũng được, miễn là mảnh nào cũng giống mảnh nào.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -67,14 +67,14 @@
     }
   ],
   "goiY": [
-    "Đếm số ô robot đi qua giữa hai lần rẽ. Đoạn đầu và đoạn cuối khác các đoạn ở giữa thế nào?",
+    "Vẽ con đường ra giấy. Đặt ngón tay lên **giữa ô** robot đang đứng, bước từng ô tới giữa ô góc và đếm số bước. Làm tiếp cho từng đoạn tới ô xanh, ghi số bước cạnh mỗi đoạn. Những đoạn nào bằng nhau?",
     {
-      "noiDung": "Chia mỗi đoạn dài thành hai nửa 25 cm. Mỗi góc khi đó gồm: đi nửa đoạn, quay phải, đi nửa đoạn.",
-      "moSauLanThu": 1
+      "noiDung": "Con đường có ba góc. Hãy cắt hình vẽ thành ba mảnh **giống hệt nhau**, mỗi mảnh có đúng một góc. Bạn cắt ở đâu trên các đoạn dài? Trong một mảnh, robot làm gì trước góc và làm gì sau góc?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 4 khối: **lặp lại 3 lần** { đi tới 25 cm, quay phải 90 độ, đi tới 25 cm }.",
-      "moSauLanThu": 2
+      "noiDung": "Robot rơi ngay sau một góc? Đoạn **ngay trước** góc đó đi thiếu hoặc thừa: so quãng đường với số bước bạn đã đếm. Viết đúng nhưng còn dài thì nhìn lại các đoạn dài: một đoạn dài có thể tách làm hai nửa, nửa đầu thuộc góc trước, nửa sau thuộc góc sau.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

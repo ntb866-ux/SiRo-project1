@@ -292,7 +292,7 @@
     }
   },
   "deBai": "Con đường thẳng treo trên vực dẫn tới **ô đích xanh**. Một con **quái vật ma** bay lượn, tuần tra từ nhánh bên phải: cứ mỗi **7 giây** nó lao ra chắn giữa đường, đứng 1 giây rồi quay về.\n\nHãy đưa robot tới ô đích mà **không đụng quái vật** và không rơi. Mỗi lần bấm Chạy, quái vật ở một chỗ khác trong lượt tuần tra, nên chờ sẵn một số giây cố định là không an toàn.\n\nQuan sát vài lượt tuần tra trước khi viết chương trình: lúc nào là lúc còn **nhiều thời gian nhất** để băng qua?",
-  "nguyenLi": "Chuyển động của quái vật là **tuần hoàn** với chu kì T = 7 s. Trong mỗi chu kì, giữa đường bị chắn khoảng 2 s và trống khoảng 5 s. Robot cần khoảng 3 đến 4 s để băng qua, vẫn vừa trong 5 s đó, nhưng chỉ khi xuất phát **ngay lúc quái vật vừa đi**.\n\nThấy đường trống chưa đủ, vì không biết nó đã trống bao lâu. Thời điểm an toàn là lúc trạng thái **đổi** từ \"bị chắn\" sang \"trống\". Trong điện tử, đây là bắt **sườn** của tín hiệu thay vì đọc mức của tín hiệu. Chương trình cần hai lần chờ: chờ thấy quái vật, rồi chờ nó đi khỏi. Lần chờ thứ nhất làm robot **đồng bộ** với chu kì của quái vật.\n\nNói với học sinh: bạn muốn qua cửa xoay hoặc nhảy vào dây đang quay. Bạn không nhảy vào lúc thấy trống, mà đợi dây vừa quất qua trước mặt rồi mới nhảy, vì lúc đó còn lâu dây mới quay lại.",
+  "nguyenLi": "Chuyển động của quái vật là **tuần hoàn** với chu kì T = 7 s. Trong mỗi chu kì, giữa đường bị chắn khoảng 2 s và trống khoảng 5 s. Robot cần khoảng 3 đến 4 s để băng qua, vẫn vừa trong 5 s đó, nhưng chỉ khi xuất phát ở **đầu** khoảng trống.\n\nThấy đường trống chưa đủ, vì không biết nó đã trống bao lâu. Điều cần bắt được là khoảnh khắc trạng thái **đổi**, chứ không phải bản thân trạng thái. Mạch điện tử cũng hay làm vậy: nó phản ứng đúng lúc tín hiệu **vừa đổi**, không phải suốt lúc tín hiệu đang cao hay đang thấp. Bắt được khoảnh khắc đó thì robot **đồng bộ** với chu kì của quái vật, dù bắt đầu ở chỗ nào trong chu kì.\n\nNói với học sinh: bạn muốn nhảy vào sợi dây đang quay. Bạn không nhảy ngay khi thấy trống, mà nhìn dây để chọn đúng lúc còn lâu nó mới quay lại.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -314,7 +314,7 @@
         {
           "loai": "dungKhoi",
           "khoi": "wait_until",
-          "tenKhoi": "chờ đến khi"
+          "tenKhoi": "đợi đến khi"
         }
       ]
     },
@@ -329,14 +329,14 @@
     }
   ],
   "goiY": [
-    "Bật \"Hiện tia đo\" và xem số đo khoảng cách khi quái vật đứng giữa đường, rồi khi nó đi khỏi.",
+    "Tưởng tượng bạn sắp nhảy vào sợi dây đang quay. Bạn nhìn thấy dây ở đâu thì nhảy? Nếu mở mắt ra và thấy chỗ đó đang trống, bạn có dám nhảy ngay không?",
     {
-      "noiDung": "Nếu chỉ chờ \"đường trống\" rồi đi, có lượt quái vật sắp lao ra ngay sau đó. Bạn cần biết chắc quái vật **vừa mới đi**.",
-      "moSauLanThu": 1
+      "noiDung": "Bật \"Hiện tia đo\" rồi xem số đo khoảng cách lúc quái vật đứng giữa đường và lúc nó đi khỏi. Nếu robot chỉ liếc số đo **một lần** rồi quyết định, nó có biết quái vật sắp tới hay vừa đi không? Robot phải đứng yên canh con số này, và muốn chắc quái vật **vừa mới** đi thì nó phải nhìn thấy điều gì trước đã?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 3 khối: **chờ đến khi** ⟨khoảng cách < 40⟩, **chờ đến khi** ⟨khoảng cách > 40⟩, **đi tới 100 cm**.",
-      "moSauLanThu": 2
+      "noiDung": "Có lượt qua, có lượt đụng? Nhìn quái vật lúc robot bắt đầu lăn bánh: nó vừa rời đi hay sắp quay lại? Đếm giây hay hỏi \"đường có trống không\" một lần đều là đoán may rủi. Robot phải canh mãi cho tới khi có chuyện thứ nhất xảy ra, rồi canh tiếp cho tới khi có chuyện thứ hai. Hai chuyện đó là gì?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 40

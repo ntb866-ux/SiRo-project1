@@ -122,8 +122,8 @@
       "an": true
     }
   },
-  "deBai": "Lối đi là **3 bậc thang** bắc qua vực, mỗi bậc gồm một ô sang trái và một ô lên trên (mỗi ô **25 cm**). Robot đứng ở ô xuất phát (dưới phải), mặt nhìn lên trên.\n\nĐưa robot theo bậc thang tới **ô đích xanh** (trên trái) và dừng trong đó, không lọt xuống vực (phần tối).\n\nBa bậc giống hệt nhau. Bạn có viết được chương trình chỉ **5 khối** không?",
-  "nguyenLi": "Mỗi bậc thang là một **chu kì** gồm 4 động tác: quay trái 90°, đi 25 cm, quay phải 90°, đi 25 cm. Sau mỗi chu kì robot dời đi đúng một vectơ (−25 cm; +25 cm) và **quay về đúng hướng ban đầu** (−90° + 90° = 0°), nên chu kì sau bắt đầu y như chu kì trước. Hai điều kiện đó (dời đều, hướng trở lại như cũ) là lí do một vòng lặp lặp lại 3 lần cho ra đúng 3 bậc.\n\nNói với học sinh: leo cầu thang, chân bạn làm đi làm lại cùng một động tác \"bước sang, bước lên\". Robot cũng thế: dạy nó một bậc, rồi bảo \"làm 3 lần\".",
+  "deBai": "Lối đi là **3 bậc thang** bắc qua vực, mỗi bậc rộng một ô và cao một ô (mỗi ô **25 cm**). Robot đứng ở ô xuất phát (dưới phải), mặt nhìn lên trên.\n\nĐưa robot theo bậc thang tới **ô đích xanh** (trên trái) và dừng trong đó, không lọt xuống vực (phần tối). Số ghi sẵn trong khối lệnh chỉ là số mẫu, chưa chắc hợp với sân này.\n\nBa bậc giống hệt nhau. Bạn có viết được chương trình chỉ **5 khối** không?",
+  "nguyenLi": "Mỗi bậc thang là một **chu kì**: một chuỗi động tác làm đi làm lại. Sau mỗi chu kì, robot dời đi cùng một đoạn và **nhìn về đúng hướng cũ**, nên chu kì sau bắt đầu y như chu kì trước. Thiếu một trong hai điều kiện đó thì vòng lặp cho ra hình khác.\n\nNói với học sinh: leo cầu thang, chân bạn làm đi làm lại cùng một động tác \"bước sang, bước lên\". Robot cũng thế: dạy nó một bậc, rồi bảo nó làm lại.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -187,14 +187,14 @@
     }
   ],
   "goiY": [
-    "Bậc thứ nhất cần những động tác nào? Đếm thử: robot đang nhìn lên trên, muốn sang trái một ô thì làm gì trước?",
+    "Leo thử ba bậc cầu thang và nói thành lời từng động tác. Những câu nào bạn nói lại y hệt ở bậc thứ hai?",
     {
-      "noiDung": "Một bậc = **quay trái 90°**, **đi 25 cm**, **quay phải 90°**, **đi 25 cm**. Sau bậc đó robot lại nhìn lên trên, y như lúc xuất phát.",
-      "moSauLanThu": 1
+      "noiDung": "Cho robot leo **một bậc** trước rồi dừng lại nhìn. Nó có đứng giữa ô không, và có đang nhìn về đúng hướng lúc xuất phát không? Nếu có, bạn bảo nó leo thêm hai bậc nữa bằng cách nào mà không phải viết lại từ đầu?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 5 khối: **lặp lại 3 lần** { quay trái 90 độ, đi tới 25 cm, quay phải 90 độ, đi tới 25 cm }.",
-      "moSauLanThu": 2
+      "noiDung": "Bậc đầu đúng mà càng lên càng lệch? So quãng đi mỗi lần với bề rộng một ô. Bậc sau rẽ sai? Cộng các góc quay trong một bậc, trái tính âm, phải tính dương: tổng phải bằng mấy để bậc sau bắt đầu y như bậc trước?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

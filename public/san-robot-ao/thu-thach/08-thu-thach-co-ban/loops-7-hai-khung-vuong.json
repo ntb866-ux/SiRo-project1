@@ -30,8 +30,8 @@
       "mau": "xanh"
     }
   },
-  "deBai": "Con đường treo trên vực đi qua **ba cạnh của một khung vuông lớn** (cạnh **100 cm**, rẽ **trái**), rồi **ba cạnh của một khung vuông nhỏ** (cạnh **50 cm**, rẽ **phải**). Robot đứng ở ô đầu, mặt hướng **lên trên**.\n\nĐưa robot tới **ô đích xanh** ở cuối đường mà không rơi.\n\nHai khung nối nhau ở một chỗ robot phải đi **thẳng**. Làm sao để hai vòng lặp khớp nhau mà chỉ dùng **7 khối**?",
-  "nguyenLi": "Hai khung vuông **đồng dạng** với tỉ số 2 : 1, nên hai vòng lặp có cùng cấu trúc \"đi một cạnh, quay 90°\", chỉ khác độ dài cạnh và chiều quay.\n\nChỗ khó là **điểm nối**. Vòng lặp thứ nhất quay cả ở cuối cạnh thứ ba, nên robot nhìn sang phải trong khi đường đi tiếp xuống dưới. Phải thêm một lần quay phải 90° để bù. Tổng góc quay lúc đó là −3 × 90° + 90° = −180°: robot quay ngược hẳn so với lúc đầu, đúng hướng đi xuống.\n\nKhi ghép các đoạn chương trình, bạn cần biết **trạng thái** (vị trí và hướng) mà đoạn trước để lại, vì đoạn sau bắt đầu từ đó.\n\nNói với học sinh: chạy tiếp sức. Bạn thứ hai chỉ chạy tốt nếu nhận gậy đúng chỗ và quay mặt đúng hướng chạy.",
+  "deBai": "Con đường treo trên vực đi men theo một **khung vuông lớn** (cạnh **100 cm**), rồi men theo một **khung vuông nhỏ** (cạnh **50 cm**). Hai khung rẽ về hai phía khác nhau, và khung nào cũng hở một cạnh. Robot đứng ở ô đầu, mặt hướng **lên trên**. Số ghi sẵn trong khối lệnh chỉ là số mẫu, chưa chắc hợp với sân này.\n\nĐưa robot tới **ô đích xanh** ở cuối đường mà không rơi.\n\nHai khung nối nhau ở một chỗ robot phải đi **thẳng**. Làm sao để hai vòng lặp khớp nhau mà chỉ dùng **7 khối**?",
+  "nguyenLi": "Hai khung vuông **đồng dạng** với tỉ số 2 : 1, nên hai vòng lặp có cùng cấu trúc, chỉ khác độ dài cạnh và chiều quay.\n\nChỗ khó là **điểm nối**. Vòng lặp làm trọn cả nhóm động tác ở lượt cuối cùng, kể cả động tác mà con đường không cần nữa. Robot vì vậy có thể kết thúc vòng lặp với mũi chỉ sai hướng.\n\nKhi ghép các đoạn chương trình, bạn cần biết **trạng thái** (vị trí và hướng) mà đoạn trước để lại, vì đoạn sau bắt đầu từ đó.\n\nNói với học sinh: chạy tiếp sức. Bạn thứ hai chỉ chạy tốt nếu nhận gậy đúng chỗ và quay mặt đúng hướng chạy.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -68,14 +68,14 @@
     }
   ],
   "goiY": [
-    "Mỗi khung có mấy cạnh nằm trên đường đi? Ở chỗ hai khung gặp nhau, robot rẽ hay đi thẳng?",
+    "Lấy ngón tay đi dọc con đường. Mỗi khung có mấy cạnh nằm trên đường đi? Ở chỗ hai khung gặp nhau, ngón tay bạn rẽ hay đi thẳng?",
     {
-      "noiDung": "Khung lớn: lặp 3 lần { đi 100, quay trái 90 }. Sau vòng lặp này robot đang nhìn về hướng nào? Đường đi tiếp về hướng nào?",
-      "moSauLanThu": 1
+      "noiDung": "Làm riêng khung lớn trước, đi hết cạnh cuối thì dừng lại nhìn. Đường đi tiếp nằm ngay trước mũi robot hay ở bên hông nó? Đếm trên hình: số cạnh của khung lớn và số lần rẽ **ở giữa** các cạnh đó có bằng nhau không?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 7 khối: **lặp 3 lần** { đi 100, trái 90 }; **phải 90**; **lặp 3 lần** { đi 50, phải 90 }.",
-      "moSauLanThu": 2
+      "noiDung": "Robot đi hết khung lớn rồi mới rơi thì lỗi nằm ở chỗ nối: ngay trước khi sang khung nhỏ, robot có xoay một cú mà con đường không hề rẽ không? Nếu cú xoay đó nằm trong phần lặp nên không bỏ được, bạn làm gì để mũi robot trở về hướng cũ?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

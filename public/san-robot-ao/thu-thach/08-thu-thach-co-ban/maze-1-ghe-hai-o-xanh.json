@@ -49,8 +49,8 @@
       "receiveShadows": false
     }
   ],
-  "deBai": "Robot xuất phát ở ô **A1** (ô cam), mặt hướng lên trên. Hãy cho robot vào **cả hai ô xanh** (A2 và B1). Vào mỗi ô xanh, robot phải **dừng lại 1 giây** rồi mới đi tiếp. Ô nào trước cũng được.\n\nCẩn thận: giữa ô A1 và ô A2 có **bức tường đen**, robot không đi thẳng lên được. Mỗi ô rộng 50 cm.",
-  "nguyenLi": "Robot không nhìn thấy tường, nó chỉ làm đúng chuỗi lệnh: đi bao nhiêu cm, quay bao nhiêu độ, nghỉ bao lâu. Muốn tới ô bị tường chắn thì phải **đi vòng**: vẽ đường đi trên giấy trước, chia thành các đoạn thẳng nối bằng chỗ rẽ, rồi đổi mỗi đoạn thành một lệnh \"đi\" và mỗi chỗ rẽ thành một lệnh \"quay\". Khối \"nghỉ 1 giây\" giữ hai bánh đứng yên, giống như người giao hàng dừng lại trao hàng rồi mới đi tiếp.\n\nNói với học sinh: tường chắn thì đi vòng qua ô bên cạnh, mỗi ô là 50 cm, mỗi chỗ rẽ là 90 độ.",
+  "deBai": "Robot xuất phát ở ô **A1** (ô cam), mặt hướng lên trên. Hãy cho robot vào **cả hai ô xanh** (A2 và B1). Vào mỗi ô xanh, robot phải **dừng lại 1 giây** rồi mới đi tiếp. Ô nào trước cũng được.\n\nCẩn thận: giữa ô A1 và ô A2 có **bức tường đen**, robot không đi thẳng lên được. Mỗi ô rộng 50 cm. Bốn ô đều thông với ô bên cạnh, chỉ có một bức tường đó thôi. Số ghi sẵn trong khối lệnh chỉ là số mẫu, chưa chắc hợp với sân này.",
+  "nguyenLi": "Robot không nhìn thấy tường, nó chỉ làm đúng chuỗi lệnh: đi bao nhiêu cm, quay bao nhiêu độ, đứng chờ bao lâu. Muốn tới ô bị tường chắn thì phải **đi vòng**: vẽ đường đi trên giấy trước, chia thành các đoạn thẳng nối bằng chỗ rẽ, rồi đổi từng đoạn, từng chỗ rẽ thành lệnh.\n\nTrái và phải tính theo **mũi robot**, không theo mắt bạn nhìn màn hình. Robot rẽ xong thì hướng nhìn đã khác, nên bên trái của nó cũng khác.\n\nNói với học sinh: tường chắn cửa trước thì bạn đi vòng sang phòng bên cạnh rồi vào bằng cửa hông.",
   "mucTieu": [
     {
       "loai": "dungLaiTrongCacVung",
@@ -89,14 +89,14 @@
     }
   ],
   "goiY": [
-    "Ô B1 nằm ngay bên phải ô xuất phát, không có tường chắn. Ghé ô B1 trước thì dễ hơn.",
+    "Vẽ bốn ô và bức tường đen ra giấy, rồi đi bằng đầu bút từ A1. Ô xanh nào vào được ngay? Từ ô đó, muốn sang ô xanh kia thì bút phải đi qua ô nào?",
     {
-      "noiDung": "Từ B1 đi lên ô B2 (không có tường), rồi rẽ sang trái là tới A2. Mỗi đoạn dài đúng 1 ô = 50 cm.",
-      "moSauLanThu": 1
+      "noiDung": "Robot ghé một ô xanh, đứng yên một lúc, rồi đi vòng qua ô không màu để vào ô xanh còn lại. Đường vòng đó có mấy đoạn thẳng? Trước mỗi đoạn, mũi robot đang chỉ về đâu và cần chỉ về đâu?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 8 khối: **quay phải 90 độ**, **đi tới 50 cm**, **nghỉ 1 giây**, **quay trái 90 độ**, **đi tới 50 cm**, **quay trái 90 độ**, **đi tới 50 cm**, **nghỉ 1 giây**.",
-      "moSauLanThu": 2
+      "noiDung": "Xe húc vào tường đen? Xem nó dừng lại lúc đang ở giữa ô hay mới chớm qua mép: đi từ giữa ô này tới giữa ô kia dài bằng một cạnh ô. Xe đi đủ dài mà vẫn chưa vào ô thứ hai thì đếm lại số lần rẽ trên hình bạn vẽ.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

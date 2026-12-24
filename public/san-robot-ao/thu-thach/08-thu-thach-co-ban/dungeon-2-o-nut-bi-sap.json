@@ -68,7 +68,7 @@
       "an": true
     }
   },
-  "deBai": "Robot đứng trên phiến đá đầu tiên, mặt hướng **lên trên**. Mỗi phiến rộng **25 cm**, ngoài các phiến đá là vực sâu. Cửa ra (**ô xanh**) ở tận cùng bên phải.\n\nĐường ngắn nhất là đi thẳng, nhưng giữa đường có một **ô nứt**: robot vừa bước vào thì ô đó sập xuống.\n\nHãy đi **đường vòng** ở phía dưới và **dừng trên ô xanh**. Bạn có thể cho robot thử ô nứt một lần để xem chuyện gì xảy ra.",
+  "deBai": "Robot đứng trên phiến đá đầu tiên, mặt hướng **lên trên**, còn hành lang nằm về phía **bên phải**. Mỗi phiến rộng **25 cm**, ngoài các phiến đá là vực sâu. Số ghi sẵn trong khối lệnh chỉ là số mẫu, chưa chắc hợp với sân này. Cửa ra (**ô xanh**) ở tận cùng bên phải.\n\nĐường ngắn nhất là đi thẳng, nhưng giữa đường có một **ô nứt**: robot vừa bước vào thì ô đó sập xuống.\n\nHãy đi **đường vòng** ở phía dưới và **dừng trên ô xanh**. Bạn có thể cho robot thử ô nứt một lần để xem chuyện gì xảy ra.",
   "nguyenLi": "Phiến đá đứng yên khi các lực lên nó cân bằng: trọng lực của phiến và áp lực của robot hướng xuống, lực giữ của mép đá hướng lên. Ô nứt chỉ chịu được sức nặng của chính nó. Robot đi vào thì tổng lực kéo xuống vượt quá lực giữ, phiến đá **mất cân bằng** và cả hai cùng rơi.\n\nVề lập trình, đây là bài toán **tìm đường có vùng cấm**. Coi mỗi phiến là một điểm, hai phiến kề nhau thì nối bằng một đoạn. Bỏ điểm \"ô nứt\" khỏi bản đồ rồi mới tìm đường ngắn nhất: đường thẳng dài 125 cm bị loại, đường vòng dài 225 cm là ngắn nhất trong các đường **đi được**.\n\nNói với học sinh: đường tắt qua mặt ao đóng băng mỏng thì ngắn thật, nhưng băng không đỡ nổi bạn. Đi vòng quanh bờ dài hơn mà tới nơi.",
   "mucTieu": [
     {
@@ -106,14 +106,14 @@
     }
   ],
   "goiY": [
-    "Dùng ngón tay đi thử đường vòng trên hình. Robot phải rẽ mấy lần, mỗi lần rẽ bên nào?",
+    "Vẽ lại các phiến đá ra giấy kẻ ô, gạch chéo ô nứt, rồi tô đường vòng. Đường vòng tách khỏi hành lang ở phiến thứ mấy và nhập lại ở phiến nào?",
     {
-      "noiDung": "Đường vòng có 5 đoạn: sang phải 25 cm, xuống 50 cm, sang phải 50 cm, lên 50 cm, sang phải 50 cm.",
-      "moSauLanThu": 1
+      "noiDung": "Đường vòng nằm **phía dưới** hành lang trên màn hình. Khi robot đang nhìn sang phải thì phía dưới màn hình ở bên tay nào của nó? Đừng đoán quãng đường: đếm số phiến robot phải bước ở từng đoạn rồi đổi ra xentimét, và ghi số đó lên hình vẽ.",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 10 khối: quay phải, đi 25; quay phải, đi 50; quay trái, đi 50; quay trái, đi 50; quay phải, đi 50. Mỗi lần quay 90 độ.",
-      "moSauLanThu": 2
+      "noiDung": "Robot rơi hoặc vào ô nứt? Chỉ giữ lại đoạn đầu tiên, chạy thử, xem robot có đứng giữa phiến góc không. Đúng rồi mới nối thêm đoạn sau. Xe báo đi được có một chút rồi thôi thường là vì nó đã rơi: tăng thêm quãng đường không cứu được, phải xem lại cú xoay hoặc đoạn ngay trước đó.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90
