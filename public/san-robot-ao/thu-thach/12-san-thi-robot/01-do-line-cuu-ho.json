@@ -270,8 +270,8 @@
   ],
   "nguong": 50,
   "thoiGianToiDa": 120,
-  "deBai": "Trong các cuộc thi robot cứu hộ, robot dò theo vạch đen để vào vùng thảm họa. Đường đi có **ngã tư**, có chỗ **vạch bị đứt**, và trước ngã tư có thể có **dấu xanh** cho biết phải rẽ hướng nào.\n\nLuật của sân này:\n\n- Dấu xanh là ô vuông nhỏ màu xanh lá nằm sát vạch, **ngay trước ngã tư**. Dấu ở **bên trái** vạch: rẽ trái. Dấu ở **bên phải**: rẽ phải. **Không có dấu**: đi thẳng.\n- Dấu nằm **sau** ngã tư (xe đã đi qua ngã tư mới gặp) là dấu dành cho xe đi chiều ngược lại: **bỏ qua**.\n- Vạch đứt dài 10 cm: cứ đi thẳng sẽ gặp lại vạch.\n- **Dải đỏ** cắt ngang vạch là đích: thấy đỏ thì dừng.\n\nMỗi lần bấm Chạy, dấu xanh nằm ở chỗ khác. Xe có **2 mắt dò line** dưới mũi (cách nhau 4 cm, kẹp vạch ở giữa) và **2 cảm biến màu** dưới gầm, hai bên vạch, ngay sau mắt dò line.",
-  "nguyenLi": "**Hai loại cảm biến, hai việc.** Mắt dò line TCRT5000 chỉ đo **hồng ngoại** hắt lại: vạch đen hắt ít (số đo dưới 20), nền trắng hắt nhiều (trên 85). Mực xanh lá trong suốt với hồng ngoại nên mắt dò line thấy dấu xanh **sáng như nền trắng**, không bị nhầm thành vạch. Cảm biến màu TCS34725 có đèn trắng và ba kính lọc đỏ, lục, lam nên phân biệt được **xanh lá** và **đỏ**.\n\n**Nhận ra ngã tư.** Vạch rộng 2 cm, hai mắt cách nhau 4 cm nên khi xe bám vạch, hai mắt không bao giờ cùng thấy đen. Chỉ khi gặp vạch ngang của ngã tư thì **cả hai** mới cùng đen: đó là lúc đọc dấu xanh. Cảm biến màu đặt ngay sau mắt dò line, nên lúc này chúng đang nằm đúng trên chỗ đặt dấu. Đọc dấu **đúng lúc gặp ngã tư** (không đọc trước, không đọc sau) thì dấu nằm sau ngã tư tự nhiên bị bỏ qua.\n\n**Vạch đứt.** Ở chỗ đứt, cả hai mắt cùng thấy trắng, chương trình cho xe đi thẳng. Vì đoạn vạch trước chỗ đứt dài và thẳng, xe đã thẳng hướng nên đi thẳng 10 cm là gặp lại vạch.\n\nNói với học sinh: bạn đi theo vạch kẻ đường, đến ngã tư thì nhìn biển chỉ hướng **đặt trước ngã tư** theo chiều bạn đi. Biển ở bên kia ngã tư là cho người đi chiều ngược lại.",
+  "deBai": "Trong các cuộc thi robot cứu hộ, robot dò theo vạch đen để vào vùng thảm họa. Đường đi có **ngã tư**, có chỗ **vạch bị đứt**, và trước ngã tư có thể có **dấu xanh** cho biết phải rẽ hướng nào.\n\nLuật của sân này:\n\n- Dấu xanh là ô vuông nhỏ màu xanh lá nằm sát vạch, **ngay trước ngã tư**. Dấu ở **bên trái** vạch: rẽ trái. Dấu ở **bên phải**: rẽ phải. **Không có dấu**: đi thẳng.\n- Dấu nằm **sau** ngã tư (xe đã đi qua ngã tư mới gặp) là dấu dành cho xe đi chiều ngược lại: **bỏ qua**.\n- Vạch đứt dài 10 cm: cứ đi thẳng sẽ gặp lại vạch.\n- **Dải đỏ** cắt ngang vạch là đích: thấy đỏ thì dừng.\n\nMỗi lần bấm Chạy, dấu xanh nằm ở chỗ khác. Xe có **2 mắt dò line** dưới mũi (cách nhau 4 cm, kẹp vạch ở giữa) và **2 cảm biến màu** dưới gầm, hai bên vạch, ngay sau mắt dò line: bên trái là **cổng 7**, bên phải là **cổng 8**. Hai cảm biến này thấy được dấu xanh và dải đỏ. Khối hỏi màu lúc lấy ra đang trỏ vào mắt dò line và màu đen, nhớ chọn lại cả cổng lẫn màu.\n\nNền trắng cho mắt dò line số đo trên 85, vạch đen dưới 20.",
+  "nguyenLi": "**Hai loại cảm biến, hai việc.** Mắt dò line TCRT5000 chỉ đo **hồng ngoại** hắt lại: vạch đen hắt ít (số đo dưới 20), nền trắng hắt nhiều (trên 85). Mực xanh lá trong suốt với hồng ngoại nên mắt dò line thấy dấu xanh **sáng như nền trắng**, không bị nhầm thành vạch. Cảm biến màu TCS34725 có đèn trắng và ba kính lọc đỏ, lục, lam nên phân biệt được **xanh lá** và **đỏ**.\n\n**Nhận ra ngã tư.** Vạch rộng 2 cm, hai mắt cách nhau 4 cm, nên khi xe bám vạch thì vạch lọt giữa hai mắt. Vạch ngang của ngã tư thì rộng hơn khoảng cách hai mắt nhiều. Cảm biến màu đặt ngay sau mắt dò line, nên lúc mắt dò line gặp ngã tư thì cảm biến màu đang nằm đúng trên chỗ đặt dấu. Đọc dấu quá sớm hay quá muộn đều dễ nhầm với dấu dành cho xe đi chiều ngược lại.\n\n**Vạch đứt.** Ở chỗ đứt, hai mắt thấy y như lúc xe đi đúng giữa vạch: toàn trắng. Vì đoạn vạch trước chỗ đứt dài và thẳng, xe đã thẳng hướng nên đi thẳng 10 cm là gặp lại vạch.\n\nNói với học sinh: bạn đi theo vạch kẻ đường, đến ngã tư thì nhìn biển chỉ hướng **đặt trước ngã tư** theo chiều bạn đi. Biển ở bên kia ngã tư là cho người đi chiều ngược lại.",
   "mucTieu": [
     {
       "loai": "denVung",
@@ -331,14 +331,14 @@
     }
   ],
   "goiY": [
-    "Bắt đầu bằng dò line 2 mắt trong **lặp lại cho đến khi** thấy đỏ: mắt trái thấy đen (độ sáng < 50) thì rẽ trái, mắt phải thấy đen thì rẽ phải, không thì đi thẳng.",
+    "Cho xe bám vạch được trước, chưa lo ngã tư. Đặt hai ngón tay kẹp hai bên một vạch kẻ trên giấy rồi trượt đi: ngón nào chạm vạch thì bạn đang lệch về phía nào, và phải nắn sang phía nào?",
     {
-      "noiDung": "Thêm một nhánh **trước** hai nhánh kia: **nếu** mắt trái **và** mắt phải cùng < 50 thì đang ở ngã tư. Lúc đó **nếu** cảm biến màu bên trái thấy xanh lá thì đi 12 cm rồi quay trái 90; **nếu không, nếu** bên phải thấy xanh lá thì đi 12 cm rồi quay phải 90; **nếu không** thì đi thẳng 10 cm cho qua hẳn ngã tư.",
-      "moSauLanThu": 1
+      "noiDung": "Có một lúc duy nhất **cả hai mắt** cùng gặp vạch đen. Đó là chỗ nào trên sân? Đúng lúc đó xe phải làm việc gì trước khi rẽ? Trong mỗi vòng, xe nên hỏi chuyện đó trước hay hỏi chuyện \"một mắt thấy đen\" trước?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 15 khối: lặp cho đến khi (màu trái thấy đỏ hoặc màu phải thấy đỏ) { nếu trái < 50 và phải < 50 thì [nếu màu trái thấy xanh lá thì [đi 12; trái 90] không thì nếu màu phải thấy xanh lá thì [đi 12; phải 90] không thì [đi 10]] không thì nếu trái < 50 thì [chạy bánh −12, 25] không thì nếu phải < 50 thì [chạy bánh 25, −12] không thì [chạy bánh 20, 20] }; dừng.",
-      "moSauLanThu": 2
+      "noiDung": "Xe rẽ đúng bên mà rẽ xong lại nằm lệch khỏi vạch? Xe quay quanh **điểm giữa hai bánh**, còn mắt thì ở tận mũi. Lúc mắt gặp ngã tư, điểm đó còn cách ngã tư một đoạn. Bật thước đo trên sân để biết đoạn đó dài bao nhiêu. Xe quay ở ngã tư rồi mà vẫn đếm lại ngã tư đó lần nữa thì cũng do chưa đi qua hẳn.",
+      "moSauLanThu": 4
     }
   ]
 }

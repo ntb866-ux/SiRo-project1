@@ -3320,14 +3320,14 @@
     }
   ],
   "goiY": [
-    "Mắt thấy trắng nghĩa là xe lệch sang phải, phải lái sang trái. Mắt thấy đen thì ngược lại. Làm cho xe chạy hết một vòng trước đã.",
+    "Hai bạn chạy quanh sân trường, bạn sau nhanh hơn. Mỗi giây bạn sau gần thêm được bao nhiêu? Tính thử thời gian đuổi kịp theo số trong đề, rồi xem xe bạn cần chạy nhanh cỡ nào để kịp giờ.",
     {
-      "noiDung": "**Lặp lại cho đến khi** khoảng cách < 12: đặt lệch = độ sáng giữa − 50, rồi chạy bánh trái = 50 − 0,6 × lệch, bánh phải = 50 + 0,6 × lệch. Ra khỏi vòng lặp thì **dừng**.",
-      "moSauLanThu": 1
+      "noiDung": "Xe phải lo hai việc cùng lúc: giữ mắt ở **mép phải** của vạch, và canh xem thùng còn xa không. Việc nào làm liên tục, việc nào quyết định lúc thôi? Đúng mép vạch thì số đo khoảng bao nhiêu? Lệch khỏi số đó nhiều hay ít thì tay lái nên khác nhau thế nào?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Đuổi mãi không kịp thì so tốc độ: xe bạn phải nhanh hơn 14 cm/s. Lái bật/tắt ở 20 % thường chậm hơn mức đó.",
-      "moSauLanThu": 2
+      "noiDung": "Xe lạc ở cua thì nhìn đoạn thẳng trước cua: nó đã lắc sẵn chưa? Giảm độ nhạy tay lái hoặc tốc độ, mỗi lần **một** thứ. Xe chạy đúng vạch mà không đuổi kịp thì đo xem một giây nó đi được bao nhiêu cm. Đâm vào thùng thì xe đã thôi chạy quá muộn.",
+      "moSauLanThu": 4
     }
   ]
 }

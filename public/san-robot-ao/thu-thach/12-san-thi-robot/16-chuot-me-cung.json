@@ -635,14 +635,14 @@
     }
   ],
   "goiY": [
-    "In hoặc vẽ lại mê cung ra giấy rồi điền số từ bốn ô vàng ra ngoài. Ô xuất phát sẽ mang số mấy?",
+    "Tưởng tượng rót nước vào bốn ô vàng, mỗi giây nước lan thêm một ô. In hoặc vẽ mê cung ra giấy rồi ghi số vào từng ô như trong đề. Ô xuất phát mang số mấy?",
     {
-      "noiDung": "Ô xuất phát mang số **14**. Tô đường đi theo các số giảm dần, rồi chia thành từng đoạn thẳng: đi mấy ô, rẽ bên nào.",
-      "moSauLanThu": 1
+      "noiDung": "Tô đường đi theo các số giảm dần, rồi chia đường đó thành từng **đoạn thẳng**. Mỗi đoạn cần biết hai điều: dài mấy ô, và cuối đoạn rẽ bên nào. Hai điều đó khác nhau ở mỗi đoạn, còn việc xe làm thì giống nhau. Có cách nào chỉ dạy xe một lần không?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Tạo khối riêng **tới (ô, góc)**: đi tới 40 × ô, rồi quay phải góc. Góc âm là quay trái. Chương trình chính chỉ còn một dãy lệnh \"tới\". Đoạn đầu tiên: đi thẳng 5 ô rồi rẽ phải.",
-      "moSauLanThu": 2
+      "noiDung": "Xe đụng tường ở giữa đường? Đặt ngón tay lên bản đồ và đi theo từng dòng chương trình, xoay tờ giấy theo hướng mặt của xe. Rẽ trái hay phải là tính theo **xe**, không theo mắt bạn nhìn màn hình. Tìm đoạn đầu tiên bị sai rồi chỉ sửa đoạn đó.",
+      "moSauLanThu": 4
     }
   ]
 }

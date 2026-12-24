@@ -971,14 +971,14 @@
     }
   ],
   "goiY": [
-    "Bốn cạnh đường giống hệt nhau. Làm xong một cạnh (gặp cột, né cột, tới góc thì rẽ phải) rồi đặt vào **lặp lại 4 lần**.",
+    "Đứng dậy và đi một vòng quanh cái bàn theo chiều kim đồng hồ. Ở mỗi cạnh bàn bạn làm những việc gì? Việc nào lặp lại y hệt ở cạnh sau?",
     {
-      "noiDung": "Gặp cột: **chạy tới mãi**, **đợi đến khi** khoảng cách < 10, **dừng**. **Nếu** thấy màu đỏ thì né sang phải: phải 90, đi 24, trái 90, đi 48, trái 90, đi 24, phải 90. **Không thì** làm ngược lại, đổi trái thành phải.",
-      "moSauLanThu": 1
+      "noiDung": "Làm xong **một cạnh** đường trước. Trên một cạnh, xe gặp hai thứ làm số đo khoảng cách nhỏ đi: thứ nào tới trước, thứ nào tới sau? Gặp mỗi thứ thì xe làm gì? Vẽ đường né một cột ra giấy: né ra bao nhiêu thì cũng phải làm gì để về lại giữa đường?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Tới góc: sau khi né cột, xe lại ở giữa đường. **Chạy tới mãi**, **đợi đến khi** khoảng cách < 38 (tường ngoài), **dừng**, quay phải 90. Hết 4 lần lặp là xe về ô xuất phát.",
-      "moSauLanThu": 2
+      "noiDung": "Cạnh đầu đúng mà cạnh sau lệch dần? Sau khi né và rẽ góc, xe có còn ở **giữa đường** không? Đường rộng 100 cm: khi xe đứng giữa ngã góc, tường trước mặt phải cách bao xa? Nhớ rằng siêu âm nằm ở mũi, không nằm ở tâm xe.",
+      "moSauLanThu": 4
     }
   ]
 }

@@ -63,8 +63,8 @@
   ],
   "nguong": 50,
   "thoiGianToiDa": 90,
-  "deBai": "Thi dò line tốc độ: xe nào chạy **hết đường đua nhanh nhất** mà không lạc khỏi vạch thì thắng. Đường dài khoảng 5,6 m, có đoạn thẳng dài, cua chữ U và khúc chữ S. **Vạch ngang dày** ở cuối là đích: xe phải dừng ở đó.\n\nXe có 2 mắt dò line dưới mũi:\n\n- **Mắt giữa** nằm đúng trên **mép phải** của vạch đen. Lệch sang phải thì thấy trắng (số đo lớn), lệch sang trái thì thấy đen (số đo nhỏ).\n- **Mắt phải** nằm trên nền trắng. Chỉ ở vạch đích thì **cả hai mắt** mới cùng thấy đen.\n\nBắt đầu bằng cách lái **bật/tắt** (thấy trắng thì rẽ trái, thấy đen thì rẽ phải), rồi thử cách lái **tỉ lệ**: lệch ít lái ít, lệch nhiều lái nhiều.",
-  "nguyenLi": "**Lái bật/tắt.** Xe chỉ biết \"trắng\" hay \"đen\", nên lần nào cũng bẻ lái hết cỡ, kể cả khi chỉ lệch 1 mm. Xe đi ngoằn ngoèo quanh mép vạch.\n\n**Lái tỉ lệ.** Vùng mắt nhìn thấy là một đốm nhỏ. Khi đốm nằm nửa trên vạch, nửa trên nền thì số đo ở khoảng giữa, nên số đo cho biết xe **lệch bao nhiêu**, không chỉ lệch về bên nào. Tính:\n\n- lệch = độ sáng − 50\n- bánh trái = tốc độ − k × lệch\n- bánh phải = tốc độ + k × lệch\n\nĐi đúng mép thì lệch gần 0, hai bánh chạy gần đều. Số **k** gọi là hệ số lái: k quá nhỏ thì không kịp ôm cua, k quá lớn thì xe lại lắc như lái bật/tắt.\n\n**Vì sao không chạy hết tốc độ?** Mỗi vòng lặp máy mất một khoảng thời gian để đọc cảm biến. Xe chạy càng nhanh thì giữa hai lần đọc đi được càng xa, đến cua có thể đã trượt khỏi vạch rồi mới biết.\n\nNói với học sinh: khi đi xe đạp, lệch một chút bạn chỉ nghiêng tay lái một chút. Nếu lần nào cũng bẻ lái thật mạnh, xe sẽ loạng choạng.",
+  "deBai": "Thi dò line tốc độ: xe nào chạy **hết đường đua nhanh nhất** mà không lạc khỏi vạch thì thắng. Đường dài khoảng 5,6 m, có đoạn thẳng dài, cua chữ U và khúc chữ S. **Vạch ngang dày** ở cuối là đích: xe phải dừng ở đó.\n\nXe có 2 mắt dò line dưới mũi, chọn mắt nào trong ô nhỏ của khối đo độ sáng. Nền trắng cho số đo trên 85, vạch đen dưới 20.\n\n- **Mắt giữa** nằm đúng trên **mép phải** của vạch đen. Lệch sang phải thì thấy trắng (số đo lớn), lệch sang trái thì thấy đen (số đo nhỏ).\n- **Mắt phải** nằm trên nền trắng. Chỉ ở vạch đích thì **cả hai mắt** mới cùng thấy đen.\n\nBắt đầu bằng cách lái **bật/tắt** (thấy trắng thì rẽ trái, thấy đen thì rẽ phải), rồi thử cách lái **tỉ lệ**: lệch ít lái ít, lệch nhiều lái nhiều.",
+  "nguyenLi": "**Lái bật/tắt.** Xe chỉ biết \"trắng\" hay \"đen\", nên lần nào cũng bẻ lái hết cỡ, kể cả khi chỉ lệch 1 mm. Xe đi ngoằn ngoèo quanh mép vạch.\n\n**Lái tỉ lệ.** Vùng mắt nhìn thấy là một đốm nhỏ. Khi đốm nằm nửa trên vạch, nửa trên nền thì số đo ở khoảng giữa, nên số đo cho biết xe **lệch bao nhiêu**, không chỉ lệch về bên nào. Lấy số đang đọc so với số đo lúc đúng mép thì ra **độ lệch**. Nhân độ lệch với một số **k** thì ra phần chênh lệch cần có giữa hai bánh. Đi đúng mép thì độ lệch gần 0, hai bánh chạy gần đều. Số **k** gọi là hệ số lái: k quá nhỏ thì không kịp ôm cua, k quá lớn thì xe lại lắc như lái bật/tắt.\n\n**Vì sao không chạy hết tốc độ?** Mỗi vòng lặp máy mất một khoảng thời gian để đọc cảm biến. Xe chạy càng nhanh thì giữa hai lần đọc đi được càng xa, đến cua có thể đã trượt khỏi vạch rồi mới biết.\n\nNói với học sinh: khi đi xe đạp, lệch một chút bạn chỉ nghiêng tay lái một chút. Nếu lần nào cũng bẻ lái thật mạnh, xe sẽ loạng choạng.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -113,14 +113,14 @@
     }
   ],
   "goiY": [
-    "Làm bản bật/tắt trước: **lặp lại cho đến khi** mắt phải < 50 **và** mắt giữa < 50. Trong vòng lặp, **nếu** mắt giữa > 50 thì chạy bánh 30, 70, **không thì** chạy bánh 70, 30. Hết vòng lặp thì dừng.",
+    "Đi xe đạp dọc mép đường, lệch một chút thì bạn bẻ lái mạnh hay nhẹ? Lệch nhiều thì sao? Cho xe chạy được bằng hai kiểu bẻ lái cố định trước, rồi xem xe có lắc không.",
     {
-      "noiDung": "Đổi sang lái tỉ lệ: tạo biến **lệch**. Đầu mỗi vòng lặp, đặt lệch = độ sáng mắt giữa − 50. Bánh trái chạy (tốc độ − k × lệch), bánh phải chạy (tốc độ + k × lệch). Thử tốc độ 40, k = 0,4 trước, rồi tăng dần cả hai.",
-      "moSauLanThu": 1
+      "noiDung": "Khi mắt giữa nằm đúng mép vạch, số đo khoảng bao nhiêu? Lấy số đang đọc so với số đó, bạn được **độ lệch**, có thể dương hoặc âm. Làm sao cho độ lệch đó tự quyết định hai bánh chạy chênh nhau nhiều hay ít?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 4 khối: lặp cho đến khi (phải < 50 và giữa < 50) { đặt lệch = giữa − 50; chạy bánh (60 − 0,6 × lệch), (60 + 0,6 × lệch) }; dừng.",
-      "moSauLanThu": 2
+      "noiDung": "Xe lắc mạnh trên đoạn thẳng thì xe đang bẻ lái quá tay hay quá nhẹ? Xe văng ra ở cua thì sao? Đổi mỗi lần **một** con số: hoặc tốc độ, hoặc độ nhạy tay lái. Ghi lại thời gian từng lượt để biết đổi như vậy là hơn hay kém.",
+      "moSauLanThu": 4
     }
   ]
 }

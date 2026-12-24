@@ -207,14 +207,14 @@
     }
   ],
   "goiY": [
-    "Lấy một kiện trước: giơ lồng, đi tới (khoảng cách trừ 17 cm), hạ lồng, lùi về đúng chừng đó, giơ lồng. Xem mất bao nhiêu giây.",
+    "Đi siêu thị chỉ có 2 phút, bạn chạy tới kệ nào trước? Cho xe lấy **một** kiện rồi đọc đồng hồ: kiện đó đáng bao nhiêu điểm mỗi giây?",
     {
-      "noiDung": "Tạo khối riêng **lấy (xa)** gồm bốn lệnh: đi tới xa, hạ lồng, lùi xa, giơ lồng. Đổi hàng: quay trái 90, đi 45, quay phải 90.",
-      "moSauLanThu": 1
+      "noiDung": "Kiện nào cũng cần những động tác giống nhau, chỉ khác **một con số**. Kể ra các động tác đó và con số đó, rồi nghĩ cách dạy xe một lần để dùng cho mọi kiện. Sau đó lập bảng: kiện nào, bao nhiêu giây kể cả lúc đổi hàng, bao nhiêu điểm.",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lập bảng: kiện nào, bao nhiêu giây, bao nhiêu điểm mỗi giây. Kiện **nâu** có tỉ số thấp nhất. Bỏ nó, đi thẳng từ hàng thứ hai lên hàng thứ tư (90 cm). Tốc độ 80 % là đủ giờ. Về nhà bằng cách quay trái 90, lùi 135, quay phải 90.",
-      "moSauLanThu": 2
+      "noiDung": "Lồng úp trượt hoặc đẩy kiện ra xa? Số đo trong đề tính tới **tâm kiện hàng**, còn lồng nằm phía trước bánh xe. Cho xe chạy chậm, dừng trước khi hạ lồng và đo xem lồng còn cách kiện bao nhiêu. Hết giờ mà chưa về nhà thì trong bảng của bạn, bỏ kiện nào mất ít điểm nhất mà được nhiều giây nhất? Xe cũng không nhất thiết phải quay đầu mới về được.",
+      "moSauLanThu": 4
     }
   ]
 }

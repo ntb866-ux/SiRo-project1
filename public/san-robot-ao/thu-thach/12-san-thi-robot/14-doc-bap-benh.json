@@ -657,7 +657,7 @@
     "thoiGian"
   ],
   "thoiGianToiDa": 120,
-  "deBai": "Vượt chướng ngại: leo **dốc** lên sàn cầu, **rẽ phải** trên sàn, xuống dốc bên kia, chạy qua tấm ván **bập bênh** rồi dừng ở **ô đích** màu xanh.\n\nCầu và ván không có lan can, lệch hướng là rơi. Mỗi lần bấm Chạy, độ dốc và chỗ xuất phát lại đổi.\n\nGiữa sàn cầu có một **ô vuông đỏ**, ở ô đích cũng vậy. **Cảm biến màu** nằm dưới gầm, ngay giữa hai bánh, nên thấy đỏ là lúc xe đứng đúng chỗ.\n\nSố đo: sàn cầu cao 8 cm, dốc lên từ 7 đến 11 độ.",
+  "deBai": "Vượt chướng ngại: leo **dốc** lên sàn cầu, **rẽ phải** trên sàn, xuống dốc bên kia, chạy qua tấm ván **bập bênh** rồi dừng ở **ô đích** màu xanh.\n\nCầu và ván không có lan can, lệch hướng là rơi. Mỗi lần bấm Chạy, độ dốc và chỗ xuất phát lại đổi.\n\nCó **hai ô vuông đỏ**: một ô ở giữa sàn cầu, đánh dấu **chỗ rẽ**, một ô nằm trong **ô đích**. **Cảm biến màu** (**cổng 7**) nằm dưới gầm, ngay giữa hai bánh, nên cảm biến thấy đỏ là lúc tâm xe đang ở trên ô đó. Khối hỏi màu lúc lấy ra đang để màu đen, nhớ chọn lại.\n\nSố đo: sàn cầu cao 8 cm, dốc lên từ 7 đến 11 độ.",
   "nguyenLi": "**Lực kéo khi lên dốc.** Trọng lực P của xe tách thành hai phần: một phần ép xe vào mặt dốc (P·cos α), một phần kéo xe tụt xuống dọc theo dốc (P·sin α). Động cơ phải thắng phần kéo tụt đó. Dốc 7° thì phần này bằng 12 % trọng lượng, dốc 11° thì 19 %.\n\n**Ma sát giữ bánh không trượt.** Bánh chỉ đẩy được xe khi ma sát đủ lớn. Dốc càng đứng thì lực ép càng nhỏ, bánh càng dễ trượt.\n\n**Bập bênh là đòn bẩy.** Trước khi tới trục, trọng lượng xe đè đầu ván bên này xuống. Vừa qua trục, mô-men đổi chiều nên ván lật sang bên kia. Chạy quá nhanh thì xe lao khỏi ván khi ván chưa kịp hạ.\n\n**Vì sao phải dùng ô đỏ?** Chỗ xuất phát đổi, độ dốc cũng đổi, nên quãng đường bánh lăn tới giữa sàn cầu mỗi lần một khác.\n\nNói với học sinh: đẩy xe đạp lên dốc nặng hơn đẩy trên đường bằng, vì dốc luôn muốn kéo xe tụt lại. Đi qua bập bênh thì tới giữa ván phải đi chậm.",
   "mucTieu": [
     {
@@ -708,14 +708,14 @@
     }
   ],
   "goiY": [
-    "Chia làm hai chặng: từ chỗ xuất phát tới ô đỏ trên cầu, và từ cầu tới ô đỏ ở đích. Hai chặng giống nhau ở chỗ nào?",
+    "Chỗ xuất phát và độ dốc thay đổi mỗi lần, nên đo quãng đường không chắc. Bạn nhắm mắt đi qua sân, có tấm thảm lót ở chỗ phải rẽ. Lúc nào bạn biết để rẽ? Tấm thảm của xe là gì?",
     {
-      "noiDung": "**Chạy tới mãi**, **đợi đến khi** cảm biến màu thấy đỏ, **dừng**. Đang ở giữa sàn cầu thì **quay phải 90**.",
-      "moSauLanThu": 1
+      "noiDung": "Trên đường đi có **hai** chỗ giống hệt nhau dưới gầm xe. Tới mỗi chỗ, xe làm việc khác nhau, đó là những việc gì? Vẽ đường đi và đánh số hai chỗ đó.",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Quay xong xe vẫn đứng trên ô đỏ cũ, nên phải **đi tới 15** để ra khỏi ô rồi mới chạy tới mãi và đợi thấy đỏ lần thứ hai. Tốc độ 50 là vừa.",
-      "moSauLanThu": 2
+      "noiDung": "Xe rẽ xong rồi đứng yên luôn trên cầu? Hỏi thử: ngay lúc rẽ xong, cảm biến dưới gầm đang nhìn thấy gì? Xe có phân biệt được chỗ thứ nhất với chỗ thứ hai không? Phải làm gì để nó không nhầm? Còn nếu xe lao khỏi ván hoặc không leo nổi dốc thì xem lại tốc độ.",
+      "moSauLanThu": 4
     }
   ]
 }

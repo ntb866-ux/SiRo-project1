@@ -1103,7 +1103,7 @@
   "hienTiaDo": true,
   "thoiGianToiDa": 360,
   "deBai": "Một tòa nhà bị hư hại, bên trong là **mê cung** các hành lang. Xe cứu hộ phải tự đi từ ô xuất phát (màu bạc, góc dưới trái) tới **lối ra** (ô xanh lá). Không ai có bản đồ: mỗi lần bấm Chạy là một mê cung khác.\n\nTrong mê cung có hai loại ô đặc biệt:\n\n- **Ô hố (màu đen):** sàn bị sập. Xe **không được đi vào**, thấy ô đen phía trước thì phải lùi lại và coi như ở đó có tường.\n- **Ô xanh dương:** khu vực cần báo cáo. Khi tới giữa ô này, xe phải **dừng 5 giây**.\n\nMê cung lát gạch vuông 40 cm. Xe xuất phát ở giữa ô bạc, mũi chỉ lên. Xe có **siêu âm ở mũi** và một **cảm biến màu dưới mũi** (nhìn mặt sàn trước bánh xe khoảng 10 cm).",
-  "nguyenLi": "**Thuật toán bàn tay phải.** Trong mê cung mà các bức tường đều nối liền nhau (không có \"đảo\" tường đứng riêng), nếu luôn giữ tay phải chạm tường mà đi thì chắc chắn tới được lối ra. Với lưới ô vuông, quy tắc ở mỗi ô là: **thử rẽ phải trước**; phải bị chặn thì thử đi thẳng, rồi rẽ trái, cuối cùng mới quay lại.\n\n**Coi ô hố như tường.** Xe đi nửa ô thì cảm biến màu dưới mũi đã nhìn sang ô kế tiếp. Thấy đen thì lùi về, quay trái, và ở ô tiếp theo **không rẽ phải nữa** (bên phải lúc đó chính là cái hố). Dùng một **biến** để nhớ điều này: biến là \"ô nhớ\" mang tên, xe ghi số 1 vào khi vừa gặp hố và xoá về 0 khi đã đi tiếp.\n\n**Vì sao dùng hai cảm biến?** Siêu âm đo khoảng cách nên thấy tường, nhưng không thấy hố (hố nằm dưới sàn, không có gì dội tiếng vang). Cảm biến màu nhìn xuống thấy hố và ô màu, nhưng không biết phía trước có tường. Mỗi cảm biến bù chỗ mù của cái kia.\n\nNói với học sinh: đi trong nhà tối, bạn đưa tay phải lần theo tường. Đến chỗ rẽ thì cứ theo tay phải. Chân dò thấy bậc hụt (cái hố) thì lùi lại, coi như đó là tường.",
+  "nguyenLi": "**Thuật toán bàn tay phải.** Trong mê cung mà các bức tường đều nối liền nhau (không có \"đảo\" tường đứng riêng), nếu luôn giữ tay phải chạm tường mà đi thì chắc chắn tới được lối ra. Mê cung ở đây là lưới ô vuông, nên \"tay phải chạm tường\" trở thành một câu hỏi lặp lại ở mỗi ô: trong bốn hướng, thử hướng nào trước, hướng nào sau?\n\n**Coi ô hố như tường.** Cảm biến màu nằm trước bánh xe nên nhìn sang ô kế tiếp trước khi bánh lăn tới đó. Nhưng đi qua rồi thì xe không còn thấy cái hố nữa, trong khi hố vẫn nằm ngay cạnh. Muốn xe nhớ một điều nó không còn nhìn thấy thì dùng **biến**: biến là \"ô nhớ\" có tên, ghi số vào được và đổi lại được.\n\n**Vì sao dùng hai cảm biến?** Siêu âm đo khoảng cách nên thấy tường, nhưng không thấy hố (hố nằm dưới sàn, không có gì dội tiếng vang). Cảm biến màu nhìn xuống thấy hố và ô màu, nhưng không biết phía trước có tường. Mỗi cảm biến bù chỗ mù của cái kia.\n\nNói với học sinh: đi trong nhà tối, bạn đưa tay phải lần theo tường. Đến chỗ rẽ thì cứ theo tay phải. Chân dò thấy bậc hụt (cái hố) thì lùi lại, coi như đó là tường.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -1157,14 +1157,14 @@
     }
   ],
   "goiY": [
-    "Làm bàn tay phải trước, chưa cần lo hố: **lặp lại cho đến khi** thấy xanh lá { quay phải 90; **lặp lại cho đến khi** khoảng cách > 25 { quay trái 90 }; đi 40 }. Ở giữa ô, siêu âm đo tường sát bên cạnh khoảng 6 cm, lối mở thì trên 40 cm.",
+    "Vẽ một mê cung nhỏ ra giấy rồi đi bằng đầu bút, tưởng tượng tay phải luôn chạm tường. Tới mỗi ô, bạn thử hướng nào trước? Hướng đó bị chắn thì thử hướng nào kế tiếp?",
     {
-      "noiDung": "Thay \"đi 40\" bằng hai bước: đi 15, nhìn ô phía trước. **Nếu** thấy đen **thì** lùi 15, quay trái 90 và ghi biến `bo_qua_phai` = 1. **Không thì** đi nốt 25, và **nếu** thấy xanh dương **thì** đợi 5 giây. Đầu vòng lặp: chỉ quay phải khi `bo_qua_phai` = 0, rồi đặt lại về 0.",
-      "moSauLanThu": 1
+      "noiDung": "Cho xe đi được trong mê cung chưa kể hố trước. Sau đó mới lo ô đen: cảm biến màu nhìn trước bánh xe khoảng 10 cm, vậy xe có cần đi hết một ô mới biết ô kế tiếp là hố không? Biết rồi thì xe quay về đâu, và coi hướng đó giống như gặp cái gì?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 15 khối: đặt bo_qua_phai = 0; lặp cho đến khi thấy xanh lá { nếu bo_qua_phai = 0 thì [quay phải 90]; đặt bo_qua_phai = 0; lặp cho đến khi khoảng cách > 25 { quay trái 90 }; đi 15; nếu thấy đen thì [lùi 15; quay trái 90; đặt bo_qua_phai = 1] không thì [đi 25; nếu thấy xanh dương thì [đợi 5 giây]] }.",
-      "moSauLanThu": 2
+      "noiDung": "Xe tránh hố một lần rồi lại quay đầu vào đúng cái hố đó? Quay tránh xong và sang ô mới, cái hố đang nằm ở **bên nào** của xe? Bàn tay phải sẽ thử bên nào trước? Xe không tự nhớ được, bạn phải cho nó một chỗ để ghi nhớ, và nhớ xoá đi khi hết cần.",
+      "moSauLanThu": 4
     }
   ]
 }

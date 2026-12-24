@@ -331,7 +331,7 @@
   ],
   "hienTiaDo": false,
   "thoiGianToiDa": 180,
-  "deBai": "Trên sân có **3 cái lon** đứng rải rác. Hãy cho xe **đẩy cả ba lon qua vạch đen vào vùng gôn** màu xanh nhạt.\n\nMỗi lần bấm Chạy, các lon đứng ở chỗ khác. Hai lon luôn cách nhau ít nhất 40 cm theo chiều ngang.\n\nSố đo: xe xuất phát ở góc dưới bên trái, mũi chỉ sang phải. Vạch gôn cách đường chạy của xe 110 cm về phía trên. Xe có **siêu âm gắn bên trái** nhìn sang ngang và một **mắt dò line** ở mũi.",
+  "deBai": "Trên sân có **3 cái lon** đứng rải rác. Hãy cho xe **đẩy cả ba lon qua vạch đen vào vùng gôn** màu xanh nhạt.\n\nMỗi lần bấm Chạy, các lon đứng ở chỗ khác, nên xe phải tự dò. Lon thứ nhất là lon gần chỗ xuất phát nhất. Hai lon luôn cách nhau ít nhất 40 cm theo chiều ngang.\n\nSố đo: xe xuất phát ở góc dưới bên trái, mũi chỉ sang phải. Đi thẳng tới thì xe chạy dọc mép dưới sân, các lon và vạch gôn đều nằm bên **tay trái** của xe. Vạch gôn cách đường chạy đó 110 cm. Xe có **siêu âm gắn bên trái**, nhìn ngang về phía các lon, và một **mắt dò line** ở mũi để thấy vạch đen.",
   "nguyenLi": "**Quét có hệ thống.** Thay vì chạy lung tung, xe chạy theo một đường thẳng và nhìn sang bên. Mọi lon đều nằm phía trên đường đó, nên chắc chắn không sót.\n\n**Chùm siêu âm rộng dần.** Âm thanh loe ra khoảng 15° nên siêu âm báo có lon **trước khi** lon nằm ngay bên cạnh. Vì vậy xe cần đi thêm vài cm rồi mới quay, để mũi xe thẳng hàng với lon.\n\n**Đẩy trúng giữa.** Lực đẩy đi qua trọng tâm thì lon trượt thẳng, lệch sang bên thì lon xoay và trượt khỏi mũi xe. Ma sát của sàn cản lon lại, nên khi xe dừng thì lon cũng dừng gần như ngay.\n\n**Ngưỡng khoảng cách.** Lon cách đường chạy dưới 55 cm, lon đã vào gôn thì cách xa hơn 100 cm. Chọn ngưỡng ở giữa thì xe không đẩy lại lon cũ.\n\nNói với học sinh: nhặt rác trên sân trường, bạn đi dọc hàng rào và nhìn sang một bên. Thấy rác thì bước vào nhặt, rồi quay lại đúng chỗ cũ đi tiếp.",
   "mucTieu": [
     {
@@ -404,14 +404,14 @@
     }
   ],
   "goiY": [
-    "Làm một lon trước: **chạy tới mãi**, **đợi đến khi** khoảng cách < 60, **dừng**, rồi quay trái 90 xem mũi xe đã thẳng hàng với lon chưa.",
+    "Nhặt rác trên sân trường, bạn đi dọc hàng rào và chỉ nhìn sang một bên. Vì sao cách đó không bỏ sót? Mắt nhìn sang bên của xe là cảm biến nào?",
     {
-      "noiDung": "Sau khi siêu âm thấy lon, **đi tới 11 cm** nữa thì mũi xe mới thẳng hàng. Quay trái 90, **chạy tới mãi**, **đợi đến khi** độ sáng giữa < 50 (vạch gôn), **dừng**. Lon nằm trước mũi xe nên lúc này đã qua vạch.",
-      "moSauLanThu": 1
+      "noiDung": "Lo cho **một lon** trước. Xe đi ngang, thấy lon thì phải quay về phía lon rồi đẩy tới đâu thì thôi? Muốn làm tiếp lon thứ hai theo đúng cách đó, xe phải đang ở đâu và quay mặt về hướng nào khi xong lon thứ nhất?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Về lại đường cũ: lùi 97, quay phải 90. Đặt tất cả vào **lặp lại 3 lần** là xong cả ba lon.",
-      "moSauLanThu": 2
+      "noiDung": "Lon trượt khỏi mũi xe? Siêu âm báo có lon **trước khi** lon nằm ngay bên cạnh, nên vừa thấy đã quay thì mũi xe lệch. Tắt phần đẩy đi, cho xe dừng sau khi quay rồi nhìn từ trên xuống: mũi còn lệch bao nhiêu cm? Lon thứ hai sai mà lon đầu đúng thì đo xem xe lùi về có đúng đường cũ không.",
+      "moSauLanThu": 4
     }
   ]
 }

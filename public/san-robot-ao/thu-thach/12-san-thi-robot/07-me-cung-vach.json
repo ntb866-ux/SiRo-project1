@@ -1229,8 +1229,8 @@
     }
   ],
   "thoiGianToiDa": 300,
-  "deBai": "Mê cung này không có tường. Đường đi là **vạch đen** trên nền trắng, có ngã rẽ và ngõ cụt. Hãy cho xe đi theo vạch tới **ô đỏ** rồi dừng.\n\nMỗi lần bấm Chạy là một mê cung khác, nên không học thuộc đường được: xe phải tự dò.\n\nSố đo: vạch nằm trên lưới ô vuông, hai nút liền nhau cách nhau **40 cm**. Mọi ngã rẽ đều vuông góc. Xe xuất phát ngay trên một nút, mũi chỉ lên.\n\nXe có một **mắt dò line** ở giữa mũi, cách trục bánh khoảng 12 cm, và một **cảm biến màu** dưới gầm (cổng 7).",
-  "nguyenLi": "**Bám tay trái.** Nếu mê cung không có vòng kín, chỉ cần ở mỗi ngã rẽ luôn thử theo thứ tự **trái, thẳng, phải, quay lại** thì chắc chắn tới đích. Xe sẽ đi vào vài ngõ cụt, nhưng mỗi đoạn đường đi nhiều nhất hai lần: một lần vào, một lần ra.\n\n**Nhìn trước khi đi.** Mắt dò line nằm trước trục bánh 12 cm. Khi xe đứng trên một nút và quay về hướng nào, mắt soi đúng chỗ bắt đầu của nhánh đường hướng đó: thấy đen là có đường, thấy trắng là không có.\n\n**Vì sao chỉ cần quay phải để thử tiếp?** Quay trái một lần để nhìn bên trái. Không có đường thì quay phải 90°, xe lại nhìn thẳng. Vẫn không có thì quay phải nữa để nhìn bên phải, rồi cuối cùng là quay lại. Một vòng lặp là đủ cho cả bốn hướng.\n\nNói với học sinh: vào mê cung, đặt tay trái lên tường và đi không nhấc tay ra. Có thể đi hơi xa, nhưng sẽ không bao giờ bị lạc.",
+  "deBai": "Mê cung này không có tường. Đường đi là **vạch đen** trên nền trắng, có ngã rẽ và ngõ cụt. Hãy cho xe đi theo vạch tới **ô đỏ** rồi dừng.\n\nMỗi lần bấm Chạy là một mê cung khác, nên không học thuộc đường được: xe phải tự dò.\n\nSố đo: vạch nằm trên lưới ô vuông, hai nút liền nhau cách nhau **40 cm**. Mọi ngã rẽ đều vuông góc. Xe xuất phát ngay trên một nút, mũi chỉ lên.\n\nXe có một **mắt dò line** ở giữa mũi, cách trục bánh khoảng 12 cm, và một **cảm biến màu** dưới gầm (**cổng 7**). Khối hỏi màu lúc lấy ra đang trỏ vào mắt dò line và màu đen: muốn tìm ô đỏ thì chọn lại cả cổng lẫn màu. Vạch đen cho mắt dò line số đo nhỏ, nền trắng cho số lớn.",
+  "nguyenLi": "**Bám tay trái.** Nếu mê cung không có vòng kín, chỉ cần ở mỗi ngã rẽ luôn ưu tiên **cùng một bên** thì chắc chắn tới đích. Xe sẽ đi vào vài ngõ cụt, nhưng mỗi đoạn đường đi nhiều nhất hai lần: một lần vào, một lần ra.\n\n**Nhìn trước khi đi.** Mắt dò line nằm trước trục bánh 12 cm. Khi xe đứng trên một nút và quay mặt về hướng nào, mắt soi đúng chỗ bắt đầu của nhánh đường hướng đó. Mắt không thấy được các hướng khác.\n\nNói với học sinh: vào mê cung, đặt tay trái lên tường và đi không nhấc tay ra. Có thể đi hơi xa, nhưng sẽ không bao giờ bị lạc.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -1271,14 +1271,14 @@
     }
   ],
   "goiY": [
-    "Lấy bút vẽ một mê cung nhỏ ra giấy, đi thử bằng ngón tay theo luật: trái, thẳng, phải, quay lại.",
+    "Vẽ một mê cung vạch nhỏ ra giấy rồi đi bằng ngón tay theo một luật duy nhất: ở mỗi ngã rẽ luôn ưu tiên cùng một bên. Bạn có tới đích không? Gặp ngõ cụt thì luật đó đưa bạn đi đâu?",
     {
-      "noiDung": "Đứng ở mỗi nút, làm ba việc: quay trái 90; **lặp lại cho đến khi** mắt giữa thấy đen thì quay phải 90; đi tới 40 cm sang nút kế tiếp.",
-      "moSauLanThu": 1
+      "noiDung": "Đứng ở một nút, mắt ở mũi chỉ nhìn thấy **hướng đang quay mặt tới**. Muốn biết hướng ưu tiên có đường không thì xe phải làm gì trước? Không có đường thì làm gì tiếp, và có thể phải làm việc đó mấy lần?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 6 khối: lặp cho đến khi cảm biến màu thấy đỏ { quay trái 90; lặp cho đến khi (độ sáng giữa < 50) { quay phải 90 }; đi tới 40 }; dừng.",
-      "moSauLanThu": 2
+      "noiDung": "Xe bỏ qua một ngã rẽ hoặc quay mãi một chỗ? Cho xe dừng lại sau mỗi lần quay và nhìn số đo của mắt: có vạch là số nhỏ hay số lớn? Còn nếu xe lệch dần khỏi nút thì so quãng xe đi mỗi lần với khoảng cách hai nút trong đề. Ô đỏ phải do **cảm biến màu dưới gầm** nhìn, không phải mắt dò line.",
+      "moSauLanThu": 4
     }
   ]
 }

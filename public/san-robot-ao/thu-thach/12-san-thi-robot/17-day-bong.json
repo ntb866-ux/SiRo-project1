@@ -650,7 +650,7 @@
   ],
   "hienTiaDo": false,
   "thoiGianToiDa": 180,
-  "deBai": "Dọn sân nhà: đẩy **bóng vàng** qua vạch đen sang sân bạn, còn **bóng xanh** thì để yên.\n\n- Mỗi bóng vàng sang sân bạn: **+1 điểm**.\n- Mỗi bóng xanh lọt sang sân bạn: **−2 điểm**.\n\nMỗi lần bấm Chạy, thứ tự màu của bốn quả bóng lại đổi. Xe không được chạy sang sân bạn.\n\nSố đo: bốn quả bóng nằm trên bốn làn, cách nhau **40 cm**. Xe đang đứng ở làn ngoài cùng bên trái. Từ chỗ xuất phát đi tới 20 cm là mũi xe sát bóng, chưa chạm. Xe có **cảm biến màu nhìn xa** và một **mắt dò line** ở mũi.",
+  "deBai": "Dọn sân nhà: đẩy **bóng vàng** qua vạch đen sang sân bạn, còn **bóng xanh** thì để yên.\n\n- Mỗi bóng vàng sang sân bạn: **+1 điểm**.\n- Mỗi bóng xanh lọt sang sân bạn: **−2 điểm**.\n\nMỗi lần bấm Chạy, thứ tự màu của bốn quả bóng lại đổi. Xe không được chạy sang sân bạn.\n\nSố đo: bốn quả bóng nằm trên bốn làn, cách nhau **40 cm**. Xe đang đứng ở làn ngoài cùng bên trái. Từ chỗ xuất phát đi tới 20 cm là mũi xe sát bóng, chưa chạm. Vạch đen nằm ngang trước mặt cả bốn làn, cách hàng xuất phát khoảng 100 cm. Xe có **cảm biến màu nhìn xa** ở mũi (**cổng 2**) để nhìn bóng và một **mắt dò line** dưới mũi để thấy vạch. Khối hỏi màu lúc lấy ra đang trỏ vào mắt dò line và màu đen, nhớ chọn lại cả cổng lẫn màu.",
   "nguyenLi": "**Biết việc nào không nên làm.** Đẩy bừa cả bốn quả thì bóng xanh trừ mất nhiều điểm hơn phần được. Xe phải **nhận biết trước, hành động sau**: tới gần, nhìn màu, rồi mới quyết định đẩy hay bỏ qua.\n\n**Bóng tự lăn tiếp.** Xe dừng ở vạch, bóng vẫn giữ vận tốc theo quán tính và lăn sang sân bạn. Bóng chậm dần vì ma sát lăn và lực cản.\n\n**Làm lại từ cùng một chỗ.** Đẩy hay không đẩy thì xe cũng lùi về đúng hàng xuất phát. Nhờ vậy một vòng lặp dùng được cho cả bốn làn.\n\nNói với học sinh: dọn phòng thì phải nhìn xem món nào là rác, món nào còn dùng, rồi mới bỏ đi.",
   "mucTieu": [
     {
@@ -767,14 +767,14 @@
     }
   ],
   "goiY": [
-    "Làm một làn trước: chạy tới gần bóng, dừng, nhìn màu. Nếu là vàng thì làm gì? Nếu không thì làm gì?",
+    "Dọn phòng, bạn nhìn từng món rồi mới quyết định bỏ hay giữ. Xe phải tới gần đến đâu mới nhìn rõ màu quả bóng? Đề đã cho con số đó.",
     {
-      "noiDung": "Đi tới 20. **Nếu** thấy vàng: chạy tiếp tới khi mắt dò line thấy vạch đen, dừng, lùi 88. **Không thì** lùi 20. Cả hai trường hợp xe đều về đúng hàng xuất phát.",
-      "moSauLanThu": 1
+      "noiDung": "Lo cho **một làn** trước. Bóng vàng thì xe làm gì, bóng xanh thì xe làm gì? Dù làm việc nào, trước khi sang làn bên cạnh xe cũng nên đứng ở đâu và quay mặt về hướng nào, để cách làm cũ dùng lại được cho làn sau?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Sang làn kế tiếp: quay phải 90, đi 40, quay trái 90. Đặt tất cả vào **lặp lại 4 lần**. Cuối chương trình **đợi 2 giây** cho bóng cuối cùng lăn xong.",
-      "moSauLanThu": 2
+      "noiDung": "Làn đầu đúng mà làn sau lệch? Có hai trường hợp nên có hai quãng lùi khác nhau. Trường hợp đẩy bóng, xe đã đi một đoạn không đo trước: cho xe dừng ở vạch rồi đọc xem nó cách hàng xuất phát bao nhiêu. Bóng cuối chưa sang kịp thì xem chương trình kết thúc có sớm quá không.",
+      "moSauLanThu": 4
     }
   ]
 }
