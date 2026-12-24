@@ -488,6 +488,12 @@
       "loai": "dungTrongVung",
       "vung": "dich",
       "moTa": "Dừng trong vòng tròn xanh ở cuối cầu"
+    },
+    {
+      "loai": "dungKhoi",
+      "khoi": "sra_goc_quay",
+      "tenKhoi": "góc quay đo bởi con quay",
+      "moTa": "Dùng góc quay của con quay để ngắm giữa tường"
     }
   ],
   "sao": [
@@ -495,13 +501,8 @@
       "moTa": "Qua cầu và dừng trong vòng tròn xanh"
     },
     {
-      "moTa": "Dùng góc quay của con quay, không chạm tường",
+      "moTa": "Không chạm tường",
       "dieuKien": [
-        {
-          "loai": "dungKhoi",
-          "khoi": "sra_goc_quay",
-          "tenKhoi": "góc quay đo bởi con quay"
-        },
         {
           "loai": "khongChamTuong"
         }

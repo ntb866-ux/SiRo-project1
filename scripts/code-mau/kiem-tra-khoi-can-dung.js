@@ -28,6 +28,8 @@ const chon = process.argv.slice(2).length ? process.argv.slice(2)
     await page.waitForFunction(() => window.SRA && SRA.daSanSang && document.querySelector('.sra-code-mau'), null, { timeout: 90000 });
     await page.evaluate(() => { $('.dialogScreen').remove(); });
     await page.waitForTimeout(700);
+    const soBien = await page.evaluate(() => [blockly.workspace, blockly.displayedWorkspace].map((w) => w.getAllVariables().length));
+    if (soBien[0] != soBien[1]) sai.push('vẽ mục để sót biến: ' + soBien);
     const demKhoi = () => page.evaluate(() => [blockly.workspace, blockly.displayedWorkspace].map((w) => w.getAllBlocks(false).filter((b) => !b.isShadow()).length));
     const nhom = await page.evaluate(() => $('.sra-khoi-can-dung h3').get().map((h) => h.textContent + ': ' +
       $(h).next().find('button').get().map((b) => b.getAttribute('aria-label').replace(/^[^:]*: /, '')).join(' | ')));
