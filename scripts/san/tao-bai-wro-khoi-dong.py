@@ -27,7 +27,7 @@ def luu(so, ten, san, bai, mau):
 
 # ---------- Tập 1. Lấy một vật, thả một vật ----------
 def chau_cay():
-    san, YX, YC, YN = 'wro-tap-chau-cay', -60, 30, -10      # ô nắng nằm giữa xe và chậu: phải trùm lồng rồi lùi, húc chậu tới không qua được
+    san, YX, YC, YN = 'wro-tap-chau-cay', -60, 27, -13      # ô nắng nằm giữa xe và chậu: phải trùm lồng rồi lùi, húc chậu tới không qua được
     v = Ve(110, 170, (238, 236, 228))
     v.hop(0, 0, 26, 170, (222, 222, 224))
     v.hop(0, YC, 12, 12, (150, 120, 90))
@@ -40,10 +40,12 @@ def chau_cay():
         'viTriBatDau': {'x': 0, 'y': YX, 'goc': 0}, 'vatThe': [chau],
         'vung': {'nang': vung(0, YN, 20, ten='ô nắng', tenEn='sunny square', an=True), 'cho': vung(0, YX, 14, ten='chỗ xuất phát', tenEn='start', an=True)},
         'hienTiaDo': False, 'soDo': ['tien', 'thoiGian'],
-        'deBai': 'Chậu cây đang ở trong bóng râm. Hãy đưa nó tới **ô nắng** màu vàng rồi để nó lại đó.\n\n'
+        'deBai': 'Chậu cây đang ở trong bóng râm. Hãy kéo nó **ngược về phía xe**, tới **ô nắng** màu vàng rồi để nó lại đó.\n\n'
                  'Bài này tập **một việc**: lấy một vật và thả một vật. Mọi thứ nằm trên một đường thẳng, xe không cần quay.\n\n'
-                 '**Số đo**: lúc xuất phát, **trục hai bánh** xe cách tâm chậu cây **90 cm**. Ô nắng nằm trên đường xe đi tới chậu, tâm ô nắng cách tâm chậu cây **40 cm**. Số cm xe đi cũng tính ở trục hai bánh.\n\n'
-                 'Xe có **cánh tay mang lồng**, động cơ cổng **C**: góc **80** là giơ, góc **0** là hạ. Tâm lồng ở trước trục bánh **17 cm**. Lúc xuất phát lồng đang **hạ**. Tới gần vật thì lồng phải đang **giơ**. Vật nằm ngay dưới lồng thì **hạ** xuống, vật sẽ đi theo xe. Tới nơi thì **giơ** lên để vật ở lại.',
+                 '**Số đo**: lúc xuất phát, **lồng** ở mũi xe cách chậu cây **70 cm**. Ô nắng nằm giữa xe và chậu cây, cách chậu cây **40 cm**. Xe đi bao nhiêu thì lồng đi bấy nhiêu.\n\n'
+                 'Xe có **cánh tay mang lồng**, động cơ cổng **C**: góc **80** là giơ, góc **0** là hạ. Lồng dùng như cái cốc úp lên viên bi:\n\n'
+                 '**Lồng giơ**: xe đi qua phía trên vật, không đụng vật. **Lồng hạ khi vật nằm ngay dưới**: vật bị nhốt trong lồng, xe đi đâu vật theo đó. **Lồng hạ mà chưa có vật**: đi tới thì chỉ húc vật ra xa hơn.\n\n'
+                 'Lúc xuất phát, lồng đang **hạ**.',
         'nguyenLi': '**Hai điểm trên cùng một chiếc xe.** Trục bánh và lồng gắn cứng vào nhau, nên lúc nào cũng cách nhau đúng một quãng. Xe đi thẳng bao nhiêu thì mọi điểm trên xe đi bấy nhiêu, đó là **chuyển động tịnh tiến**.\n\n'
                     '**Lồng làm chậu đi theo thế nào?** Lồng không nhấc chậu lên. Thành lồng chạm vào chậu và **đẩy** nó, thắng **lực ma sát** của mặt sàn. Lồng giơ lên thì không còn gì đẩy, ma sát giữ chậu đứng yên.\n\n'
                     'Nói với học sinh: úp cái cốc lên viên bi rồi trượt cốc trên bàn, bi đi theo cốc. Nhấc cốc lên thì bi ở lại. Cốc úp sẵn xuống bàn rồi mới tới gần thì chỉ húc bi văng ra.',
@@ -54,14 +56,14 @@ def chau_cay():
             {'moTa': 'Về chỗ xuất phát, tối đa 7 khối', 'dieuKien': [{'loai': 'dungTrongVung', 'vung': 'cho'}, W.khoi_toi_da(7)]},
         ],
         'goiY': ba_muc('Lấy cái cốc và viên bi ra thử: muốn úp được cốc lên bi thì lúc đưa cốc tới gần, cốc phải ở trên cao hay sát mặt bàn? Cái lồng của xe lúc xuất phát đang ở đâu?',
-                       'Vẽ một đường thẳng ra giấy, chấm chỗ trục bánh, chỗ tâm lồng, chỗ ô nắng và chỗ chậu cây lúc xuất phát. Từ **lồng** tới chậu còn bao xa? Khi lồng đã chụp chậu rồi thì hai thứ đi cùng nhau, vậy phải đi về phía nào, bao xa?',
+                       'Vẽ một đường thẳng ra giấy, chấm chỗ cái lồng, chỗ ô nắng và chỗ chậu cây lúc xuất phát. Lồng phải ở đúng chỗ nào thì mới hạ xuống được? Khi lồng đã chụp chậu rồi thì hai thứ đi cùng nhau, vậy phải đi về phía nào, bao xa?',
                        'Cho xe dừng ngay trước khi chụp rồi nhìn từ trên xuống: chậu nằm giữa lồng, còn ở phía trước, hay đã lọt ra sau? Chậu bị húc đi thì lồng đang ở quá thấp. Chậu vượt qua ô nắng rồi theo xe về luôn thì xe quên làm việc gì khi tới nơi?'),
         'thoiGianToiDa': 90,
     }, {
         'tenXe': 'Xe mang lồng', 'giaiThichXe': 'Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C.',
         'xe': W.xe_long('#15803d'),
-        'chuongTrinh': [GIO, ['di', 73], HA, ['lui', 40], GIO, ['lui', 33]],
-        'giaiThichCode': 'Từ lồng tới chậu là 90 − 17 = 73 cm. Chụp xong thì lùi 40 cm là chậu vào ô nắng. Thả rồi lùi thêm 73 − 40 = 33 cm là về chỗ cũ.',
+        'chuongTrinh': [GIO, ['di', 70], HA, ['lui', 40], GIO, ['lui', 30]],
+        'giaiThichCode': 'Giơ lồng rồi đi 70 cm thì lồng ở ngay trên chậu. Chụp xong thì lùi 40 cm là chậu vào ô nắng. Thả rồi lùi thêm 70 − 40 = 30 cm là về chỗ cũ.',
         'sao': 3,
     })
 
@@ -87,7 +89,7 @@ def buu_kien():
         'deBai': 'Trước mặt xe có **một bưu kiện**. Bưu kiện **đỏ** thì đưa tới **ô đỏ** ở phía trước. Bưu kiện **xanh dương** thì đưa về **ô xanh dương** ở phía sau xe.\n\n'
                  'Mỗi lần bấm Chạy, màu bưu kiện có thể **khác lần trước**. Cùng một chương trình phải làm đúng với cả hai màu, nên hãy chạy vài lần để thử.\n\n'
                  '**Số đo** (tính từ **trục hai bánh** lúc xuất phát): bưu kiện ở phía trước **50 cm**, tâm ô đỏ ở phía trước **90 cm**, tâm ô xanh dương ở phía sau **55 cm**.\n\n'
-                 'Xe mang lồng như bài trước (cổng **C**: 80 là giơ, 0 là hạ; tâm lồng ở trước trục bánh **17 cm**; lúc xuất phát lồng đang hạ). Đầu tay có thêm **cảm biến màu** nhìn về phía trước. Nó chỉ thấy rõ màu khi bưu kiện cách trục bánh **26 cm**, đứng xa quá thì không nhận ra màu nào.',
+                 'Xe mang lồng như bài trước (cổng **C**: 80 là giơ, 0 là hạ; lúc xuất phát lồng đang hạ). Lồng không nằm ở trục bánh mà ở **phía trước** trục bánh **17 cm**, nên lồng luôn tới nơi sớm hơn trục bánh 17 cm. Đầu tay có thêm **cảm biến màu** nhìn về phía trước. Nó chỉ thấy rõ màu khi bưu kiện cách trục bánh **26 cm**, đứng xa quá thì không nhận ra màu nào.',
         'nguyenLi': '**Vì sao phải tới gần mới biết màu?** Cảm biến chiếu ánh sáng ra rồi đo phần dội về. Vật đỏ **phản xạ** nhiều ánh sáng đỏ, vật xanh dương phản xạ nhiều ánh sáng xanh. Ở xa, chùm sáng loe rộng, phần lớn chiếu vào nền chứ không vào vật, nên cảm biến đo lẫn màu của nền.\n\n'
                     '**Biết rồi mới quyết định.** Xe chỉ biết màu vào đúng lúc nó hỏi cảm biến. Hỏi khi còn xa thì câu trả lời sai, và chương trình đi theo câu trả lời sai đó.\n\n'
                     'Nói với học sinh: nhận thư thì đọc địa chỉ trước rồi mới chọn đường đi. Đứng cách phong bì mười bước thì chưa đọc được chữ.',

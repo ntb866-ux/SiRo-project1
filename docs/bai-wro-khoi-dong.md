@@ -11,7 +11,7 @@ Sinh bài: `python3 scripts/san/tao-bai-wro-khoi-dong.py`, rồi `python3 script
 
 ## Đưa chậu cây ra nắng
 
-**Đáp án (6 khối).** Giơ lồng, đi 73, hạ lồng, lùi 40, giơ lồng, lùi 33. Số 73 là 90 − 17. Ô nắng nằm giữa xe và chậu cây, nên chỉ húc chậu tới thì không qua được.
+**Đáp án (6 khối).** Giơ lồng, đi 70, hạ lồng, lùi 40, giơ lồng, lùi 30. Số đo tính sẵn từ lồng để tập riêng ba lúc giơ, hạ, giơ; phép trừ 17 cm để dành cho bài sau. Ô nắng nằm giữa xe và chậu cây, nên chỉ húc chậu tới thì không qua được.
 
 **Từ nguyên.** *Ma sát* là 摩擦: 摩 (*ma*) là xoa, 擦 (*sát*) là chà. Tiếng Anh *friction* từ tiếng Latin *fricare* "chà xát".
 
@@ -20,12 +20,12 @@ Sinh bài: `python3 scripts/san/tao-bai-wro-khoi-dong.py`, rồi `python3 script
 | Học sinh làm | Kết quả |
 |---|---|
 | Quên giơ lồng lúc đầu | 0 sao: lồng húc chậu đi |
-| Đi 90 cm, quên trừ 17 | 0 sao |
+| Đi quá chậu cây rồi mới hạ lồng | 0 sao |
 | Thả chậu rồi đứng luôn | 1 sao |
 
 ## Bưu kiện đi đường nào?
 
-**Đáp án (15 khối).** Giơ lồng, đi 24; nếu thấy đỏ { đi 9, hạ lồng, đi 40, giơ lồng, lùi 73 } không thì { đi 9, hạ lồng, lùi 33, phải 180, đi 38, giơ lồng, lùi 38 }.
+**Đáp án (15 khối).** Giơ lồng, đi 24 (bưu kiện cách trục bánh 50 cm, thấy rõ màu ở 26 cm); nếu thấy đỏ { đi 9, hạ lồng, đi 40, giơ lồng, lùi 73 } không thì { đi 9, hạ lồng, lùi 33, phải 180, đi 38, giơ lồng, lùi 38 }.
 
 **Từ nguyên.** *Phản xạ* là 反射: 反 (*phản*) là ngược lại, 射 (*xạ*) là bắn. Tiếng Anh *reflection* từ tiếng Latin *re-* "trở lại" + *flectere* "bẻ cong".
 
