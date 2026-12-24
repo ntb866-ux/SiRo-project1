@@ -67,8 +67,8 @@
       "mau": "#c2410c"
     }
   },
-  "deBai": "Trên sân có hình mẫu một **ngôi nhà**: thân nhà là hình vuông, mái là **tam giác đều**. Mọi cạnh đều dài **75 cm** (3 ô).\n\nRobot đứng ở góc nhà dưới bên trái (**C2**), nhìn lên trên. Hãy vẽ cả 5 cạnh ngoài của ngôi nhà bằng một nét liền, rẽ phải ở mỗi góc, rồi về chỗ xuất phát.\n\nĐề không cho sẵn góc quay. Bạn phải tự đọc hình: mỗi góc của ngôi nhà là bao nhiêu độ, robot phải quay bao nhiêu độ?",
-  "nguyenLi": "Ở mỗi góc robot quay **góc ngoài** = 180° − góc trong của hình:\n- chân mái (góc trong 90° + 60° = 150°): quay **30°**,\n- đỉnh mái (góc trong 60°): quay **120°**,\n- hai góc dưới (góc trong 90°): quay **90°**.\n\nCác lần quay không bằng nhau, nhưng cộng lại: 30° + 120° + 30° + 90° + 90° = **360°**. Quy tắc tổng góc ngoài bằng 360° đúng với mọi đa giác lồi, kể cả đa giác không đều. Đây là cách tự kiểm tra chương trình trước khi chạy.\n\nNói với học sinh: hình gì cũng vậy, đi hết một vòng quanh nó và về chỗ cũ thì bạn đã xoay người đúng một vòng.",
+  "deBai": "Trên sân có hình mẫu một **ngôi nhà**: thân nhà là hình vuông, mái là **tam giác đều**. Mọi cạnh đều dài **75 cm** (3 ô).\n\nRobot đứng ở góc nhà dưới bên trái (**C2**), nhìn lên trên. Hãy vẽ cả 5 cạnh ngoài của ngôi nhà bằng một nét liền, rẽ phải ở mỗi góc, rồi về chỗ xuất phát.\n\nĐề không cho sẵn góc quay. Hãy vẽ lại ngôi nhà ra giấy: góc của hình vuông và của tam giác đều thì bạn đã biết. Nhớ rằng góc **của hình** và góc **robot xoay** là hai số khác nhau, và ở mỗi góc nhà robot có thể xoay một số độ khác.",
+  "nguyenLi": "Ở mỗi góc, robot quay một **góc ngoài**, là góc ghép với góc trong của hình thành góc bẹt 180°. Góc trong càng lớn thì robot quay càng ít. Ở chỗ tường gặp mái, góc trong gồm góc của hình vuông ghép với góc của tam giác đều nên rất rộng, robot chỉ hơi nghiêng đi. Ở đỉnh mái, góc trong nhọn nên robot phải quay nhiều.\n\nCác lần quay không bằng nhau, nhưng đi hết hình thì cộng lại vẫn được **360°**. Quy tắc này đúng với mọi đa giác lồi, kể cả đa giác không đều. Đây là cách tự kiểm tra chương trình trước khi chạy.\n\nNói với học sinh: hình gì cũng vậy, đi hết một vòng quanh nó và về chỗ cũ thì bạn đã xoay người đúng một vòng.",
   "mucTieu": [
     {
       "loai": "veGiongMau",
@@ -111,14 +111,14 @@
     }
   ],
   "goiY": [
-    "Đặt thước đo góc lên hình trên màn hình (hoặc vẽ lại ra giấy). Góc ở chân mái gồm góc vuông của thân nhà cộng góc của tam giác đều.",
+    "Góc của hình vuông là bao nhiêu độ, của tam giác đều là bao nhiêu độ? Ở chỗ tường gặp mái, hai góc đó nằm sát nhau.",
     {
-      "noiDung": "Góc trong ở chân mái là 90° + 60° = 150°, nên robot quay 180° − 150° = 30°. Ở đỉnh mái góc trong là 60°: robot quay bao nhiêu?",
-      "moSauLanThu": 1
+      "noiDung": "Đi hết bức tường, robot đang nhìn thẳng lên trên. Nó phải xoay nhiều hay ít để nhìn dọc theo mái? Ở đỉnh mái thì sao? Đặt thước đo góc lên hình vẽ và đo phần robot **xoay thêm**, không đo góc của ngôi nhà.",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **hạ bút**, đi 75, quay phải 30, đi 75, quay phải 120, đi 75, quay phải 30, đi 75, quay phải 90, đi 75, quay phải 90. Cộng các góc: 30 + 120 + 30 + 90 + 90 = 360.",
-      "moSauLanThu": 2
+      "noiDung": "Nét vẽ rời khỏi hình mẫu ở góc nào **đầu tiên**? Chỉ sửa góc đó rồi chạy lại, vì sai một góc thì mọi cạnh sau đều lệch. Tự kiểm: cộng mọi lần xoay, kể cả lần cuối ở chỗ xuất phát, phải được đúng một vòng 360°.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

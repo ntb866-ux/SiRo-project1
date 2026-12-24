@@ -326,7 +326,7 @@
     }
   },
   "deBai": "Các hình trước đều có góc nhọn. Lần này robot phải vẽ một **đường tròn** bán kính **40 cm**, tâm ở giữa sân. Robot đứng ở mép trái đường tròn, nhìn lên trên, và phải **vừa đi vừa rẽ phải**.\n\nKhối \"đi … cm\" và \"quay … độ\" không làm được điều đó. Hãy dùng khối **chạy bánh trái … bánh phải …** với hai tốc độ khác nhau. Khoảng cách giữa hai bánh xe là **11,4 cm**. Hãy **tính** tỉ số hai tốc độ, đừng dò mò.",
-  "nguyenLi": "Khi xe đi theo cung tròn, hai bánh vẽ hai đường tròn **cùng tâm**. Bánh ngoài (trái) có bán kính R + d/2 = 40 + 5,7 = 45,7 cm, bánh trong (phải) có bán kính R − d/2 = 34,3 cm. Hai bánh quay hết vòng trong **cùng thời gian**, tức là cùng tốc độ góc ω, mà v = ω·r, nên\n\n**v trái : v phải = 45,7 : 34,3 ≈ 1,33 = 4 : 3**.\n\nChọn 60 % và 45 % là đúng tỉ số này. Chọn 40 % và 30 % cũng cho cùng đường tròn, chỉ chậm hơn: **tỉ số** quyết định bán kính, **độ lớn** quyết định thời gian. Hai bánh bằng nhau thì R lớn vô hạn (đi thẳng); một bánh đứng yên thì R = d/2.\n\nĐi hết đường tròn thì thân xe cũng quay đúng 360°, nên con quay cho biết lúc nào dừng.\n\nNói với học sinh: hai bạn nắm hai đầu cây gậy và đi vòng quanh cột cờ. Bạn ở ngoài phải bước nhanh hơn thì gậy mới luôn thẳng hướng cột. Xe đi vòng cũng vậy, bánh ngoài phải chạy nhanh hơn.",
+  "nguyenLi": "Khi xe đi theo cung tròn, hai bánh vẽ hai đường tròn **cùng tâm**. Gọi R là bán kính đường bút vẽ, d là khoảng cách hai bánh, thì bánh ngoài chạy trên bán kính R + d/2, bánh trong trên bán kính R − d/2. Hai bánh quay hết vòng trong **cùng thời gian**, tức là cùng tốc độ góc ω, mà v = ω·r, nên tốc độ hai bánh **tỉ lệ với hai bán kính** đó.\n\nVí dụ một xe khác có d = 10 cm chạy vòng R = 20 cm: hai bán kính là 25 cm và 15 cm, tỉ số tốc độ 5 : 3. Chọn 50 % và 30 % hay 25 % và 15 % đều ra cùng một đường tròn: **tỉ số** quyết định bán kính, **độ lớn** quyết định thời gian. Hai bánh bằng nhau thì R lớn vô hạn (đi thẳng); một bánh đứng yên thì R = d/2.\n\nĐi hết đường tròn thì thân xe cũng quay đúng 360°, nên con quay cho biết lúc nào dừng.\n\nNói với học sinh: hai bạn nắm hai đầu cây gậy và đi vòng quanh cột cờ. Bạn ở ngoài phải bước nhanh hơn thì gậy mới luôn thẳng hướng cột. Xe đi vòng cũng vậy, bánh ngoài phải chạy nhanh hơn.",
   "mucTieu": [
     {
       "loai": "veGiongMau",
@@ -366,14 +366,14 @@
     }
   ],
   "goiY": [
-    "Vẽ hai đường tròn cùng tâm: một của bánh trái, một của bánh phải. Đường nào dài hơn?",
+    "Vẽ hai đường tròn cùng tâm: một của bánh trái, một của bánh phải. Bút nằm chính giữa hai bánh. Đường của bánh nào dài hơn?",
     {
-      "noiDung": "Bán kính hai đường là 40 + 5,7 và 40 − 5,7. Tỉ số tốc độ bằng tỉ số hai bán kính, khoảng 4 : 3. Để biết khi nào đi hết vòng, xem **góc quay** của con quay.",
-      "moSauLanThu": 1
+      "noiDung": "Đừng dò tốc độ, hãy tính. Hai bánh cách nhau 11,4 cm, bút ở giữa và cách tâm 40 cm: bánh ngoài cách tâm bao nhiêu, bánh trong cách tâm bao nhiêu? Lấy số lớn chia số nhỏ thì biết bánh ngoài phải chạy nhanh gấp mấy lần bánh trong.",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 4 khối: hạ bút; **chạy bánh trái 60 % bánh phải 45 %**; **chờ đến khi** ⟨góc quay > 357⟩; dừng.",
-      "moSauLanThu": 2
+      "noiDung": "Sửa từng việc một. Vòng to quá hay nhỏ quá là do **tỉ số** hai tốc độ. Vẽ thiếu hay chạy lố là do **lúc dừng**. Canh giờ thì khó trúng, vì đổi tốc độ là phải đoán giờ lại từ đầu. Đi hết vòng thì thân xe đã xoay bao nhiêu độ? Cho robot canh số đo đó, và dừng sớm hơn vài độ vì xe còn trôi theo quán tính.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

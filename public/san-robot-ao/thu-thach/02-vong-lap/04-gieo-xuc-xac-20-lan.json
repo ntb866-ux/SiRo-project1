@@ -362,7 +362,7 @@
       "physicsOptions": false
     }
   ],
-  "deBai": "Khối **số nguyên ngẫu nhiên từ 1 đến 6** (nhóm **Phép toán**) là viên xúc xắc của robot. Hãy cho robot **gieo 20 lần**, **đếm** xem mỗi mặt ra mấy lần, rồi dùng bút vẽ **biểu đồ cột**.\n\nRobot đứng ở chân cột của mặt 1, nhìn lên trên. Các cột cách nhau **28 cm**. Mỗi lần ra ứng với **6 cm** chiều cao: mặt nào ra 4 lần thì cột cao 24 cm, không ra lần nào thì không có cột.\n\nKết quả mỗi lượt chạy một khác, nên không thể tính trước. Bảng số đo cho biết robot thật sự đã gieo ra gì, để bạn đối chiếu với cột đã vẽ.\n\n**Dự đoán trước khi chạy:** sáu cột có cao bằng nhau không? Vạch cam là mức 20 : 6. Hãy chạy vài lượt và ghi kết quả vào vở.",
+  "deBai": "Khối **số ngẫu nhiên từ … đến …** (nhóm **Phép toán**) là viên xúc xắc của robot, nhớ sửa thành từ 1 đến 6. Hãy cho robot **gieo 20 lần**, **đếm** xem mỗi mặt ra mấy lần, rồi dùng bút vẽ **biểu đồ cột**.\n\nRobot đứng ở chân cột của mặt 1, nhìn lên trên. Các cột cách nhau **28 cm**. Mỗi lần ra ứng với **6 cm** chiều cao: mặt nào ra 4 lần thì cột cao 24 cm, không ra lần nào thì không có cột.\n\nĐể đếm, hãy dùng một **danh sách** (nhóm **Danh sách**): một dãy ô có đánh số, mỗi ô cất một con số. Robot đánh số ô bắt đầu từ **0**, nên ô đầu tiên là ô số 0.\n\nKết quả mỗi lượt chạy một khác, nên không thể tính trước. Bảng số đo cho biết robot thật sự đã gieo ra gì, để bạn đối chiếu với cột đã vẽ.\n\n**Dự đoán trước khi chạy:** sáu cột có cao bằng nhau không? Vạch cam là mức 20 : 6. Hãy chạy vài lượt và ghi kết quả vào vở.",
   "nguyenLi": "Mỗi mặt có **xác suất** 1/6, nên gieo 20 lần thì trung bình mỗi mặt ra 20 : 6 ≈ **3,3 lần**. Nhưng đó chỉ là trung bình. **Tần suất** đo được (số lần ra chia cho 20) dao động quanh 1/6: số lần ra của một mặt thường nằm trong khoảng 2 đến 5. Khoảng 15 % số lượt, tức là cứ 6 hay 7 lượt thì một lượt, có ít nhất một mặt **không ra lần nào**.\n\nXúc xắc **không có trí nhớ**. Mặt 6 vừa ra ba lần liền thì lần sau xác suất ra 6 vẫn là 1/6. Gieo càng nhiều, tần suất càng gần 1/6, độ dao động giảm theo 1/√n. Đó là **luật số lớn**.\n\nVật lí dùng chính ý này. Từng phân tử khí chuyển động hỗn loạn, nhưng số phân tử trong bình lớn đến mức áp suất gần như không đổi. Một nguyên tử phóng xạ phân rã lúc nào thì không đoán được, còn chu kì bán rã của cả khối chất thì rất chính xác. Đo một đại lượng nhiều lần rồi lấy trung bình cũng để các sai số ngẫu nhiên bù trừ nhau.\n\nMáy tính tạo số ngẫu nhiên bằng một công thức, bắt đầu từ thời gian trên đồng hồ. Vì vậy tên đúng của nó là số **giả ngẫu nhiên**.\n\nNói với học sinh: tung đồng xu 4 lần, ra 4 mặt sấp cũng là chuyện thường. Nhưng tung 1000 lần mà ra 1000 mặt sấp thì chắc chắn đồng xu có vấn đề.",
   "mucTieu": [
     {
@@ -403,12 +403,12 @@
   "goiY": [
     "Nếu gieo bằng tay, bạn kẻ một bảng sáu ô rồi gạch vào ô của mặt vừa ra. Trong chương trình, cái bảng sáu ô đó là gì?",
     {
-      "noiDung": "Đặt **dem** = danh sách gồm mục **0** lặp lại **6** lần. Lặp 20 lần: đặt **mat** = số ngẫu nhiên từ 1 đến 6, rồi đặt mục số **mat − 1** của **dem** = (mục số **mat − 1** của **dem**) + 1. Phải trừ 1 vì danh sách đánh số từ **0**: mục số 0 dành cho mặt 1. Cũng phải cất số vừa gieo vào biến, vì mỗi lần dùng khối ngẫu nhiên là một lần gieo mới.",
-      "moSauLanThu": 1
+      "noiDung": "Mỗi lần gieo, robot phải **nhớ** số vừa ra, vì hỏi xúc xắc lần nữa là gieo lần mới. Nhớ rồi thì thêm một vào ô của mặt đó. Ô đầu tiên mang số 0 mà lại dành cho mặt 1. Vậy từ số vừa gieo, bạn tính ra số của ô thế nào?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Vẽ: **với mỗi thành phần n trong danh sách dem** { hạ bút, đi tới **n × 6**, nhấc bút, đi lùi **n × 6**, quay phải 90, đi tới 28, quay trái 90 }.",
-      "moSauLanThu": 2
+      "noiDung": "Cột không khớp với bảng số đo? Kiểm từng phần: chạy riêng phần gieo xem số lần gieo có đúng 20 không, rồi mới tới phần vẽ. Vẽ xong một cột, robot phải về lại chân cột và nhìn lên trên thì cột sau mới đứng thẳng, đúng chỗ.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 180

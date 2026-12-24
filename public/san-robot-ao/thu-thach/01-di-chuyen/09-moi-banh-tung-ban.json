@@ -143,7 +143,7 @@
     }
   },
   "deBai": "Giờ ăn nhẹ! **Năm bạn** ngồi thành vòng tròn, **cách đều nhau**. Robot đứng giữa vòng, đang nhìn về phía bạn **nai**.\n\nHãy cho robot **quay phải** lần lượt tới từng bạn: gấu trúc, gà, heo, cánh cụt, rồi nai. Nhìn đúng bạn nào thì kêu **bíp** và đứng yên **1 giây** cho bạn đó lấy bánh. Robot chỉ quay tại chỗ, không đi đâu cả.\n\nTrước khi lập trình, hãy tính: giữa hai bạn ngồi cạnh nhau là **bao nhiêu độ**?",
-  "nguyenLi": "Quay hết một vòng là **360°**. Năm bạn ngồi cách đều chia vòng đó thành năm góc bằng nhau, mỗi **góc ở tâm** là 360° : 5 = **72°**. Góc này không phụ thuộc vòng tròn to hay nhỏ: ngồi gần hay ngồi xa, robot vẫn quay 72°.\n\nHai bánh quay ngược chiều nhau cùng tốc độ thì điểm giữa hai bánh đứng yên, nên robot xoay tại chỗ. Con quay (gyro) đo **vận tốc góc** rất nhiều lần mỗi giây và cộng dồn lại thành góc đã quay.\n\nSai số cũng cộng dồn. Mỗi lần quay thiếu 2° thì sau năm lần đã thiếu 10°. Vì vậy bạn cuối cùng là bạn cho biết robot quay chuẩn tới đâu.\n\nNói với học sinh: cắt cái bánh sinh nhật tròn cho năm bạn, miếng nào cũng bằng nhau. Mỗi lần quay, robot đi qua đúng một miếng bánh.",
+  "nguyenLi": "Quay hết một vòng là **360°**. Các bạn ngồi cách đều chia vòng đó thành những góc bằng nhau, gọi là **góc ở tâm**. Ví dụ bốn bạn thì mỗi góc là 360° : 4 = 90°. Góc này không phụ thuộc vòng tròn to hay nhỏ: các bạn ngồi gần hay ngồi xa, robot vẫn quay chừng ấy độ.\n\nHai bánh quay ngược chiều nhau cùng tốc độ thì điểm giữa hai bánh đứng yên, nên robot xoay tại chỗ. Con quay (gyro) đo **vận tốc góc** rất nhiều lần mỗi giây và cộng dồn lại thành góc đã quay.\n\nSai số cũng cộng dồn. Mỗi lần quay thiếu 2° thì sau năm lần đã thiếu 10°. Vì vậy bạn cuối cùng là bạn cho biết robot quay chuẩn tới đâu.\n\nNói với học sinh: cắt cái bánh sinh nhật tròn cho năm bạn, miếng nào cũng bằng nhau. Mỗi lần quay, robot đi qua đúng một miếng bánh.",
   "mucTieu": [
     {
       "loai": "nhinTungVat",
@@ -200,14 +200,14 @@
     }
   ],
   "goiY": [
-    "Robot nhìn hết một vòng là bao nhiêu độ? Vòng đó chia cho mấy bạn?",
+    "Cắt một cái bánh tròn thành năm miếng bằng nhau. Từ bạn này sang bạn kế bên, robot quay qua mấy miếng bánh?",
     {
-      "noiDung": "360 : 5 = **72**. Với một bạn, robot làm ba việc: quay, kêu bíp, đợi. Với bạn kế tiếp có gì khác không?",
-      "moSauLanThu": 1
+      "noiDung": "Quay hết một vòng là 360°. Với mỗi bạn, robot làm những việc nào? Sang bạn kế tiếp thì có việc nào khác đi không, hay y như cũ?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "**Lặp lại 5 lần** { quay phải 72, bíp, chờ 1 giây }.",
-      "moSauLanThu": 2
+      "noiDung": "Bạn đầu đúng mà các bạn sau lệch dần? Mỗi lần quay sai một chút, tới bạn cuối đã thành sai nhiều, nên hãy tính ra số chứ đừng chọn số tròn. Tự kiểm: tới bạn nai, dòng \"thân xe đã quay\" trên bảng số đo phải ghi đúng một vòng.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60
