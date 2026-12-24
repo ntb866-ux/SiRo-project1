@@ -345,7 +345,7 @@
     "doSangGiua"
   ],
   "nguong": 60,
-  "deBai": "Xe tự hành vừa đáp xuống một đồng bằng trên **sao Hỏa**. Ảnh chụp từ vệ tinh cho thấy dọc đường khảo sát có **3 mảng băng** nằm lẫn trong đất đá sẫm màu, nhưng không biết chính xác chúng ở đâu: mỗi lần bấm Chạy, vị trí các mảng băng lại khác.\n\nHãy cho xe đi dọc đường khảo sát, **dừng lại trên từng mảng băng** và đứng yên **2 giây** để khoan lấy mẫu, rồi đi tiếp tới mảng sau. Lấy đủ 3 mẫu thì xong.\n\nXe có một **mắt dò line dưới gầm**, đúng giữa hai bánh. Mắt này đo **độ sáng phản xạ** của mặt đất ngay bên dưới.",
+  "deBai": "Xe tự hành vừa đáp xuống một đồng bằng trên **sao Hỏa**. Ảnh chụp từ vệ tinh cho thấy dọc đường khảo sát có **3 mảng băng** nằm lẫn trong đất đá sẫm màu, nhưng không biết chính xác chúng ở đâu: mỗi lần bấm Chạy, vị trí các mảng băng lại khác.\n\nHãy cho xe đi dọc đường khảo sát, **dừng lại trên từng mảng băng** và đứng yên **2 giây** để khoan lấy mẫu, rồi đi tiếp tới mảng sau. Lấy đủ 3 mẫu thì xong.\n\nXe có một **mắt dò line dưới gầm**, đúng giữa hai bánh. Mắt này đo **độ sáng phản xạ** của mặt đất ngay bên dưới: số từ 0 (rất tối) tới 100 (rất sáng).",
   "nguyenLi": "**Băng sáng, đá tối: suất phản chiếu (albedo).** Mỗi bề mặt hắt lại một phần ánh sáng chiếu tới nó. Phần hắt lại đó gọi là suất phản chiếu, hay albedo (tiếng Latinh *albus* là \"trắng\"). Đá bazan sẫm trên sao Hỏa chỉ hắt lại khoảng 15–25 % ánh sáng, băng và tuyết hắt lại 50–90 %.\n\nMắt dò line có một **đèn hồng ngoại** chiếu xuống đất và một **tranzito quang** đo ánh sáng dội lên. Đá và băng cho hai nhóm số cách xa nhau. Chọn một **ngưỡng** nằm giữa hai nhóm là phân biệt được.\n\n**Vì sao phải dùng vòng lặp?** Các lần lấy mẫu giống hệt nhau, nên chỉ cần viết một lần rồi cho làm lại. Chương trình ngắn, sửa một chỗ là đúng mọi lần. Muốn làm lại được thì **lúc kết thúc một lần phải giống lúc bắt đầu**. Hãy so hai lúc đó: xe đang đứng trên đá hay trên băng?\n\nChuyện thật: năm 2008, tàu đổ bộ Phoenix của NASA đào một rãnh trên sao Hỏa và thấy những cục trắng sáng. Bốn ngày sau chúng biến mất: đó là băng nước thăng hoa.\n\nNói với học sinh: mặc áo trắng ngoài nắng thấy mát hơn áo đen, vì áo trắng hắt ánh sáng đi. Cảm biến của xe \"nhìn\" xuống đất và biết chỗ nào hắt nhiều ánh sáng: chỗ đó là băng.",
   "mucTieu": [
     {
@@ -410,7 +410,7 @@
   "goiY": [
     "Cho xe chạy qua một mảng băng và nhìn biểu đồ độ sáng. Số đo trên đất đá và trên băng khác nhau thế nào? Nếu chỉ được nghe số đo, bạn nhận ra lúc xe vừa lên băng bằng cách nào?",
     {
-      "noiDung": "Tập lấy **một mẫu** cho đúng trước: xe vừa đi vừa canh độ sáng, thấy băng thì đứng lại khoan. Khoan xong, dưới gầm xe đang là băng hay là đá? Muốn tìm mảng kế tiếp thì xe phải thấy điều gì trước đã?",
+      "noiDung": "Tập lấy **một mẫu** cho đúng trước: xe vừa đi vừa canh độ sáng, thấy băng thì đứng lại khoan. Trong lúc canh, bánh xe phải đang quay hay đứng yên? Khoan xong, dưới gầm xe đang là băng hay là đá? Muốn tìm mảng kế tiếp thì xe phải thấy điều gì trước đã?",
       "moSauLanThu": 2
     },
     {

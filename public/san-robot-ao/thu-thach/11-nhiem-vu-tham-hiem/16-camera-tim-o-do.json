@@ -841,7 +841,7 @@
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Xe đỗ lệch hoặc chạm xe bên cạnh? Đọc số đo camera lúc xe đã đứng yên: nó đã vượt qua số giữa ảnh bao nhiêu? Đó là quãng xe chạy lố. Chạy chậm hơn, hoặc ra lệnh dừng sớm hơn một chút. Xe không bao giờ dừng? Số đo nhảy từng bước nên có thể **không lúc nào bằng đúng** con số bạn chờ.",
+      "noiDung": "Xe đỗ lệch hoặc chạm xe bên cạnh? Đọc số đo camera lúc xe đã đứng yên: nó đã vượt qua số giữa ảnh bao nhiêu? Chạy chậm hơn, hoặc ra lệnh dừng sớm hơn một chút. Xe không bao giờ dừng? Số đo nhảy từng bước nên có thể **không lúc nào bằng đúng** con số bạn chờ. Xe dừng đúng chỗ, đã quay mà vẫn 0 sao? Nhìn xem cả thân xe nằm gọn trong ô chưa, hay mới lấp ló ở cửa ô. Cái gì ở cuối ô giúp xe biết đã vào đủ sâu?",
       "moSauLanThu": 4
     }
   ],

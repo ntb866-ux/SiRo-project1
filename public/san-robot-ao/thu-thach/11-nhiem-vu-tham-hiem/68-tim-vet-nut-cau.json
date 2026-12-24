@@ -3582,7 +3582,7 @@
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Robot cứ bơm mãi một chỗ? Nó đang thấy lại vết nứt cũ. Dừng ở chỗ cầu còn tốt, hoặc dừng ngay khi vào cầu nhựa đường? Đọc biểu đồ đúng lúc nó dừng: số đo đó là của vết nứt hay của mặt cầu? Con số bạn chọn đang quá cao hay quá thấp?",
+      "noiDung": "Robot bỏ qua vết nứt? Nó nhìn mặt cầu suốt lúc lăn, hay chỉ nhìn sau mỗi đoạn dài hơn cả vết nứt? Hết giờ mà chưa tới trạm? Đếm xem **một** vết nứt được bơm mấy lần: bơm xong robot có ra hẳn khỏi vết cũ rồi mới tìm tiếp không? Dừng ở chỗ cầu còn tốt thì đọc biểu đồ đúng lúc nó dừng: số đo đó là của vết nứt hay của mặt cầu, con số bạn chọn đang quá cao hay quá thấp?",
       "moSauLanThu": 4
     }
   ],

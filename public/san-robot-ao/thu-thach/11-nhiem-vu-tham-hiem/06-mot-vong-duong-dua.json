@@ -104,7 +104,7 @@
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Xe văng ra ở khúc cua? Lúc cua, bánh phía trong đang chạy chậm lại, đứng yên hay quay ngược? Thử từng cách xem cách nào cua gắt hơn. Xe dừng giữa đường, chưa hết vòng? Lúc nó dừng, có mấy mắt đang thấy đen? Ở vạch xuất phát thì mấy mắt thấy đen?",
+      "noiDung": "Xe văng ra ở khúc cua? Lúc cua, bánh phía trong đang chạy chậm lại, đứng yên hay quay ngược? Thử từng cách xem cách nào cua gắt hơn. Xe dừng giữa đường, hoặc qua vạch xuất phát mà không dừng? Đọc to điều kiện dừng của bạn rồi thử với ba trường hợp: chỉ mắt trái thấy đen, chỉ mắt phải thấy đen, cả hai cùng thấy đen. Điều kiện ấy cho xe dừng ở những trường hợp nào, và bạn muốn trường hợp nào?",
       "moSauLanThu": 4
     }
   ]

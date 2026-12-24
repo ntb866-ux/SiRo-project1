@@ -298,13 +298,13 @@
     }
   ],
   "goiY": [
-    "Bạn chơi trò \"vỗ tay một cái thì làm một việc\". Người kia vỗ tay rồi **để yên hai bàn tay chạm nhau** thì bạn tính là mấy cái vỗ? Bạn nhận ra cái vỗ mới nhờ điều gì?",
+    "Rủ một bạn chơi thử: bạn vỗ tay ra lệnh, người kia làm \"xe\" và mỗi cái vỗ chỉ làm một việc trong đề. Cần mấy cái vỗ? Lúc nghe cái vỗ thứ ba, \"xe\" đang đứng yên hay vẫn đang đi?",
     {
-      "noiDung": "Có bốn việc, trước mỗi việc xe phải đợi lệnh của bạn. Ngón tay bạn giữ nút lâu hơn xe tưởng nhiều, nên trong một lần bấm xe kịp nhìn nút nhiều lần. Xe cần thấy nút trải qua những trạng thái nào thì mới chắc đó là một lần bấm **mới**?",
+      "noiDung": "Không ai biết trước đèn ở đâu, nên quãng đường không phải con số bạn đoán mà do lúc bạn bấm quyết định. Xe có thể vừa chạy vừa chờ lệnh: hễ chưa có lệnh dừng thì bánh vẫn quay. Việc nào trong bốn việc đang phải chờ một cái bấm, việc nào chưa?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Xe làm liền hai việc sau một lần bấm? Tới việc thứ hai, ngón tay bạn đã nhấc ra chưa, và xe có kiểm tra chuyện đó không? Nếu cách đợi của bạn dùng tới bốn lần giống nhau, hãy đặt tên cho nó để chỉ phải viết một lần.",
+      "noiDung": "Xe làm liền hai việc sau một lần bấm? Ngón tay bạn giữ nút lâu hơn xe tưởng nhiều. Lúc xe chờ lệnh kế tiếp, ngón tay đã nhấc ra chưa, và xe có kiểm tra chuyện đó không? Nếu cách chờ của bạn lặp lại nhiều lần giống nhau, hãy đặt tên cho nó để chỉ phải viết một lần.",
       "moSauLanThu": 4
     }
   ],

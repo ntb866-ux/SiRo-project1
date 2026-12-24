@@ -433,11 +433,11 @@
   "goiY": [
     "Chơi trò \"Bà Ba ngủ chưa?\": bạn nhìn mắt bà một lần lúc bắt đầu, hay nhìn suốt? Nếu vừa phải canh mắt bà vừa phải tránh tường, bạn canh cái nào trước?",
     {
-      "noiDung": "Bỏ qua đèn đã, cho robot chạy được vòng quanh phòng: trong lúc chạy nó cứ hỏi trước mặt có tường gần không. Khi phần đó chạy tốt, thêm câu hỏi về đèn. Câu nào quyết định robot **có được làm việc hay không**? Câu đó phải đứng ngoài hay đứng trong câu hỏi về tường?",
+      "noiDung": "Bỏ qua đèn đã, cho robot chạy được vòng quanh phòng: trong lúc chạy nó cứ hỏi trước mặt có tường gần không. Khi phần đó chạy tốt, thêm câu hỏi về đèn. Lúc đèn sáng, số đo lớn hay nhỏ? Câu nào quyết định robot **có được làm việc hay không**? Câu đó phải đứng ngoài hay đứng trong câu hỏi về tường?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đèn sáng mà robot vẫn chạy? Có thể robot đang mải chờ một việc khác nên không nhìn đèn. Mỗi lần hỏi phải trả lời thật nhanh rồi hỏi lại ngay cả hai câu. Đèn sáng mà robot không đứng lại, tìm xem trường hợp \"đèn đang sáng\" bạn đã bảo nó làm gì chưa. Bỏ sót đám bụi ở góc phòng thì xem robot quay khi còn cách tường bao xa.",
+      "noiDung": "Đèn sáng mà robot vẫn chạy, hay đèn tắt mà nó lại đứng? Nhìn bảng số đo ở cả hai lúc rồi đọc to câu hỏi về đèn của bạn: câu ấy đúng vào lúc nào? Mỗi trường hợp bạn đã bảo robot làm gì? Còn sót một hai đám bụi mà trời đã sáng? Đi từng đoạn ngắn rồi dừng thì tốn giờ hơn vừa lăn vừa hỏi. Sót đám bụi ở góc phòng thì xem robot quay khi còn cách tường bao xa.",
       "moSauLanThu": 4
     }
   ],
