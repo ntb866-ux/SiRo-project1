@@ -921,7 +921,7 @@
   "hienTiaDo": true,
   "thoiGianToiDa": 180,
   "deBai": "**Bài cuối khóa.** Một nhóm thám hiểm bị kẹt trong hang ngầm và để lại một **ba lô cứu hộ màu cam** ở cuối đường hầm. Trong hang không có sóng vô tuyến, không có ánh sáng, đội cứu hộ không lái xe từ xa được. Xe phải **tự đi**.\n\nNhiệm vụ có ba phần:\n\n1. **Đặt trạm tiếp sóng:** đi vào **cửa hầm** (ô có khung nét đứt ngay phía trên bãi xuất phát), đứng yên ở đó **2 giây** để thả trạm phát sóng, giữ liên lạc với bên ngoài.\n2. **Tự lái trong hầm:** đường hầm quanh co, mỗi lần bấm Chạy là một hang khác. Xe dùng **siêu âm** để biết phía trước có vách đá không và tự chọn hướng rẽ. Hầm không có ngã ba, nên ở mỗi khúc quanh chỉ có một lối đi tiếp.\n3. **Tìm ba lô và vẽ bản đồ:** xe dùng **mắt dò line dưới gầm** để nhận ra ba lô màu cam sáng trên nền đá tối và dừng ngay trên nó. **Hạ bút** trong lúc đi để vẽ bản đồ đường hầm cho đội cứu hộ.\n\nKhông được chạm vách đá.",
-  "nguyenLi": "**Chia bài toán lớn thành phần nhỏ.** Nhiệm vụ này ghép mọi thứ đã học: đi đúng quãng (vào cửa hầm), đợi (thả trạm), vòng lặp, rẽ nhánh, hai cảm biến và bút vẽ. Kĩ sư làm robot thật cũng làm như vậy: chia ra từng phần, làm cho chạy được phần 1, thử, rồi mới thêm phần 2. Cách làm này gọi là **lặp cải tiến**.\n\n**Vì sao cần trạm tiếp sóng?** Sóng vô tuyến (wifi, sóng điện thoại) là sóng điện từ. Đất đá, nhất là đá ẩm, hấp thụ và chặn sóng này, nên chỉ cần vào sâu vài mét là mất sóng. Thả trạm ở cửa hầm thì trạm vẫn thấy được bên ngoài và vẫn \"nói chuyện\" được với xe ở gần. Cuộc thi robot thám hiểm dưới lòng đất của DARPA (2018–2021) yêu cầu robot tự thả những trạm như thế dọc đường đi.\n\n**Hai cảm biến, hai việc.** Siêu âm đo khoảng cách bằng tiếng vang nên **không cần ánh sáng**: trong hang tối vẫn dùng được. Mắt dò line tự mang đèn hồng ngoại nên cũng không cần ánh sáng ngoài. Ba lô cam hắt lại nhiều hồng ngoại (số đo ~90), đá tối hắt ít (~20).\n\n**Thuật toán tự lái.** Lặp cho tới khi thấy ba lô: chạy tới khi vách gần hoặc thấy ba lô; dừng; nếu chưa thấy ba lô thì quay phải nhìn thử, bên phải cũng là vách thì quay lại 180° sang trái. Hầm không rẽ nhánh nên quy tắc này luôn tìm được đường, dù hang có hình gì.\n\nNói với học sinh: bịt mắt đi trong hành lang, bạn đưa tay ra trước, đụng tường thì xoay người thử bên phải, bên phải cũng là tường thì quay hẳn sang trái. Xe của bạn \"đưa tay\" bằng tiếng vang.",
+  "nguyenLi": "**Chia bài toán lớn thành phần nhỏ.** Nhiệm vụ này ghép mọi thứ đã học: đi đúng quãng (vào cửa hầm), đợi (thả trạm), vòng lặp, rẽ nhánh, hai cảm biến và bút vẽ. Kĩ sư làm robot thật cũng làm như vậy: chia ra từng phần, làm cho chạy được phần 1, thử, rồi mới thêm phần 2. Cách làm này gọi là **lặp cải tiến**.\n\n**Vì sao cần trạm tiếp sóng?** Sóng vô tuyến (wifi, sóng điện thoại) là sóng điện từ. Đất đá, nhất là đá ẩm, hấp thụ và chặn sóng này, nên chỉ cần vào sâu vài mét là mất sóng. Thả trạm ở cửa hầm thì trạm vẫn thấy được bên ngoài và vẫn \"nói chuyện\" được với xe ở gần. Cuộc thi robot thám hiểm dưới lòng đất của DARPA (2018–2021) yêu cầu robot tự thả những trạm như thế dọc đường đi.\n\n**Hai cảm biến, hai việc.** Siêu âm đo khoảng cách bằng tiếng vang nên **không cần ánh sáng**: trong hang tối vẫn dùng được. Mắt dò line tự mang đèn hồng ngoại nên cũng không cần ánh sáng ngoài. Ba lô cam hắt lại nhiều hồng ngoại, đá tối hắt ít, nên hai số đo cách xa nhau.\n\n**Thuật toán tự lái.** Xe không cần thuộc bản đồ, chỉ cần một **quy tắc** dùng được ở mọi khúc quanh. Hầm không rẽ nhánh, nên ở mỗi khúc quanh chỉ có một bên trống: thử một bên, không được thì là bên kia. Một quy tắc đúng thì chạy được trong mọi hang, dù hang có hình gì.\n\nNói với học sinh: bịt mắt đi trong hành lang, bạn đưa tay ra trước dò đường. Xe của bạn \"đưa tay\" bằng tiếng vang.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -986,14 +986,14 @@
     }
   ],
   "goiY": [
-    "Làm từng phần. Phần 1: **hạ bút**, đi tới 50 cm, đợi 2 giây. Chạy thử. Phần 2: tự lái tới khúc quanh đầu tiên: **chạy tới mãi**, **đợi đến khi** khoảng cách < 12, **dừng**. Chạy thử, rồi mới thêm phần 3.",
+    "Bịt mắt đi trong hành lang có khúc quanh, tay đưa ra trước. Chạm tường rồi, bạn làm sao biết phải rẽ bên nào? Khi nào thì bạn thôi không đi nữa?",
     {
-      "noiDung": "Ở khúc quanh: **quay phải 90**; **nếu** khoảng cách < 30 (bên phải cũng là vách) **thì** **quay trái 180**. Bọc cả phần chạy và phần quay trong **lặp lại cho đến khi** độ sáng > 60. Khi chờ vách, chờ luôn cả ba lô: đợi đến khi (khoảng cách < 12) **hoặc** (độ sáng > 60).",
-      "moSauLanThu": 1
+      "noiDung": "Chia làm ba phần, chạy thử từng phần rồi mới thêm phần sau: thả trạm ở cửa hầm; đi hết một đoạn hầm thẳng; tìm lối ra ở một khúc quanh. Siêu âm chỉ nhìn phía trước mặt, vậy muốn biết một bên có vách hay không thì xe phải làm gì trước khi đo? Phần nào làm một lần, phần nào làm đi làm lại cho tới lúc thấy ba lô?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 11 khối: hạ bút; đi tới 50; đợi 2 giây; **lặp lại cho đến khi** độ sáng > 60 { chạy tới mãi; đợi đến khi khoảng cách < 12 hoặc độ sáng > 60; dừng; **nếu** độ sáng < 60 **thì** { quay phải 90; **nếu** khoảng cách < 30 **thì** quay trái 180 } }.",
-      "moSauLanThu": 2
+      "noiDung": "Xe quay lui về đường cũ? Ở khúc quanh, cho xe đứng yên vài giây sau mỗi lần quay và đọc số đo: bên có vách và bên trống khác nhau bao nhiêu? Nếu nhìn thử một bên mà bị chắn, tính xem từ đó sang bên kia phải quay bao nhiêu độ. Xe chạy lướt qua ba lô? Lúc đang đi thẳng, xe chờ một điều hay đang canh **cả hai** điều?",
+      "moSauLanThu": 4
     }
   ]
 }

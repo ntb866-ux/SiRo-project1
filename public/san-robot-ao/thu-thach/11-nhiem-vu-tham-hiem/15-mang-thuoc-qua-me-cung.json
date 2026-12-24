@@ -171,7 +171,7 @@
     }
   },
   "deBai": "Robot đứng ở góc dưới bên trái của bệnh viện. **Hộp thuốc đỏ** ở ngay ô phía trên. Hãy lấy hộp thuốc, mang qua mê cung và đặt vào **phòng cấp cứu** có dấu cộng đỏ ở góc trên bên phải.\n\nMỗi ô rộng **45 cm**. Đi tới **30 cm** thì nam châm ở ngay trên hộp thuốc. **Động cơ C**: 360° là chạm nắp hộp, **600°** là nhấc hộp lên khỏi sàn. **Động cơ D**: chạy 100 % là hút, dừng là nhả. Nhớ nâng C lên 600° trước khi đi lấy hộp.\n\nBệnh nhân đang chờ nên đường **càng ngắn càng tốt**. Hãy vẽ mê cung ra giấy và tìm **hai đường** khác nhau trước khi chọn.",
-  "nguyenLi": "Đường ngay trước mặt trông tự nhiên nhất: lấy thuốc rồi đi tiếp. Nhưng nó vòng vèo qua mười ô, khoảng **435 cm**. **Lùi lại** chỗ xuất phát rồi đi dọc hành lang dưới chỉ khoảng **315 cm**. Muốn biết đường nào ngắn phải **đếm hết** cả hai, không đoán theo cảm giác.\n\nMáy tính tìm đường ngắn nhất bằng **tìm kiếm theo chiều rộng**: ghi số 0 vào ô đích, số 1 vào các ô cạnh nó, số 2 vào các ô kế tiếp, loang dần như vết dầu. Ô xuất phát mang số nào thì đó là số bước ít nhất.\n\nMang đồ thì phải nghĩ tới **tầm vươn**. Hộp thuốc nằm trước trục bánh 15 cm. Khi robot quay tại chỗ, hộp quét một vòng tròn bán kính hơn 15 cm, vì vậy phải quay ở **giữa ô**. Cũng vì hộp ở phía trước, robot phải dừng sớm hơn tâm phòng 15 cm.\n\nNói với học sinh: bạn bưng khay cơm đi giữa các dãy bàn. Bạn chọn lối ít phải lách, và lúc xoay người thì nhớ rằng cái khay cũng xoay theo.",
+  "nguyenLi": "Đường ngay trước mặt trông tự nhiên nhất: lấy thuốc rồi đi tiếp. Nhưng nó vòng vèo qua mười ô, khoảng **435 cm**. Trong mê cung còn một đường khác chỉ khoảng **315 cm**. Muốn biết đường nào ngắn phải **đếm hết** cả hai, không đoán theo cảm giác.\n\nMáy tính tìm đường ngắn nhất bằng **tìm kiếm theo chiều rộng**: ghi số 0 vào ô đích, số 1 vào các ô cạnh nó, số 2 vào các ô kế tiếp, loang dần như vết dầu. Ô xuất phát mang số nào thì đó là số bước ít nhất.\n\nMang đồ thì phải nghĩ tới **tầm vươn**. Hộp thuốc nằm trước trục bánh 15 cm. Khi robot quay tại chỗ, hộp quét một vòng tròn bán kính hơn 15 cm, vì vậy phải quay ở **giữa ô**. Cũng vì hộp ở phía trước, chỗ robot dừng và chỗ hộp nằm không trùng nhau.\n\nNói với học sinh: bạn bưng khay cơm đi giữa các dãy bàn. Bạn chọn lối ít phải lách, và lúc xoay người thì nhớ rằng cái khay cũng xoay theo.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -203,18 +203,14 @@
     }
   ],
   "goiY": [
-    "Lấy hộp thuốc xong, robot có bắt buộc phải đi tiếp lên trên không?",
+    "Lấy hộp thuốc xong, robot có bắt buộc phải đi tiếp lên phía trước không? Vẽ mê cung ra giấy, đánh số từng ô từ đích lùi về chỗ xuất phát.",
     {
-      "noiDung": "Lấy hộp: C tới 600, đi 30, C tới 360, D 100 %, C tới 600. Sau đó **lùi 30** là về lại tâm ô xuất phát.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Hành lang dưới dài ba ô, tức 3 × 45 = 135 cm. Đoạn đi lên cũng ba ô, nhưng hộp nằm trước xe 15 cm nên chỉ đi 135 − 15 = **120** cm.",
+      "noiDung": "Hai đường đều tới đích, bạn đếm số ô mỗi đường rồi nhân với độ rộng một ô. Khi robot quay, hộp thuốc ở phía trước cũng quét một vòng rộng, vậy robot nên quay ở chỗ nào trong ô? Trước khi robot rời chỗ, hộp đã rời sàn chưa?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Cả bài: C 600, đi 30, C 360, D 100 %, C 600, lùi 30, phải 90, đi 135, trái 90, đi 120, C 360, dừng D, C 600.",
-      "moSauLanThu": 3
+      "noiDung": "Hộp nằm lố qua khỏi dấu cộng, hoặc robot húc tường cuối? Thứ cần nằm giữa phòng là **hộp** chứ không phải robot, mà hộp ở phía trước robot. Nhìn hình lúc robot vừa lấy hộp, tính xem hộp cách tâm robot bao xa rồi sửa quãng đường cuối. Quãng đường dài hơn mức của sao 3 thì bạn đang chọn đường vòng vèo.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

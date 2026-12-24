@@ -587,7 +587,7 @@
   ],
   "thoiGianToiDa": 120,
   "deBai": "Một ống dẫn khí có **ba mối hàn** cần kiểm tra. Hãy cho xe chạy dọc ống:\n\n- Thấy **vạch đen** thì dừng: mối hàn màu cam ở ngay dưới đầu cánh tay.\n- **Hạ tay** xuống mối hàn, giữ yên **1 giây** để đo, rồi **nâng tay** lên. Đo xong, mối hàn chuyển sang màu xanh lá.\n- Kiểm tra đủ ba mối thì **chạy lùi** về chỗ xuất phát.\n\nMỗi lần bấm Chạy, các mối hàn nằm ở chỗ khác, nên không đo sẵn quãng đường được.\n\nCánh tay là động cơ cổng **C**: góc **0** là hạ xuống nằm ngang, góc **60** là nâng cao. Lúc đầu tay đang hạ. Xe có một **mắt dò line** ở mũi. Lúc xuất phát mắt nằm ngay trên **vạch xuất phát**, cũng là một vạch đen.",
-  "nguyenLi": "**Tuần tự: xong việc này mới tới việc kia.** Tay chỉ hạ khi xe đã đứng yên, và xe chỉ chạy khi tay đã nâng. Khối \"quay động cơ tới góc\" đợi tay tới nơi rồi mới chuyển sang khối kế tiếp.\n\n**Khối tự tạo.** Hạ tay, đợi, nâng tay luôn đi với nhau. Gom lại thành một khối tên \"kiểm tra\" thì chương trình chính đọc như lời nói, và muốn sửa thời gian đo chỉ phải sửa một chỗ.\n\n**Đếm vạch thay cho nhớ quãng đường.** Lúc đi, xe gặp 3 vạch. Lúc về cũng gặp đúng 3 vạch: vạch 2, vạch 1, vạch xuất phát. Đếm vạch thì không cần biết chúng cách nhau bao xa.\n\n**Mô-men lực.** Trọng lượng của tay kéo tay quay xuống. Tay nằm ngang thì cánh tay đòn dài nhất nên động cơ phải gắng nhất, nâng lên cao thì cánh tay đòn ngắn lại và nhẹ hơn.\n\n**Ngoài đời.** Robot kiểm tra ống thép từ hoá thành ống rồi đo từ trường. Chỗ có vết nứt, đường sức từ bị lệch ra ngoài và cảm biến nhận thấy. Trên sân ảo, xe chỉ làm động tác đo.\n\nNói với học sinh: bác sĩ khám từng bạn, dừng trước một bạn, đặt ống nghe, nghe xong nhấc lên rồi mới bước sang bạn kế. Không ai vừa đi vừa kéo ống nghe.",
+  "nguyenLi": "**Tuần tự: xong việc này mới tới việc kia.** Tay chỉ hạ khi xe đã đứng yên, và xe chỉ chạy khi tay đã nâng. Khối \"quay động cơ tới góc\" đợi tay tới nơi rồi mới chuyển sang khối kế tiếp.\n\n**Khối tự tạo.** Có những động tác luôn đi với nhau. Gom chúng lại và đặt cho một cái tên thì chương trình chính đọc như lời nói, và muốn sửa thời gian đo chỉ phải sửa một chỗ.\n\n**Đếm vạch thay cho nhớ quãng đường.** Trên đường về, xe gặp lại các vạch theo thứ tự ngược. Đếm vạch thì không cần biết chúng cách nhau bao xa.\n\n**Mô-men lực.** Trọng lượng của tay kéo tay quay xuống. Tay nằm ngang thì cánh tay đòn dài nhất nên động cơ phải gắng nhất, nâng lên cao thì cánh tay đòn ngắn lại và nhẹ hơn.\n\n**Ngoài đời.** Robot kiểm tra ống thép từ hoá thành ống rồi đo từ trường. Chỗ có vết nứt, đường sức từ bị lệch ra ngoài và cảm biến nhận thấy. Trên sân ảo, xe chỉ làm động tác đo.\n\nNói với học sinh: bác sĩ khám từng bạn, dừng trước một bạn, đặt ống nghe, nghe xong nhấc lên rồi mới bước sang bạn kế. Không ai vừa đi vừa kéo ống nghe.",
   "mucTieu": [
     {
       "loai": "kiemTraBangTay",
@@ -657,18 +657,14 @@
     }
   ],
   "goiY": [
-    "Làm mối hàn đầu tiên trước: nâng tay, chạy tới vạch, dừng, hạ tay, đợi, nâng tay. Trong các việc đó, việc nào lặp lại y hệt ở mối thứ hai?",
+    "Bác sĩ khám ba bạn ngồi thành hàng. Kể thành lời việc bác sĩ làm với bạn thứ nhất. Với bạn thứ hai có câu nào khác không? Lúc bước sang bạn kế, ống nghe đang ở đâu?",
     {
-      "noiDung": "Lúc xuất phát, và cả sau khi đo xong, mắt vẫn đang nằm trên vạch đen. Hãy **đi tới 6** cho mắt chắc chắn ra khỏi vạch cũ, rồi mới **chạy tới mãi** và **chờ đến khi** độ sáng < 50.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Tạo khối **kiểm tra**: quay động cơ C tới góc 0, đợi 1 giây, quay động cơ C tới góc 60. Phần đi: **lặp lại 3 lần** { đi tới 6; chạy tới mãi; chờ độ sáng < 50; dừng; kiểm tra }.",
+      "noiDung": "Có hai phần: phần đi (dừng và đo ở mỗi vạch) và phần về (chỉ tìm đường về). Lúc xuất phát, mắt dò line đang nằm trên màu gì? Xe canh vạch đen ngay từ lúc đó thì điều gì xảy ra? Lúc về, làm sao biết đã tới nơi mà không cần nhớ quãng đường?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Phần về giống phần đi nhưng chạy lùi và không cần kiểm tra: **lặp lại 3 lần** { lùi 6; chạy lùi mãi; chờ độ sáng < 50; dừng }.",
-      "moSauLanThu": 3
+      "noiDung": "Xe đo một mối hàn hai lần, hoặc không chịu rời chỗ? Nó đang thấy lại **vạch cũ**: phải cho mắt ra hẳn khỏi vạch rồi mới canh tiếp, cả lúc đi lẫn lúc về. Tay bị kéo lê thì xem tay đang cao hay thấp ở mỗi lúc bánh xe lăn, kể cả đoạn đầu tiên. Về sai chỗ thì đếm lại số vạch xe gặp trên đường lùi.",
+      "moSauLanThu": 4
     }
   ]
 }

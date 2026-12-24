@@ -56,7 +56,7 @@
   "nguong": 50,
   "thoiGianToiDa": 90,
   "deBai": "Xe đứng trên đường đua ngay sau **vạch xuất phát**, mũi hướng sang phải. Hãy cho xe **dò line chạy đúng một vòng** (ngược chiều kim đồng hồ) rồi **dừng ngay ở vạch xuất phát**.\n\nVạch xuất phát là một thanh đen dày cắt ngang đường: chỉ ở đó **cả mắt trái lẫn mắt phải** cùng thấy đen. Xe có **3 mắt dò line** dưới gầm, cách nhau 3 cm.",
-  "nguyenLi": "**Điều khiển phản hồi.** Dò line là một vòng lặp chạy liên tục: đọc cảm biến, so với điều mong muốn (\"vạch ở giữa\"), sửa bánh xe, rồi lại đọc. Kết quả của lần sửa trước quay lại thành dữ liệu cho lần sau, nên gọi là **phản hồi** (tiếng Anh *feedback*: \"cho ăn ngược lại\"), hay **điều khiển vòng kín**. Máy điều hòa giữ nhiệt độ phòng, người đi xe đạp giữ thăng bằng cũng làm theo vòng lặp này.\n\n**Rẽ nhánh liên tục.** Khác bài đường vòng (chỉ quyết định hai lần ở hai ngã rẽ), ở đây xe quyết định vài chục lần mỗi giây: mắt trái thấy đen thì lệch phải, rẽ trái; mắt phải thấy đen thì rẽ phải; không thì đi thẳng.\n\n**Nhận ra vạch về đích.** Vạch đường chỉ rộng 2 cm nên không bao giờ cùng lúc nằm dưới mắt trái và mắt phải (cách nhau 6 cm). Chỉ thanh xuất phát dày và rộng mới làm cả hai mắt cùng đen: đó là điều kiện thoát vòng lặp. Xe xuất phát sau vạch, nên phải đi hết một vòng mới gặp lại nó.\n\nNói với học sinh: đi xe đạp trên lề đường hẹp, thấy bánh lệch trái thì bạn lái sang phải một chút, lệch phải thì lái sang trái. Mắt nhìn, tay sửa, liên tục, không bao giờ ngừng.",
+  "nguyenLi": "**Điều khiển phản hồi.** Dò line là một vòng lặp chạy liên tục: đọc cảm biến, so với điều mong muốn (\"vạch ở giữa\"), sửa bánh xe, rồi lại đọc. Kết quả của lần sửa trước quay lại thành dữ liệu cho lần sau, nên gọi là **phản hồi** (tiếng Anh *feedback*: \"cho ăn ngược lại\"), hay **điều khiển vòng kín**. Máy điều hòa giữ nhiệt độ phòng, người đi xe đạp giữ thăng bằng cũng làm theo vòng lặp này.\n\n**Rẽ nhánh liên tục.** Khác bài đường vòng (chỉ quyết định hai lần ở hai ngã rẽ), ở đây xe quyết định vài chục lần mỗi giây. Mỗi lần nó xem vạch đang nằm lệch về phía mắt nào rồi lái về phía đó.\n\n**Nhận ra vạch về đích.** Vạch đường chỉ rộng 2 cm nên không bao giờ cùng lúc nằm dưới mắt trái và mắt phải (cách nhau 6 cm). Chỉ thanh xuất phát dày và rộng mới làm được điều đó. Xe xuất phát sau vạch, nên phải đi hết một vòng mới gặp lại nó.\n\nNói với học sinh: đi xe đạp trên lề đường hẹp, thấy bánh lệch trái thì bạn lái sang phải một chút, lệch phải thì lái sang trái. Mắt nhìn, tay sửa, liên tục, không bao giờ ngừng.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -98,14 +98,14 @@
     }
   ],
   "goiY": [
-    "Bắt đầu với bài dò line 3 mắt đã làm: rẽ trái khi mắt trái thấy đen, rẽ phải khi mắt phải thấy đen, không thì đi thẳng.",
+    "Dán một vạch băng keo trên sàn rồi đi sao cho vạch luôn ở giữa hai bàn chân. Thấy vạch chạm chân trái thì người bạn đang lệch về bên nào? Bạn bước sang đâu để sửa?",
     {
-      "noiDung": "Thay \"lặp mãi\" bằng **lặp lại cho đến khi** (độ sáng trái < 50) **và** (độ sáng phải < 50). Sau vòng lặp thêm **dừng**.",
-      "moSauLanThu": 1
+      "noiDung": "Xe hỏi hai mắt ngoài rất nhiều lần trong lúc chạy, mỗi lần chỉ sửa lái một chút. Vẽ ra giấy ba tình huống: vạch dưới mắt trái, dưới mắt phải, không dưới mắt nào. Mỗi tình huống, bánh nào chạy nhanh hơn? Còn tình huống thứ tư chỉ gặp ở vạch xuất phát thì sao?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: lặp lại cho đến khi trái < 50 và phải < 50 { nếu trái < 50 thì chạy bánh trái -15, phải 30; không thì nếu phải < 50 thì chạy bánh trái 30, phải -15; không thì chạy bánh 30, 30 }; dừng.",
-      "moSauLanThu": 2
+      "noiDung": "Xe văng ra ở khúc cua? Lúc cua, bánh phía trong đang chạy chậm lại, đứng yên hay quay ngược? Thử từng cách xem cách nào cua gắt hơn. Xe dừng giữa đường, chưa hết vòng? Lúc nó dừng, có mấy mắt đang thấy đen? Ở vạch xuất phát thì mấy mắt thấy đen?",
+      "moSauLanThu": 4
     }
   ]
 }

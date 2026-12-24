@@ -110,8 +110,8 @@
       }
     }
   ],
-  "deBai": "Robot khảo sát được thả dù xuống cao nguyên đất đỏ, phải tới **trạm quan sát** (ô xanh phía trên) mà không rơi vào **hai miệng núi lửa**. Dù xoay lung tung nên **mỗi lượt robot nhìn về một hướng khác nhau**.\n\nXe này có **la bàn**: khối \"góc quay\" luôn cho biết xe đang nhìn về đâu. Bắc (lên trên) là **0**, đông (phải) là **90**, tây (trái) là **−90**.\n\nHãy tạo khối riêng **\"quay tới hướng …\"** rồi dùng nó để đi theo bản đồ:\n\n1. hướng **−45** (tây bắc), đi **70 cm**\n2. hướng **45** (đông bắc), đi **140 cm**\n3. hướng **−45**, đi **70 cm**",
-  "nguyenLi": "\"Quay phải 90 độ\" là góc **tương đối**: kết quả còn tùy xe đang nhìn đi đâu. \"Nhìn về hướng bắc\" là góc **tuyệt đối**: ai làm cũng ra một kết quả. Muốn đổi góc tuyệt đối thành lệnh quay thì lấy hiệu:\n\n**góc cần quay = hướng muốn tới − hướng đang nhìn**\n\nXe nhìn 60°, muốn tới −45°: quay −45 − 60 = −105°, tức là quay trái 105°. Số âm trong khối \"quay phải\" nghĩa là quay trái. Đây cũng là phép tính **sai số** trong mọi bộ điều khiển: đích trừ hiện tại.\n\nKim la bàn chỉ bắc vì Trái Đất là một nam châm khổng lồ, kim nam châm quay cho tới khi nằm dọc theo **từ trường** Trái Đất. Con quay trong xe thì khác: nó chỉ biết mình đã quay bao nhiêu so với lúc bật máy. Điện thoại và máy bay không người lái dùng cả hai và sửa lỗi cho nhau.\n\nNói với học sinh: \"rẽ phải\" chỉ đúng khi hai người đứng cùng chiều. \"Đi về phía mặt trời mọc\" thì ai đứng kiểu gì cũng đi giống nhau.",
+  "deBai": "Robot khảo sát được thả dù xuống cao nguyên đất đỏ, phải tới **trạm quan sát** (ô xanh phía trên) mà không rơi vào **hai miệng núi lửa**. Dù xoay lung tung nên **mỗi lượt robot nhìn về một hướng khác nhau**.\n\nXe này có **la bàn**: khối \"góc quay\" luôn cho biết xe đang nhìn về đâu. Bắc (lên trên) là **0**, đông (phải) là **90**, tây (trái) là **−90**.\n\nKhối \"quay phải … độ\" có sẵn chỉ biết quay **thêm** một góc. Hãy tự tạo một khối riêng nhận vào một **hướng** và làm xe nhìn về đúng hướng đó, dù trước đấy xe đang nhìn đi đâu. Rồi dùng nó để đi theo bản đồ:\n\n1. hướng **−45** (tây bắc), đi **70 cm**\n2. hướng **45** (đông bắc), đi **140 cm**\n3. hướng **−45**, đi **70 cm**",
+  "nguyenLi": "\"Quay phải 90 độ\" là góc **tương đối**: kết quả còn tùy xe đang nhìn đi đâu. \"Nhìn về hướng bắc\" là góc **tuyệt đối**: ai làm cũng ra một kết quả. Từ hướng đang nhìn tới hướng muốn nhìn còn thiếu bao nhiêu độ, phần thiếu đó gọi là **sai số**. Xe nhìn 60°, muốn nhìn −45° thì còn thiếu 105° về bên trái. Mọi bộ điều khiển đều làm một việc: đo sai số rồi làm cho nó về 0. Quay phải một góc âm cũng chính là quay trái.\n\nKim la bàn chỉ bắc vì Trái Đất là một nam châm khổng lồ, kim nam châm quay cho tới khi nằm dọc theo **từ trường** Trái Đất. Con quay trong xe thì khác: nó chỉ biết mình đã quay bao nhiêu so với lúc bật máy. Điện thoại và máy bay không người lái dùng cả hai và sửa lỗi cho nhau.\n\nNói với học sinh: \"rẽ phải\" chỉ đúng khi hai người đứng cùng chiều. \"Đi về phía mặt trời mọc\" thì ai đứng kiểu gì cũng đi giống nhau.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -168,14 +168,14 @@
     }
   ],
   "goiY": [
-    "Xe đang nhìn về hướng 60. Muốn nhìn về hướng 90 thì quay phải bao nhiêu? Muốn nhìn về hướng 0 thì sao?",
+    "Đứng lên, nhìn về một hướng bất kì rồi quay về phía cửa sổ. Bạn khác nhìn hướng khác, cũng quay về cửa sổ. Hai bạn có quay cùng một góc không? Mỗi bạn cần biết hai điều gì để tính ra góc của mình?",
     {
-      "noiDung": "Lấy **hướng muốn tới trừ góc quay** rồi đưa vào khối \"quay phải … độ\". Kết quả âm thì xe tự quay trái. Tạo khối riêng có một ô nhập tên là **hướng**.",
-      "moSauLanThu": 1
+      "noiDung": "Vẽ một vòng tròn, ghi 0 ở trên, 90 bên phải, −90 bên trái. Chọn vài hướng xe đang nhìn và một hướng muốn tới, đếm trên vòng xem phải quay bao nhiêu, bên nào. Bạn tìm ra phép tính nào đúng cho **mọi** trường hợp? Trong phép tính đó, số nào xe tự đọc được, số nào bạn đưa vào?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Khối \"quay tới hướng (hướng)\": { quay phải (hướng − góc quay) độ }. Chương trình: tới hướng −45, đi 70, tới hướng 45, đi 140, tới hướng −45, đi 70, tới hướng 0.",
-      "moSauLanThu": 2
+      "noiDung": "Xe quay nhầm phía, hoặc lần đầu đúng mà lần sau sai? Lấy một ví dụ đã đếm trên vòng tròn, thay số vào phép tính của bạn: kết quả ra đúng số và đúng dấu chưa? Phép tính ra số âm thì xe quay về phía nào? Kiểm tra thêm: góc hiện tại được đọc lại mỗi lần quay, hay bạn dùng số cũ?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

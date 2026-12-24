@@ -32,7 +32,7 @@
     }
   },
   "deBai": "Robot **huấn luyện viên** màu tím đứng đối diện và tập mẫu, lặp đi lặp lại. Robot của bạn phải tập theo **như soi gương**: huấn luyện viên quay về phía nào của phòng thì robot của bạn cũng quay về **phía đó**.\n\nHãy quan sát trước khi viết chương trình. Một lượt tập có **năm động tác**:\n\n1. quay chéo **45 độ** về một bên và **giơ tay 60 độ**\n2. giữ nguyên hướng, **hạ tay** về 0 độ\n3. quay sang bên kia, giơ tay 60 độ\n4. hạ tay về 0 độ\n5. quay về nhìn thẳng, tay ở 0 độ\n\nTập **hai lượt**. Mỗi động tác giữ yên ít nhất nửa giây. Cánh tay ở cổng **C**. Bên nào trước thì bạn tự nhìn nhé.",
-  "nguyenLi": "**Gương phẳng** tạo ảnh đối xứng với vật qua mặt gương: khoảng cách từ ảnh tới gương bằng khoảng cách từ vật tới gương, còn chiều **trước sau** bị đảo. Vì vật và ảnh quay mặt vào nhau nên bên phải của người này đối diện bên trái của người kia.\n\nNếu huấn luyện viên quay **trái** 45° (theo người nó) thì robot của bạn phải quay **phải** 45° (theo người mình). Góc bằng nhau, chiều quay ngược nhau. Nhìn từ trên xuống, hai robot luôn đối xứng qua vạch gương.\n\nTừ góc +45° sang góc −45° phải quay bao nhiêu? Không phải 45 mà là 45 + 45 = **90°**, vì phải quay về giữa rồi quay thêm chừng đó nữa.\n\nHai lần giơ tay giống hệt nhau, nên gom \"giơ, giữ, hạ\" thành **khối tự tạo**. Lập trình viên gọi việc bỏ chi tiết riêng, giữ phần chung là **trừu tượng hoá**.\n\nNói với học sinh: bạn đánh răng trước gương, giơ tay cầm bàn chải. Người trong gương giơ tay cùng phía với bạn, nhưng nếu bạn đó bước ra ngoài thì đó lại là tay còn lại.",
+  "nguyenLi": "**Gương phẳng** tạo ảnh đối xứng với vật qua mặt gương: khoảng cách từ ảnh tới gương bằng khoảng cách từ vật tới gương, còn chiều **trước sau** bị đảo. Vì vật và ảnh quay mặt vào nhau nên bên phải của người này đối diện bên trái của người kia.\n\nVì vậy khi huấn luyện viên quay về một bên (theo người nó) thì robot của bạn phải quay về bên ngược lại (theo người mình). Góc bằng nhau, chiều quay ngược nhau. Nhìn từ trên xuống, hai robot luôn đối xứng qua vạch gương.\n\nQuay từ chéo bên này sang chéo bên kia thì phải đi **qua hướng nhìn thẳng** rồi còn đi tiếp, nên góc quay lớn hơn góc của động tác đầu.\n\nNhững động tác lặp lại giống hệt nhau thì gom được thành **khối tự tạo**. Lập trình viên gọi việc bỏ chi tiết riêng, giữ phần chung là **trừu tượng hoá**.\n\nNói với học sinh: bạn đánh răng trước gương, giơ tay cầm bàn chải. Người trong gương giơ tay cùng phía với bạn, nhưng nếu bạn đó bước ra ngoài thì đó lại là tay còn lại.",
   "mucTieu": [
     {
       "loai": "chuoiTuThe",
@@ -151,18 +151,14 @@
     }
   ],
   "goiY": [
-    "Đứng lên và tập theo huấn luyện viên trên màn hình. Bạn quay về bên phải hay bên trái của bạn trước?",
+    "Đứng lên và tập theo huấn luyện viên trên màn hình như đang soi gương. Bạn quay về bên phải hay bên trái **của bạn** trước?",
     {
-      "noiDung": "Động tác 1 là quay **phải** 45. Từ bên phải sang bên trái phải quay **trái 90**, không phải 45.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Tạo khối **vươn tay**: { động cơ C tới 60, chờ 0,5 giây, động cơ C tới 0, chờ 0,5 giây }.",
+      "noiDung": "Chia một lượt thành từng động tác và ghi ra giấy: sau mỗi động tác, robot nhìn về đâu, tay cao hay thấp. Từ chỗ nhìn chéo bên này sang nhìn chéo bên kia, robot quay qua những hướng nào? Việc gì xuất hiện hai lần y hệt nhau trong một lượt?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "**Lặp lại 2 lần** { phải 45, vươn tay, trái 90, vươn tay, phải 45 }.",
-      "moSauLanThu": 3
+      "noiDung": "Khung chấm báo sai ở động tác 3? Vẽ ba tia: chéo trái, thẳng, chéo phải, rồi đếm số độ từ tia ngoài cùng này sang tia ngoài cùng kia. Lượt thứ hai bị lệch? Cộng mọi góc quay trong một lượt, phải tính dương, trái tính âm: tổng phải bằng mấy thì robot mới nhìn thẳng lại? Động tác bị bỏ sót thì xem robot có đứng yên đủ lâu không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

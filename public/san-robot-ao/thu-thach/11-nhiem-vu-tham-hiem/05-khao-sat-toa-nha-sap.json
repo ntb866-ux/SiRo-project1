@@ -961,8 +961,8 @@
   ],
   "hienTiaDo": true,
   "soDo": true,
-  "deBai": "Sau trận động đất, ba tòa nhà trong khu phố bị sập. Người vào gần rất nguy hiểm, nên xe khảo sát vào trước để **chụp ảnh từng tòa**.\n\nXe xuất phát ở góc dưới trái, mũi chỉ lên. Lần lượt: chạy tới **tòa phía bắc**, dừng **cách tường 8–12 cm** (gần để ảnh rõ, nhưng không chạm vì tường có thể đổ thêm), đứng yên **2 giây** để chụp ảnh, rồi **quay phải 90°** để nhìn sang tòa kế tiếp (phía đông), làm y như vậy, rồi tới tòa phía nam.\n\nKhoảng cách tới mỗi tòa thay đổi theo lượt chạy. Xe có **cảm biến siêu âm** ở mũi.",
-  "nguyenLi": "**Cảm biến tương tự (analog).** Công tắc chạm chỉ báo 0 hoặc 1. Siêu âm thì báo một **số đo liên tục**: 31,4 cm; 12,0 cm; 8,7 cm… Số đo thay đổi dần theo khoảng cách thật, nên gọi là tín hiệu **tương tự** (giống như, tương ứng với đại lượng thật). Nhờ vậy xe biết được \"còn bao xa\", không phải đâm vào mới biết, và dừng được ở một khoảng chọn trước.\n\n**Vì sao xe dừng hơi quá?** Chương trình đọc cảm biến từng lần, mỗi lần cách nhau một chút, và xe đang chạy còn có **quán tính**: sau lệnh dừng, xe trôi thêm vài mm đến hơn 1 cm. Đặt ngưỡng 10 cm thì xe đứng ở khoảng 8,7 cm. Muốn dừng đúng hơn thì giảm tốc độ hoặc chọn ngưỡng lớn hơn một chút.\n\n**Vòng lặp.** Ba lần khảo sát giống nhau: chạy, chờ gần, dừng, chụp, quay phải. Viết một lần, lặp 3 lần.\n\nNói với học sinh: công tắc chạm như hỏi \"tới chưa?\" và chỉ nghe \"chưa… chưa… rồi!\". Siêu âm như hỏi \"còn bao xa?\" và nghe \"30 cm… 20 cm… 10 cm\".",
+  "deBai": "Sau trận động đất, ba tòa nhà trong khu phố bị sập. Người vào gần rất nguy hiểm, nên xe khảo sát vào trước để **chụp ảnh từng tòa**.\n\nXe xuất phát ở góc dưới trái, mũi chỉ lên, ngay hướng **tòa phía bắc**. Chụp xong tòa phía bắc thì tới **tòa phía đông** (bên phải sân), cuối cùng là **tòa phía nam** (phía dưới).\n\nMuốn ảnh rõ, xe phải đứng yên **2 giây** và cách tường **8–12 cm**. Đừng chạm vào tường, vì tường có thể đổ thêm.\n\nKhoảng cách tới mỗi tòa thay đổi theo lượt chạy. Xe có **cảm biến siêu âm** ở mũi.",
+  "nguyenLi": "**Cảm biến tương tự (analog).** Công tắc chạm chỉ báo 0 hoặc 1. Siêu âm thì báo một **số đo liên tục**: 31,4 cm; 12,0 cm; 8,7 cm… Số đo thay đổi dần theo khoảng cách thật, nên gọi là tín hiệu **tương tự** (giống như, tương ứng với đại lượng thật). Nhờ vậy xe biết được \"còn bao xa\", không phải đâm vào mới biết, và dừng được ở một khoảng chọn trước.\n\n**Vì sao xe dừng hơi quá?** Chương trình đọc cảm biến từng lần, mỗi lần cách nhau một chút, và xe đang chạy còn có **quán tính**: sau lệnh dừng, xe trôi thêm vài mm đến hơn 1 cm. Muốn dừng đúng hơn thì giảm tốc độ, hoặc ra lệnh dừng sớm hơn một chút.\n\n**Vòng lặp.** Ba lần khảo sát giống nhau, chỉ khác tòa nhà trước mặt. Việc nào giống nhau thì chỉ cần viết một lần.\n\nNói với học sinh: công tắc chạm như hỏi \"tới chưa?\" và chỉ nghe \"chưa… chưa… rồi!\". Siêu âm như hỏi \"còn bao xa?\" và nghe \"30 cm… 20 cm… 10 cm\".",
   "mucTieu": [
     {
       "loai": "dungLaiTrongCacVung",
@@ -1019,14 +1019,14 @@
     }
   ],
   "goiY": [
-    "Bật \"Hiện tia đo của cảm biến\" và chạy thử **chạy tới mãi**: số cm trên tia đỏ giảm dần khi xe tới gần tòa nhà.",
+    "Bịt mắt đi về phía bức tường, có bạn đọc to \"còn 30… còn 20…\". Bạn dừng ở con số nào? Số nào thì đã muộn?",
     {
-      "noiDung": "Một tòa: **chạy tới mãi**, **đợi đến khi** khoảng cách < 10, **dừng**, **đợi 2 giây**, **quay phải 90**.",
-      "moSauLanThu": 1
+      "noiDung": "Xe vừa đi vừa canh xem tường còn xa bao nhiêu. Bật \"Hiện tia đo của cảm biến\" để nhìn số đó giảm dần. Chụp xong một tòa, xe phải nhìn về đâu để việc ở tòa kế tiếp **giống hệt** việc vừa làm?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 6 khối: **lặp lại 3 lần** { chạy tới mãi; đợi đến khi khoảng cách < 10; dừng; đợi 2 giây; quay phải 90 }.",
-      "moSauLanThu": 2
+      "noiDung": "Xe chụp được ảnh mà vẫn thiếu sao, hoặc đụng tường? Đọc số đo lúc xe đã đứng yên hẳn rồi so với con số bạn chọn để dừng. Hai số chênh nhau vì xe còn trôi thêm do **quán tính**. Muốn số đo cuối cùng nằm gọn giữa 8 và 12 thì con số bạn chọn nên lớn hơn hay nhỏ hơn?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

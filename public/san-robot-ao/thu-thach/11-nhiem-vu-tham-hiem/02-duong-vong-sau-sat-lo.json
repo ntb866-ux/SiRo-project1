@@ -336,7 +336,7 @@
   ],
   "hienTiaDo": true,
   "deBai": "Sau trận mưa lũ, xe cứu trợ phải chở hàng **về làng** (ô xanh ở trên). Đường chính có hai đoạn có thể đã bị **đất đá sạt lở** chắn ngang, nhưng không ai biết đoạn nào: mỗi lần bấm Chạy, đường bị chặn ở chỗ khác (có lần không bị chặn, có lần bị chặn cả hai).\n\nTới mỗi **ngã rẽ** (ô vàng), xe dùng **cảm biến siêu âm** nhìn về phía trước. Đường phía trước thông thì đi thẳng. Bị chặn thì rẽ phải vào **đường đất vòng**, đi qua đoạn sạt lở rồi quay về đường chính ở ngã rẽ kế tiếp.\n\nĐường đất xấu và chậm, nên chỉ đi vòng khi thật sự cần. Số đo: xe xuất phát cách ngã rẽ 1 là 25 cm, hai ngã rẽ (và ngã rẽ 2 với cổng làng) cách nhau 65 cm, đường vòng cách đường chính 50 cm.",
-  "nguyenLi": "**Siêu âm đo khoảng cách bằng tiếng vang.** Cảm biến phát một chuỗi xung âm thanh tần số 40 kHz (tai người chỉ nghe tới khoảng 20 kHz), rồi đo thời gian chờ tiếng vang dội về. Âm thanh đi trong không khí khoảng **343 m/s**, đi tới vật rồi quay lại, nên khoảng cách = vận tốc × thời gian ÷ 2. Đống đất cách 15 cm thì tiếng vang về sau chưa tới một phần nghìn giây. Dơi và cá heo cũng \"nhìn\" bằng tiếng vang như vậy.\n\n**Rẽ nhánh.** Khối \"nếu … thì … không thì\" cho xe hai cách làm, chọn một tuỳ theo điều kiện lúc đó. Câu hỏi ở mỗi ngã rẽ giống nhau (\"phía trước gần hơn 40 cm không?\"), nên đặt khối nếu vào trong **vòng lặp 2 lần**: một khối quyết định dùng được cho cả hai ngã rẽ.\n\n**Chọn ngưỡng.** Đường thông thì siêu âm đo được từ 70 cm trở lên (tới đống đất ở xa hơn hoặc tới tường sân); bị chặn thì chỉ khoảng 15–20 cm. Ngưỡng nằm giữa hai nhóm số, ví dụ 40 cm, là an toàn.\n\nNói với học sinh: giống bạn hét vào vách núi rồi đếm xem bao lâu thì nghe tiếng vọng lại. Vách càng xa, tiếng vọng càng lâu.",
+  "nguyenLi": "**Siêu âm đo khoảng cách bằng tiếng vang.** Cảm biến phát một chuỗi xung âm thanh tần số 40 kHz (tai người chỉ nghe tới khoảng 20 kHz), rồi đo thời gian chờ tiếng vang dội về. Âm thanh đi trong không khí khoảng **343 m/s**, đi tới vật rồi quay lại, nên khoảng cách = vận tốc × thời gian ÷ 2. Đống đất cách 15 cm thì tiếng vang về sau chưa tới một phần nghìn giây. Dơi và cá heo cũng \"nhìn\" bằng tiếng vang như vậy.\n\n**Rẽ nhánh.** Khối \"nếu … thì … không thì\" cho xe hai cách làm, chọn một tuỳ theo điều kiện lúc đó. Xe trả lời câu hỏi đúng vào **lúc nó được hỏi**, không tự canh suốt đường. Hỏi từ xa quá hay hỏi sớm quá thì câu trả lời không còn đúng cho ngã rẽ. Hai ngã rẽ giống nhau nên cách quyết định viết một lần dùng được cho cả hai.\n\n**Chọn ngưỡng.** Đường thông thì siêu âm đo tới đống đất ở xa hơn hoặc tới tường sân; bị chặn thì số đo nhỏ hơn hẳn. Đọc số đo ở cả hai trường hợp rồi chọn một ngưỡng nằm **giữa** hai nhóm số, cách xa cả hai.\n\nNói với học sinh: giống bạn hét vào vách núi rồi đếm xem bao lâu thì nghe tiếng vọng lại. Vách càng xa, tiếng vọng càng lâu.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -391,14 +391,14 @@
     }
   ],
   "goiY": [
-    "Bật \"Hiện tia đo của cảm biến\" rồi chạy thử tới ngã rẽ 1: khi đường thông và khi bị chặn, siêu âm đo được bao nhiêu cm?",
+    "Bạn đi xe đạp tới ngã rẽ, thấy phía trước có cây đổ thì làm gì, không có thì làm gì? Bạn nhìn **trước khi** đi tiếp hay đi rồi mới nhìn?",
     {
-      "noiDung": "Đi 25 cm tới ngã rẽ 1. Ở ngã rẽ: **nếu** khoảng cách phía trước < 40 **thì** đi đường vòng (quay phải 90, đi 50, quay trái 90, đi 65, quay trái 90, đi 50, quay phải 90), **không thì** đi tới 65 cm. Sau đó xe đứng ở ngã rẽ 2, làm lại y hệt.",
-      "moSauLanThu": 1
+      "noiDung": "Đứng ở mỗi ngã rẽ, xe chỉ cần trả lời một câu: đường trước mặt thông hay bị chặn? Bật \"Hiện tia đo của cảm biến\" để xem số đo trong hai trường hợp. Dù đi thẳng hay đi vòng, xe phải tới ngã rẽ kế tiếp và nhìn về hướng nào để câu hỏi đó hỏi lại được?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 11 khối: đi tới 25 cm; **lặp lại 2 lần** { nếu khoảng cách < 40 thì [7 khối đường vòng] không thì [đi tới 65 cm] }.",
-      "moSauLanThu": 2
+      "noiDung": "Xe đi đúng ở ngã rẽ 1 mà sai ở ngã rẽ 2? Xem lúc xe vừa hết đường vòng: nó đứng ngay trên ô vàng chưa, mũi đã chỉ lên trên chưa? Vẽ đường vòng ra giấy, ở mỗi góc ghi xe rẽ trái hay phải **theo người ngồi trên xe**. Xe lúc nào cũng đi vòng, hoặc không bao giờ đi vòng, thì xem lại con số đem so với số đo.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

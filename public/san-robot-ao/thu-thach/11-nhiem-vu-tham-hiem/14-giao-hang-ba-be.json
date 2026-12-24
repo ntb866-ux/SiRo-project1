@@ -219,18 +219,14 @@
     }
   ],
   "goiY": [
-    "Làm cho hàng thứ nhất trước. Kể lại bằng lời: sang trái lấy, nâng cao, sang phải, hạ xuống, nhả, nâng lên, về giữa.",
+    "Kể thành lời việc bưng một hộp từ sàn bên trái đặt lên kệ bên phải. Lúc nào tay phải nâng cao, lúc nào mới được hạ? Vì sao không vừa đi vừa hạ?",
     {
-      "noiDung": "Lấy hàng: trái 90, đi 20, C tới 360, D 100 %, C tới 850, lùi 20. Sang bệ: quay phải **180**, đi 20, C tới **430**, dừng D, C tới 850, lùi 20, trái 90.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Gom cả đoạn đó thành khối **giao hàng** có tham số **độ**, thay số 430 bằng **độ**. Trước khi đi lấy thùng đầu tiên, nhớ nâng C lên 850 cho nam châm khỏi húc thùng.",
+      "noiDung": "Làm cho xong **hàng thứ nhất** đã, xe quay về giữa lối và nhìn lên trên như lúc đầu. Trước mỗi lần xe lăn bánh, tự hỏi: nam châm đang cao hay thấp, có vướng thùng hay bệ không? So hàng một với hàng hai: những con số nào giữ nguyên, con số nào đổi? Số đổi đó nên được đưa vào từ đâu?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Chương trình chính 7 khối: C tới 850, giao hàng (430), đi 50, giao hàng (510), đi 50, giao hàng (590), đi 50.",
-      "moSauLanThu": 3
+      "noiDung": "Thùng bị húc đi mất trước khi kịp hút? Xem nam châm ở độ cao nào lúc xe chạy tới thùng **đầu tiên**. Thùng rơi cạnh bệ thì xem thùng có được nâng cao hơn mép bệ trước khi tới gần không, và nam châm nhả lúc thùng đã chạm bệ chưa. Hàng hai lệch hết thì xem xong hàng một xe có đứng đúng giữa lối, nhìn đúng hướng không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 200

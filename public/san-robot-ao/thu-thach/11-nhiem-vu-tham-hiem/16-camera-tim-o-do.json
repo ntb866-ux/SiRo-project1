@@ -793,7 +793,7 @@
       }
     }
   ],
-  "deBai": "Bãi xe có bốn ô. Ô đã có xe thì biển **đỏ**, ô còn trống thì biển **xanh lá**. Mỗi lượt ô trống nằm ở một chỗ khác.\n\nXe có một **camera** gắn bên hông trái, nhìn sang dãy ô đỗ. Khối \"camera: vị trí ngang của màu xanh lá\" cho biết tấm biển xanh nằm ở đâu trong ảnh: **50** là mép phải, **0** là chính giữa, **−50** là mép trái, **100** là không thấy.\n\nHãy chạy dọc bãi, **dừng khi biển xanh ở chính giữa ảnh** (lúc đó xe đứng ngang ô trống), quay trái 90 rồi chạy vào ô. Siêu âm ở mũi giúp dừng trước bức tường cuối ô.",
+  "deBai": "Bãi xe có bốn ô. Ô đã có xe thì biển **đỏ**, ô còn trống thì biển **xanh lá**. Mỗi lượt ô trống nằm ở một chỗ khác.\n\nXe có một **camera** gắn bên hông trái, nhìn sang dãy ô đỗ. Khối \"camera: vị trí ngang của màu xanh lá\" cho biết tấm biển xanh nằm ở đâu trong ảnh: **50** là mép phải, **0** là chính giữa, **−50** là mép trái, **100** là không thấy.\n\nHãy cho xe đỗ gọn vào **ô trống**, bên trái đường. Xe phải đứng **ngang ô trống** rồi mới rẽ vào được. Nhìn số đo của camera, làm sao biết xe đang ngang ô trống? Cuối ô có bức tường, xe có thêm **siêu âm** ở mũi.",
   "nguyenLi": "Camera là **buồng tối** có thấu kính. Ánh sáng đi thẳng từ tấm biển qua thấu kính tới cảm biến ảnh. Biển nằm đúng trên **trục chính** thì ảnh ở giữa khung hình. Biển lệch sang một bên thì ảnh lệch theo. Vì vậy \"biển ở giữa ảnh\" cũng có nghĩa là \"camera đang ở ngay trước tấm biển\".\n\nMáy tính không hiểu \"tấm biển\". Nó xét từng điểm ảnh: phần đỏ, lục, lam bao nhiêu, có phải xanh lá không. Rồi nó lấy **trung bình** vị trí ngang của mọi điểm xanh lá. Con số đó chính là chỗ giữa của tấm biển.\n\nDừng thế nào cho trúng? Từ lúc camera chụp tới lúc bánh đứng hẳn mất một khoảng thời gian, xe chạy lố s = v·t cộng quãng trượt khi phanh. Có hai cách bớt lố: chạy **chậm lại**, hoặc ra lệnh dừng **sớm hơn** một chút.\n\nXe ô tô tự đỗ cũng tìm ô như vậy: chạy ngang dãy xe, cảm biến bên hông dò chỗ trống, rồi mới đánh lái vào.\n\nNói với học sinh: bạn ngồi xe buýt nhìn ra cửa sổ bên hông, chờ tiệm bánh. Tiệm hiện ở mép kính phía trước, trôi dần tới giữa kính. Đúng lúc nó ở giữa kính thì bạn đang ở ngay trước cửa tiệm.",
   "mucTieu": [
     {
@@ -835,18 +835,14 @@
     }
   ],
   "goiY": [
-    "Khi xe chạy sang phải, tấm biển xanh trong ảnh trôi về phía nào? Nó bắt đầu từ mép nào?",
+    "Ngồi trên xe nhìn ra cửa sổ bên hông, bạn thấy một tấm biển hiện ra ở mép kính nào trước rồi trôi về đâu? Khi biển ở giữa kính thì xe đang ở đâu so với tấm biển?",
     {
-      "noiDung": "Biển xuất hiện ở mép phải (gần 50) rồi giảm dần về 0. Vậy **chạy tới mãi**, **chờ đến khi** vị trí của màu xanh lá < 2.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Xe hay chạy lố? **Đặt tốc độ 30 %** trước khi chạy.",
+      "noiDung": "Cho xe chạy dọc bãi một lượt và nhìn số đo của camera: lúc chưa thấy biển, lúc biển vừa hiện, lúc xe đi ngang biển, lúc đi quá. Số đó đổi theo chiều nào? Xe nên thôi chạy khi số đo tới gần đâu? Rẽ vào ô rồi, camera không còn giúp được nữa, vậy cảm biến nào lo đoạn cuối?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 8 khối: đặt tốc độ 30; chạy tới mãi; chờ đến khi (camera xanh lá < 2); dừng; quay trái 90; chạy tới mãi; chờ đến khi (khoảng cách < 13); dừng.",
-      "moSauLanThu": 3
+      "noiDung": "Xe đỗ lệch hoặc chạm xe bên cạnh? Đọc số đo camera lúc xe đã đứng yên: nó đã vượt qua số giữa ảnh bao nhiêu? Đó là quãng xe chạy lố. Chạy chậm hơn, hoặc ra lệnh dừng sớm hơn một chút. Xe không bao giờ dừng? Số đo nhảy từng bước nên có thể **không lúc nào bằng đúng** con số bạn chờ.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

@@ -3529,7 +3529,7 @@
     }
   },
   "deBai": "Sau trận lũ, robot đi kiểm tra **ba cây cầu** nối tiếp nhau: cầu **bê tông** sáng, cầu **gỗ** nâu và cầu **nhựa đường** sẫm. Trên các cầu có những **vết nứt đen**. Gặp vết nứt nào, robot phải **dừng ngay trên đó 2 giây** để bơm keo, rồi đi tiếp tới **trạm kĩ thuật** (ô xanh).\n\nMặt cầu còn có vệt rêu và vệt nước. Chúng cũng sẫm màu nhưng **không phải vết nứt**, đừng phí keo và thời gian. Mỗi lần bấm Chạy, vết nứt nằm ở chỗ khác.\n\n**Làm theo hai bước.** Bước 1: cho robot chạy thẳng qua cả ba cầu và xem **biểu đồ độ sáng**. Mỗi loại mặt cầu, vệt bẩn, vết nứt cho độ sáng bao nhiêu? Bước 2: chọn một **ngưỡng** rồi viết chương trình bơm keo. Đường đỏ 50 trên biểu đồ chỉ là ví dụ, chưa chắc dùng được.\n\nNhìn biểu đồ, bạn thấy cầu nào hỏng nặng nhất?",
-  "nguyenLi": "Mắt dò line chiếu tia hồng ngoại xuống mặt cầu và đo phần **phản xạ** trở lại. Mặt sáng phản xạ nhiều, mặt sẫm **hấp thụ** nhiều. Ở vết nứt, ánh sáng gần như không quay về, nên biểu đồ có một **hố sâu và hẹp**.\n\nTrên biểu đồ có ba kiểu thay đổi: **bậc thang** rộng khi sang cầu khác, **lõm nông** ở vệt bẩn, **hố sâu hẹp** ở vết nứt. Cầu bê tông cho độ sáng khoảng 76, cầu gỗ khoảng 62, cầu nhựa đường chỉ khoảng 39, còn vết nứt xuống khoảng 10. Ngưỡng 50 hợp với hai cầu đầu nhưng hỏng ở cầu thứ ba, vì cả mặt cầu nhựa đường đã dưới 50. Ngưỡng an toàn nằm giữa **10 và 39**, khoảng **25**.\n\nNgười kĩ sư gọi việc này là tách **tín hiệu** khỏi **nhiễu**. Ngưỡng quá cao thì **báo nhầm**: dừng ở chỗ cầu còn tốt. Ngưỡng quá thấp thì **bỏ sót**: vết nứt thật bị lướt qua. Với cây cầu, bỏ sót nguy hiểm hơn báo nhầm.\n\nTốc độ cũng quan trọng. Cảm biến đọc từng lần cách nhau một chút, xe chạy quá nhanh thì vết nứt hẹp có thể lọt vào giữa hai lần đọc.\n\nNói với học sinh: bác sĩ xem điện tâm đồ không đo một con số, mà nhìn cả đường biểu diễn để tìm chỗ khác thường. Bạn cũng đang \"khám bệnh\" cho cây cầu như vậy.",
+  "nguyenLi": "Mắt dò line chiếu tia hồng ngoại xuống mặt cầu và đo phần **phản xạ** trở lại. Mặt sáng phản xạ nhiều, mặt sẫm **hấp thụ** nhiều. Ở vết nứt, ánh sáng gần như không quay về, nên biểu đồ có một **hố sâu và hẹp**.\n\nTrên biểu đồ có ba kiểu thay đổi: **bậc thang** rộng khi sang cầu khác, **lõm nông** ở vệt bẩn, **hố sâu hẹp** ở vết nứt. Ngưỡng 50 hợp với hai cầu đầu nhưng hỏng ở cầu thứ ba, vì cả mặt cầu nhựa đường đã dưới 50. Ngưỡng an toàn phải thấp hơn mặt cầu sẫm nhất mà vẫn cao hơn đáy vết nứt.\n\nNgười kĩ sư gọi việc này là tách **tín hiệu** khỏi **nhiễu**. Ngưỡng quá cao thì **báo nhầm**: dừng ở chỗ cầu còn tốt. Ngưỡng quá thấp thì **bỏ sót**: vết nứt thật bị lướt qua. Với cây cầu, bỏ sót nguy hiểm hơn báo nhầm.\n\nTốc độ cũng quan trọng. Cảm biến đọc từng lần cách nhau một chút, xe chạy quá nhanh thì vết nứt hẹp có thể lọt vào giữa hai lần đọc.\n\nNói với học sinh: bác sĩ xem điện tâm đồ không đo một con số, mà nhìn cả đường biểu diễn để tìm chỗ khác thường. Bạn cũng đang \"khám bệnh\" cho cây cầu như vậy.",
   "mucTieu": [
     {
       "loai": "dungLaiTrongCacVung",
@@ -3576,14 +3576,14 @@
     }
   ],
   "goiY": [
-    "Chạy thử một khối **chạy tới mãi** và nhìn biểu đồ. Đáy các hố sâu nhất là bao nhiêu? Mặt cầu sẫm nhất là bao nhiêu?",
+    "Cho robot chạy một lượt qua cả ba cầu rồi nhìn biểu đồ. Chỗ nào là bậc rộng, chỗ nào là vết lõm nông, chỗ nào là hố sâu và hẹp? Mỗi hình ứng với thứ gì trên mặt cầu?",
     {
-      "noiDung": "Ngưỡng phải nằm **dưới** mặt cầu nhựa đường và **trên** vết nứt. Dừng bơm keo xong, xe vẫn đang ở trên vết nứt: phải đi thêm vài xentimét rồi mới tìm tiếp, nếu không sẽ bơm lại đúng chỗ đó.",
-      "moSauLanThu": 1
+      "noiDung": "Ghi ra giấy hai số: mặt cầu **sẫm nhất** và **đáy** vết nứt. Con số để phân biệt phải nằm ở đâu so với hai số đó? Bơm keo xong, robot vẫn đang đứng trên vết nứt, vậy trước khi tìm tiếp nó phải làm gì? Bạn có biết trước có mấy vết nứt không?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 6 khối: **lặp mãi** { chạy tới mãi; **đợi đến khi** độ sáng < 25; dừng; đợi 2 giây; đi tới 7 cm }.",
-      "moSauLanThu": 2
+      "noiDung": "Robot cứ bơm mãi một chỗ? Nó đang thấy lại vết nứt cũ. Dừng ở chỗ cầu còn tốt, hoặc dừng ngay khi vào cầu nhựa đường? Đọc biểu đồ đúng lúc nó dừng: số đo đó là của vết nứt hay của mặt cầu? Con số bạn chọn đang quá cao hay quá thấp?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

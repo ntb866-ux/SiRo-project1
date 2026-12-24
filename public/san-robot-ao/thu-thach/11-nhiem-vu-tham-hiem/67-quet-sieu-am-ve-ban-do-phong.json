@@ -1141,7 +1141,7 @@
     }
   ],
   "deBai": "Robot bị thả vào giữa một **căn phòng kín** không có ánh sáng. Phòng có **tám vách**, mỗi vách cách robot một khoảng khác nhau, và phòng đổi hình dạng mỗi lần bấm Chạy. Camera không dùng được, chỉ còn mắt **siêu âm** ở mũi và **bút vẽ** ở tâm robot.\n\nHãy vẽ **bản đồ** căn phòng ngay trên sàn. Cứ mỗi **45°**, robot đo khoảng cách tới vách rồi vẽ một **tia** từ tâm về phía vách đó, theo **tỉ lệ 1 : 2** (vách cách 80 cm thì tia dài 40 cm). Vẽ xong tám tia, nối tám đầu tia trong đầu, bạn sẽ thấy căn phòng thu nhỏ.\n\nChú ý: tia bắt đầu từ **tâm robot**, còn mắt siêu âm nằm ở mũi, **phía trước tâm 14 cm**.",
-  "nguyenLi": "Mỗi lần đo cho hai con số: **góc** đang nhìn và **khoảng cách** tới vách. Hai số đó xác định đúng một điểm trên mặt phẳng, gọi là **tọa độ cực**. Tọa độ (x, y) quen thuộc cũng cần hai số, chỉ khác cách đo.\n\nSiêu âm đo khoảng cách bằng tiếng vọng: d = v·t : 2, với v khoảng 343 m/s. Chia 2 vì âm thanh phải đi **tới vách rồi quay về**. Vách phải đối diện với cảm biến thì tiếng vọng mới dội thẳng về, nên phòng này có các vách vuông góc với hướng nhìn.\n\nCảm biến đo từ **mặt của nó**, không phải từ tâm robot. Khoảng cách thật từ tâm là số đo **cộng 14 cm**. Quên cộng thì mọi tia đều ngắn đi cùng một đoạn, bản đồ bị bóp vào tâm và **méo**: vách gần bị sai theo tỉ lệ nhiều hơn vách xa. Sai số lặp lại giống nhau như vậy gọi là **sai số hệ thống**, đo thêm nhiều lần cũng không hết, chỉ sửa được bằng cách cộng bù.\n\nRobot hút bụi và xe tự lái cũng quét như vậy bằng tia laze (**lidar**), hàng nghìn tia mỗi giây thay vì tám tia.\n\nNói với học sinh: bạn bịt mắt đứng giữa phòng, đưa cây gậy ra chạm tường, xoay một chút rồi chạm tiếp. Mỗi lần chạm, bạn chấm một điểm lên giấy. Đủ nhiều điểm thì tờ giấy hiện ra hình căn phòng.",
+  "nguyenLi": "Mỗi lần đo cho hai con số: **góc** đang nhìn và **khoảng cách** tới vách. Hai số đó xác định đúng một điểm trên mặt phẳng, gọi là **tọa độ cực**. Tọa độ (x, y) quen thuộc cũng cần hai số, chỉ khác cách đo.\n\nSiêu âm đo khoảng cách bằng tiếng vọng: d = v·t : 2, với v khoảng 343 m/s. Chia 2 vì âm thanh phải đi **tới vách rồi quay về**. Vách phải đối diện với cảm biến thì tiếng vọng mới dội thẳng về, nên phòng này có các vách vuông góc với hướng nhìn.\n\nCảm biến đo từ **mặt của nó**, không phải từ tâm robot. Quên phần lệch đó thì mọi tia đều ngắn đi cùng một đoạn, bản đồ bị bóp vào tâm và **méo**: vách gần bị sai theo tỉ lệ nhiều hơn vách xa. Sai số lặp lại giống nhau như vậy gọi là **sai số hệ thống**, đo thêm nhiều lần cũng không hết, chỉ sửa được bằng cách cộng bù.\n\nRobot hút bụi và xe tự lái cũng quét như vậy bằng tia laze (**lidar**), hàng nghìn tia mỗi giây thay vì tám tia.\n\nNói với học sinh: bạn bịt mắt đứng giữa phòng, đưa cây gậy ra chạm tường, xoay một chút rồi chạm tiếp. Mỗi lần chạm, bạn chấm một điểm lên giấy. Đủ nhiều điểm thì tờ giấy hiện ra hình căn phòng.",
   "mucTieu": [
     {
       "loai": "veGiongMau",
@@ -1191,14 +1191,14 @@
     }
   ],
   "goiY": [
-    "Làm một tia trước: đo, vẽ ra, rồi quay về tâm. Lúc quay về, robot đang ở chỗ khác nên số đo đã đổi. Làm sao nhớ được độ dài của tia?",
+    "Bịt mắt đứng giữa phòng, đưa gậy ra chạm tường rồi xoay người chạm tiếp. Để vẽ lại căn phòng, mỗi lần chạm bạn cần ghi nhớ những gì? Xoay mấy lần thì đủ một vòng?",
     {
-      "noiDung": "Đặt biến **d** trước khi đi, rồi \"đi tới d\" và \"lùi d\" dùng chung số đó. Đủ một vòng 360° thì cần mấy lần quay 45°?",
-      "moSauLanThu": 1
+      "noiDung": "Vẽ cho đúng **một tia** đã: từ số đo của siêu âm, tính ra độ dài tia trên bản đồ theo tỉ lệ trong đề, nhớ là mắt siêu âm không nằm ở tâm robot. Vẽ xong, robot phải về đúng tâm. Lúc đó đo lại thì số đo còn như cũ không? Vậy phải làm gì với độ dài tia ngay từ đầu?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 6 khối: hạ bút; **lặp lại 8 lần** { đặt **d** = (khoảng cách + 14) : 2; đi tới **d**; đi lùi **d**; quay phải 45 }.",
-      "moSauLanThu": 2
+      "noiDung": "Các tia không cùng xuất phát từ một điểm? So quãng đi ra với quãng đi về: hai số có bằng nhau không, hay quãng về được tính lại lúc robot đã ở chỗ khác? Tia nào cũng ngắn hơn hình mẫu một chút? Đo bằng tay một vách: từ mắt siêu âm tới vách và từ tâm robot tới vách, hai số lệch nhau bao nhiêu, và bạn đã tính phần lệch đó **trước** khi thu nhỏ chưa?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 180

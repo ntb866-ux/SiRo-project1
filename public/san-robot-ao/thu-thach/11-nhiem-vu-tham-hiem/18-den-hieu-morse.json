@@ -46,7 +46,7 @@
       "mau": "vang"
     }
   },
-  "deBai": "Bộ đàm hỏng, trời tối, ngoài khơi có tàu cứu hộ. Robot phải chạy **60 cm** ra **đỉnh mỏm đất** (ô vàng) rồi dùng **đèn báo** trên nắp phát tín hiệu cầu cứu **SOS** bằng mã Morse.\n\n- **S** là ba nháy **ngắn** (tích tích tích)\n- **O** là ba nháy **dài** (tè tè tè)\n\nNhịp chuẩn: nháy ngắn dài **1 đơn vị**, nháy dài **3 đơn vị**. Nghỉ giữa hai nháy trong một chữ là **1 đơn vị**, nghỉ giữa hai chữ là **3 đơn vị**. Hãy chọn một đơn vị là **0,4 giây**.\n\nDùng khối **sáng đèn báo … giây** và khối **chờ … giây**. Khung dưới sân cho biết người trên tàu đọc được gì.",
+  "deBai": "Bộ đàm hỏng, trời tối, ngoài khơi có tàu cứu hộ. Robot phải chạy **60 cm** ra **đỉnh mỏm đất** (ô vàng) rồi dùng **đèn báo** trên nắp phát tín hiệu cầu cứu **SOS** bằng mã Morse.\n\n- **S** là ba nháy **ngắn** (tích tích tích)\n- **O** là ba nháy **dài** (tè tè tè)\n\nNhịp chuẩn: nháy ngắn dài **1 đơn vị**, nháy dài **3 đơn vị**. Nghỉ giữa hai nháy trong một chữ là **1 đơn vị**, nghỉ giữa hai chữ là **3 đơn vị**. Hãy chọn một đơn vị là **0,4 giây**.\n\nTrong lúc nghỉ, đèn phải tắt. Khung dưới sân cho biết người trên tàu đọc được gì.",
   "nguyenLi": "Mã Morse gửi tin bằng tín hiệu chỉ có hai trạng thái: **sáng** và **tắt**. Thông tin nằm ở **độ dài** của mỗi lần sáng và mỗi lần tắt. Vì vậy khoảng nghỉ cũng là một phần của tin: quên nghỉ thì ba nháy ngắn dính thành một nháy dài, S biến thành T.\n\nNgười nhận không biết trước đơn vị của bạn dài bao nhiêu. Họ so các nháy với nhau: nháy nào dài gấp ba thì là \"tè\". Điều quan trọng là **tỉ lệ 1 : 3**, không phải số giây.\n\nChọn đơn vị 0,4 giây vì mắt người giữ lại hình ảnh khoảng 0,1 giây (sự lưu ảnh). Nháy và nghỉ ngắn hơn mức đó thì mắt thấy sáng liên tục.\n\nĐèn từ xa vẫn nhanh: ánh sáng đi 300 000 km mỗi giây, tàu cách 3 km thấy nháy sau 1 phần trăm nghìn giây. Cáp quang ngày nay cũng gửi dữ liệu bằng cách bật tắt ánh sáng, chỉ khác là hàng tỉ lần mỗi giây.\n\nNói với học sinh: hai bạn ở hai nhà đối diện, tối cầm đèn pin. Quy ước trước: nháy ngắn, nháy dài là gì. Không cần nói mà vẫn hiểu nhau.",
   "mucTieu": [
     {
@@ -98,18 +98,14 @@
     }
   ],
   "goiY": [
-    "Vỗ tay thử SOS theo nhịp trước. Bạn có nghỉ giữa hai chữ không? Nghỉ đó dài hơn hay ngắn hơn nghỉ giữa hai nháy?",
+    "Vỗ tay thử SOS theo nhịp. Bạn có nghỉ giữa hai chữ không? Nghỉ đó dài hơn hay ngắn hơn nghỉ giữa hai nháy? Không nghỉ thì người nghe hiểu thành gì?",
     {
-      "noiDung": "Chữ S: **lặp lại 3 lần** { sáng đèn báo 0,4 giây, chờ 0,4 giây }. Chữ O chỉ khác đúng một số: sáng **1,2** giây.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Sau nháy cuối của một chữ đã có sẵn 0,4 giây nghỉ. Giữa hai chữ cần 1,2 giây, vậy chờ **thêm 0,8** giây.",
+      "noiDung": "Vẽ tín hiệu lên giấy kẻ ô, mỗi ô là một đơn vị: ô nào sáng thì tô, ô nào tắt để trắng. Chữ S và chữ O giống nhau ở đâu, khác nhau đúng ở điểm nào? Đổi số ô ra giây rồi hãy ráp chữ S, chạy thử xem tàu đọc được gì.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Tạo khối **phát chữ** có tham số **dài**: lặp 3 lần { sáng đèn báo **dài** giây, chờ 0,4 }. Chính: đi 60, phát chữ 0,4, chờ 0,8, phát chữ 1,2, chờ 0,8, phát chữ 0,4.",
-      "moSauLanThu": 3
+      "noiDung": "Tàu đọc ra chữ lạ, hoặc các chữ dính vào nhau? Đếm số ô trắng **thật sự** nằm giữa hai chữ trên hình vẽ của bạn, nhớ tính cả khoảng nghỉ đã có sẵn sau nháy cuối. Đọc được SOS mà thiếu sao thì đo xem quãng nghỉ giữa hai chữ dài gấp mấy lần quãng nghỉ giữa hai nháy.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90
