@@ -58,7 +58,7 @@
   "goiY": [
     "Robot đang đứng giữa một ô của lưới. Ô xanh là ô ngay phía trước. Từ tâm ô này tới tâm ô kia là bao nhiêu cm?",
     {
-      "noiDung": "Trong nhóm khối Chuyển động có khối **đi tới … cm**. Một khối này đủ để robot đi thẳng rồi tự dừng.",
+      "noiDung": "Trong nhóm khối Di chuyển có khối **đi tới … cm**. Một khối này đủ để robot đi thẳng rồi tự dừng.",
       "moSauLanThu": 1
     },
     {
