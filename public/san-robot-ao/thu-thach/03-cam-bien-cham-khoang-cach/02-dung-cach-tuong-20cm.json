@@ -154,11 +154,11 @@
   "goiY": [
     "Bạn bịt mắt đi về phía tường, có người đọc to khoảng cách còn lại. Nghe tới đâu thì bạn dừng? Robot nghe con số đó từ cảm biến nào?",
     {
-      "noiDung": "Robot vừa chạy vừa canh **một con số**: tường còn xa bao nhiêu. Càng gần tường, số đó tăng hay giảm? Tới lúc nào thì robot thôi canh, và lúc đó nó phải làm gì?",
+      "noiDung": "Robot vừa chạy vừa canh **một con số**: tường còn xa bao nhiêu. Càng gần tường, số đó tăng hay giảm? Số đo nhảy từng nấc, ví dụ 21,3 rồi 19,6. Nếu robot chỉ chịu dừng khi gặp **đúng y** một con số thì có chắc nó gặp không?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Robot chạy qua vạch xanh luôn? Số đo nhảy từng nấc nên có thể không bao giờ đúng y con số bạn chờ. Robot đứng yên rồi mà số đo vẫn nhỏ hơn 20? Lấy 20 trừ số đo đó, bạn được quãng robot trôi thêm vì **quán tính**. Muốn trôi ít hơn thì đổi con số nào? Muốn bù cho quãng trôi thì đổi con số nào?",
+      "noiDung": "Robot chạy qua vạch xanh luôn? Bạn đang hỏi \"có bằng số đó không?\", mà số đo lại nhảy qua số đó. Hỏi thế nào để câu trả lời **vẫn là đúng** cả khi số đo nhảy từ 21 xuống 19? Robot dừng được rồi mà số đo vẫn nhỏ hơn 20? Lấy 20 trừ số đo, bạn được quãng robot trôi thêm vì **quán tính**. Muốn trôi ít hơn, hoặc muốn bù cho quãng trôi, thì đổi con số nào?",
       "moSauLanThu": 4
     }
   ],
