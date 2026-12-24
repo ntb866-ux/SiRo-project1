@@ -13,7 +13,7 @@
   const XE_TRONG = { banh: 'thuong', sa: [], duoi: [], tren: [], gam: [], but: false, co: null };
   const L = SRALinhKien;
   const thamSo = new URLSearchParams(location.search);
-  const boQua = thamSo.get('xe') == 'mau' || thamSo.get('chonXe') == '0';
+  const boQua = thamSo.get('xe') == 'mau' || thamSo.get('chonXe') == '0' || !!SRA.xemBaiLam;
 
   let kieu = 'mau';          // xe trên sân bắt đầu từ robot mẫu hay từ xe trống
   let nho = {};              // xe gần nhất của từng kiểu { mau, tu }: đổi qua lại trong bảng lắp ráp không mất xe
@@ -26,10 +26,12 @@
     return b && b.xe && typeof b.xe == 'object' ? b : null;
   }
   function ghi(ban) {
+    if (SRA.xemBaiLam) return;               // giáo viên đang xem bài của học sinh
     try {
       let d = docTatCa();
       d[SRA.bai.id] = ban;
       localStorage.setItem(KHOA, JSON.stringify(d));
+      if (SRA.tienDo.khiDoi) SRA.tienDo.khiDoi(SRA.bai.id, 'ma');
     } catch (e) { /* trình duyệt chặn bộ nhớ: xe vẫn dùng được trong lần mở này */ }
   }
   function ngungDungXeLuu() { let b = docLuu(); if (b) ghi(Object.assign(b, { dung: false })); }
