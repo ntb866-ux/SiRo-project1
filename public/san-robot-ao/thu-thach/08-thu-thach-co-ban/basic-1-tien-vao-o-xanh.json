@@ -22,7 +22,7 @@
     }
   },
   "deBai": "Robot đứng ở **giữa sân**, mặt hướng lên trên. Hãy lập trình cho robot **tiến vào ô xanh** phía trước và **dừng lại bên trong ô**.\n\nMỗi ô của lưới rộng 25 cm. Sân nhỏ (100 × 100 cm): đi quá đà là đâm vào tường.",
-  "nguyenLi": "Hai bánh quay cùng chiều, cùng tốc độ thì robot đi thẳng. Mỗi vòng quay, bánh xe lăn được một đoạn bằng chu vi bánh (π × đường kính), nên quãng đường = số vòng × chu vi. Khối \"đi tới … cm\" tự tính số vòng bánh cần quay rồi dừng đúng chỗ.\n\nNói với học sinh: robot đứng giữa một ô, ô xanh là ô kế tiếp. Từ giữa ô này sang giữa ô kia đúng bằng một cạnh ô, tức 25 cm.",
+  "nguyenLi": "Hai bánh quay cùng chiều, cùng tốc độ thì robot đi thẳng. Mỗi vòng quay, bánh xe lăn được một đoạn bằng chu vi bánh (π × đường kính), nên quãng đường = số vòng × chu vi. Khi bạn ra lệnh đi một quãng, robot tự đổi quãng đó thành số vòng bánh rồi phanh lại.\n\nRobot không cần dừng đúng giữa ô. Ô có bề rộng, nên quãng đường ngắn hơn hay dài hơn một chút vẫn đạt: đó là **sai số cho phép**.\n\nNói với học sinh: robot đứng giữa một ô, ô xanh là ô kế tiếp. Đặt ngón tay lên tâm hai ô rồi so khoảng cách đó với cạnh một ô.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -56,14 +56,14 @@
     }
   ],
   "goiY": [
-    "Robot đang đứng giữa một ô của lưới. Ô xanh là ô ngay phía trước. Từ tâm ô này tới tâm ô kia là bao nhiêu cm?",
+    "Đặt một ngón tay lên giữa ô robot đang đứng, ngón kia lên giữa ô xanh. Khoảng cách giữa hai ngón tay bằng mấy cạnh ô?",
     {
-      "noiDung": "Trong nhóm khối Di chuyển có khối **đi tới … cm**. Một khối này đủ để robot đi thẳng rồi tự dừng.",
-      "moSauLanThu": 1
+      "noiDung": "Robot chỉ cần làm một việc: đi thẳng một quãng rồi tự đứng lại. Quãng đó dài bao nhiêu thì robot nằm gọn trong ô xanh, không chạm mép nào?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Mỗi ô rộng 25 cm, nên dùng một khối \"đi tới **25** cm\". Robot dừng trong khoảng 12,5 cm tới 37,5 cm là vẫn ở trong ô.",
-      "moSauLanThu": 2
+      "noiDung": "Robot dừng khi mới chạm mép ô, hay đã lao tới tường? Đếm trên lưới xem nó đi được mấy ô, so với số ô cần đi, rồi mới sửa quãng đường.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 20

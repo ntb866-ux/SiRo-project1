@@ -130,8 +130,8 @@
       "mau": "lam"
     }
   },
-  "deBai": "Con đường treo trên vực có hai phần: **ba bậc thang**, rồi tới một **vòng vuông** có ba đồng xu. Mỗi ô rộng **25 cm**. Robot đứng ở ô đầu, mặt hướng **lên trên**.\n\nHãy leo hết bậc thang, đi quanh vòng vuông để **nhặt đủ ba đồng xu**, rồi dừng ở **ô lam** để lấy thêm sao.\n\nHai phần đường có hai kiểu lặp khác nhau. Bạn có viết được với **9 khối** không?",
-  "nguyenLi": "Một vòng lặp chỉ mô tả được **một** kiểu lặp lại. Đường đi có hai đoạn với hai quy luật khác nhau nên cần **hai vòng lặp nối tiếp**: vòng thứ nhất chạy xong hết rồi vòng thứ hai mới bắt đầu. Cách ghép này khác với vòng lặp lồng nhau. Nối tiếp thì số lần chạy **cộng** lại (3 + 4), lồng nhau thì số lần chạy **nhân** lên.\n\nMuốn lặp được, mỗi lượt phải kết thúc ở trạng thái giống lúc bắt đầu. Một bậc thang gồm quay phải 90° rồi quay trái 90°, tổng góc quay bằng 0 nên robot vẫn nhìn lên trên. Một cạnh hình vuông quay 90°, sau 4 cạnh là 360° nên robot cũng về hướng cũ.\n\nNói với học sinh: tập thể dục có hai bài, bài một nhảy 3 lần, bài hai vươn vai 4 lần. Bạn làm xong hẳn bài một rồi mới sang bài hai.",
+  "deBai": "Con đường treo trên vực có hai phần: **ba bậc thang**, mỗi bậc cao một ô và rộng một ô (nhìn hình xem bậc ngả về phía nào), rồi tới một **vòng vuông** có ba đồng xu. Mỗi ô rộng **25 cm**; tâm hai góc kề nhau của vòng vuông cách nhau **50 cm**. **Ô lam** là góc đầu tiên của vòng, nằm ngay trên ô cuối của bậc thang. Số ghi sẵn trong khối lệnh chỉ là số mẫu, chưa chắc hợp với sân này. Robot đứng ở ô đầu, mặt hướng **lên trên**.\n\nHãy leo hết bậc thang, đi quanh vòng vuông để **nhặt đủ ba đồng xu**, rồi dừng ở **ô lam** để lấy thêm sao.\n\nHai phần đường có hai kiểu lặp khác nhau. Bạn có viết được với **9 khối** không?",
+  "nguyenLi": "Một vòng lặp chỉ mô tả được **một** kiểu lặp lại. Đường đi có hai đoạn với hai quy luật khác nhau nên cần **hai vòng lặp nối tiếp**: vòng thứ nhất chạy xong hết rồi vòng thứ hai mới bắt đầu. Cách ghép này khác với vòng lặp lồng nhau. Nối tiếp thì số lần chạy **cộng** lại, lồng nhau thì số lần chạy **nhân** lên.\n\nMuốn lặp được, mỗi lượt phải kết thúc ở trạng thái giống lúc bắt đầu. Leo xong một bậc, robot phải nhìn lại hướng cũ thì bậc sau mới giống bậc trước. Đi hết một vòng kín thì tổng góc quay là 360° nên robot cũng về hướng cũ.\n\nNói với học sinh: tập thể dục có hai bài, bài một nhảy vài lần, bài hai vươn vai vài lần. Bạn làm xong hẳn bài một rồi mới sang bài hai.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -177,14 +177,14 @@
     }
   ],
   "goiY": [
-    "Che phần vòng vuông lại. Riêng bậc thang thì những lệnh nào lặp lại, mấy lần?",
+    "Lấy tay che phần vòng vuông lại. Riêng bậc thang thì robot lặp lại những động tác nào? Bây giờ che bậc thang: ở vòng vuông, nó lặp lại những động tác nào?",
     {
-      "noiDung": "Một bậc: đi 25, phải 90, đi 25, trái 90. Lặp 3 lần. Từ chân vòng vuông, đi thêm 25 cm nữa là tới ô lam, một góc của vòng.",
-      "moSauLanThu": 1
+      "noiDung": "Làm riêng bậc thang trước, chạy thử rồi nhìn robot đứng ở ô nào. Nó đã ở góc của vòng vuông chưa, hay còn thiếu một chút? Nối xong chỗ đó rồi mới làm vòng vuông, và nhớ một cạnh vòng vuông dài hơn một cạnh của bậc thang.",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 9 khối: **lặp 3 lần** { đi 25, phải 90, đi 25, trái 90 }; đi 25; **lặp 4 lần** { đi 50, phải 90 }.",
-      "moSauLanThu": 2
+      "noiDung": "Robot rơi ngay bậc đầu? Con đường mở ra ở phía trên hay bên trái, bên phải của robot lúc xuất phát, và bậc thang ngả về phía nào? Lên hết bậc mà vòng vuông bị lệch: xem trước khi bắt đầu vòng, robot có đứng đúng trên **ô lam** không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

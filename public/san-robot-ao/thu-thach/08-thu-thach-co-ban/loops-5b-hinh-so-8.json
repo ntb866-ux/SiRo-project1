@@ -226,8 +226,8 @@
       "mau": "lam"
     }
   },
-  "deBai": "Con đường treo trên vực có dạng **số 8**: hai vòng vuông, tâm hai góc kề nhau cách nhau **50 cm**, dính nhau ở một góc. Robot đứng ngay **góc chung**, mặt hướng **lên trên**. Trên đường có **6 đồng xu**.\n\nNhặt đủ sáu đồng xu mà không rơi, rồi dừng ở ô xuất phát (ô lam).\n\nThử tìm cách viết chỉ với **5 khối**. Gợi ý nằm ở câu hỏi: đi xong vòng thứ nhất, robot cần làm gì để vòng thứ hai **giống hệt** vòng thứ nhất?",
-  "nguyenLi": "Hình số 8 ở đây có **đối xứng tâm**: quay cả hình 180° quanh góc chung thì hình trùng với chính nó, vòng trên bên phải thành vòng dưới bên trái. Vì vậy nếu robot quay 180° tại góc chung, đường đi trước mặt nó giống hệt đường đi lúc đầu, và **cùng một đoạn chương trình** dùng lại được.\n\nChương trình có hai tầng lặp. Vòng lặp **trong** đi hết một hình vuông (4 lần). Vòng lặp **ngoài** làm việc đó 2 lần, mỗi lần kết thúc bằng một cú quay 180°. Số lần chạy của khối nằm trong cùng là **tích** 2 × 4 = 8. Tổng góc quay là 2 × (4 × 90° + 180°) = 1080°, đúng ba vòng, nên cuối cùng robot lại nhìn lên trên.\n\nNói với học sinh: một ngày trên đồng hồ có 24 lần kim phút quay hết vòng, mỗi vòng lại có 60 phút nhỏ. Vòng lặp nhỏ nằm trong vòng lặp lớn cũng như phút nằm trong giờ.",
+  "deBai": "Con đường treo trên vực có dạng **số 8**: hai vòng vuông, tâm hai góc kề nhau cách nhau **50 cm**, dính nhau ở một góc. Robot đứng ngay **góc chung**, mặt hướng **lên trên**. Trên đường có **6 đồng xu**.\n\nNhặt đủ sáu đồng xu mà không rơi, rồi dừng ở ô xuất phát (ô lam).\n\nThử tìm cách viết chỉ với **5 khối**. Hãy nghĩ về câu hỏi này: đi xong vòng thứ nhất, robot cần làm gì để vòng thứ hai **giống hệt** vòng thứ nhất?",
+  "nguyenLi": "Hình số 8 ở đây có **đối xứng tâm**: quay cả hình nửa vòng quanh góc chung thì hình trùng với chính nó, vòng trên bên phải thành vòng dưới bên trái. Vì vậy nếu tại góc chung robot quay về đúng hướng, đường đi trước mặt nó giống hệt đường đi lúc đầu, và **cùng một đoạn chương trình** dùng lại được.\n\nMột vòng lặp có thể nằm **bên trong** vòng lặp khác. Khi đó mỗi lượt của vòng ngoài chạy trọn vẹn vòng trong, nên số lần chạy của lệnh nằm trong cùng là **tích** hai số lần lặp.\n\nNói với học sinh: một ngày trên đồng hồ có 24 lần kim phút quay hết vòng, mỗi vòng lại có 60 phút nhỏ. Vòng lặp nhỏ nằm trong vòng lặp lớn cũng như phút nằm trong giờ.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -275,14 +275,14 @@
     }
   ],
   "goiY": [
-    "Đi một vòng vuông thì dùng vòng lặp nào? Sau vòng đó robot đứng ở đâu và nhìn về hướng nào?",
+    "Vẽ hình số 8 ra giấy, đặt bút ở góc chung và đi hết vòng thứ nhất. Bây giờ xoay tờ giấy thế nào để vòng thứ hai trông giống hệt vòng thứ nhất lúc đầu?",
     {
-      "noiDung": "Đi xong vòng thứ nhất, robot về góc chung và lại nhìn lên trên. Muốn vòng thứ hai cũng là \"đi 50, quay phải 90\" thì robot phải nhìn xuống dưới.",
-      "moSauLanThu": 1
+      "noiDung": "Đi xong một vòng vuông, robot trở lại góc chung và nhìn về hướng cũ. Cả vòng vuông đó giờ là **một việc lớn**. Giữa hai lần làm việc lớn, robot cần làm thêm một động tác nhỏ gì để vòng thứ hai nằm đúng trước mặt nó?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 5 khối: **lặp lại 2 lần** { **lặp lại 4 lần** { đi tới 50 cm, quay phải 90 độ }, quay phải 180 độ }.",
-      "moSauLanThu": 2
+      "noiDung": "Robot đi lại vòng cũ hoặc rơi ngay khi sang vòng thứ hai? Dừng nó ở góc chung sau vòng thứ nhất: mũi nó đang chỉ về đâu, còn vòng thứ hai nằm về phía nào? Nếu mới một cạnh mà nó đã rơi thì so quãng đi với khoảng cách giữa hai góc trong đề.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120
