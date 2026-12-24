@@ -890,6 +890,7 @@ var sanRobotAo = new function() {
       '    while True:\n' +
       '        pl = abs(left_motor.position - l0) / abs(trai) if abs(trai) >= 0.5 else 1\n' +
       '        pr = abs(right_motor.position - r0) / abs(phai) if abs(phai) >= 0.5 else 1\n' +
+      self.maQuayDeu() +
       '        if pl >= 1 - 0.5 / lon and pr >= 1 - 0.5 / lon:\n' +
       '            break\n' +
       '        vl = 0 if pl >= 1 else sra_toc_do_doc(pl * lon, (1 - pl) * lon, vmax) * trai / lon\n' +
@@ -902,6 +903,16 @@ var sanRobotAo = new function() {
       'def sra_chay_banh(trai, phai):\n' +
       '    tank_drive.on(max(-100, min(100, trai)), max(-100, min(100, phai)))\n' +
       '\n'
+    );
+  };
+
+  // Trong khối "quay bánh": hai bánh cùng số vòng thì chạy cùng tốc độ, để phần giữ thẳng
+  // (dong-co.js) giữ hướng cho xe. Bài hiệu chỉnh động cơ thì mỗi bánh vẫn tự lo phần mình.
+  this.maQuayDeu = function() {
+    if (typeof sraDongCo == 'undefined' || !sraDongCo.giuThang || !sraDongCo.giuThang()) return '';
+    return (
+      '        if trai == phai:\n' +
+      '            pl = pr = (pl + pr) / 2\n'
     );
   };
 
@@ -955,6 +966,7 @@ var sanRobotAo = new function() {
       '    while True:\n' +
       '        pl = abs(left_motor.angle() - l0) / abs(trai) if abs(trai) >= 0.5 else 1\n' +
       '        pr = abs(right_motor.angle() - r0) / abs(phai) if abs(phai) >= 0.5 else 1\n' +
+      self.maQuayDeu() +
       '        if pl >= 1 - 0.5 / lon and pr >= 1 - 0.5 / lon:\n' +
       '            break\n' +
       '        vl = 0 if pl >= 1 else sra_toc_do_doc(pl * lon, (1 - pl) * lon, vmax) * trai / lon\n' +
