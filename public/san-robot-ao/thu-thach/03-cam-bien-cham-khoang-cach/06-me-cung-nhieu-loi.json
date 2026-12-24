@@ -882,11 +882,11 @@
   "goiY": [
     "Thử dùng ngón tay đi từ A1 tới G7 trên màn hình. Có mấy đường khác nhau? Đường nào ngắn nhất, và làm sao bạn chắc là không còn đường ngắn hơn?",
     {
-      "noiDung": "Chọn một trong hai cách. **Tự dò:** ở mỗi ô, robot phải biết hướng đang nhìn có tường chắn không, và chưa đi được thì phải nhìn tiếp hướng khác. **Theo bản đồ:** ghi ra giấy tên các ô bạn đi qua. Robot đi thẳng được mấy ô liền, tới ô nào thì phải đổi hướng?",
+      "noiDung": "Chọn một trong hai cách. **Tự dò:** robot phải biết hướng đang nhìn có tường chắn không. Nếu nó chỉ đổi hướng khi bị chắn thì những lối rẽ ở bên cạnh có bao giờ được thử không? **Theo bản đồ:** ghi ra giấy tên các ô bạn đi qua. Robot đi thẳng được mấy ô liền, tới ô nào thì phải đổi hướng?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Robot tự dò mà xoay mãi hoặc húc tường? So số đo khi trước mặt là tường của ô đang đứng với số đo khi trước mặt là lối trống, rồi chọn con số nằm giữa hai số đó. Robot theo bản đồ mà húc tường? Tìm **chỗ rẽ sai đầu tiên**: lúc đó robot đang nhìn hướng nào? Khi robot nhìn xuống dưới màn hình, bên phải của nó là bên trái của bạn.",
+      "noiDung": "Robot tự dò mà xoay mãi hoặc húc tường? Đọc to chương trình hai lần, một lần coi như trước mặt là **lối trống**, một lần coi như trước mặt là **tường**. Robot có làm đúng việc của từng trường hợp không, hay hai việc bị đổi chỗ cho nhau? Robot theo bản đồ mà húc tường? Tìm **chỗ rẽ sai đầu tiên**: lúc đó robot đang nhìn hướng nào? Khi robot nhìn xuống dưới màn hình, bên phải của nó là bên trái của bạn.",
       "moSauLanThu": 4
     }
   ],

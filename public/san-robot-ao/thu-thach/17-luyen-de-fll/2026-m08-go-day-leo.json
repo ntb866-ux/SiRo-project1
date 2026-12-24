@@ -586,7 +586,7 @@
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Xe đi thẳng thay vì cong, hoặc cong mà lệch khỏi dây? Hai bánh phải lăn **khác nhau**, và số vòng thường là **số lẻ**: làm tròn thành số chẵn là xe đã trượt khỏi dây. So góc thân xe quay được với nửa vòng tròn: thiếu thì hai bánh chênh nhau chưa đủ. Nửa vòng đầu đúng mà các nửa vòng sau sai thì xem bán kính có lớn dần lên không.",
+      "noiDung": "Xe đi thẳng thay vì cong, hoặc cong mà lệch khỏi dây? Hai bánh phải lăn **khác nhau**, và số vòng tính ra thường **có phần thập phân**: làm tròn cho gọn là xe trượt khỏi dây. So góc thân xe quay được với nửa vòng tròn: thiếu thì hai bánh chênh nhau chưa đủ. Nửa vòng đầu đúng mà các nửa vòng sau sai thì xem bán kính trong phép tính của bạn có lớn dần lên không.",
       "moSauLanThu": 4
     }
   ],

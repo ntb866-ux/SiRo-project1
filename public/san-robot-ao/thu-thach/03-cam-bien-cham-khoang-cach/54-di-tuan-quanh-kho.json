@@ -312,11 +312,11 @@
   "goiY": [
     "Nếu robot đi một mạch 90 cm, lúc nó đang ở giữa cạnh thì ai canh chừng phía trước?",
     {
-      "noiDung": "Robot phải nhìn đường nhiều lần trên mỗi cạnh, chứ không chỉ một lần ở góc. Đi từng đoạn ngắn thì làm sao nó biết đã tới góc để đổi hướng? Và điều gì làm **cả cuộc đi tuần** kết thúc, dù robot đang ở cạnh nào?",
+      "noiDung": "Robot phải nhìn đường nhiều lần trên mỗi cạnh, chứ không chỉ một lần ở góc. Vậy câu hỏi \"có thùng không?\" phải được hỏi lại sau mỗi **đoạn ngắn**. Đi từng đoạn ngắn thì robot nhớ điều gì để biết đã tới góc?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Robot thấy thùng, khựng lại rồi lại húc tới? Bảo bánh xe dừng chưa phải là bảo cuộc đi tuần kết thúc: sau khi dừng, chương trình làm gì tiếp? Robot rẽ sai chỗ từ vòng thứ hai? Theo dõi số robot đang đếm lúc vừa qua góc: nó còn mang theo số của cạnh cũ không?",
+      "noiDung": "Robot thấy thùng, khựng lại rồi vẫn húc tới? Bánh xe dừng không có nghĩa là chương trình kết thúc: những đoạn còn lại của cạnh vẫn chạy tiếp. Đếm xem bạn có mấy vòng lặp lồng nhau, và câu \"có thùng không?\" làm **kết thúc** vòng nào. Nếu chỉ kết thúc vòng ngoài thì robot còn đi hết cạnh mới nghỉ. Có cách nào chỉ cần **một** vòng lặp, còn chuyện tới góc thì để robot tự đếm? Rẽ sai từ góc thứ hai thì xem số đếm có được bắt đầu lại không.",
       "moSauLanThu": 4
     }
   ],

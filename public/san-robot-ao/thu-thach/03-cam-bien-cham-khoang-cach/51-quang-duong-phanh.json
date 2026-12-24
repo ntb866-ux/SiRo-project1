@@ -647,7 +647,7 @@
   "goiY": [
     "So quãng đường phanh ở 40 % với ở 20 %. Tốc độ gấp đôi, quãng đường phanh có gấp đôi không? Vậy ở 60 % bạn đoán bao nhiêu? Chạy thử để kiểm tra.",
     {
-      "noiDung": "Lấy quãng phanh ở 40 % và 60 % chia cho quãng phanh ở 20 %. So các kết quả đó với 2 lần và 3 lần tốc độ: bạn thấy chúng liên hệ thế nào? Có quy luật rồi thì tính được quãng phanh ở 75 % mà không cần thử mò.",
+      "noiDung": "Đo quãng đường phanh ở 20 %, 40 %, 60 % rồi lấy số thứ hai và số thứ ba chia cho số thứ nhất. Tốc độ gấp 2 lần thì quãng đường phanh gấp mấy lần? Tốc độ gấp 3 lần thì sao? Có quy luật rồi thì tính được cho 75 % mà không cần thử mò.",
       "moSauLanThu": 2
     },
     {

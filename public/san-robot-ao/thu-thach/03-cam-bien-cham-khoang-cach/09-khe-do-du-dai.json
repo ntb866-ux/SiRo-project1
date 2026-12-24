@@ -551,11 +551,11 @@
   "goiY": [
     "Nhắm mắt đi dọc một hàng rào, tay quệt vào các song sắt. Tay bạn chỉ biết \"có song\" hay \"hụt\". Vậy bạn làm cách nào để biết chỗ hụt đó rộng hay hẹp?",
     {
-      "noiDung": "Siêu âm bên hông chỉ trả lời \"có xe\" hay \"trống\". Để biết khe **rộng** bao nhiêu, robot phải ghi lại trong lúc đi. Nó ghi lại điều gì khi đang thấy trống? Khi gặp lại một chiếc xe thì điều đã ghi còn dùng được nữa không?",
+      "noiDung": "Siêu âm bên hông chỉ trả lời \"có xe\" hay \"trống\". Để biết khe **rộng** bao nhiêu, robot phải tự ghi lại xem nó đã đi được bao xa trong lúc thấy trống. Khi gặp lại một chiếc xe thì khe vừa rồi đã hết: số vừa ghi có được tính sang khe sau không?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Robot rẽ vào khe hẹp? Đứng vào chỗ robot rẽ và tính lại: nó đã ghi được bao nhiêu, trong đó có phần nào của **khe trước** không? Rẽ đúng khe mà quẹt xe? Lúc biết khe đủ rộng thì robot đang ở đầu khe, giữa khe hay đã qua giữa? Đo trên sân xem nó lệch khỏi giữa bao nhiêu rồi hãy quay.",
+      "noiDung": "Robot đỗ vào khe rồi lại chạy ra? Đỗ xong thì việc dò khe phải **kết thúc**, còn chương trình của bạn có đang lặp lại việc dò mãi không? Robot đi qua khe rộng mà không rẽ? Khe thật 40 cm nhưng robot luôn ghi được **ít hơn 40**, vậy đòi đủ 40 thì có bao giờ đủ không? Robot quẹt xe? Lúc biết khe đủ rộng, nó đang ở đầu khe, giữa khe hay cuối khe?",
       "moSauLanThu": 4
     }
   ],
