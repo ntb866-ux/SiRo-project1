@@ -74,7 +74,7 @@ def thu_hoach():
         'deBai': 'Vườn cà chua đến ngày hái! Quả **đỏ** đã chín, hãy mang ra **chợ** (dải đỏ). Quả **vàng** bị hỏng, hãy bỏ vào **hố ủ phân** (dải nâu) để làm phân bón.\n\n'
                  'Mỗi quả đúng chỗ được **10 điểm**, nhầm chỗ bị **trừ 5 điểm**. Mỗi lần bấm Chạy, các quả lại **đổi chỗ**, nên xe phải tự nhìn màu.\n\n'
                  '**Số đo**: bốn cột cách nhau **40 cm**. Xe đứng ở lối đi, ngay cột đầu tiên. Hàng quả ở phía trước, cách xe **45 cm**. Phía sau, chợ cách lối đi **38 cm**, hố ủ phân cách **70 cm**.\n\n'
-                 'Xe có **cánh tay mang lồng** (động cơ cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** nhìn rõ quả khi xe đi tới **19 cm**. Đi thêm **9 cm** thì quả nằm gọn trong lồng. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi. **Hạ** lồng thì vật bên trong bị giữ lại và đi theo xe, **giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.',
+                 'Xe có **cánh tay mang lồng** (động cơ cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** nhìn rõ quả khi xe đi tới **19 cm**. Đi thêm **9 cm** thì quả nằm gọn trong lồng. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi. Muốn lấy vật thì **giơ** lồng lên trước, đưa lồng tới ngay trên vật, rồi **hạ** xuống trùm lấy: vật trong lồng sẽ đi theo xe. **Giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.',
         'nguyenLi': '**Một câu hỏi, hai con đường.** Robot chỉ hỏi một câu: quả này có đỏ không? Hai câu trả lời dẫn tới hai quãng đường khác nhau, còn mọi việc khác giống hệt. Tách riêng phần khác nhau ra thì phần giống nhau chỉ phải viết một lần.\n\n'
                     '**Vì sao xe đi ít hơn khoảng cách?** Quả nằm trong lồng, ở trước trục bánh. Khi xe dừng, quả đã ở xa hơn trục bánh đúng bằng đoạn đó. Vì vậy quãng xe đi luôn ngắn hơn quãng quả cần tới.\n\n'
                     '**Cảm biến màu** chiếu ánh sáng trắng rồi đo phần dội về. Vỏ cà chua chín có chất **lycopene**, hấp thụ ánh sáng lục và lam, chỉ phản xạ ánh sáng đỏ. Quả vàng phản xạ cả đỏ lẫn lục, nên cảm biến phân biệt được.\n\n'
@@ -87,9 +87,9 @@ def thu_hoach():
             {'moTa': 'Cả bốn quả đúng chỗ, có vòng lặp, tối đa 18 khối', 'dieuKien': du + [CAN_LAP, khoi_toi_da(18)]},
         ],
         'goiY': ['Bạn nhặt từng quả bóng rồi bỏ vào hai rổ, rổ gần cho bóng đỏ, rổ xa cho bóng vàng. Mang quả đỏ và mang quả vàng khác nhau ở đúng một chỗ, đó là chỗ nào?',
-                 {'noiDung': 'Lúc nhìn màu thì quả ở trước mặt. Lúc cần biết phải đi bao xa thì xe đã quay lưng lại hàng quả. Robot phải làm gì với điều nó vừa nhìn thấy để còn dùng được sau đó?',
+                 {'noiDung': 'Làm trọn **một quả** trước đã. Lúc nhìn màu thì quả ở trước mặt, lúc cần biết phải đi bao xa thì xe đã rời hàng quả. Robot phải làm gì với điều nó vừa thấy? Xong quả đầu, xe phải đứng ở đâu và mũi xe chỉ về phía nào để làm quả thứ hai y hệt?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Quả dừng quá dải chợ hoặc quá hố ủ? Xe dừng lại thì quả đang ở trước trục bánh bao xa? Quãng xe đi có cần bằng đúng khoảng cách ghi trong đề không? Từ cột thứ hai mới sai thì xem xe đã về lại đúng lối đi chưa.',
+                 {'noiDung': 'Quả không đi theo xe? Xem lồng đang cao hay thấp lúc tới gần quả, và lúc chở quả đi. Quả dừng quá dải chợ hoặc quá hố ủ? Xe dừng lại thì quả đang ở trước trục bánh bao xa? Quãng xe đi có cần bằng đúng khoảng cách ghi trong đề không? Từ cột thứ hai mới sai thì xem xe đã về lại đúng lối đi chưa.',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 240,
     }, {
@@ -139,7 +139,7 @@ def tuoi_rau():
         'deBai': 'Khu vườn có **năm luống**. Ba luống có **cây rau** (xanh lá) đang khát nước, hai luống bị **cục đất cứng** (nâu) chiếm chỗ. Mỗi lần bấm Chạy, chúng lại **đổi chỗ**.\n\n'
                  'Luống có **rau**: mang **giọt nước** ở cùng cột vào luống, đặt trước cây (**10 điểm**).\nLuống có **đất**: đẩy cục đất ra khỏi luống, về phía trên (**5 điểm**).\nTưới vào luống **không có rau** là lãng phí nước, bị **trừ 5 điểm**. Đừng làm đổ cây rau.\n\n'
                  '**Số đo**: các cột cách nhau **34 cm**. Cây rau hoặc cục đất cách lối đi **56 cm** về phía trước. Luống bắt đầu ở **34 cm** và kết thúc ở **66 cm**. Giọt nước cách lối đi **40 cm** về phía sau.\n\n'
-                 'Xe có **cánh tay mang lồng** (động cơ cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**, mũi xe trước trục bánh **13 cm**. **Cảm biến màu** nhìn rõ khi xe đi tới **30 cm**. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi. **Hạ** lồng thì vật bên trong bị giữ lại và đi theo xe, **giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.',
+                 'Xe có **cánh tay mang lồng** (động cơ cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**, mũi xe trước trục bánh **13 cm**. **Cảm biến màu** nhìn rõ khi xe đi tới **30 cm**. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi. Muốn lấy vật thì **giơ** lồng lên trước, đưa lồng tới ngay trên vật, rồi **hạ** xuống trùm lấy: vật trong lồng sẽ đi theo xe. **Giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.',
         'nguyenLi': '**Chia việc lớn thành việc nhỏ.** Chăm một luống có hai việc khác hẳn nhau. Đặt cho mỗi việc một cái tên thì chương trình chính ngắn gọn, đọc lên nghe như lời nói. Khi có lỗi, bạn biết ngay phải sửa ở việc nào.\n\n'
                     '**Xong việc phải về chỗ cũ.** Cả hai khối đều kết thúc ở lối đi, mặt nhìn lên. Nhờ vậy lệnh sang luống kế tiếp dùng được cho cả hai trường hợp.\n\n'
                     '**Vì sao cây cần nước?** Rễ hút nước, nước theo thân lên lá rồi **bay hơi** qua các lỗ khí. Nước bay hơi lấy bớt nhiệt nên lá không bị nóng. Lá còn dùng nước, khí cacbonic và ánh sáng để **quang hợp**. Thiếu nước, tế bào mềm đi và cây héo.\n\n'
@@ -153,9 +153,9 @@ def tuoi_rau():
              'dieuKien': du + [CAN_LAP, dict(W.CAN_KHOI_RIENG, toiThieu=2)]},
         ],
         'goiY': ['Có hai loại luống, mỗi loại một việc. Viết từng việc ra giấy như dặn một bạn khác làm hộ. Bạn ấy phải nhìn thấy điều gì mới biết chọn việc nào?',
-                 {'noiDung': 'Vừa nhìn màu xong thì xe đang ở giữa đường, còn giọt nước nằm sau lưng. Muốn lấy nước thì xe phải về đâu trước? Làm xong việc nào đi nữa, xe phải đứng ở đâu, nhìn hướng nào để sang luống kế tiếp?',
+                 {'noiDung': 'Làm trọn **một luống** trước đã. Xe tới chỗ nhìn rõ thì dừng lại, hỏi màu, rồi mới chọn việc. Giọt nước nằm sau lưng: muốn lấy nước thì xe phải trở về đâu trước? Làm xong, mũi xe vẫn nhìn về phía luống. Phải làm gì thì xe mới sang được luống bên phải mà không chạy thẳng lên?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Giọt nước đẩy đổ cây hoặc chưa vào luống? Vẽ một trục số từ lối đi: luống từ 34 tới 66, cây ở 56, lồng ở trước trục bánh 17. Giọt nước nên nằm ở khoảng nào? Đất còn trong luống? Thứ chạm vào đất là mũi xe, không phải trục bánh.',
+                 {'noiDung': 'Xe hay chọn nhầm việc? Xem lúc hỏi màu, xe đã đứng ở chỗ cảm biến nhìn rõ chưa. Giọt nước đẩy đổ cây hoặc chưa vào luống? Vẽ một cây thước bắt đầu từ lối đi: luống từ 34 tới 66, cây ở 56, lồng ở trước trục bánh 17. Giọt nước nên nằm ở khoảng nào? Đất còn trong luống? Thứ chạm vào đất là mũi xe, không phải trục bánh.',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 260,
     }, {
@@ -217,7 +217,7 @@ def cong_vien():
         'deBai': 'Thành phố xây hai công viên **A** và **B**. Mỗi công viên cần **một hồ nước** và **hai cây xanh**. Sáu bộ phận đang xếp lẫn lộn ở hàng trên: **hai hồ** (xanh dương) và **bốn cây** (xanh lá). Mỗi lần bấm Chạy, chúng lại **đổi chỗ**.\n\n'
                  'Ở hàng dưới, hồ đặt vào **ô xanh dương** (cột **1** và **4**), cây đặt vào **ô xanh lá** (cột **0, 2, 3, 5**). Mỗi bộ phận đúng ô được **8 điểm**. Hồ nào vào ô hồ nào cũng được, nhưng mỗi ô chỉ chứa **một** bộ phận.\n\n'
                  '**Số đo**: sáu cột đánh số 0 đến 5, cách nhau **30 cm**. Xe đứng ở lối giữa, ngay cột 0. Hàng trên cách lối giữa **42 cm** về phía trước, hàng dưới cách **42 cm** về phía sau.\n\n'
-                 'Xe có **cánh tay mang lồng** (động cơ cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Đi tới **16 cm** thì **cảm biến màu** nhìn rõ, đi thêm **9 cm** thì vật nằm trong lồng. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi. **Hạ** lồng thì vật bên trong bị giữ lại và đi theo xe, **giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.\n\n'
+                 'Xe có **cánh tay mang lồng** (động cơ cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Đi tới **16 cm** thì **cảm biến màu** nhìn rõ, đi thêm **9 cm** thì vật nằm trong lồng. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi. Muốn lấy vật thì **giơ** lồng lên trước, đưa lồng tới ngay trên vật, rồi **hạ** xuống trùm lấy: vật trong lồng sẽ đi theo xe. **Giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.\n\n'
                  'Thấy một cái cây, làm sao xe biết ô cây nào **còn trống**?',
         'nguyenLi': '**Màu chưa đủ để quyết định.** Bốn cái cây giống hệt nhau nhưng phải vào bốn ô khác nhau. Xe cần thêm **trí nhớ**: đã trồng mấy cây rồi? Biến đếm **số cây** giữ thông tin đó. Cùng thấy màu xanh lá mà mỗi lần làm một khác, vì *trạng thái* bên trong đã khác. Máy bán nước tự động cũng vậy: nó nhớ đã nhận bao nhiêu tiền.\n\n'
                     '**Danh sách là bảng tra.** Các ô cây không cách đều nên khó viết thành công thức. Ghi chúng vào một bảng rồi tra theo thứ tự thì dễ hơn. Trong danh sách của máy tính, mục đầu tiên mang **số 0**. Trong toán học đó là một **hàm số cho bằng bảng**.\n\n'
@@ -232,9 +232,9 @@ def cong_vien():
              'dieuKien': du + [CAN_LAP, W.can(['math_change'], 'tăng biến', 'change variable'), {'loai': 'dungTrongVung', 'vung': 'tram'}]},
         ],
         'goiY': ['Thử xếp bằng tay sáu tờ giấy màu. Gặp tờ xanh lá thứ ba, bạn đặt vào ô nào? Bạn đã phải nhớ điều gì?',
-                 {'noiDung': 'Robot cần hai thứ: một **bảng ghi** những ô dành cho từng loại, và cách biết loại đó đã dùng tới dòng nào của bảng. Hồ và cây dùng chung một bảng, một số đếm được không?',
+                 {'noiDung': 'Làm trọn **một bộ phận** trước đã, rồi mới nghĩ tới cả sáu. Để biết ô nào còn trống, robot cần hai thứ: một **bảng ghi** những ô dành cho từng loại, và cách biết loại đó đã dùng tới dòng nào của bảng. Hồ và cây dùng chung một bảng, một số đếm được không?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Hai cây rơi vào một ô? Xem số đếm của loại đó có đổi sau mỗi lần đặt không, và dòng đầu tiên của bảng mang số mấy. Đặt lệch cột? Độ dời tính từ cột xe **đang đứng**, không phải từ cột 0, và lúc trở về xe nhìn ngược hướng lúc đi.',
+                 {'noiDung': 'Vật không đi theo xe? Lúc tới gần vật thì lồng phải ở trên cao, trùm xuống rồi xe mới lùi. Vật dừng trước khi tới ô? Lúc xe lùi, vật nằm ở phía trước trục bánh 17 cm. Vậy trục bánh phải lùi nhiều hơn hay ít hơn 42 cm? Hai cây rơi vào một ô? Xem số đếm của loại đó có đổi sau mỗi lần đặt không. Đặt lệch cột? Lấy cột cần tới so với cột xe đang đứng, rồi mới đổi ra xentimét.',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 300,
     }, {
@@ -287,7 +287,7 @@ def phu_xanh():
         'deBai': 'Ba ngôi nhà đang chờ **chậu cây xanh**. Hãy đẩy chậu 1 và chậu 2 vào **sân xám** trước hai chung cư, đẩy chậu 3 vào **trong nhà**. Sau đó **đóng cửa trượt** (màu cam) lại để giữ mát. Mỗi việc được **10 điểm**.\n\n'
                  'Đừng làm xê dịch hai **chung cư** và **hàng rào** trắng.\n\n'
                  '**Số đo**: ba cột cách nhau **45 cm**, xe đứng dưới cột 1. Tâm ba chậu cách trục bánh xe **20 cm**. Tính từ trục bánh xe lên tới tâm chỗ đặt: sân 1 là **55 cm**, sân 2 là **75 cm**, trong nhà là **104 cm**. Mũi xe ở trước trục bánh **13 cm**, nửa bề dày chậu khoảng **2,5 cm**. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi.\n\n'
-                 '**Cửa trượt** dài **26 cm**, nằm bên phải lối vào. Đẩy vào **đầu bên phải** của cửa, theo hướng sang trái, cửa trượt **26 cm** là kín. Cửa cao hơn hàng xe **91 cm**. Đầu phải của cửa cách cột 3 là **40 cm**.\n\n'
+                 '**Cửa trượt** không có khối riêng để đóng, xe phải dùng mũi đẩy nó. Cửa dài **26 cm**, đang nằm ở bên phải lối vào. Đẩy cửa sang **trái** thêm **26 cm** là kín. Hàng cửa ở phía trên hàng xe xuất phát **91 cm**. Đầu bên phải của cửa ở bên phải cột 3, cách **40 cm**.\n\n'
                  'Việc nào phải làm sau cùng? Vì sao?',
         'nguyenLi': '**Một việc, nhiều con số.** Giao ba chậu là một việc làm ba lần, chỉ khác quãng đường. Nó giống hàm f(x): cùng một quy tắc, x khác nhau thì kết quả khác nhau. Quãng xe đi luôn ngắn hơn khoảng cách tới chỗ đặt, vì mũi xe và nửa chậu cây đã nằm sẵn ở phía trước trục bánh.\n\n'
                     '**Thứ tự quan trọng.** Đóng cửa trước thì chậu không vào được. Việc "cây ở trong nhà" là **điều kiện cần** của việc "đóng cửa". Kĩ sư vẽ các mối phụ thuộc như vậy thành sơ đồ trước khi lên lịch thi công.\n\n'
@@ -301,9 +301,9 @@ def phu_xanh():
             {'moTa': 'Xong cả bốn việc, có khối tự tạo, tối đa 17 khối', 'dieuKien': du + [W.CAN_KHOI_RIENG, khoi_toi_da(17)]},
         ],
         'goiY': ['Cất đồ ăn vào tủ lạnh rồi đóng cửa tủ: đổi thứ tự được không? Ba lần giao chậu cây giống nhau ở đâu, khác nhau ở con số nào?',
-                 {'noiDung': 'Đề cho khoảng cách từ **trục bánh** tới **tâm** chỗ đặt. Nhưng phần nào của xe chạm vào chậu, và chạm vào phần nào của chậu? Vẽ xe và chậu nhìn từ bên hông rồi tính quãng xe phải đi.',
+                 {'noiDung': 'Đề cho khoảng cách từ **trục bánh** tới **tâm** chỗ đặt. Nhưng phần nào của xe chạm vào chậu, và chạm vào phần nào của chậu? Vẽ xe và chậu nhìn từ trên xuống rồi tính quãng xe phải đi.',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Cửa không nhúc nhích hoặc xoay ngang? Xe phải đẩy vào đầu bên phải của cửa. Vậy trước khi đẩy, xe phải đứng bên nào của cửa? Từ lúc giao xong chậu 3, xe đang ở cột nào, và mũi xe dài 13 cm có đủ chỗ để quay vào không?',
+                 {'noiDung': 'Cửa không nhúc nhích hoặc xoay ngang? Xe phải đẩy vào đầu bên phải của cửa. Vậy trước khi đẩy, xe phải đứng bên nào của cửa, mũi xe chỉ về phía nào? Từ lúc giao xong chậu 3, xe đang ở cột nào? Nên sang ngang trước hay đi lên trước để không vướng ngôi nhà?',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 150,
     }, {

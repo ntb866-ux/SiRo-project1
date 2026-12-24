@@ -338,11 +338,11 @@
   "goiY": [
     "Dùng hai ngón tay gắp cục tẩy ra khỏi hộp bút rồi đặt sang hộp khác. Kể từng việc tay bạn làm. Việc nào phải xong rồi tay mới được rời đi?",
     {
-      "noiDung": "Chia một chuyến thành ba phần: **lấy**, **đi vòng**, **đặt**. Xong con tàu bên trái, xe phải đứng ở đâu và nhìn hướng nào thì con tàu bên phải làm được y như cũ?",
+      "noiDung": "Chia một chuyến thành ba phần: **lấy**, **đi vòng**, **đặt**. Lúc lấy, nam châm phải ở trên cao rồi mới tới gần, nếu không nó đụng vào khối rác. Lúc đi vòng, hãy vẽ đường lên giấy: khu tái chế ở **sau lưng** chỗ xuất phát. Tới mỗi khúc gấp, xoay tờ giấy cho mũi xe hướng lên rồi mới chọn quay trái hay quay phải.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Rác tuột giữa đường, hoặc bị kéo theo khi xe rời khu tái chế? Xem lại thứ tự giữa việc cho nam châm hút, nhả và việc đưa nó lên, xuống. Nam châm dừng lệch khỏi khối rác? Nó nhô ra trước trục bánh 15 cm, cả lúc lấy lẫn lúc đặt.",
+      "noiDung": "Rác tuột giữa đường, hoặc bị kéo theo khi xe rời khu tái chế? Kể lại từng việc của nam châm: chạm, hút, nhấc, rồi tới nơi thì làm ngược lại thế nào. Nam châm dừng lệch khỏi khối rác? Nó nhô ra trước trục bánh 15 cm, cả lúc lấy lẫn lúc đặt. Tàu bên phải sai mà tàu bên trái đúng? Xem lúc xong chuyến đầu, xe đứng ở đâu và mũi xe chỉ về phía nào.",
       "moSauLanThu": 4
     }
   ],

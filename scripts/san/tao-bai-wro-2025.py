@@ -83,7 +83,7 @@ def ve_tinh():
                  'Hàng xám có **năm chỗ đỗ** nhưng chỉ có **bốn vệ tinh**. Mỗi lần bấm Chạy, vệ tinh lại đổi chỗ và **chỗ trống** cũng đổi.\n\n'
                  'Tính từ dưới lên, quỹ đạo số **1** màu **đỏ**, số **2** màu **vàng**, số **3** màu **xanh lá**, số **4** màu **xanh dương**.\n\n'
                  '**Số đo**: xe đứng ngay dưới chỗ đỗ đầu tiên bên trái, các chỗ đỗ cách nhau **25 cm**. Quỹ đạo 1 cao hơn hàng vệ tinh **22 cm**, mỗi quỹ đạo tiếp theo cao thêm **22 cm** nữa.\n\n'
-                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ) và **cảm biến màu** nhìn chúc xuống. Đi tới **14 cm** thì thấy rõ màu vệ tinh. Đi thêm **9 cm** thì vệ tinh nằm trong lồng, sát trước mũi xe. **Hạ** lồng thì vật bên trong bị giữ lại và đi theo xe, **giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.',
+                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ) và **cảm biến màu** nhìn chúc xuống. Đi tới **14 cm** thì thấy rõ màu vệ tinh. Đi thêm **9 cm** thì vệ tinh nằm trong lồng, sát trước mũi xe. Muốn lấy vật thì **giơ** lồng lên trước, đưa lồng tới ngay trên vật, rồi **hạ** xuống trùm lấy: vật trong lồng sẽ đi theo xe. **Giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.',
         'nguyenLi': '**Độ cao theo số thứ tự.** Các quỹ đạo cách đều nhau nên quãng đẩy **tỉ lệ thuận** với số thứ tự của quỹ đạo. Một công thức dùng cho cả bốn. Mũi xe còn cách vệ tinh khoảng 2 cm lúc hạ lồng, nên vệ tinh dừng thấp hơn chính giữa quỹ đạo 2 cm. Quỹ đạo rộng 17 cm nên sai số đó không sao.\n\n'
                     '**Chỗ trống cũng là thông tin.** Không thấy màu nào cũng là một câu trả lời, và robot cần một cách để ghi lại câu trả lời đó. Robot không tự quên: điều nó nhớ ở chỗ đỗ trước vẫn còn nguyên cho tới khi bạn cho nó nhớ điều mới.\n\n'
                     '**Vì sao vệ tinh không rơi?** Trọng lực luôn kéo vệ tinh về phía Trái Đất. Nhưng vệ tinh bay ngang rất nhanh, nên trong lúc nó rơi xuống thì mặt đất cũng cong đi. Nó rơi mãi mà không chạm đất. Càng lên cao trọng lực càng yếu nên vệ tinh bay **chậm hơn**: ở độ cao 400 km khoảng 7,7 km/s, còn ở 35 786 km chỉ khoảng 3,1 km/s.\n\n'
@@ -95,9 +95,9 @@ def ve_tinh():
             {'moTa': 'Cả bốn vệ tinh, có vòng lặp, tối đa 28 khối', 'dieuKien': du + [CAN_LAP, khoi_toi_da(28)]},
         ],
         'goiY': ['Bạn xách túi lên nhà bạn mình ở tầng 3. Mỗi tầng cao như nhau, vậy muốn biết phải leo bao nhiêu bậc thì bạn cần biết con số nào? Với vệ tinh, điều gì cho robot biết con số đó?',
-                 {'noiDung': 'Robot đổi **màu** thành **số thứ tự** quỹ đạo, rồi từ số thứ tự tính ra quãng đẩy. Gặp chỗ đỗ trống thì số thứ tự nên là mấy để robot biết mà bỏ qua?',
+                 {'noiDung': 'Làm trọn **một chỗ đỗ** trước đã: tới chỗ nhìn rõ, hỏi màu, đẩy vệ tinh tới đúng quỹ đạo, về lại hàng đỗ. Chạy đúng một chỗ rồi hãy nghĩ tới cả hàng. Màu cho biết vệ tinh thuộc quỹ đạo **thứ mấy**. Từ số thứ mấy đó, robot tính ra quãng đẩy thế nào? Gặp chỗ trống thì số đó nên là mấy?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Ở chỗ trống mà xe vẫn đẩy như có vệ tinh? Con số robot đang nhớ là của chỗ trống, hay còn sót lại từ vệ tinh trước? Xe lệch dần khỏi hàng thì cộng mọi quãng tới và mọi quãng lùi của một chỗ đỗ, hai tổng có bằng nhau không?',
+                 {'noiDung': 'Vệ tinh không nhúc nhích? Robot chỉ nhìn màu **đúng lúc được hỏi**. Lúc hỏi, xe đã tới chỗ nhìn rõ chưa, và ở mỗi chỗ đỗ nó có hỏi lại không? Lấy được vệ tinh mà thả sai quỹ đạo? Nhớ rằng vệ tinh nằm trong lồng, ở trước trục bánh. Xe lệch dần khỏi hàng? Ở mỗi chỗ đỗ, đoạn xe lùi về có bằng tổng các đoạn xe đã tiến lên không?',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 240,
     }, {
@@ -148,7 +148,7 @@ def don_rac():
                  'Ngoài kia còn **hai phi hành gia** áo trắng và **tấm chắn đỏ**. Đừng đụng vào họ!\n\n'
                  'Ra-đa đo từ giữa trạm, lúc xe nhìn thẳng lên trên:\n\n'
                  '- **Mảnh 1**: quay phải **40°**, cách **70 cm**\n- **Mảnh 2**: quay phải **120°**, cách **55 cm**\n- **Mảnh 3**: quay trái **90°**, cách **80 cm**\n\n'
-                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng ở trước trục bánh **17 cm**. Khi trả rác, giơ lồng sớm một chút để mảnh rác nằm cách tâm trạm hơn **20 cm**, kẻo lúc quay xe hất nó đi. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi. **Hạ** lồng thì vật bên trong bị giữ lại và đi theo xe, **giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.',
+                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng ở trước trục bánh **17 cm**. Khi trả rác, giơ lồng sớm một chút để mảnh rác nằm cách tâm trạm hơn **20 cm**, kẻo lúc quay xe hất nó đi. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi. Muốn lấy vật thì **giơ** lồng lên trước, đưa lồng tới ngay trên vật, rồi **hạ** xuống trùm lấy: vật trong lồng sẽ đi theo xe. **Giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.',
         'nguyenLi': '**Hướng và khoảng cách là đủ.** Muốn chỉ một chỗ trên mặt phẳng thì cần hai con số. Bản đồ ô vuông dùng (x, y), còn ra-đa dùng **góc** và **khoảng cách**. Cách thứ hai hợp với xe hơn: xe quay đúng góc rồi đi thẳng.\n\n'
                     '**Một việc, ba lần dùng.** Ba mảnh rác chỉ khác nhau hai con số, còn các bước thì giống hệt. Quay trái cũng là quay phải một góc **âm**, nên mảnh bên trái không phải là trường hợp đặc biệt.\n\n'
                     '**Rác vũ trụ nguy hiểm vì nhanh.** Ở quỹ đạo thấp, mảnh rác bay khoảng 7,7 km/s. Động năng tăng theo **bình phương** tốc độ, nên một mảnh kim loại nhỏ cũng đục thủng được vỏ tàu. Ngoài đó gần như không có không khí cản, nên theo **quán tính** rác cứ bay mãi, có khi hàng trăm năm.\n\n'
@@ -160,9 +160,9 @@ def don_rac():
             {'moTa': 'Đem về cả ba, dùng khối tự tạo, tối đa 14 khối', 'dieuKien': ca_ba + [CAN_KHOI_RIENG, khoi_toi_da(14)]},
         ],
         'goiY': ['Chỉ đường cho một bạn bị bịt mắt đi lấy chiếc ghế rồi mang về đúng chỗ đang đứng. Bạn cần nói với bạn ấy hai thông tin nào?',
-                 {'noiDung': 'Ba mảnh rác lấy theo **cùng một cách**, chỉ khác hai con số. Viết cách lấy đó ra giấy, chừa trống hai chỗ. Lấy xong một mảnh, xe phải đứng ở đâu, nhìn hướng nào thì hai con số của mảnh kế tiếp mới còn đúng?',
+                 {'noiDung': 'Ba mảnh rác lấy theo **cùng một cách**, chỉ khác hai con số. Viết cách lấy đó ra giấy, chừa trống hai chỗ. Lấy xong một mảnh, xe phải đứng ở đâu, mũi xe chỉ về phía nào thì hai con số của mảnh kế tiếp mới còn đúng?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Mảnh rác bị hất văng khi xe quay? Nhìn xem lúc xe về giữa trạm, mảnh rác còn dính sát mũi xe hay đã ở xa hơn. Muốn nó nằm lại xa hơn một chút thì phải giơ lồng trước hay sau khi xe về hẳn tới tâm?',
+                 {'noiDung': 'Mảnh rác không theo xe về? Lúc tới gần thì lồng phải ở trên cao, trùm xuống rồi xe mới lùi. Nhớ rằng tâm lồng đã nhô ra trước trục bánh, nên trục bánh không cần đi hết khoảng cách tới mảnh rác. Mảnh rác bị hất văng khi xe quay ở giữa trạm? Muốn nó nằm lại xa tâm hơn một chút thì phải giơ lồng trước hay sau khi xe về hẳn tới tâm?',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 150,
     }, {
@@ -215,7 +215,7 @@ def mau_da():
                  'Có **sáu chỗ lấy mẫu**, ba ở trên và ba ở dưới lối đi, nhưng chỉ bốn chỗ có đá. Mỗi lần bấm Chạy, đá lại nằm **chỗ khác**.\n\n'
                  'Bốn phòng ở bốn góc: **đỏ** trên trái, **vàng** trên phải, **xanh lá** dưới trái, **xanh dương** dưới phải. Đừng xô lệch bốn **tảng đá nâu**.\n\n'
                  '**Số đo**: gốc tọa độ ở giữa sân, xe đứng ở x = **−30**, nhìn lên trên. Các chỗ lấy mẫu ở x = **−30, 0, 30**, các phòng ở x = **−75** và **75**. Tất cả đều cách lối đi **40 cm** về phía trên hoặc phía dưới.\n\n'
-                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Từ lối đi, tới **14 cm** thì **cảm biến màu** thấy rõ mẫu đá, đi thêm **9 cm** thì mẫu nằm trong lồng. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi. **Hạ** lồng thì vật bên trong bị giữ lại và đi theo xe, **giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.',
+                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Từ lối đi, tới **14 cm** thì **cảm biến màu** thấy rõ mẫu đá, đi thêm **9 cm** thì mẫu nằm trong lồng. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi. Muốn lấy vật thì **giơ** lồng lên trước, đưa lồng tới ngay trên vật, rồi **hạ** xuống trùm lấy: vật trong lồng sẽ đi theo xe. **Giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.',
         'nguyenLi': '**Hai dấu chỉ bốn góc.** Mỗi phòng ứng với một cặp số: *ngang* là −1 (trái) hoặc 1 (phải), *dọc* là 1 (trên) hoặc −1 (dưới). Hai lựa chọn nhân hai lựa chọn là **4 góc**. Đó cũng là bốn góc phần tư của mặt phẳng tọa độ.\n\n'
                     '**Dấu cho biết chiều.** Độ dời bằng hoành độ đích trừ hoành độ đang đứng. Kết quả dương là sang phải, âm là sang trái. Góc quay cũng có dấu: quay trái một góc âm chính là quay phải. Nhờ dấu, bốn phòng không cần bốn đoạn chương trình riêng.\n\n'
                     '**Đường về là đường đi viết ngược.** Muốn về chỗ cũ, làm các bước theo thứ tự ngược lại và đổi chiều từng bước: tới thành lùi, trái thành phải.\n\n'
@@ -228,7 +228,7 @@ def mau_da():
             {'moTa': 'Cả bốn mẫu, có vòng lặp và khối tự tạo, tối đa 45 khối', 'dieuKien': du + [CAN_LAP, CAN_KHOI_RIENG, khoi_toi_da(45)]},
         ],
         'goiY': ['Chỉ một góc lớp học mà chỉ được trả lời hai câu có hai lựa chọn. Bạn hỏi hai câu nào? Bốn phòng thí nghiệm có chỉ được bằng cách đó không?',
-                 {'noiDung': 'Nhìn màu xong, robot cần biết hai điều: phòng ở **bên nào** và ở **phía nào**. Quãng đường tới phòng còn tùy xe đang đứng ở cột nào. Muốn tính quãng đó thì lấy số nào trừ số nào?',
+                 {'noiDung': 'Làm trọn **một mẫu đá** trước đã. Nhìn màu xong, robot cần biết hai điều: phòng ở **bên nào** và ở **phía nào**. Quãng đường tới phòng còn tùy xe đang đứng ở cột nào. Muốn tính quãng đó thì lấy số nào trừ số nào?',
                   'moSauLanThu': 2},
                  {'noiDung': 'Xe đi lạc sau khi giao mẫu đầu tiên? Đường về là đường đi viết ngược: bước cuối làm trước, mọi chiều đều đổi. Lấy mẫu ở hàng dưới mới lạc thì để ý: xe đang nhìn xuống, nên bên phải của xe là bên nào của sân?',
                   'moSauLanThu': 4}],

@@ -64,7 +64,7 @@ def do_ca_voi():
         'deBai': 'Một chú **cá voi** lạc vào vịnh và nằm ở **một trong bốn vòng tròn trắng**. Mỗi lần bấm Chạy, nó lại ở vòng khác. Hãy tìm cá voi rồi đưa nó về **vùng ngắm cá voi** (ô viền xanh đậm bên trái ô xuất phát). Đừng làm đổ **san hô**.\n\n'
                  'Xe nhìn sang **phải**. **Cảm biến siêu âm** gắn ở hông **trái**, nên khi chạy dọc lối đi nó luôn nhìn về phía các vòng tròn. Ngang vòng có cá voi, nó đọc khoảng **30 cm**. Ngang vòng trống, nó thấy tường phía xa và đọc khoảng **74 cm**.\n\n'
                  '**Số đo**: vòng 1 cách chỗ xuất phát **35 cm**, các vòng cách nhau **35 cm**. Tâm vòng tròn cách lối đi **37 cm**.\n\n'
-                 'Xe có **cánh tay mang lồng**, động cơ cổng **C**: **80** là giơ, **0** là hạ. Tâm lồng ở trước trục bánh **17 cm**. Khi xe đã quay mặt về bên trái ở ô xuất phát, đi thêm **20 cm** là cá voi nằm giữa vùng ngắm. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi. **Hạ** lồng thì vật bên trong bị giữ lại và đi theo xe, **giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.',
+                 'Xe có **cánh tay mang lồng**, động cơ cổng **C**: **80** là giơ, **0** là hạ. Tâm lồng ở trước trục bánh **17 cm**. Khi xe đã quay mặt về bên trái ở ô xuất phát, đi thêm **20 cm** là cá voi nằm giữa vùng ngắm. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi. Muốn lấy vật thì **giơ** lồng lên trước, đưa lồng tới ngay trên vật, rồi **hạ** xuống trùm lấy: vật trong lồng sẽ đi theo xe. **Giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.',
         'nguyenLi': '**Tiếng vọng đo khoảng cách.** Cảm biến phát ra một tiếng siêu âm rồi đợi tiếng dội lại. Âm đi tới vật và quay về nên quãng đường gấp đôi khoảng cách: d = v × t : 2. Trong không khí âm đi khoảng 340 m/s, nên vật cách 30 cm thì tiếng vọng về sau chưa tới 0,002 giây.\n\n'
                     '**Nhiều loài cá voi cũng làm vậy.** Cá voi có răng, cá heo phát tiếng lách cách rồi nghe tiếng dội để tìm mồi trong nước tối. Trong nước biển âm đi khoảng 1500 m/s, nhanh hơn trong không khí hơn 4 lần.\n\n'
                     '**Đếm để nhớ đường về.** Xe không biết trước cá voi ở đâu, nên cũng không biết trước mình sẽ đi bao xa. Các vòng cách đều nhau, vì vậy quãng đường đã đi **tỉ lệ thuận** với số vòng đã ghé. Không đếm thì tìm được cá voi mà lại quên đường về.\n\n'
@@ -76,9 +76,9 @@ def do_ca_voi():
             {'moTa': 'Dùng cảm biến khoảng cách và biến, tối đa 16 khối', 'dieuKien': [W.can(['sra_khoang_cach'], 'khoảng cách', 'distance'), CAN_BIEN, khoi_toi_da(16)]},
         ],
         'goiY': ['Bịt mắt đi dọc hành lang có bốn cửa, chỉ một cửa đang mở. Nhờ đâu bạn biết mình vừa tới cửa mở? Muốn quay về chỗ cũ, bạn phải nhớ điều gì từ lúc đi?',
-                 {'noiDung': 'Robot ghé từng vòng tròn và nghe xem vòng đó có cá voi không. Số vòng phải ghé mỗi lượt chạy một khác. Robot cần giữ lại **con số nào** để lúc về biết đường dài bao nhiêu?',
+                 {'noiDung': 'Chia việc thành ba đoạn: **tìm**, **bắt**, **đưa về**. Lúc tìm, robot ghé từng vòng và nghe xem có cá voi không. Nó cần giữ lại **con số nào** để biết đường về dài bao nhiêu? Lúc bắt, nhớ rằng cảm biến ở **hông trái**, còn lồng ở **mũi** xe. Nghe thấy cá voi rồi thì mũi xe đang nhìn về đâu?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Lồng trùm hụt cá voi? Vẽ xe nhìn từ trên xuống, ghi hai số đề cho: tâm vòng cách lối đi bao xa, tâm lồng ở trước trục bánh bao xa. Trục bánh phải đi bao nhiêu? Nếu lấy được mà thả sai chỗ, hãy so đường về của lượt cá voi ở gần với lượt cá voi ở xa.',
+                 {'noiDung': 'Lồng trùm hụt? Muốn trùm từ trên xuống thì lúc tới gần, lồng phải đang ở trên cao. Vẽ xe nhìn từ trên xuống: tâm vòng cách lối đi 37 cm, tâm lồng đã nhô sẵn 17 cm trước trục bánh. Trục bánh chỉ còn phải đi phần nào? Trùm được mà cá voi lạc chỗ? Vừa trùm xong, xe đang đứng ngoài lối đi. Nó phải trở lại đâu rồi mới chạy về?',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 120,
     }, {
@@ -142,9 +142,9 @@ def rac_tau():
             {'moTa': 'Cả hai khối đúng khu, có vòng lặp và khối tự tạo', 'dieuKien': [vao(0), vao(1), CAN_LAP, CAN_KHOI_RIENG]},
         ],
         'goiY': ['Dùng hai ngón tay gắp cục tẩy ra khỏi hộp bút rồi đặt sang hộp khác. Kể từng việc tay bạn làm. Việc nào phải xong rồi tay mới được rời đi?',
-                 {'noiDung': 'Chia một chuyến thành ba phần: **lấy**, **đi vòng**, **đặt**. Xong con tàu bên trái, xe phải đứng ở đâu và nhìn hướng nào thì con tàu bên phải làm được y như cũ?',
+                 {'noiDung': 'Chia một chuyến thành ba phần: **lấy**, **đi vòng**, **đặt**. Lúc lấy, nam châm phải ở trên cao rồi mới tới gần, nếu không nó đụng vào khối rác. Lúc đi vòng, hãy vẽ đường lên giấy: khu tái chế ở **sau lưng** chỗ xuất phát. Tới mỗi khúc gấp, xoay tờ giấy cho mũi xe hướng lên rồi mới chọn quay trái hay quay phải.',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Rác tuột giữa đường, hoặc bị kéo theo khi xe rời khu tái chế? Xem lại thứ tự giữa việc cho nam châm hút, nhả và việc đưa nó lên, xuống. Nam châm dừng lệch khỏi khối rác? Nó nhô ra trước trục bánh 15 cm, cả lúc lấy lẫn lúc đặt.',
+                 {'noiDung': 'Rác tuột giữa đường, hoặc bị kéo theo khi xe rời khu tái chế? Kể lại từng việc của nam châm: chạm, hút, nhấc, rồi tới nơi thì làm ngược lại thế nào. Nam châm dừng lệch khỏi khối rác? Nó nhô ra trước trục bánh 15 cm, cả lúc lấy lẫn lúc đặt. Tàu bên phải sai mà tàu bên trái đúng? Xem lúc xong chuyến đầu, xe đứng ở đâu và mũi xe chỉ về phía nào.',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 150,
     }, {
@@ -204,7 +204,7 @@ def cap_quang():
         'deBai': 'Hai bờ biển sắp nối Internet với nhau. Hãy đưa **cuộn cáp vàng** tới trạm có **biển vàng** và **máy chủ xanh dương** tới trạm có **biển xanh dương**. Đừng đụng hai **phao chắn đỏ**.\n\n'
                  'Bốn trạm nằm phía trên lối đi, biển màu nằm **trên lối đi**, trước mỗi trạm. Hai trạm có biển xám là trạm không dùng. Mỗi lần bấm Chạy, các biển lại **đổi chỗ**. Đường đi dài, nên hãy đọc biển **một lần** rồi nhớ.\n\n'
                  '**Số đo**: xe nhìn sang phải. Đi **32 cm** là tới trước trạm 1, các trạm cách nhau **32 cm**. Khi xe dừng đúng trước trạm, **cảm biến màu** dưới gầm nằm ngay trên biển. Trạm cách lối đi **45 cm**. Cuộn cáp ở bên trái chỗ xuất phát, máy chủ ở bên phải, mỗi thứ cách **40 cm**.\n\n'
-                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi. **Hạ** lồng thì vật bên trong bị giữ lại và đi theo xe, **giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.',
+                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Trục bánh** là đường nối hai bánh xe; khối "đi tới" đưa trục bánh đi đúng quãng bạn ghi. Muốn lấy vật thì **giơ** lồng lên trước, đưa lồng tới ngay trên vật, rồi **hạ** xuống trùm lấy: vật trong lồng sẽ đi theo xe. **Giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.',
         'nguyenLi': '**Thu thập trước, hành động sau.** Phần đầu chỉ đọc biển và nhớ. Phần sau không cần nhìn biển nữa, chỉ dùng điều đã nhớ để tính đường đi. Cách dò lần lượt từ đầu đến cuối gọi là **tìm kiếm tuần tự**.\n\n'
                     '**Hai việc giống nhau.** Lấy cáp và lấy máy chủ có cùng các bước, chỉ khác phía phải quay và trạm phải tới. Quay phải một góc âm chính là quay trái, nên hai phía cũng chỉ là hai con số khác nhau.\n\n'
                     '**Vì sao gọi là cáp quang?** Sợi thuỷ tinh mảnh dẫn **ánh sáng** thay cho dòng điện. Ánh sáng đi trong lõi, gặp lớp vỏ có chiết suất nhỏ hơn dưới góc tới đủ lớn thì **phản xạ toàn phần**, không lọt ra ngoài. Nhờ vậy tín hiệu đi hàng chục kilômét mới cần khuếch đại. Phần lớn dữ liệu giữa các châu lục đi qua cáp dưới đáy biển.\n\n'
@@ -218,7 +218,7 @@ def cap_quang():
         'goiY': ['Đi qua bốn tấm biển một lần rồi che hết lại. Bạn cần ghi gì ra giấy để vẫn chở đúng hai món hàng?',
                  {'noiDung': 'Khi đi qua các trạm, robot cần luôn biết mình đang ở trạm thứ mấy. Gặp biển vàng thì nó ghi lại điều gì? Chuyến chở cáp và chuyến chở máy chủ giống nhau ở đâu, khác nhau ở **hai điều** nào?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Hàng vào sai trạm? So trạm xe rẽ vào với tấm biển đúng: lệch luôn một trạm thì xem lại lúc nào robot đếm, trước hay sau khi tới biển. Hàng nằm ngoài trạm? Tâm lồng ở trước trục bánh 17 cm, cả lúc lấy lẫn lúc đặt.',
+                 {'noiDung': 'Hàng nằm lệch lên phía trên trạm? Vừa trùm được hàng thì xe đã rời lối đi. Nó phải trở lại đâu rồi mới chạy dọc các trạm? Nhớ thêm tâm lồng ở trước trục bánh 17 cm, cả lúc lấy lẫn lúc đặt. Hàng vào sai trạm? Nếu lệch luôn một trạm thì xem lúc nào robot đếm, trước hay sau khi tới biển.',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 200,
     }, {

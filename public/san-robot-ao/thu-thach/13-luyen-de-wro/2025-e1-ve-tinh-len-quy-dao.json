@@ -380,7 +380,7 @@
     "mauGiua",
     "thoiGian"
   ],
-  "deBai": "Bốn vệ tinh đang chờ bay lên trời! Hãy đẩy **mỗi vệ tinh** lên **quỹ đạo cùng màu**. Mỗi vệ tinh đúng quỹ đạo được **20 điểm**.\n\nHàng xám có **năm chỗ đỗ** nhưng chỉ có **bốn vệ tinh**. Mỗi lần bấm Chạy, vệ tinh lại đổi chỗ và **chỗ trống** cũng đổi.\n\nTính từ dưới lên, quỹ đạo số **1** màu **đỏ**, số **2** màu **vàng**, số **3** màu **xanh lá**, số **4** màu **xanh dương**.\n\n**Số đo**: xe đứng ngay dưới chỗ đỗ đầu tiên bên trái, các chỗ đỗ cách nhau **25 cm**. Quỹ đạo 1 cao hơn hàng vệ tinh **22 cm**, mỗi quỹ đạo tiếp theo cao thêm **22 cm** nữa.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ) và **cảm biến màu** nhìn chúc xuống. Đi tới **14 cm** thì thấy rõ màu vệ tinh. Đi thêm **9 cm** thì vệ tinh nằm trong lồng, sát trước mũi xe. **Hạ** lồng thì vật bên trong bị giữ lại và đi theo xe, **giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.",
+  "deBai": "Bốn vệ tinh đang chờ bay lên trời! Hãy đẩy **mỗi vệ tinh** lên **quỹ đạo cùng màu**. Mỗi vệ tinh đúng quỹ đạo được **20 điểm**.\n\nHàng xám có **năm chỗ đỗ** nhưng chỉ có **bốn vệ tinh**. Mỗi lần bấm Chạy, vệ tinh lại đổi chỗ và **chỗ trống** cũng đổi.\n\nTính từ dưới lên, quỹ đạo số **1** màu **đỏ**, số **2** màu **vàng**, số **3** màu **xanh lá**, số **4** màu **xanh dương**.\n\n**Số đo**: xe đứng ngay dưới chỗ đỗ đầu tiên bên trái, các chỗ đỗ cách nhau **25 cm**. Quỹ đạo 1 cao hơn hàng vệ tinh **22 cm**, mỗi quỹ đạo tiếp theo cao thêm **22 cm** nữa.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ) và **cảm biến màu** nhìn chúc xuống. Đi tới **14 cm** thì thấy rõ màu vệ tinh. Đi thêm **9 cm** thì vệ tinh nằm trong lồng, sát trước mũi xe. Muốn lấy vật thì **giơ** lồng lên trước, đưa lồng tới ngay trên vật, rồi **hạ** xuống trùm lấy: vật trong lồng sẽ đi theo xe. **Giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.",
   "nguyenLi": "**Độ cao theo số thứ tự.** Các quỹ đạo cách đều nhau nên quãng đẩy **tỉ lệ thuận** với số thứ tự của quỹ đạo. Một công thức dùng cho cả bốn. Mũi xe còn cách vệ tinh khoảng 2 cm lúc hạ lồng, nên vệ tinh dừng thấp hơn chính giữa quỹ đạo 2 cm. Quỹ đạo rộng 17 cm nên sai số đó không sao.\n\n**Chỗ trống cũng là thông tin.** Không thấy màu nào cũng là một câu trả lời, và robot cần một cách để ghi lại câu trả lời đó. Robot không tự quên: điều nó nhớ ở chỗ đỗ trước vẫn còn nguyên cho tới khi bạn cho nó nhớ điều mới.\n\n**Vì sao vệ tinh không rơi?** Trọng lực luôn kéo vệ tinh về phía Trái Đất. Nhưng vệ tinh bay ngang rất nhanh, nên trong lúc nó rơi xuống thì mặt đất cũng cong đi. Nó rơi mãi mà không chạm đất. Càng lên cao trọng lực càng yếu nên vệ tinh bay **chậm hơn**: ở độ cao 400 km khoảng 7,7 km/s, còn ở 35 786 km chỉ khoảng 3,1 km/s.\n\nNói với học sinh: quay một viên bi buộc dây quanh đầu. Tay bạn kéo dây vào, viên bi lại muốn bay thẳng ra, nên nó chạy vòng tròn. Trọng lực chính là sợi dây vô hình đó.",
   "mucTieu": [
     {
@@ -429,11 +429,11 @@
   "goiY": [
     "Bạn xách túi lên nhà bạn mình ở tầng 3. Mỗi tầng cao như nhau, vậy muốn biết phải leo bao nhiêu bậc thì bạn cần biết con số nào? Với vệ tinh, điều gì cho robot biết con số đó?",
     {
-      "noiDung": "Robot đổi **màu** thành **số thứ tự** quỹ đạo, rồi từ số thứ tự tính ra quãng đẩy. Gặp chỗ đỗ trống thì số thứ tự nên là mấy để robot biết mà bỏ qua?",
+      "noiDung": "Làm trọn **một chỗ đỗ** trước đã: tới chỗ nhìn rõ, hỏi màu, đẩy vệ tinh tới đúng quỹ đạo, về lại hàng đỗ. Chạy đúng một chỗ rồi hãy nghĩ tới cả hàng. Màu cho biết vệ tinh thuộc quỹ đạo **thứ mấy**. Từ số thứ mấy đó, robot tính ra quãng đẩy thế nào? Gặp chỗ trống thì số đó nên là mấy?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Ở chỗ trống mà xe vẫn đẩy như có vệ tinh? Con số robot đang nhớ là của chỗ trống, hay còn sót lại từ vệ tinh trước? Xe lệch dần khỏi hàng thì cộng mọi quãng tới và mọi quãng lùi của một chỗ đỗ, hai tổng có bằng nhau không?",
+      "noiDung": "Vệ tinh không nhúc nhích? Robot chỉ nhìn màu **đúng lúc được hỏi**. Lúc hỏi, xe đã tới chỗ nhìn rõ chưa, và ở mỗi chỗ đỗ nó có hỏi lại không? Lấy được vệ tinh mà thả sai quỹ đạo? Nhớ rằng vệ tinh nằm trong lồng, ở trước trục bánh. Xe lệch dần khỏi hàng? Ở mỗi chỗ đỗ, đoạn xe lùi về có bằng tổng các đoạn xe đã tiến lên không?",
       "moSauLanThu": 4
     }
   ],

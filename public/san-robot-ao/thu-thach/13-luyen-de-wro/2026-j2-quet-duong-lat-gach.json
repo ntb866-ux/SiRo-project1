@@ -1181,7 +1181,7 @@
   "goiY": [
     "Lau bảng sao cho không sót chữ nào mà mắt nhắm. Bạn kéo khăn thế nào? Khăn rộng bằng một gang tay thì phải kéo mấy lần mới hết bảng?",
     {
-      "noiDung": "Quét sạch **một làn** rồi dừng lại nhìn. Xe đang đứng ở đâu, nhìn hướng nào? Muốn làn thứ hai quét y như làn thứ nhất thì xe phải làm gì trước?",
+      "noiDung": "Quét sạch **một làn** rồi dừng lại nhìn. Xe đang đứng ở đâu, mũi xe chỉ về phía nào? Muốn làn thứ hai quét y như làn thứ nhất thì xe phải làm gì trước?",
       "moSauLanThu": 2
     },
     {

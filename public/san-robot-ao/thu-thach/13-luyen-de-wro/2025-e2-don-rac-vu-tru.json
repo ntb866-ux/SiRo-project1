@@ -222,7 +222,7 @@
     "quayThan",
     "thoiGian"
   ],
-  "deBai": "Ba **mảnh rác vũ trụ** đang trôi quanh trạm. Hãy kéo cả ba về **trạm** (ô vuông sáng ở giữa). Mỗi mảnh về tới trạm được **10 điểm**.\n\nNgoài kia còn **hai phi hành gia** áo trắng và **tấm chắn đỏ**. Đừng đụng vào họ!\n\nRa-đa đo từ giữa trạm, lúc xe nhìn thẳng lên trên:\n\n- **Mảnh 1**: quay phải **40°**, cách **70 cm**\n- **Mảnh 2**: quay phải **120°**, cách **55 cm**\n- **Mảnh 3**: quay trái **90°**, cách **80 cm**\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng ở trước trục bánh **17 cm**. Khi trả rác, giơ lồng sớm một chút để mảnh rác nằm cách tâm trạm hơn **20 cm**, kẻo lúc quay xe hất nó đi. **Trục bánh** là đường nối hai bánh xe; khối \"đi tới\" đưa trục bánh đi đúng quãng bạn ghi. **Hạ** lồng thì vật bên trong bị giữ lại và đi theo xe, **giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.",
+  "deBai": "Ba **mảnh rác vũ trụ** đang trôi quanh trạm. Hãy kéo cả ba về **trạm** (ô vuông sáng ở giữa). Mỗi mảnh về tới trạm được **10 điểm**.\n\nNgoài kia còn **hai phi hành gia** áo trắng và **tấm chắn đỏ**. Đừng đụng vào họ!\n\nRa-đa đo từ giữa trạm, lúc xe nhìn thẳng lên trên:\n\n- **Mảnh 1**: quay phải **40°**, cách **70 cm**\n- **Mảnh 2**: quay phải **120°**, cách **55 cm**\n- **Mảnh 3**: quay trái **90°**, cách **80 cm**\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng ở trước trục bánh **17 cm**. Khi trả rác, giơ lồng sớm một chút để mảnh rác nằm cách tâm trạm hơn **20 cm**, kẻo lúc quay xe hất nó đi. **Trục bánh** là đường nối hai bánh xe; khối \"đi tới\" đưa trục bánh đi đúng quãng bạn ghi. Muốn lấy vật thì **giơ** lồng lên trước, đưa lồng tới ngay trên vật, rồi **hạ** xuống trùm lấy: vật trong lồng sẽ đi theo xe. **Giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.",
   "nguyenLi": "**Hướng và khoảng cách là đủ.** Muốn chỉ một chỗ trên mặt phẳng thì cần hai con số. Bản đồ ô vuông dùng (x, y), còn ra-đa dùng **góc** và **khoảng cách**. Cách thứ hai hợp với xe hơn: xe quay đúng góc rồi đi thẳng.\n\n**Một việc, ba lần dùng.** Ba mảnh rác chỉ khác nhau hai con số, còn các bước thì giống hệt. Quay trái cũng là quay phải một góc **âm**, nên mảnh bên trái không phải là trường hợp đặc biệt.\n\n**Rác vũ trụ nguy hiểm vì nhanh.** Ở quỹ đạo thấp, mảnh rác bay khoảng 7,7 km/s. Động năng tăng theo **bình phương** tốc độ, nên một mảnh kim loại nhỏ cũng đục thủng được vỏ tàu. Ngoài đó gần như không có không khí cản, nên theo **quán tính** rác cứ bay mãi, có khi hàng trăm năm.\n\nNói với học sinh: bạn bịt mắt bạn mình rồi chỉ đường \"quay phải một chút, đi năm bước\". Chỉ hai thông tin đó là bạn ấy tới nơi.",
   "mucTieu": [
     {
@@ -281,11 +281,11 @@
   "goiY": [
     "Chỉ đường cho một bạn bị bịt mắt đi lấy chiếc ghế rồi mang về đúng chỗ đang đứng. Bạn cần nói với bạn ấy hai thông tin nào?",
     {
-      "noiDung": "Ba mảnh rác lấy theo **cùng một cách**, chỉ khác hai con số. Viết cách lấy đó ra giấy, chừa trống hai chỗ. Lấy xong một mảnh, xe phải đứng ở đâu, nhìn hướng nào thì hai con số của mảnh kế tiếp mới còn đúng?",
+      "noiDung": "Ba mảnh rác lấy theo **cùng một cách**, chỉ khác hai con số. Viết cách lấy đó ra giấy, chừa trống hai chỗ. Lấy xong một mảnh, xe phải đứng ở đâu, mũi xe chỉ về phía nào thì hai con số của mảnh kế tiếp mới còn đúng?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Mảnh rác bị hất văng khi xe quay? Nhìn xem lúc xe về giữa trạm, mảnh rác còn dính sát mũi xe hay đã ở xa hơn. Muốn nó nằm lại xa hơn một chút thì phải giơ lồng trước hay sau khi xe về hẳn tới tâm?",
+      "noiDung": "Mảnh rác không theo xe về? Lúc tới gần thì lồng phải ở trên cao, trùm xuống rồi xe mới lùi. Nhớ rằng tâm lồng đã nhô ra trước trục bánh, nên trục bánh không cần đi hết khoảng cách tới mảnh rác. Mảnh rác bị hất văng khi xe quay ở giữa trạm? Muốn nó nằm lại xa tâm hơn một chút thì phải giơ lồng trước hay sau khi xe về hẳn tới tâm?",
       "moSauLanThu": 4
     }
   ],

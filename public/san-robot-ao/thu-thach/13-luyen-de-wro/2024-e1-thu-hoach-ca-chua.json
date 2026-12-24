@@ -809,7 +809,7 @@
     "mauGiua",
     "thoiGian"
   ],
-  "deBai": "Vườn cà chua đến ngày hái! Quả **đỏ** đã chín, hãy mang ra **chợ** (dải đỏ). Quả **vàng** bị hỏng, hãy bỏ vào **hố ủ phân** (dải nâu) để làm phân bón.\n\nMỗi quả đúng chỗ được **10 điểm**, nhầm chỗ bị **trừ 5 điểm**. Mỗi lần bấm Chạy, các quả lại **đổi chỗ**, nên xe phải tự nhìn màu.\n\n**Số đo**: bốn cột cách nhau **40 cm**. Xe đứng ở lối đi, ngay cột đầu tiên. Hàng quả ở phía trước, cách xe **45 cm**. Phía sau, chợ cách lối đi **38 cm**, hố ủ phân cách **70 cm**.\n\nXe có **cánh tay mang lồng** (động cơ cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** nhìn rõ quả khi xe đi tới **19 cm**. Đi thêm **9 cm** thì quả nằm gọn trong lồng. **Trục bánh** là đường nối hai bánh xe; khối \"đi tới\" đưa trục bánh đi đúng quãng bạn ghi. **Hạ** lồng thì vật bên trong bị giữ lại và đi theo xe, **giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.",
+  "deBai": "Vườn cà chua đến ngày hái! Quả **đỏ** đã chín, hãy mang ra **chợ** (dải đỏ). Quả **vàng** bị hỏng, hãy bỏ vào **hố ủ phân** (dải nâu) để làm phân bón.\n\nMỗi quả đúng chỗ được **10 điểm**, nhầm chỗ bị **trừ 5 điểm**. Mỗi lần bấm Chạy, các quả lại **đổi chỗ**, nên xe phải tự nhìn màu.\n\n**Số đo**: bốn cột cách nhau **40 cm**. Xe đứng ở lối đi, ngay cột đầu tiên. Hàng quả ở phía trước, cách xe **45 cm**. Phía sau, chợ cách lối đi **38 cm**, hố ủ phân cách **70 cm**.\n\nXe có **cánh tay mang lồng** (động cơ cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** nhìn rõ quả khi xe đi tới **19 cm**. Đi thêm **9 cm** thì quả nằm gọn trong lồng. **Trục bánh** là đường nối hai bánh xe; khối \"đi tới\" đưa trục bánh đi đúng quãng bạn ghi. Muốn lấy vật thì **giơ** lồng lên trước, đưa lồng tới ngay trên vật, rồi **hạ** xuống trùm lấy: vật trong lồng sẽ đi theo xe. **Giơ** lồng thì vật ở lại chỗ đó. Lúc xuất phát, lồng đang hạ.",
   "nguyenLi": "**Một câu hỏi, hai con đường.** Robot chỉ hỏi một câu: quả này có đỏ không? Hai câu trả lời dẫn tới hai quãng đường khác nhau, còn mọi việc khác giống hệt. Tách riêng phần khác nhau ra thì phần giống nhau chỉ phải viết một lần.\n\n**Vì sao xe đi ít hơn khoảng cách?** Quả nằm trong lồng, ở trước trục bánh. Khi xe dừng, quả đã ở xa hơn trục bánh đúng bằng đoạn đó. Vì vậy quãng xe đi luôn ngắn hơn quãng quả cần tới.\n\n**Cảm biến màu** chiếu ánh sáng trắng rồi đo phần dội về. Vỏ cà chua chín có chất **lycopene**, hấp thụ ánh sáng lục và lam, chỉ phản xạ ánh sáng đỏ. Quả vàng phản xạ cả đỏ lẫn lục, nên cảm biến phân biệt được.\n\n**Quả hỏng có vô ích không?** Trong hố ủ, vi khuẩn và nấm **phân huỷ** quả thành chất khoáng cho cây. Chúng toả nhiệt khi làm việc, nên giữa đống ủ có thể nóng 50–60 °C.\n\nNói với học sinh: phân loại rác cũng vậy. Cầm một món lên, bạn hỏi đúng một câu \"có tái chế được không?\", rồi mới chọn thùng.",
   "mucTieu": [
     {
@@ -866,11 +866,11 @@
   "goiY": [
     "Bạn nhặt từng quả bóng rồi bỏ vào hai rổ, rổ gần cho bóng đỏ, rổ xa cho bóng vàng. Mang quả đỏ và mang quả vàng khác nhau ở đúng một chỗ, đó là chỗ nào?",
     {
-      "noiDung": "Lúc nhìn màu thì quả ở trước mặt. Lúc cần biết phải đi bao xa thì xe đã quay lưng lại hàng quả. Robot phải làm gì với điều nó vừa nhìn thấy để còn dùng được sau đó?",
+      "noiDung": "Làm trọn **một quả** trước đã. Lúc nhìn màu thì quả ở trước mặt, lúc cần biết phải đi bao xa thì xe đã rời hàng quả. Robot phải làm gì với điều nó vừa thấy? Xong quả đầu, xe phải đứng ở đâu và mũi xe chỉ về phía nào để làm quả thứ hai y hệt?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Quả dừng quá dải chợ hoặc quá hố ủ? Xe dừng lại thì quả đang ở trước trục bánh bao xa? Quãng xe đi có cần bằng đúng khoảng cách ghi trong đề không? Từ cột thứ hai mới sai thì xem xe đã về lại đúng lối đi chưa.",
+      "noiDung": "Quả không đi theo xe? Xem lồng đang cao hay thấp lúc tới gần quả, và lúc chở quả đi. Quả dừng quá dải chợ hoặc quá hố ủ? Xe dừng lại thì quả đang ở trước trục bánh bao xa? Quãng xe đi có cần bằng đúng khoảng cách ghi trong đề không? Từ cột thứ hai mới sai thì xem xe đã về lại đúng lối đi chưa.",
       "moSauLanThu": 4
     }
   ],
