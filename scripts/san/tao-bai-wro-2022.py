@@ -248,7 +248,7 @@ def tram_bom():
         'hienTiaDo': False, 'soDo': ['quangDuong', 'thoiGian'],
         'deBai': 'Vườn hết nước vì ba trạm bơm đang tắt. Mỗi trạm có một **trụ công tắc** màu đen, mặt **xanh lá** quay về phía xe. Hãy **đẩy đổ** trụ ra phía sau để mặt xanh lá ngửa lên trên, máy bơm sẽ chạy.\n\n'
                  'Trụ phải **lật** nằm xuống bệ, không phải trượt đi. Đừng đẩy nó đụng vào **hàng rào trắng** phía sau.\n\n'
-                 '**Số đo**: trụ cao **10 cm**, đáy vuông cạnh **6 cm**. Ba trụ cách nhau **40 cm**. Từ chỗ xe đứng tới tâm trụ là **40 cm**.\n\n'
+                 '**Số đo**: trụ cao **10 cm**, đáy vuông cạnh **6 cm**. Ba trụ cách nhau **40 cm**. Từ trục bánh xe tới tâm trụ là **40 cm**, còn đầu đẩy nhô ra phía trước nên chạm trụ sớm hơn. Trụ đã lật mà xe còn tiến nhiều thì trụ bị đẩy ra khỏi bệ.\n\n'
                  'Trước mũi xe có một **đầu đẩy** nâng hạ bằng **động cơ C**: góc **0** là thấp nhất (gần sàn), góc **850** là cao nhất (khoảng 7 cm). Hãy thử đẩy thấp và đẩy cao, xem trụ làm gì khác nhau.',
         'nguyenLi': '**Trượt hay lật?** Khi đẩy, có hai việc tranh nhau. Muốn **trượt**, lực đẩy phải thắng ma sát: F = μP. Muốn **lật** quanh cạnh đáy phía sau, **mô-men** của lực đẩy phải thắng mô-men của trọng lực: F × h = P × 3 (3 cm là nửa đáy). Việc nào cần lực nhỏ hơn thì xảy ra trước.\n\n'
                     'Suy ra trụ lật khi độ cao đẩy **h > 3 : μ**. Hệ số ma sát μ ở đây khoảng 0,8. Hãy tính xem phải đẩy cao hơn bao nhiêu, rồi so với độ cao của đầu đẩy ở hai góc ghi trong đề.\n\n'
@@ -263,7 +263,7 @@ def tram_bom():
         ],
         'goiY': ba_muc('Để góc C bằng 0 rồi đẩy thử một trụ. Nó đổ hay chỉ trượt? Bạn sẽ đẩy một cái tủ cao ở chỗ nào để nó đổ?',
                        'Dựng hộp sữa lên bàn, lấy một ngón tay đẩy ở sát đáy rồi đẩy ở gần đỉnh. Chỗ đẩy nào làm hộp đổ? Robot đổi chỗ đẩy bằng cách nào, và phải đổi trước hay sau khi chạm trụ?',
-                       'Trụ đổ rồi mà vẫn đụng hàng rào? Xe đẩy quá sâu. Trụ chưa đổ hẳn thì tiến thêm một chút. Trụ thứ hai bị lệch thì xem sau trụ thứ nhất xe đã trở về đúng hàng, đúng hướng chưa.'),
+                       'Trụ đổ rồi mà chưa được tính, hoặc đụng hàng rào? Xe đẩy quá sâu. Trụ chưa đổ hẳn thì tiến thêm một chút. Trụ thứ hai bị lệch thì xem sau trụ thứ nhất xe đã trở về đúng hàng, đúng hướng chưa.'),
         'thoiGianToiDa': 100,
     }, {
         'tenXe': 'Xe thợ bơm có đầu đẩy nâng hạ', 'giaiThichXe': 'Thanh trượt ở mũi mang đầu đẩy bằng thép, động cơ C đưa lên xuống nên chọn được độ cao đẩy. Con quay giúp quay đúng 90°.',
