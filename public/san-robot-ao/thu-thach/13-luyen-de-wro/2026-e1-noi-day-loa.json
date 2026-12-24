@@ -219,11 +219,11 @@
   "goiY": [
     "Đứng trước gương rồi quay sang phải, đi ba bước. Người trong gương làm gì? Điều gì giữ nguyên, điều gì đổi?",
     {
-      "noiDung": "Làm xong **một bên** trước, và cho xe về đúng chỗ, đúng hướng lúc đầu. Bên kia dùng lại được những con số nào? Muốn đổi chiều mọi lần quay mà không viết lại, robot có thể dựa vào dấu cộng, trừ của một con số không?",
+      "noiDung": "Làm xong **một bên** trước đã, đặt cuộn dây rồi cho xe về đúng chỗ xuất phát, mũi xe chỉ lên như lúc đầu. Từ đó làm bên kia: những con số nào dùng lại được, và những lần quay nào phải đổi chiều? Khi cả hai bên đã đúng, hãy nghĩ cách để khỏi viết hai lần.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Cuộn dây nằm lệch khỏi ô xám? Lúc lồng đang giữ cuộn dây thì cuộn dây ở trước trục bánh 17 cm. Xét riêng hai lần: lúc xe nhìn ngang để kéo dây về đúng cột, và lúc xe nhìn lên để đẩy dây tới ô. Mỗi lần trục bánh dừng ở đâu?",
+      "noiDung": "Cuộn dây nằm lệch khỏi ô xám? Lúc lồng đang giữ cuộn dây thì cuộn dây ở trước trục bánh 17 cm, theo đúng hướng mũi xe. Đánh dấu chỗ trục bánh dừng ở mỗi lần: lúc trùm lấy, lúc kéo về đúng cột, lúc đẩy tới ô. Đụng loa? Xem lúc rời ô xám xe đi tiếp về phía trước hay lùi lại. Bên kia làm sai? Xem trước khi bắt đầu, xe đã đứng đúng chỗ cũ chưa.",
       "moSauLanThu": 4
     }
   ],

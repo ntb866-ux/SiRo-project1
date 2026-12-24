@@ -230,7 +230,7 @@ def mau_da():
         'goiY': ['Chỉ một góc lớp học mà chỉ được trả lời hai câu có hai lựa chọn. Bạn hỏi hai câu nào? Bốn phòng thí nghiệm có chỉ được bằng cách đó không?',
                  {'noiDung': 'Làm trọn **một mẫu đá** trước đã. Nhìn màu xong, robot cần biết hai điều: phòng ở **bên nào** và ở **phía nào**. Quãng đường tới phòng còn tùy xe đang đứng ở cột nào. Muốn tính quãng đó thì lấy số nào trừ số nào?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Xe đi lạc sau khi giao mẫu đầu tiên? Đường về là đường đi viết ngược: bước cuối làm trước, mọi chiều đều đổi. Lấy mẫu ở hàng dưới mới lạc thì để ý: xe đang nhìn xuống, nên bên phải của xe là bên nào của sân?',
+                 {'noiDung': 'Mẫu đá không theo xe? Xem lồng đang cao hay thấp lúc tới gần mẫu, và lúc chở đi. Xe đi lạc sau khi giao mẫu đầu tiên? Đường về là đường đi viết ngược: bước cuối làm trước, mọi chiều đều đổi. Lấy mẫu ở hàng dưới mới lạc? Lúc đó mũi xe chỉ xuống dưới, nên bên phải của xe là bên nào của sân?',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 330,
     }, {
@@ -289,7 +289,7 @@ def cho_nuoc():
         'deBai': 'Rau trong hai **nhà kính** trên Sao Hỏa sắp héo! Dưới chân mỗi **tháp nước** có một thùng nước màu xanh. Hãy đặt thùng **bên phải** vào **bể phía dưới**, thùng **bên trái** vào **bể phía trên**.\n\n'
                  'Mỗi lần bấm Chạy, hai tháp đứng **xa gần khác nhau**. Bạn phải dùng **cảm biến siêu âm** để đo.\n\n'
                  '**Số đo**: xe đứng giữa sân. Khi xe nhìn thẳng về phía tháp, siêu âm đo khoảng cách tới **mặt trước thùng nước**. Đi đúng bằng số đó thì nam châm nằm ngay trên giữa thùng. Từ giữa sân đi **%d cm** về phía bể thì nam châm nằm ngay trên lòng bể.\n\n'
-                 '**Động cơ C** nâng hạ nam châm: quay **360°** thì lên **2,51 cm**, cao nhất **600°**. Ở góc **360°**, nam châm chạm nắp thùng đang nằm trên sàn. **Động cơ D** là nam châm: chạy 100 %% là hút, dừng là nhả. Lúc xuất phát, động cơ C ở góc **0°**, nam châm đang ở thấp nhất.\n\n'
+                 '**Động cơ C** nâng hạ nam châm: quay **360°** thì lên **2,51 cm**, cao nhất **590°**. Ở góc **360°**, nam châm chạm nắp thùng đang nằm trên sàn. **Động cơ D** là nam châm: chạy 100 %% là hút, dừng là nhả. Lúc xuất phát, động cơ C ở góc **0°**, nam châm đang ở thấp nhất.\n\n'
                  'Thành bể cao **0,8 cm**. Phải nâng ít nhất tới góc nào thì đáy thùng mới qua được thành bể?' % DI_BE,
         'nguyenLi': '**Đo bằng tiếng vọng.** Cảm biến phát một xung siêu âm rồi chờ tiếng vọng. Âm đi tới thùng nước rồi quay về nên quãng đường âm chạy gấp đôi khoảng cách: **d = v × t : 2**. Trên Trái Đất v khoảng 340 m/s. Trên Sao Hỏa không khí rất loãng và lạnh, âm chỉ chạy khoảng **240 m/s**, nên cảm biến mang từ Trái Đất lên phải chỉnh lại công thức. Trong giả lập này số đo đã được chỉnh sẵn.\n\n'
                     '**Vì sao đi đúng bằng số đo?** Tâm nam châm nhô ra trước cảm biến khoảng 1,7 cm, bằng nửa bề rộng thùng. Khi cảm biến tới chỗ mặt trước thùng thì nam châm tới đúng giữa thùng.\n\n'
@@ -307,7 +307,7 @@ def cho_nuoc():
         'goiY': ['Đứng nhìn một bức tường và đoán xem cách bao nhiêu bước, rồi quay lưng lại đoán tiếp. Lúc nào bạn đoán được? Robot cũng vậy: nó phải nhìn về đâu thì mới đo được tháp nước?',
                  {'noiDung': 'Mỗi lượt chạy tháp đứng xa gần khác nhau, nên quãng đi không viết sẵn được. Robot phải giữ con số nào để đi tới, rồi còn quay về đúng giữa sân? Và nó phải lấy con số đó **vào lúc nào**?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Thùng nước vướng thành bể? Tính xem từ lúc nam châm chạm nắp thùng, động cơ C phải quay thêm bao nhiêu độ để lên 0,8 cm. Xe tới không đúng thùng? Lúc đo, xe đã đứng yên và nhìn thẳng về phía tháp chưa? Đo lại khi đã đi rồi thì số đo còn dùng để về được không?',
+                 {'noiDung': 'Xe đứng im mãi ở chân tháp? Nam châm còn thấp hơn nắp thùng thì nó đâm vào hông thùng rồi kẹt lại. Trước khi xe đi tới, nam châm nên ở cao hay thấp? Thùng nước vướng thành bể? Tính từ lúc nam châm chạm nắp thùng, động cơ C phải quay thêm bao nhiêu độ để lên 0,8 cm. Không về đúng giữa sân? Xe đã đi thì số đo cũng đổi, nên xem robot giữ con số đo được lúc nào.',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 180,
     }, {

@@ -65,9 +65,9 @@ def noi_day_loa():
             {'moTa': 'Đặt đúng cả hai, chỉ viết một lần cho hai bên (vòng lặp), tối đa 18 khối', 'dieuKien': ca_hai + [CAN_LAP, khoi_toi_da(18)]},
         ],
         'goiY': ['Đứng trước gương rồi quay sang phải, đi ba bước. Người trong gương làm gì? Điều gì giữ nguyên, điều gì đổi?',
-                 {'noiDung': 'Làm xong **một bên** trước, và cho xe về đúng chỗ, đúng hướng lúc đầu. Bên kia dùng lại được những con số nào? Muốn đổi chiều mọi lần quay mà không viết lại, robot có thể dựa vào dấu cộng, trừ của một con số không?',
+                 {'noiDung': 'Làm xong **một bên** trước đã, đặt cuộn dây rồi cho xe về đúng chỗ xuất phát, mũi xe chỉ lên như lúc đầu. Từ đó làm bên kia: những con số nào dùng lại được, và những lần quay nào phải đổi chiều? Khi cả hai bên đã đúng, hãy nghĩ cách để khỏi viết hai lần.',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Cuộn dây nằm lệch khỏi ô xám? Lúc lồng đang giữ cuộn dây thì cuộn dây ở trước trục bánh 17 cm. Xét riêng hai lần: lúc xe nhìn ngang để kéo dây về đúng cột, và lúc xe nhìn lên để đẩy dây tới ô. Mỗi lần trục bánh dừng ở đâu?',
+                 {'noiDung': 'Cuộn dây nằm lệch khỏi ô xám? Lúc lồng đang giữ cuộn dây thì cuộn dây ở trước trục bánh 17 cm, theo đúng hướng mũi xe. Đánh dấu chỗ trục bánh dừng ở mỗi lần: lúc trùm lấy, lúc kéo về đúng cột, lúc đẩy tới ô. Đụng loa? Xem lúc rời ô xám xe đi tiếp về phía trước hay lùi lại. Bên kia làm sai? Xem trước khi bắt đầu, xe đã đứng đúng chỗ cũ chưa.',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 120,
     }, {
@@ -131,9 +131,9 @@ def xep_not_nhac():
             {'moTa': 'Cả bốn nốt đúng, có vòng lặp và khối tự tạo, trong 210 giây', 'dieuKien': du + [CAN_LAP, CAN_KHOI_RIENG, {'loai': 'thoiGianDuoi', 'giay': 210}]},
         ],
         'goiY': ['Bạn đang ở tầng 3, thang máy hỏi bạn muốn tới tầng mấy. Nó tính số tầng phải đi và đi lên hay đi xuống bằng cách nào? Robot đi giữa các cột nhạc có giống vậy không?',
-                 {'noiDung': 'Lấy nốt nhạc xong, robot cần biết **hai con số**: nốt này phải tới cột nào, và xe đang ở cột nào. Con số thứ nhất lấy từ đâu? Con số thứ hai thay đổi lúc nào?',
+                 {'noiDung': 'Đưa đúng **một nốt** trước đã, rồi mới nghĩ tới bốn nốt. Lấy nốt xong, robot cần biết hai con số: nốt này phải tới cột nào, và xe đang ở cột nào. Con số thứ nhất lấy từ đâu? Con số thứ hai thay đổi lúc nào?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Nốt đầu đúng mà các nốt sau lệch cột? Mỗi lần xe sang cột khác, robot có sửa lại điều nó nhớ về chỗ đang đứng không? Đặt xong một nốt, xe phải tự tìm về cột của nốt kế tiếp ở hàng trên, và cột đó không phải lúc nào cũng nằm bên phải.',
+                 {'noiDung': 'Nốt rơi trước hoặc quá ô trên khuông? Lúc xe lùi, nốt nằm trong lồng, **phía trước** trục bánh 17 cm. Muốn nốt tới hàng khuông thì trục bánh phải lùi qua lối giữa bao xa? Nốt đầu đúng mà các nốt sau lệch cột? Mỗi lần xe sang cột khác, robot có sửa lại điều nó nhớ về chỗ đang đứng không? Cột kế tiếp không phải lúc nào cũng nằm bên phải.',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 260,
     }, {

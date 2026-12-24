@@ -537,11 +537,11 @@
   "goiY": [
     "Bạn đang ở tầng 3, thang máy hỏi bạn muốn tới tầng mấy. Nó tính số tầng phải đi và đi lên hay đi xuống bằng cách nào? Robot đi giữa các cột nhạc có giống vậy không?",
     {
-      "noiDung": "Lấy nốt nhạc xong, robot cần biết **hai con số**: nốt này phải tới cột nào, và xe đang ở cột nào. Con số thứ nhất lấy từ đâu? Con số thứ hai thay đổi lúc nào?",
+      "noiDung": "Đưa đúng **một nốt** trước đã, rồi mới nghĩ tới bốn nốt. Lấy nốt xong, robot cần biết hai con số: nốt này phải tới cột nào, và xe đang ở cột nào. Con số thứ nhất lấy từ đâu? Con số thứ hai thay đổi lúc nào?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Nốt đầu đúng mà các nốt sau lệch cột? Mỗi lần xe sang cột khác, robot có sửa lại điều nó nhớ về chỗ đang đứng không? Đặt xong một nốt, xe phải tự tìm về cột của nốt kế tiếp ở hàng trên, và cột đó không phải lúc nào cũng nằm bên phải.",
+      "noiDung": "Nốt rơi trước hoặc quá ô trên khuông? Lúc xe lùi, nốt nằm trong lồng, **phía trước** trục bánh 17 cm. Muốn nốt tới hàng khuông thì trục bánh phải lùi qua lối giữa bao xa? Nốt đầu đúng mà các nốt sau lệch cột? Mỗi lần xe sang cột khác, robot có sửa lại điều nó nhớ về chỗ đang đứng không? Cột kế tiếp không phải lúc nào cũng nằm bên phải.",
       "moSauLanThu": 4
     }
   ],
