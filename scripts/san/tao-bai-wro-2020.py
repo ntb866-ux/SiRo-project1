@@ -9,7 +9,14 @@ import importlib.util, os, random
 _dd = importlib.util.spec_from_file_location('wro', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wro_chung.py'))
 W = importlib.util.module_from_spec(_dd)
 _dd.loader.exec_module(W)
-Ve, vung, hop, san_phang, goi_y, tron, net, chu, tru, tam = W.Ve, W.vung, W.hop, W.san_phang, W.goi_y, W.tron, W.net, W.chu, W.tru, W.tam
+Ve, vung, hop, san_phang, tron, net, chu, tru, tam = W.Ve, W.vung, W.hop, W.san_phang, W.tron, W.net, W.chu, W.tru, W.tam
+
+
+def ba_muc(mot, hai, ba):
+    """Ba mức gợi ý, xem docs/huong-dan-them-bai.md mục 3b."""
+    return [mot, {'noiDung': hai, 'moSauLanThu': 2}, {'noiDung': ba, 'moSauLanThu': 4}]
+
+
 BIEN, GIO, HA, CAN_LAP, khoi_toi_da = W.BIEN, W.GIO, W.HA, W.CAN_LAP, W.khoi_toi_da
 NAM = 2020
 CAN_BIEN = W.can(['variables_set', 'math_change'], 'biến (đặt hoặc tăng)', 'a variable')
@@ -52,11 +59,11 @@ def cay_do():
         'hienTiaDo': True, 'soDo': ['khoangCach', 'vongTrai', 'thoiGian'],
         'deBai': 'Cơn bão vừa qua làm một **thân cây đổ** nằm chắn giữa phố, xe cứu thương không đi được. Hãy đẩy thân cây sang **bãi cỏ** ở bên kia phố rồi lùi về **vỉa hè**.\n\n'
                  'Mỗi lần bấm Chạy, cây nằm ở **chỗ khác** và **dài ngắn khác nhau**, từ 24 đến 38 cm. Đẩy vào gần một đầu thì cây chỉ xoay đi mà không qua được phố. Phải đẩy vào **giữa thân cây**.\n\n'
-                 '**Cảm biến laze** gắn bên **trái** xe, trước trục bánh **6 cm**, nhìn sang phố. Chỗ trống thì số đo lớn hơn **45 cm**, ngang thân cây thì số đo khoảng **28 cm**.\n\n'
-                 '**Số đo**: xe chạy dọc vỉa hè, cách giữa phố **36 cm**. Mũi xe ở trước trục bánh **13 cm**. Bánh xe quay một vòng thì xe đi **20 cm**. Đừng đụng vào bốn cây còn đứng.',
+                 '**Cảm biến laze** gắn bên **trái** xe, nhìn sang phố. Nó nằm phía trước trục hai bánh **6 cm**. Chỗ trống thì số đo lớn hơn **45 cm**, ngang thân cây thì số đo khoảng **28 cm**.\n\n'
+                 '**Số đo**: xe chạy dọc vỉa hè, cách giữa phố **36 cm**. Mũi xe ở trước trục bánh **13 cm**. Bánh xe quay một vòng thì xe đi **20 cm**, và xe luôn đếm được bánh đã lăn bao nhiêu vòng. Đừng đụng vào bốn cây còn đứng.',
         'nguyenLi': '**Vì sao phải đẩy vào giữa?** Thân cây đều từ đầu tới cuối nên **trọng tâm** nằm ở chính giữa. Lực đẩy có đường tác dụng đi qua trọng tâm thì vật chỉ **tịnh tiến**. Đẩy lệch thì lực tạo ra **mô-men** quanh trọng tâm: mô-men = lực × khoảng cách từ trọng tâm tới đường tác dụng của lực. Có mô-men thì cây quay và trượt khỏi mũi xe.\n\n'
-                    '**Tìm điểm giữa mà không biết chiều dài.** Ghi số vòng bánh lúc laze bắt đầu thấy cây (đầu) và lúc hết thấy cây (cuối). Điểm giữa là **trung bình cộng**: (đầu + cuối) : 2. Lấy số vòng bánh hiện tại trừ đi điểm giữa, nhân với 20 cm, ta được quãng đường phải lùi để laze đứng ngang giữa cây.\n\n'
-                    '**Vì sao bớt 6 cm?** Laze ở trước trục bánh 6 cm, mà xe lại quay quanh điểm giữa hai bánh. Vì vậy lùi ít hơn 6 cm thì trục bánh mới ngang giữa thân cây.\n\n'
+                    '**Tìm điểm giữa mà không biết chiều dài.** Đi dọc theo một vật, bạn biết lúc nào mình tới đầu này và lúc nào qua khỏi đầu kia. Điểm giữa cách đều hai vị trí đó, tức là **trung bình cộng** của chúng.\n\n'
+                    '**Mắt đo và chỗ quay không trùng nhau.** Laze ở trước trục bánh, còn xe quay quanh điểm giữa hai bánh. Lúc laze ngang giữa cây thì trục bánh chưa ngang giữa cây.\n\n'
                     'Nói với học sinh: đặt cây thước trên bàn rồi lấy một ngón tay đẩy. Đẩy ở giữa thì thước đi thẳng, đẩy ở một đầu thì thước xoay.',
         'mucTieu': [{'loai': 'vatTheTrongVung', 'vatThe': 4, 'vung': 'bai', 'moTa': 'Thân cây nằm trên bãi cỏ'}],
         'sao': [
@@ -64,10 +71,9 @@ def cay_do():
             {'moTa': 'Xe lùi về vỉa hè, không đụng cây đứng', 'dieuKien': [{'loai': 'dungTrongVung', 'vung': 'viaHe'}, W.KHONG_CHAM]},
             {'moTa': 'Dùng biến để tìm điểm giữa, tối đa 12 khối', 'dieuKien': [CAN_BIEN, khoi_toi_da(12)]},
         ],
-        'goiY': goi_y('Cho xe chạy dọc vỉa hè và nhìn số đo của laze. Số đo đổi thế nào khi xe tới đầu cây, rồi khi qua khỏi cây?',
-                      'Chạy; chờ đến khi khoảng cách < 45 thì ghi số vòng bánh vào biến **đầu**; chờ đến khi khoảng cách > 45 thì ghi vào biến **cuối**; dừng.',
-                      'Điểm giữa là (đầu + cuối) : 2 vòng. Xe đã đi quá điểm đó (số vòng hiện tại − điểm giữa) vòng, mỗi vòng 20 cm.',
-                      'Lùi **20 × (số vòng bánh − (đầu + cuối) : 2) − 6**, quay trái 90, đi tới **54**, lùi **54**.'),
+        'goiY': ba_muc('Cho xe chạy dọc vỉa hè và nhìn số đo của laze. Số đo đổi thế nào khi xe tới đầu cây, rồi khi qua khỏi cây?',
+                       'Bịt mắt, lấy tay men theo cạnh bàn để tìm giữa bàn. Bạn cần để ý **hai lúc** nào? Robot có một con số tăng dần khi bánh lăn. Ở hai lúc đó, nó nên làm gì với con số ấy?',
+                       'Xe đi quá xa hoặc quá gần? Con số đếm được là số **vòng**, còn khối đi thì tính bằng **xentimét**. Cây xoay đi thay vì trượt thẳng thì xe đẩy lệch giữa. Lệch cùng một đoạn ở mọi lượt chạy thì nhớ lại: laze có nằm ngay chỗ xe quay không?'),
         'thoiGianToiDa': 90,
     }, {
         'tenXe': 'Xe dọn cây có laze bên trái', 'giaiThichXe': 'Laze gắn ở giá bên trái, nhìn vuông góc với đường chạy nên thấy rõ hai đầu thân cây. Mũi xe phẳng để đẩy. Con quay giữ xe chạy thẳng và quay đúng 90°.',
@@ -132,10 +138,10 @@ def cuu_tro():
                  '**Đỏ** là thùng thuốc, giao cho **bệnh viện**. **Xanh dương** là bình nước, giao cho **trường học**. **Vàng** là pin dự trữ, giao cho **khu nhà ở**. **Xanh lá** là máy phát điện, **để yên tại chỗ**.\n\n'
                  'Mỗi lần bấm Chạy, hàng trong kho lại khác, và có khi **hai món cùng loại**. Mỗi khu có **hai chỗ**, chỗ thứ hai ở bên phải chỗ thứ nhất **20 cm**.\n\n'
                  '**Số đo** theo trục ngang, gốc 0 ở giữa sân: bốn cột hàng ở **−60, −20, 20, 60**. Chỗ thứ nhất của bệnh viện ở **−60**, của trường học ở **−10**, của khu nhà ở ở **40**. Xe đứng ở giữa phố, vị trí **−60**. Kho và các khu đều cách giữa phố **50 cm**.\n\n'
-                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Đi tới **24 cm** thì **cảm biến màu** thấy rõ món hàng, đi thêm **9 cm** thì món hàng nằm gọn trong lồng.',
-        'nguyenLi': '**Vị trí là tọa độ.** Lối giữa phố giống một **trục số**. Đi từ tọa độ x tới tọa độ n thì độ dời là **n − x**: dương là sang phải, âm là sang trái. Nhờ vậy một khối *tới (n)* đưa xe đến bất kì chỗ nào.\n\n'
-                    '**Biến nhớ chỗ trống kế tiếp.** Mỗi khu có một biến giữ tọa độ của chỗ còn trống. Giao xong một món thì cộng thêm 20. Món thứ hai cùng loại tự động vào chỗ bên cạnh, không đè lên món thứ nhất. Kho hàng thật cũng quản lí ngăn chứa như vậy.\n\n'
-                    '**Giá trị báo hiệu.** Trước khi đọc màu, đặt đích = 999, một tọa độ không có trên sân. Nếu sau ba khối "nếu" mà đích vẫn là 999 thì món này không thuộc khu nào, đó là máy phát điện. Xe chỉ việc lùi ra.\n\n'
+                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Từ giữa phố, đi về phía món hàng **24 cm** thì **cảm biến màu** thấy rõ món hàng, đi thêm **9 cm** thì món hàng nằm gọn trong lồng. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.',
+        'nguyenLi': '**Vị trí là tọa độ.** Lối giữa phố giống một **trục số**. Đi từ tọa độ x tới tọa độ n thì độ dời là **n − x**: dương là sang phải, âm là sang trái. Nhờ vậy chỉ cần một cách đi cho mọi chỗ.\n\n'
+                    '**Nhớ chỗ trống kế tiếp.** Mỗi khu đầy lên theo nhịp riêng nên phải nhớ riêng từng khu, và cập nhật sau mỗi lần giao. Kho hàng thật cũng quản lí ngăn chứa như vậy.\n\n'
+                    '**Giá trị báo hiệu.** Có một món không thuộc khu nào. Lập trình viên hay dùng một giá trị không thể có thật để đánh dấu "chưa có nơi đến", rồi kiểm tra lại dấu đó trước khi hành động.\n\n'
                     '**Màu và ánh sáng.** Vật đỏ phản xạ ánh sáng đỏ và hấp thụ phần còn lại. Cảm biến đo ba phần đỏ, lục, lam dội về rồi so để gọi tên màu.\n\n'
                     'Nói với học sinh: bạn xếp vở lên kệ của ba lớp. Đặt xong một quyển thì dán mũi tên sang ô kế bên, quyển sau cứ theo mũi tên mà đặt.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 40, 'moTa': 'Giao đúng ít nhất hai món (40 điểm)'}],
@@ -144,10 +150,9 @@ def cuu_tro():
             {'moTa': 'Giao đúng cả ba món, máy phát điện còn nguyên chỗ', 'dieuKien': du},
             {'moTa': 'Như sao 2, có vòng lặp và khối tự tạo, trong 210 giây', 'dieuKien': du + [CAN_LAP, W.CAN_KHOI_RIENG, {'loai': 'thoiGianDuoi', 'giay': 210}]},
         ],
-        'goiY': goi_y('Với mỗi món hàng, xe phải trả lời hai câu hỏi: món này của khu nào, và khu đó còn trống chỗ nào?',
-                      'Khối **tới (n)**: quay phải 90, đi tới **n − x**, quay trái 90, đặt x = n. Lấy hàng: đi 24, đọc màu, đi 9, hạ lồng, lùi 33.',
-                      'Ba biến **bệnh viện** = −60, **trường học** = −10, **nhà ở** = 40. Thấy màu đỏ thì đặt đích = bệnh viện rồi tăng bệnh viện thêm 20. Hai màu kia cũng vậy.',
-                      'Đặt đích = 999 trước khi đọc màu. Nếu đích < 999: lấy hàng, tới (đích), phải 180, đi 33, giơ lồng, lùi 33, phải 180. Không thì lùi 24. Lặp 4 lần, mỗi lần tăng cột thêm 40.'),
+        'goiY': ba_muc('Chỉ giao **một món** trước. Xe đứng ở vị trí −60. Kho nằm phía nào, khu nhà nằm phía nào của phố? Nhìn màu xong, xe biết món này của khu nào. Khu đó ở vị trí mấy, bên trái hay bên phải chỗ xe đang đứng?',
+                       'Dán lên cửa mỗi khu một mẩu giấy ghi "chỗ trống kế tiếp ở …". Giao xong một món thì mẩu giấy nào phải sửa? Còn máy phát điện không thuộc khu nào thì làm sao xe biết là phải bỏ qua?',
+                       'Món hàng không đi theo xe? Xem lồng ở đâu lúc xe tiến vào, và quãng đi có tính chỗ lồng ở trước trục bánh không. Món thứ hai cùng loại đè lên món thứ nhất thì mẩu giấy của khu đó chưa được sửa. Đi lệch hẳn sau vài món thì xem xe có ghi lại mình đang đứng ở đâu không.'),
         'thoiGianToiDa': 260,
     }, {
         'tenXe': 'Xe giao hàng: lồng và cảm biến màu',
@@ -219,10 +224,10 @@ def ma_pho():
                  '**00** (số 0): phố có tuyết, đẩy hết tuyết lên **kho tuyết** viền đỏ ở cuối phố. **01, 10, 11** (số 1, 2, 3): phố trơn, đẩy **hai hộp sỏi** ở đầu phố tới đúng **đoạn 1, 2 hoặc 3**.\n\n'
                  'Mỗi phố làm xong được **10 điểm**. Mã đổi sau mỗi lần bấm Chạy. Đừng làm xê dịch ba **thanh rào** giữa các phố.\n\n'
                  '**Số đo**: hai phố cạnh nhau cách **40 cm**. Xe đứng trước phố đầu tiên **40 cm**. Đi **10 cm** thì cảm biến màu dưới mũi nằm trên ô thứ nhất, thêm **10 cm** là ô thứ hai, thêm **20 cm** là ngay trước phố.\n\n'
-                 'Mỗi đoạn phố dài **22 cm**. Từ làn xe đẩy lên **22 cm** thì hộp sỏi vào giữa đoạn 1. Đẩy lên **88 cm** thì tuyết vào kho.',
+                 'Mỗi đoạn phố dài **22 cm**. Từ làn xe đẩy lên **22 cm** thì hộp sỏi vào giữa đoạn 1. Đẩy lên **88 cm** thì tuyết vào kho. Xe đi vào phố tới đâu thì mũi xe đẩy vật phía trước tới đó.',
         'nguyenLi': '**Số nhị phân** chỉ có hai chữ số 0 và 1, hợp với những thứ có hai trạng thái như đen và trắng. Chữ số bên trái có giá trị gấp đôi chữ số bên phải: 10 trong hệ nhị phân là 1 × 2 + 0 = **2**.\n\n'
-                    '**Đọc từng chữ số.** Bắt đầu với mã = 0. Mỗi ô: nhân mã với 2, nếu ô trắng thì cộng 1. Gặp trắng rồi đen: 0 × 2 + 1 = 1, rồi 1 × 2 + 0 = 2. Cách này đọc được mã dài bao nhiêu ô cũng được, chỉ cần đổi số lần lặp.\n\n'
-                    '**Từ số thành quãng đường.** Mỗi đoạn dài 22 cm nên quãng đẩy là **22 × mã**. Kho tuyết nằm sau đoạn 3, giống như "đoạn 4", nên mã 0 đổi thành 4: 22 × 4 = 88 cm.\n\n'
+                    '**Đọc từng chữ số.** Đọc thêm một chữ số thì phần đã đọc dịch sang trái một hàng. Trong hệ thập phân, đọc 3 rồi đọc 5 thì số 3 thành 30, được 35. Trong hệ nhị phân, mỗi hàng chỉ gấp **đôi** hàng bên phải.\n\n'
+                    '**Từ số thành quãng đường.** Các đoạn phố dài bằng nhau, nên quãng đẩy **tỉ lệ thuận** với số của đoạn. Kho tuyết nằm ngay sau đoạn cuối cùng. Nếu đánh số tiếp thì nó là đoạn mấy?\n\n'
                     '**Vì sao rải sỏi?** Băng có hệ số ma sát rất nhỏ nên bánh xe dễ trượt. Hạt sỏi cứng và nhám, ấn xuống mặt băng làm tăng **ma sát**, nhờ đó lốp bám được. Ô trắng và ô đen phân biệt được vì ô trắng phản xạ nhiều ánh sáng hơn.\n\n'
                     'Nói với học sinh: hai bàn tay, tay trái đáng 2 điểm, tay phải đáng 1 điểm. Giơ hay không giơ từng tay thì báo được bốn số: 0, 1, 2, 3.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 20, 'moTa': 'Được ít nhất 20 điểm'}],
@@ -231,10 +236,9 @@ def ma_pho():
             {'moTa': 'Xong cả bốn phố, ba thanh rào còn nguyên chỗ', 'dieuKien': du + [{'loai': 'vatTheConNguyen', 'vatThe': [0, 1, 2]}]},
             {'moTa': 'Xong cả bốn phố, có vòng lặp và biến, tối đa 17 khối', 'dieuKien': du + [CAN_LAP, CAN_BIEN, khoi_toi_da(17)]},
         ],
-        'goiY': goi_y('Hai ô gạch có mấy cách ghép đen trắng? Viết ra giấy từng cách, kèm con số và quãng đường phải đẩy.',
-                      'Đọc mã: đặt mã = 0. **Lặp 2 lần**: đi 10; đặt mã = 2 × mã; nếu độ sáng > 50 thì tăng mã thêm 1. Sau đó đi 20 để tới trước phố.',
-                      'Đẩy: quay trái 90, đi tới **22 × mã**, lùi **22 × mã**, quay phải 90. Mã bằng 1, 2, 3 đều dùng chung công thức này.',
-                      'Mã 0 thì đẩy 88 cm, tức là 22 × 4. Vậy **nếu mã = 0 thì đặt mã = 4** trước khi quay trái. Bọc tất cả trong **lặp lại 4 lần**.'),
+        'goiY': ba_muc('Bắt đầu bằng phố đầu tiên. Đọc lại phần Số đo và vẽ ra giấy: xe, ô thứ nhất, ô thứ hai, chỗ rẽ vào phố. Hai ô có mấy cách ghép đen trắng, mỗi cách thì xe phải làm gì ở phố đó?',
+                       'Đọc xong ô thứ nhất, robot phải giữ lại điều gì để lúc đọc ô thứ hai vẫn ghép được thành một số? Có con số rồi, quãng đường đẩy liên quan với nó thế nào? Nhìn lại bảng trên giấy của bạn.',
+                       'Phố đầu còn sai? Xem lúc hỏi màu, cảm biến có nằm trên ô không. Phố có mã **00** không được điểm thì xem quãng tính ra có hợp với chỗ của kho tuyết không. Phố đầu đúng mà phố sau đẩy quá xa thì xem con số của phố trước đã được xoá chưa.'),
         'thoiGianToiDa': 200,
     }, {
         'tenXe': 'Xe ủi tuyết có cảm biến màu dưới mũi', 'giaiThichXe': 'Mũi xe phẳng để đẩy tuyết và sỏi. Cảm biến màu dưới mũi nhìn xuống đọc hai ô gạch mã. Con quay giữ xe đi thẳng và quay đúng 90°.',
@@ -279,9 +283,9 @@ def keo_xe():
         'deBai': 'Tuyết rơi dày làm **ba chiếc xe đỏ** mắc kẹt, mỗi phố một chiếc. Hãy kéo từng chiếc về **ô đỗ xe chữ P** thẳng hàng với phố đó. Mỗi xe vào đúng ô được **20 điểm**.\n\n'
                  'Mỗi phố có **ba chỗ** xe có thể mắc kẹt, cách nhau **20 cm**. Mỗi lần bấm Chạy, xe lại kẹt ở chỗ khác. Robot phải tự đi tìm rồi nhớ đường về.\n\n'
                  '**Số đo**: robot đứng trước phố 1, hai phố cạnh nhau cách **40 cm**. Mỗi lần robot tiến một bước **20 cm** thì **cảm biến màu** nhìn rõ chỗ kẹt kế tiếp. Thấy màu đỏ thì đi thêm **9 cm** là xe nằm gọn trong lồng. Ô đỗ cách làn xe **33 cm** về phía sau.\n\n'
-                 'Robot có **cánh tay mang lồng**, động cơ cổng **C**: **80** là giơ lên, **0** là hạ xuống. Tâm lồng ở trước trục bánh **17 cm**. Đừng đụng vào các cây thông.',
-        'nguyenLi': '**Đi bao nhiêu thì về bấy nhiêu.** Robot không biết trước xe ở đâu, nên không thể viết sẵn quãng đường. Nó đi từng bước 20 cm và đếm số bước. Tiến rồi lùi cùng một quãng thì **độ dời** bằng 0, tức là robot về đúng làn xe, dù **quãng đường** đã đi dài hay ngắn. Quãng lùi là 20 × số bước + 9.\n\n'
-                    '**Lặp đến khi.** "Lặp 3 lần" dùng khi biết trước số lần. Ở đây số lần do cảm biến quyết định, nên dùng vòng lặp có điều kiện dừng: lặp cho đến khi thấy màu đỏ.\n\n'
+                 'Robot có **cánh tay mang lồng**, động cơ cổng **C**: **80** là giơ lên, **0** là hạ xuống. Tâm lồng ở trước trục bánh **17 cm**. Đừng đụng vào các cây thông. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.',
+        'nguyenLi': '**Đi bao nhiêu thì về bấy nhiêu.** Robot không biết trước xe ở đâu, nên không thể viết sẵn quãng đường. Tiến rồi lùi cùng một quãng thì **độ dời** bằng 0, tức là robot về đúng làn xe, dù **quãng đường** đã đi dài hay ngắn. Muốn vậy nó phải nhớ mình đã tiến bao xa.\n\n'
+                    '**Lúc nào thì thôi?** Có việc biết trước số lần, như leo ba tầng. Có việc phải làm tới khi gặp một dấu hiệu, như đi tới khi thấy bạn mình. Ở đây cảm biến cho biết dấu hiệu đó.\n\n'
                     '**Vì sao xe mắc kẹt?** Bánh xe đẩy mặt đường về phía sau, mặt đường đẩy lại xe về phía trước (định luật III Newton). Lực đẩy lại đó là **ma sát nghỉ**, không thể lớn hơn hệ số ma sát × lực ép. Trên tuyết hệ số này nhỏ, nên bánh quay tít mà xe đứng yên. Robot chạy trên đường đã dọn nên bám tốt và kéo được.\n\n'
                     'Nói với học sinh: bạn đi tìm bạn mình trên cầu thang tối, vừa lên vừa đếm bậc. Gặp rồi thì đếm đủ chừng đó bậc là xuống tới nơi.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 20, 'moTa': 'Kéo được ít nhất một xe về ô đỗ (20 điểm)'}],
@@ -290,10 +294,9 @@ def keo_xe():
             {'moTa': 'Kéo cả ba xe về ô đỗ, không đụng cây thông', 'dieuKien': du + [W.KHONG_CHAM]},
             {'moTa': 'Kéo cả ba xe, có lặp đến khi và biến, tối đa 19 khối', 'dieuKien': du + [W.can('controls_whileUntil', 'lặp đến khi', 'repeat until'), CAN_BIEN, khoi_toi_da(19)]},
         ],
-        'goiY': goi_y('Nếu xe luôn kẹt ở chỗ thứ nhất thì chương trình thế nào? Bây giờ chỗ kẹt thay đổi, con số nào trong chương trình phải đổi theo?',
-                      'Tìm xe: đặt **bước** = 0. **Lặp đến khi** thấy màu đỏ: đi 20, tăng bước thêm 1. Nhớ giơ lồng lên trước để cảm biến nhìn thấy.',
-                      'Lấy xe: đi 9, hạ lồng, lùi **9 + 20 × bước**. Robot đã về làn xe, dù xe kẹt ở chỗ nào.',
-                      'Đỗ xe: quay phải 180, đi 16, giơ lồng, lùi 16. Sang phố kế: quay trái 90, đi 40, quay trái 90. Bọc tất cả trong **lặp lại 3 lần**.'),
+        'goiY': ba_muc('Từ trước phố, chỗ kẹt thứ ba còn quá xa để nhìn thấy màu. Xe không thấy màu đỏ thì đứng đợi có ích gì không? Nó phải làm gì trước khi nhìn lại lần nữa?',
+                       'Bạn lên cầu thang tối tìm bạn mình, vừa lên vừa đếm bậc. Khi nào bạn thôi lên? Con số đếm được dùng để làm gì lúc xuống? Robot tìm xe cũng cần đúng hai điều đó.',
+                       'Xe đỏ không đi theo? Xem lồng ở đâu lúc robot tiến vào. Robot không về đúng làn thì cộng lại mọi đoạn nó đã tiến vào phố, kể cả đoạn cuối cùng để lấy xe. Phố đầu đúng mà phố sau lùi quá xa thì xem số đếm của phố trước đã được xoá chưa.'),
         'thoiGianToiDa': 220,
     }, {
         'tenXe': 'Xe cứu hộ: lồng và cảm biến màu',

@@ -343,8 +343,8 @@
     "mauGiua",
     "thoiGian"
   ],
-  "deBai": "Ngôi nhà sắp thay đèn mới, nhưng còn **hai bóng đèn cũ** màu đen. Hãy bỏ cả hai vào **thùng rác** (ô xám viền đen). Mỗi bóng được **20 điểm**.\n\n**Manh mối**: bên **phải** nhà có đúng **một** bóng cũ, nằm ở phòng **vàng** hoặc phòng **xanh lá**. Bên **trái** cũng có đúng **một** bóng cũ, nằm ở phòng **đỏ** hoặc phòng **xanh dương**. Mỗi lần bấm Chạy, chỗ nằm lại thay đổi.\n\nVậy phải ngó vào mấy phòng thì biết chắc cả hai bóng ở đâu? Đừng làm xê dịch bốn **vách tường**, và cuối cùng hãy về **ô xuất phát**.\n\n**Số đo**: xe đứng giữa nhà, mũi chỉ lên. Trục của hai phòng mỗi bên cách xe **55 cm**. Bóng đèn cách hành lang **50 cm**, lên hoặc xuống. Tâm thùng rác cách ô xuất phát **51 cm** về phía trên.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay: đi tới **27 cm** thì biết có bóng đen hay chỉ là sàn xám, đi thêm **6 cm** thì bóng nằm trong lồng.",
-  "nguyenLi": "**Suy luận loại trừ.** Biết chắc bóng nằm ở một trong hai phòng. Phòng trên **không có** thì phòng dưới **phải có**, khỏi cần nhìn. Một câu hỏi có hoặc không cho đúng **1 bit** thông tin. Hai bên nhà có 2 × 2 = 4 khả năng, nên **2 câu hỏi** là đủ. Hỏi cả 4 phòng thì thừa một nửa.\n\nTrong khối lệnh, đó là nhánh **\"nếu không thì\"**: vào nhánh đó là đã biết câu trả lời.\n\n**Vì sao thấy được màu đen?** Vật đen **hấp thụ** gần hết ánh sáng chiếu vào, còn sàn xám **phản xạ** được gần một nửa. Cảm biến nhận về rất ít ánh sáng thì báo đen.\n\n**Hai bên đối xứng.** Biến **bên** bằng 1 rồi −1 đổi chiều mọi góc quay, nên chỉ cần viết một lần cho cả hai bên. Quãng vào thùng rác là 34 + 6 × bên: bóng đầu sâu 40 cm, bóng sau 28 cm, hai bóng không húc nhau.\n\nNgoài đời, bóng đèn cũ không được vứt chung với rác thường. Bóng huỳnh quang có một ít **thủy ngân** độc nên phải thu gom riêng.\n\nNói với học sinh: bạn giấu viên kẹo trong một trong hai bàn tay. Tôi mở tay trái thấy trống, thế là biết ngay kẹo ở tay phải.",
+  "deBai": "Ngôi nhà sắp thay đèn mới, nhưng còn **hai bóng đèn cũ** màu đen. Hãy bỏ cả hai vào **thùng rác** (ô xám viền đen). Mỗi bóng được **20 điểm**.\n\n**Manh mối**: bên **phải** nhà có đúng **một** bóng cũ, nằm ở phòng **vàng** hoặc phòng **xanh lá**. Bên **trái** cũng có đúng **một** bóng cũ, nằm ở phòng **đỏ** hoặc phòng **xanh dương**. Mỗi lần bấm Chạy, chỗ nằm lại thay đổi.\n\nVậy phải ngó vào mấy phòng thì biết chắc cả hai bóng ở đâu? Đừng làm xê dịch bốn **vách tường**, và cuối cùng hãy về **ô xuất phát**.\n\n**Số đo**: xe đứng giữa nhà, mũi chỉ lên. Trục của hai phòng mỗi bên cách xe **55 cm**. Bóng đèn cách hành lang **50 cm**, lên hoặc xuống. Tâm thùng rác cách ô xuất phát **51 cm** về phía trên.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay: từ giữa hành lang, đi về phía bóng **27 cm** thì biết có bóng đen hay chỉ là sàn xám, đi thêm **6 cm** thì bóng nằm trong lồng. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.",
+  "nguyenLi": "**Suy luận loại trừ.** Biết chắc bóng nằm ở một trong hai phòng. Phòng này **không có** thì phòng kia **phải có**. Một câu hỏi có hoặc không cho đúng **1 bit** thông tin. Hãy đếm xem cả nhà có mấy khả năng, rồi xem cần ít nhất mấy câu hỏi.\n\nVì vậy \"không thấy\" cũng là một câu trả lời có ích, không phải là lỗi.\n\n**Vì sao thấy được màu đen?** Vật đen **hấp thụ** gần hết ánh sáng chiếu vào, còn sàn xám **phản xạ** được gần một nửa. Cảm biến nhận về rất ít ánh sáng thì báo đen.\n\n**Hai bên đối xứng.** Soi gương nửa nhà bên phải thì được nửa nhà bên trái: quãng đường giữ nguyên, chiều quay đổi ngược. Riêng thùng rác dùng chung cho cả hai bóng, nên bóng vào trước phải chừa chỗ cho bóng vào sau.\n\nNgoài đời, bóng đèn cũ không được vứt chung với rác thường. Bóng huỳnh quang có một ít **thủy ngân** độc nên phải thu gom riêng.\n\nNói với học sinh: bạn giấu viên kẹo trong một trong hai bàn tay. Tôi mở tay trái thấy trống, thế là biết ngay kẹo ở tay phải.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -403,18 +403,14 @@
     }
   ],
   "goiY": [
-    "Làm bên phải trước. Xe đứng ở hành lang, nhìn vào phòng vàng và không thấy bóng nào. Bóng ở đâu?",
+    "Bóng đổi chỗ mỗi lần bấm Chạy, nên đứng chờ ở một phòng thì có thể chờ mãi. Làm bên phải trước: xe ngó vào phòng vàng và không thấy bóng nào. Vậy bóng ở đâu?",
     {
-      "noiDung": "Tới bên phải: phải 90, đi 55, trái 90, đi 27, hỏi có thấy **màu đen** không. Có thì đi 6, hạ lồng, lùi 33.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Không thấy thì khỏi hỏi thêm: lùi 27, quay 180, đi 33, hạ lồng, lùi 33, quay 180. Hai nhánh kết thúc ở **cùng một chỗ, cùng một hướng**.",
+      "noiDung": "Dù bóng ở phòng trên hay phòng dưới, lấy xong thì xe nên trở về cùng một chỗ, cùng một hướng. Vì sao? Sang bên trái, bạn nhìn mọi thứ như trong gương: điều gì giữ nguyên, điều gì đổi ngược?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Tới thùng rác: trái 90, đi 55, phải 90, đi vào, giơ lồng, lùi ra. Bên trái thì mọi góc 90 đổi chiều: dùng biến **bên** và **lặp 2 lần**. Quãng vào thùng rác: **34 + 6 × bên**.",
-      "moSauLanThu": 3
+      "noiDung": "Lấy được bóng mà vẫn 0 điểm? Từ hành lang, thùng rác nằm ở phía nào của xe, và lúc rời thùng bóng có ở lại không? Không thấy bóng đen dù nó ở đó thì xem xe đã dừng đúng chỗ nhìn rõ chưa. Bóng thứ hai không vào hẳn thùng thì xem bóng thứ nhất nằm sâu hay nằm ngay miệng thùng.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 200

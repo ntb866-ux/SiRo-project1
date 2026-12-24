@@ -2036,8 +2036,8 @@
     "mauGiua",
     "thoiGian"
   ],
-  "deBai": "Trạm sạc chỉ còn **ba viên pin** mà có **sáu ô tô** đang đỗ. Hãy giao pin sao cho được nhiều điểm nhất. Đặt một viên pin vào ô sạc trước xe **xanh lá** (chạy điện) được **10 điểm**, trước xe **xanh dương** (lai) được **4 điểm**, trước xe **đỏ** (chạy xăng) bị **trừ 5 điểm**.\n\nLuôn có hai xe mỗi màu, nhưng mỗi lần bấm Chạy chúng lại **đổi chỗ**. Trên lối đi, trước mỗi xe có một **thẻ cùng màu** để cảm biến dưới gầm đọc.\n\nGặp xe nào giao ngay xe đó thì có thể hết pin trước khi tới xe điện cuối cùng. Hãy **đi xem hết một lượt**, ghi vào **danh sách**, rồi mới giao.\n\n**Số đo**: sáu cột đánh số **0 đến 5**, cách nhau **25 cm**. Xe đứng trước cột 0 đúng **25 cm**, nhìn sang phải. Ba viên pin ở cột **1, 2, 3**, cách lối đi **40 cm** về phía dưới. Ô sạc cách lối đi **34 cm** về phía trên.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.",
-  "nguyenLi": "**Thu thập trước, quyết định sau.** Muốn chọn xe đáng giao nhất thì phải biết **đủ cả sáu** xe. Lượt đi đầu ghi mỗi xe thành một con số vào danh sách: 2 là xe điện, 1 là xe lai, 0 là xe xăng. Lượt sau chỉ đọc lại danh sách, không cần cảm biến.\n\n**Xét theo mức ưu tiên.** Vòng lặp ngoài cho *mức* bằng 2 rồi 1. Vòng lặp trong dò danh sách, xe nào đúng mức và còn pin thì giao. Đây là thuật toán **tham lam**: luôn lấy món điểm cao nhất còn lại. Ở bài này nó cho kết quả tốt nhất, vì viên pin nào cũng như nhau và mỗi xe chỉ cần một viên.\n\n**Danh sách đếm từ 0.** Mục đầu tiên có số thứ tự 0, trùng với số cột trên sân, nên mục thứ i chính là xe ở cột i.\n\n**Pin tích trữ năng lượng thế nào?** Khi sạc, ion lithium bị đẩy từ cực dương sang nằm trong cực âm. Khi dùng, chúng tự chạy về, còn electron đi vòng qua dây dẫn làm quay động cơ. Năng lượng (J) = công suất (W) × thời gian (s). Trong ngành điện hay dùng kWh: 1 kWh = 3 600 000 J.\n\nNói với học sinh: bạn có ba vé xem phim mà sáu người muốn đi. Hỏi hết sáu người xem ai thích nhất rồi hãy phát, đừng đưa ngay cho ba người gặp đầu tiên.",
+  "deBai": "Trạm sạc chỉ còn **ba viên pin** mà có **sáu ô tô** đang đỗ. Hãy giao pin sao cho được nhiều điểm nhất. Đặt một viên pin vào ô sạc trước xe **xanh lá** (chạy điện) được **10 điểm**, trước xe **xanh dương** (lai) được **4 điểm**, trước xe **đỏ** (chạy xăng) bị **trừ 5 điểm**.\n\nLuôn có hai xe mỗi màu, nhưng mỗi lần bấm Chạy chúng lại **đổi chỗ**. Trên lối đi, trước mỗi xe có một **thẻ cùng màu** để cảm biến dưới gầm đọc.\n\nGặp xe nào giao ngay xe đó thì có thể hết pin trước khi tới xe điện cuối cùng. Hãy **đi xem hết một lượt**, ghi vào **danh sách**, rồi mới giao.\n\n**Số đo**: sáu cột đánh số **0 đến 5**, cách nhau **25 cm**. Xe đứng trước cột 0 đúng **25 cm**, nhìn sang phải. Ba viên pin ở cột **1, 2, 3**, cách lối đi **40 cm** về phía dưới. Ô sạc cách lối đi **34 cm** về phía trên.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.",
+  "nguyenLi": "**Thu thập trước, quyết định sau.** Muốn chọn xe đáng giao nhất thì phải biết **đủ cả sáu** xe. Lượt đi đầu chỉ ghi lại. Lượt sau chỉ đọc điều đã ghi, không cần cảm biến nữa.\n\n**Xét theo mức ưu tiên.** Phục vụ hết loại nhiều điểm nhất, còn pin mới tới loại kế tiếp. Đây là thuật toán **tham lam**: luôn lấy món điểm cao nhất còn lại. Ở bài này nó cho kết quả tốt nhất, vì viên pin nào cũng như nhau và mỗi xe chỉ cần một viên.\n\n**Danh sách đếm từ 0.** Mục đầu tiên có số thứ tự 0, trùng với số cột trên sân, nên mục thứ i chính là xe ở cột i.\n\n**Pin tích trữ năng lượng thế nào?** Khi sạc, ion lithium bị đẩy từ cực dương sang nằm trong cực âm. Khi dùng, chúng tự chạy về, còn electron đi vòng qua dây dẫn làm quay động cơ. Năng lượng (J) = công suất (W) × thời gian (s). Trong ngành điện hay dùng kWh: 1 kWh = 3 600 000 J.\n\nNói với học sinh: bạn có ba vé xem phim mà sáu người muốn đi. Hỏi hết sáu người xem ai thích nhất rồi hãy phát, đừng đưa ngay cho ba người gặp đầu tiên.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -2093,18 +2093,14 @@
     }
   ],
   "goiY": [
-    "Nếu xe đi từ trái sang và giao ngay cho mọi xe không đỏ, trường hợp nào thì được ít điểm nhất?",
+    "Tập lấy **một viên pin** trước. Xe chạy dọc lối đi thì pin nằm bên nào của xe, ô sạc nằm bên nào? Đề cho khoảng cách tới pin, còn lồng thì ở trước trục bánh. Vậy trục bánh phải đi bao xa?",
     {
-      "noiDung": "Lượt khảo sát: tạo danh sách trống, **lặp 6 lần** { đi 25, nếu thấy xanh lá thì thêm 2, xanh dương thì thêm 1, còn lại thêm 0 }.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Lấy pin: tới cột của viên pin, quay phải 90, đi 23, hạ lồng, lùi 23, quay trái 90. Giao: tới cột của ô tô, quay trái 90, đi 17, giơ lồng, lùi 17, quay phải 90. Khối **tới cột (n)**: đi 25 × (n − ô), đặt ô = n.",
+      "noiDung": "Giao ngay cho xe gặp đầu tiên thì có thể hết pin trước khi gặp xe điện. Nên đi một lượt ghi lại sáu ô tô, rồi mới phát ba viên. Bạn đọc lại tờ giấy mấy lần, mỗi lần tìm loại nào? Xe cần nhớ thêm: còn mấy viên và mình đang ở cột mấy.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đặt *mức* = 2, **lặp 2 lần** { với i từ 0 đến 5: nếu mục thứ i bằng *mức* **và** *pin* < 4 thì giao pin tới cột i }, rồi giảm *mức* đi 1. Biến *pin* bắt đầu bằng 1 và tăng sau mỗi lần giao.",
-      "moSauLanThu": 3
+      "noiDung": "Giao lệch một cột? Ô tô đầu tiên trong danh sách mang số mấy, và cột đầu tiên trên sân mang số mấy? Có pin cho xe đỏ thì xem lúc hết xe xanh, chương trình có dừng phát không. Xe dừng lệch dần thì xem nó có ghi lại cột đang đứng sau mỗi lần đi.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 200

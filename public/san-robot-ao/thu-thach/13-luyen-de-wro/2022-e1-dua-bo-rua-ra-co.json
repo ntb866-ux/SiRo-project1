@@ -308,8 +308,8 @@
     "quangDuong",
     "thoiGian"
   ],
-  "deBai": "Bốn con **bọ rùa** đang bò trên lối đi, xe làm vườn chạy qua sẽ cán phải chúng. Hãy dùng **mũi xe** đẩy từng con ra **bãi cỏ** bên ngoài lối đi. Mỗi con được **5 điểm**.\n\nXe đi một vòng theo lối đi hình vuông rồi về ô xuất phát. Mỗi cạnh có một con bọ rùa nằm giữa đường.\n\n**Số đo**: tim lối đi là hình vuông cạnh **60 cm**. Mép ngoài lối đi cách tim **15 cm**, hàng rào trắng cách tim **27 cm**. Mũi xe ở trước trục bánh **13 cm**, bọ rùa rộng **5 cm**.\n\nBọ rùa phải nằm **trọn** trên cỏ, nhưng đừng ép nó vào **hàng rào**. Xe phải đi bao nhiêu xentimét thì vừa?",
-  "nguyenLi": "**Đi quá rồi lùi lại.** Xe đi 60 cm là trục bánh tới góc vuông, mũi xe ở 60 + 13 = 73 cm. Mép ngoài lối đi ở 60 + 15 = 75 cm, nên bọ rùa vẫn còn chạm lối đi. Phải đi thêm ít nhất 2 cm. Hàng rào ở 60 + 27 = 87 cm, trừ bọ rùa 5 cm và mũi xe 13 cm thì trục chỉ được tới 69 cm. Vậy quãng đường nằm trong khoảng **62 đến 69 cm**, chọn 65 là ở giữa.\n\n**Quãng đường khác độ dời.** Đi 65 rồi lùi 5: quãng đường là 70 cm, còn độ dời chỉ 60 cm. Nhờ độ dời đúng bằng cạnh hình vuông, xe quay ở đúng góc và bốn cạnh giống hệt nhau, nên vòng lặp dùng được.\n\n**Vì sao bọ rùa dừng lại khi xe lùi?** Mũi xe chỉ đẩy được, không kéo được. Khi xe rời ra, bọ rùa chỉ còn chịu lực **ma sát** với cỏ, lực này ngược chiều chuyển động nên nó dừng gần như ngay.\n\nNói với học sinh: bạn bước 6 bước tới, 1 bước lui. Chân bạn đã bước 7 lần, nhưng bạn chỉ cách chỗ cũ 5 bước.",
+  "deBai": "Bốn con **bọ rùa** đang bò trên lối đi, xe làm vườn chạy qua sẽ cán phải chúng. Hãy dùng **mũi xe** đẩy từng con ra **bãi cỏ** bên ngoài lối đi. Mỗi con được **5 điểm**.\n\nXe đi một vòng theo lối đi hình vuông rồi về ô xuất phát. Mỗi cạnh có một con bọ rùa nằm giữa đường.\n\n**Số đo**: đường giữa lối đi là hình vuông cạnh **60 cm**. Mép ngoài lối đi cách đường giữa **15 cm**, hàng rào trắng cách đường giữa **27 cm**. Quãng đường xe đi tính ở **trục hai bánh**. Mũi xe ở trước trục bánh **13 cm**, bọ rùa rộng **5 cm**.\n\nBọ rùa phải nằm **trọn** trên cỏ, nhưng đừng ép nó vào **hàng rào**. Xe phải đi bao nhiêu xentimét thì vừa?",
+  "nguyenLi": "**Xa bao nhiêu thì vừa?** Trục bánh tới góc vuông thì mũi xe đã ở phía trước. Muốn bọ rùa ra hẳn khỏi lối đi, mũi xe phải vượt qua mép ngoài. Muốn không ép nó vào rào, giữa mũi xe và rào phải còn đủ chỗ cho cả con bọ rùa. Hai điều kiện đó cho một **khoảng** quãng đường dùng được, không phải một con số duy nhất.\n\n**Quãng đường khác độ dời.** Quãng đường là tổng mọi đoạn đã đi. Độ dời chỉ tính từ chỗ đầu tới chỗ cuối, có kể chiều. Xe có đứng đúng góc vuông hay không là do độ dời quyết định.\n\n**Vì sao bọ rùa dừng lại khi xe lùi?** Mũi xe chỉ đẩy được, không kéo được. Khi xe rời ra, bọ rùa chỉ còn chịu lực **ma sát** với cỏ, lực này ngược chiều chuyển động nên nó dừng gần như ngay.\n\nNói với học sinh: bạn bước 6 bước tới, 1 bước lui. Chân bạn đã bước 7 lần, nhưng bạn chỉ cách chỗ cũ 5 bước.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -370,16 +370,12 @@
   "goiY": [
     "Làm một cạnh trước. Đi đúng 60 cm thì con bọ rùa nằm ở đâu, đã ra hẳn khỏi lối đi chưa?",
     {
-      "noiDung": "Trục bánh phải đi từ 62 đến 69 cm. Chọn một số ở giữa, ví dụ 65.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Đi quá góc 5 cm thì phải lùi 5 cm rồi mới quay phải 90.",
+      "noiDung": "Vẽ một cạnh lên giấy ô li: trục bánh, mũi xe, bọ rùa, mép lối đi, hàng rào. Trục bánh phải ở đâu thì bọ rùa ra hết trên cỏ? Đẩy xong, trục bánh có đang ở đúng góc vuông để rẽ không?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "**Lặp lại 4 lần** { đi tới 65, lùi 5, quay phải 90 }.",
-      "moSauLanThu": 3
+      "noiDung": "Con đầu ra cỏ mà các con sau bị trượt? Xem chỗ xe rẽ: nó có nằm giữa lối đi không? Bọ rùa bị ép vào rào thì quãng đi quá dài, còn chạm lối đi thì quá ngắn. Cả hai mép đều tính từ **mũi xe**, không tính từ trục bánh.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

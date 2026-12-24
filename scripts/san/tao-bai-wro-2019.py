@@ -9,7 +9,14 @@ import importlib.util, os
 _dd = importlib.util.spec_from_file_location('wro', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wro_chung.py'))
 W = importlib.util.module_from_spec(_dd)
 _dd.loader.exec_module(W)
-Ve, vung, hop, san_phang, goi_y, tron, net, chu, tru = W.Ve, W.vung, W.hop, W.san_phang, W.goi_y, W.tron, W.net, W.chu, W.tru
+Ve, vung, hop, san_phang, tron, net, chu, tru = W.Ve, W.vung, W.hop, W.san_phang, W.tron, W.net, W.chu, W.tru
+
+
+def ba_muc(mot, hai, ba):
+    """Ba mức gợi ý, xem docs/huong-dan-them-bai.md mục 3b."""
+    return [mot, {'noiDung': hai, 'moSauLanThu': 2}, {'noiDung': ba, 'moSauLanThu': 4}]
+
+
 BIEN, GIO, HA, CAN_LAP, CAN_KHOI_RIENG, khoi_toi_da = W.BIEN, W.GIO, W.HA, W.CAN_LAP, W.CAN_KHOI_RIENG, W.khoi_toi_da
 NAM = 2019
 TOI = (44, 44, 50)          # nền tối dưới vật: cảm biến màu nhìn xa lấy trung bình cả nền
@@ -68,11 +75,11 @@ def don_khach():
         'hienTiaDo': False, 'soDo': ['mauGiua', 'thoiGian'],
         'deBai': 'Bạn lái chiếc taxi tự hành trên phố. Có **bốn trạm**, mỗi trạm một người đứng. **Hai người áo trắng** muốn về nhà. **Hai người áo màu** đã tới đúng nơi cần đến, đừng đụng vào họ.\n\n'
                  'Hãy chở cả hai khách áo trắng về **ô nhà** màu kem ở đầu phố. Mỗi khách về nhà được **20 điểm**, chở nhầm người áo màu thì bị trừ 20 điểm. Mỗi lần bấm Chạy, mọi người lại **đổi trạm**.\n\n'
-                 '**Số đo**: xe đứng ở bến (vạch vàng), mũi chỉ lên. Trạm 1 cách bến **40 cm** về bên phải, trạm sau cách trạm trước **40 cm**. Khách đứng cách giữa đường **50 cm** về phía trên.\n\n'
-                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay: đi tới **24 cm** thì thấy rõ màu áo, đi thêm **9 cm** thì khách nằm gọn trong lồng.',
+                 '**Số đo**: xe đứng ở bến (vạch vàng), mũi chỉ lên. Trạm 1 cách bến **40 cm** về bên phải, trạm sau cách trạm trước **40 cm**. Khách đứng cách giữa đường **50 cm** về phía trên. Tâm ô nhà ở bên trái bến, cách bến **32 cm**.\n\n'
+                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay: từ giữa đường, đi về phía khách **24 cm** thì thấy rõ màu áo, đi thêm **9 cm** thì khách nằm gọn trong lồng. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.',
         'nguyenLi': '**Vì sao cảm biến nhận ra màu trắng?** Ánh sáng trắng gồm nhiều màu trộn lại. Áo trắng **phản xạ** gần hết cả ba phần đỏ, lục, lam. Áo đỏ chỉ phản xạ phần đỏ và **hấp thụ** hai phần kia. Cảm biến đo ba phần đó: cả ba cùng mạnh thì là trắng.\n\n'
-                    '**Quãng đường về nhà** tỉ lệ với số trạm: từ trạm thứ n về tới bến là 40 × n cm. Biến **trạm** đếm xe đang ở đâu nên xe không cần đo lại.\n\n'
-                    '**Người vào trước ngồi trong cùng.** Khách thứ nhất phải đi sâu vào nhà thêm 15 cm để chừa chỗ cho khách thứ hai. Biến **khách** đếm số người đã về. Đoạn đi thêm là 15 − 15 × khách: khách đầu 15 cm, khách sau 0 cm.\n\n'
+                    '**Quãng đường về nhà** tỉ lệ thuận với số thứ tự của trạm, vì các trạm cách đều nhau. Xe biết mình ở trạm thứ mấy thì tính được đường về, không cần đo lại.\n\n'
+                    '**Người vào trước ngồi trong cùng.** Khách thứ nhất phải vào sâu trong nhà để chừa chỗ cho khách thứ hai. Hai khách vì vậy đi hai quãng khác nhau, dù về cùng một nhà.\n\n'
                     'Nói với học sinh: lên xe buýt, người vào trước ngồi vào ghế trong cùng thì người sau mới có chỗ. Ngồi ngay cửa là kẹt cả hàng.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 20, 'moTa': 'Đưa được ít nhất một khách áo trắng về nhà (20 điểm)'}],
         'sao': [
@@ -80,10 +87,9 @@ def don_khach():
             {'moTa': 'Cả hai khách áo trắng về nhà, khách áo màu còn đứng nguyên chỗ', 'dieuKien': ca_hai + [{'loai': 'vatTheConNguyen', 'vatThe': [n + 2, n + 3]}]},
             {'moTa': 'Cả hai khách áo trắng về nhà, có vòng lặp, tối đa 28 khối', 'dieuKien': ca_hai + [CAN_LAP, khoi_toi_da(28)]},
         ],
-        'goiY': goi_y('Ở mỗi trạm, xe phải tự hỏi một câu. Câu đó là gì? Nếu trả lời "không" thì xe làm gì?',
-                      'Tới một trạm: phải 90, đi 40, trái 90, đi 24, rồi hỏi cảm biến có thấy **màu trắng** không. Không thì lùi 24 rồi sang trạm kế.',
-                      'Nếu thấy trắng: đi 9, hạ lồng, lùi 33, trái 90, đi về nhà, giơ lồng, **lùi lại đúng quãng vừa đi**, phải 90. Xe lại đứng trước trạm đó.',
-                      'Quãng về nhà là **40 × trạm + 15 − 15 × khách**. Biến trạm bắt đầu từ 1, tăng sau mỗi vòng lặp. Biến khách bắt đầu từ 0, tăng sau mỗi lần chở.'),
+        'goiY': ba_muc('Làm trọn **một khách** trước. Xe chạy dọc phố thì khách đứng ở phía nào của xe? Lúc đó cảm biến đang nhìn vào khách hay nhìn dọc phố? Xe phải làm gì thì mới thấy màu áo?',
+                       'Ở mỗi trạm, xe tự hỏi: áo này có phải màu trắng không? Không phải thì quay lại phố, đi trạm sau. Phải thì chở về. Đón khách ở trạm 1 và ở trạm 4 thì đường về nhà dài khác nhau, nên xe phải luôn biết mình đang ở **trạm thứ mấy**. Con số đó đổi lúc nào?',
+                       'Khách không đi theo xe? Xem lồng ở trên cao hay dưới thấp lúc xe tiến vào, và lúc xe lùi ra. Khách thứ hai không vào được nhà thì xem khách thứ nhất có chừa chỗ không. Trạm sau bị lệch thì xem xe có quay lại đúng trạm vừa đón không.'),
         'thoiGianToiDa': 240,
     }, {
         'tenXe': 'Taxi có lồng và cảm biến màu', 'giaiThichXe': 'Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu trên mũi nhìn chúc xuống, thấy màu áo trước khi lồng trùm lên.',
@@ -138,23 +144,21 @@ def doi_pin():
         'deBai': 'Trạm sạc xe buýt điện đang thiếu pin. Trong phố có **hai viên pin** A và B giống hệt nhau, trạm chỉ cần **một viên**. Hãy chọn một viên, chở tới **trạm sạc** (ô xanh có tia chớp) rồi quay về **bến xe** (ô trắng).\n\n'
                  'Pin A nằm **sát** bến xe. Pin B xa hơn nhiều. Vậy lấy viên nào thì **cả chuyến đi** ngắn hơn? Hãy tính trên giấy trước khi lập trình.\n\n'
                  'Hai **rào chắn trắng** đang chặn đường: đừng làm chúng xê dịch. Đừng đụng vào các ngôi nhà.\n\n'
-                 '**Số đo**: đường phố là lưới ô vuông, mỗi cạnh **45 cm**. Xe đứng ở bến, mũi chỉ sang phải. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.',
+                 '**Số đo**: đường phố là lưới ô vuông, mỗi cạnh **45 cm**. Xe đứng ở bến, mũi chỉ sang phải. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.',
         'nguyenLi': '**Gần xe chưa chắc gần đường.** Cả chuyến gồm ba chặng: bến tới pin, pin tới trạm, trạm về bến. Phải cộng cả ba rồi mới so sánh.\n\n'
-                    '- Pin B nằm **ngay trên đường** tới trạm, nên lấy nó không tốn thêm xentimét nào.\n'
-                    '- Pin A nằm trong **ngõ cụt** vì rào chắn. Xe vào rồi phải quay ra, tốn thêm 28 + 28 = **56 cm** (đã trừ 17 cm lồng nhô ra trước).\n\n'
-                    '**Khoảng cách trong thành phố** không phải đường chim bay. Xe chỉ đi theo phố nên quãng đường là số cạnh ô cộng lại. Bến và trạm cách nhau 4 cạnh theo đường thẳng, nhưng rào chắn bắt xe đi vòng xuống rồi lên, thành **6 cạnh**.\n\n'
+                    'Viên nào nằm trong **ngõ cụt** thì xe vào rồi phải quay ra, nên đoạn ngõ đó tính hai lần. Viên nào nằm sẵn trên đường tới trạm thì không tốn thêm đoạn nào.\n\n'
+                    '**Khoảng cách trong thành phố** không phải đường chim bay. Xe chỉ đi theo phố nên quãng đường là số cạnh ô cộng lại. Rào chắn bắt xe đi vòng thì phải cộng cả các cạnh của đoạn vòng.\n\n'
                     '**Đi ngắn thì tốn ít điện.** Khi xe chạy đều, động cơ sinh công để thắng **lực cản**. Công bằng lực cản nhân quãng đường, nên đường dài gấp đôi thì tốn năng lượng gần gấp đôi. Xe điện thật cũng tìm đường theo cách này.\n\n'
-                    'Nói với học sinh: trên đường đi học có sẵn tiệm bánh thì ghé mua ở đó. Tiệm sát nhà nhưng ngược đường thì vẫn phải quay lại.',
+                    'Nói với học sinh: bạn mua bánh trên đường đi học. Tiệm gần nhà nhất chưa chắc giúp bạn đi ít nhất, phải cộng cả đường tới trường rồi mới so.',
         'mucTieu': toi,
         'sao': [
             {'moTa': 'Một viên pin nằm trong trạm sạc'},
             {'moTa': 'Xe về lại bến, không chạm nhà, hai rào chắn còn nguyên chỗ', 'dieuKien': toi + ve_ben},
             {'moTa': 'Xe về lại bến và cả chuyến đi không quá 535 cm', 'dieuKien': toi + [ve_ben[0], {'loai': 'quangDuongToiDa', 'cm': 535}]},
         ],
-        'goiY': goi_y('Lấy bút tô đường đi cho từng viên pin: bến, pin, trạm sạc, rồi về bến. Đếm số cạnh ô của mỗi đường.',
-                      'Rào chắn ở giữa buộc xe phải đi vòng. Đi vòng phía dưới thì gặp viên pin nào?',
-                      'Tới pin B: giơ lồng, đi 45, phải 90, đi 45, trái 90, đi **28** (45 − 17), hạ lồng. Trục bánh còn cách góc phố bên phải 135 − 28 = **107 cm**.',
-                      'Đi 107, trái 90, đi 28, giơ lồng. Về bến là đi ngược lại: lùi 28, trái 90, đi 135, phải 90, đi 45, trái 90, đi 45.'),
+        'goiY': ba_muc('Lấy bút tô đường đi cho từng viên pin: bến, pin, trạm sạc, rồi về bến. Đường nào ngắn hơn? Sau đó chỉ làm đoạn đầu: từ bến tới lúc pin đi theo xe. Pin chui vào lồng được khi lồng ở trên cao hay dưới thấp?',
+                       'Chia đường ngắn hơn thành từng đoạn thẳng, ghi độ dài lên từng đoạn. Ở mỗi góc phố, đứng vào chỗ xe: xe rẽ bên trái hay bên phải **của nó**?',
+                       'Xe dừng sớm hơn quãng bạn đặt? Nó đang đụng cái gì, hoặc đang tì vào viên pin. Lấy hụt pin hay đặt pin quá trạm? Khi pin nằm trong lồng, trục bánh còn cách pin một đoạn. Trừ đoạn đó ở đúng chỗ nào trên đường đi?'),
         'thoiGianToiDa': 150,
     }, {
         'tenXe': 'Xe chở pin có lồng', 'giaiThichXe': 'Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C nâng hạ. Con quay giúp rẽ đúng 90° ở từng góc phố.',
@@ -206,11 +210,11 @@ def thu_den():
                  '**Manh mối**: bên **phải** nhà có đúng **một** bóng cũ, nằm ở phòng **vàng** hoặc phòng **xanh lá**. Bên **trái** cũng có đúng **một** bóng cũ, nằm ở phòng **đỏ** hoặc phòng **xanh dương**. Mỗi lần bấm Chạy, chỗ nằm lại thay đổi.\n\n'
                  'Vậy phải ngó vào mấy phòng thì biết chắc cả hai bóng ở đâu? Đừng làm xê dịch bốn **vách tường**, và cuối cùng hãy về **ô xuất phát**.\n\n'
                  '**Số đo**: xe đứng giữa nhà, mũi chỉ lên. Trục của hai phòng mỗi bên cách xe **55 cm**. Bóng đèn cách hành lang **50 cm**, lên hoặc xuống. Tâm thùng rác cách ô xuất phát **51 cm** về phía trên.\n\n'
-                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay: đi tới **27 cm** thì biết có bóng đen hay chỉ là sàn xám, đi thêm **6 cm** thì bóng nằm trong lồng.',
-        'nguyenLi': '**Suy luận loại trừ.** Biết chắc bóng nằm ở một trong hai phòng. Phòng trên **không có** thì phòng dưới **phải có**, khỏi cần nhìn. Một câu hỏi có hoặc không cho đúng **1 bit** thông tin. Hai bên nhà có 2 × 2 = 4 khả năng, nên **2 câu hỏi** là đủ. Hỏi cả 4 phòng thì thừa một nửa.\n\n'
-                    'Trong khối lệnh, đó là nhánh **"nếu không thì"**: vào nhánh đó là đã biết câu trả lời.\n\n'
+                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay: từ giữa hành lang, đi về phía bóng **27 cm** thì biết có bóng đen hay chỉ là sàn xám, đi thêm **6 cm** thì bóng nằm trong lồng. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.',
+        'nguyenLi': '**Suy luận loại trừ.** Biết chắc bóng nằm ở một trong hai phòng. Phòng này **không có** thì phòng kia **phải có**. Một câu hỏi có hoặc không cho đúng **1 bit** thông tin. Hãy đếm xem cả nhà có mấy khả năng, rồi xem cần ít nhất mấy câu hỏi.\n\n'
+                    'Vì vậy "không thấy" cũng là một câu trả lời có ích, không phải là lỗi.\n\n'
                     '**Vì sao thấy được màu đen?** Vật đen **hấp thụ** gần hết ánh sáng chiếu vào, còn sàn xám **phản xạ** được gần một nửa. Cảm biến nhận về rất ít ánh sáng thì báo đen.\n\n'
-                    '**Hai bên đối xứng.** Biến **bên** bằng 1 rồi −1 đổi chiều mọi góc quay, nên chỉ cần viết một lần cho cả hai bên. Quãng vào thùng rác là 34 + 6 × bên: bóng đầu sâu 40 cm, bóng sau 28 cm, hai bóng không húc nhau.\n\n'
+                    '**Hai bên đối xứng.** Soi gương nửa nhà bên phải thì được nửa nhà bên trái: quãng đường giữ nguyên, chiều quay đổi ngược. Riêng thùng rác dùng chung cho cả hai bóng, nên bóng vào trước phải chừa chỗ cho bóng vào sau.\n\n'
                     'Ngoài đời, bóng đèn cũ không được vứt chung với rác thường. Bóng huỳnh quang có một ít **thủy ngân** độc nên phải thu gom riêng.\n\n'
                     'Nói với học sinh: bạn giấu viên kẹo trong một trong hai bàn tay. Tôi mở tay trái thấy trống, thế là biết ngay kẹo ở tay phải.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 20, 'moTa': 'Bỏ được ít nhất một bóng đèn cũ vào thùng rác (20 điểm)'}],
@@ -220,10 +224,9 @@ def thu_den():
              'dieuKien': ca_hai + [{'loai': 'vatTheConNguyen', 'vatThe': [0, 1, 2, 3]}, {'loai': 'dungTrongVung', 'vung': 'giua'}]},
             {'moTa': 'Bỏ được cả hai, có vòng lặp, tối đa 28 khối', 'dieuKien': ca_hai + [CAN_LAP, khoi_toi_da(28)]},
         ],
-        'goiY': goi_y('Làm bên phải trước. Xe đứng ở hành lang, nhìn vào phòng vàng và không thấy bóng nào. Bóng ở đâu?',
-                      'Tới bên phải: phải 90, đi 55, trái 90, đi 27, hỏi có thấy **màu đen** không. Có thì đi 6, hạ lồng, lùi 33.',
-                      'Không thấy thì khỏi hỏi thêm: lùi 27, quay 180, đi 33, hạ lồng, lùi 33, quay 180. Hai nhánh kết thúc ở **cùng một chỗ, cùng một hướng**.',
-                      'Tới thùng rác: trái 90, đi 55, phải 90, đi vào, giơ lồng, lùi ra. Bên trái thì mọi góc 90 đổi chiều: dùng biến **bên** và **lặp 2 lần**. Quãng vào thùng rác: **34 + 6 × bên**.'),
+        'goiY': ba_muc('Bóng đổi chỗ mỗi lần bấm Chạy, nên đứng chờ ở một phòng thì có thể chờ mãi. Làm bên phải trước: xe ngó vào phòng vàng và không thấy bóng nào. Vậy bóng ở đâu?',
+                       'Dù bóng ở phòng trên hay phòng dưới, lấy xong thì xe nên trở về cùng một chỗ, cùng một hướng. Vì sao? Sang bên trái, bạn nhìn mọi thứ như trong gương: điều gì giữ nguyên, điều gì đổi ngược?',
+                       'Lấy được bóng mà vẫn 0 điểm? Từ hành lang, thùng rác nằm ở phía nào của xe, và lúc rời thùng bóng có ở lại không? Không thấy bóng đen dù nó ở đó thì xem xe đã dừng đúng chỗ nhìn rõ chưa. Bóng thứ hai không vào hẳn thùng thì xem bóng thứ nhất nằm sâu hay nằm ngay miệng thùng.'),
         'thoiGianToiDa': 200,
     }, {
         'tenXe': 'Xe thu gom có lồng và cảm biến màu', 'giaiThichXe': 'Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu trên mũi nhìn chúc xuống sàn phòng: thấy đen là có bóng đèn cũ.',
@@ -278,10 +281,10 @@ def lap_den():
                  'Mỗi lần bấm Chạy, ba đèn trong kho lại **đổi màu và đổi chỗ**, và luôn có một phòng không có đèn mới.\n\n'
                  'Lấy chỗ xe xuất phát làm **gốc tọa độ**, x tăng sang phải, y tăng lên trên. Tâm các phòng (cm):\n\n'
                  '- phòng 0, **đỏ**: x = **−70**, y = **55**\n- phòng 1, **vàng**: x = **−20**, y = **80**\n- phòng 2, **xanh lá**: x = **25**, y = **60**\n- phòng 3, **xanh dương**: x = **75**, y = **40**\n\n'
-                 'Ba ngăn kho ở x = **−40, 0, 40**, cách hành lang **50 cm** về phía dưới. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay: đi tới **24 cm** thì thấy rõ màu đèn, đi thêm **9 cm** thì đèn nằm gọn trong lồng.',
+                 'Ba ngăn kho ở x = **−40, 0, 40**, cách hành lang **50 cm** về phía dưới. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay: từ giữa hành lang, đi về phía kho **24 cm** thì thấy rõ màu đèn, đi thêm **9 cm** thì đèn nằm gọn trong lồng. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.',
         'nguyenLi': '**Tọa độ là địa chỉ.** Mỗi điểm trên mặt phẳng ứng với đúng một cặp số (x, y). Muốn đi từ x hiện tại tới x mới thì đi một đoạn bằng **x mới − x cũ**: dương là sang phải, âm là sang trái. Ở đây các phòng nằm không đều nên không có công thức nào như "40 × số phòng". Phải **tra bảng**.\n\n'
-                    '**Danh sách là một cái bảng.** Danh sách X giữ bốn hoành độ, danh sách Y giữ bốn tung độ, đánh số từ **0**. Biết đèn thuộc phòng số 2 thì lấy mục 2 của X và mục 2 của Y. Đổi nhà khác chỉ cần đổi tám con số, chương trình giữ nguyên. Robot giao hàng và máy in 3D cũng chạy theo bảng tọa độ.\n\n'
-                    '**Trừ 17 cm** vì vị trí xe tính ở trục bánh, còn đèn nằm trong lồng, trước trục 17 cm.\n\n'
+                    '**Danh sách là một cái bảng.** Nó giữ nhiều con số theo thứ tự, đánh số từ **0**, trùng với số phòng trong đề. Đổi nhà khác thì chỉ cần đổi bảng, chương trình giữ nguyên. Robot giao hàng và máy in 3D cũng chạy theo bảng tọa độ.\n\n'
+                    '**Vị trí của xe tính ở đâu?** Quãng đường của xe tính ở trục bánh, còn đèn nằm trong lồng, phía trước trục. Vì vậy quãng xe đi ngắn hơn quãng đèn cần tới.\n\n'
                     '**Đèn LED tiết kiệm điện thế nào?** Bóng dây tóc nung nóng sợi vonfram tới khoảng 2500 °C, hơn 90 % điện năng biến thành nhiệt. Trong LED, electron rơi xuống mức năng lượng thấp hơn và phát ra ánh sáng trực tiếp, nên cùng độ sáng chỉ tốn chừng 1/6 đến 1/8 điện. Đèn **thông minh** còn tự tắt khi không có người.\n\n'
                     'Nói với học sinh: người đưa thư không nhớ mặt từng nhà. Họ đọc tên, tra địa chỉ trong sổ, rồi đi tới đó.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 20, 'moTa': 'Ít nhất một đèn nằm đúng phòng (20 điểm)'}],
@@ -291,10 +294,9 @@ def lap_den():
             {'moTa': 'Cả ba đèn đúng phòng, tra tọa độ từ danh sách và có khối tự tạo',
              'dieuKien': du + [CAN_LAP, W.can(['lists_getIndex'], 'lấy một mục trong danh sách', 'get an item from a list'), CAN_KHOI_RIENG]},
         ],
-        'goiY': goi_y('Làm bằng tay một lần: xe đang ở x = −40, cầm đèn xanh dương. Phải đi ngang bao nhiêu, theo chiều nào?',
-                      'Tạo danh sách **X** gồm −70, −20, 25, 75 và danh sách **Y** gồm 55, 80, 60, 40. Mục số 0 là phòng đỏ. Dùng các khối nếu để đổi màu thành số **phòng**.',
-                      'Khối tự tạo **tới x (a)**: phải 90, đi **a − đang ở**, trái 90, đặt đang ở = a. Biến **đang ở** nhớ hoành độ của xe.',
-                      'Lặp 3 lần: tới x (ngăn), quay 180, đi 24, đọc màu, đi 9, hạ lồng, lùi 33, quay 180, tới x (mục phòng của X), đi **(mục phòng của Y) − 17**, giơ lồng, lùi lại, tăng ngăn thêm 40.'),
+        'goiY': ba_muc('Chỉ lấy **một đèn** trước. Kho nằm ở phía nào của hành lang, xe phải nhìn về đâu? Đèn chui vào lồng được khi lồng ở trên cao hay dưới thấp? Lùi ra mà đèn đi theo xe là xong bước này.',
+                       'Người đưa thư cần một **quyển sổ địa chỉ** và biết **mình đang đứng ở đâu**. Trong bài này, quyển sổ ghi những con số nào? Màu đèn vừa nhìn thấy giúp tra sổ ra sao? Biết chỗ đứng và chỗ cần tới thì tính ra quãng đi ngang thế nào?',
+                       'Đèn đầu đúng, đèn sau lệch ngang? Xem sau mỗi lần đi ngang, xe có ghi lại chỗ đứng mới không. Đèn vào đúng phòng mà quá sâu thì nhớ rằng đèn ở trước trục bánh. Vào nhầm sang phòng bên cạnh thì xem dòng đầu tiên của sổ mang số mấy.'),
         'thoiGianToiDa': 240,
     }, {
         'tenXe': 'Xe lắp đèn: lồng và cảm biến màu', 'giaiThichXe': 'Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu trên mũi nhìn chúc xuống nên thấy màu đèn trước khi lồng trùm lên.',
