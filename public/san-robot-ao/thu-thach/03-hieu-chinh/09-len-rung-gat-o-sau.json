@@ -291,8 +291,8 @@
       "vatThe": 3
     }
   ],
-  "deBai": "Bốn cây trong rừng, mỗi cây có một **ổ sâu** (cục nâu) nằm bên cạnh. Robot phải len lỏi giữa các cây theo lối mòn, **cán qua cả bốn ổ sâu** từ dưới lên rồi dừng ở **bìa rừng** (ô xanh). Nhớ đừng đụng vào cây.\n\nQuanh mỗi cây, lối mòn là **nửa đường tròn bán kính 25 cm**: cây thứ nhất vòng bên trái, cây thứ hai vòng bên phải, rồi lại trái, rồi lại phải.\n\nBánh xe lăn một vòng được **20 cm**. Hai bánh cách nhau **11,4 cm**. Hãy tính: đi hết nửa đường tròn, bánh **phía ngoài** lăn mấy vòng, bánh **phía trong** lăn mấy vòng? Rồi dùng khối **quay bánh trái … bánh phải … vòng**.",
-  "nguyenLi": "Khi xe vòng quanh một tâm, hai bánh vẽ hai nửa đường tròn **đồng tâm** nhưng khác bán kính. Điểm giữa hai bánh cách cây 25 cm, nên bánh ngoài cách cây 25 + 5,7 = **30,7 cm**, bánh trong cách 25 − 5,7 = **19,3 cm**.\n\nNửa chu vi là π·r. Bánh ngoài đi 3,14 × 30,7 ≈ 96,4 cm, tức 96,4 : 20 ≈ **4,8 vòng**. Bánh trong đi 3,14 × 19,3 ≈ 60,6 cm, tức khoảng **3,0 vòng**. Hai bánh phải đi hết quãng của mình **trong cùng một thời gian**, nên bánh ngoài quay nhanh hơn.\n\nXe ô tô thật cũng vậy: lúc vào cua, bánh ngoài phải lăn nhiều hơn bánh trong. Bộ **vi sai** giữa hai bánh cho phép chúng quay khác tốc độ, nếu không thì lốp sẽ bị kéo lê.\n\nNói với học sinh: hai bạn nắm tay nhau đi vòng quanh cột cờ. Bạn ở ngoài phải bước nhiều hơn, bạn ở trong bước ít hơn, mà cả hai vẫn đi ngang hàng nhau.",
+  "deBai": "Bốn cây trong rừng, mỗi cây có một **ổ sâu** (cục nâu) nằm bên cạnh. Robot phải len lỏi giữa các cây theo lối mòn, **cán qua cả bốn ổ sâu** từ dưới lên rồi dừng ở **bìa rừng** (ô xanh). Nhớ đừng đụng vào cây.\n\nQuanh mỗi cây, lối mòn là **nửa đường tròn bán kính 25 cm**: robot đi qua **phía bên trái** cây thứ nhất (lúc đó xe đang cong sang phải), qua phía bên phải cây thứ hai, rồi lại trái, rồi lại phải.\n\nBánh xe lăn một vòng được **20 cm**. Hai bánh cách nhau **11,4 cm**, lối mòn nằm chính giữa hai bánh. Nửa đường tròn dài bằng 3,14 × bán kính. Hãy tính: đi hết nửa đường tròn, bánh **phía ngoài** lăn mấy vòng, bánh **phía trong** lăn mấy vòng? Rồi dùng khối **quay bánh trái … bánh phải … vòng**.",
+  "nguyenLi": "Khi xe vòng quanh một tâm, hai bánh vẽ hai nửa đường tròn **đồng tâm** nhưng khác bán kính. Điểm giữa hai bánh cách cây 25 cm, nên bánh ngoài cách cây nhiều hơn 25 cm, bánh trong cách cây ít hơn 25 cm, mỗi bên chênh đúng **nửa khoảng cách hai bánh**.\n\nNửa chu vi là π·r, bán kính lớn hơn thì quãng đường dài hơn. Hai bánh phải đi hết quãng của mình **trong cùng một thời gian**, nên bánh ngoài quay nhanh hơn.\n\nXe ô tô thật cũng vậy: lúc vào cua, bánh ngoài phải lăn nhiều hơn bánh trong. Bộ **vi sai** giữa hai bánh cho phép chúng quay khác tốc độ, nếu không thì lốp sẽ bị kéo lê.\n\nNói với học sinh: hai bạn nắm tay nhau đi vòng quanh cột cờ. Bạn ở ngoài phải bước nhiều hơn, bạn ở trong bước ít hơn, mà cả hai vẫn đi ngang hàng nhau.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -343,14 +343,14 @@
     }
   ],
   "goiY": [
-    "Vòng bên trái cây thứ nhất, bánh nào ở phía ngoài? Bánh đó đi quãng đường dài hơn hay ngắn hơn?",
+    "Hai bạn nắm tay nhau đi nửa vòng quanh cột cờ, vẫn ngang hàng nhau. Bạn nào phải bước nhiều hơn? Khi xe cong sang phải thì bánh nào giống bạn đó?",
     {
-      "noiDung": "Nửa đường tròn dài 3,14 × bán kính. Bánh ngoài: 3,14 × 30,7 : 20. Bánh trong: 3,14 × 19,3 : 20.",
-      "moSauLanThu": 1
+      "noiDung": "Vẽ một cây, lối mòn cách cây 25 cm và hai vệt bánh hai bên lối mòn. Làm vệt bánh ngoài trước: nó cách cây 25 cm hay xa hơn, xa hơn bao nhiêu? Nó dài bao nhiêu, bằng mấy vòng bánh? Rồi làm vệt bánh trong. Tới cây kế tiếp thì xe cong ngược lại, vậy vai trò của hai bánh thay đổi ra sao?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lặp lại 2 lần { quay bánh trái **4,82** bánh phải **3,03** vòng; quay bánh trái **3,03** bánh phải **4,82** vòng }.",
-      "moSauLanThu": 2
+      "noiDung": "Xem dòng \"Thân xe đã quay\" sau khi qua cây thứ nhất: đi đủ nửa vòng tròn thì thân xe phải quay 180°. Quay quá 180° là hai bánh chênh nhau nhiều quá, chưa tới 180° là chênh ít quá. Số vòng không cần là số tròn: lệch một chút ở cây đầu thì tới cây thứ ba đã lệch xa. Xe vòng ngược phía thì xem lại bánh nào đang ở ngoài. Qua được hai cây rồi, hai cây sau có gì giống hai cây đầu?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

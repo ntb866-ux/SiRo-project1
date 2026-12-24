@@ -201,8 +201,8 @@
     }
   ],
   "thoiGianToiDa": 90,
-  "deBai": "Cầu thủ robot đứng quay mặt về **gôn**, còn **bóng nằm sau lưng**. Hãy vòng ra sau bóng rồi sút bóng vào gôn.\n\nLuật:\n\n- Mũi xe phải luôn hướng về gôn: thân xe **không được quay** (lệch tối đa 10°) suốt lượt chạy.\n- Điểm giữa xe không được vượt qua **vạch đen**. Bóng phải tự lăn phần đường còn lại vào gôn.\n\nMỗi lần bấm Chạy, khoảng cách từ xe tới bóng lại đổi. Xe có **siêu âm ở đuôi** (nhìn về phía bóng) và **mắt dò line ở mũi** (thấy vạch đen). Bóng có đường kính 11 cm, xe dài gần 19 cm.",
-  "nguyenLi": "**Bóng đi theo hướng của lực đẩy.** Muốn bóng lăn về gôn thì lực phải hướng về gôn, nên xe phải đứng ở phía đối diện: gôn, bóng, xe nằm trên một đường thẳng.\n\n**Độ dời.** Xe đi sang phải, đi lùi, rồi đi sang trái một đoạn bằng đoạn đầu. Hai đoạn ngang bằng nhau, ngược chiều nên **triệt tiêu**. Tổng độ dời chỉ còn đoạn lùi: xe nằm đúng trên đường thẳng cũ, nhưng ở phía sau bóng. Quãng đường đi được thì dài hơn độ dời nhiều.\n\n**Tính đoạn lùi.** Siêu âm đo từ đuôi xe tới mặt gần của bóng. Xe phải lùi hết khoảng đó, qua cả bóng (11 cm), rồi thêm chiều dài thân xe để mũi xe nằm sau bóng, và chừa vài xentimét. Vậy đoạn lùi = số đo + một hằng số.\n\n**Quán tính.** Xe dừng ở vạch nhưng bóng không gắn vào xe, nên bóng giữ vận tốc và lăn tiếp, chậm dần vì lực cản.\n\nNói với học sinh: bạn bước sang phải 2 bước, lùi 5 bước, bước sang trái 2 bước. Mặt bạn vẫn nhìn về trước, và bạn chỉ như vừa lùi 5 bước.",
+  "deBai": "Cầu thủ robot đứng quay mặt về **gôn**, còn **bóng nằm sau lưng**. Hãy vòng ra sau bóng rồi sút bóng vào gôn.\n\nLuật:\n\n- Mũi xe phải luôn hướng về gôn: thân xe **không được quay** (lệch tối đa 10°) suốt lượt chạy.\n- Điểm giữa xe không được vượt qua **vạch đen** nằm ngang trước gôn. Bóng phải tự lăn phần đường còn lại vào gôn.\n\nMỗi lần bấm Chạy, khoảng cách từ xe tới bóng lại đổi. Xe có **siêu âm ở đuôi** (đo từ đuôi xe tới bóng, nhờ đó robot biết lần này phải lùi xa hay gần) và **mắt dò line ở mũi** (thấy vạch đen). Bóng có đường kính 11 cm, xe dài gần 19 cm.",
+  "nguyenLi": "**Bóng đi theo hướng của lực đẩy.** Muốn bóng lăn về gôn thì lực phải hướng về gôn, nên xe phải đứng ở phía đối diện: gôn, bóng, xe nằm trên một đường thẳng.\n\n**Độ dời.** Xe né bóng sang một bên bao nhiêu thì sau đó phải trở vào bấy nhiêu. Hai độ dời ngang ngược chiều nên **triệt tiêu**, xe lại nằm trên đường thẳng cũ. Quãng đường đi được thì dài hơn độ dời nhiều.\n\n**Bóng xa gần khác nhau.** Siêu âm chỉ đo từ đuôi xe tới mặt gần của bóng. Bề dày quả bóng và chiều dài thân xe thì lần nào cũng như nhau.\n\n**Quán tính.** Xe dừng ở vạch nhưng bóng không gắn vào xe, nên bóng giữ vận tốc và lăn tiếp, chậm dần vì lực cản.\n\nNói với học sinh: có cái ghế ngay sau lưng, bạn vòng ra đứng sau ghế mà mặt vẫn nhìn về trước. Nhìn chỗ đầu và chỗ cuối, bạn chỉ như vừa lùi thẳng mấy bước.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -255,14 +255,14 @@
     }
   ],
   "goiY": [
-    "Vẽ ra giấy: gôn, xe, bóng trên một đường thẳng. Xe phải tới phía dưới bóng mà không quay đầu và không chạm bóng. Đường đi giống chữ U.",
+    "Đặt một cái ghế sau lưng bạn. Không xoay người, làm sao ra đứng sau ghế mà không đụng nó? Lúc đứng sau ghế rồi, bạn đã lùi một đoạn dài bằng những gì cộng lại?",
     {
-      "noiDung": "Đo **trước khi** đi: đặt biến **cách** = khoảng cách siêu âm (vì đi ngang rồi thì siêu âm không còn thấy bóng). Sau đó: đi ngang phải 22, đi lùi (cách + 34), đi ngang trái 22.",
-      "moSauLanThu": 1
+      "noiDung": "Vẽ xe, bóng, gôn nhìn từ trên xuống, rồi vẽ đường xe đi vòng. Muốn cả thân xe ra sau bóng, xe phải lùi qua khoảng trống tới bóng, qua quả bóng, rồi qua thêm cái gì nữa? Phần nào thay đổi theo chỗ đặt bóng? Số đo nào giúp robot biết phần thay đổi đó, và phải đo vào lúc nào? Khi đẩy bóng tới, dấu hiệu nào trên sàn báo robot phải hãm lại?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Sút: đặt tốc độ 100, **chạy tới mãi**, **đợi đến khi** độ sáng giữa < 30, **dừng**. Thêm **đợi 5 giây** ở cuối để bóng lăn tới gôn trước khi chấm.",
-      "moSauLanThu": 2
+      "noiDung": "Bóng bị đẩy lệch ngay lúc xe quay vào: xe lùi chưa đủ, thân xe chưa qua hết bóng. Bóng lăn xiên: xe chưa trở lại đúng đường thẳng cũ. Bóng đứng lại giữa đường: lúc hãm, xe chạy còn chậm quá nên bóng mang ít đà, hoặc xe dừng quá xa vạch. Xe chỉ nhích vài xentimét rồi đứng: xe có được chạy cho tới lúc thấy vạch không?",
+      "moSauLanThu": 4
     }
   ]
 }
