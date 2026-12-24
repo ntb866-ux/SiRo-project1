@@ -182,7 +182,7 @@
     "thoiGian"
   ],
   "thoiGianToiDa": 120,
-  "deBai": "Chạy vòng quanh ba cột theo đúng thứ tự, không chạm cột, rồi về ô đích. Trái, phải, trên, dưới và chiều kim đồng hồ đều tính theo hình sân nhìn từ trên xuống:\n\n- **Cột 1** (bên trái): vòng ngược chiều kim đồng hồ.\n- **Cột 2** (bên phải): vòng cùng chiều kim đồng hồ.\n- **Cột 3** (phía trên): vòng cùng chiều kim đồng hồ, rồi chạy thẳng về ô đích màu xanh và dừng trong đó.\n\nSố đo: cột 1 và cột 2 cách nhau 100 cm. Cột 3 ở chính giữa, cao hơn hai cột kia 87 cm. Xe xuất phát ở dưới cột 1: tâm xe cách tâm cột 1 là 50 cm theo chiều dọc và 22 cm sang phải, mũi chỉ lên. Vòng tròn mờ quanh mỗi cột có bán kính 22 cm, là đường gợi ý cho tâm xe đi. Ô đích rộng 30 cm.",
+  "deBai": "Chạy vòng quanh ba cột theo đúng thứ tự, không chạm cột, rồi về ô đích. Trái, phải, trên, dưới và chiều kim đồng hồ đều tính theo hình sân nhìn từ trên xuống:\n\n- **Cột 1** (bên trái): vòng ngược chiều kim đồng hồ.\n- **Cột 2** (bên phải): vòng cùng chiều kim đồng hồ.\n- **Cột 3** (phía trên): vòng cùng chiều kim đồng hồ, rồi chạy thẳng về ô đích màu xanh và dừng trong đó.\n\nMáy chấm xem tâm xe lần lượt đi qua các phía của cột: cột 1 là phải, trên, trái, dưới; cột 2 là trái, trên, phải, dưới; cột 3 là trái, trên, phải. Bắt đầu vòng ở phía khác thì bị tính sai thứ tự.\n\nSố đo: cột 1 và cột 2 cách nhau 100 cm. Cột 3 ở chính giữa, cao hơn hai cột kia 87 cm. Xe xuất phát ở dưới cột 1: tâm xe cách tâm cột 1 là 50 cm theo chiều dọc và 22 cm sang phải, mũi chỉ lên. Vòng tròn mờ quanh mỗi cột có bán kính 22 cm, là đường gợi ý cho tâm xe đi. Tâm ô đích nằm bên phải chỗ xuất phát 47 cm, gần như ngang hàng (chỉ cao hơn 4 cm); ô rộng 30 cm. Con quay đếm góc: quay phải thì số tăng, quay trái thì số giảm (ra số âm).",
   "nguyenLi": "**Cung tròn.** Khi xe đi theo cung tròn, bánh ngoài phải lăn quãng dài hơn bánh trong trong cùng một thời gian, nên phải quay nhanh hơn. Gọi R là bán kính cung (tính tới giữa hai bánh), b là khoảng cách hai bánh (xe này 11,4 cm) thì:\n\ntốc độ bánh trong ÷ tốc độ bánh ngoài = (R − b/2) ÷ (R + b/2)\n\nTỉ số này quyết định vòng to hay nhỏ. Tăng tốc cả hai bánh cùng một tỉ lệ thì vòng gần như không đổi, chỉ đi nhanh hơn.\n\n**Sai số cộng dồn.** Quay thiếu 5° rồi chạy thẳng 100 cm thì lệch ngang khoảng 9 cm. Con quay đo góc thật của thân xe, nên dùng nó để biết lúc nào đủ góc và quay bù phần còn thiếu.\n\nNói với học sinh: mấy bạn khoác vai nhau đi vòng tròn. Bạn đứng ngoài cùng phải bước dài và nhanh, bạn trong cùng gần như giậm chân tại chỗ.",
   "mucTieu": [
     {
@@ -243,11 +243,11 @@
   "goiY": [
     "Hai bạn khoác vai đi vòng quanh một cái cây. Bạn nào phải bước nhanh hơn, bạn trong hay bạn ngoài? Vòng quanh cột 1 ngược chiều kim đồng hồ thì bánh nào của xe là \"bạn ngoài\"?",
     {
-      "noiDung": "Lấy bút vẽ đường đi quanh cột 1: xe vào ở phía nào của cột, ra ở phía nào, nên thân xe đã quay tất cả bao nhiêu độ? Xe biết mình quay được bao nhiêu nhờ đâu? Vòng ra to hay nhỏ thì xem tỉ số hai bánh ở phần \"Vì sao robot làm được vậy?\".",
+      "noiDung": "Lấy bút vẽ đường đi quanh **từng cột**: xe bắt đầu vòng ở phía nào của cột, ra ở phía nào, nên thân xe đã quay tất cả bao nhiêu độ? Xe biết mình quay được bao nhiêu nhờ đâu? Vòng ra to hay nhỏ thì xem tỉ số hai bánh ở phần \"Vì sao robot làm được vậy?\".",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Xe ra khỏi vòng bị chệch hướng, càng đi càng xa? Khi xe vừa dừng, đọc dòng \"Thân xe đã quay\" và so với góc bạn muốn. Phần thiếu hoặc dư đó xe có tự tính rồi sửa được không? Sửa xong cột 1 hãy làm cột 2.",
+      "noiDung": "Xe ra khỏi vòng bị chệch hướng, càng đi càng xa? Khi xe vừa dừng, đọc dòng \"Thân xe đã quay\" và so với góc bạn muốn. Phần thiếu hoặc dư đó phải quay bù trước khi đi tiếp. Bảng báo sai thứ tự? So lại chỗ xe bắt đầu vòng quanh từng cột với thứ tự các phía ghi trong đề. Xong cột 1 hãy làm cột 2.",
       "moSauLanThu": 4
     }
   ]

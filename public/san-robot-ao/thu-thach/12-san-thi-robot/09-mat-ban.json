@@ -169,7 +169,7 @@
   ],
   "nguong": 40,
   "thoiGianToiDa": 120,
-  "deBai": "Xe đang ở trên một **mặt bàn cao, mép bàn không có thành chắn**. Trên bàn có một cái **lon**.\n\nHãy cho xe **đẩy lon rơi khỏi mép bàn phía xa**, dừng kịp trước khi xe rơi theo, rồi **quay về khu nhà màu đỏ**. Khu nhà ở đầu bàn bên kia, ngay chỗ xe xuất phát, tức là sau lưng xe lúc nó đẩy lon.\n\nBàn dài 240 cm, rộng 80 cm. Mỗi lần bấm Chạy, chỗ xe xuất phát và chỗ đặt lon lại đổi, nên đo sẵn quãng đường sẽ rất nguy hiểm. Xe có một **mắt dò line** ở mũi nhìn xuống mặt bàn (chọn mắt **giữa**) và một **cảm biến màu** dưới gầm (**cổng 7**). Khối hỏi màu lúc lấy ra đang trỏ vào mắt dò line và màu đen, nhớ chọn lại cả cổng lẫn màu.",
+  "deBai": "Xe đang ở trên một **mặt bàn cao, mép bàn không có thành chắn**. Trên bàn có một cái **lon**.\n\nHãy cho xe **đẩy lon rơi khỏi mép bàn phía xa**, dừng kịp trước khi xe rơi theo, rồi **quay về khu nhà màu đỏ**. Khu nhà ở đầu bàn bên kia, ngay chỗ xe xuất phát, tức là sau lưng xe lúc nó đẩy lon.\n\nBàn dài 240 cm, rộng 80 cm. Mỗi lần bấm Chạy, chỗ xe xuất phát và chỗ đặt lon lại đổi, nên đo sẵn quãng đường sẽ rất nguy hiểm. Xe có một **mắt dò line** ở mũi nhìn xuống mặt bàn và một **cảm biến màu** dưới gầm (**cổng 7**). Khối hỏi màu lúc lấy ra đang trỏ vào mắt dò line và màu đen, nhớ chọn lại cả cổng lẫn màu.",
   "nguyenLi": "**Thấy \"không có gì\".** Mắt dò line chiếu hồng ngoại xuống và đo phần hắt lại. Mặt bàn ở gần nên hắt nhiều (số đo trên 80). Ra khỏi mép, ánh sáng đi xuống sâu và gần như không quay về, số đo tụt về gần 0. Số đo tụt nghĩa là trước mũi xe hết bàn.\n\n**Quãng đường dừng.** Từ lúc thấy mép tới lúc xe đứng yên, xe vẫn đi thêm một đoạn: đoạn đi trong lúc máy chưa kịp phản ứng cộng với đoạn phanh. Đoạn phanh tỉ lệ với **bình phương** tốc độ: chạy nhanh gấp đôi thì phanh dài gấp bốn. Mắt chỉ nằm trước bánh trước nhỏ khoảng 2 cm, nên phải chạy chậm.\n\n**Vì sao lon rơi mà xe không rơi?** Một vật đổ khỏi mép bàn khi trọng tâm của nó ra ngoài mép. Lon nằm trước mũi xe nên trọng tâm của lon ra ngoài trước, còn trọng tâm của xe vẫn ở trên bàn.\n\nNói với học sinh: đi trong phòng tối gần cầu thang, bạn đưa chân ra dò trước. Hết sàn thì rụt chân lại. Đi càng nhanh càng khó rụt kịp.",
   "mucTieu": [
     {
@@ -224,7 +224,7 @@
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Xe thấy mép rồi mà vẫn rơi theo lon? Từ lúc thấy tới lúc đứng yên, xe còn trôi thêm một đoạn, mà mắt chỉ nằm trước bánh khoảng 2 cm. Muốn trôi ngắn lại thì đổi con số nào? Chuyến về có cần chạy như vậy không? Nhớ xem màu đỏ được nhìn bằng cảm biến nào, ở cổng nào.",
+      "noiDung": "Xe thấy mép quá trễ, treo mũi ngoài bàn rồi quay loạn? Hỏi hai câu. Một: xe **nhìn mép liên tục** trong lúc chạy, hay đi từng đoạn dài rồi mới nhìn một lần? Hai: từ lúc thấy tới lúc đứng yên, xe còn trôi thêm một đoạn, mà mắt chỉ nằm trước bánh khoảng 2 cm. Muốn trôi ngắn lại thì đổi con số nào? Chuyến về thì dừng nhờ thấy màu đỏ, bằng cảm biến khác với mắt nhìn mép.",
       "moSauLanThu": 4
     }
   ]

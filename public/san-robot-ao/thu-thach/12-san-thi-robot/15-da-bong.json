@@ -255,13 +255,13 @@
     }
   ],
   "goiY": [
-    "Quả bóng nằm giữa sân, gôn ở phía bắc. Muốn bóng lăn về phía bắc thì chân bạn phải đặt ở phía nào của bóng? Xe đang ở phía nào?",
+    "Quả bóng nằm giữa sân, gôn ở phía trên hình sân. Muốn bóng lăn lên phía trên thì chân bạn phải đặt ở phía nào của bóng? Xe đang ở phía nào?",
     {
       "noiDung": "Bóng mỗi lần nằm một chỗ, nên xe phải tới gần bóng tới mức nào đó rồi mới bắt đầu đi vòng. Xe dừng cách bóng bao xa là nhờ cảm biến. Từ chỗ dừng đó, vẽ đường vòng ra giấy: né sang bên bao nhiêu, đi qua bóng bao nhiêu, rồi quay lại thế nào để mặt xe nhìn về gôn?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Bóng lăn chưa tới gôn đã dừng? Bóng rời xe với tốc độ nào thì lăn đi với tốc độ đó: lúc nào trong bài cần chậm, lúc nào cần nhanh? Bóng tới gôn mà vẫn chưa được sao thì xem chương trình đã kết thúc **trước** khi bóng lăn tới nơi chưa. Bóng lệch sang bên thì quãng né ra và quãng quay về có bằng nhau không?",
+      "noiDung": "Xe đã vòng ra sau mà đẩy hụt? Cho xe dừng hẳn ngay trước lúc sút rồi nhìn sân: bóng có nằm thẳng trước mũi xe không, hay xe đang đứng ngang bóng? Siêu âm nằm ở mũi, nên quãng đi qua bóng phải tính cả thân xe. Bóng lăn chưa tới gôn đã dừng thì nhớ: bóng rời xe với tốc độ nào thì lăn đi với tốc độ đó: lúc nào trong bài cần chậm, lúc nào cần nhanh? Bóng tới gôn mà vẫn chưa được sao thì xem chương trình đã kết thúc **trước** khi bóng lăn tới nơi chưa.",
       "moSauLanThu": 4
     }
   ]

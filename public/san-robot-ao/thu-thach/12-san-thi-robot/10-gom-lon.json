@@ -406,7 +406,7 @@
   "goiY": [
     "Nhặt rác trên sân trường, bạn đi dọc hàng rào và chỉ nhìn sang một bên. Vì sao cách đó không bỏ sót? Mắt nhìn sang bên của xe là cảm biến nào?",
     {
-      "noiDung": "Lo cho **một lon** trước. Xe đi ngang, thấy lon thì phải quay về phía lon rồi đẩy tới đâu thì thôi? Muốn làm tiếp lon thứ hai theo đúng cách đó, xe phải đang ở đâu và quay mặt về hướng nào khi xong lon thứ nhất?",
+      "noiDung": "Làm được **một lon** trước đã. Xe đi ngang, thấy lon thì phải quay về phía lon rồi đẩy tới đâu thì thôi? Muốn làm tiếp lon thứ hai theo đúng cách đó, xe phải đang ở đâu và quay mặt về hướng nào khi xong lon thứ nhất?",
       "moSauLanThu": 2
     },
     {

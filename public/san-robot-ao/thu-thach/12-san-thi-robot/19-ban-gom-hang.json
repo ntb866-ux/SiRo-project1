@@ -207,7 +207,7 @@
     }
   ],
   "goiY": [
-    "Đi siêu thị chỉ có 2 phút, bạn chạy tới kệ nào trước? Cho xe lấy **một** kiện rồi đọc đồng hồ: kiện đó đáng bao nhiêu điểm mỗi giây?",
+    "Đi siêu thị chỉ có 2 phút, bạn chạy tới kệ nào trước? Cho xe đưa **một** kiện vào kho rồi xem thời gian chạy: lấy số điểm chia cho số giây, kiện đó được bao nhiêu điểm mỗi giây?",
     {
       "noiDung": "Kiện nào cũng cần những động tác giống nhau, chỉ khác **một con số**. Kể ra các động tác đó và con số đó, rồi nghĩ cách dạy xe một lần để dùng cho mọi kiện. Sau đó lập bảng: kiện nào, bao nhiêu giây kể cả lúc đổi hàng, bao nhiêu điểm.",
       "moSauLanThu": 2
