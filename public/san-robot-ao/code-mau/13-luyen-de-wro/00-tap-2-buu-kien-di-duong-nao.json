@@ -1,0 +1,108 @@
+{
+  "bai": "13-luyen-de-wro/00-tap-2-buu-kien-di-duong-nao",
+  "tenXe": "Xe mang lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa thấy vật trước khi lồng trùm lên.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#b45309"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "di",
+      24
+    ],
+    [
+      "neu",
+      [
+        "mau",
+        "GIUA",
+        "RED"
+      ],
+      [
+        [
+          "di",
+          9
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "di",
+          40
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          73
+        ]
+      ],
+      [
+        [
+          "di",
+          9
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          0
+        ],
+        [
+          "lui",
+          33
+        ],
+        [
+          "phai",
+          180
+        ],
+        [
+          "di",
+          38
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          38
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Đi 24 cm thì bưu kiện cách trục bánh 26 cm, đủ gần để đọc màu. Đỏ thì chụp rồi đi tiếp 40 cm. Xanh dương thì chụp, lùi về chỗ xuất phát, quay lại phía sau, đi 55 − 17 = 38 cm rồi thả.",
+  "sao": 3
+}

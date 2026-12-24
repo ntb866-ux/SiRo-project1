@@ -1,0 +1,27 @@
+[
+  {
+    "bai": "13-luyen-de-wro/00-tap-1-dua-chau-cay-ra-nang",
+    "xe": {
+      "x": 0,
+      "y": -32,
+      "goc": 0
+    },
+    "nhin": [
+      0,
+      20
+    ]
+  },
+  {
+    "bai": "13-luyen-de-wro/00-tap-2-buu-kien-di-duong-nao",
+    "ban": 0,
+    "xe": {
+      "x": 0,
+      "y": 18,
+      "goc": 0
+    },
+    "nhin": [
+      0,
+      60
+    ]
+  }
+]
