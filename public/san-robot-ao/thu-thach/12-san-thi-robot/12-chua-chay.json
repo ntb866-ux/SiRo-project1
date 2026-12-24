@@ -770,7 +770,7 @@
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Tìm đúng phòng mà xe chạy tuột vào nến, hoặc dừng ngoài vòng trắng? Lúc này số đo phía trước chính là khoảng cách tới nến, cứ canh nó. Còn nếu xe đi lố sang hàng cửa sau, vẽ mũi tên hướng mặt của xe sau **từng** lần quay: trước khi đi tiếp dọc hành lang, xe có đang nhìn lên không?",
+      "noiDung": "Bạn đang đoán xem nến ở phòng nào? Nến đổi chỗ mỗi lần, nên xe phải **đo rồi mới chọn**. Tìm đúng phòng rồi mà xe đâm vào nến, hoặc dừng ngoài vòng trắng, thì nhớ rằng siêu âm đang nhìn thẳng vào nến: số đo nhỏ dần cho bạn biết lúc nào đã đủ gần. Tới nơi, xe phải đứng yên đủ lâu rồi chương trình mới được kết thúc. Còn nếu xe đi lạc hành lang, vẽ mũi tên hướng mặt xe sau từng lần quay.",
       "moSauLanThu": 4
     }
   ]

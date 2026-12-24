@@ -767,7 +767,7 @@
     }
   ],
   "goiY": [
-    "Dọn phòng, bạn nhìn từng món rồi mới quyết định bỏ hay giữ. Xe phải tới gần đến đâu mới nhìn rõ màu quả bóng? Đề đã cho con số đó.",
+    "Dọn phòng, bạn nhìn từng món rồi mới quyết định bỏ hay giữ. Đứng ở hàng xuất phát thì bóng còn xa. Xe phải tới gần đến đâu mới nhìn rõ màu mà vẫn chưa chạm bóng?",
     {
       "noiDung": "Lo cho **một làn** trước. Bóng vàng thì xe làm gì, bóng xanh thì xe làm gì? Dù làm việc nào, trước khi sang làn bên cạnh xe cũng nên đứng ở đâu và quay mặt về hướng nào, để cách làm cũ dùng lại được cho làn sau?",
       "moSauLanThu": 2

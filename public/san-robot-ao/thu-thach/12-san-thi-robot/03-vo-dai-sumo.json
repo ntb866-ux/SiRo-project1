@@ -218,7 +218,7 @@
     }
   ],
   "goiY": [
-    "Bạn bị bịt mắt, đứng giữa vòng tròn và cầm một cây gậy dài. Làm sao tìm ra người đang đứng yên trong vòng? Bật \"Hiện tia đo của cảm biến\" và xem cây gậy của xe là gì.",
+    "Bạn bị bịt mắt, đứng giữa vòng tròn và cầm một cây gậy dài. Làm sao tìm ra người đang đứng yên trong vòng? Bật \"Hiện tia đo của cảm biến\": tia ở mũi xe chính là cây gậy của xe. Nó chỉ tới phía trước, vậy xe phải làm gì để dò hết xung quanh?",
     {
       "noiDung": "Chia trận đấu thành hai lúc. Lúc tìm: xe đang làm gì, và số đo thay đổi thế nào thì biết là thấy đối thủ? Lúc đẩy: xe nhìn vào đâu để biết mình sắp ra khỏi vòng? Mỗi lúc cần một cảm biến khác nhau.",
       "moSauLanThu": 2
