@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vào lớp · Sân Robot Ảo</title>
+  <link rel="icon" href="../favicon-32.png">
+  <link rel="stylesheet" href="core/chon-bai.css?v=6">
+  <link rel="stylesheet" href="core/lop-hoc.css?v=2">
+</head>
+<body>
+  <!-- Sân Robot Ảo – trang học sinh vào lớp. Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3. -->
+  <header>
+    <div class="dau-trang">
+      <h1 data-chu="tieuDe">Vào lớp</h1>
+      <p data-chu="gioiThieu">Bài làm của bạn được lưu ở lớp, mở máy nào cũng làm tiếp được.</p>
+    </div>
+    <div class="ngon-ngu" role="group" aria-label="Ngôn ngữ / Language">
+      <button type="button" data-lang="vi">Tiếng Việt</button><button type="button" data-lang="en">English</button>
+    </div>
+  </header>
+
+  <main class="hep">
+    <p><a class="lien-ket" href="index.html" data-chu="ve">← Danh sách bài</a></p>
+
+    <section id="daVao" hidden>
+      <h2 id="tenEm"></h2>
+      <p id="trangThai" role="status"></p>
+      <div class="hang-nut">
+        <a class="nut chinh" id="lamBai" href="index.html" data-chu="lamBai">Làm bài</a>
+        <button type="button" class="nut" id="luuNgay" data-chu="luuNgay">Lưu ngay</button>
+        <button type="button" class="nut nguy-hiem" id="roi" data-chu="roi">Rời máy này</button>
+      </div>
+      <p class="mo-ta" data-chu="moTaRoi"></p>
+    </section>
+
+    <form id="mau" novalidate>
+      <div class="hang-nhap">
+        <div class="o-nhap">
+          <label for="ma" data-chu="ma">Mã lớp</label>
+          <input id="ma" class="o-ma" maxlength="10" autocomplete="off" autocapitalize="characters" spellcheck="false">
+        </div>
+        <div class="o-nhap rong">
+          <label for="bietDanh" data-chu="bietDanh">Biệt danh</label>
+          <input id="bietDanh" maxlength="40" autocomplete="off" aria-describedby="ghiChuTen">
+          <small id="ghiChuTen" data-chu="ghiChuTen"></small>
+        </div>
+        <div class="o-nhap">
+          <label for="pin" data-chu="pin">Mã PIN</label>
+          <input id="pin" class="o-ma" type="password" inputmode="numeric" maxlength="6" autocomplete="off" aria-describedby="ghiChuPin">
+          <small id="ghiChuPin" data-chu="ghiChuPin"></small>
+        </div>
+      </div>
+      <p class="bao" id="bao" role="status"></p>
+      <button class="nut chinh" id="nutVao" data-chu="vao">Vào lớp</button>
+      <h2 data-chu="luuGi">Lớp lưu những gì</h2>
+      <p class="mo-ta" data-chu="moTaLuu"></p>
+    </form>
+  </main>
+
+  <dialog id="hoi" aria-labelledby="hoiTen">
+    <h2 id="hoiTen"></h2>
+    <p id="hoiChu"></p>
+    <form method="dialog" class="hang-nut" id="hoiNut"></form>
+  </dialog>
+
+  <script src="ngon-ngu.js?v=1"></script>
+  <script src="core/trang.js?v=1"></script>
+  <script src="core/records.js?v=3"></script>
+  <script src="core/ket-qua.js?v=2"></script>
+  <script src="core/may-chu.js?v=1"></script>
+  <script src="core/dong-bo.js?v=1"></script>
+  <script src="core/vao-lop.js?v=1"></script>
+</body>
+</html>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chọn bài · Sân Robot Ảo</title>
   <link rel="icon" href="../favicon-32.png">
-  <link rel="stylesheet" href="core/chon-bai.css?v=5">
+  <link rel="stylesheet" href="core/chon-bai.css?v=6">
 </head>
 <body>
   <!--
@@ -23,7 +23,8 @@
         <button type="button" data-lang="vi">Tiếng Việt</button><button type="button" data-lang="en">English</button>
       </div>
       <div class="tong-ket" id="tongKet"></div>
-      <a class="nut" href="nop-bai.html" data-chu="nopBai">Nộp kết quả</a>
+      <a class="nut" id="vaoLop" href="vao-lop.html" hidden></a>
+      <a class="nut" id="nopBai" href="nop-bai.html" data-chu="nopBai">Nộp kết quả</a>
     </div>
   </header>
 
@@ -49,11 +50,14 @@
   </footer>
 
   <script src="ngon-ngu.js?v=1"></script>
-  <script src="core/records.js?v=2"></script>
+  <script src="core/records.js?v=3"></script>
+  <script src="core/ket-qua.js?v=2"></script>
+  <script src="core/may-chu.js?v=1"></script>
+  <script src="core/dong-bo.js?v=1"></script>
   <script src="core/danh-sach.js?v=1"></script>
   <script src="core/lo-trinh.js?v=1"></script>
   <script src="core/nhan-bai.js?v=1"></script>
   <script src="core/loc-bai.js?v=1"></script>
-  <script src="core/chon-bai.js?v=5"></script>
+  <script src="core/chon-bai.js?v=6"></script>
 </body>
 </html>

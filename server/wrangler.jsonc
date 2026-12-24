@@ -1,0 +1,11 @@
+{
+  "name": "san-robot-ao",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  // Trang web được phép gọi máy chủ. Mua tên miền xong thì thêm vào đây, cách nhau bằng dấu phẩy.
+  "vars": { "NGUON_CHO_PHEP": "https://ntb866-ux.github.io" },
+  // trien-khai.js tự tìm (hoặc tạo) cơ sở dữ liệu này rồi điền database_id lúc đưa lên
+  "d1_databases": [{ "binding": "CSDL", "database_name": "san-robot-ao", "migrations_dir": "migrations" }]
+}

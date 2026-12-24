@@ -1,0 +1,16 @@
+{
+  "name": "san-robot-ao-may-chu",
+  "private": true,
+  "type": "module",
+  "description": "Máy chủ của Sân Robot Ảo: lớp học, tiến độ và bài làm. Chạy được trên Cloudflare Workers + D1 hoặc Node + SQLite.",
+  "license": "GPL-3.0-only",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "kiem-tra": "node --test kiem-tra/*.test.js",
+    "chay": "node src/may-chu-node.js",
+    "thu-cloudflare": "wrangler d1 migrations apply CSDL --local && wrangler dev",
+    "trien-khai": "node trien-khai.js",
+    "nhap-du-lieu": "node src/nhap-du-lieu.js"
+  },
+  "devDependencies": { "wrangler": "4.177.0" }
+}

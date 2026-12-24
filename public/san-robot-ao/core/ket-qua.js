@@ -1,7 +1,7 @@
 // Sân Robot Ảo – đóng gói kết quả của một học sinh để nộp, đọc lại và gộp ở trang tổng hợp cả lớp.
 // Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
 //
-// Trang web không có máy chủ: học sinh tải tệp .json hoặc chép mã rồi tự nộp cho giáo viên.
+// Học sinh không vào lớp trên máy chủ thì tải tệp .json hoặc chép mã rồi tự nộp cho giáo viên.
 // Mã nộp là chính nội dung tệp đó, nén rồi viết bằng chữ cái và số (SRA1z.… nén, SRA1u.… không nén),
 // nên dán được vào Google Form, Zalo hay ô bảng tính.
 //
@@ -157,6 +157,21 @@
     return ra;
   }
 
+  // Gộp hai bản ghi tiến độ đầy đủ của một em (máy này và máy chủ). Khác gopBai: giữ cả các trường
+  // chỉ trang bài dùng (từng sao đã đạt, robot đã xong). Máy chủ và trình duyệt dùng chung hàm này.
+  function gopBanGhi(a, b) {
+    let sa = sachBai(a) || sachBai({}), sb = sachBai(b) || sachBai({});
+    let ra = gopBai(sa, sb);
+    let sao = function(x, i) { return !!(x && Array.isArray(x.saoDat) && x.saoDat[i] === true); };
+    ra.saoDat = [0, 1, 2].map(function(i) { return sao(a, i) || sao(b, i); });
+    let xong = [a, b].reduce(function(ds, x) { return ds.concat(x && Array.isArray(x.robotDaXong) ? x.robotDaXong : []); }, [])
+      .filter(function(x) { return typeof x == 'number' || typeof x == 'string' && x.length <= 40; });
+    if (xong.length) ra.robotDaXong = Array.from(new Set(xong)).slice(0, 50);
+    return ra;
+  }
+
+  function laMaBai(id) { return typeof id == 'string' && id.length <= 120 && RE_ID.test(id); }
+
   // lop: { <khóa>: { ten, lop, cacLanNop: [ngày], tienDo } }. Sửa tại chỗ.
   // Trả về 'moi' | 'capNhat' | 'daCo' (đúng lần nộp này đã có rồi).
   function them(lopHoc, goi) {
@@ -194,5 +209,5 @@
       goi(a.ten).localeCompare(goi(b.ten), 'vi') || a.ten.localeCompare(b.ten, 'vi');
   }
 
-  return { tao: tao, doc: doc, sangMa: sangMa, timMa: timMa, docMa: docMa, khoa: khoa, them: them, tong: tong, soSanhTen: soSanhTen };
+  return { gopBanGhi: gopBanGhi, laMaBai: laMaBai, sachBai: sachBai, tao: tao, doc: doc, sangMa: sangMa, timMa: timMa, docMa: docMa, khoa: khoa, them: them, tong: tong, soSanhTen: soSanhTen };
 });

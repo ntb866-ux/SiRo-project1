@@ -242,3 +242,7 @@ body.sra-xe-mau #sraKhung .sra-chon-robot { display: none; }
   body.sra-che-do.sra-dang-lap-rap .panels #simPanel { left: 0; width: 100%; z-index: 7; background: #fff; border-left: 0; }
   body.sra-dang-lap-rap #sraChia { display: none; }
 }
+
+/* Giáo viên đang xem bài làm của một học sinh (core/xem-bai-lam.js) */
+.sra-xem-bai-lam { margin: 0 0 12px; padding: 10px 12px; border: solid 1px var(--sra-chinh); border-radius: 8px; font-size: 14px; }
+.sra-xem-bai-lam b { display: block; }

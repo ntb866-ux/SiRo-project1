@@ -1,0 +1,52 @@
+name: Máy chủ
+
+# Kiểm tra máy chủ ở mỗi PR; vào master thì đưa lên Cloudflare (bỏ qua nếu repo chưa đặt secret).
+on:
+  pull_request:
+    paths: ['server/**', 'public/san-robot-ao/core/ket-qua.js', '.github/workflows/may-chu.yml']
+  push:
+    branches: [master]
+    paths: ['server/**', 'public/san-robot-ao/core/ket-qua.js', '.github/workflows/may-chu.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: may-chu-${{ github.ref }}
+
+jobs:
+  kiem-tra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/ket-qua/kiem-tra-ket-qua.js
+      - run: npm run kiem-tra
+        working-directory: server
+      - run: docker build -f server/Dockerfile .
+
+  trien-khai:
+    needs: kiem-tra
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      MAT_KHAU_GIAO_VIEN: ${{ secrets.MAT_KHAU_GIAO_VIEN }}
+      KHOA_BI_MAT: ${{ secrets.KHOA_BI_MAT }}
+    defaults:
+      run:
+        working-directory: server
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Đưa lên Cloudflare
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "Chưa đặt CLOUDFLARE_API_TOKEN, bỏ qua."; exit 0; fi
+          npm ci
+          npm run trien-khai

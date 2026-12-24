@@ -50,6 +50,7 @@ footer a { color: var(--chinh); }
 .nut-hang { display: flex; gap: 8px; flex-wrap: wrap; }
 .nut { font: inherit; font-size: 14px; padding: 8px 12px; border-radius: 8px; border: solid 1px var(--vien); background: var(--the); color: var(--chu); cursor: pointer; text-decoration: none; }
 .nut.nguy-hiem { color: var(--nguy); }
+.nut[hidden] { display: none; }
 .nho { margin-top: 12px; }
 
 /* Chọn cách xem và danh sách theo buổi học */

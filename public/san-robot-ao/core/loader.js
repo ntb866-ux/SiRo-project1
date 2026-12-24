@@ -58,6 +58,10 @@
     .then(() => napScript('so-do.js'))
     .then(() => napScript('cam-bien-mau.js'))
     .then(() => napScript('records.js'))
+    .then(() => napScript('ket-qua.js'))
+    .then(() => napScript('may-chu.js'))
+    .then(() => napScript('dong-bo.js'))
+    .then(() => napScript('xem-bai-lam.js'))
     .then(() => napScript('giao-dien.js'))
     .then(() => napScript('danh-sach.js'))
     .then(() => napScript('lo-trinh.js'))
@@ -94,7 +98,7 @@
     .then(() => napScript('ngon-lua.js'))
     .then(() => napScript('khung-san.js'))
     .then(choSanSang)
-    .then(() => SRA.napBai(id))
+    .then(() => SRA.xemBaiLam ? SRA.xemBaiLam.mo(id) : SRA.napBai(id))
     .catch(function(e) {
       console.error('[Sân Robot Ảo]', e);
       let p = document.createElement('div');
