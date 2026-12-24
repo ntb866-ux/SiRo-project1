@@ -66,7 +66,7 @@ def chon_qua_chin():
         'deBai': 'Kho có **năm quả**, trong đó **ba quả chín màu đỏ** bán được ngay. Hãy đưa các quả đỏ xuống **siêu thị** (dải hồng viền đỏ phía dưới). Mỗi quả được **10 điểm**.\n\n'
                  'Quả vàng, xanh lá và xanh dương sẽ được dùng vào việc khác, nên hãy **để yên** tại chỗ. Mỗi lần bấm Chạy, các quả lại **đổi chỗ**.\n\n'
                  '**Số đo**: năm chỗ để quả cách nhau **36 cm**, cách lối đi **50 cm**. Tâm siêu thị cách lối đi **53 cm** về phía dưới. Xe đứng ngay dưới chỗ số 1. Làm xong thì xe dừng ở **ô đích** cuối lối đi, cách chỗ số 5 thêm 36 cm.\n\n'
-                 'Xe có **cánh tay mang lồng**, động cơ cổng **C**: góc **80** là giơ, góc **0** là hạ. Đi tới **24 cm** thì **cảm biến màu** thấy rõ quả, đi thêm **9 cm** thì quả nằm gọn trong lồng. Lúc xuất phát lồng đang hạ. Lồng đang hạ thì vật không chui vào được. Hạ lồng xuống đúng chỗ có vật thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.',
+                 'Xe có **cánh tay mang lồng**, động cơ cổng **C**: góc **80** là giơ, góc **0** là hạ. Tâm lồng ở trước trục bánh **17 cm**. Đi tới **24 cm** thì **cảm biến màu** thấy rõ quả, đi thêm **9 cm** thì quả nằm gọn trong lồng. Lúc xuất phát lồng đang hạ. Lồng đang hạ thì vật không chui vào được. Hạ lồng xuống đúng chỗ có vật thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.',
         'nguyenLi': '**Rẽ nhánh.** Xe làm cùng một việc ở cả năm chỗ: tới gần, nhìn, rồi quyết định. Câu hỏi "có phải màu đỏ không?" chỉ có hai câu trả lời, nên chỉ có hai cách làm tiếp.\n\n'
                     '**Đi bao nhiêu thì về bấy nhiêu.** Tiến rồi lùi cùng một quãng thì **độ dời** bằng 0, xe trở lại đúng chỗ cũ. Hai cách làm tiến vào sâu khác nhau, nên quãng lùi cũng khác nhau.\n\n'
                     '**Vì sao màu báo độ chín?** Quả non có nhiều **diệp lục**, chất này phản xạ ánh sáng lục. Khi chín, diệp lục bị phân huỷ và các sắc tố khác lộ ra hoặc được tạo thêm, ví dụ lycopen ở cà chua phản xạ ánh sáng đỏ. Cảm biến đo phần đỏ, lục, lam dội về để nhận ra điều đó. Màu ở bài này là quy ước, ngoài đời có loại quả chín vẫn xanh.\n\n'
@@ -79,7 +79,7 @@ def chon_qua_chin():
         ],
         'goiY': ba_muc('Làm trọn **một quả** trước. Quả nằm ở phía nào của xe khi xe chạy dọc lối đi? Xe phải nhìn về đâu thì mới thấy màu quả? Quả không đỏ thì xe làm gì?',
                        'Tách việc ở **một chỗ** ra trước, bốn chỗ còn lại làm y như vậy. Xét xong một chỗ, xe phải đứng ở đâu và nhìn về hướng nào thì mới sang chỗ kế tiếp mà không bị lệch?',
-                       'Tới siêu thị mà vẫn 0 điểm? Nhìn kĩ lúc xe rời chỗ quả: quả có đi theo không. Rồi nhìn lúc xe rời siêu thị: quả có ở lại không. Ở mỗi lúc đó lồng phải ở trên cao hay dưới thấp? Chỗ đầu đúng mà chỗ sau sai thì so vị trí xe trước và sau khi xét một chỗ.'),
+                       'Tới siêu thị mà vẫn 0 điểm? Nhìn kĩ lúc xe rời chỗ quả: quả có đi theo không. Rồi nhìn lúc xe rời siêu thị: quả có ở lại không, và nằm **trong** dải hồng hay quá ra ngoài. Ở mỗi lúc đó lồng phải ở trên cao hay dưới thấp? Chỗ đầu đúng mà chỗ sau sai thì so vị trí xe trước và sau khi xét một chỗ.'),
         'thoiGianToiDa': 240,
     }, {
         'tenXe': 'Xe chọn quả: lồng và cảm biến màu',

@@ -224,7 +224,7 @@ def ma_pho():
                  '**00** (số 0): phố có tuyết, đẩy hết tuyết lên **kho tuyết** viền đỏ ở cuối phố. **01, 10, 11** (số 1, 2, 3): phố trơn, đẩy **hai hộp sỏi** ở đầu phố tới đúng **đoạn 1, 2 hoặc 3**.\n\n'
                  'Mỗi phố làm xong được **10 điểm**. Mã đổi sau mỗi lần bấm Chạy. Đừng làm xê dịch ba **thanh rào** giữa các phố.\n\n'
                  '**Số đo**: hai phố cạnh nhau cách **40 cm**. Xe đứng trước phố đầu tiên **40 cm**. Đi **10 cm** thì cảm biến màu dưới mũi nằm trên ô thứ nhất, thêm **10 cm** là ô thứ hai, thêm **20 cm** là ngay trước phố.\n\n'
-                 'Mỗi đoạn phố dài **22 cm**. Từ làn xe đẩy lên **22 cm** thì hộp sỏi vào giữa đoạn 1. Đẩy lên **88 cm** thì tuyết vào kho.',
+                 'Mỗi đoạn phố dài **22 cm**. Từ làn xe đẩy lên **22 cm** thì hộp sỏi vào giữa đoạn 1. Đẩy lên **88 cm** thì tuyết vào kho. Xe đi vào phố tới đâu thì mũi xe đẩy vật phía trước tới đó.',
         'nguyenLi': '**Số nhị phân** chỉ có hai chữ số 0 và 1, hợp với những thứ có hai trạng thái như đen và trắng. Chữ số bên trái có giá trị gấp đôi chữ số bên phải: 10 trong hệ nhị phân là 1 × 2 + 0 = **2**.\n\n'
                     '**Đọc từng chữ số.** Đọc thêm một chữ số thì phần đã đọc dịch sang trái một hàng. Trong hệ thập phân, đọc 3 rồi đọc 5 thì số 3 thành 30, được 35. Trong hệ nhị phân, mỗi hàng chỉ gấp **đôi** hàng bên phải.\n\n'
                     '**Từ số thành quãng đường.** Các đoạn phố dài bằng nhau, nên quãng đẩy **tỉ lệ thuận** với số của đoạn. Kho tuyết nằm ngay sau đoạn cuối cùng. Nếu đánh số tiếp thì nó là đoạn mấy?\n\n'
