@@ -398,8 +398,8 @@
     }
   },
   "diemSo": [],
-  "deBai": "Kho hàng vừa nhận một đơn. **Thẻ màu** trên vạch cho biết **mã** của kiện cần lấy: **đỏ** là 1, **xanh lá** là 2, **xanh dương** là 3, **vàng** là 4. Mỗi lần bấm Chạy, mã lại đổi.\n\nHãy **đọc thẻ**, chạy theo **vạch đen** tới **ngã rẽ có số bằng mã**, rẽ lên lấy kiện hàng, rồi theo vạch đưa nó tới **trạm trung chuyển** (ô xanh lá nhạt).\n\nĐúng kiện tới trạm được **40 điểm**, nhầm kiện bị **trừ 40 điểm**. Mỗi kiện khác còn trên kệ được **10 điểm**.\n\n**Số đo**: đi tới **14 cm** thì cảm biến màu dưới gầm nằm trên thẻ, đi thêm **14 cm** là ra khỏi thẻ. Có bốn ngã rẽ, thêm vạch ngang trước trạm là **năm vạch ngang**. Kiện hàng cách ngã rẽ **45 cm** về bên trái.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Hai **mắt dò line** nằm hai bên vạch, ở trước trục bánh **7 cm**.",
-  "nguyenLi": "**Mã là một con số, con số là một vị trí.** Đổi màu thẻ thành số *mã*, rồi đếm đủ *mã* vạch ngang là tới nơi. Bưu điện cũng làm vậy: mã bưu chính là con số, máy đọc số rồi gạt thư vào đúng ngăn.\n\n**Tổng không đổi.** Cả đường có 5 vạch ngang. Lấy hàng ở vạch thứ *mã* thì còn **5 − mã** vạch nữa là tới trạm. Vì mã + (5 − mã) = 5, một chương trình đúng cho cả bốn mã.\n\n**Hai mắt, ba tình huống.** Vạch đen hấp thụ ánh sáng nên mắt nào ở trên vạch thì đo được số nhỏ. Mắt trái tối: xe lệch phải, lái sang trái. Mắt phải tối: lái sang phải. **Cả hai cùng tối**: đang ở vạch ngang, đếm thêm một.\n\n**Vì sao đi thêm 7 cm sau mỗi vạch?** Mắt nằm trước trục bánh 7 cm. Đi thêm 7 cm thì trục bánh tới đúng ngã rẽ, quay 90° là nhìn thẳng vào nhánh. Bước này cũng đưa mắt ra khỏi vạch ngang để không đếm một vạch hai lần.\n\nNói với học sinh: bạn đi thang bộ tìm lớp ở tầng 3. Bạn không cần biết mỗi tầng cao bao nhiêu mét, chỉ cần đếm đủ số tầng.",
+  "deBai": "Kho hàng vừa nhận một đơn. **Thẻ màu** trên vạch cho biết **mã** của kiện cần lấy: **đỏ** là 1, **xanh lá** là 2, **xanh dương** là 3, **vàng** là 4. Mỗi lần bấm Chạy, mã lại đổi.\n\nHãy **đọc thẻ**, chạy theo **vạch đen** tới **ngã rẽ có số bằng mã**, rẽ lên lấy kiện hàng, rồi theo vạch đưa nó tới **trạm trung chuyển** (ô xanh lá nhạt).\n\nĐúng kiện tới trạm được **40 điểm**, nhầm kiện bị **trừ 40 điểm**. Mỗi kiện khác còn trên kệ được **10 điểm**.\n\n**Số đo**: lúc xuất phát xe **chưa** ở trên thẻ, đi tới **14 cm** thì cảm biến màu dưới gầm mới nằm trên thẻ, đi thêm **14 cm** là ra khỏi thẻ. Có bốn ngã rẽ, thêm vạch ngang trước trạm là **năm vạch ngang**. Kiện hàng cách ngã rẽ **45 cm** về bên trái, tính từ trục bánh xe.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Lồng úp từ trên xuống: **hạ** thì vật bị nhốt trong lồng và đi theo xe, **giơ** thì vật được thả ra. Hai **mắt dò line** nằm hai bên vạch, ở trước trục bánh **7 cm**. Khối đo độ sáng cho bạn chọn mắt trái hoặc mắt phải: mắt nằm trên vạch đen thì số đo **dưới 50**.",
+  "nguyenLi": "**Mã là một con số, con số là một vị trí.** Đổi màu thành số thì xe biết phải tìm ngã rẽ thứ mấy. Bưu điện cũng làm vậy: mã bưu chính là con số, máy đọc số rồi gạt thư vào đúng ngăn.\n\n**Tổng không đổi.** Số vạch đã qua cộng số vạch còn lại luôn bằng số vạch của cả đường. Lấy hàng ở ngã rẽ gần thì đoạn sau dài, lấy ở ngã rẽ xa thì đoạn sau ngắn.\n\n**Hai mắt, ba tình huống.** Vạch đen hấp thụ ánh sáng nên mắt nào ở trên vạch thì đo được số nhỏ. Một mắt tối cho biết xe đang lệch về một phía so với vạch. **Cả hai cùng tối** thì không thể là lệch, đó là lúc xe gặp vạch nằm ngang.\n\n**Mắt tới trước, bánh tới sau.** Mắt dò line nằm trước trục bánh, nên lúc mắt thấy vạch ngang thì trục bánh chưa tới ngã rẽ. Xe quay quanh trục bánh, quay sớm là lệch khỏi nhánh. Mắt còn nằm trên vạch ngang mà đếm tiếp thì một vạch bị đếm hai lần.\n\nNói với học sinh: bạn đi thang bộ tìm lớp ở tầng 3. Bạn không cần biết mỗi tầng cao bao nhiêu mét, chỉ cần đếm đủ số tầng.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -446,18 +446,14 @@
     }
   ],
   "goiY": [
-    "Chia thành bốn việc: đọc mã, tới ngã rẽ, lấy hàng, tới trạm. Hai việc nào giống nhau?",
+    "Đi dọc hành lang tìm lớp thứ ba bên trái. Bạn đếm gì? Vào lớp lấy đồ rồi đi tiếp tới cuối hành lang, bạn còn đếm bao nhiêu nữa?",
     {
-      "noiDung": "Đọc mã: đi 14, dùng các khối nếu để đặt **mã** = 1, 2, 3 hoặc 4, rồi đi thêm 14 cho mắt ra khỏi thẻ.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Khối tự tạo **qua vạch (n)**: lặp n lần { lặp cho đến khi sáng trái < 50 **và** sáng phải < 50: dò line; dừng; đi 7 }. Dò line: trái tối thì chạy bánh −10, 40; phải tối thì 40, −10; không thì 35, 35.",
+      "noiDung": "Có bốn việc: xem thẻ, tới ngã rẽ, lấy hàng, tới trạm. Hai trong bốn việc giống hệt nhau, chỉ khác **một con số**. Đó là hai việc nào? Con số ở việc sau liên quan thế nào với con số ở việc trước?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Giơ lồng, đọc mã, **qua vạch (mã)**, quay trái 90, đi 28, hạ lồng, lùi 28, quay phải 90, **qua vạch (5 − mã)**, giơ lồng, lùi 25.",
-      "moSauLanThu": 3
+      "noiDung": "Xe đứng im sau khi xem thẻ: xem bảng biến, mã có bằng 0 không? Nếu có thì xe đã nhìn khi chưa ở trên thẻ. Xe dừng sớm một ngã rẽ: một vạch ngang đang bị đếm hai lần. Xe quay rồi mà không thẳng vào nhánh: lúc quay, thứ nằm trên ngã rẽ là mắt hay trục bánh?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 150,

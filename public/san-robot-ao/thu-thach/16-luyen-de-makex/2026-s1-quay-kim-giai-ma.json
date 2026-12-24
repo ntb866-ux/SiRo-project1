@@ -198,8 +198,8 @@
     "quayThan",
     "thoiGian"
   ],
-  "deBai": "Trạm thu tín hiệu có một **kim cam** quay quanh trục ở tâm sân, lúc đầu chỉ **0°** (hướng lên trên). Xe đang đứng trên một **thẻ màu**. Hãy đọc thẻ rồi đẩy kim quay **theo chiều kim đồng hồ** tới đúng góc:\n\n**đỏ** là **90°**, **xanh lá** là **180°**, **xanh dương** là **270°**. Mỗi lần bấm Chạy, thẻ lại **đổi màu**.\n\n**Số đo**: đi thẳng **20 cm** thì mũi xe **vừa chạm** kim. Lúc đó xe nằm trên **vòng tròn vàng** bán kính **22 cm** và hướng xe **tiếp xúc** với vòng tròn. Chạy tiếp theo vòng tròn thì mũi xe đẩy kim quay theo.\n\nHai bánh xe cách nhau **11,4 cm**, xe chạy vòng về bên phải. Bánh nào phải chạy nhanh hơn, và nhanh gấp mấy lần?\n\nKim chỉ được lệch khoảng **10°**. Đẩy xong nhớ **lùi xe ra** để không chạm kim.",
-  "nguyenLi": "**Hai bánh đi hai vòng tròn đồng tâm.** Xe chạy trên vòng bán kính 22 cm. Bánh trái ở phía ngoài đi vòng bán kính 22 + 5,7 = 27,7 cm. Bánh phải ở phía trong đi vòng bán kính 22 − 5,7 = 16,3 cm. Hai bánh đi hết vòng trong cùng thời gian, nên tốc độ tỉ lệ với bán kính: 27,7 : 16,3 = **1,7**. Đặt bánh trái 34 %, bánh phải 20 % là đúng tỉ số đó.\n\n**Xe quay bao nhiêu, kim quay bấy nhiêu.** Trên đường tròn, hướng xe luôn vuông góc với bán kính (**tiếp tuyến**). Bán kính quay 90° thì hướng xe cũng quay 90°. Vì vậy con quay hồi chuyển trên xe đo được luôn góc của kim, dù xe không nhìn thấy kim.\n\n**Quán tính.** Ra lệnh dừng rồi, kim và xe còn trôi thêm một chút. Muốn dừng ở 90° thì ra lệnh sớm vài độ.\n\n**Độ dài cung** xe đi: π × 22 × góc : 180. Góc 90° là 34,6 cm, góc 270° là 103,7 cm.\n\nNói với học sinh: hai bạn nắm tay đi vòng quanh cột cờ. Bạn phía ngoài phải bước nhanh hơn thì hai người mới thẳng hàng.",
+  "deBai": "Trạm thu tín hiệu có một **kim cam** quay quanh trục ở tâm sân, lúc đầu chỉ **0°** (hướng lên trên). Xe đang đứng trên một **thẻ màu**, cảm biến dưới gầm đọc được màu **trước khi** xe rời thẻ. Hãy đọc thẻ rồi đẩy kim quay **theo chiều kim đồng hồ** tới đúng góc:\n\n**đỏ** là **90°**, **xanh lá** là **180°**, **xanh dương** là **270°**. Mỗi lần bấm Chạy, thẻ lại **đổi màu**.\n\n**Số đo**: đi thẳng **20 cm** thì mũi xe **vừa chạm** kim. Lúc đó xe nằm trên **vòng tròn vàng** bán kính **22 cm** và hướng xe **tiếp xúc** với vòng tròn. Chạy tiếp theo vòng tròn thì mũi xe đẩy kim quay theo.\n\nHai bánh xe cách nhau **11,4 cm**, trục bánh ở giữa đi đúng trên vòng tròn vàng, xe chạy vòng về bên phải. Tính ra giấy trước: mỗi bánh đi vòng tròn bán kính bao nhiêu? Bánh nào phải chạy nhanh hơn, và nhanh gấp mấy lần?\n\nKim chỉ được lệch khoảng **10°**. Đẩy xong nhớ **lùi xe ra** để không chạm kim.",
+  "nguyenLi": "**Hai bánh đi hai vòng tròn đồng tâm.** Xe chạy trên vòng bán kính 22 cm. Bánh ở phía ngoài đi vòng lớn hơn, bánh ở phía trong đi vòng nhỏ hơn, mỗi bánh lệch khỏi vòng 22 cm đúng nửa khoảng cách hai bánh. Hai bánh đi hết vòng trong cùng thời gian, nên tốc độ của chúng **tỉ lệ với bán kính**.\n\n**Xe quay bao nhiêu, kim quay bấy nhiêu.** Trên đường tròn, hướng xe luôn vuông góc với bán kính (**tiếp tuyến**). Bán kính quay 90° thì hướng xe cũng quay 90°. Vì vậy biết xe đã quay bao nhiêu độ là biết góc của kim, dù xe không nhìn thấy kim.\n\n**Quán tính.** Ra lệnh dừng rồi, kim và xe còn trôi thêm một chút. Đoạn trôi này gần như không đổi, nên đo được và bù được.\n\n**Độ dài cung** xe đi: π × 22 × góc : 180. Góc 90° là 34,6 cm, góc 270° là 103,7 cm.\n\nNói với học sinh: hai bạn nắm tay đi vòng quanh cột cờ. Bạn phía ngoài phải bước nhanh hơn thì hai người mới thẳng hàng.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -252,18 +252,14 @@
     }
   ],
   "goiY": [
-    "Có hai việc: đổi màu thẻ thành một góc, rồi quay kim tới góc đó. Làm việc thứ hai trước với góc 90°.",
+    "Hai bạn nắm tay nhau đi vòng quanh cột cờ. Ai phải bước nhanh hơn? Nếu hai người bước nhanh bằng nhau thì chuyện gì xảy ra?",
     {
-      "noiDung": "Đi 20, đặt lại góc quay về 0, cho bánh trái chạy **34 %**, bánh phải **20 %**. Xe chạy vòng và đẩy kim. Khi nào thì dừng?",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Dùng khối **chờ đến khi góc quay > góc − 5**, rồi dừng, rồi lùi 15.",
+      "noiDung": "Tách làm hai việc: biến màu thẻ thành một **góc cần quay**, và đẩy kim tới góc đó. Trong lúc chạy vòng, robot không nhìn thấy kim. Vậy nó canh con số nào **của chính mình** để biết kim đã tới đâu?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đầu chương trình: nếu thấy đỏ thì đặt **góc** = 90; không thì nếu thấy xanh lá, đặt góc = 180; không thì góc = 270.",
-      "moSauLanThu": 3
+      "noiDung": "Xe cắt vào trong hoặc văng ra ngoài vòng vàng: tỉ số tốc độ hai bánh chưa đúng, so lại với tỉ số hai bán kính. Kim luôn quá góc vài độ: đó là đoạn trôi thêm, đo xem quá bao nhiêu rồi bù. Màu nào cũng dừng cùng một góc: xe đọc thẻ lúc còn ở trên thẻ hay lúc đã đi khỏi?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

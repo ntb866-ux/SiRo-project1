@@ -519,8 +519,8 @@
     "mauGiua",
     "thoiGian"
   ],
-  "deBai": "Ba **gói tin** phải về đúng **hộp thư** số 0, 1, 2, 3 ở hàng dưới. Màu của gói cho biết địa chỉ, nhưng người gửi đã **mã hóa** để kẻ gian không đọc được. Mỗi gói đúng hộp được **20 điểm**.\n\n**Bảng màu và số**: đỏ = **0**, vàng = **1**, xanh lá = **2**, xanh dương = **3**.\n\n**Cách người gửi mã hóa**: lấy số hộp thư **cộng** với số của **thẻ khóa**. Quá 3 thì quay lại từ 0, giống kim đồng hồ chỉ có bốn số. Ví dụ thẻ khóa là 2, hộp thư là 3: đếm thêm hai bước 3 → 0 → **1**, nên gói mang màu vàng.\n\nBạn phải làm **ngược lại** để tìm hộp thư. Mỗi lần bấm Chạy, thẻ khóa và các gói lại **đổi màu**.\n\n**Số đo**: các cột cách nhau **40 cm**. Xe đứng ở lối giữa, ngay cột 0, trước mặt là **thẻ khóa** (thẻ gắn chặt, không mang đi). Hàng gói cách lối giữa **50 cm** về phía trước, hàng hộp thư cách **50 cm** về phía sau.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Đi tới **24 cm** thì cảm biến màu thấy rõ màu, đi thêm **9 cm** thì gói nằm gọn trong lồng.",
-  "nguyenLi": "**Mã dịch chuyển.** Cộng cùng một số khóa vào mọi địa chỉ là cách mã hóa mang tên Caesar, vị tướng La Mã dịch mỗi chữ cái đi 3 chỗ. Muốn giải mã thì làm phép tính ngược: **trừ** khóa.\n\n**Phép tính trên đồng hồ.** Chỉ có bốn số 0, 1, 2, 3 xếp thành vòng tròn. Trừ mà ra số âm thì cộng thêm 4, tức là đi đủ một vòng. Ví dụ màu vàng (1), khóa 2: 1 − 2 = −1, thêm 4 được **3**. Toán học gọi đây là phép tính **theo môđun 4**. Đồng hồ treo tường tính theo môđun 12: 10 giờ thêm 5 tiếng là 3 giờ.\n\n**Mã này có an toàn không?** Không. Chỉ có 4 khóa nên kẻ gian thử hết trong chốc lát. Mã trên điện thoại ngày nay có số khóa nhiều tới mức mọi máy tính cộng lại cũng không thử hết được.\n\n**Cảm biến màu** chiếu ánh sáng trắng rồi đo phần đỏ, lục, lam dội về. Chương trình đổi màu thành số, từ đó về sau chỉ làm toán.\n\nNói với học sinh: hai bạn hẹn nhau \"cứ nói giờ thì cộng thêm 2\". Nghe \"7 giờ\", bạn tự trừ 2 là biết 5 giờ, còn người nghe lén thì tới muộn.",
+  "deBai": "Ba **gói tin** phải về đúng **hộp thư** số 0, 1, 2, 3 ở hàng dưới. Màu của gói cho biết địa chỉ, nhưng người gửi đã **mã hóa** để kẻ gian không đọc được. Mỗi gói đúng hộp được **20 điểm**.\n\n**Bảng màu và số**: đỏ = **0**, vàng = **1**, xanh lá = **2**, xanh dương = **3**.\n\n**Cách người gửi mã hóa**: lấy số hộp thư **cộng** với số của **thẻ khóa**. Quá 3 thì quay lại từ 0, giống kim đồng hồ chỉ có bốn số. Ví dụ thẻ khóa là 2, hộp thư là 3: đếm thêm hai bước 3 → 0 → **1**, nên gói mang màu vàng.\n\nXe chỉ thấy màu gói và màu thẻ khóa. Bạn phải đi **ngược lại** cách mã hóa để tìm ra số hộp thư. Mỗi lần bấm Chạy, thẻ khóa và các gói lại **đổi màu**.\n\n**Số đo**: các cột cách nhau **40 cm**. Xe đứng ở lối giữa, ngay cột 0, trước mặt là **thẻ khóa** (thẻ gắn chặt, không mang đi). Cột 0 ở ngoài cùng bên trái, ba gói nằm ở cột 1, 2, 3 bên phải xe. Hàng gói cách lối giữa **50 cm** về phía trước, hàng hộp thư cách **50 cm** về phía sau, đủ bốn cột 0, 1, 2, 3.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Lồng úp từ trên xuống: **hạ** thì vật bị nhốt trong lồng và đi theo xe, **giơ** thì vật được thả ra. Từ lối giữa đi tới **24 cm** thì cảm biến màu thấy rõ màu (đọc gói cũng đứng cách như đọc thẻ khóa), đi thêm **9 cm** thì gói nằm gọn trong lồng.",
+  "nguyenLi": "**Mã dịch chuyển.** Cộng cùng một số khóa vào mọi địa chỉ là cách mã hóa mang tên Caesar, vị tướng La Mã dịch mỗi chữ cái đi 3 chỗ. Muốn giải mã thì làm phép tính ngược với phép tính lúc mã hóa.\n\n**Phép tính trên đồng hồ.** Chỉ có bốn số 0, 1, 2, 3 xếp thành vòng tròn. Đi lùi qua số 0 thì gặp số 3, giống kim đồng hồ quay ngược. Đi đủ một vòng bốn bước thì trở lại đúng số cũ. Toán học gọi đây là phép tính **theo môđun 4**. Đồng hồ treo tường tính theo môđun 12: 10 giờ thêm 5 tiếng là 3 giờ.\n\n**Mã này có an toàn không?** Không. Chỉ có 4 khóa nên kẻ gian thử hết trong chốc lát. Mã trên điện thoại ngày nay có số khóa nhiều tới mức mọi máy tính cộng lại cũng không thử hết được.\n\n**Cảm biến màu** chiếu ánh sáng trắng rồi đo phần đỏ, lục, lam dội về. Chương trình đổi màu thành số, từ đó về sau chỉ làm toán.\n\nNói với học sinh: hai bạn hẹn nhau \"cứ nói giờ thì cộng thêm 2\". Nghe \"7 giờ\", bạn biết ngay giờ thật là mấy, còn người nghe lén thì tới muộn.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -574,18 +574,14 @@
     }
   ],
   "goiY": [
-    "Làm ra giấy trước. Khóa là xanh lá (2), gói màu xanh dương (3): hộp thư số mấy? Gói màu đỏ (0) thì sao?",
+    "Vẽ mặt đồng hồ chỉ có bốn số 0, 1, 2, 3. Thẻ khóa là 2, hộp thư là 3: đặt bút ở 3 rồi đi theo người gửi, bút dừng ở đâu? Giờ che số 3 đi, làm sao từ chỗ đó tìm lại được nó?",
     {
-      "noiDung": "Đọc màu thành số là việc phải làm **bốn lần** (thẻ khóa và ba gói). Tạo khối riêng **đọc số** gồm các khối nếu, kết quả cất vào biến **số**.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Đi 24, đọc số, đặt **khóa** = số, lùi 24. Với mỗi gói: đặt **hộp** = số − khóa, **nếu hộp < 0 thì tăng hộp thêm 4**.",
+      "noiDung": "Robot phải nhớ khóa suốt cả ba chuyến, còn số của gói thì mỗi chuyến một khác. Tính ra giấy bảng: khóa 2, gói 0, 1, 2, 3 thì về hộp nào? Có trường hợp nào phép tính ra số không có trên đồng hồ không? Lúc đó xử lí sao?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Lấy gói: đi 24, đọc số, đi 9, hạ lồng, lùi 33. Đặt gói: phải 180, đi 36, giơ lồng, lùi 36, phải 180. Khối **tới cột (n)**: phải 90, đi 40 × (n − ô), trái 90, đặt ô = n.",
-      "moSauLanThu": 3
+      "noiDung": "Gói thì đúng hộp, gói thì sai: ghi lại khóa và màu của gói sai, tính tay rồi so với số trên bảng biến. Xe đi về phía cột không có: con số tính ra đang nhỏ hơn 0. Tính đúng mà xe đi sai cột: xe có biết **mình đang đứng ở cột nào** sau khi vừa thả gói trước không?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 260

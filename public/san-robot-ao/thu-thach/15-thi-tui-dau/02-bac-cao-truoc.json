@@ -308,8 +308,8 @@
     "thoiGian",
     "quayThan"
   ],
-  "deBai": "Bốn bậc cho số điểm khác nhau: bậc 1 được **3**, bậc 2 được **6**, bậc 3 được **12**, bậc 4 được **16** điểm. Xe chỉ có **75 giây**, không đủ để đặt cả bốn bậc. Bạn chọn đặt bậc nào trước?\n\n**Luật**: mỗi chuyến một túi, mỗi bậc chỉ đủ chỗ cho **một túi**. Bậc 4 (vàng) chỉ nhận **túi vàng**. Túi đầu tiên ở vùng nạp là túi vàng, các túi sau đều đỏ. Túi vàng đặt bậc nào cũng có điểm.\n\n**Số đo**: xe ở giữa sân, nhìn xuống vùng nạp. Vùng nạp và cả bốn bậc đều cách như nhau: đi tới **20 cm** là nam châm ở đúng chỗ. Từ hướng vùng nạp, quay phải **100°** là nhìn thấy bậc 1, mỗi bậc kế tiếp thêm **40°**.\n\nNam châm ở trước trục bánh xe **15 cm**. **Động cơ C** nâng hạ nam châm: **360°** là chạm nắp túi nằm trên sàn, **850°** là cao nhất. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả. Muốn đặt lên bậc 1, C dừng ở **470°**. Mỗi bậc kế tiếp cao thêm 0,8 cm, tức là thêm **115°**.\n\nHãy viết hai công thức: quay bao nhiêu độ và nâng tới góc nào để tới **bậc n**?",
-  "nguyenLi": "**Khi thiếu thời gian, thứ tự quyết định điểm số.** Mỗi chuyến tốn gần như bằng nhau, khoảng 20 giây, nên 75 giây chỉ đủ ba chuyến. Đi từ thấp lên: 3 + 6 + 12 = **21**. Đi từ cao xuống: 16 + 12 + 6 = **34**. Khi các việc tốn thời gian như nhau, hãy làm việc nhiều điểm nhất trước. Cách chọn đó gọi là **thuật toán tham lam**, và ở đây nó cho kết quả tốt nhất.\n\n**Hai hàm bậc nhất của cùng một biến.** Góc quay = 60 + 40 × n. Góc của động cơ C = 355 + 115 × n. Thử với n = 1: 100° và 470°. Chỉ cần đổi n là xe biết cả hướng lẫn độ cao.\n\n**115° là 0,8 cm vì sao?** Bánh răng quay một vòng 360° đẩy thanh trượt lên 2,51 cm. Vậy 0,8 cm ứng với 360 × 0,8 : 2,51 ≈ 115°.\n\n**Đặt càng cao càng tốn công.** Đưa túi 30 g lên thêm 3,1 cm cần công A = P × h ≈ 0,3 N × 0,031 m ≈ **0,009 J**. Phần công đó thành **thế năng** của túi.\n\nNói với học sinh: còn 15 phút là nộp bài mà còn ba câu 3 điểm, 2 điểm và 1 điểm, câu nào cũng làm mất 7 phút. Bạn làm câu nào trước?",
+  "deBai": "Bốn bậc cho số điểm khác nhau: bậc 1 được **3**, bậc 2 được **6**, bậc 3 được **12**, bậc 4 được **16** điểm. Xe chỉ có **75 giây**, không đủ để đặt cả bốn bậc. Bạn chọn đặt bậc nào trước?\n\n**Luật**: mỗi chuyến một túi, mỗi bậc chỉ đủ chỗ cho **một túi**. Bậc 4 (vàng) chỉ nhận **túi vàng**. Túi đầu tiên ở vùng nạp là túi vàng, các túi sau đều đỏ. Túi vàng đặt bậc nào cũng có điểm.\n\n**Số đo**: xe ở giữa sân, nhìn xuống vùng nạp. Vùng nạp và cả bốn bậc đều cách như nhau: đi tới **20 cm** là nam châm ở đúng chỗ. Khi xe đang nhìn vào vùng nạp, quay phải **100°** là nhìn thấy bậc 1, mỗi bậc kế tiếp thêm **40°**.\n\nNam châm ở trước trục bánh xe **15 cm**. **Động cơ C** nâng hạ nam châm: **360°** là chạm nắp túi nằm trên sàn, **850°** là cao nhất. **Nam châm** ở cổng D: bật thì hút, tắt thì nhả. Lúc bắt đầu, nam châm đang ở **thấp**. Để nguyên vậy mà đi tới thì nó húc đổ túi. Bậc càng cao thì túi càng phải được đưa lên cao **trước khi** tới gần. Muốn đặt lên bậc 1, C dừng ở **470°**. Mỗi bậc kế tiếp cao thêm 0,8 cm, tức là thêm **115°**.\n\nTính ra giấy trước: muốn tới **bậc n** thì xe quay bao nhiêu độ, và C dừng ở góc nào? Bạn sẽ dùng hai cách tính đó trong chương trình.",
+  "nguyenLi": "**Khi thiếu thời gian, thứ tự quyết định điểm số.** Mỗi chuyến tốn gần như bằng nhau, nên số chuyến làm được là cố định. Lúc đó tổng điểm chỉ còn phụ thuộc vào việc bạn chọn bậc nào. Khi các việc tốn thời gian như nhau, hãy làm việc nhiều điểm nhất trước. Cách chọn đó gọi là **thuật toán tham lam**, và ở đây nó cho kết quả tốt nhất.\n\n**Hai hàm bậc nhất của cùng một biến.** Cứ lên một bậc thì góc quay tăng thêm cùng một lượng, độ cao cũng tăng thêm cùng một lượng. Vì vậy cả hai đều là **hàm bậc nhất** của số bậc n: biết n là xe biết cả hướng lẫn độ cao. Viết công thức xong, thử với n = 1 xem có ra số của đề không.\n\n**115° là 0,8 cm vì sao?** Bánh răng quay một vòng 360° đẩy thanh trượt lên 2,51 cm. Vậy 0,8 cm ứng với 360 × 0,8 : 2,51 ≈ 115°.\n\n**Đặt càng cao càng tốn công.** Đưa túi 30 g lên thêm 3,1 cm cần công A = P × h ≈ 0,3 N × 0,031 m ≈ **0,009 J**. Phần công đó thành **thế năng** của túi.\n\nNói với học sinh: còn 15 phút là nộp bài mà còn ba câu 3 điểm, 2 điểm và 1 điểm, câu nào cũng làm mất 7 phút. Bạn làm câu nào trước?",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -358,18 +358,14 @@
     }
   ],
   "goiY": [
-    "Bấm giờ một chuyến. 75 giây được mấy chuyến? Với chừng đó chuyến, bạn chọn những bậc nào?",
+    "Có 15 phút để nhặt bóng vào giỏ, mỗi chuyến một quả, mỗi quả một số điểm khác nhau. Bạn nhặt quả nào trước? Với bài này, bấm giờ một chuyến xem 75 giây được mấy chuyến.",
     {
-      "noiDung": "Lấy túi: C tới 500, đi 20, C tới 360, D 100 %, C tới **850**, lùi 20. Phải nâng cao hơn mọi bậc rồi mới tới gần bậc.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Đặt túi vàng lên bậc 4: quay phải **220**, đi 20, C tới **815**, dừng D, chờ 0,3 giây, C tới 850, lùi 20, quay trái 220.",
+      "noiDung": "Hai chuyến khác nhau ở **hướng quay** và **độ cao lúc đặt**. Cả hai đều suy ra được từ số thứ tự của bậc. Lập bảng bốn dòng: bậc, góc quay, góc động cơ C. Từ dòng này xuống dòng kế, mỗi cột đổi bao nhiêu?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đặt biến **bậc** = 4. **Lặp 3 lần**: thay 220 bằng **60 + 40 × bậc**, thay 815 bằng **355 + 115 × bậc**, cuối vòng tăng bậc thêm **−1**.",
-      "moSauLanThu": 3
+      "noiDung": "Túi húc vào thành bậc: nó chưa đủ cao khi xe tới gần. Xe quay sai bậc từ chuyến hai: đặt xong, xe đã quay về nhìn đúng vùng nạp chưa? Bậc 4 không có điểm: túi nào ở vùng nạp là túi vàng, và bạn mang nó đi ở chuyến thứ mấy?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90,
