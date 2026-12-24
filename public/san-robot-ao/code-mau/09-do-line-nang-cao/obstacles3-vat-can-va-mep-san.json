@@ -555,9 +555,13 @@
       ]
     ],
     [
+      "di",
+      6
+    ],
+    [
       "dung"
     ]
   ],
-  "giaiThichCode": "Vòng lặp chính bám vạch bằng ba mắt cho tới khi cả ba mắt cùng thấy sáng (hết đường). Siêu âm đo dưới 15 cm thì vòng qua hộp hình chữ U, thử bên phải trước: đi ngang 25 cm, rồi đi thẳng từng đoạn 2 cm tới 60 cm. Đang đi mà có mắt thấy tối thì đó là mép sàn (chỗ này không có vạch): lùi về, sang bên kia (biến **bên** đổi dấu) rồi thử lại. Qua hộp rồi thì quay về phía đường, chạy tới khi mắt giữa thấy vạch, đi thêm 12 cm cho trục bánh nằm trên vạch và quay lại hướng cũ. Cả ba mắt cùng sáng thì xe ngoái phải 15°, trái 30° tìm vạch; không thấy mới là hết đường và dừng.",
+  "giaiThichCode": "Vòng lặp chính bám vạch bằng ba mắt cho tới khi cả ba mắt cùng thấy sáng (hết đường). Siêu âm đo dưới 15 cm thì vòng qua hộp hình chữ U, thử bên phải trước: đi ngang 25 cm, rồi đi thẳng từng đoạn 2 cm tới 60 cm. Đang đi mà có mắt thấy tối thì đó là mép sàn (chỗ này không có vạch): lùi về, sang bên kia (biến **bên** đổi dấu) rồi thử lại. Qua hộp rồi thì quay về phía đường, chạy tới khi mắt giữa thấy vạch, đi thêm 12 cm cho trục bánh nằm trên vạch và quay lại hướng cũ. Cả ba mắt cùng sáng thì xe ngoái phải 15°, trái 30° tìm vạch; không thấy mới là hết đường, đi thêm 6 cm vào sâu trong ô vàng rồi dừng.",
   "sao": 3
 }

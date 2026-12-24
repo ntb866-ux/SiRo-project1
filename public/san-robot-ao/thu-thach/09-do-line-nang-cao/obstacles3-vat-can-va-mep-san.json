@@ -876,7 +876,7 @@
       "moSauLanThu": 1
     },
     {
-      "noiDung": "Lời giải: **lặp cho đến khi** cả ba mắt > 65 { **nếu** khoảng cách < 15 **thì** [vòng qua hộp] **không thì** [bám vạch] }; **dừng lại**. Vòng qua hộp: dùng biến **bên** (1 = phải, -1 = trái) và biến **xong**. Lặp đến khi xong = 1: quay về phía **bên** 90°, đi 25 cm, quay ngược 90°; đặt **d** = 0; lặp đến khi d ≥ 60 hoặc có mắt < 65 { đi 2 cm; d tăng 2 }; nếu d ≥ 60 thì xong = 1, không thì lùi d cm, quay về phía đường, đi 25 cm, quay lại hướng cũ, đổi **bên** = -**bên**. Xong thì quay về phía đường, chạy tới khi mắt giữa < 65, đi 12 cm, quay lại hướng cũ. Cả ba mắt cùng sáng thì chưa chắc đã hết đường: quay phải 15° xem lại, rồi quay trái 30° xem lại; vẫn sáng hết mới dừng.",
+      "noiDung": "Lời giải: **lặp cho đến khi** cả ba mắt > 65 { **nếu** khoảng cách < 15 **thì** [vòng qua hộp] **không thì** [bám vạch] }; đi tới 6 cm; **dừng lại**. Vòng qua hộp: dùng biến **bên** (1 = phải, -1 = trái) và biến **xong**. Lặp đến khi xong = 1: quay về phía **bên** 90°, đi 25 cm, quay ngược 90°; đặt **d** = 0; lặp đến khi d ≥ 60 hoặc có mắt < 65 { đi 2 cm; d tăng 2 }; nếu d ≥ 60 thì xong = 1, không thì lùi d cm, quay về phía đường, đi 25 cm, quay lại hướng cũ, đổi **bên** = -**bên**. Xong thì quay về phía đường, chạy tới khi mắt giữa < 65, đi 12 cm, quay lại hướng cũ. Cả ba mắt cùng sáng thì chưa chắc đã hết đường: quay phải 15° xem lại, rồi quay trái 30° xem lại; vẫn sáng hết mới là hết đường, đi thêm 6 cm vào sâu trong ô vàng rồi dừng.",
       "moSauLanThu": 2
     }
   ],
