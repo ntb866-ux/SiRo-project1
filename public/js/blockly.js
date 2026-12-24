@@ -55,7 +55,7 @@ var blockly = new function() {
 
   // Load toolbox
   this.loadToolBox = function() {
-    return fetch('toolbox.xml?v=b53ac963')
+    return fetch('toolbox.xml?v=b53ac964')
       .then(response => response.text())
       .then(function(response) {
         response = i18n.replace(response);

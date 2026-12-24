@@ -43,11 +43,21 @@
     return xml;
   }
 
+  // "Chạy động cơ cổng D" mà cổng D của xe là nam châm thì nêu khối nam châm (hút / đẩy / tắt)
+  function doiNamCham(k) {
+    let loai = k.getAttribute('type'), cong = (oCua(k, 'port') || {}).textContent;
+    if (loai != 'run_motor' && loai != 'stop_motor' || sanRobotAo.loaiDongCo(cong) != 'namCham') return k;
+    let so = k.querySelector('value[name="speed"] field[name="NUM"]');
+    let viec = loai == 'stop_motor' || (so && Number(so.textContent) == 0) ? 'TAT' : so && Number(so.textContent) < 0 ? 'DAY' : 'HUT';
+    return Blockly.utils.xml.textToDom('<xml><block type="sra_nam_cham"><field name="CONG">' + cong + '</field><field name="VIEC">' + viec + '</field></block></xml>').firstElementChild;
+  }
+
   // Các khối của chương trình, mỗi khối một lần, theo thứ tự gặp
   function dsKhoi(chuoiXml) {
     let cacBang = [sanRobotAo.toolboxCoBan(true), blockly.toolboxXml];
     let daCo = {}, ds = [];
     Blockly.utils.xml.textToDom(chuoiXml).querySelectorAll('block').forEach(function(k) {
+      k = doiNamCham(k);
       let khoa = [k.getAttribute('type')].concat(O_PHAN_BIET.map((t) => (oCua(k, t) || {}).textContent || '')).join('|');
       if (daCo[khoa]) return;
       daCo[khoa] = true;

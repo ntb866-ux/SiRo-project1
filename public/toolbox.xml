@@ -137,8 +137,6 @@
     </block>
   </category>
   <category name="#blk-sensors#" colour="#5ba58c" id="Sensors">
-    <block type="tw_color" hidden="true">
-    </block>
     <block type="color_sensor">
       <field name="type">INTENSITY</field>
       <field name="port">AUTO</field>
@@ -147,27 +145,12 @@
       <field name="color">BLACK</field>
       <field name="type">NUMBER</field>
     </block>
-    <block type="ultrasonic_sensor">
-      <field name="port">AUTO</field>
-      <field name="units">CM</field>
-    </block>
-    <block type="laser_sensor">
-      <field name="port">AUTO</field>
-      <field name="units">CM</field>
-    </block>
     <block type="gyro_sensor">
-      <field name="type">ANGLE</field>
-      <field name="port">AUTO</field>
-    </block>
-    <block type="reset_gyro">
+      <field name="type">RATE</field>
       <field name="port">AUTO</field>
     </block>
     <block type="gps_sensor">
       <field name="type">X</field>
-      <field name="port">AUTO</field>
-    </block>
-    <block type="touch_state">
-      <field name="state">PRESSED</field>
       <field name="port">AUTO</field>
     </block>
     <block type="wait_for_state">
@@ -175,11 +158,11 @@
       <field name="port">AUTO</field>
     </block>
     <block type="button_state">
-      <field name="button">CENTER</field>
+      <field name="button">UP</field>
       <field name="state">PRESSED</field>
     </block>
     <block type="wait_until_button">
-      <field name="button">CENTER</field>
+      <field name="button">UP</field>
       <field name="state">PRESSED</field>
     </block>
     <block type="camera_capture_image">
@@ -260,10 +243,6 @@
     </block>
   </category>
   <category name="#blk-pen-category#" colour="#a5745b" id="Pen">
-    <block type="penDown">
-    </block>
-    <block type="penUp">
-    </block>
     <block type="penSetColor">
       <value name="red">
         <shadow type="math_number">
@@ -278,13 +257,6 @@
       <value name="blue">
         <shadow type="math_number">
           <field name="NUM">0.5</field>
-        </shadow>
-      </value>
-    </block>
-    <block type="penSetWidth">
-      <value name="width">
-        <shadow type="math_number">
-          <field name="NUM">1</field>
         </shadow>
       </value>
     </block>
@@ -397,31 +369,11 @@
         </block>
       </value>
     </block>
-    <block type="time"></block>
     <block type="exit"></block>
   </category>
   <category name="#blk-logic#" colour="#5b80a5" id="Logic">
     <block type="controls_if"></block>
-    <block type="controls_if">
-      <value name="IF0">
-        <block type="logic_compare">
-          <field name="OP">EQ</field>
-          <value name="A">
-            <shadow type="math_number">
-              <field name="NUM">0</field>
-            </shadow>
-          </value>
-          <value name="B">
-            <shadow type="math_number">
-              <field name="NUM">0</field>
-            </shadow>
-          </value>
-        </block>
-      </value>
-    </block>
-    <block type="logic_compare">
-      <field name="OP">EQ</field>
-    </block>
+    <block type="controls_if"><mutation else="1"></mutation></block>
     <block type="logic_compare">
       <field name="OP">EQ</field>
       <value name="A">
@@ -442,7 +394,6 @@
     <block type="logic_boolean">
       <field name="BOOL">TRUE</field>
     </block>
-    <block type="logic_null"></block>
     <block type="logic_ternary"></block>
   </category>
   <category name="#blk-loops#" colour="#5ba55b" id="Loops">
@@ -453,6 +404,7 @@
         </shadow>
       </value>
     </block>
+    <block type="sra_lap_mai"></block>
     <block type="controls_whileUntil">
       <field name="MODE">WHILE</field>
       <value name="BOOL">
@@ -462,7 +414,7 @@
       </value>
     </block>
     <block type="controls_for">
-      <field name="VAR" id="VcE)ymM,ZOf#f[tO9di}">i</field>
+      <field name="VAR">i</field>
       <value name="FROM">
         <shadow type="math_number">
           <field name="NUM">1</field>
@@ -480,7 +432,7 @@
       </value>
     </block>
     <block type="controls_forEach">
-      <field name="VAR" id="|nY/=BSo;Ot#QGA[]Lu_">j</field>
+      <field name="VAR">x</field>
     </block>
     <block type="controls_flow_statements">
       <field name="FLOW">BREAK</field>
@@ -542,6 +494,7 @@
     <block type="math_on_list">
       <mutation op="SUM"></mutation>
       <field name="OP">SUM</field>
+      <value name="LIST"><block type="variables_get"><field name="VAR">ds</field></block></value>
     </block>
     <block type="math_modulo">
       <value name="DIVIDEND">
@@ -587,14 +540,23 @@
     <block type="math_random_float"></block>
   </category>
   <category name="#blk-text#" colour="#5ba58c" id="Text">
+    <block type="text_print">
+      <value name="TEXT">
+        <shadow type="text">
+          <field name="TEXT">robot</field>
+        </shadow>
+      </value>
+    </block>
     <block type="text">
       <field name="TEXT"></field>
     </block>
     <block type="text_join">
       <mutation items="2"></mutation>
+      <value name="ADD0"><shadow type="text"><field name="TEXT">robot</field></shadow></value>
+      <value name="ADD1"><shadow type="text"><field name="TEXT">1</field></shadow></value>
     </block>
     <block type="text_append">
-      <field name="VAR" id="HG,{uD_;}DEvqopmkKqg">item</field>
+      <field name="VAR">chu</field>
       <value name="TEXT">
         <shadow type="text">
           <field name="TEXT"></field>
@@ -604,7 +566,7 @@
     <block type="text_length">
       <value name="VALUE">
         <shadow type="text">
-          <field name="TEXT">abc</field>
+          <field name="TEXT">robot</field>
         </shadow>
       </value>
     </block>
@@ -618,13 +580,13 @@
     <block type="text_indexOf">
       <field name="END">FIRST</field>
       <value name="VALUE">
-        <block type="variables_get">
-          <field name="VAR" id="I6:SnfV,0xRl9{8mi3@s">text</field>
-        </block>
+        <shadow type="text">
+          <field name="TEXT">robot</field>
+        </shadow>
       </value>
       <value name="FIND">
         <shadow type="text">
-          <field name="TEXT">abc</field>
+          <field name="TEXT">b</field>
         </shadow>
       </value>
     </block>
@@ -632,26 +594,29 @@
       <mutation at="true"></mutation>
       <field name="WHERE">FROM_START</field>
       <value name="VALUE">
-        <block type="variables_get">
-          <field name="VAR" id="I6:SnfV,0xRl9{8mi3@s">text</field>
-        </block>
+        <shadow type="text">
+          <field name="TEXT">robot</field>
+        </shadow>
       </value>
+      <value name="AT"><shadow type="math_number"><field name="NUM">0</field></shadow></value>
     </block>
     <block type="text_getSubstring">
       <mutation at1="true" at2="true"></mutation>
       <field name="WHERE1">FROM_START</field>
       <field name="WHERE2">FROM_START</field>
       <value name="STRING">
-        <block type="variables_get">
-          <field name="VAR" id="I6:SnfV,0xRl9{8mi3@s">text</field>
-        </block>
+        <shadow type="text">
+          <field name="TEXT">robot</field>
+        </shadow>
       </value>
+      <value name="AT1"><shadow type="math_number"><field name="NUM">0</field></shadow></value>
+      <value name="AT2"><shadow type="math_number"><field name="NUM">2</field></shadow></value>
     </block>
     <block type="text_changeCase">
       <field name="CASE">UPPERCASE</field>
       <value name="TEXT">
         <shadow type="text">
-          <field name="TEXT">abc</field>
+          <field name="TEXT">robot</field>
         </shadow>
       </value>
     </block>
@@ -659,14 +624,7 @@
       <field name="MODE">BOTH</field>
       <value name="TEXT">
         <shadow type="text">
-          <field name="TEXT">abc</field>
-        </shadow>
-      </value>
-    </block>
-    <block type="text_print">
-      <value name="TEXT">
-        <shadow type="text">
-          <field name="TEXT">abc</field>
+          <field name="TEXT">robot</field>
         </shadow>
       </value>
     </block>
@@ -675,12 +633,23 @@
       <field name="TYPE">TEXT</field>
       <value name="TEXT">
         <shadow type="text">
-          <field name="TEXT">abc</field>
+          <field name="TEXT">robot</field>
         </shadow>
       </value>
     </block>
   </category>
   <category name="#blk-lists#" colour="#745ba5" id="Lists">
+    <block type="variables_set">
+      <field name="VAR">ds</field>
+      <value name="VALUE">
+        <block type="lists_create_with">
+          <mutation items="3"></mutation>
+          <value name="ADD0"><shadow type="math_number"><field name="NUM">1</field></shadow></value>
+          <value name="ADD1"><shadow type="math_number"><field name="NUM">2</field></shadow></value>
+          <value name="ADD2"><shadow type="math_number"><field name="NUM">3</field></shadow></value>
+        </block>
+      </value>
+    </block>
     <block type="lists_create_with">
       <mutation items="0"></mutation>
     </block>
@@ -693,16 +662,22 @@
           <field name="NUM">5</field>
         </shadow>
       </value>
+      <value name="ITEM"><shadow type="math_number"><field name="NUM">0</field></shadow></value>
     </block>
-    <block type="lists_length"></block>
-    <block type="lists_isEmpty"></block>
+    <block type="lists_length">
+      <value name="VALUE"><block type="variables_get"><field name="VAR">ds</field></block></value>
+    </block>
+    <block type="lists_isEmpty">
+      <value name="VALUE"><block type="variables_get"><field name="VAR">ds</field></block></value>
+    </block>
     <block type="lists_indexOf">
       <field name="END">FIRST</field>
       <value name="VALUE">
         <block type="variables_get">
-          <field name="VAR" id="+UwTmtg43A,{wt)k$X{?">list</field>
+          <field name="VAR">ds</field>
         </block>
       </value>
+      <value name="FIND"><shadow type="math_number"><field name="NUM">1</field></shadow></value>
     </block>
     <block type="lists_getIndex">
       <mutation statement="false" at="true"></mutation>
@@ -710,9 +685,17 @@
       <field name="WHERE">FROM_START</field>
       <value name="VALUE">
         <block type="variables_get">
-          <field name="VAR" id="+UwTmtg43A,{wt)k$X{?">list</field>
+          <field name="VAR">ds</field>
         </block>
       </value>
+      <value name="AT"><shadow type="math_number"><field name="NUM">0</field></shadow></value>
+    </block>
+    <block type="lists_setIndex">
+      <mutation at="false"></mutation>
+      <field name="MODE">INSERT</field>
+      <field name="WHERE">LAST</field>
+      <value name="LIST"><block type="variables_get"><field name="VAR">ds</field></block></value>
+      <value name="TO"><shadow type="math_number"><field name="NUM">0</field></shadow></value>
     </block>
     <block type="lists_setIndex">
       <mutation at="true"></mutation>
@@ -720,9 +703,11 @@
       <field name="WHERE">FROM_START</field>
       <value name="LIST">
         <block type="variables_get">
-          <field name="VAR" id="+UwTmtg43A,{wt)k$X{?">list</field>
+          <field name="VAR">ds</field>
         </block>
       </value>
+      <value name="AT"><shadow type="math_number"><field name="NUM">0</field></shadow></value>
+      <value name="TO"><shadow type="math_number"><field name="NUM">0</field></shadow></value>
     </block>
     <block type="lists_getSublist">
       <mutation at1="true" at2="true"></mutation>
@@ -730,9 +715,11 @@
       <field name="WHERE2">FROM_START</field>
       <value name="LIST">
         <block type="variables_get">
-          <field name="VAR" id="+UwTmtg43A,{wt)k$X{?">list</field>
+          <field name="VAR">ds</field>
         </block>
       </value>
+      <value name="AT1"><shadow type="math_number"><field name="NUM">0</field></shadow></value>
+      <value name="AT2"><shadow type="math_number"><field name="NUM">1</field></shadow></value>
     </block>
     <block type="lists_split">
       <mutation mode="SPLIT"></mutation>
@@ -742,13 +729,49 @@
           <field name="TEXT">,</field>
         </shadow>
       </value>
+      <value name="INPUT"><shadow type="text"><field name="TEXT">1,2,3</field></shadow></value>
     </block>
     <block type="lists_sort">
       <field name="TYPE">NUMERIC</field>
       <field name="DIRECTION">1</field>
+      <value name="LIST"><block type="variables_get"><field name="VAR">ds</field></block></value>
     </block>
   </category>
   <category name="#blk-variables#" colour="#a55b80" custom="VARIABLE2" id="Variables"></category>
   <category name="#blk-functions#" colour="#995ba5" custom="PROCEDURE2" id="Functions"></category>
+  <!-- Khối cũ không còn hiện trong bảng (trùng với khối khác). Giữ lại để chương trình đã lưu và mục
+       "Khối cần dùng" vẫn lấy được khối kèm số mặc định. -->
+  <category name="Old blocks" hidden="true" id="KhoiCu">
+    <block type="tw_color" hidden="true">
+    </block>
+    <block type="ultrasonic_sensor">
+      <field name="port">AUTO</field>
+      <field name="units">CM</field>
+    </block>
+    <block type="laser_sensor">
+      <field name="port">AUTO</field>
+      <field name="units">CM</field>
+    </block>
+    <block type="reset_gyro">
+      <field name="port">AUTO</field>
+    </block>
+    <block type="touch_state">
+      <field name="state">PRESSED</field>
+      <field name="port">AUTO</field>
+    </block>
+    <block type="penDown">
+    </block>
+    <block type="penUp">
+    </block>
+    <block type="penSetWidth">
+      <value name="width">
+        <shadow type="math_number">
+          <field name="NUM">1</field>
+        </shadow>
+      </value>
+    </block>
+    <block type="time"></block>
+    <block type="logic_null"></block>
+  </category>
   <search name='Search'></search>
 </xml>
