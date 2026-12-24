@@ -3,7 +3,7 @@
 // DIA_CHI trống thì web chạy như khi chưa có máy chủ: mọi thứ lưu trên máy, không hiện phần vào lớp.
 // Chuyển máy chủ sang chỗ khác thì chỉ sửa dòng này. Mã máy chủ: server/, hướng dẫn: docs/may-chu.md.
 window.SRAMayChu = (function() {
-  let DIA_CHI = '';
+  let DIA_CHI = 'https://san-robot-ao.ntb866.workers.dev';
 
   // Thử trên máy của người viết mã: localStorage['sanRobotAo.mayChu'] = 'http://localhost:8787'
   if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
