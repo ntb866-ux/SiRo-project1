@@ -65,7 +65,7 @@ def chon_qua_chin():
         'hienTiaDo': False, 'soDo': ['mauGiua', 'thoiGian'],
         'deBai': 'Kho có **năm quả**, trong đó **ba quả chín màu đỏ** bán được ngay. Hãy đưa các quả đỏ xuống **siêu thị** (dải hồng viền đỏ phía dưới). Mỗi quả được **10 điểm**.\n\n'
                  'Quả vàng, xanh lá và xanh dương sẽ được dùng vào việc khác, nên hãy **để yên** tại chỗ. Mỗi lần bấm Chạy, các quả lại **đổi chỗ**.\n\n'
-                 '**Số đo**: năm chỗ để quả cách nhau **36 cm**, cách lối đi **50 cm**. Xe đứng ngay dưới chỗ số 1. Làm xong thì xe dừng ở **ô đích** cuối lối đi, cách chỗ số 5 thêm 36 cm.\n\n'
+                 '**Số đo**: năm chỗ để quả cách nhau **36 cm**, cách lối đi **50 cm**. Tâm siêu thị cách lối đi **53 cm** về phía dưới. Xe đứng ngay dưới chỗ số 1. Làm xong thì xe dừng ở **ô đích** cuối lối đi, cách chỗ số 5 thêm 36 cm.\n\n'
                  'Xe có **cánh tay mang lồng**, động cơ cổng **C**: góc **80** là giơ, góc **0** là hạ. Đi tới **24 cm** thì **cảm biến màu** thấy rõ quả, đi thêm **9 cm** thì quả nằm gọn trong lồng. Lúc xuất phát lồng đang hạ. Lồng đang hạ thì vật không chui vào được. Hạ lồng xuống đúng chỗ có vật thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.',
         'nguyenLi': '**Rẽ nhánh.** Xe làm cùng một việc ở cả năm chỗ: tới gần, nhìn, rồi quyết định. Câu hỏi "có phải màu đỏ không?" chỉ có hai câu trả lời, nên chỉ có hai cách làm tiếp.\n\n'
                     '**Đi bao nhiêu thì về bấy nhiêu.** Tiến rồi lùi cùng một quãng thì **độ dời** bằng 0, xe trở lại đúng chỗ cũ. Hai cách làm tiến vào sâu khác nhau, nên quãng lùi cũng khác nhau.\n\n'
@@ -77,9 +77,9 @@ def chon_qua_chin():
             {'moTa': 'Đủ ba quả chín, các quả khác còn nguyên chỗ', 'dieuKien': du + [{'loai': 'vatTheConNguyen', 'vatThe': [3, 4]}]},
             {'moTa': 'Đủ ba quả chín, dừng ở ô đích, có vòng lặp, tối đa 18 khối', 'dieuKien': du + [{'loai': 'dungTrongVung', 'vung': 'dich'}, CAN_LAP, khoi_toi_da(18)]},
         ],
-        'goiY': ba_muc('Hãy đóng vai xe ở một chỗ để quả. Khi nhìn thấy quả đỏ thì bạn làm gì? Khi quả không đỏ thì sao?',
+        'goiY': ba_muc('Làm trọn **một quả** trước. Quả nằm ở phía nào của xe khi xe chạy dọc lối đi? Xe phải nhìn về đâu thì mới thấy màu quả? Quả không đỏ thì xe làm gì?',
                        'Tách việc ở **một chỗ** ra trước, bốn chỗ còn lại làm y như vậy. Xét xong một chỗ, xe phải đứng ở đâu và nhìn về hướng nào thì mới sang chỗ kế tiếp mà không bị lệch?',
-                       'Tới siêu thị mà vẫn 0 điểm? Nhìn xem quả có đi theo xe không. Lồng phải ở trên cao hay dưới thấp khi xe tiến vào quả, khi kéo quả đi, khi muốn quả ở lại? Chỗ đầu đúng mà chỗ sau sai thì so vị trí xe trước và sau khi xét một chỗ.'),
+                       'Tới siêu thị mà vẫn 0 điểm? Nhìn kĩ lúc xe rời chỗ quả: quả có đi theo không. Rồi nhìn lúc xe rời siêu thị: quả có ở lại không. Ở mỗi lúc đó lồng phải ở trên cao hay dưới thấp? Chỗ đầu đúng mà chỗ sau sai thì so vị trí xe trước và sau khi xét một chỗ.'),
         'thoiGianToiDa': 240,
     }, {
         'tenXe': 'Xe chọn quả: lồng và cảm biến màu',
@@ -280,9 +280,9 @@ def tranh_rao():
             {'moTa': 'Cả ba cây đúng ruộng, không chạm rào, dừng ở ô đích', 'dieuKien': du + [W.KHONG_CHAM, {'loai': 'dungTrongVung', 'vung': 'dich'}]},
             {'moTa': 'Cả ba cây đúng ruộng, dùng vòng lặp và biến, tối đa 30 khối', 'dieuKien': du + [CAN_LAP, CAN_BIEN, khoi_toi_da(30)]},
         ],
-        'goiY': ba_muc('Vẽ ra giấy hai đường đi từ lối đi lên ruộng: một đường thẳng, một đường vòng qua bên phải rào. Hai đường khác nhau ở những đoạn nào?',
-                       'Đứng ở lối đi, nhờ con số nào mà xe biết đường thẳng có rào hay không? Xe hỏi con số đó lúc nào thì đúng, lúc đang nhìn hướng nào? Biết rồi thì xe cần nhớ **điều gì** để cả lúc đi lẫn lúc về đều đi đúng đường?',
-                       'Cột đầu đúng, cột sau lệch sang phải? Xem lúc đi vòng xong xe trở về lối đi ở chỗ nào, có đúng cột cũ không. Từ đó tới cột kế tiếp còn bao xa?'),
+        'goiY': ba_muc('Làm trọn **một cây** trước. Cây con nằm phía nào của lối đi, ruộng nằm phía nào? Lấy một chiếc xe đồ chơi đặt lên hình, tự xoay theo từng bước và đọc to: mũi xe đang chỉ về đâu?',
+                       'Có hai đường lên ruộng: đường thẳng và đường vòng qua bên phải rào. Nhờ con số nào mà xe biết đường thẳng có rào hay không? Phải hỏi con số đó lúc xe đang đứng ở đâu, nhìn hướng nào? Biết rồi thì nhớ lại, vì cả lúc lên lẫn lúc về đều cần.',
+                       'Xe rẽ sai phía? Trái, phải là của **xe**, không phải của bạn đang nhìn màn hình. Cây không đi theo thì quãng xe đi chưa tính chỗ lồng ở trước trục bánh. Cột đầu đúng, cột sau lệch sang phải thì xem đi vòng xong xe có về đúng cột cũ không.'),
         'thoiGianToiDa': 240,
     }, {
         'tenXe': 'Xe chở cây con: lồng và siêu âm bên hông',

@@ -853,13 +853,13 @@
     }
   ],
   "goiY": [
-    "Hãy cầm từng cây bút trong hộp lên thử. Cây hết mực thì bạn làm gì? Cây còn viết được thì sao? Bạn quyết định lúc nào: trước hay sau khi thử?",
+    "Tập với **một bóng** trước. Lúc xuất phát, bóng ở ngay trước mũi xe hay ở bên cạnh? Khu tái chế ở phía nào? Bóng đỏ thì xe làm gì, bóng vàng thì làm gì, và quyết định trước hay sau khi nhìn màu?",
     {
-      "noiDung": "Tập với **một bóng** cho đúng đã. Dù bóng đỏ hay vàng, xong việc xe phải ở cùng một chỗ và nhìn cùng một hướng. Vì sao điều này giúp bạn khỏi phải viết sáu lần?",
+      "noiDung": "Dù bóng đỏ hay vàng, xong việc xe phải ở cùng một chỗ và nhìn cùng một hướng. Vì sao điều này giúp bạn khỏi phải viết sáu lần?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Các bóng sau bị lệch dần? Với từng loại bóng, cộng quãng xe tiến và quãng xe lùi xem có bằng nhau không. Bóng đỏ không vào khu tái chế thì tính xem bóng đang ở trước trục bánh bao xa.",
+      "noiDung": "Bóng đỏ không đi theo xe? Xem lồng ở trên cao hay dưới thấp lúc tiến vào. Bóng không vào khu tái chế thì tính xem bóng đang ở trước trục bánh bao xa. Các bóng sau lệch dần thì cộng quãng tiến và quãng lùi xem có bằng nhau không.",
       "moSauLanThu": 4
     }
   ],

@@ -432,13 +432,13 @@
     }
   ],
   "goiY": [
-    "Vẽ ra giấy hai đường đi từ lối đi lên ruộng: một đường thẳng, một đường vòng qua bên phải rào. Hai đường khác nhau ở những đoạn nào?",
+    "Làm trọn **một cây** trước. Cây con nằm phía nào của lối đi, ruộng nằm phía nào? Lấy một chiếc xe đồ chơi đặt lên hình, tự xoay theo từng bước và đọc to: mũi xe đang chỉ về đâu?",
     {
-      "noiDung": "Đứng ở lối đi, nhờ con số nào mà xe biết đường thẳng có rào hay không? Xe hỏi con số đó lúc nào thì đúng, lúc đang nhìn hướng nào? Biết rồi thì xe cần nhớ **điều gì** để cả lúc đi lẫn lúc về đều đi đúng đường?",
+      "noiDung": "Có hai đường lên ruộng: đường thẳng và đường vòng qua bên phải rào. Nhờ con số nào mà xe biết đường thẳng có rào hay không? Phải hỏi con số đó lúc xe đang đứng ở đâu, nhìn hướng nào? Biết rồi thì nhớ lại, vì cả lúc lên lẫn lúc về đều cần.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Cột đầu đúng, cột sau lệch sang phải? Xem lúc đi vòng xong xe trở về lối đi ở chỗ nào, có đúng cột cũ không. Từ đó tới cột kế tiếp còn bao xa?",
+      "noiDung": "Xe rẽ sai phía? Trái, phải là của **xe**, không phải của bạn đang nhìn màn hình. Cây không đi theo thì quãng xe đi chưa tính chỗ lồng ở trước trục bánh. Cột đầu đúng, cột sau lệch sang phải thì xem đi vòng xong xe có về đúng cột cũ không.",
       "moSauLanThu": 4
     }
   ],

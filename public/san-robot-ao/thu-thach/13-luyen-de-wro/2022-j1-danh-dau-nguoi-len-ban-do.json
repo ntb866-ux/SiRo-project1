@@ -583,7 +583,7 @@
     }
   ],
   "goiY": [
-    "Chạy xe dọc hành lang và nhìn số đo siêu âm. Trước phòng có người và phòng trống, số đo khác nhau bao nhiêu?",
+    "Chạy xe dọc hành lang và nhìn số đo siêu âm. Trước phòng có người và phòng trống, số đo khác nhau bao nhiêu? Thẻ vàng mới là vật phải chở, còn người thì để yên. Thẻ nằm bên nào của xe?",
     {
       "noiDung": "Đội cứu hộ đi hết bốn phòng rồi mới dán thẻ lên bản đồ. Đi qua mỗi phòng, họ ghi gì vào sổ, và chỉ ghi khi nào? Con số ghi trong sổ và chỗ dán thẻ trên bản đồ liên hệ với nhau thế nào?",
       "moSauLanThu": 2

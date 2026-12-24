@@ -168,9 +168,9 @@
     }
   ],
   "goiY": [
-    "Vẽ trục số từ −90 đến 90, ghi A, B, C và hai thùng lên đó. Nếu chở cả ba vào thùng xa thì được mấy điểm, đi bao xa? Cả ba vào thùng gần thì sao?",
+    "Chở **một cây** trước. Xe đứng ở −60, cây A ở −90: đi bao xa, về phía nào của xe? Cây nằm bên nào của lối đi, thùng nằm bên nào? Cây chui vào lồng được khi lồng ở trên cao hay dưới thấp?",
     {
-      "noiDung": "Muốn đủ điểm thì mấy cây phải vào thùng xa? Lập bảng: mỗi cách chọn một dòng, cộng quãng đường của từng chuyến. Đừng quên đoạn đi không từ thùng về cây kế tiếp.",
+      "noiDung": "Vẽ trục số, ghi A, B, C và hai thùng lên đó. Muốn đủ điểm thì mấy cây phải vào thùng xa? Lập bảng: mỗi cách chọn một dòng, cộng quãng đường của từng chuyến. Đừng quên đoạn đi không từ thùng về cây kế tiếp.",
       "moSauLanThu": 2
     },
     {

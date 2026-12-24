@@ -403,13 +403,13 @@
     }
   ],
   "goiY": [
-    "Làm bên phải trước. Xe đứng ở hành lang, nhìn vào phòng vàng và không thấy bóng nào. Bóng ở đâu?",
+    "Bóng đổi chỗ mỗi lần bấm Chạy, nên đứng chờ ở một phòng thì có thể chờ mãi. Làm bên phải trước: xe ngó vào phòng vàng và không thấy bóng nào. Vậy bóng ở đâu?",
     {
       "noiDung": "Dù bóng ở phòng trên hay phòng dưới, lấy xong thì xe nên trở về cùng một chỗ, cùng một hướng. Vì sao? Sang bên trái, bạn nhìn mọi thứ như trong gương: điều gì giữ nguyên, điều gì đổi ngược?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Không thấy bóng đen dù nó ở đó? Xem xe đã dừng đúng chỗ đề nói là nhìn rõ chưa. Bóng thứ hai không vào hẳn thùng? Nhìn xem bóng thứ nhất nằm sâu hay nằm ngay miệng thùng.",
+      "noiDung": "Lấy được bóng mà vẫn 0 điểm? Từ hành lang, thùng rác nằm ở phía nào của xe, và lúc rời thùng bóng có ở lại không? Không thấy bóng đen dù nó ở đó thì xem xe đã dừng đúng chỗ nhìn rõ chưa. Bóng thứ hai không vào hẳn thùng thì xem bóng thứ nhất nằm sâu hay nằm ngay miệng thùng.",
       "moSauLanThu": 4
     }
   ],

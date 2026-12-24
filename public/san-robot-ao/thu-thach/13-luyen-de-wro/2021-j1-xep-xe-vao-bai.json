@@ -948,13 +948,13 @@
     }
   ],
   "goiY": [
-    "Vẽ sáu ô tô và ba bãi lên giấy, rồi dùng cục tẩy làm ô tô để đẩy thử từng chiếc. Hai chiếc cùng màu đi khác nhau ở điểm nào?",
+    "Chỉ làm **ô tô đầu hàng** trước. Vẽ một đường thẳng: tâm vòng xoay, chỗ xe nhìn rõ màu, chỗ ô tô. Từ tâm phải đi bao xa thì tới chỗ nhìn rõ? Sau đó màu nào thì rẽ về phía nào?",
     {
       "noiDung": "Với mỗi ô tô, có thứ thay đổi theo **số thứ tự trong hàng**, có thứ thay đổi theo **màu**. Liệt kê hai nhóm đó ra. Màu gì thì xe cũng lái theo cùng một kiểu, chỉ khác mấy con số. Đó là những con số nào?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Xe thứ hai cùng màu bị kẹt ngoài cửa? Xem chiếc đầu đang đỗ chỗ xa hay chỗ gần. Lấy hụt ô tô thứ hai trở đi thì xem quãng đi có dài ra theo hàng không. Lùi về mà không đúng tâm vòng xoay thì so tổng quãng tiến với quãng lùi.",
+      "noiDung": "Ô tô không đi theo xe? Xem lồng ở đâu lúc tiến vào, và quãng đi có tính chỗ lồng ở trước trục bánh không. Lấy hụt ô tô thứ hai trở đi thì xem quãng đi có dài ra theo hàng không. Xe thứ hai cùng màu bị kẹt ngoài cửa thì xem chiếc đầu đỗ chỗ xa hay chỗ gần.",
       "moSauLanThu": 4
     }
   ],

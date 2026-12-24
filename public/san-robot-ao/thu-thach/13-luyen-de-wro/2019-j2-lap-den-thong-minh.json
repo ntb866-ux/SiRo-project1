@@ -490,9 +490,9 @@
     }
   ],
   "goiY": [
-    "Làm bằng tay một lần: xe đang ở x = −40, cầm đèn xanh dương. Phải đi ngang bao nhiêu, theo chiều nào?",
+    "Chỉ lấy **một đèn** trước. Kho nằm ở phía nào của hành lang, xe phải nhìn về đâu? Đèn chui vào lồng được khi lồng ở trên cao hay dưới thấp? Lùi ra mà đèn đi theo xe là xong bước này.",
     {
-      "noiDung": "Người đưa thư cần một **quyển sổ địa chỉ** và biết **mình đang đứng ở đâu**. Trong bài này, quyển sổ ghi những con số nào? Điều vừa nhìn thấy ở đèn giúp tra sổ ra sao?",
+      "noiDung": "Người đưa thư cần một **quyển sổ địa chỉ** và biết **mình đang đứng ở đâu**. Trong bài này, quyển sổ ghi những con số nào? Màu đèn vừa nhìn thấy giúp tra sổ ra sao? Biết chỗ đứng và chỗ cần tới thì tính ra quãng đi ngang thế nào?",
       "moSauLanThu": 2
     },
     {

@@ -531,13 +531,13 @@
     }
   ],
   "goiY": [
-    "Nếu xe luôn kẹt ở chỗ thứ nhất thì chương trình thế nào? Bây giờ chỗ kẹt thay đổi, con số nào trong chương trình phải đổi theo?",
+    "Từ trước phố, chỗ kẹt thứ ba còn quá xa để nhìn thấy màu. Xe không thấy màu đỏ thì đứng đợi có ích gì không? Nó phải làm gì trước khi nhìn lại lần nữa?",
     {
       "noiDung": "Bạn lên cầu thang tối tìm bạn mình, vừa lên vừa đếm bậc. Khi nào bạn thôi lên? Con số đếm được dùng để làm gì lúc xuống? Robot tìm xe cũng cần đúng hai điều đó.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Robot không về đúng làn xe? Cộng lại mọi đoạn nó đã tiến vào phố, kể cả đoạn cuối cùng để lấy xe. Phố đầu đúng mà phố sau lùi quá xa thì xem số đếm của phố trước đã được xoá chưa.",
+      "noiDung": "Xe đỏ không đi theo? Xem lồng ở đâu lúc robot tiến vào. Robot không về đúng làn thì cộng lại mọi đoạn nó đã tiến vào phố, kể cả đoạn cuối cùng để lấy xe. Phố đầu đúng mà phố sau lùi quá xa thì xem số đếm của phố trước đã được xoá chưa.",
       "moSauLanThu": 4
     }
   ],

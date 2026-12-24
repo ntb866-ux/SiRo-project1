@@ -772,13 +772,13 @@
     }
   ],
   "goiY": [
-    "Bạn nhìn vào phòng 1 rồi quay lưng đi lấy nước. Lúc quay lưng, bạn không còn thấy phòng nữa. Nhờ đâu bạn vẫn biết phòng đó có cháy?",
+    "Làm **một phòng** trước. Lúc xuất phát xe nhìn vào phòng 1, nhưng cột lửa còn quá xa để thấy màu: xe phải đứng ở đâu mới nhìn rõ? Bình nước ở phía ngược lại, vậy nhìn xong thì xe làm gì?",
     {
-      "noiDung": "Xe cần nhớ hai điều khác nhau: **phòng này** có cháy không, và **đã dập** được mấy đám. Điều nào phải xoá đi khi sang phòng mới, điều nào phải giữ? Nhờ điều nào mà xe biết lúc nào được nghỉ?",
+      "noiDung": "Xe cần nhớ hai điều khác nhau: **phòng này** có cháy không, và **đã dập** được mấy đám. Quay lưng đi lấy nước thì xe không còn thấy phòng nữa, nên phải nhớ. Điều nào phải xoá đi khi sang phòng mới, điều nào phải giữ?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Phòng trống cũng bị đưa nước vào? Xem xe có còn nhớ kết quả của phòng trước không. Dập đủ hai đám mà xe vẫn đi tiếp thì xem số đám đã dập thay đổi lúc nào. Bình nước đụng cột lửa thì nhớ rằng bình ở trước trục bánh.",
+      "noiDung": "Bình nước không đi theo xe? Xem lồng ở đâu lúc tiến vào bình. Phòng trống cũng bị đưa nước vào thì xem xe có còn nhớ kết quả của phòng trước không. Bình đụng cột lửa thì nhớ rằng bình ở trước trục bánh.",
       "moSauLanThu": 4
     }
   ],

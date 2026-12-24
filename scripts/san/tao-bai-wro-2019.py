@@ -75,7 +75,7 @@ def don_khach():
         'hienTiaDo': False, 'soDo': ['mauGiua', 'thoiGian'],
         'deBai': 'Bạn lái chiếc taxi tự hành trên phố. Có **bốn trạm**, mỗi trạm một người đứng. **Hai người áo trắng** muốn về nhà. **Hai người áo màu** đã tới đúng nơi cần đến, đừng đụng vào họ.\n\n'
                  'Hãy chở cả hai khách áo trắng về **ô nhà** màu kem ở đầu phố. Mỗi khách về nhà được **20 điểm**, chở nhầm người áo màu thì bị trừ 20 điểm. Mỗi lần bấm Chạy, mọi người lại **đổi trạm**.\n\n'
-                 '**Số đo**: xe đứng ở bến (vạch vàng), mũi chỉ lên. Trạm 1 cách bến **40 cm** về bên phải, trạm sau cách trạm trước **40 cm**. Khách đứng cách giữa đường **50 cm** về phía trên.\n\n'
+                 '**Số đo**: xe đứng ở bến (vạch vàng), mũi chỉ lên. Trạm 1 cách bến **40 cm** về bên phải, trạm sau cách trạm trước **40 cm**. Khách đứng cách giữa đường **50 cm** về phía trên. Tâm ô nhà ở bên trái bến, cách bến **32 cm**.\n\n'
                  'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay: từ giữa đường, đi về phía khách **24 cm** thì thấy rõ màu áo, đi thêm **9 cm** thì khách nằm gọn trong lồng. Lúc xuất phát lồng đang hạ. Lồng đang hạ thì vật không chui vào được. Hạ lồng xuống đúng chỗ có vật thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.',
         'nguyenLi': '**Vì sao cảm biến nhận ra màu trắng?** Ánh sáng trắng gồm nhiều màu trộn lại. Áo trắng **phản xạ** gần hết cả ba phần đỏ, lục, lam. Áo đỏ chỉ phản xạ phần đỏ và **hấp thụ** hai phần kia. Cảm biến đo ba phần đó: cả ba cùng mạnh thì là trắng.\n\n'
                     '**Quãng đường về nhà** tỉ lệ thuận với số thứ tự của trạm, vì các trạm cách đều nhau. Xe biết mình ở trạm thứ mấy thì tính được đường về, không cần đo lại.\n\n'
@@ -87,9 +87,9 @@ def don_khach():
             {'moTa': 'Cả hai khách áo trắng về nhà, khách áo màu còn đứng nguyên chỗ', 'dieuKien': ca_hai + [{'loai': 'vatTheConNguyen', 'vatThe': [n + 2, n + 3]}]},
             {'moTa': 'Cả hai khách áo trắng về nhà, có vòng lặp, tối đa 28 khối', 'dieuKien': ca_hai + [CAN_LAP, khoi_toi_da(28)]},
         ],
-        'goiY': ba_muc('Ở mỗi trạm, xe phải tự hỏi một câu. Câu đó là gì? Nếu trả lời "không" thì xe làm gì?',
-                       'Đón được khách ở trạm 1 và ở trạm 4 thì đường về nhà dài khác nhau. Xe phải luôn biết mình đang ở **trạm thứ mấy**. Con số đó đổi lúc nào?',
-                       'Khách thứ hai không vào được nhà? Nhìn xem khách thứ nhất đang đứng ở đâu: có chừa chỗ không? Khách về nhà rồi mà trạm sau bị lệch thì xem xe có quay lại đúng trạm vừa đón không.'),
+        'goiY': ba_muc('Làm trọn **một khách** trước. Xe chạy dọc phố thì khách đứng ở phía nào của xe? Lúc đó cảm biến đang nhìn vào khách hay nhìn dọc phố? Xe phải làm gì thì mới thấy màu áo?',
+                       'Ở mỗi trạm, xe tự hỏi: áo này có phải màu trắng không? Không phải thì quay lại phố, đi trạm sau. Phải thì chở về. Đón khách ở trạm 1 và ở trạm 4 thì đường về nhà dài khác nhau, nên xe phải luôn biết mình đang ở **trạm thứ mấy**. Con số đó đổi lúc nào?',
+                       'Khách không đi theo xe? Xem lồng ở trên cao hay dưới thấp lúc xe tiến vào, và lúc xe lùi ra. Khách thứ hai không vào được nhà thì xem khách thứ nhất có chừa chỗ không. Trạm sau bị lệch thì xem xe có quay lại đúng trạm vừa đón không.'),
         'thoiGianToiDa': 240,
     }, {
         'tenXe': 'Taxi có lồng và cảm biến màu', 'giaiThichXe': 'Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu trên mũi nhìn chúc xuống, thấy màu áo trước khi lồng trùm lên.',
@@ -156,9 +156,9 @@ def doi_pin():
             {'moTa': 'Xe về lại bến, không chạm nhà, hai rào chắn còn nguyên chỗ', 'dieuKien': toi + ve_ben},
             {'moTa': 'Xe về lại bến và cả chuyến đi không quá 535 cm', 'dieuKien': toi + [ve_ben[0], {'loai': 'quangDuongToiDa', 'cm': 535}]},
         ],
-        'goiY': ba_muc('Lấy bút tô đường đi cho từng viên pin: bến, pin, trạm sạc, rồi về bến. Đếm số cạnh ô của mỗi đường.',
-                       'Chọn đường ngắn hơn rồi chia nó thành từng đoạn thẳng, ghi độ dài lên từng đoạn. Ở mỗi góc phố, đứng vào chỗ xe: xe rẽ bên trái hay bên phải **của nó**?',
-                       'Xe lấy hụt pin hoặc đặt pin quá trạm? Khi pin nằm trong lồng, trục bánh còn cách pin bao xa? Trừ đoạn đó ở đúng chỗ nào trên đường đi? Lúc về mà lệch thì cộng lại các đoạn xem có bằng số cạnh ô không.'),
+        'goiY': ba_muc('Lấy bút tô đường đi cho từng viên pin: bến, pin, trạm sạc, rồi về bến. Đường nào ngắn hơn? Sau đó chỉ làm đoạn đầu: từ bến tới lúc pin đi theo xe. Pin chui vào lồng được khi lồng ở trên cao hay dưới thấp?',
+                       'Chia đường ngắn hơn thành từng đoạn thẳng, ghi độ dài lên từng đoạn. Ở mỗi góc phố, đứng vào chỗ xe: xe rẽ bên trái hay bên phải **của nó**?',
+                       'Xe dừng sớm hơn quãng bạn đặt? Nó đang đụng cái gì, hoặc đang tì vào viên pin. Lấy hụt pin hay đặt pin quá trạm? Khi pin nằm trong lồng, trục bánh còn cách pin một đoạn. Trừ đoạn đó ở đúng chỗ nào trên đường đi?'),
         'thoiGianToiDa': 150,
     }, {
         'tenXe': 'Xe chở pin có lồng', 'giaiThichXe': 'Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C nâng hạ. Con quay giúp rẽ đúng 90° ở từng góc phố.',
@@ -224,9 +224,9 @@ def thu_den():
              'dieuKien': ca_hai + [{'loai': 'vatTheConNguyen', 'vatThe': [0, 1, 2, 3]}, {'loai': 'dungTrongVung', 'vung': 'giua'}]},
             {'moTa': 'Bỏ được cả hai, có vòng lặp, tối đa 28 khối', 'dieuKien': ca_hai + [CAN_LAP, khoi_toi_da(28)]},
         ],
-        'goiY': ba_muc('Làm bên phải trước. Xe đứng ở hành lang, nhìn vào phòng vàng và không thấy bóng nào. Bóng ở đâu?',
+        'goiY': ba_muc('Bóng đổi chỗ mỗi lần bấm Chạy, nên đứng chờ ở một phòng thì có thể chờ mãi. Làm bên phải trước: xe ngó vào phòng vàng và không thấy bóng nào. Vậy bóng ở đâu?',
                        'Dù bóng ở phòng trên hay phòng dưới, lấy xong thì xe nên trở về cùng một chỗ, cùng một hướng. Vì sao? Sang bên trái, bạn nhìn mọi thứ như trong gương: điều gì giữ nguyên, điều gì đổi ngược?',
-                       'Không thấy bóng đen dù nó ở đó? Xem xe đã dừng đúng chỗ đề nói là nhìn rõ chưa. Bóng thứ hai không vào hẳn thùng? Nhìn xem bóng thứ nhất nằm sâu hay nằm ngay miệng thùng.'),
+                       'Lấy được bóng mà vẫn 0 điểm? Từ hành lang, thùng rác nằm ở phía nào của xe, và lúc rời thùng bóng có ở lại không? Không thấy bóng đen dù nó ở đó thì xem xe đã dừng đúng chỗ nhìn rõ chưa. Bóng thứ hai không vào hẳn thùng thì xem bóng thứ nhất nằm sâu hay nằm ngay miệng thùng.'),
         'thoiGianToiDa': 200,
     }, {
         'tenXe': 'Xe thu gom có lồng và cảm biến màu', 'giaiThichXe': 'Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu trên mũi nhìn chúc xuống sàn phòng: thấy đen là có bóng đèn cũ.',
@@ -294,8 +294,8 @@ def lap_den():
             {'moTa': 'Cả ba đèn đúng phòng, tra tọa độ từ danh sách và có khối tự tạo',
              'dieuKien': du + [CAN_LAP, W.can(['lists_getIndex'], 'lấy một mục trong danh sách', 'get an item from a list'), CAN_KHOI_RIENG]},
         ],
-        'goiY': ba_muc('Làm bằng tay một lần: xe đang ở x = −40, cầm đèn xanh dương. Phải đi ngang bao nhiêu, theo chiều nào?',
-                       'Người đưa thư cần một **quyển sổ địa chỉ** và biết **mình đang đứng ở đâu**. Trong bài này, quyển sổ ghi những con số nào? Điều vừa nhìn thấy ở đèn giúp tra sổ ra sao?',
+        'goiY': ba_muc('Chỉ lấy **một đèn** trước. Kho nằm ở phía nào của hành lang, xe phải nhìn về đâu? Đèn chui vào lồng được khi lồng ở trên cao hay dưới thấp? Lùi ra mà đèn đi theo xe là xong bước này.',
+                       'Người đưa thư cần một **quyển sổ địa chỉ** và biết **mình đang đứng ở đâu**. Trong bài này, quyển sổ ghi những con số nào? Màu đèn vừa nhìn thấy giúp tra sổ ra sao? Biết chỗ đứng và chỗ cần tới thì tính ra quãng đi ngang thế nào?',
                        'Đèn đầu đúng, đèn sau lệch ngang? Xem sau mỗi lần đi ngang, xe có ghi lại chỗ đứng mới không. Đèn vào đúng phòng mà quá sâu thì nhớ rằng đèn ở trước trục bánh. Vào nhầm sang phòng bên cạnh thì xem dòng đầu tiên của sổ mang số mấy.'),
         'thoiGianToiDa': 240,
     }, {

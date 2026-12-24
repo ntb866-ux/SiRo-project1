@@ -2093,9 +2093,9 @@
     }
   ],
   "goiY": [
-    "Nếu xe đi từ trái sang và giao ngay cho mọi xe không đỏ, trường hợp nào thì được ít điểm nhất?",
+    "Tập lấy **một viên pin** trước. Xe chạy dọc lối đi thì pin nằm bên nào của xe, ô sạc nằm bên nào? Đề cho khoảng cách tới pin, còn lồng thì ở trước trục bánh. Vậy trục bánh phải đi bao xa?",
     {
-      "noiDung": "Bạn đi một lượt, ghi lại sáu ô tô, rồi mới phát ba viên pin. Bạn đọc lại tờ giấy mấy lần, mỗi lần tìm loại nào? Xe cần nhớ thêm: còn mấy viên pin và mình đang ở cột mấy.",
+      "noiDung": "Giao ngay cho xe gặp đầu tiên thì có thể hết pin trước khi gặp xe điện. Nên đi một lượt ghi lại sáu ô tô, rồi mới phát ba viên. Bạn đọc lại tờ giấy mấy lần, mỗi lần tìm loại nào? Xe cần nhớ thêm: còn mấy viên và mình đang ở cột mấy.",
       "moSauLanThu": 2
     },
     {

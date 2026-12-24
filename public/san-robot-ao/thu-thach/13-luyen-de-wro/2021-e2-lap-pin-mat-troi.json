@@ -296,9 +296,9 @@
     }
   ],
   "goiY": [
-    "Nhắm mắt, xoay người từng chút một cho tới khi mặt thấy ấm nắng nhất. Bạn có biết trước phải xoay mấy lần không? Làm sao kể lại cho người khác hướng đó?",
+    "Sao đầu tiên chưa cần tới mặt trời. Lúc xuất phát mũi xe nhìn xuống dưới. Tấm pin nằm bên nào của **xe**? Lấy được pin rồi thì nhà nằm phía nào? Vẽ đường đi đó ra giấy trước.",
     {
-      "noiDung": "Tới ngôi nhà thì cảm biến không còn thấy mặt trời. Vậy ở vòng quan sát, robot phải ghi nhớ **con số nào**? Vẽ hướng nắng và hướng tới ngôi nhà lên giấy: góc giữa hai hướng thay đổi ra sao theo con số đó?",
+      "noiDung": "Muốn đúng ô mái thì tìm nắng như người nhắm mắt xoay từng chút một, và đếm số lần xoay. Tới ngôi nhà thì cảm biến không còn thấy mặt trời, nên phải mang **con số đó** theo. Vẽ hướng nắng và hướng tới nhà lên giấy: góc giữa hai hướng thay đổi ra sao theo con số?",
       "moSauLanThu": 2
     },
     {

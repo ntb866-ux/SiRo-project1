@@ -1909,13 +1909,13 @@
     }
   ],
   "goiY": [
-    "Hai ô gạch có mấy cách ghép đen trắng? Viết ra giấy từng cách, kèm con số và quãng đường phải đẩy.",
+    "Bắt đầu bằng phố đầu tiên. Đọc lại phần Số đo và vẽ ra giấy: xe, ô thứ nhất, ô thứ hai, chỗ rẽ vào phố. Hai ô có mấy cách ghép đen trắng, mỗi cách thì xe phải làm gì ở phố đó?",
     {
       "noiDung": "Đọc xong ô thứ nhất, robot phải giữ lại điều gì để lúc đọc ô thứ hai vẫn ghép được thành một số? Có con số rồi, quãng đường đẩy liên quan với nó thế nào? Nhìn lại bảng trên giấy của bạn.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Phố có mã **00** không được điểm? Quãng tính ra có hợp với chỗ của kho tuyết không? Phố đầu đúng mà phố sau đẩy quá xa thì xem con số của phố trước đã được xoá chưa.",
+      "noiDung": "Phố đầu còn sai? Xem lúc hỏi màu, cảm biến có nằm trên ô không. Phố có mã **00** không được điểm thì xem quãng tính ra có hợp với chỗ của kho tuyết không. Phố đầu đúng mà phố sau đẩy quá xa thì xem con số của phố trước đã được xoá chưa.",
       "moSauLanThu": 4
     }
   ],
