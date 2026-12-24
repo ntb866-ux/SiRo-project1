@@ -236,6 +236,17 @@ SRA.demLoaiKhoi = function() {
   return dem;
 };
 
+// Robot có rơi khỏi đường không: 'roi' (ở dưới mặt sân, cùng mức với "dayVuc" trong bay-roi.js),
+// 'ketMep' (sân treo: hụt bánh, xe nghiêng và mắc lại ở mép) hoặc '' (vẫn đứng trên đường).
+SRA.robotDaRoi = function() {
+  let bai = SRA.bai || {};
+  if (!robot.body) return '';
+  if (robot.body.absolutePosition.y < (typeof bai.dayVuc == 'number' ? bai.dayVuc : -15)) return 'roi';
+  if (!bai.bayRoi && typeof bai.dayVuc != 'number') return '';
+  let len = BABYLON.Vector3.TransformNormal(BABYLON.Vector3.Up(), robot.body.getWorldMatrix()).normalize();
+  return len.y < Math.cos(8 * Math.PI / 180) ? 'ketMep' : '';
+};
+
 // ---------------------------------------------------------------------------
 // Chấm điểm một lượt chạy
 // ---------------------------------------------------------------------------
@@ -262,7 +273,8 @@ SRA.chamDiem = function(ctx, hetGio) {
     soKhoi: ctx.soKhoi,
     soLanCham: ctx.soLanCham,
     mucTieu: mucTieu,
-    chiTietSao: chiTietSao
+    chiTietSao: chiTietSao,
+    roi: SRA.robotDaRoi()   // chỉ để báo cho học sinh, không ảnh hưởng số sao
   };
   SRA.ketQuaCuoi = kq;   // để kiểm thử tự động đọc được
   let banGhi = SRA.tienDo.ghiLuotChay(bai.id, kq);
