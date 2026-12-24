@@ -163,8 +163,8 @@
       }
     }
   ],
-  "deBai": "Robot đang ở trong một chỗ đỗ, kẹp giữa xe đỏ phía sau và xe xanh phía trước. **Đuôi robot cách xe đỏ đúng 3 cm.** Xe xanh mỗi lượt đỗ một chỗ khác.\n\nHãy cho robot tiến lên để **đỗ chính giữa**: khoảng hở phía trước (mũi robot tới xe xanh) bằng khoảng hở phía sau (đuôi robot tới xe đỏ). Không được chạm xe nào.\n\nCảm biến khoảng cách cho bạn biết khoảng hở phía trước. Phần còn lại là một phép tính.",
-  "nguyenLi": "Cảm biến đo khoảng hở phía trước, gọi là **d**. Khoảng hở phía sau là 3 cm. Robot tiến thêm **x** cm thì hở trước còn d − x, hở sau thành 3 + x. Hai khoảng bằng nhau khi d − x = 3 + x, tức là **x = (d − 3) ÷ 2**. Robot đứng yên lúc đo nên số đo chính xác; không cần chờ hay so sánh trong lúc chạy.\n\nCảm biến nằm lùi sau mũi xe chừng 2 cm, nên số đo lớn hơn khoảng hở thật một chút. Muốn đỗ thật chính giữa thì phải tính cả độ lệch này. Kĩ sư gọi việc này là **hiệu chỉnh vị trí lắp cảm biến**.\n\nNói với học sinh: hai bạn đứng cách nhau, bạn đứng giữa muốn cách đều hai người. Đo khoảng trống phía trước, trừ đi khoảng trống phía sau, chia đôi phần chênh rồi bước lên đúng chừng ấy.",
+  "deBai": "Robot đang ở trong một chỗ đỗ, kẹp giữa xe đỏ phía sau và xe xanh phía trước. **Đuôi robot cách xe đỏ đúng 3 cm.** Xe xanh mỗi lượt đỗ một chỗ khác.\n\nHãy cho robot tiến lên để **đỗ chính giữa**: khoảng hở phía trước (mũi robot tới xe xanh) bằng khoảng hở phía sau (đuôi robot tới xe đỏ). Không được chạm xe nào.\n\nCảm biến khoảng cách cho bạn biết khoảng hở phía trước. Phần còn lại là một phép tính.\n\nBảng kết quả ghi robot lệch khỏi chính giữa bao nhiêu. Lệch 1,5 cm thì hai khoảng hở hơn kém nhau 3 cm.",
+  "nguyenLi": "Robot tiến lên bao nhiêu thì khoảng hở phía trước ngắn đi bấy nhiêu, còn khoảng hở phía sau dài thêm đúng bấy nhiêu. Hai khoảng cùng thay đổi một lúc, nên phần chênh giữa chúng giảm **nhanh gấp đôi** quãng robot đi. Ai quên điều này thì hay đi quá và chạm xe xanh. Robot đứng yên lúc đo nên số đo chính xác.\n\nCảm biến nằm lùi sau mũi xe chừng 2 cm, nên số đo lớn hơn khoảng hở thật một chút. Muốn đỗ thật chính giữa thì phải tính cả độ lệch này. Kĩ sư gọi việc này là **hiệu chỉnh vị trí lắp cảm biến**.\n\nNói với học sinh: bạn đứng giữa hai người. Bạn bước một bước về phía người trước mặt thì gần người đó thêm một bước, đồng thời xa người sau lưng thêm một bước.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -200,14 +200,14 @@
     }
   ],
   "goiY": [
-    "Nếu khoảng hở phía trước là 40 cm, phía sau là 3 cm, robot phải tiến lên bao nhiêu để hai bên bằng nhau? Thử tính trên giấy trước.",
+    "Đặt cục tẩy giữa hai quyển sách: phía trước hở 40 cm, phía sau hở 3 cm. Đẩy cục tẩy lên 1 cm thì hai khoảng hở thay đổi thế nào?",
     {
-      "noiDung": "Chênh lệch giữa hai khoảng hở là d − 3. Robot tiến lên một nửa phần chênh đó. Khối **đi tới … cm** nhận được cả một phép tính: kéo khối chia ÷ và khối trừ − từ nhóm Phép toán thả vào ô số.",
-      "moSauLanThu": 1
+      "noiDung": "Robot cần biết phía trước đang hở bao nhiêu, rồi **tự tính** quãng phải đi trước khi lăn bánh. Thử trên giấy: phía trước hở 23 cm thì đi bao nhiêu? Hở 43 cm thì sao? Hai lần đó bạn đã làm những phép tính nào giống nhau?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **đi tới** ( ( ⟨khoảng cách (cm) đo bởi cảm biến siêu âm⟩ − 3 ) ÷ 2 ) cm.",
-      "moSauLanThu": 2
+      "noiDung": "Lượt này đỗ đẹp mà lượt sau lệch? Xem khoảng cách lúc đầu ở bảng số đo: xe xanh đổi chỗ nên một quãng đường gõ sẵn chỉ đúng cho một lượt. Lượt nào cũng lệch về **cùng một phía**? Xem phép tính của bạn đã kể tới khoảng hở phía sau chưa.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 30

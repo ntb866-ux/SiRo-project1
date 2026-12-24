@@ -512,8 +512,8 @@
       "an": true
     }
   },
-  "deBai": "Bên phải đường là một dãy **xe đang đỗ**. Giữa các xe có nhiều khe hở, nhưng chỉ **một khe rộng 40 cm** là đỗ vừa, các khe khác hẹp hơn 20 cm. Mỗi lần bấm Chạy, dãy xe đổi khác.\n\nRobot có một siêu âm gắn **bên hông phải**. Hãy cho robot chạy dọc dãy xe, **đo xem khe rộng bao nhiêu**, tới khe đủ rộng thì quay phải và tiến vào đỗ ở ô xanh, không chạm xe nào.\n\nGặp khe hẹp thì robot phải biết **bỏ qua** và đo lại từ đầu ở khe sau.",
-  "nguyenLi": "Siêu âm bên hông chỉ cho biết \"chỗ này có xe hay trống\", không cho biết khe **rộng** bao nhiêu. Muốn biết độ rộng, robot kết hợp hai thông tin: trạng thái trống và **quãng đường đã đi** khi còn trống. Đi từng bước 5 cm, mỗi bước trống thì cộng 5 vào biến **khe**, gặp xe thì **đặt lại về 0**. Giá trị của biến luôn là độ dài đoạn trống liên tục tính tới lúc này. Cảm biến đỗ xe tự động trên ô tô cũng đo chỗ trống bằng cách này.\n\nSai số của phép đo cỡ một bước, ở đây là 5 cm. Bước nhỏ hơn thì đo mịn hơn nhưng chậm hơn. Chùm siêu âm lại loe ra thành hình nón nên khe trông hẹp hơn thật vài xentimét. Vì thế ngưỡng chọn 25 cm: lớn hơn mọi khe hẹp và nhỏ hơn khe 40 cm.\n\nNói với học sinh: bạn nhắm mắt đi dọc hàng rào, tay quệt vào song sắt. Tay chạm song thì đếm lại từ đầu, tay hụt thì đếm bước. Đếm được năm bước hụt liền nhau là bạn biết đã tới cổng.",
+  "deBai": "Bên phải đường là một dãy **xe đang đỗ**. Giữa các xe có nhiều khe hở, nhưng chỉ **một khe rộng 40 cm** là đỗ vừa, các khe khác hẹp hơn 20 cm. Mỗi lần bấm Chạy, dãy xe đổi khác.\n\nRobot có một siêu âm gắn **bên hông phải**. Mắt này chỉ cho biết ngay bên hông đang **có xe hay trống**, không báo khe rộng bao nhiêu. (Bảng số đo vẫn ghi \"phía trước\", nhưng ở bài này đó là số đo bên hông phải.)\n\nHãy cho robot chạy dọc dãy xe, tự tìm ra khe đủ rộng, rồi vào đỗ ở ô xanh, đầu xe quay vào trong, không chạm xe nào.\n\nGặp khe hẹp thì robot phải biết **bỏ qua** và tìm tiếp ở khe sau. Chương trình đi một quãng gõ sẵn sẽ có lượt đúng, có lượt đâm vào xe.",
+  "nguyenLi": "Siêu âm bên hông chỉ cho biết \"chỗ này có xe hay trống\", không cho biết khe **rộng** bao nhiêu. Muốn biết độ rộng, robot kết hợp hai thông tin: trạng thái trống và **quãng đường đã đi** khi còn trống. Chỗ trống phải **liền một mạch** mới đỗ được: hai khe hẹp cộng lại không thành một khe rộng. Cảm biến đỗ xe tự động trên ô tô cũng đo chỗ trống bằng cách này.\n\nRobot đi từng đoạn ngắn rồi mới nhìn lại thì sai số của phép đo cỡ một đoạn đó. Đoạn ngắn hơn thì đo mịn hơn nhưng chậm hơn. Chùm siêu âm lại loe ra thành hình nón nên khe trông hẹp hơn thật vài xentimét. Vì thế khe 40 cm có thể chỉ đo được hơn 30 cm một chút, và con số dùng để phân biệt phải nằm giữa khe hẹp với khe rộng.\n\nNói với học sinh: bạn nhắm mắt đi dọc hàng rào, tay quệt vào song sắt. Khoảng hở giữa hai song chỉ dài bằng nửa bàn chân, còn cánh cổng mở thì bạn bước mấy bước liền tay vẫn hụt.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -549,14 +549,14 @@
     }
   ],
   "goiY": [
-    "Cho robot chạy chậm dọc dãy xe và xem số đo khoảng cách: bên cạnh xe là bao nhiêu, bên cạnh khe là bao nhiêu?",
+    "Nhắm mắt đi dọc một hàng rào, tay quệt vào các song sắt. Tay bạn chỉ biết \"có song\" hay \"hụt\". Vậy bạn làm cách nào để biết chỗ hụt đó rộng hay hẹp?",
     {
-      "noiDung": "Tạo biến **khe** = 0. Mỗi bước: đi tới 5 cm; **nếu** khoảng cách > 30 **thì** tăng **khe** thêm 5, **không thì** đặt **khe** = 0. Lặp lại cho đến khi **khe** đủ 25.",
-      "moSauLanThu": 1
+      "noiDung": "Siêu âm bên hông chỉ trả lời \"có xe\" hay \"trống\". Để biết khe **rộng** bao nhiêu, robot phải ghi lại trong lúc đi. Nó ghi lại điều gì khi đang thấy trống? Khi gặp lại một chiếc xe thì điều đã ghi còn dùng được nữa không?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Khi **khe** đạt 25, robot đã đi quá giữa khe một chút: **lùi 4 cm**, **quay phải 90 độ**, **đi tới 30 cm**.",
-      "moSauLanThu": 2
+      "noiDung": "Robot rẽ vào khe hẹp? Đứng vào chỗ robot rẽ và tính lại: nó đã ghi được bao nhiêu, trong đó có phần nào của **khe trước** không? Rẽ đúng khe mà quẹt xe? Lúc biết khe đủ rộng thì robot đang ở đầu khe, giữa khe hay đã qua giữa? Đo trên sân xem nó lệch khỏi giữa bao nhiêu rồi hãy quay.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

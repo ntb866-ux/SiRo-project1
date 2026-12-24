@@ -115,8 +115,8 @@
       }
     }
   ],
-  "deBai": "Lần này robot **không được chạm tường**. Hãy cho robot chạy tới và dừng lại khi **cảm biến khoảng cách đo được 20 cm**. Vạch xanh lam trên sân cách tường đúng 20 cm để bạn so bằng mắt.\n\nTường vẫn đổi chỗ mỗi lần chạy. Bật \"Hiện tia đo\" để thấy các tia của cảm biến: tia đỏ là tia ngắn nhất, chính là số cảm biến báo về.",
-  "nguyenLi": "**Cảm biến siêu âm** phát một chuỗi sóng âm rất cao (khoảng 40 000 Hz, tai người không nghe được), rồi đo thời gian t từ lúc phát đến lúc nghe tiếng vọng. Âm đi tới vật rồi quay về, tức là đi **hai lần** khoảng cách, nên: **khoảng cách = vận tốc âm × thời gian ÷ 2**. Âm trong không khí đi khoảng 343 m/s = 34 300 cm/s. Tiếng vọng về sau 1,17 phần nghìn giây thì vật cách 34 300 × 0,00117 ÷ 2 ≈ 20 cm. Trong giả lập, cảm biến bắn ra 21 tia thẳng hình quạt và lấy điểm chạm gần nhất, thay cho sóng âm.\n\nRobot đang chạy có **quán tính**: tắt motor rồi nó vẫn trôi thêm một đoạn mới đứng hẳn. Chạy càng nhanh, đoạn trôi càng dài. Muốn dừng đúng 20 cm thì chạy chậm lại khi gần tới, hoặc ra lệnh dừng sớm hơn một chút.\n\nNói với học sinh: con dơi kêu \"chíp\" rồi nghe tiếng vọng. Tiếng vọng về càng nhanh thì vật càng gần. Giống như ném quả bóng vào tường: bóng bay đi rồi bay về, nên đường bóng đi dài gấp đôi khoảng cách tới tường.",
+  "deBai": "Lần này robot **không được chạm tường**. Hãy cho robot chạy tới rồi dừng, sao cho **lúc đã đứng yên**, cảm biến khoảng cách đo được khoảng **20 cm**. Vạch xanh lam trên sân cách tường đúng 20 cm để bạn so bằng mắt.\n\nTường vẫn đổi chỗ mỗi lần chạy. Bật \"Hiện tia đo\" để thấy các tia của cảm biến: tia đỏ là tia ngắn nhất, chính là số cảm biến báo về. Mũi xe áp sát tường quá thì cảm biến không đo được nữa và báo 400 cm (không thấy vật).",
+  "nguyenLi": "**Cảm biến siêu âm** phát một chuỗi sóng âm rất cao (khoảng 40 000 Hz, tai người không nghe được), rồi đo thời gian t từ lúc phát đến lúc nghe tiếng vọng. Âm đi tới vật rồi quay về, tức là đi **hai lần** khoảng cách, nên: **khoảng cách = vận tốc âm × thời gian ÷ 2**. Âm trong không khí đi khoảng 343 m/s = 34 300 cm/s. Tiếng vọng về sau 1,17 phần nghìn giây thì vật cách 34 300 × 0,00117 ÷ 2 ≈ 20 cm. Trong giả lập, cảm biến bắn ra 21 tia thẳng hình quạt và lấy điểm chạm gần nhất, thay cho sóng âm.\n\nRobot đang chạy có **quán tính**: tắt motor rồi nó vẫn trôi thêm một đoạn mới đứng hẳn. Chạy càng nhanh, đoạn trôi càng dài. So số đo lúc ra lệnh dừng với số đo lúc đã đứng yên, bạn biết robot trôi bao nhiêu.\n\nCảm biến đo nhiều lần mỗi giây, nhưng giữa hai lần đo robot vẫn chạy. Vì vậy số đo nhảy từng nấc, ví dụ 21,3 rồi 19,6, và hiếm khi rơi đúng vào một số tròn.\n\nNói với học sinh: con dơi kêu \"chíp\" rồi nghe tiếng vọng. Tiếng vọng về càng nhanh thì vật càng gần. Giống như ném quả bóng vào tường: bóng bay đi rồi bay về, nên đường bóng đi dài gấp đôi khoảng cách tới tường.",
   "mucTieu": [
     {
       "loai": "khoangCachCuoi",
@@ -152,14 +152,14 @@
     }
   ],
   "goiY": [
-    "Bài trước robot chờ cảm biến chạm. Bài này robot chờ điều gì? Hãy so sánh số đo khoảng cách với 20.",
+    "Bạn bịt mắt đi về phía tường, có người đọc to khoảng cách còn lại. Nghe tới đâu thì bạn dừng? Robot nghe con số đó từ cảm biến nào?",
     {
-      "noiDung": "**Chạy tới** → **chờ đến khi** ⟨khoảng cách (cm) đo bởi cảm biến siêu âm < 20⟩ → **dừng**. Khối so sánh \"<\" ở nhóm Phép toán.",
-      "moSauLanThu": 1
+      "noiDung": "Robot vừa chạy vừa canh **một con số**: tường còn xa bao nhiêu. Càng gần tường, số đó tăng hay giảm? Tới lúc nào thì robot thôi canh, và lúc đó nó phải làm gì?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Dừng lố vài cm? Đó là quán tính. Đặt tốc độ nhỏ hơn (ví dụ 30), hoặc cho robot dừng ở số lớn hơn 20 một chút (ví dụ < 21). Nhìn ô \"Khoảng cách\" để biết robot trôi thêm bao nhiêu.",
-      "moSauLanThu": 2
+      "noiDung": "Robot chạy qua vạch xanh luôn? Số đo nhảy từng nấc nên có thể không bao giờ đúng y con số bạn chờ. Robot đứng yên rồi mà số đo vẫn nhỏ hơn 20? Lấy 20 trừ số đo đó, bạn được quãng robot trôi thêm vì **quán tính**. Muốn trôi ít hơn thì đổi con số nào? Muốn bù cho quãng trôi thì đổi con số nào?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 30

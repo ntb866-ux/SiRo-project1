@@ -725,7 +725,7 @@
     }
   ],
   "deBai": "Sân là một mê cung **7 × 7 ô**, mỗi ô rộng 40 cm. Robot ở ô **A1** (góc dưới bên trái), **lối ra** (ô xanh) ở ô **G7** (góc trên bên phải).\n\nMê cung này **không chỉ có một lối**: có vòng lặp, nhiều đường khác nhau tới đích và nhiều **ngõ cụt**. Có đường ngắn, có đường vòng rất xa.\n\nHãy cho robot tới lối ra. Bạn có hai cách: **để robot tự dò đường** bằng cảm biến siêu âm, hoặc **tự tìm đường trên bản đồ** rồi lập trình từng đoạn đi và chỗ rẽ. Robot chạm vào ô lối ra là xong.\n\n**Thử thách ba sao:** đi đúng **đường ngắn nhất**, không bước vào ô nào ngoài đường đó.",
-  "nguyenLi": "Có hai cách giải, ứng với hai kiểu tư duy khác nhau.\n\n**1. Dò đường (không cần bản đồ).** Quy tắc **bàn tay phải**: ở mỗi ô thử rẽ phải trước, không được thì đi thẳng, rồi rẽ trái, cuối cùng quay đầu. Robot luôn có tường bên phải, nên đi dọc theo một bức tường liền. Vì ô lối ra nằm ở góc, cạnh tường bao ngoài, cách này **chắc chắn tới đích**, nhưng đi theo mọi ngõ cụt nên **rất lâu** (ở mê cung này khoảng 40 ô, gấp hơn hai lần đường ngắn nhất 16 ô).\n\n**2. Lập kế hoạch trên bản đồ.** Nhìn toàn bộ sân, chọn ra đường ngắn nhất rồi viết thành các lệnh \"đi N cm\", \"quay 90 độ\". Đây là **tìm đường đi ngắn nhất**, ý tưởng đứng sau bản đồ chỉ đường trên điện thoại: khi biết toàn cục thì chọn được lộ trình tốt, khi không biết chỉ còn cách thử. Máy tính làm việc này bằng thuật toán duyệt theo lớp (BFS): tô số 0 ở ô xuất phát, các ô kề là 1, tiếp theo là 2, cho tới khi số chạm ô đích.\n\nNói với học sinh: bàn tay phải giống đi trong nhà gương, chỉ cần không rời tay khỏi tường. Còn tìm đường ngắn nhất giống nhìn bản đồ từ trên cao rồi dùng bút tô lối đi.",
+  "nguyenLi": "Có hai cách giải, ứng với hai kiểu tư duy khác nhau.\n\n**1. Dò đường (không cần bản đồ).** Quy tắc **bàn tay phải**: đi sao cho tay phải không bao giờ rời tường. Robot luôn có tường bên phải, nên nó đi dọc theo một bức tường liền. Vì ô lối ra nằm ở góc, cạnh tường bao ngoài, cách này **chắc chắn tới đích**, nhưng đi theo mọi ngõ cụt nên **rất lâu** (ở mê cung này khoảng 40 ô, gấp hơn hai lần đường ngắn nhất 16 ô).\n\n**2. Lập kế hoạch trên bản đồ.** Nhìn toàn bộ sân, chọn ra đường ngắn nhất rồi mới cho robot chạy. Đây là **tìm đường đi ngắn nhất**, ý tưởng đứng sau bản đồ chỉ đường trên điện thoại: khi biết toàn cục thì chọn được lộ trình tốt, khi không biết chỉ còn cách thử. Máy tính làm việc này bằng thuật toán duyệt theo lớp (BFS): tô số 0 ở ô xuất phát, các ô kề là 1, tiếp theo là 2, cho tới khi số chạm ô đích.\n\nNói với học sinh: bàn tay phải giống đi trong nhà gương, chỉ cần không rời tay khỏi tường. Còn tìm đường ngắn nhất giống nhìn bản đồ từ trên cao rồi dùng bút tô lối đi.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -880,18 +880,14 @@
     }
   ],
   "goiY": [
-    "Thử dùng ngón tay đi từ A1 tới G7 trên màn hình. Có mấy đường khác nhau? Đường nào ngắn nhất? Nhớ rằng bạn có thể đi hết các ngõ cụt rồi quay lại, nhưng như vậy mất thời gian.",
+    "Thử dùng ngón tay đi từ A1 tới G7 trên màn hình. Có mấy đường khác nhau? Đường nào ngắn nhất, và làm sao bạn chắc là không còn đường ngắn hơn?",
     {
-      "noiDung": "Cách dò đường: lặp mãi { **quay phải 90 độ**; **lặp cho đến khi** ⟨khoảng cách (cm) đo bởi cảm biến siêu âm > 25⟩ { **quay trái 90 độ** }; **đi tới 40 cm** }. Ô rộng 40 cm nên tường trước mặt cách chừng 10 cm, còn lối trống thì cảm biến đo được từ 30 cm trở lên.",
-      "moSauLanThu": 1
+      "noiDung": "Chọn một trong hai cách. **Tự dò:** ở mỗi ô, robot phải biết hướng đang nhìn có tường chắn không, và chưa đi được thì phải nhìn tiếp hướng khác. **Theo bản đồ:** ghi ra giấy tên các ô bạn đi qua. Robot đi thẳng được mấy ô liền, tới ô nào thì phải đổi hướng?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Cách lập kế hoạch: viết ra danh sách \"đi … cm\" và \"quay … độ\". Mỗi ô là 40 cm, đi thẳng qua 2 ô thì **đi tới 80 cm**. Xe xuất phát hướng lên. Đường ngắn nhất đi qua các ô: A1 → A2 → B2 → C2 → C3 → C4 → B4 → B5 → A5 → A6 → B6 → C6 → C7 → D7 → E7 → F7 → G7.",
-      "moSauLanThu": 3
-    },
-    {
-      "noiDung": "Lời giải đường ngắn nhất: đi tới 40 cm, quay phải 90 độ, đi tới 80 cm, quay trái 90 độ, đi tới 80 cm, quay trái 90 độ, đi tới 40 cm, quay phải 90 độ, đi tới 40 cm, quay trái 90 độ, đi tới 40 cm, quay phải 90 độ, đi tới 40 cm, quay phải 90 độ, đi tới 80 cm, quay trái 90 độ, đi tới 40 cm, quay phải 90 độ, đi tới 160 cm.",
-      "moSauLanThu": 5
+      "noiDung": "Robot tự dò mà xoay mãi hoặc húc tường? So số đo khi trước mặt là tường của ô đang đứng với số đo khi trước mặt là lối trống, rồi chọn con số nằm giữa hai số đó. Robot theo bản đồ mà húc tường? Tìm **chỗ rẽ sai đầu tiên**: lúc đó robot đang nhìn hướng nào? Khi robot nhìn xuống dưới màn hình, bên phải của nó là bên trái của bạn.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 600
