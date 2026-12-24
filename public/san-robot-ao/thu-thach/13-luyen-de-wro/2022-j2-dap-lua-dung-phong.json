@@ -721,8 +721,8 @@
     "quangDuong",
     "thoiGian"
   ],
-  "deBai": "Nhà máy có **hai phòng cháy** (cột **đỏ**), một phòng có **người** (cột **vàng**), một phòng trống. Hãy đưa **một bình nước** vào **mỗi phòng cháy**. Đúng phòng được **15 điểm**, đưa nước vào phòng không cháy bị **trừ 3 điểm**.\n\nMỗi lần bấm Chạy, đám cháy ở **phòng khác**. Dập xong đám thứ hai thì **dừng**, không đi xem các phòng còn lại.\n\n**Số đo**: bốn phòng cách nhau **40 cm**, xe đứng ở hành lang trước phòng 1. Cột lửa cách hành lang **52 cm** về phía trước. Đối diện mỗi phòng có một bình nước, cách hành lang **36 cm** về phía sau.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay thấy rõ vật khi vật cách trục bánh **26 cm**.",
-  "nguyenLi": "**Tìm kiếm tuần tự.** Xem lần lượt từng phòng, gặp phòng cháy thì xử lí. Biết trước có đúng hai đám cháy, nên đếm tới 2 là dừng được. Vòng lặp \"**lặp cho đến khi**\" hợp hơn \"lặp 4 lần\": may thì xong sau hai phòng, xui mới phải xem cả bốn.\n\n**Nhìn rồi nhớ.** Cảm biến chỉ thấy màu khi xe đang ở gần cột lửa. Lùi ra lấy nước là không thấy nữa. Vì vậy phải cất kết quả vào **biến** ngay lúc nhìn thấy, rồi mới quyết định.\n\n**Nước dập lửa thế nào?** Lửa cần ba thứ: chất cháy, khí oxygen và nhiệt độ đủ cao. Nước hoá hơi thu rất nhiều nhiệt, khoảng 2,3 triệu jun cho mỗi kilôgam, nên vật cháy nguội xuống dưới nhiệt độ cháy. Hơi nước còn đẩy bớt không khí ra xa. Cháy xăng dầu hoặc cháy điện thì **không** được dùng nước.\n\nNói với học sinh: bạn mất hai chiếc bút trong bốn ngăn kéo. Tìm đủ hai chiếc rồi thì không cần mở ngăn còn lại.",
+  "deBai": "Nhà máy có **hai phòng cháy** (cột **đỏ**), một phòng có **người** (cột **vàng**), một phòng trống. Hãy đưa **một bình nước** vào **mỗi phòng cháy**. Đúng phòng được **15 điểm**, đưa nước vào phòng không cháy bị **trừ 3 điểm**.\n\nMỗi lần bấm Chạy, đám cháy ở **phòng khác**. Dập xong đám thứ hai thì **dừng**, không đi xem các phòng còn lại.\n\n**Số đo**: bốn phòng cách nhau **40 cm**, xe đứng ở hành lang trước phòng 1. Cột lửa cách hành lang **52 cm** về phía trước. Đối diện mỗi phòng có một bình nước, cách hành lang **36 cm** về phía sau.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay thấy rõ vật khi vật cách trục bánh **26 cm**. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.",
+  "nguyenLi": "**Tìm kiếm tuần tự.** Xem lần lượt từng phòng, gặp phòng cháy thì xử lí. Biết trước có đúng hai đám cháy, nên đủ hai là dừng được. May thì xong sau hai phòng, xui mới phải xem cả bốn. Số phòng phải xem không biết trước, chỉ biết khi nào thì đủ.\n\n**Nhìn rồi nhớ.** Cảm biến chỉ thấy màu khi xe đang ở gần cột lửa. Lùi ra lấy nước là không thấy nữa. Vì vậy điều vừa thấy phải được ghi nhớ ngay lúc đó, rồi mới quyết định.\n\n**Nước dập lửa thế nào?** Lửa cần ba thứ: chất cháy, khí oxygen và nhiệt độ đủ cao. Nước hoá hơi thu rất nhiều nhiệt, khoảng 2,3 triệu jun cho mỗi kilôgam, nên vật cháy nguội xuống dưới nhiệt độ cháy. Hơi nước còn đẩy bớt không khí ra xa. Cháy xăng dầu hoặc cháy điện thì **không** được dùng nước.\n\nNói với học sinh: bạn mất hai chiếc bút trong bốn ngăn kéo. Tìm đủ hai chiếc rồi thì không cần mở ngăn còn lại.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -772,18 +772,14 @@
     }
   ],
   "goiY": [
-    "Làm với phòng 1 trước: đi tới gần, đọc màu, lùi về. Lùi về rồi thì làm sao nhớ là phòng đó có cháy?",
+    "Bạn nhìn vào phòng 1 rồi quay lưng đi lấy nước. Lúc quay lưng, bạn không còn thấy phòng nữa. Nhờ đâu bạn vẫn biết phòng đó có cháy?",
     {
-      "noiDung": "Đi 26, **nếu** thấy màu đỏ thì đặt biến **cháy** = 1, lùi 26. Nhớ đặt cháy = 0 trước khi nhìn phòng mới.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Lấy nước: quay phải 180, đi 19, hạ lồng, lùi 19. Dập lửa: quay phải 180, đi 18, giơ lồng, lùi 18, tăng **đã dập** thêm 1.",
+      "noiDung": "Xe cần nhớ hai điều khác nhau: **phòng này** có cháy không, và **đã dập** được mấy đám. Điều nào phải xoá đi khi sang phòng mới, điều nào phải giữ? Nhờ điều nào mà xe biết lúc nào được nghỉ?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "**Lặp cho đến khi đã dập = 2** { nhìn phòng; nếu cháy = 1 thì lấy nước và dập; quay phải 90, đi 40, quay trái 90 }.",
-      "moSauLanThu": 3
+      "noiDung": "Phòng trống cũng bị đưa nước vào? Xem xe có còn nhớ kết quả của phòng trước không. Dập đủ hai đám mà xe vẫn đi tiếp thì xem số đám đã dập thay đổi lúc nào. Bình nước đụng cột lửa thì nhớ rằng bình ở trước trục bánh.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 200

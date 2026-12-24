@@ -369,8 +369,8 @@
     "quangDuong",
     "thoiGian"
   ],
-  "deBai": "Ba nông trại **xanh lá, vàng, đỏ** đang chờ cây con. Hãy chở mỗi cây từ hàng dưới lên **ô xám** trong ruộng **cùng màu** ở ngay phía trên. Mỗi cây đúng ô được **20 điểm**. Xong việc thì xe dừng ở **ô đích** cuối lối đi.\n\nTừ lối đi lên mỗi ruộng có **hai đường**: đường **thẳng** và đường **vòng** bên phải. Một trong hai đường bị **rào** chắn, và mỗi lần bấm Chạy, rào lại **đổi chỗ**. Đường thẳng có rào thì đi vòng, không có rào thì đi thẳng. Đừng chạm rào.\n\n**Số đo**: xe nhìn sang phải, đứng ngay cột 1. Các cột cách nhau **60 cm**. Cây con ở phía dưới lối đi **45 cm**, ô xám ở phía trên **77 cm**. Rào rộng **24 cm**, cách lối đi **24 cm**. Đường vòng lệch sang phải **30 cm**, đi lên **45 cm** là đã vượt qua hàng rào.\n\nXe có **cảm biến siêu âm bên hông trái**: khi xe nhìn sang phải thì cảm biến nhìn lên phía ruộng. **Cánh tay mang lồng** ở cổng **C** (80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.",
-  "nguyenLi": "**Cảm biến siêu âm** phát tiếng rất cao rồi chờ tiếng vọng. Sóng đi tới vật rồi quay về, nên khoảng cách = tốc độ âm × thời gian : 2. Âm trong không khí đi khoảng 340 m/s. Đường thẳng có rào thì số đo khoảng 10–20 cm, không có rào thì sóng đi tới tận tường, xa hơn nhiều. Lấy ngưỡng **40 cm** để phân biệt.\n\n**Đường vòng là cộng các độ dời.** Sang phải *d*, lên 45, sang trái *d*, lên 15. Hai đoạn ngang ngược chiều nên triệt tiêu, tổng chỉ còn 60 cm đi lên. Xe tới đúng chỗ dù *d* bằng bao nhiêu.\n\n**Một biến thay cho hai chương trình.** Không có rào thì đặt *d* = 0: xe vẫn làm đủ các bước nhưng đoạn ngang dài 0 cm, tức là đi thẳng. Lúc trở về, xe đứng lệch *d* so với cột cũ, nên sang cột kế tiếp chỉ còn **60 − d**.\n\nNói với học sinh: giữa hành lang có vũng nước, bạn bước sang phải, đi qua, rồi bước lại sang trái. Không có vũng nước thì \"bước sang 0 bước\".",
+  "deBai": "Ba nông trại **xanh lá, vàng, đỏ** đang chờ cây con. Hãy chở mỗi cây từ hàng dưới lên **ô xám** trong ruộng **cùng màu** ở ngay phía trên. Mỗi cây đúng ô được **20 điểm**. Xong việc thì xe dừng ở **ô đích** cuối lối đi.\n\nTừ lối đi lên mỗi ruộng có **hai đường**: đường **thẳng** và đường **vòng** bên phải. Một trong hai đường bị **rào** chắn, và mỗi lần bấm Chạy, rào lại **đổi chỗ**. Đường thẳng có rào thì đi vòng, không có rào thì đi thẳng. Đừng chạm rào.\n\n**Số đo**: xe nhìn sang phải, đứng ngay cột 1. Các cột cách nhau **60 cm**. Cây con ở phía dưới lối đi **45 cm**, ô xám ở phía trên **77 cm**. Rào rộng **24 cm**, cách lối đi **24 cm**. Đường vòng lệch sang phải **30 cm**, đi lên **45 cm** là đã vượt qua hàng rào.\n\nXe có **cảm biến siêu âm bên hông trái**: khi xe nhìn sang phải thì cảm biến nhìn lên phía ruộng. **Cánh tay mang lồng** ở cổng **C** (80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.",
+  "nguyenLi": "**Cảm biến siêu âm** phát tiếng rất cao rồi chờ tiếng vọng. Sóng đi tới vật rồi quay về, nên khoảng cách = tốc độ âm × thời gian : 2. Âm trong không khí đi khoảng 340 m/s. Đường thẳng có rào thì sóng dội về sớm, số đo nhỏ. Không có rào thì sóng đi tới tận tường, số đo lớn hơn nhiều. Hãy xem hai số đó rồi tự chọn ngưỡng ở giữa.\n\n**Đường vòng là cộng các độ dời.** Đoạn sang phải và đoạn sang trái dài bằng nhau mà ngược chiều nên triệt tiêu, chỉ còn các đoạn đi lên. Vì vậy xe tới đúng chỗ dù đường vòng rộng hay hẹp.\n\n**Đi thẳng cũng là một đường vòng.** Tưởng tượng đường vòng hẹp dần, hẹp dần tới hết: nó thành đường thẳng. Hai đường đi vì vậy viết chung được một cách, chỉ khác nhau một con số.\n\nNói với học sinh: giữa hành lang có vũng nước, bạn bước sang phải, đi qua, rồi bước lại sang trái. Vũng nước nhỏ thì bước sang ít, vũng lớn thì bước sang nhiều.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -434,16 +434,12 @@
   "goiY": [
     "Vẽ ra giấy hai đường đi từ lối đi lên ruộng: một đường thẳng, một đường vòng qua bên phải rào. Hai đường khác nhau ở những đoạn nào?",
     {
-      "noiDung": "Lấy cây: quay phải 90, đi 28, hạ lồng, lùi 28, quay trái 90. Trước đó, hãy đọc siêu âm và đặt biến **vòng** bằng 30 nếu số đo nhỏ hơn 40, ngược lại bằng 0.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Đi lên: đi (vòng), trái 90, đi 45, trái 90, đi (vòng), phải 90, đi 15, giơ lồng. Khi vòng = 0 thì xe đi thẳng.",
+      "noiDung": "Đứng ở lối đi, nhờ con số nào mà xe biết đường thẳng có rào hay không? Xe hỏi con số đó lúc nào thì đúng, lúc đang nhìn hướng nào? Biết rồi thì xe cần nhớ **điều gì** để cả lúc đi lẫn lúc về đều đi đúng đường?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Trở về: lùi 15, phải 90, đi (vòng), trái 90, lùi 45, phải 90, đi **60 − vòng** là tới cột kế tiếp. **Lặp 3 lần** tất cả.",
-      "moSauLanThu": 3
+      "noiDung": "Cột đầu đúng, cột sau lệch sang phải? Xem lúc đi vòng xong xe trở về lối đi ở chỗ nào, có đúng cột cũ không. Từ đó tới cột kế tiếp còn bao xa?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 240

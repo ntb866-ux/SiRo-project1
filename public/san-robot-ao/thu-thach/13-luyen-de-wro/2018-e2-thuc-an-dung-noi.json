@@ -422,8 +422,8 @@
     "mauGiua",
     "thoiGian"
   ],
-  "deBai": "Thức ăn không bán được vẫn còn ích, đừng vứt đi! Hãy đưa **ba món** về đúng nơi, mỗi món được **20 điểm**:\n\n**Xanh lá** (chưa chín) tới **phòng ủ chín**, hướng **120°**. **Vàng** (xấu mã) tới **xưởng chế biến**, hướng **180°**. **Xanh dương** (đã hỏng) tới **bể khí sinh học**, hướng **240°**.\n\nBa món nằm ở ba lối phía trên, hướng **−60°, 0°, 60°**. Mỗi lần bấm Chạy, chúng lại **đổi chỗ**. Đừng làm xê dịch hai **rào trắng**. Làm xong thì xe đứng ở **vòng tròn giữa sân**.\n\n**Hướng** là góc tính từ hướng nhìn lên, quay phải thì tăng. Xe đứng giữa sân, mũi ở hướng 0°.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ). Từ giữa sân đi **24 cm** thì **cảm biến màu** thấy rõ món ăn, đi thêm **9 cm** thì món ăn nằm trong lồng. Chở tới nơi: đi **36 cm** rồi giơ lồng.",
-  "nguyenLi": "**Hướng là một con số.** Đang ở hướng *a*, muốn nhìn về hướng *n* thì quay phải **n − a** độ. Từ −60° tới 180° là 180 − (−60) = 240°. Kết quả âm thì quay sang trái. Biến **hướng** ghi lại xe đang nhìn đâu, nên một khối tự tạo dùng được cho mọi cặp hướng.\n\n**Màu đổi thành hướng.** Ba khối \"nếu\" biến màu thành số 120, 180 hoặc 240. Từ đó chương trình chỉ làm toán với con số.\n\n**Vì sao đưa về ba nơi này?** Nhiều loại quả vẫn chín tiếp sau khi hái, nhờ khí **etilen** do chính chúng toả ra; phòng ủ giữ khí và nhiệt độ thích hợp. Quả méo vẫn ngon, làm mứt hay nước ép được. Thức ăn hỏng thì vi khuẩn phân huỷ khi **không có oxi**, sinh ra khí **metan** dùng để đun nấu. Đó là chuyển hoá năng lượng hoá học trong thức ăn thành nhiệt.\n\nNói với học sinh: mặt đồng hồ chỉ số 2, muốn tới số 6 thì kim đi 6 − 2 = 4 số. Hướng của xe cũng trừ như vậy.",
+  "deBai": "Thức ăn không bán được vẫn còn ích, đừng vứt đi! Hãy đưa **ba món** về đúng nơi, mỗi món được **20 điểm**:\n\n**Xanh lá** (chưa chín) tới **phòng ủ chín**, hướng **120°**. **Vàng** (xấu mã) tới **xưởng chế biến**, hướng **180°**. **Xanh dương** (đã hỏng) tới **bể khí sinh học**, hướng **240°**.\n\nBa món nằm ở ba lối phía trên, hướng **−60°, 0°, 60°**. Mỗi lần bấm Chạy, chúng lại **đổi chỗ**. Đừng làm xê dịch hai **rào trắng**. Làm xong thì xe đứng ở **vòng tròn giữa sân**.\n\n**Hướng** là góc tính từ hướng nhìn lên, quay phải thì tăng. Xe đứng giữa sân, mũi ở hướng 0°.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ). Từ giữa sân đi **24 cm** thì **cảm biến màu** thấy rõ món ăn, đi thêm **9 cm** thì món ăn nằm trong lồng. Chở tới nơi: đi **36 cm** rồi giơ lồng. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.",
+  "nguyenLi": "**Hướng là một con số.** Muốn biết phải quay bao nhiêu thì so hướng đang nhìn với hướng cần nhìn. Kết quả mang dấu âm nghĩa là quay về phía ngược lại. Muốn so được, xe phải luôn biết mình đang nhìn về đâu.\n\n**Màu chỉ là kí hiệu.** Nhìn màu xong, xe chỉ cần nhớ nơi phải tới. Từ đó chương trình làm toán với con số, không cần nhìn màu nữa.\n\n**Vì sao đưa về ba nơi này?** Nhiều loại quả vẫn chín tiếp sau khi hái, nhờ khí **etilen** do chính chúng toả ra; phòng ủ giữ khí và nhiệt độ thích hợp. Quả méo vẫn ngon, làm mứt hay nước ép được. Thức ăn hỏng thì vi khuẩn phân huỷ khi **không có oxi**, sinh ra khí **metan** dùng để đun nấu. Đó là chuyển hoá năng lượng hoá học trong thức ăn thành nhiệt.\n\nNói với học sinh: mặt đồng hồ chỉ số 2, muốn tới số 6 thì kim đi 6 − 2 = 4 số. Hướng của xe cũng trừ như vậy.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -484,18 +484,14 @@
     }
   ],
   "goiY": [
-    "Xe đang nhìn về hướng 60°, muốn nhìn về hướng 180° thì quay phải bao nhiêu độ? Bạn làm phép tính gì?",
+    "Xe đang nhìn về hướng 60°, muốn nhìn về hướng 180° thì quay bao nhiêu độ, về phía nào? Bạn làm phép tính gì?",
     {
-      "noiDung": "Lấy một món: giơ lồng, đi 24, đọc màu, đi 9, hạ lồng, lùi 33. Trả một món: đi 36, giơ lồng, lùi 36.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Đặt biến **đích** theo màu: xanh lá 120, vàng 180, xanh dương 240. Khối tự tạo **quay tới (n)**: quay phải **n − hướng**, rồi đặt hướng = n.",
+      "noiDung": "Mỗi món có hai hướng cần nhớ: hướng tới **lấy** và hướng tới **trả**. Hướng nào biết trước, hướng nào phải nhìn màu mới biết? Xe còn phải nhớ thêm một điều nữa thì mới tính được góc quay. Đó là điều gì?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đặt hướng = 0, kệ = −60. **Lặp 3 lần**: quay tới (kệ), lấy món, quay tới (đích), trả món, tăng kệ thêm 60.",
-      "moSauLanThu": 3
+      "noiDung": "Món đầu đúng, món sau sai? Sau mỗi lần quay, xe có còn nhìn về hướng 0° nữa không? Hãy đọc to \"xe đang nhìn về hướng …\" sau từng lần quay và so với xe trên sân.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 180

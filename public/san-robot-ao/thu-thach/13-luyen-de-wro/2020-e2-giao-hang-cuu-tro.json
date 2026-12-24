@@ -505,8 +505,8 @@
     "mauGiua",
     "thoiGian"
   ],
-  "deBai": "Sau cơn bão, ba khu trong làng cần hàng gấp. Trong kho có **ba món hàng** và một **máy phát điện** hỏng. Hãy giao mỗi món tới đúng khu, mỗi món **20 điểm**:\n\n**Đỏ** là thùng thuốc, giao cho **bệnh viện**. **Xanh dương** là bình nước, giao cho **trường học**. **Vàng** là pin dự trữ, giao cho **khu nhà ở**. **Xanh lá** là máy phát điện, **để yên tại chỗ**.\n\nMỗi lần bấm Chạy, hàng trong kho lại khác, và có khi **hai món cùng loại**. Mỗi khu có **hai chỗ**, chỗ thứ hai ở bên phải chỗ thứ nhất **20 cm**.\n\n**Số đo** theo trục ngang, gốc 0 ở giữa sân: bốn cột hàng ở **−60, −20, 20, 60**. Chỗ thứ nhất của bệnh viện ở **−60**, của trường học ở **−10**, của khu nhà ở ở **40**. Xe đứng ở giữa phố, vị trí **−60**. Kho và các khu đều cách giữa phố **50 cm**.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Đi tới **24 cm** thì **cảm biến màu** thấy rõ món hàng, đi thêm **9 cm** thì món hàng nằm gọn trong lồng.",
-  "nguyenLi": "**Vị trí là tọa độ.** Lối giữa phố giống một **trục số**. Đi từ tọa độ x tới tọa độ n thì độ dời là **n − x**: dương là sang phải, âm là sang trái. Nhờ vậy một khối *tới (n)* đưa xe đến bất kì chỗ nào.\n\n**Biến nhớ chỗ trống kế tiếp.** Mỗi khu có một biến giữ tọa độ của chỗ còn trống. Giao xong một món thì cộng thêm 20. Món thứ hai cùng loại tự động vào chỗ bên cạnh, không đè lên món thứ nhất. Kho hàng thật cũng quản lí ngăn chứa như vậy.\n\n**Giá trị báo hiệu.** Trước khi đọc màu, đặt đích = 999, một tọa độ không có trên sân. Nếu sau ba khối \"nếu\" mà đích vẫn là 999 thì món này không thuộc khu nào, đó là máy phát điện. Xe chỉ việc lùi ra.\n\n**Màu và ánh sáng.** Vật đỏ phản xạ ánh sáng đỏ và hấp thụ phần còn lại. Cảm biến đo ba phần đỏ, lục, lam dội về rồi so để gọi tên màu.\n\nNói với học sinh: bạn xếp vở lên kệ của ba lớp. Đặt xong một quyển thì dán mũi tên sang ô kế bên, quyển sau cứ theo mũi tên mà đặt.",
+  "deBai": "Sau cơn bão, ba khu trong làng cần hàng gấp. Trong kho có **ba món hàng** và một **máy phát điện** hỏng. Hãy giao mỗi món tới đúng khu, mỗi món **20 điểm**:\n\n**Đỏ** là thùng thuốc, giao cho **bệnh viện**. **Xanh dương** là bình nước, giao cho **trường học**. **Vàng** là pin dự trữ, giao cho **khu nhà ở**. **Xanh lá** là máy phát điện, **để yên tại chỗ**.\n\nMỗi lần bấm Chạy, hàng trong kho lại khác, và có khi **hai món cùng loại**. Mỗi khu có **hai chỗ**, chỗ thứ hai ở bên phải chỗ thứ nhất **20 cm**.\n\n**Số đo** theo trục ngang, gốc 0 ở giữa sân: bốn cột hàng ở **−60, −20, 20, 60**. Chỗ thứ nhất của bệnh viện ở **−60**, của trường học ở **−10**, của khu nhà ở ở **40**. Xe đứng ở giữa phố, vị trí **−60**. Kho và các khu đều cách giữa phố **50 cm**.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Đi tới **24 cm** thì **cảm biến màu** thấy rõ món hàng, đi thêm **9 cm** thì món hàng nằm gọn trong lồng. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.",
+  "nguyenLi": "**Vị trí là tọa độ.** Lối giữa phố giống một **trục số**. Đi từ tọa độ x tới tọa độ n thì độ dời là **n − x**: dương là sang phải, âm là sang trái. Nhờ vậy chỉ cần một cách đi cho mọi chỗ.\n\n**Nhớ chỗ trống kế tiếp.** Mỗi khu đầy lên theo nhịp riêng nên phải nhớ riêng từng khu, và cập nhật sau mỗi lần giao. Kho hàng thật cũng quản lí ngăn chứa như vậy.\n\n**Giá trị báo hiệu.** Có một món không thuộc khu nào. Lập trình viên hay dùng một giá trị không thể có thật để đánh dấu \"chưa có nơi đến\", rồi kiểm tra lại dấu đó trước khi hành động.\n\n**Màu và ánh sáng.** Vật đỏ phản xạ ánh sáng đỏ và hấp thụ phần còn lại. Cảm biến đo ba phần đỏ, lục, lam dội về rồi so để gọi tên màu.\n\nNói với học sinh: bạn xếp vở lên kệ của ba lớp. Đặt xong một quyển thì dán mũi tên sang ô kế bên, quyển sau cứ theo mũi tên mà đặt.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -570,16 +570,12 @@
   "goiY": [
     "Với mỗi món hàng, xe phải trả lời hai câu hỏi: món này của khu nào, và khu đó còn trống chỗ nào?",
     {
-      "noiDung": "Khối **tới (n)**: quay phải 90, đi tới **n − x**, quay trái 90, đặt x = n. Lấy hàng: đi 24, đọc màu, đi 9, hạ lồng, lùi 33.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Ba biến **bệnh viện** = −60, **trường học** = −10, **nhà ở** = 40. Thấy màu đỏ thì đặt đích = bệnh viện rồi tăng bệnh viện thêm 20. Hai màu kia cũng vậy.",
+      "noiDung": "Dán lên cửa mỗi khu một mẩu giấy ghi \"chỗ trống kế tiếp ở …\". Giao xong một món thì mẩu giấy nào phải sửa? Còn máy phát điện không thuộc khu nào thì làm sao xe biết là phải bỏ qua?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đặt đích = 999 trước khi đọc màu. Nếu đích < 999: lấy hàng, tới (đích), phải 180, đi 33, giơ lồng, lùi 33, phải 180. Không thì lùi 24. Lặp 4 lần, mỗi lần tăng cột thêm 40.",
-      "moSauLanThu": 3
+      "noiDung": "Món thứ hai cùng loại đè lên món thứ nhất? Mẩu giấy của khu đó chưa được sửa. Xe đi lệch hẳn sau vài món? Sau mỗi lần đi ngang, xe có ghi lại mình đang đứng ở đâu không? Máy phát điện cũng bị chở đi thì xem xe còn nhớ nơi đến của món trước không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 260

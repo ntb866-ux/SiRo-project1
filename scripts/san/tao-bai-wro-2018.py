@@ -9,7 +9,14 @@ import importlib.util, itertools, math, os
 _dd = importlib.util.spec_from_file_location('wro', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wro_chung.py'))
 W = importlib.util.module_from_spec(_dd)
 _dd.loader.exec_module(W)
-Ve, vung, hop, san_phang, goi_y, tron, net, chu, tru = W.Ve, W.vung, W.hop, W.san_phang, W.goi_y, W.tron, W.net, W.chu, W.tru
+Ve, vung, hop, san_phang, tron, net, chu, tru = W.Ve, W.vung, W.hop, W.san_phang, W.tron, W.net, W.chu, W.tru
+
+
+def ba_muc(mot, hai, ba):
+    """Ba mức gợi ý, xem docs/huong-dan-them-bai.md mục 3b."""
+    return [mot, {'noiDung': hai, 'moSauLanThu': 2}, {'noiDung': ba, 'moSauLanThu': 4}]
+
+
 BIEN, GIO, HA, CAN_LAP, CAN_KHOI_RIENG, khoi_toi_da = W.BIEN, W.GIO, W.HA, W.CAN_LAP, W.CAN_KHOI_RIENG, W.khoi_toi_da
 NAM = 2018
 DO, VANG, LA, LAM = '#DC2626', '#FACC15', '#16C016', '#2563EB'
@@ -59,9 +66,9 @@ def chon_qua_chin():
         'deBai': 'Kho có **năm quả**, trong đó **ba quả chín màu đỏ** bán được ngay. Hãy đưa các quả đỏ xuống **siêu thị** (dải hồng viền đỏ phía dưới). Mỗi quả được **10 điểm**.\n\n'
                  'Quả vàng, xanh lá và xanh dương sẽ được dùng vào việc khác, nên hãy **để yên** tại chỗ. Mỗi lần bấm Chạy, các quả lại **đổi chỗ**.\n\n'
                  '**Số đo**: năm chỗ để quả cách nhau **36 cm**, cách lối đi **50 cm**. Xe đứng ngay dưới chỗ số 1. Làm xong thì xe dừng ở **ô đích** cuối lối đi, cách chỗ số 5 thêm 36 cm.\n\n'
-                 'Xe có **cánh tay mang lồng**, động cơ cổng **C**: góc **80** là giơ, góc **0** là hạ. Đi tới **24 cm** thì **cảm biến màu** thấy rõ quả, đi thêm **9 cm** thì quả nằm gọn trong lồng.',
-        'nguyenLi': '**Rẽ nhánh.** Xe làm cùng một việc ở cả năm chỗ: tới gần, nhìn, rồi quyết định. Câu hỏi "có phải màu đỏ không?" chỉ có hai câu trả lời, nên khối **nếu … không thì** là đủ. Dù đi nhánh nào, xe cũng phải **trở về lối đi, mũi nhìn lên**, thì vòng lặp sau mới chạy đúng.\n\n'
-                    '**Kiểm tra quãng đường.** Nhánh lấy quả: tới 24 + 9 = 33 cm, lùi 33 cm. Nhánh bỏ qua: tới 24 cm, lùi 24 cm. Cả hai đều có tổng độ dời bằng 0.\n\n'
+                 'Xe có **cánh tay mang lồng**, động cơ cổng **C**: góc **80** là giơ, góc **0** là hạ. Đi tới **24 cm** thì **cảm biến màu** thấy rõ quả, đi thêm **9 cm** thì quả nằm gọn trong lồng. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.',
+        'nguyenLi': '**Rẽ nhánh.** Xe làm cùng một việc ở cả năm chỗ: tới gần, nhìn, rồi quyết định. Câu hỏi "có phải màu đỏ không?" chỉ có hai câu trả lời, nên chỉ có hai cách làm tiếp.\n\n'
+                    '**Đi bao nhiêu thì về bấy nhiêu.** Tiến rồi lùi cùng một quãng thì **độ dời** bằng 0, xe trở lại đúng chỗ cũ. Hai cách làm tiến vào sâu khác nhau, nên quãng lùi cũng khác nhau.\n\n'
                     '**Vì sao màu báo độ chín?** Quả non có nhiều **diệp lục**, chất này phản xạ ánh sáng lục. Khi chín, diệp lục bị phân huỷ và các sắc tố khác lộ ra hoặc được tạo thêm, ví dụ lycopen ở cà chua phản xạ ánh sáng đỏ. Cảm biến đo phần đỏ, lục, lam dội về để nhận ra điều đó. Màu ở bài này là quy ước, ngoài đời có loại quả chín vẫn xanh.\n\n'
                     'Nói với học sinh: bạn đi dọc quầy cà chua. Quả nào đỏ thì bỏ vào giỏ, không đỏ thì đi tiếp.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 20, 'moTa': 'Ít nhất hai quả chín vào siêu thị (20 điểm)'}],
@@ -70,10 +77,9 @@ def chon_qua_chin():
             {'moTa': 'Đủ ba quả chín, các quả khác còn nguyên chỗ', 'dieuKien': du + [{'loai': 'vatTheConNguyen', 'vatThe': [3, 4]}]},
             {'moTa': 'Đủ ba quả chín, dừng ở ô đích, có vòng lặp, tối đa 18 khối', 'dieuKien': du + [{'loai': 'dungTrongVung', 'vung': 'dich'}, CAN_LAP, khoi_toi_da(18)]},
         ],
-        'goiY': goi_y('Hãy đóng vai xe ở một chỗ để quả. Khi nhìn thấy quả đỏ thì bạn làm gì? Khi quả không đỏ thì sao?',
-                      'Giơ lồng, đi 24, rồi dùng khối **nếu … không thì** với câu hỏi "thấy màu đỏ". Nhánh "không thì" chỉ cần lùi 24.',
-                      'Nhánh quả đỏ: đi 9, hạ lồng, lùi 33, quay phải 180, đi 36, giơ lồng, lùi 36, quay phải 180.',
-                      'Sau khối nếu: quay phải 90, đi 36, quay trái 90 để sang chỗ kế tiếp. Đặt tất cả vào **lặp 5 lần**.'),
+        'goiY': ba_muc('Hãy đóng vai xe ở một chỗ để quả. Khi nhìn thấy quả đỏ thì bạn làm gì? Khi quả không đỏ thì sao?',
+                       'Tách việc ở **một chỗ** ra trước, bốn chỗ còn lại làm y như vậy. Xét xong một chỗ, xe phải đứng ở đâu và nhìn về hướng nào thì mới sang chỗ kế tiếp mà không bị lệch?',
+                       'Tới siêu thị mà vẫn 0 điểm? Nhìn xem quả có đi theo xe không. Lồng phải ở trên cao hay dưới thấp khi xe tiến vào quả, khi kéo quả đi, khi muốn quả ở lại? Chỗ đầu đúng mà chỗ sau sai thì so vị trí xe trước và sau khi xét một chỗ.'),
         'thoiGianToiDa': 240,
     }, {
         'tenXe': 'Xe chọn quả: lồng và cảm biến màu',
@@ -125,9 +131,9 @@ def dung_noi():
                  '**Xanh lá** (chưa chín) tới **phòng ủ chín**, hướng **120°**. **Vàng** (xấu mã) tới **xưởng chế biến**, hướng **180°**. **Xanh dương** (đã hỏng) tới **bể khí sinh học**, hướng **240°**.\n\n'
                  'Ba món nằm ở ba lối phía trên, hướng **−60°, 0°, 60°**. Mỗi lần bấm Chạy, chúng lại **đổi chỗ**. Đừng làm xê dịch hai **rào trắng**. Làm xong thì xe đứng ở **vòng tròn giữa sân**.\n\n'
                  '**Hướng** là góc tính từ hướng nhìn lên, quay phải thì tăng. Xe đứng giữa sân, mũi ở hướng 0°.\n\n'
-                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ). Từ giữa sân đi **24 cm** thì **cảm biến màu** thấy rõ món ăn, đi thêm **9 cm** thì món ăn nằm trong lồng. Chở tới nơi: đi **36 cm** rồi giơ lồng.',
-        'nguyenLi': '**Hướng là một con số.** Đang ở hướng *a*, muốn nhìn về hướng *n* thì quay phải **n − a** độ. Từ −60° tới 180° là 180 − (−60) = 240°. Kết quả âm thì quay sang trái. Biến **hướng** ghi lại xe đang nhìn đâu, nên một khối tự tạo dùng được cho mọi cặp hướng.\n\n'
-                    '**Màu đổi thành hướng.** Ba khối "nếu" biến màu thành số 120, 180 hoặc 240. Từ đó chương trình chỉ làm toán với con số.\n\n'
+                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ). Từ giữa sân đi **24 cm** thì **cảm biến màu** thấy rõ món ăn, đi thêm **9 cm** thì món ăn nằm trong lồng. Chở tới nơi: đi **36 cm** rồi giơ lồng. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.',
+        'nguyenLi': '**Hướng là một con số.** Muốn biết phải quay bao nhiêu thì so hướng đang nhìn với hướng cần nhìn. Kết quả mang dấu âm nghĩa là quay về phía ngược lại. Muốn so được, xe phải luôn biết mình đang nhìn về đâu.\n\n'
+                    '**Màu chỉ là kí hiệu.** Nhìn màu xong, xe chỉ cần nhớ nơi phải tới. Từ đó chương trình làm toán với con số, không cần nhìn màu nữa.\n\n'
                     '**Vì sao đưa về ba nơi này?** Nhiều loại quả vẫn chín tiếp sau khi hái, nhờ khí **etilen** do chính chúng toả ra; phòng ủ giữ khí và nhiệt độ thích hợp. Quả méo vẫn ngon, làm mứt hay nước ép được. Thức ăn hỏng thì vi khuẩn phân huỷ khi **không có oxi**, sinh ra khí **metan** dùng để đun nấu. Đó là chuyển hoá năng lượng hoá học trong thức ăn thành nhiệt.\n\n'
                     'Nói với học sinh: mặt đồng hồ chỉ số 2, muốn tới số 6 thì kim đi 6 − 2 = 4 số. Hướng của xe cũng trừ như vậy.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 20, 'moTa': 'Ít nhất một món về đúng nơi (20 điểm)'}],
@@ -136,10 +142,9 @@ def dung_noi():
             {'moTa': 'Cả ba món đúng nơi, rào trắng còn nguyên, xe về giữa sân', 'dieuKien': du + [{'loai': 'vatTheConNguyen', 'vatThe': [0, 1]}, {'loai': 'dungTrongVung', 'vung': 'giua'}]},
             {'moTa': 'Cả ba món đúng nơi, có vòng lặp và khối tự tạo', 'dieuKien': du + [CAN_LAP, CAN_KHOI_RIENG]},
         ],
-        'goiY': goi_y('Xe đang nhìn về hướng 60°, muốn nhìn về hướng 180° thì quay phải bao nhiêu độ? Bạn làm phép tính gì?',
-                      'Lấy một món: giơ lồng, đi 24, đọc màu, đi 9, hạ lồng, lùi 33. Trả một món: đi 36, giơ lồng, lùi 36.',
-                      'Đặt biến **đích** theo màu: xanh lá 120, vàng 180, xanh dương 240. Khối tự tạo **quay tới (n)**: quay phải **n − hướng**, rồi đặt hướng = n.',
-                      'Đặt hướng = 0, kệ = −60. **Lặp 3 lần**: quay tới (kệ), lấy món, quay tới (đích), trả món, tăng kệ thêm 60.'),
+        'goiY': ba_muc('Xe đang nhìn về hướng 60°, muốn nhìn về hướng 180° thì quay bao nhiêu độ, về phía nào? Bạn làm phép tính gì?',
+                       'Mỗi món có hai hướng cần nhớ: hướng tới **lấy** và hướng tới **trả**. Hướng nào biết trước, hướng nào phải nhìn màu mới biết? Xe còn phải nhớ thêm một điều nữa thì mới tính được góc quay. Đó là điều gì?',
+                       'Món đầu đúng, món sau sai? Sau mỗi lần quay, xe có còn nhìn về hướng 0° nữa không? Hãy đọc to "xe đang nhìn về hướng …" sau từng lần quay và so với xe trên sân.'),
         'thoiGianToiDa': 180,
     }, {
         'tenXe': 'Xe phân loại thức ăn: lồng và cảm biến màu',
@@ -194,10 +199,10 @@ def du_lieu_dat():
         'deBai': 'Nông trại đo đất trước khi trồng. Kết quả nằm trên **bốn thẻ** ở đầu lối đi: thẻ **trắng** là đất màu mỡ, thẻ **đen** là đất bạc màu. Thẻ số 1 nói về **thửa ruộng 1**, thẻ số 2 về thửa 2, cứ thế tới 4.\n\n'
                  'Hãy đọc thẻ, rồi chỉ trồng cây con vào các thửa **màu mỡ**. Mỗi cây trồng đúng được **25 điểm**. Trồng vào thửa bạc màu thì **bị trừ 25 điểm**, nên cây con ở đó phải để yên. Mỗi lần bấm Chạy, các thẻ lại **đổi màu**.\n\n'
                  '**Số đo**: xe nhìn sang phải. Thẻ 1 cách xe **17 cm**, các thẻ cách nhau **17 cm**. Thửa 1 cách thẻ 4 **35 cm**, các thửa cách nhau **35 cm**. Cây con nằm phía trên lối đi **45 cm**, thửa ruộng nằm phía dưới **45 cm**.\n\n'
-                 'Xe có **mắt dò line** ngay giữa hai bánh để đọc thẻ, và **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ). Tâm lồng ở trước trục bánh **17 cm**.\n\n'
+                 'Xe có **mắt dò line** ngay giữa hai bánh để đọc thẻ, và **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ). Tâm lồng ở trước trục bánh **17 cm**. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.\n\n'
                  'Khi tới thửa ruộng thì xe đã đi qua thẻ mất rồi. Xe nhớ bằng cách nào?',
         'nguyenLi': '**Đo trước, làm sau.** Bốn thẻ đọc ở đầu đường, còn việc trồng diễn ra ở phía sau, nên số đo phải được **lưu lại**. Một **danh sách** giữ bốn số đo theo đúng thứ tự. Mục thứ nhất ứng với thửa 1, mục thứ tư ứng với thửa 4: vị trí trong danh sách chính là vị trí trên cánh đồng.\n\n'
-                    '**Mắt dò line phân biệt trắng và đen thế nào?** Nó chiếu tia hồng ngoại xuống sàn và đo phần dội về. Mặt trắng phản xạ nhiều, số đo gần 100. Mặt đen hấp thụ gần hết, số đo gần 0. Lấy **ngưỡng 50** ở giữa để quyết định.\n\n'
+                    '**Mắt dò line phân biệt trắng và đen thế nào?** Nó chiếu tia hồng ngoại xuống sàn và đo phần dội về. Mặt trắng phản xạ nhiều, số đo gần 100. Mặt đen hấp thụ gần hết, số đo gần 0. Chọn một **ngưỡng** nằm giữa hai số đó là phân biệt được.\n\n'
                     '**Nông nghiệp chính xác** làm đúng như vậy: máy đo độ ẩm, độ pH, lượng đạm ở từng thửa, lập bản đồ, rồi chỉ gieo và bón ở chỗ cần. Nhờ thế đỡ tốn giống, phân và nước. Trắng và đen ở bài này chỉ là kí hiệu. Đất thật giàu mùn thường có màu **sẫm**.\n\n'
                     'Nói với học sinh: đi chợ thì ghi danh sách ở nhà trước. Ra chợ cứ đọc từng dòng, món nào cần thì mua.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 25, 'moTa': 'Được ít nhất 25 điểm'}],
@@ -207,10 +212,9 @@ def du_lieu_dat():
             {'moTa': 'Đủ 50 điểm, dùng danh sách và vòng lặp, tối đa 22 khối',
              'dieuKien': du + [W.can(['lists_create_with', 'lists_repeat'], 'danh sách', 'a list'), W.can(W.k.CAN_LAP['khoi'] + ['controls_forEach'], 'lặp', 'a loop'), khoi_toi_da(22)]},
         ],
-        'goiY': goi_y('Chia làm hai việc: việc 1 là đọc bốn thẻ, việc 2 là trồng cây. Việc 2 cần biết gì từ việc 1?',
-                      'Việc 1: tạo danh sách **đất** trống. Lặp 4 lần: đi 17, thêm **độ sáng phản xạ** vào cuối danh sách.',
-                      'Trồng một cây: quay trái 90, đi 28, hạ lồng, lùi 28, quay phải 180, đi 28, giơ lồng, lùi 28, quay trái 90. Số 28 là 45 − 17.',
-                      'Việc 2: dùng khối **lặp với mỗi mục** trong danh sách đất. Mỗi lần: đi 35, nếu mục đó lớn hơn 50 thì trồng một cây.'),
+        'goiY': ba_muc('Chia làm hai việc: việc 1 là đọc bốn thẻ, việc 2 là trồng cây. Việc 2 cần biết gì từ việc 1?',
+                       'Bạn đọc bốn thẻ rồi che lại. Bạn phải ghi ra giấy mấy điều, theo thứ tự nào, để tới thửa thứ ba vẫn biết có trồng hay không? Robot cũng cần một chỗ giữ **đủ cả bốn** kết quả.',
+                       'Trồng nhầm thửa? So thẻ thứ mấy với thửa thứ mấy: xe đang nhớ cả bốn thẻ hay chỉ nhớ thẻ cuối? Cây không vào giữa thửa? Quãng xe đi không bằng khoảng cách ghi trong đề, vì tâm lồng ở trước trục bánh.'),
         'thoiGianToiDa': 150,
     }, {
         'tenXe': 'Xe gieo cây: lồng và mắt dò line dưới gầm',
@@ -265,21 +269,20 @@ def tranh_rao():
         'deBai': 'Ba nông trại **xanh lá, vàng, đỏ** đang chờ cây con. Hãy chở mỗi cây từ hàng dưới lên **ô xám** trong ruộng **cùng màu** ở ngay phía trên. Mỗi cây đúng ô được **20 điểm**. Xong việc thì xe dừng ở **ô đích** cuối lối đi.\n\n'
                  'Từ lối đi lên mỗi ruộng có **hai đường**: đường **thẳng** và đường **vòng** bên phải. Một trong hai đường bị **rào** chắn, và mỗi lần bấm Chạy, rào lại **đổi chỗ**. Đường thẳng có rào thì đi vòng, không có rào thì đi thẳng. Đừng chạm rào.\n\n'
                  '**Số đo**: xe nhìn sang phải, đứng ngay cột 1. Các cột cách nhau **60 cm**. Cây con ở phía dưới lối đi **45 cm**, ô xám ở phía trên **77 cm**. Rào rộng **24 cm**, cách lối đi **24 cm**. Đường vòng lệch sang phải **30 cm**, đi lên **45 cm** là đã vượt qua hàng rào.\n\n'
-                 'Xe có **cảm biến siêu âm bên hông trái**: khi xe nhìn sang phải thì cảm biến nhìn lên phía ruộng. **Cánh tay mang lồng** ở cổng **C** (80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.',
-        'nguyenLi': '**Cảm biến siêu âm** phát tiếng rất cao rồi chờ tiếng vọng. Sóng đi tới vật rồi quay về, nên khoảng cách = tốc độ âm × thời gian : 2. Âm trong không khí đi khoảng 340 m/s. Đường thẳng có rào thì số đo khoảng 10–20 cm, không có rào thì sóng đi tới tận tường, xa hơn nhiều. Lấy ngưỡng **40 cm** để phân biệt.\n\n'
-                    '**Đường vòng là cộng các độ dời.** Sang phải *d*, lên 45, sang trái *d*, lên 15. Hai đoạn ngang ngược chiều nên triệt tiêu, tổng chỉ còn 60 cm đi lên. Xe tới đúng chỗ dù *d* bằng bao nhiêu.\n\n'
-                    '**Một biến thay cho hai chương trình.** Không có rào thì đặt *d* = 0: xe vẫn làm đủ các bước nhưng đoạn ngang dài 0 cm, tức là đi thẳng. Lúc trở về, xe đứng lệch *d* so với cột cũ, nên sang cột kế tiếp chỉ còn **60 − d**.\n\n'
-                    'Nói với học sinh: giữa hành lang có vũng nước, bạn bước sang phải, đi qua, rồi bước lại sang trái. Không có vũng nước thì "bước sang 0 bước".',
+                 'Xe có **cảm biến siêu âm bên hông trái**: khi xe nhìn sang phải thì cảm biến nhìn lên phía ruộng. **Cánh tay mang lồng** ở cổng **C** (80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.',
+        'nguyenLi': '**Cảm biến siêu âm** phát tiếng rất cao rồi chờ tiếng vọng. Sóng đi tới vật rồi quay về, nên khoảng cách = tốc độ âm × thời gian : 2. Âm trong không khí đi khoảng 340 m/s. Đường thẳng có rào thì sóng dội về sớm, số đo nhỏ. Không có rào thì sóng đi tới tận tường, số đo lớn hơn nhiều. Hãy xem hai số đó rồi tự chọn ngưỡng ở giữa.\n\n'
+                    '**Đường vòng là cộng các độ dời.** Đoạn sang phải và đoạn sang trái dài bằng nhau mà ngược chiều nên triệt tiêu, chỉ còn các đoạn đi lên. Vì vậy xe tới đúng chỗ dù đường vòng rộng hay hẹp.\n\n'
+                    '**Đi thẳng cũng là một đường vòng.** Tưởng tượng đường vòng hẹp dần, hẹp dần tới hết: nó thành đường thẳng. Hai đường đi vì vậy viết chung được một cách, chỉ khác nhau một con số.\n\n'
+                    'Nói với học sinh: giữa hành lang có vũng nước, bạn bước sang phải, đi qua, rồi bước lại sang trái. Vũng nước nhỏ thì bước sang ít, vũng lớn thì bước sang nhiều.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 20, 'moTa': 'Ít nhất một cây vào đúng ruộng (20 điểm)'}],
         'sao': [
             {'moTa': 'Ít nhất một cây vào đúng ruộng'},
             {'moTa': 'Cả ba cây đúng ruộng, không chạm rào, dừng ở ô đích', 'dieuKien': du + [W.KHONG_CHAM, {'loai': 'dungTrongVung', 'vung': 'dich'}]},
             {'moTa': 'Cả ba cây đúng ruộng, dùng vòng lặp và biến, tối đa 30 khối', 'dieuKien': du + [CAN_LAP, CAN_BIEN, khoi_toi_da(30)]},
         ],
-        'goiY': goi_y('Vẽ ra giấy hai đường đi từ lối đi lên ruộng: một đường thẳng, một đường vòng qua bên phải rào. Hai đường khác nhau ở những đoạn nào?',
-                      'Lấy cây: quay phải 90, đi 28, hạ lồng, lùi 28, quay trái 90. Trước đó, hãy đọc siêu âm và đặt biến **vòng** bằng 30 nếu số đo nhỏ hơn 40, ngược lại bằng 0.',
-                      'Đi lên: đi (vòng), trái 90, đi 45, trái 90, đi (vòng), phải 90, đi 15, giơ lồng. Khi vòng = 0 thì xe đi thẳng.',
-                      'Trở về: lùi 15, phải 90, đi (vòng), trái 90, lùi 45, phải 90, đi **60 − vòng** là tới cột kế tiếp. **Lặp 3 lần** tất cả.'),
+        'goiY': ba_muc('Vẽ ra giấy hai đường đi từ lối đi lên ruộng: một đường thẳng, một đường vòng qua bên phải rào. Hai đường khác nhau ở những đoạn nào?',
+                       'Đứng ở lối đi, nhờ con số nào mà xe biết đường thẳng có rào hay không? Xe hỏi con số đó lúc nào thì đúng, lúc đang nhìn hướng nào? Biết rồi thì xe cần nhớ **điều gì** để cả lúc đi lẫn lúc về đều đi đúng đường?',
+                       'Cột đầu đúng, cột sau lệch sang phải? Xem lúc đi vòng xong xe trở về lối đi ở chỗ nào, có đúng cột cũ không. Từ đó tới cột kế tiếp còn bao xa?'),
         'thoiGianToiDa': 240,
     }, {
         'tenXe': 'Xe chở cây con: lồng và siêu âm bên hông',

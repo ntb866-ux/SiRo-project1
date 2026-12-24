@@ -235,8 +235,8 @@
     "quayThan",
     "thoiGian"
   ],
-  "deBai": "Hãy tìm xem **mặt trời** (cột vàng) đang ở hướng nào, rồi đặt **tấm pin** (khối xanh) vào ô mái **cùng hướng đó** của ngôi nhà.\n\nMỗi lần bấm Chạy, mặt trời ở một trong **năm vị trí** đánh số **0 đến 4**. Vị trí 0 ở ngay trước mũi xe lúc xuất phát. Muốn nhìn vị trí kế tiếp thì quay phải **45°**. Năm ô mái quanh nhà cũng đánh số 0 đến 4 theo đúng các hướng ấy.\n\n**Số đo**: xe đứng giữa vòng quan sát, nhìn **xuống dưới**. Tấm pin nằm bên phải sân, cách tâm vòng **36 cm**. Tâm nhà cách tâm vòng **90 cm**. Từ tâm nhà ra giữa mỗi ô mái là **37 cm**.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** thấy mặt trời khi xe đứng giữa vòng và nhìn đúng hướng, không cần đi tới.",
-  "nguyenLi": "**Vì sao phải quay pin về phía mặt trời?** Cùng một chùm nắng, chiếu **vuông góc** thì dồn vào diện tích nhỏ nhất nên tấm pin nhận nhiều năng lượng nhất. Chiếu nghiêng thì chùm nắng trải rộng ra. Góc giữa tia nắng và đường vuông góc với tấm pin là θ thì công suất nhận được tỉ lệ với **cos θ**: lệch 45° còn khoảng 71 %, lệch 90° thì bằng 0.\n\n**Đếm để nhớ hướng.** Xe quay từng nấc 45° cho tới khi thấy vàng, biến **n** đếm số nấc. Tới ngôi nhà, xe không còn thấy mặt trời nữa, nhưng con số n vẫn còn trong bộ nhớ.\n\n**Vì sao dùng lại được góc đó ở nhà?** Mặt trời cách ta khoảng 150 triệu km nên các tia nắng tới sân gần như **song song**. Hướng nắng ở vòng quan sát và ở ngôi nhà là một.\n\n**Tính góc.** Lúc thấy mặt trời, xe đã quay phải 45 × n độ. Muốn nhìn sang nhà (bên phải sân) thì quay trái **90 + 45 × n** độ. Tới nhà, quay phải đúng chừng đó là xe lại nhìn về hướng nắng.\n\nNói với học sinh: trời lạnh, bạn xòe tay hứng lửa trại. Lòng bàn tay hướng thẳng vào lửa thì ấm nhất, để nghiêng thì bớt ấm.",
+  "deBai": "Hãy tìm xem **mặt trời** (cột vàng) đang ở hướng nào, rồi đặt **tấm pin** (khối xanh) vào ô mái **cùng hướng đó** của ngôi nhà.\n\nMỗi lần bấm Chạy, mặt trời ở một trong **năm vị trí** đánh số **0 đến 4**. Vị trí 0 ở ngay trước mũi xe lúc xuất phát. Muốn nhìn vị trí kế tiếp thì quay phải **45°**. Năm ô mái quanh nhà cũng đánh số 0 đến 4 theo đúng các hướng ấy.\n\n**Số đo**: xe đứng giữa vòng quan sát, nhìn **xuống dưới**. Tấm pin nằm bên phải sân, cách tâm vòng **36 cm**. Tâm nhà cách tâm vòng **90 cm**. Từ tâm nhà ra giữa mỗi ô mái là **37 cm**.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** thấy mặt trời khi xe đứng giữa vòng và nhìn đúng hướng, không cần đi tới. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.",
+  "nguyenLi": "**Vì sao phải quay pin về phía mặt trời?** Cùng một chùm nắng, chiếu **vuông góc** thì dồn vào diện tích nhỏ nhất nên tấm pin nhận nhiều năng lượng nhất. Chiếu nghiêng thì chùm nắng trải rộng ra. Góc giữa tia nắng và đường vuông góc với tấm pin là θ thì công suất nhận được tỉ lệ với **cos θ**: lệch 45° còn khoảng 71 %, lệch 90° thì bằng 0.\n\n**Nhớ thay cho nhìn.** Tới ngôi nhà, xe không còn thấy mặt trời nữa. Nó chỉ còn những gì đã ghi nhớ ở vòng quan sát. Các vị trí cách đều nhau, nên chỉ cần một con số là đủ biết hướng nắng.\n\n**Vì sao dùng lại được góc đó ở nhà?** Mặt trời cách ta khoảng 150 triệu km nên các tia nắng tới sân gần như **song song**. Hướng nắng ở vòng quan sát và ở ngôi nhà là một.\n\n**Góc quay cộng dồn.** Quay phải rồi quay trái đúng chừng đó thì xe nhìn lại hướng cũ. Vì vậy chỉ cần biết góc giữa hai hướng là đi từ hướng này sang hướng kia được, và quay về cũng được.\n\nNói với học sinh: trời lạnh, bạn xòe tay hứng lửa trại. Lòng bàn tay hướng thẳng vào lửa thì ấm nhất, để nghiêng thì bớt ấm.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -296,18 +296,14 @@
     }
   ],
   "goiY": [
-    "Xe cần quay mấy nấc 45° mới thấy màu vàng? Mỗi lượt một khác, vậy nên dùng \"lặp mấy lần\" hay \"lặp đến khi\"?",
+    "Nhắm mắt, xoay người từng chút một cho tới khi mặt thấy ấm nắng nhất. Bạn có biết trước phải xoay mấy lần không? Làm sao kể lại cho người khác hướng đó?",
     {
-      "noiDung": "Đặt biến **n** = 0. **Lặp đến khi** thấy màu vàng { quay phải 45, tăng n thêm 1 }.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Quay trái **90 + 45 × n** thì xe nhìn sang ngôi nhà. Lấy tấm pin: đi 19 (36 − 17), hạ lồng. Đẩy tiếp 71 cm (90 − 19) là trục bánh ở tâm nhà.",
+      "noiDung": "Tới ngôi nhà thì cảm biến không còn thấy mặt trời. Vậy ở vòng quan sát, robot phải ghi nhớ **con số nào**? Vẽ hướng nắng và hướng tới ngôi nhà lên giấy: góc giữa hai hướng thay đổi ra sao theo con số đó?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Ở tâm nhà: quay phải **90 + 45 × n**, đi 20 (37 − 17), giơ lồng, lùi 20.",
-      "moSauLanThu": 3
+      "noiDung": "Lượt đúng lượt sai? Ghi lại mặt trời ở vị trí mấy trong lượt sai, rồi tự tính góc cho vị trí đó trên giấy. Pin nằm lệch khỏi ô mái dù đúng hướng thì nhớ rằng tâm lồng ở trước trục bánh.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

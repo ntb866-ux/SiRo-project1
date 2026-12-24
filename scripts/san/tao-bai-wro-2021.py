@@ -9,7 +9,14 @@ import importlib.util, math, os
 _dd = importlib.util.spec_from_file_location('wro', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wro_chung.py'))
 W = importlib.util.module_from_spec(_dd)
 _dd.loader.exec_module(W)
-Ve, vung, hop, san_phang, goi_y, tron, net, chu, tru, tam = W.Ve, W.vung, W.hop, W.san_phang, W.goi_y, W.tron, W.net, W.chu, W.tru, W.tam
+Ve, vung, hop, san_phang, tron, net, chu, tru, tam = W.Ve, W.vung, W.hop, W.san_phang, W.tron, W.net, W.chu, W.tru, W.tam
+
+
+def ba_muc(mot, hai, ba):
+    """Ba mức gợi ý, xem docs/huong-dan-them-bai.md mục 3b."""
+    return [mot, {'noiDung': hai, 'moSauLanThu': 2}, {'noiDung': ba, 'moSauLanThu': 4}]
+
+
 BIEN, GIO, HA, CAN_LAP, khoi_toi_da = W.BIEN, W.GIO, W.HA, W.CAN_LAP, W.khoi_toi_da
 NAM = 2021
 # Đỏ hơi ngả hồng: đỏ cờ #DC2626 khi pha với nền tối thì bị đọc thành "nâu" (Colors.toColor: sắc độ < 45°, độ sáng < 50 %).
@@ -63,8 +70,8 @@ def go_bong_den():
         'deBai': 'Ngôi nhà có **sáu bóng đèn** xếp thành hàng. Ba bóng **đỏ** đã hỏng, ba bóng **vàng** còn tốt. Hãy kiểm tra từng bóng, kéo bóng đỏ về **khu tái chế** màu xanh lá. Mỗi bóng đỏ tới nơi được **8 điểm**. Bóng vàng phải nằm **nguyên chỗ**.\n\n'
                  'Mỗi lần bấm Chạy, bóng hỏng lại nằm ở **ổ khác**, nên xe phải tự nhìn màu.\n\n'
                  '**Số đo**: các ổ đèn cách nhau **25 cm**. Xe đứng ở lối giữa, ngay dưới ổ đầu tiên bên trái. Hàng đèn cách lối giữa **50 cm** về phía trước. Khu tái chế ở phía sau, bắt đầu cách lối giữa **29 cm**.\n\n'
-                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Từ lối giữa đi tới **24 cm** thì **cảm biến màu** thấy rõ bóng đèn, đi thêm **9 cm** thì bóng nằm gọn trong lồng.',
-        'nguyenLi': '**Một câu hỏi, hai cách làm.** Với mỗi bóng, xe chỉ hỏi "có thấy màu đỏ không?". Đúng thì kéo đi, sai thì lùi về. Đó là khối **nếu … không thì …**. Cả hai nhánh phải đưa xe về **cùng một chỗ, cùng một hướng**. Nhờ vậy sáu lần lặp giống hệt nhau, dù bóng nào hỏng.\n\n'
+                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Từ lối giữa đi tới **24 cm** thì **cảm biến màu** thấy rõ bóng đèn, đi thêm **9 cm** thì bóng nằm gọn trong lồng. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.',
+        'nguyenLi': '**Một câu hỏi, hai cách làm.** Với mỗi bóng, xe chỉ hỏi "có phải màu đỏ không?". Đúng thì kéo đi, sai thì để yên. Làm cách nào thì cuối cùng xe cũng phải về **cùng một chỗ, cùng một hướng**. Nhờ vậy sáu lần làm giống hệt nhau, dù bóng nào hỏng.\n\n'
                     '**Vì sao cảm biến phân biệt được đỏ và vàng?** Nó chiếu ánh sáng trắng rồi đo phần đỏ, lục, lam dội về. Vật đỏ chỉ phản xạ mạnh ánh sáng đỏ. Vật vàng phản xạ cả đỏ lẫn lục.\n\n'
                     '**Vì sao nên thay đèn cũ?** Đèn sợi đốt cho dòng điện chạy qua dây tóc nóng khoảng 2 500 °C để phát sáng, nên phần lớn điện năng biến thành **nhiệt**. Đèn LED phát sáng nhờ electron đổi mức năng lượng trong chất bán dẫn, ít tỏa nhiệt hơn nhiều. Cùng độ sáng, đèn LED 9 W thay được đèn sợi đốt 60 W.\n\n'
                     'Nói với học sinh: bạn kiểm tra hộp bút, cầm từng cây lên thử. Cây hết mực thì bỏ vào thùng, cây còn viết được thì để lại, rồi sang cây kế tiếp.',
@@ -74,10 +81,9 @@ def go_bong_den():
             {'moTa': 'Cả ba bóng đỏ vào khu tái chế, ba bóng vàng còn nguyên chỗ', 'dieuKien': du},
             {'moTa': 'Như sao 2, có vòng lặp và khối nếu, tối đa 20 khối', 'dieuKien': du + [CAN_LAP, W.can(['controls_if'], 'nếu', 'if'), khoi_toi_da(20)]},
         ],
-        'goiY': goi_y('Làm với một bóng trước. Tới gần, nhìn màu. Nếu đỏ thì làm gì? Nếu không đỏ thì làm gì?',
-                      'Bóng đỏ: đi thêm 9, hạ lồng, lùi 33 (vì 24 + 9 = 33), quay phải 180, đi 20, giơ lồng, lùi 20, quay phải 180. Bóng khác: chỉ lùi 24.',
-                      'Xong một bóng thì sang ổ kế tiếp: quay phải 90, đi 25, quay trái 90. Các lệnh này nằm **sau** khối nếu, vì bóng nào cũng cần.',
-                      '**Lặp 6 lần** { đi 24, nếu thấy đỏ thì kéo đi, không thì lùi 24, rồi sang ổ kế tiếp }.'),
+        'goiY': ba_muc('Hãy cầm từng cây bút trong hộp lên thử. Cây hết mực thì bạn làm gì? Cây còn viết được thì sao? Bạn quyết định lúc nào: trước hay sau khi thử?',
+                       'Tập với **một bóng** cho đúng đã. Dù bóng đỏ hay vàng, xong việc xe phải ở cùng một chỗ và nhìn cùng một hướng. Vì sao điều này giúp bạn khỏi phải viết sáu lần?',
+                       'Các bóng sau bị lệch dần? Với từng loại bóng, cộng quãng xe tiến và quãng xe lùi xem có bằng nhau không. Bóng đỏ không vào khu tái chế thì tính xem bóng đang ở trước trục bánh bao xa.'),
         'thoiGianToiDa': 200,
     }, {
         'tenXe': 'Xe thợ điện: lồng và cảm biến màu',
@@ -131,11 +137,11 @@ def lap_pin():
         'deBai': 'Hãy tìm xem **mặt trời** (cột vàng) đang ở hướng nào, rồi đặt **tấm pin** (khối xanh) vào ô mái **cùng hướng đó** của ngôi nhà.\n\n'
                  'Mỗi lần bấm Chạy, mặt trời ở một trong **năm vị trí** đánh số **0 đến 4**. Vị trí 0 ở ngay trước mũi xe lúc xuất phát. Muốn nhìn vị trí kế tiếp thì quay phải **45°**. Năm ô mái quanh nhà cũng đánh số 0 đến 4 theo đúng các hướng ấy.\n\n'
                  '**Số đo**: xe đứng giữa vòng quan sát, nhìn **xuống dưới**. Tấm pin nằm bên phải sân, cách tâm vòng **36 cm**. Tâm nhà cách tâm vòng **90 cm**. Từ tâm nhà ra giữa mỗi ô mái là **37 cm**.\n\n'
-                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** thấy mặt trời khi xe đứng giữa vòng và nhìn đúng hướng, không cần đi tới.',
+                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** thấy mặt trời khi xe đứng giữa vòng và nhìn đúng hướng, không cần đi tới. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.',
         'nguyenLi': '**Vì sao phải quay pin về phía mặt trời?** Cùng một chùm nắng, chiếu **vuông góc** thì dồn vào diện tích nhỏ nhất nên tấm pin nhận nhiều năng lượng nhất. Chiếu nghiêng thì chùm nắng trải rộng ra. Góc giữa tia nắng và đường vuông góc với tấm pin là θ thì công suất nhận được tỉ lệ với **cos θ**: lệch 45° còn khoảng 71 %, lệch 90° thì bằng 0.\n\n'
-                    '**Đếm để nhớ hướng.** Xe quay từng nấc 45° cho tới khi thấy vàng, biến **n** đếm số nấc. Tới ngôi nhà, xe không còn thấy mặt trời nữa, nhưng con số n vẫn còn trong bộ nhớ.\n\n'
+                    '**Nhớ thay cho nhìn.** Tới ngôi nhà, xe không còn thấy mặt trời nữa. Nó chỉ còn những gì đã ghi nhớ ở vòng quan sát. Các vị trí cách đều nhau, nên chỉ cần một con số là đủ biết hướng nắng.\n\n'
                     '**Vì sao dùng lại được góc đó ở nhà?** Mặt trời cách ta khoảng 150 triệu km nên các tia nắng tới sân gần như **song song**. Hướng nắng ở vòng quan sát và ở ngôi nhà là một.\n\n'
-                    '**Tính góc.** Lúc thấy mặt trời, xe đã quay phải 45 × n độ. Muốn nhìn sang nhà (bên phải sân) thì quay trái **90 + 45 × n** độ. Tới nhà, quay phải đúng chừng đó là xe lại nhìn về hướng nắng.\n\n'
+                    '**Góc quay cộng dồn.** Quay phải rồi quay trái đúng chừng đó thì xe nhìn lại hướng cũ. Vì vậy chỉ cần biết góc giữa hai hướng là đi từ hướng này sang hướng kia được, và quay về cũng được.\n\n'
                     'Nói với học sinh: trời lạnh, bạn xòe tay hứng lửa trại. Lòng bàn tay hướng thẳng vào lửa thì ấm nhất, để nghiêng thì bớt ấm.',
         'mucTieu': [{'loai': 'vatTheTrongVung', 'vatThe': 0, 'vung': 'nha', 'moTa': 'Đưa tấm pin tới khu nhà'}],
         'sao': [
@@ -144,10 +150,9 @@ def lap_pin():
             {'moTa': 'Đúng ô đón nắng, dùng lặp đến khi và biến, tối đa 16 khối',
              'dieuKien': dung + [W.can(['controls_whileUntil'], 'lặp đến khi', 'repeat until'), W.can(['variables_set', 'math_change'], 'biến (đặt hoặc tăng)', 'a variable'), khoi_toi_da(16)]},
         ],
-        'goiY': goi_y('Xe cần quay mấy nấc 45° mới thấy màu vàng? Mỗi lượt một khác, vậy nên dùng "lặp mấy lần" hay "lặp đến khi"?',
-                      'Đặt biến **n** = 0. **Lặp đến khi** thấy màu vàng { quay phải 45, tăng n thêm 1 }.',
-                      'Quay trái **90 + 45 × n** thì xe nhìn sang ngôi nhà. Lấy tấm pin: đi 19 (36 − 17), hạ lồng. Đẩy tiếp 71 cm (90 − 19) là trục bánh ở tâm nhà.',
-                      'Ở tâm nhà: quay phải **90 + 45 × n**, đi 20 (37 − 17), giơ lồng, lùi 20.'),
+        'goiY': ba_muc('Nhắm mắt, xoay người từng chút một cho tới khi mặt thấy ấm nắng nhất. Bạn có biết trước phải xoay mấy lần không? Làm sao kể lại cho người khác hướng đó?',
+                       'Tới ngôi nhà thì cảm biến không còn thấy mặt trời. Vậy ở vòng quan sát, robot phải ghi nhớ **con số nào**? Vẽ hướng nắng và hướng tới ngôi nhà lên giấy: góc giữa hai hướng thay đổi ra sao theo con số đó?',
+                       'Lượt đúng lượt sai? Ghi lại mặt trời ở vị trí mấy trong lượt sai, rồi tự tính góc cho vị trí đó trên giấy. Pin nằm lệch khỏi ô mái dù đúng hướng thì nhớ rằng tâm lồng ở trước trục bánh.'),
         'thoiGianToiDa': 90,
     }, {
         'tenXe': 'Xe lắp pin: lồng và cảm biến màu',
@@ -204,11 +209,11 @@ def xep_xe():
         'deBai': 'Sáu ô tô đang xếp hàng ở cổng bãi đỗ: hai xe **đỏ** (chạy xăng), hai xe **xanh lá** (chạy điện), hai xe **xanh dương** (lai xăng điện). Hãy đưa **từng xe** vào bãi **cùng màu**. Mỗi xe đúng bãi được **8 điểm**. Đừng đụng bốn **cột nhà** màu trắng.\n\n'
                  'Mỗi lần bấm Chạy, thứ tự xe trong hàng lại **khác**. Mỗi bãi có **hai chỗ**: chỗ xa và chỗ gần.\n\n'
                  '**Số đo** (tính từ tâm vòng xoay, chỗ xe bạn đứng): xe đầu hàng cách **44 cm**, mỗi xe sau xa thêm **16 cm**. Bãi đỏ ở bên phải, bãi xanh lá ở phía sau, bãi xanh dương ở bên trái. Chỗ xa cách tâm **62 cm**, chỗ gần cách **46 cm**.\n\n'
-                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** thấy rõ khi ô tô cách trục bánh **24 cm**, đi thêm **7 cm** thì ô tô nằm gọn trong lồng.\n\n'
+                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** thấy rõ khi ô tô cách trục bánh **24 cm**, đi thêm **7 cm** thì ô tô nằm gọn trong lồng. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.\n\n'
                  'Hãy nghĩ trước: hai xe cùng màu mà đỗ cùng một chỗ thì sao?',
-        'nguyenLi': '**Quãng đường là hàm bậc nhất.** Xe thứ i trong hàng (đếm từ 0) cách tâm 44 + 16 × i. Trục bánh dừng trước nó 24 cm để đọc màu, nên đi **20 + 16 × i**. Kéo ra thì lùi **27 + 16 × i**, vì đã đi thêm 7 cm.\n\n'
-                    '**Mỗi bãi một bộ đếm.** Ba biến *đỏ*, *lá*, *dương* giữ quãng đường tới chỗ trống kế tiếp của từng bãi. Lúc đầu cả ba bằng 62 − 17 = **45**. Đỗ xong một xe thì biến của bãi đó bớt **16**. Phải lấp **chỗ xa trước**, nếu không xe đầu sẽ chặn đường xe sau.\n\n'
-                    '**Trạng thái và lệnh tách riêng.** Các khối "nếu" chỉ ghi hai con số *góc* và *xa*. Phần lái xe phía sau dùng chung cho cả ba màu. Thêm một màu thứ tư chỉ cần thêm một nhánh.\n\n'
+        'nguyenLi': '**Quãng đường là hàm bậc nhất.** Ô tô sau xa hơn ô tô trước một đoạn không đổi, nên quãng phải đi thay đổi đều theo số thứ tự trong hàng. Lúc kéo ra, quãng lùi dài hơn quãng đi lúc nhìn màu, vì xe đã tiến thêm một đoạn để lấy ô tô.\n\n'
+                    '**Mỗi bãi một chỗ trống riêng.** Ba bãi đầy lên không cùng lúc nên phải nhớ riêng từng bãi, và cập nhật sau mỗi lần đỗ. Phải lấp **chỗ xa trước**, nếu không xe đầu sẽ chặn đường xe sau.\n\n'
+                    '**Quyết định và lái xe tách riêng.** Màu chỉ quyết định đi về phía nào và đi bao xa. Phần lái xe sau đó giống nhau cho cả ba màu. Thêm một màu thứ tư thì chỉ phải thêm phần quyết định.\n\n'
                     '**Xe điện có gì khác?** Động cơ xăng chỉ biến khoảng một phần ba năng lượng của nhiên liệu thành chuyển động, còn lại thành nhiệt. Động cơ điện đạt khoảng 90 %. Khi phanh, động cơ điện còn chạy ngược thành máy phát và nạp lại một phần năng lượng cho pin.\n\n'
                     'Nói với học sinh: vào rạp phim hàng ghế cụt một đầu, người vào trước phải ngồi tít bên trong. Ngồi ngay ngoài thì người sau hết lối vào.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 16, 'moTa': 'Ít nhất hai xe vào đúng bãi (16 điểm)'}],
@@ -218,10 +223,9 @@ def xep_xe():
             {'moTa': 'Như sao 2, có vòng lặp và biến, trong 200 giây',
              'dieuKien': du + [CAN_LAP, W.can(['variables_set', 'math_change'], 'biến (đặt hoặc tăng)', 'a variable'), {'loai': 'thoiGianDuoi', 'giay': 200}]},
         ],
-        'goiY': goi_y('Làm với xe đầu hàng trước: tới gần, đọc màu, kéo về tâm, quay về phía bãi, đẩy vào, lùi ra, quay lại.',
-                      'Lấy xe thứ i: giơ lồng, đi **20 + 16 × i**, đọc màu, đi 7, hạ lồng, lùi **27 + 16 × i**.',
-                      'Trong mỗi nhánh nếu, đặt biến **góc**: đỏ 90, xanh lá 180, xanh dương 270. Rồi quay phải *góc*, đẩy xe, lùi ra, quay trái *góc*.',
-                      'Ba biến **đỏ**, **lá**, **dương** bắt đầu bằng 45. Mỗi nhánh đặt *xa* bằng biến của màu đó, rồi tăng biến đó thêm **−16** cho xe sau.'),
+        'goiY': ba_muc('Vẽ sáu ô tô và ba bãi lên giấy, rồi dùng cục tẩy làm ô tô để đẩy thử từng chiếc. Hai chiếc cùng màu đi khác nhau ở điểm nào?',
+                       'Với mỗi ô tô, có thứ thay đổi theo **số thứ tự trong hàng**, có thứ thay đổi theo **màu**. Liệt kê hai nhóm đó ra. Màu gì thì xe cũng lái theo cùng một kiểu, chỉ khác mấy con số. Đó là những con số nào?',
+                       'Xe thứ hai cùng màu bị kẹt ngoài cửa? Xem chiếc đầu đang đỗ chỗ xa hay chỗ gần. Lấy hụt ô tô thứ hai trở đi thì xem quãng đi có dài ra theo hàng không. Lùi về mà không đúng tâm vòng xoay thì so tổng quãng tiến với quãng lùi.'),
         'thoiGianToiDa': 260,
     }, {
         'tenXe': 'Xe kéo ô tô: lồng và cảm biến màu',
@@ -283,9 +287,9 @@ def giao_pin():
                  'Luôn có hai xe mỗi màu, nhưng mỗi lần bấm Chạy chúng lại **đổi chỗ**. Trên lối đi, trước mỗi xe có một **thẻ cùng màu** để cảm biến dưới gầm đọc.\n\n'
                  'Gặp xe nào giao ngay xe đó thì có thể hết pin trước khi tới xe điện cuối cùng. Hãy **đi xem hết một lượt**, ghi vào **danh sách**, rồi mới giao.\n\n'
                  '**Số đo**: sáu cột đánh số **0 đến 5**, cách nhau **25 cm**. Xe đứng trước cột 0 đúng **25 cm**, nhìn sang phải. Ba viên pin ở cột **1, 2, 3**, cách lối đi **40 cm** về phía dưới. Ô sạc cách lối đi **34 cm** về phía trên.\n\n'
-                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.',
-        'nguyenLi': '**Thu thập trước, quyết định sau.** Muốn chọn xe đáng giao nhất thì phải biết **đủ cả sáu** xe. Lượt đi đầu ghi mỗi xe thành một con số vào danh sách: 2 là xe điện, 1 là xe lai, 0 là xe xăng. Lượt sau chỉ đọc lại danh sách, không cần cảm biến.\n\n'
-                    '**Xét theo mức ưu tiên.** Vòng lặp ngoài cho *mức* bằng 2 rồi 1. Vòng lặp trong dò danh sách, xe nào đúng mức và còn pin thì giao. Đây là thuật toán **tham lam**: luôn lấy món điểm cao nhất còn lại. Ở bài này nó cho kết quả tốt nhất, vì viên pin nào cũng như nhau và mỗi xe chỉ cần một viên.\n\n'
+                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.',
+        'nguyenLi': '**Thu thập trước, quyết định sau.** Muốn chọn xe đáng giao nhất thì phải biết **đủ cả sáu** xe. Lượt đi đầu chỉ ghi lại. Lượt sau chỉ đọc điều đã ghi, không cần cảm biến nữa.\n\n'
+                    '**Xét theo mức ưu tiên.** Phục vụ hết loại nhiều điểm nhất, còn pin mới tới loại kế tiếp. Đây là thuật toán **tham lam**: luôn lấy món điểm cao nhất còn lại. Ở bài này nó cho kết quả tốt nhất, vì viên pin nào cũng như nhau và mỗi xe chỉ cần một viên.\n\n'
                     '**Danh sách đếm từ 0.** Mục đầu tiên có số thứ tự 0, trùng với số cột trên sân, nên mục thứ i chính là xe ở cột i.\n\n'
                     '**Pin tích trữ năng lượng thế nào?** Khi sạc, ion lithium bị đẩy từ cực dương sang nằm trong cực âm. Khi dùng, chúng tự chạy về, còn electron đi vòng qua dây dẫn làm quay động cơ. Năng lượng (J) = công suất (W) × thời gian (s). Trong ngành điện hay dùng kWh: 1 kWh = 3 600 000 J.\n\n'
                     'Nói với học sinh: bạn có ba vé xem phim mà sáu người muốn đi. Hỏi hết sáu người xem ai thích nhất rồi hãy phát, đừng đưa ngay cho ba người gặp đầu tiên.',
@@ -296,10 +300,9 @@ def giao_pin():
             {'moTa': 'Được 24 điểm, dùng danh sách và vòng lặp, trong 150 giây',
              'dieuKien': du + [CAN_LAP, W.can(['lists_create_with', 'lists_setIndex', 'lists_getIndex'], 'danh sách', 'a list'), {'loai': 'thoiGianDuoi', 'giay': 150}]},
         ],
-        'goiY': goi_y('Nếu xe đi từ trái sang và giao ngay cho mọi xe không đỏ, trường hợp nào thì được ít điểm nhất?',
-                      'Lượt khảo sát: tạo danh sách trống, **lặp 6 lần** { đi 25, nếu thấy xanh lá thì thêm 2, xanh dương thì thêm 1, còn lại thêm 0 }.',
-                      'Lấy pin: tới cột của viên pin, quay phải 90, đi 23, hạ lồng, lùi 23, quay trái 90. Giao: tới cột của ô tô, quay trái 90, đi 17, giơ lồng, lùi 17, quay phải 90. Khối **tới cột (n)**: đi 25 × (n − ô), đặt ô = n.',
-                      'Đặt *mức* = 2, **lặp 2 lần** { với i từ 0 đến 5: nếu mục thứ i bằng *mức* **và** *pin* < 4 thì giao pin tới cột i }, rồi giảm *mức* đi 1. Biến *pin* bắt đầu bằng 1 và tăng sau mỗi lần giao.'),
+        'goiY': ba_muc('Nếu xe đi từ trái sang và giao ngay cho mọi xe không đỏ, trường hợp nào thì được ít điểm nhất?',
+                       'Bạn đi một lượt, ghi lại sáu ô tô, rồi mới phát ba viên pin. Bạn đọc lại tờ giấy mấy lần, mỗi lần tìm loại nào? Xe cần nhớ thêm: còn mấy viên pin và mình đang ở cột mấy.',
+                       'Giao lệch một cột? Ô tô đầu tiên trong danh sách mang số mấy, và cột đầu tiên trên sân mang số mấy? Có pin cho xe đỏ thì xem lúc hết xe xanh, chương trình có dừng phát không. Xe dừng lệch dần thì xem nó có ghi lại cột đang đứng sau mỗi lần đi.'),
         'thoiGianToiDa': 200,
     }, {
         'tenXe': 'Xe giao pin: lồng và mắt màu dưới gầm',

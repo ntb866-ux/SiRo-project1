@@ -782,8 +782,8 @@
     "mauGiua",
     "thoiGian"
   ],
-  "deBai": "Ngôi nhà có **sáu bóng đèn** xếp thành hàng. Ba bóng **đỏ** đã hỏng, ba bóng **vàng** còn tốt. Hãy kiểm tra từng bóng, kéo bóng đỏ về **khu tái chế** màu xanh lá. Mỗi bóng đỏ tới nơi được **8 điểm**. Bóng vàng phải nằm **nguyên chỗ**.\n\nMỗi lần bấm Chạy, bóng hỏng lại nằm ở **ổ khác**, nên xe phải tự nhìn màu.\n\n**Số đo**: các ổ đèn cách nhau **25 cm**. Xe đứng ở lối giữa, ngay dưới ổ đầu tiên bên trái. Hàng đèn cách lối giữa **50 cm** về phía trước. Khu tái chế ở phía sau, bắt đầu cách lối giữa **29 cm**.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Từ lối giữa đi tới **24 cm** thì **cảm biến màu** thấy rõ bóng đèn, đi thêm **9 cm** thì bóng nằm gọn trong lồng.",
-  "nguyenLi": "**Một câu hỏi, hai cách làm.** Với mỗi bóng, xe chỉ hỏi \"có thấy màu đỏ không?\". Đúng thì kéo đi, sai thì lùi về. Đó là khối **nếu … không thì …**. Cả hai nhánh phải đưa xe về **cùng một chỗ, cùng một hướng**. Nhờ vậy sáu lần lặp giống hệt nhau, dù bóng nào hỏng.\n\n**Vì sao cảm biến phân biệt được đỏ và vàng?** Nó chiếu ánh sáng trắng rồi đo phần đỏ, lục, lam dội về. Vật đỏ chỉ phản xạ mạnh ánh sáng đỏ. Vật vàng phản xạ cả đỏ lẫn lục.\n\n**Vì sao nên thay đèn cũ?** Đèn sợi đốt cho dòng điện chạy qua dây tóc nóng khoảng 2 500 °C để phát sáng, nên phần lớn điện năng biến thành **nhiệt**. Đèn LED phát sáng nhờ electron đổi mức năng lượng trong chất bán dẫn, ít tỏa nhiệt hơn nhiều. Cùng độ sáng, đèn LED 9 W thay được đèn sợi đốt 60 W.\n\nNói với học sinh: bạn kiểm tra hộp bút, cầm từng cây lên thử. Cây hết mực thì bỏ vào thùng, cây còn viết được thì để lại, rồi sang cây kế tiếp.",
+  "deBai": "Ngôi nhà có **sáu bóng đèn** xếp thành hàng. Ba bóng **đỏ** đã hỏng, ba bóng **vàng** còn tốt. Hãy kiểm tra từng bóng, kéo bóng đỏ về **khu tái chế** màu xanh lá. Mỗi bóng đỏ tới nơi được **8 điểm**. Bóng vàng phải nằm **nguyên chỗ**.\n\nMỗi lần bấm Chạy, bóng hỏng lại nằm ở **ổ khác**, nên xe phải tự nhìn màu.\n\n**Số đo**: các ổ đèn cách nhau **25 cm**. Xe đứng ở lối giữa, ngay dưới ổ đầu tiên bên trái. Hàng đèn cách lối giữa **50 cm** về phía trước. Khu tái chế ở phía sau, bắt đầu cách lối giữa **29 cm**.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Từ lối giữa đi tới **24 cm** thì **cảm biến màu** thấy rõ bóng đèn, đi thêm **9 cm** thì bóng nằm gọn trong lồng. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.",
+  "nguyenLi": "**Một câu hỏi, hai cách làm.** Với mỗi bóng, xe chỉ hỏi \"có phải màu đỏ không?\". Đúng thì kéo đi, sai thì để yên. Làm cách nào thì cuối cùng xe cũng phải về **cùng một chỗ, cùng một hướng**. Nhờ vậy sáu lần làm giống hệt nhau, dù bóng nào hỏng.\n\n**Vì sao cảm biến phân biệt được đỏ và vàng?** Nó chiếu ánh sáng trắng rồi đo phần đỏ, lục, lam dội về. Vật đỏ chỉ phản xạ mạnh ánh sáng đỏ. Vật vàng phản xạ cả đỏ lẫn lục.\n\n**Vì sao nên thay đèn cũ?** Đèn sợi đốt cho dòng điện chạy qua dây tóc nóng khoảng 2 500 °C để phát sáng, nên phần lớn điện năng biến thành **nhiệt**. Đèn LED phát sáng nhờ electron đổi mức năng lượng trong chất bán dẫn, ít tỏa nhiệt hơn nhiều. Cùng độ sáng, đèn LED 9 W thay được đèn sợi đốt 60 W.\n\nNói với học sinh: bạn kiểm tra hộp bút, cầm từng cây lên thử. Cây hết mực thì bỏ vào thùng, cây còn viết được thì để lại, rồi sang cây kế tiếp.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -853,18 +853,14 @@
     }
   ],
   "goiY": [
-    "Làm với một bóng trước. Tới gần, nhìn màu. Nếu đỏ thì làm gì? Nếu không đỏ thì làm gì?",
+    "Hãy cầm từng cây bút trong hộp lên thử. Cây hết mực thì bạn làm gì? Cây còn viết được thì sao? Bạn quyết định lúc nào: trước hay sau khi thử?",
     {
-      "noiDung": "Bóng đỏ: đi thêm 9, hạ lồng, lùi 33 (vì 24 + 9 = 33), quay phải 180, đi 20, giơ lồng, lùi 20, quay phải 180. Bóng khác: chỉ lùi 24.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Xong một bóng thì sang ổ kế tiếp: quay phải 90, đi 25, quay trái 90. Các lệnh này nằm **sau** khối nếu, vì bóng nào cũng cần.",
+      "noiDung": "Tập với **một bóng** cho đúng đã. Dù bóng đỏ hay vàng, xong việc xe phải ở cùng một chỗ và nhìn cùng một hướng. Vì sao điều này giúp bạn khỏi phải viết sáu lần?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "**Lặp 6 lần** { đi 24, nếu thấy đỏ thì kéo đi, không thì lùi 24, rồi sang ổ kế tiếp }.",
-      "moSauLanThu": 3
+      "noiDung": "Các bóng sau bị lệch dần? Với từng loại bóng, cộng quãng xe tiến và quãng xe lùi xem có bằng nhau không. Bóng đỏ không vào khu tái chế thì tính xem bóng đang ở trước trục bánh bao xa.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 200

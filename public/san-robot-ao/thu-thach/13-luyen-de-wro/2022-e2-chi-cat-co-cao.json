@@ -981,8 +981,8 @@
     "khoangCach",
     "thoiGian"
   ],
-  "deBai": "Năm luống cây, **ba luống có cỏ mọc cao**, **hai luống có hoa thấp**. Hãy cắt ngọn cỏ rơi khỏi gốc, và **đừng đụng vào hoa**. Mỗi ngọn cỏ rơi khỏi gốc được **7 điểm**.\n\nMỗi lần bấm Chạy, cỏ và hoa **đổi chỗ**, nên xe phải tự nhận ra.\n\n**Số đo**: gốc nào cũng cao **3,5 cm**. Cỏ cao tới **11,5 cm**, hoa chỉ cao tới **6 cm**. Các luống cách nhau **30 cm**, xe đứng cách hàng luống **40 cm**.\n\nXe có **cảm biến siêu âm** gắn ở độ cao **10,6 cm** và **lưỡi cắt** trước mũi. **Động cơ C** nâng lưỡi: góc 0° thì đáy lưỡi cách sàn **1 cm**, cứ quay **360°** lưỡi lên thêm **2,51 cm**. Lưỡi phải cao hơn gốc cây. Nên quay C tới góc nào?",
-  "nguyenLi": "**Cảm biến cao thì chỉ thấy vật cao.** Siêu âm phát ra một chùm sóng gần như nằm ngang, gặp vật thì dội về. Thời gian đi và về nhân với tốc độ âm thanh (khoảng 343 m/s) rồi chia đôi là khoảng cách. Ở độ cao 10,6 cm, chùm sóng gặp ngọn cỏ 11,5 cm nên dội về sớm. Nó bay qua phía trên bông hoa 6 cm và tới tận tường sau, nên số đo lớn hẳn. So sánh số đo với 40 cm là biết có cỏ hay không.\n\n**Tính độ cao lưỡi cắt.** Đáy lưỡi cao h = 1 + 2,51 × góc : 360. Muốn h khoảng 4,5 cm, cao hơn gốc 1 cm, thì góc = (4,5 − 1) : 2,51 × 360 ≈ **500°**.\n\n**Vì sao ngọn rơi mà gốc đứng yên?** Lưỡi chỉ đẩy vào ngọn. Lực đẩy lớn hơn **ma sát** giữa ngọn và gốc nên ngọn trượt đi. Khi trọng tâm của ngọn ra ngoài mặt gốc, trọng lực làm nó đổ xuống.\n\nNói với học sinh: bạn giơ tay ngang trán rồi đi qua lớp. Tay chạm người lớn, còn em bé thì chui lọt bên dưới.",
+  "deBai": "Năm luống cây, **ba luống có cỏ mọc cao**, **hai luống có hoa thấp**. Hãy cắt ngọn cỏ rơi khỏi gốc, và **đừng đụng vào hoa**. Mỗi ngọn cỏ rơi khỏi gốc được **7 điểm**.\n\nMỗi lần bấm Chạy, cỏ và hoa **đổi chỗ**, nên xe phải tự nhận ra.\n\n**Số đo**: gốc nào cũng cao **3,5 cm**. Cỏ cao tới **11,5 cm**, hoa chỉ cao tới **6 cm**. Các luống cách nhau **30 cm**, xe đứng cách hàng luống **40 cm**.\n\nXe có **cảm biến siêu âm** gắn ở độ cao **10,6 cm** và **lưỡi cắt** trước mũi. Lưỡi không tự chạy: xe tiến vào luống thì lưỡi đẩy ngọn cỏ rơi khỏi gốc. **Động cơ C** nâng lưỡi: góc 0° thì đáy lưỡi cách sàn **1 cm**, cứ quay **360°** lưỡi lên thêm **2,51 cm**. Lưỡi phải cao hơn gốc cây. Nên quay C tới góc nào?",
+  "nguyenLi": "**Cảm biến cao thì chỉ thấy vật cao.** Siêu âm phát ra một chùm sóng gần như nằm ngang, gặp vật thì dội về. Thời gian đi và về nhân với tốc độ âm thanh (khoảng 343 m/s) rồi chia đôi là khoảng cách. Ở độ cao 10,6 cm, chùm sóng gặp ngọn cỏ 11,5 cm nên dội về sớm. Nó bay qua phía trên bông hoa 6 cm và tới tận tường sau, nên số đo lớn hẳn.\n\n**Tính độ cao lưỡi cắt.** Lưỡi lên cao đều theo góc quay: góc tăng gấp đôi thì phần nâng thêm cũng gấp đôi. Nhớ cộng độ cao có sẵn lúc góc bằng 0. Lưỡi chỉ cần cao hơn gốc một chút, nên có nhiều góc dùng được.\n\n**Vì sao ngọn rơi mà gốc đứng yên?** Lưỡi chỉ đẩy vào ngọn. Lực đẩy lớn hơn **ma sát** giữa ngọn và gốc nên ngọn trượt đi. Khi trọng tâm của ngọn ra ngoài mặt gốc, trọng lực làm nó đổ xuống.\n\nNói với học sinh: bạn giơ tay ngang trán rồi đi qua lớp. Tay chạm người lớn, còn em bé thì chui lọt bên dưới.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -1054,16 +1054,12 @@
   "goiY": [
     "Bật \"Hiện tia đo\" và kéo xe tới trước từng luống. Số đo trước cỏ và trước hoa khác nhau thế nào?",
     {
-      "noiDung": "Lưỡi cao hơn gốc 3,5 cm một chút: quay động cơ C tới khoảng **500**. Cắt một luống: đi tới 27, lùi 27.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "**Nếu** khoảng cách < 40 thì mới đi tới 27 và lùi 27. Sang luống kế tiếp: quay phải 90, đi 30, quay trái 90.",
+      "noiDung": "Ở mỗi luống, xe hỏi một câu rồi chọn: cắt hay đi tiếp. Nó phải đứng ở đâu khi hỏi? Còn lưỡi cắt: lập bảng góc quay và độ cao lưỡi, rồi tìm độ cao vượt qua gốc mà vẫn chạm ngọn cỏ.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "C tới 500; **lặp 5 lần** { **nếu** khoảng cách < 40 { đi 27, lùi 27 }, quay phải 90, đi 30, quay trái 90 }.",
-      "moSauLanThu": 3
+      "noiDung": "Xe bỏ qua cỏ mà lại lao vào hoa? Có cỏ thì sóng dội về sớm hay muộn, số đo lớn hay nhỏ? Gốc cây cũng bị đẩy đi thì lưỡi còn thấp. Các luống sau bị lệch thì xem cắt xong xe đã lùi về đúng hàng chưa.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

@@ -874,8 +874,8 @@
     "mauGiua",
     "thoiGian"
   ],
-  "deBai": "Sáu ô tô đang xếp hàng ở cổng bãi đỗ: hai xe **đỏ** (chạy xăng), hai xe **xanh lá** (chạy điện), hai xe **xanh dương** (lai xăng điện). Hãy đưa **từng xe** vào bãi **cùng màu**. Mỗi xe đúng bãi được **8 điểm**. Đừng đụng bốn **cột nhà** màu trắng.\n\nMỗi lần bấm Chạy, thứ tự xe trong hàng lại **khác**. Mỗi bãi có **hai chỗ**: chỗ xa và chỗ gần.\n\n**Số đo** (tính từ tâm vòng xoay, chỗ xe bạn đứng): xe đầu hàng cách **44 cm**, mỗi xe sau xa thêm **16 cm**. Bãi đỏ ở bên phải, bãi xanh lá ở phía sau, bãi xanh dương ở bên trái. Chỗ xa cách tâm **62 cm**, chỗ gần cách **46 cm**.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** thấy rõ khi ô tô cách trục bánh **24 cm**, đi thêm **7 cm** thì ô tô nằm gọn trong lồng.\n\nHãy nghĩ trước: hai xe cùng màu mà đỗ cùng một chỗ thì sao?",
-  "nguyenLi": "**Quãng đường là hàm bậc nhất.** Xe thứ i trong hàng (đếm từ 0) cách tâm 44 + 16 × i. Trục bánh dừng trước nó 24 cm để đọc màu, nên đi **20 + 16 × i**. Kéo ra thì lùi **27 + 16 × i**, vì đã đi thêm 7 cm.\n\n**Mỗi bãi một bộ đếm.** Ba biến *đỏ*, *lá*, *dương* giữ quãng đường tới chỗ trống kế tiếp của từng bãi. Lúc đầu cả ba bằng 62 − 17 = **45**. Đỗ xong một xe thì biến của bãi đó bớt **16**. Phải lấp **chỗ xa trước**, nếu không xe đầu sẽ chặn đường xe sau.\n\n**Trạng thái và lệnh tách riêng.** Các khối \"nếu\" chỉ ghi hai con số *góc* và *xa*. Phần lái xe phía sau dùng chung cho cả ba màu. Thêm một màu thứ tư chỉ cần thêm một nhánh.\n\n**Xe điện có gì khác?** Động cơ xăng chỉ biến khoảng một phần ba năng lượng của nhiên liệu thành chuyển động, còn lại thành nhiệt. Động cơ điện đạt khoảng 90 %. Khi phanh, động cơ điện còn chạy ngược thành máy phát và nạp lại một phần năng lượng cho pin.\n\nNói với học sinh: vào rạp phim hàng ghế cụt một đầu, người vào trước phải ngồi tít bên trong. Ngồi ngay ngoài thì người sau hết lối vào.",
+  "deBai": "Sáu ô tô đang xếp hàng ở cổng bãi đỗ: hai xe **đỏ** (chạy xăng), hai xe **xanh lá** (chạy điện), hai xe **xanh dương** (lai xăng điện). Hãy đưa **từng xe** vào bãi **cùng màu**. Mỗi xe đúng bãi được **8 điểm**. Đừng đụng bốn **cột nhà** màu trắng.\n\nMỗi lần bấm Chạy, thứ tự xe trong hàng lại **khác**. Mỗi bãi có **hai chỗ**: chỗ xa và chỗ gần.\n\n**Số đo** (tính từ tâm vòng xoay, chỗ xe bạn đứng): xe đầu hàng cách **44 cm**, mỗi xe sau xa thêm **16 cm**. Bãi đỏ ở bên phải, bãi xanh lá ở phía sau, bãi xanh dương ở bên trái. Chỗ xa cách tâm **62 cm**, chỗ gần cách **46 cm**.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** thấy rõ khi ô tô cách trục bánh **24 cm**, đi thêm **7 cm** thì ô tô nằm gọn trong lồng. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.\n\nHãy nghĩ trước: hai xe cùng màu mà đỗ cùng một chỗ thì sao?",
+  "nguyenLi": "**Quãng đường là hàm bậc nhất.** Ô tô sau xa hơn ô tô trước một đoạn không đổi, nên quãng phải đi thay đổi đều theo số thứ tự trong hàng. Lúc kéo ra, quãng lùi dài hơn quãng đi lúc nhìn màu, vì xe đã tiến thêm một đoạn để lấy ô tô.\n\n**Mỗi bãi một chỗ trống riêng.** Ba bãi đầy lên không cùng lúc nên phải nhớ riêng từng bãi, và cập nhật sau mỗi lần đỗ. Phải lấp **chỗ xa trước**, nếu không xe đầu sẽ chặn đường xe sau.\n\n**Quyết định và lái xe tách riêng.** Màu chỉ quyết định đi về phía nào và đi bao xa. Phần lái xe sau đó giống nhau cho cả ba màu. Thêm một màu thứ tư thì chỉ phải thêm phần quyết định.\n\n**Xe điện có gì khác?** Động cơ xăng chỉ biến khoảng một phần ba năng lượng của nhiên liệu thành chuyển động, còn lại thành nhiệt. Động cơ điện đạt khoảng 90 %. Khi phanh, động cơ điện còn chạy ngược thành máy phát và nạp lại một phần năng lượng cho pin.\n\nNói với học sinh: vào rạp phim hàng ghế cụt một đầu, người vào trước phải ngồi tít bên trong. Ngồi ngay ngoài thì người sau hết lối vào.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -948,18 +948,14 @@
     }
   ],
   "goiY": [
-    "Làm với xe đầu hàng trước: tới gần, đọc màu, kéo về tâm, quay về phía bãi, đẩy vào, lùi ra, quay lại.",
+    "Vẽ sáu ô tô và ba bãi lên giấy, rồi dùng cục tẩy làm ô tô để đẩy thử từng chiếc. Hai chiếc cùng màu đi khác nhau ở điểm nào?",
     {
-      "noiDung": "Lấy xe thứ i: giơ lồng, đi **20 + 16 × i**, đọc màu, đi 7, hạ lồng, lùi **27 + 16 × i**.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Trong mỗi nhánh nếu, đặt biến **góc**: đỏ 90, xanh lá 180, xanh dương 270. Rồi quay phải *góc*, đẩy xe, lùi ra, quay trái *góc*.",
+      "noiDung": "Với mỗi ô tô, có thứ thay đổi theo **số thứ tự trong hàng**, có thứ thay đổi theo **màu**. Liệt kê hai nhóm đó ra. Màu gì thì xe cũng lái theo cùng một kiểu, chỉ khác mấy con số. Đó là những con số nào?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Ba biến **đỏ**, **lá**, **dương** bắt đầu bằng 45. Mỗi nhánh đặt *xa* bằng biến của màu đó, rồi tăng biến đó thêm **−16** cho xe sau.",
-      "moSauLanThu": 3
+      "noiDung": "Xe thứ hai cùng màu bị kẹt ngoài cửa? Xem chiếc đầu đang đỗ chỗ xa hay chỗ gần. Lấy hụt ô tô thứ hai trở đi thì xem quãng đi có dài ra theo hàng không. Lùi về mà không đúng tâm vòng xoay thì so tổng quãng tiến với quãng lùi.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 260

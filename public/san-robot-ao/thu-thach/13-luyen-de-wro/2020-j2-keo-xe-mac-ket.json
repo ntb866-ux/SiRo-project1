@@ -474,8 +474,8 @@
     "quangDuong",
     "thoiGian"
   ],
-  "deBai": "Tuyết rơi dày làm **ba chiếc xe đỏ** mắc kẹt, mỗi phố một chiếc. Hãy kéo từng chiếc về **ô đỗ xe chữ P** thẳng hàng với phố đó. Mỗi xe vào đúng ô được **20 điểm**.\n\nMỗi phố có **ba chỗ** xe có thể mắc kẹt, cách nhau **20 cm**. Mỗi lần bấm Chạy, xe lại kẹt ở chỗ khác. Robot phải tự đi tìm rồi nhớ đường về.\n\n**Số đo**: robot đứng trước phố 1, hai phố cạnh nhau cách **40 cm**. Mỗi lần robot tiến một bước **20 cm** thì **cảm biến màu** nhìn rõ chỗ kẹt kế tiếp. Thấy màu đỏ thì đi thêm **9 cm** là xe nằm gọn trong lồng. Ô đỗ cách làn xe **33 cm** về phía sau.\n\nRobot có **cánh tay mang lồng**, động cơ cổng **C**: **80** là giơ lên, **0** là hạ xuống. Tâm lồng ở trước trục bánh **17 cm**. Đừng đụng vào các cây thông.",
-  "nguyenLi": "**Đi bao nhiêu thì về bấy nhiêu.** Robot không biết trước xe ở đâu, nên không thể viết sẵn quãng đường. Nó đi từng bước 20 cm và đếm số bước. Tiến rồi lùi cùng một quãng thì **độ dời** bằng 0, tức là robot về đúng làn xe, dù **quãng đường** đã đi dài hay ngắn. Quãng lùi là 20 × số bước + 9.\n\n**Lặp đến khi.** \"Lặp 3 lần\" dùng khi biết trước số lần. Ở đây số lần do cảm biến quyết định, nên dùng vòng lặp có điều kiện dừng: lặp cho đến khi thấy màu đỏ.\n\n**Vì sao xe mắc kẹt?** Bánh xe đẩy mặt đường về phía sau, mặt đường đẩy lại xe về phía trước (định luật III Newton). Lực đẩy lại đó là **ma sát nghỉ**, không thể lớn hơn hệ số ma sát × lực ép. Trên tuyết hệ số này nhỏ, nên bánh quay tít mà xe đứng yên. Robot chạy trên đường đã dọn nên bám tốt và kéo được.\n\nNói với học sinh: bạn đi tìm bạn mình trên cầu thang tối, vừa lên vừa đếm bậc. Gặp rồi thì đếm đủ chừng đó bậc là xuống tới nơi.",
+  "deBai": "Tuyết rơi dày làm **ba chiếc xe đỏ** mắc kẹt, mỗi phố một chiếc. Hãy kéo từng chiếc về **ô đỗ xe chữ P** thẳng hàng với phố đó. Mỗi xe vào đúng ô được **20 điểm**.\n\nMỗi phố có **ba chỗ** xe có thể mắc kẹt, cách nhau **20 cm**. Mỗi lần bấm Chạy, xe lại kẹt ở chỗ khác. Robot phải tự đi tìm rồi nhớ đường về.\n\n**Số đo**: robot đứng trước phố 1, hai phố cạnh nhau cách **40 cm**. Mỗi lần robot tiến một bước **20 cm** thì **cảm biến màu** nhìn rõ chỗ kẹt kế tiếp. Thấy màu đỏ thì đi thêm **9 cm** là xe nằm gọn trong lồng. Ô đỗ cách làn xe **33 cm** về phía sau.\n\nRobot có **cánh tay mang lồng**, động cơ cổng **C**: **80** là giơ lên, **0** là hạ xuống. Tâm lồng ở trước trục bánh **17 cm**. Đừng đụng vào các cây thông. Lúc xuất phát lồng đang hạ. Hạ lồng thì lồng trùm lấy vật và kéo vật theo xe, giơ lồng thì vật ở lại chỗ đó.",
+  "nguyenLi": "**Đi bao nhiêu thì về bấy nhiêu.** Robot không biết trước xe ở đâu, nên không thể viết sẵn quãng đường. Tiến rồi lùi cùng một quãng thì **độ dời** bằng 0, tức là robot về đúng làn xe, dù **quãng đường** đã đi dài hay ngắn. Muốn vậy nó phải nhớ mình đã tiến bao xa.\n\n**Lúc nào thì thôi?** Có việc biết trước số lần, như leo ba tầng. Có việc phải làm tới khi gặp một dấu hiệu, như đi tới khi thấy bạn mình. Ở đây cảm biến cho biết dấu hiệu đó.\n\n**Vì sao xe mắc kẹt?** Bánh xe đẩy mặt đường về phía sau, mặt đường đẩy lại xe về phía trước (định luật III Newton). Lực đẩy lại đó là **ma sát nghỉ**, không thể lớn hơn hệ số ma sát × lực ép. Trên tuyết hệ số này nhỏ, nên bánh quay tít mà xe đứng yên. Robot chạy trên đường đã dọn nên bám tốt và kéo được.\n\nNói với học sinh: bạn đi tìm bạn mình trên cầu thang tối, vừa lên vừa đếm bậc. Gặp rồi thì đếm đủ chừng đó bậc là xuống tới nơi.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -533,16 +533,12 @@
   "goiY": [
     "Nếu xe luôn kẹt ở chỗ thứ nhất thì chương trình thế nào? Bây giờ chỗ kẹt thay đổi, con số nào trong chương trình phải đổi theo?",
     {
-      "noiDung": "Tìm xe: đặt **bước** = 0. **Lặp đến khi** thấy màu đỏ: đi 20, tăng bước thêm 1. Nhớ giơ lồng lên trước để cảm biến nhìn thấy.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Lấy xe: đi 9, hạ lồng, lùi **9 + 20 × bước**. Robot đã về làn xe, dù xe kẹt ở chỗ nào.",
+      "noiDung": "Bạn lên cầu thang tối tìm bạn mình, vừa lên vừa đếm bậc. Khi nào bạn thôi lên? Con số đếm được dùng để làm gì lúc xuống? Robot tìm xe cũng cần đúng hai điều đó.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đỗ xe: quay phải 180, đi 16, giơ lồng, lùi 16. Sang phố kế: quay trái 90, đi 40, quay trái 90. Bọc tất cả trong **lặp lại 3 lần**.",
-      "moSauLanThu": 3
+      "noiDung": "Robot không về đúng làn xe? Cộng lại mọi đoạn nó đã tiến vào phố, kể cả đoạn cuối cùng để lấy xe. Phố đầu đúng mà phố sau lùi quá xa thì xem số đếm của phố trước đã được xoá chưa.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 220
