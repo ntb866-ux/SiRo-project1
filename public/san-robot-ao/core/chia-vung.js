@@ -3,7 +3,7 @@
 // Kích thước được nhớ trong localStorage. GPL v3.
 (function() {
   const KHOA = 'sra.chiaVung';
-  const MAC_DINH = { ngang: 52, doc: 50, khungThu: false };
+  const MAC_DINH = { ngang: 60, doc: 50, khungThu: false };
   const NGANG = [22, 78];       // % rộng vùng lập trình khi kéo
   const DOC = [20, 80];         // % cao vùng lập trình khi xếp dọc (màn hẹp)
   let tt = Object.assign({}, MAC_DINH);

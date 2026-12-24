@@ -96,7 +96,7 @@
   // Chữ của khối động cơ khi cổng đang chọn có nam châm: từng đoạn chữ trong message0, theo thứ tự
   const CHU_NAM_CHAM = {
     run_motor: [sraT('bật nam châm ở cổng', 'turn on magnet on port'), sraT('lực hút', 'pull')],
-    run_motor_for: [sraT('bật nam châm ở cổng', 'turn on magnet on port'), sraT('lực hút', 'pull')],
+    run_motor_for: LANG == 'vi' ? ['bật nam châm ở cổng', 'trong', ', lực hút'] : ['turn on magnet on port', 'pull'],
     stop_motor: [sraT('tắt nam châm ở cổng', 'turn off magnet on port'), ''],
   };
   const TIP_NAM_CHAM = {
@@ -144,7 +144,21 @@
     }).join(' ');
     def.args0 = args;
   }
+  // Câu gọn hơn cho khối động cơ của GEARS. Số %n là thứ tự ô trong customBlocks.json, được phép đổi chỗ.
+  const CAU_GON = {
+    run_motor: 'chạy động cơ %1 tốc độ %2 %3',
+    run_motor_for: 'quay động cơ %1 trong %5 %6 , tốc độ %2 %3 %4 %7',
+    run_motor_to: 'quay động cơ %1 tới %5 độ, tốc độ %2 %3 %4 %6',
+    stop_motor: 'dừng động cơ %1 và %2',
+    position: 'vị trí động cơ %1 (độ)',
+    speed: 'tốc độ động cơ %1 (độ/giây)',
+    reset_motor: 'đặt lại vị trí động cơ %1',
+    set_movement_motors: 'dùng động cơ %1 và %2 để chạy',
+    move_tank: 'chạy hai bánh: trái %1 phải %2 %3',
+    move_tank_for: 'chạy hai bánh: trái %1 phải %2 %3 %4 trong %5 %6',
+  };
   function suaKhoiGears(def) {
+    if (LANG == 'vi' && CAU_GON[def.type]) Object.assign(def, { message0: CAU_GON[def.type], inputsInline: true });
     let kieu = KIEU_CAM_BIEN[def.type], dongCo = KHOI_DONG_CO.includes(def.type);
     if (LANG == 'vi' && def.type == 'button_state') def.message0 = 'nút %1 trên mạch chủ %2';
     if (LANG == 'vi' && def.type == 'wait_until_button') def.message0 = 'đợi đến khi nút %1 trên mạch chủ %2';

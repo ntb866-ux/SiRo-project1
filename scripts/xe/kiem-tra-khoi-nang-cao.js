@@ -115,7 +115,7 @@ const CT = (trong) => '<xml><block type="when_started" x="260" y="40"><next>' + 
       await page.evaluate((n) => { let t = blockly.displayedWorkspace.getToolbox(); $('#navBlocks').click(); t.clearSelection(); t.selectItemByPosition(t.getToolboxItems().findIndex((x) => x.getName && x.getName() == n)); }, nhom);
       await page.waitForTimeout(400); await page.screenshot({ path: process.env.SIRO_ANH + '/' + ten + '.png' });
     };
-    await cb('chuyen-dong', 'Chuyển động'); await cb('dong-co', 'Động cơ'); await cb('danh-sach', 'Danh sách'); await cb('khoi-cua-toi', 'Khối của tôi');
+    await cb('chuyen-dong', 'Di chuyển'); await cb('dong-co', 'Động cơ'); await cb('danh-sach', 'Danh sách'); await cb('khoi-cua-toi', 'Khối của tôi');
   }
   await browser.close();
   process.exit(bc.ket());

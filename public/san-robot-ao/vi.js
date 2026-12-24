@@ -8,7 +8,7 @@
  */
 var SRA_VI = {
   // ---------- Nhóm khối ----------
-  '#blk-motion#': 'Chuyển động',
+  '#blk-motion#': 'Di chuyển',
   '#blk-motor#': 'Động cơ',
   '#blk-sensors#': 'Cảm biến',
   '#blk-sound#': 'Âm thanh',

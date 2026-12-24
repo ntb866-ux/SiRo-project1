@@ -119,7 +119,7 @@
   // Phần nhìn thấy của vùng khối, không tính bảng khối bên trái
   function khungVung() {
     let ws = blockly.displayedWorkspace, r = ws.getInjectionDiv().getBoundingClientRect();
-    let bang = ws.getToolbox() ? ws.getToolbox().getWidth() : 0;
+    let bang = ws.getMetricsManager().getAbsoluteMetrics().left;
     return { trai: r.left + bang, phai: r.right, tren: r.top, duoi: r.bottom };
   }
   function trongKhung(k, e) { return e.clientX > k.trai && e.clientX < k.phai && e.clientY > k.tren && e.clientY < k.duoi; }
