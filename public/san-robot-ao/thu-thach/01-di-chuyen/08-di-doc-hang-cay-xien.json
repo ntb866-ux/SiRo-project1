@@ -255,7 +255,7 @@
     }
   },
   "deBai": "Robot là máy kéo đi kiểm tra vườn cây. Vườn có **hai hàng cây**, robot phải đi dọc **cả hai bên** của mỗi hàng, qua **trạm 1, 2, 3, 4** (ô vàng) theo thứ tự rồi dừng ở **nhà kho** (ô xanh).\n\nHàng 1 thẳng đứng. Hàng 2 bị trồng **xiên 30°** so với hàng 1 (góc màu đỏ trên sân). Lối đi dọc mỗi bên hàng cây dài **140 cm**, lối vòng qua đầu hàng dài **50 cm** và vuông góc với hàng cây.\n\nĐi hết hai bên hàng 1, robot đang nhìn **xuống dưới**. Hãy tính xem nó phải quay **trái bao nhiêu độ** để chạy song song với hàng 2.",
-  "nguyenLi": "Robot muốn chạy dọc một hàng cây thì hướng của nó phải **song song** với hàng cây đó. Hướng được đo bằng góc so với phương thẳng đứng trên sân: hàng 1 là 0°, hàng 2 là 30°.\n\nKhi đi xuống hết hàng 1, robot nhìn về hướng 180°. Hướng cần có là 30°. Góc phải quay là hiệu của hai hướng: 180° − 30° = **150°**, quay sang trái. Góc 150° và góc 30° **kề bù** nhau, vì ghép lại được một góc bẹt 180°. Hay nhầm nhất là quay đúng 30°, tức là lấy góc của hàng cây thay cho góc quay của robot.\n\nHàng 2 chỉ là hàng 1 được **xoay đi 30°**. Phép quay giữ nguyên độ dài và góc, nên đường đi quanh hàng 2 vẫn là 140, rẽ 90°, 50, rẽ 90°, 140. Vì vậy cùng một đoạn chương trình dùng được cho cả hai hàng.\n\nMáy kéo tự lái ngoài đồng cũng làm như vậy: lưu hướng của luống đầu tiên, rồi giữ mọi luống sau song song với nó nhờ định vị vệ tinh.\n\nNói với học sinh: bạn đi thẳng một mạch thì góc quay là 0°, quay đầu đi ngược lại là 180°. Ở đây bạn gần như quay đầu, chỉ thiếu 30° nữa, nên quay 150°.",
+  "nguyenLi": "Robot muốn chạy dọc một hàng cây thì hướng của nó phải **song song** với hàng cây đó. Hướng được đo bằng góc so với phương thẳng đứng trên sân.\n\nGóc phải quay là **hiệu của hai hướng**: hướng robot đang nhìn và hướng cần có. Ví dụ robot đang nhìn thẳng xuống (180°) mà cần nhìn theo một luống cây xiên 20°, thì nó quay 180° − 20° = 160°. Góc quay và góc xiên **kề bù** nhau, vì ghép lại được một góc bẹt 180°. Hay nhầm nhất là lấy góc xiên của hàng cây thay cho góc quay của robot.\n\nHàng 2 chỉ là hàng 1 được **xoay đi 30°**. Phép quay giữ nguyên độ dài và góc, nên mọi đoạn đường và mọi chỗ rẽ quanh hàng 2 đều giống hệt hàng 1.\n\nMáy kéo tự lái ngoài đồng cũng làm như vậy: lưu hướng của luống đầu tiên, rồi giữ mọi luống sau song song với nó nhờ định vị vệ tinh.\n\nNói với học sinh: bạn đi thẳng một mạch thì góc quay là 0°, quay đầu đi ngược lại là 180°. Ở đây bạn gần như quay đầu, chỉ thiếu một chút.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -306,18 +306,14 @@
     }
   ],
   "goiY": [
-    "Làm xong hàng 1 trước: lên 140, vòng qua đầu hàng, xuống 140. Lúc đó robot nhìn về hướng nào?",
+    "Làm xong hàng 1 trước. Đi hết hai bên hàng 1, robot nhìn về hướng nào? Đặt cây bút lên giấy cho cùng hướng với robot, rồi xoay bút tới khi nó song song với hàng 2.",
     {
-      "noiDung": "Nếu quay trái 180° thì robot nhìn thẳng lên trên. Hàng 2 nghiêng sang phải 30° so với hướng đó, vậy phải quay ít hơn 180° bao nhiêu?",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Quay trái **150°**. Đường đi quanh hàng 2 giống hệt hàng 1: đi 140, quay phải 90, đi 50, quay phải 90, đi 140.",
+      "noiDung": "Nếu hàng 2 cũng thẳng đứng như hàng 1 thì robot phải quay đầu hẳn lại, tức là 180°. Hàng 2 lại xiên đi. Vậy robot phải quay trái nhiều hơn hay ít hơn 180°, và chênh nhau bao nhiêu?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 7 khối: **lặp lại 2 lần** { đi tới 140, quay phải 90, đi tới 50, quay phải 90, đi tới 140, quay trái 150 }.",
-      "moSauLanThu": 3
+      "noiDung": "Tìm chỗ **đầu tiên** xe rời khỏi lối đi. Quay xong lại đâm xuống phía dưới: bạn đã lấy luôn góc ghi trên sân, mà đó là góc giữa hai hàng cây. Đúng hướng mà xe chạy quá đà: đếm xem quanh **một** hàng cây có mấy đoạn đi thẳng, chương trình của bạn có thừa đoạn nào không. Quanh hàng 2 xe làm y hệt quanh hàng 1. Tới nhà kho rồi, robot có quay thêm một cái cũng không sao.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

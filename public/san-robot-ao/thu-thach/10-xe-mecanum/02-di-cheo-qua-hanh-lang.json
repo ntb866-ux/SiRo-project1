@@ -69,8 +69,8 @@
       ]
     }
   ],
-  "deBai": "Xe chở một **chồng thùng hàng cao** đứng ở ô **A1** (góc dưới trái). Hãy đưa xe tới ô đích **H8** (góc trên phải) qua hành lang chạy chéo giữa hai vách gỗ.\n\nChồng hàng rất dễ đổ: **thân xe không được quay** (mũi xe luôn chỉ lên trên, lệch tối đa 10°). Không chạm vách. Xe dừng trong ô đích.",
-  "nguyenLi": "**Tổng hợp vận tốc.** Khối \"đi theo hướng 45°\" cho xe vừa đi tới vừa đi sang phải cùng lúc, với hai vận tốc bằng nhau. Hai vận tốc vuông góc cộng lại theo quy tắc hình bình hành (ở đây là hình vuông) thành một vận tốc hướng theo đường chéo.\n\nBên trong xe chỉ có **hai bánh** quay: A (sau trái) và D (trước phải); B và C đứng yên. Mỗi bánh đẩy theo phương chéo 45°, đúng hướng đường chéo, nên hai bánh là đủ. Vì chỉ một nửa số bánh làm việc, xe đi chéo **chậm hơn**: tốc độ chỉ bằng khoảng 0,71 lần khi đi thẳng. Đường chéo một ô vuông cũng dài gấp khoảng 1,41 lần cạnh ô (0,71 × 1,41 ≈ 1), nên đi chéo qua một ô mất đúng bằng thời gian đi thẳng một cạnh rồi đi ngang một cạnh. Đi chéo không nhanh hơn, nhưng gọn hơn và lách được chỗ hẹp.\n\nNói với học sinh: bạn bước tới một bước và bước sang phải một bước cùng lúc, chân bạn đi theo đường chéo. Người lái thuyền qua sông cũng vậy: thuyền chèo thẳng sang bờ bên kia, dòng nước kéo xuôi, thuyền đi chéo.",
+  "deBai": "Xe chở một **chồng thùng hàng cao** đứng ở ô **A1** (góc dưới trái). Hãy đưa xe tới ô đích **H8** (góc trên phải) qua hành lang chạy chéo giữa hai vách gỗ.\n\nChồng hàng rất dễ đổ: **thân xe không được quay** (mũi xe luôn chỉ lên trên, lệch tối đa 10°). Không chạm vách. Xe dừng trong ô đích.\n\nMỗi ô vuông trên sân có cạnh **25 cm**. Hướng đi của xe mecanum tính theo mũi xe: 0° là đi tới, 90° là đi ngang sang phải.",
+  "nguyenLi": "**Tổng hợp vận tốc.** Xe vừa đi tới vừa đi sang phải cùng lúc thì hai vận tốc vuông góc cộng lại theo quy tắc hình bình hành thành một vận tốc hướng chéo. Hai vận tốc bằng nhau thì hình bình hành là hình vuông, và xe đi theo đường chéo của nó.\n\nBên trong xe chỉ có **hai bánh** quay: A (sau trái) và D (trước phải); B và C đứng yên. Mỗi bánh đẩy theo phương chéo 45°, đúng hướng đường chéo, nên hai bánh là đủ. Vì chỉ một nửa số bánh làm việc, xe đi chéo **chậm hơn**: tốc độ chỉ bằng khoảng 0,71 lần khi đi thẳng. Đường chéo một ô vuông lại dài hơn cạnh ô đúng chừng ấy lần, nên đi chéo qua một ô mất đúng bằng thời gian đi thẳng một cạnh rồi đi ngang một cạnh. Đi chéo không nhanh hơn, nhưng gọn hơn và lách được chỗ hẹp.\n\nNói với học sinh: bạn bước tới một bước và bước sang phải một bước cùng lúc, chân bạn đi theo đường chéo. Người lái thuyền qua sông cũng vậy: thuyền chèo thẳng sang bờ bên kia, dòng nước kéo xuôi, thuyền đi chéo.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -106,14 +106,14 @@
     }
   ],
   "goiY": [
-    "Xe không được quay, nên khối \"quay … độ\" không dùng được. Tìm khối **đi theo hướng … ° được … cm** trong nhóm Di chuyển. Hướng tính từ mũi xe: 0 là tới, 90 là sang phải.",
+    "Trên giấy kẻ ô, vẽ một mũi tên đi lên và một mũi tên sang phải dài bằng nhau, chung gốc. Nếu cùng lúc làm cả hai thì bạn đi theo đường nào?",
     {
-      "noiDung": "Từ A1 tới H8 là 7 ô chéo. Đường chéo một ô vuông cạnh 25 cm dài khoảng **35,4 cm** (đo bằng thước trên hình vẽ ô vuông, hoặc tính 25 × 1,414). Hướng đi lên phải nằm giữa \"tới\" (0°) và \"sang phải\" (90°).",
-      "moSauLanThu": 1
+      "noiDung": "Từ A1 tới H8, xe phải sang phải mấy ô, lên mấy ô? Hai số đó cho biết hướng đi so với mũi xe. Còn quãng đường là một cạnh của tam giác vuông: cạnh nào, và bạn đã học định lí nào để tính nó?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 1 khối: **đi theo hướng 45 ° được 247,5 cm** (7 × 35,36).",
-      "moSauLanThu": 2
+      "noiDung": "Xe chạm vách: hướng sai hay vì xe đi nhiều đoạn gấp khúc? Xe dừng trước ô đích: có thể bạn đã lấy chiều dài một cạnh sân làm quãng đường chéo. Xe đâm tường ở góc sân: đếm lại từ **giữa ô** này tới **giữa ô** kia.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

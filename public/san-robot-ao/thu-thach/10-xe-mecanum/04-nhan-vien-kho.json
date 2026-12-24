@@ -631,8 +631,8 @@
     }
   ],
   "thoiGianToiDa": 90,
-  "deBai": "Kệ hàng có **6 ô**, năm ô đã xếp kiện hàng, **một ô còn trống**. Xe chở hàng đứng trước ô số 1, mũi quay về phía kệ.\n\nHãy cho xe tới gần kệ, **đi ngang dọc theo kệ** để tìm ô trống, rồi **đưa mũi xe vào ô đó** và dừng lại.\n\nLối đi trong kho hẹp nên thân xe **không được quay** (lệch tối đa 10°), cũng không được chạm kệ hay kiện hàng.\n\nMỗi lần bấm Chạy, ô trống và chỗ xuất phát lại đổi, nên không đo sẵn quãng đường được. Xe có **siêu âm ở mũi**. Mỗi ô rộng 30 cm, sâu 25 cm.",
-  "nguyenLi": "**Siêu âm đo khoảng cách bằng thời gian.** Cảm biến phát một xung âm rồi chờ tiếng vọng. Âm đi tới vật rồi quay về nên khoảng cách = tốc độ âm × thời gian ÷ 2. Trước kiện hàng, âm dội lại sớm. Trước ô trống, âm phải đi thêm 25 cm tới lưng kệ mới dội lại, nên **số đo tăng vọt**.\n\n**Vì sao phải đi ngang thêm một đoạn?** Chùm âm tỏa ra thành hình nón, cảm biến nhận tiếng vọng **sớm nhất**, nên ở mép ô trống kiện hàng bên cạnh vẫn còn được \"nghe\" thấy. Xe đang chạy cũng cần một quãng ngắn mới dừng hẳn. Vì vậy xe dừng khi đã lấn vào ô khoảng 3 cm, còn cách giữa ô chừng 11 cm.\n\n**Vì sao dùng bánh mecanum?** Mũi xe luôn quay về phía kệ, còn xe trượt ngang nhờ tổng hợp lực của 4 bánh. Xe 2 bánh phải quay ra, chạy, quay vào ở mỗi ô, vừa lâu vừa cần lối đi rộng. Kho và nhà máy thật cũng dùng xe mecanum vì lí do này.\n\nNói với học sinh: bạn đi ngang như con cua dọc theo dãy tủ, tay luôn đưa ra trước. Tay đang chạm cửa tủ mà bỗng hụt vào trong là gặp ngăn trống.",
+  "deBai": "Kệ hàng có **6 ô**, năm ô đã xếp kiện hàng, **một ô còn trống**. Xe chở hàng đứng trước ô số 1, mũi quay về phía kệ.\n\nHãy cho xe tới gần kệ, **đi ngang dọc theo kệ** để tìm ô trống, rồi **đưa mũi xe vào ô đó** và dừng lại.\n\nLối đi trong kho hẹp nên thân xe **không được quay** (lệch tối đa 10°), cũng không được chạm kệ hay kiện hàng.\n\nMỗi lần bấm Chạy, ô trống và chỗ xuất phát lại đổi, nên không đo sẵn quãng đường được. Xe có **siêu âm ở mũi**. Đứng xa kệ thì chùm siêu âm loe rộng, trúng cả kiện hàng hai bên, nên không nhận ra ô trống. Mỗi ô rộng 30 cm, sâu 25 cm.",
+  "nguyenLi": "**Siêu âm đo khoảng cách bằng thời gian.** Cảm biến phát một xung âm rồi chờ tiếng vọng. Âm đi tới vật rồi quay về nên khoảng cách = tốc độ âm × thời gian ÷ 2. Trước kiện hàng, âm dội lại sớm. Trước ô trống, âm phải đi thêm 25 cm tới lưng kệ mới dội lại, nên **số đo tăng vọt**.\n\n**Vì sao robot nhận ra ô trống trễ?** Chùm âm tỏa ra thành hình nón, cảm biến nhận tiếng vọng **sớm nhất**, nên ở mép ô trống kiện hàng bên cạnh vẫn còn được \"nghe\" thấy. Xe đang chạy cũng cần một quãng ngắn mới dừng hẳn. Vì vậy chỗ số đo tăng vọt là gần **mép** ô, chưa phải giữa ô.\n\n**Vì sao dùng bánh mecanum?** Mũi xe luôn quay về phía kệ, còn xe trượt ngang nhờ tổng hợp lực của 4 bánh. Xe 2 bánh phải quay ra, chạy, quay vào ở mỗi ô, vừa lâu vừa cần lối đi rộng. Kho và nhà máy thật cũng dùng xe mecanum vì lí do này.\n\nNói với học sinh: bạn đi ngang như con cua dọc theo dãy tủ, tay luôn đưa ra trước. Tay đang chạm cửa tủ mà bỗng hụt vào trong là gặp ngăn trống.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -675,14 +675,14 @@
     }
   ],
   "goiY": [
-    "Chia việc thành ba bước: tới gần kệ, đi ngang tìm ô trống, đi vào ô. Nhìn bảng số đo: trước kiện hàng và trước ô trống, khoảng cách khác nhau thế nào?",
+    "Bạn đi ngang như cua dọc một dãy tủ, tay đưa ra trước chạm cửa tủ. Tay cảm thấy gì khi tới ngăn trống? Nếu đứng cách tủ ba bước thì tay có còn báo được không?",
     {
-      "noiDung": "Bước 1: **chạy tới mãi**, **đợi đến khi** khoảng cách < 12, **dừng**. Bước 2: **đi ngang sang phải mãi**, **đợi đến khi** khoảng cách > 25, **dừng**. Lúc này xe mới ở gần mép trái ô trống, chưa vào giữa.",
-      "moSauLanThu": 1
+      "noiDung": "Robot phải canh cùng một con số ở hai lúc khác nhau. Lúc tới gần kệ, con số đó giảm hay tăng, tới mức nào thì đủ gần? Lúc đi dọc kệ, dấu hiệu gặp ô trống là con số đó thay đổi thế nào? Robot phải canh **suốt lúc đang đi**, chứ không phải nhìn một lần.",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Bước 3: **đi ngang sang phải 11 cm** cho xe vào giữa ô, rồi **đi tới 22 cm**. Tổng cộng 8 khối.",
-      "moSauLanThu": 2
+      "noiDung": "Xe chạy một mạch tới tường bên phải: có thể xe còn đứng quá xa kệ, hoặc bạn canh sai chiều tăng giảm. Xe chỉ nhúc nhích rồi đứng: điều kiện dừng đã đúng ngay từ đầu, xem số đo trên bảng lúc đó. Xe tìm được ô mà húc vào kiện hàng bên cạnh: lúc dừng, mũi xe đã ở giữa ô chưa? Mỗi ô rộng 30 cm, còn thiếu chừng nào?",
+      "moSauLanThu": 4
     }
   ]
 }

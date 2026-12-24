@@ -40,8 +40,8 @@
       ]
     }
   },
-  "deBai": "Trên sân có vẽ sẵn một **tam giác đều** màu xám: ba cạnh đều dài **100 cm** (4 ô), ba góc trong bằng nhau, mỗi góc **60°**.\n\nRobot đứng ở đỉnh **B2**, nhìn lên trên. Hãy **hạ bút** rồi cho robot đi theo các cạnh, **rẽ phải** ở mỗi đỉnh, để vẽ chồng khít lên hình mẫu.\n\nCẩn thận: robot rẽ bao nhiêu độ ở mỗi đỉnh? Có phải 60° không?",
-  "nguyenLi": "Khi đi vòng quanh một hình, ở mỗi đỉnh robot đổi hướng một **góc ngoài** = 180° − góc trong. Tam giác đều có góc trong 60° nên robot phải quay 180° − 60° = **120°**. Đi hết ba đỉnh, robot quay tổng cộng 3 × 120° = **360°**, đúng một vòng. Đây là quy tắc của mọi đa giác lồi: **tổng các góc ngoài luôn bằng 360°**.\n\nNói với học sinh: robot là người đi bộ. Góc 60° là góc của hình, còn robot phải xoay người nhiều hơn thế, xoay cho đến khi mặt nhìn dọc theo cạnh tiếp theo.",
+  "deBai": "Trên sân có vẽ sẵn một **tam giác đều** màu xám: ba cạnh đều dài **100 cm** (4 ô), ba góc trong bằng nhau, mỗi góc **60°**.\n\nRobot đứng ở đỉnh **B2**, nhìn lên trên. Hãy **hạ bút** rồi cho robot đi theo các cạnh, **rẽ phải** ở mỗi đỉnh, để vẽ chồng khít lên hình mẫu.\n\nCẩn thận: 60° là góc **của hình**. Ở mỗi đỉnh, robot phải xoay bao nhiêu độ thì mới nhìn dọc theo cạnh kế tiếp? Hãy vẽ ra giấy rồi đo thử.",
+  "nguyenLi": "Khi đi vòng quanh một hình, tới mỗi đỉnh robot đang nhìn thẳng ra ngoài. Nó phải đổi hướng một **góc ngoài** thì mới nhìn dọc theo cạnh kế tiếp. Góc ngoài và góc trong của hình ghép lại thành một góc bẹt 180°: góc của hình càng nhọn thì robot càng phải xoay nhiều.\n\nVới hình vuông, góc trong 90° thì góc ngoài cũng 90°, nên hai số trùng nhau và dễ tưởng là một. Hình khác thì không trùng. Đi hết các đỉnh và nhìn lại hướng cũ, robot đã xoay đúng một vòng. Đây là quy tắc của mọi đa giác lồi: **tổng các góc ngoài luôn bằng 360°**.\n\nNói với học sinh: robot là người đi bộ. Góc của hình là góc nằm giữa hai cạnh, còn robot phải xoay người cho đến khi mặt nhìn dọc theo cạnh tiếp theo.",
   "mucTieu": [
     {
       "loai": "veGiongMau",
@@ -57,7 +57,7 @@
       "moTa": "Vẽ được tam giác đều trùng hình mẫu"
     },
     {
-      "moTa": "Về tới đỉnh B2 vẫn nhìn lên trên (đã quay tổng cộng 360°)",
+      "moTa": "Về tới đỉnh B2, nhìn lên trên và chỉ vẽ đúng một vòng",
       "dieuKien": [
         {
           "loai": "huongCuoi",
@@ -67,6 +67,10 @@
         {
           "loai": "dungTrongVung",
           "vung": "xuatPhat"
+        },
+        {
+          "loai": "quangDuongToiDa",
+          "cm": 330
         }
       ]
     },
@@ -88,14 +92,14 @@
     }
   ],
   "goiY": [
-    "Thử đứng dậy đi một tam giác trên sàn lớp. Ở mỗi góc bạn xoay người nhiều hay ít? Nhiều hơn hay ít hơn một góc vuông (90°)?",
+    "Thử đứng dậy đi một tam giác trên sàn lớp. Ở mỗi đỉnh bạn xoay người nhiều hơn hay ít hơn một góc vuông (90°)?",
     {
-      "noiDung": "Nếu robot quay 60° thì nó vẽ ra hình gì? Chạy thử để xem. Góc robot phải quay là **góc ngoài** = 180° − 60°.",
-      "moSauLanThu": 1
+      "noiDung": "Đi hết một cạnh, robot đang nhìn thẳng ra **ngoài** hình. Trên giấy, kéo dài cạnh đó thêm một đoạn. Robot phải xoay từ đoạn kéo dài sang cạnh kế tiếp. Đặt thước đo góc đo góc đó.",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **hạ bút**, rồi **lặp lại 3 lần** { **đi tới 100 cm**, **quay phải 120 độ** }.",
-      "moSauLanThu": 2
+      "noiDung": "Nét vẽ đi vòng rộng ra ngoài, không khép thành tam giác? Robot xoay ít quá: số độ ghi trong đề là góc của hình, không phải góc robot xoay. Tự kiểm: đi hết hình và nhìn lại hướng cũ thì các lần xoay cộng lại vừa đúng một vòng.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

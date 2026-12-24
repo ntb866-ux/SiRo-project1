@@ -1845,8 +1845,8 @@
     "quangDuong",
     "thoiGian"
   ],
-  "deBai": "Bão tuyết vừa đi qua. Trước mỗi con phố có **hai ô gạch mã**. Ô **đen** là **0**, ô **trắng** là **1**. Đọc theo chiều xe chạy, hai ô ghép thành một **số nhị phân** có hai chữ số:\n\n**00** (số 0): phố có tuyết, đẩy hết tuyết lên **kho tuyết** viền đỏ ở cuối phố. **01, 10, 11** (số 1, 2, 3): phố trơn, đẩy **hai hộp sỏi** ở đầu phố tới đúng **đoạn 1, 2 hoặc 3**.\n\nMỗi phố làm xong được **10 điểm**. Mã đổi sau mỗi lần bấm Chạy. Đừng làm xê dịch ba **thanh rào** giữa các phố.\n\n**Số đo**: hai phố cạnh nhau cách **40 cm**. Xe đứng trước phố đầu tiên **40 cm**. Đi **10 cm** thì cảm biến màu dưới mũi nằm trên ô thứ nhất, thêm **10 cm** là ô thứ hai, thêm **20 cm** là ngay trước phố.\n\nMỗi đoạn phố dài **22 cm**. Từ làn xe đẩy lên **22 cm** thì hộp sỏi vào giữa đoạn 1. Đẩy lên **88 cm** thì tuyết vào kho.",
-  "nguyenLi": "**Số nhị phân** chỉ có hai chữ số 0 và 1, hợp với những thứ có hai trạng thái như đen và trắng. Chữ số bên trái có giá trị gấp đôi chữ số bên phải: 10 trong hệ nhị phân là 1 × 2 + 0 = **2**.\n\n**Đọc từng chữ số.** Bắt đầu với mã = 0. Mỗi ô: nhân mã với 2, nếu ô trắng thì cộng 1. Gặp trắng rồi đen: 0 × 2 + 1 = 1, rồi 1 × 2 + 0 = 2. Cách này đọc được mã dài bao nhiêu ô cũng được, chỉ cần đổi số lần lặp.\n\n**Từ số thành quãng đường.** Mỗi đoạn dài 22 cm nên quãng đẩy là **22 × mã**. Kho tuyết nằm sau đoạn 3, giống như \"đoạn 4\", nên mã 0 đổi thành 4: 22 × 4 = 88 cm.\n\n**Vì sao rải sỏi?** Băng có hệ số ma sát rất nhỏ nên bánh xe dễ trượt. Hạt sỏi cứng và nhám, ấn xuống mặt băng làm tăng **ma sát**, nhờ đó lốp bám được. Ô trắng và ô đen phân biệt được vì ô trắng phản xạ nhiều ánh sáng hơn.\n\nNói với học sinh: hai bàn tay, tay trái đáng 2 điểm, tay phải đáng 1 điểm. Giơ hay không giơ từng tay thì báo được bốn số: 0, 1, 2, 3.",
+  "deBai": "Bão tuyết vừa đi qua. Trước mỗi con phố có **hai ô gạch mã**. Ô **đen** là **0**, ô **trắng** là **1**. Đọc theo chiều xe chạy, hai ô ghép thành một **số nhị phân** có hai chữ số:\n\n**00** (số 0): phố có tuyết, đẩy hết tuyết lên **kho tuyết** viền đỏ ở cuối phố. **01, 10, 11** (số 1, 2, 3): phố trơn, đẩy **hai hộp sỏi** ở đầu phố tới đúng **đoạn 1, 2 hoặc 3**.\n\nMỗi phố làm xong được **10 điểm**. Mã đổi sau mỗi lần bấm Chạy. Đừng làm xê dịch ba **thanh rào** giữa các phố.\n\n**Số đo**: hai phố cạnh nhau cách **40 cm**. Xe đứng trước phố đầu tiên **40 cm**. Đi **10 cm** thì cảm biến màu dưới mũi nằm trên ô thứ nhất, thêm **10 cm** là ô thứ hai, thêm **20 cm** là ngay trước phố.\n\nMỗi đoạn phố dài **22 cm**. Từ làn xe đẩy lên **22 cm** thì hộp sỏi vào giữa đoạn 1. Đẩy lên **88 cm** thì tuyết vào kho. Xe đi vào phố tới đâu thì mũi xe đẩy vật phía trước tới đó.",
+  "nguyenLi": "**Số nhị phân** chỉ có hai chữ số 0 và 1, hợp với những thứ có hai trạng thái như đen và trắng. Chữ số bên trái có giá trị gấp đôi chữ số bên phải: 10 trong hệ nhị phân là 1 × 2 + 0 = **2**.\n\n**Đọc từng chữ số.** Đọc thêm một chữ số thì phần đã đọc dịch sang trái một hàng. Trong hệ thập phân, đọc 3 rồi đọc 5 thì số 3 thành 30, được 35. Trong hệ nhị phân, mỗi hàng chỉ gấp **đôi** hàng bên phải.\n\n**Từ số thành quãng đường.** Các đoạn phố dài bằng nhau, nên quãng đẩy **tỉ lệ thuận** với số của đoạn. Kho tuyết nằm ngay sau đoạn cuối cùng. Nếu đánh số tiếp thì nó là đoạn mấy?\n\n**Vì sao rải sỏi?** Băng có hệ số ma sát rất nhỏ nên bánh xe dễ trượt. Hạt sỏi cứng và nhám, ấn xuống mặt băng làm tăng **ma sát**, nhờ đó lốp bám được. Ô trắng và ô đen phân biệt được vì ô trắng phản xạ nhiều ánh sáng hơn.\n\nNói với học sinh: hai bàn tay, tay trái đáng 2 điểm, tay phải đáng 1 điểm. Giơ hay không giơ từng tay thì báo được bốn số: 0, 1, 2, 3.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -1909,18 +1909,14 @@
     }
   ],
   "goiY": [
-    "Hai ô gạch có mấy cách ghép đen trắng? Viết ra giấy từng cách, kèm con số và quãng đường phải đẩy.",
+    "Bắt đầu bằng phố đầu tiên. Đọc lại phần Số đo và vẽ ra giấy: xe, ô thứ nhất, ô thứ hai, chỗ rẽ vào phố. Hai ô có mấy cách ghép đen trắng, mỗi cách thì xe phải làm gì ở phố đó?",
     {
-      "noiDung": "Đọc mã: đặt mã = 0. **Lặp 2 lần**: đi 10; đặt mã = 2 × mã; nếu độ sáng > 50 thì tăng mã thêm 1. Sau đó đi 20 để tới trước phố.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Đẩy: quay trái 90, đi tới **22 × mã**, lùi **22 × mã**, quay phải 90. Mã bằng 1, 2, 3 đều dùng chung công thức này.",
+      "noiDung": "Đọc xong ô thứ nhất, robot phải giữ lại điều gì để lúc đọc ô thứ hai vẫn ghép được thành một số? Có con số rồi, quãng đường đẩy liên quan với nó thế nào? Nhìn lại bảng trên giấy của bạn.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Mã 0 thì đẩy 88 cm, tức là 22 × 4. Vậy **nếu mã = 0 thì đặt mã = 4** trước khi quay trái. Bọc tất cả trong **lặp lại 4 lần**.",
-      "moSauLanThu": 3
+      "noiDung": "Phố đầu còn sai? Xem lúc hỏi màu, cảm biến có nằm trên ô không. Phố có mã **00** không được điểm thì xem quãng tính ra có hợp với chỗ của kho tuyết không. Phố đầu đúng mà phố sau đẩy quá xa thì xem con số của phố trước đã được xoá chưa.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 200

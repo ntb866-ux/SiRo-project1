@@ -205,8 +205,8 @@
       "an": true
     }
   },
-  "deBai": "Robot là một con tàu kiểm tra hải đăng. Từ **cảng** (ô xanh), tàu chạy lên **100 cm** tới phao thứ nhất, rồi sang phải **75 cm** tới phao thứ hai.\n\nTrời sắp có bão. Từ phao thứ hai, tàu phải **chạy thẳng về cảng**, không vòng lại đường cũ.\n\nHãy **tính** trước hai con số: tàu phải **quay phải bao nhiêu độ**, và chạy **bao nhiêu xentimét**?",
-  "nguyenLi": "Hai chặng đi và đường về tạo thành một **tam giác vuông**. Theo **định lí Pythagore**, đường về dài √(100² + 75²) = √15625 = **125 cm**. Đây là tam giác 3 : 4 : 5 phóng to 25 lần.\n\nGóc của tam giác ở phao thứ hai có tan = 100 : 75, nên góc đó khoảng **53°**. Tàu đang nhìn sang phải, muốn nhìn về cảng thì phải quay góc **bù** với nó: 180° − 53° = **127°**.\n\nVật lí phân biệt hai đại lượng. **Quãng đường** là tổng chiều dài đã đi: 100 + 75 + 125 = 300 cm. **Độ dời** là vectơ nối thẳng từ điểm đầu tới điểm cuối. Tới phao thứ hai, quãng đường là 175 cm nhưng độ dời chỉ 125 cm. Về đến cảng, độ dời bằng **0** dù tàu đã chạy 300 cm.\n\nNói với học sinh: từ góc sân trường tới góc đối diện, bạn có thể đi men hai cạnh hoặc cắt chéo qua sân. Cả hai cách đều đến cùng một chỗ, nhưng đi chéo thì ngắn hơn.",
+  "deBai": "Robot là một con tàu kiểm tra hải đăng. Từ **cảng** (ô xanh), tàu chạy lên **100 cm** tới phao thứ nhất, rồi sang phải **75 cm** tới phao thứ hai.\n\nTrời sắp có bão. Từ phao thứ hai, tàu phải **chạy thẳng về cảng**, không vòng lại đường cũ.\n\nHãy **tính** trước hai con số: tới phao thứ hai, tàu phải **quay phải bao nhiêu độ** (tính từ hướng tàu đang nhìn), rồi chạy **bao nhiêu xentimét**?",
+  "nguyenLi": "Hai chặng đi và đường về tạo thành một **tam giác vuông**, đường về là **cạnh huyền**. **Định lí Pythagore** nói rằng bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông. Ví dụ hai cạnh góc vuông dài 30 cm và 40 cm thì cạnh huyền dài √(30² + 40²) = 50 cm.\n\nGóc của tam giác và góc tàu phải quay là hai góc **kề bù**: ghép lại thành góc bẹt 180°. Tàu chạy hết chặng thứ hai thì đang nhìn thẳng ra **ngoài** tam giác, nên nó phải quay nhiều hơn một góc vuông mới nhìn về cảng. Lên lớp 9 bạn sẽ tính được góc này bằng tỉ số lượng giác, còn bây giờ thì đo trên hình vẽ đúng tỉ lệ.\n\nVật lí phân biệt hai đại lượng. **Quãng đường** là tổng chiều dài đã đi, nên chỉ tăng. **Độ dời** là vectơ nối thẳng từ điểm đầu tới điểm cuối. Về đến cảng, độ dời bằng **0** dù quãng đường là tổng của cả ba chặng.\n\nNói với học sinh: từ góc sân trường tới góc đối diện, bạn có thể đi men hai cạnh hoặc cắt chéo qua sân. Cả hai cách đều đến cùng một chỗ, nhưng đi chéo thì ngắn hơn.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -251,14 +251,14 @@
     }
   ],
   "goiY": [
-    "Vẽ đường đi ra giấy kẻ ô, tỉ lệ 1 ô là 25 cm. Đường về là cạnh nào của tam giác?",
+    "Vẽ đường đi ra giấy kẻ ô, 1 ô là 25 cm. Ba đoạn đường ghép lại thành hình gì? Đoạn về cảng là cạnh nào của hình đó?",
     {
-      "noiDung": "Đường về là cạnh huyền: √(100² + 75²). Dùng thước đo góc đo góc ở phao thứ hai, rồi lấy 180° trừ đi.",
-      "moSauLanThu": 1
+      "noiDung": "Biết hai cạnh góc vuông thì tính được cạnh dài nhất, bạn đã học định lí nào về việc đó? Còn góc thì đặt thước đo góc lên hình vẽ, ngay tại phao thứ hai, đo từ **hướng tàu đang nhìn** tới hướng về cảng. Góc đó nhọn hay tù?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 5 khối: đi 100, quay phải 90, đi 75, **quay phải 127**, **đi 125**.",
-      "moSauLanThu": 2
+      "noiDung": "Tàu chạy lệch xa cảng? Có thể bạn đã lấy góc nằm **bên trong** tam giác. Góc đó ghép với góc tàu phải quay thì vừa đủ nửa vòng. Tàu đúng hướng mà dừng sớm hoặc chạy lố thì tính lại cạnh dài nhất.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

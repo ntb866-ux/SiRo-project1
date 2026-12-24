@@ -64,7 +64,7 @@
       "receiveShadows": false
     }
   ],
-  "deBai": "Robot là một chiếc ô tô, đang ở ô **D2**, đầu xe hướng lên trên. Bãi đỗ (màu vàng) nằm ở **ô G5**, có tường hai bên.\n\nHãy **lùi xe vào bãi**: lúc dừng, xe nằm trong bãi và **đầu xe quay ra phía cửa bãi** (hướng sang trái), như người lái xe giỏi vẫn đỗ để lúc về chạy thẳng ra được ngay.",
+  "deBai": "Robot là một chiếc ô tô, đang ở ô **D2**, đầu xe hướng lên trên. Bãi đỗ (màu vàng) bắt đầu từ **ô G5** và kéo sang ô H5, có tường hai bên.\n\nHãy **lùi xe vào bãi**: lúc dừng, xe nằm trong bãi và **đầu xe quay ra phía cửa bãi** (hướng sang trái), như người lái xe giỏi vẫn đỗ để lúc về chạy thẳng ra được ngay.",
   "nguyenLi": "Lệnh **đi lùi** cho hai bánh quay ngược lại so với đi tới: quãng đường vẫn bằng số vòng bánh × chu vi bánh, chỉ có chiều chuyển động là ngược với hướng đầu xe. Vì thế hướng của robot (nó đang nhìn về đâu) và chiều chuyển động (nó đang đi về đâu) là hai thứ khác nhau.\n\nNói với học sinh: bạn đi giật lùi trong lớp thì mặt vẫn nhìn bảng nhưng người lại đi về cuối lớp. Muốn lùi vào bãi, trước hết phải quay **lưng xe** về phía bãi.",
   "mucTieu": [
     {
@@ -106,14 +106,14 @@
     }
   ],
   "goiY": [
-    "Xe phải vào bãi bằng đuôi. Vậy trước khi lùi, đuôi xe phải hướng về phía nào?",
+    "Lấy cục tẩy làm xe, vẽ mũi tên chỉ đầu xe, rồi cho nó lùi vào bãi trên giấy. Ngay trước khi lùi, đầu xe chỉ về bên nào?",
     {
-      "noiDung": "Ba bước: đi lên tới hàng 5 (ngang bãi), quay sao cho **đầu xe nhìn sang trái**, rồi **lùi** sang phải vào bãi. Đếm số ô cho từng đoạn.",
-      "moSauLanThu": 1
+      "noiDung": "Chia bài làm hai phần: đưa xe tới chỗ ngang với cửa bãi, rồi lùi vào. Lúc vừa tới ngang cửa bãi, đầu xe vẫn nhìn lên trên. Nếu lùi ngay thì xe chạy đi đâu? Còn thiếu việc gì ở giữa hai phần?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **đi tới 75 cm** (D2 lên D5), **quay trái 90 độ**, **đi lùi 85 cm** (từ D5 lùi vào giữa bãi ở G5). Robot quay trái thì đuôi xe hướng sang phải, đúng phía bãi.",
-      "moSauLanThu": 2
+      "noiDung": "Xe chưa vào tới bãi thì xem lại lúc bắt đầu lùi: xe đã nằm cùng hàng ô với bãi chưa? Vào bãi rồi mà còn thiếu sao thì dùng **cây thước** trên sân, đo từ xe tới ô xanh ở giữa bãi.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 40

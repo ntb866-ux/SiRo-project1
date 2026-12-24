@@ -503,8 +503,8 @@
       "an": true
     }
   },
-  "deBai": "Kho hàng có ba **cái cân đòn**. Trên mỗi cân, một **kiện hàng** đang đè đầu trái chúi xuống. Hãy đặt **một quả cân** (vàng) vào bên phải để đòn cân **nằm ngang**.\n\nBa quả cân nặng **bằng nhau**. Kiện **x1** nặng bằng **1** quả cân, kiện **x2** bằng **2** quả, kiện **x3** bằng **3** quả. Mỗi cân chỉ có một quả cân, vậy bạn thay đổi được điều gì?\n\n**Số đo**: vạch đỏ trên sàn cách nhau **7 cm**, vạch xám là **trục cân**. Kiện hàng nào cũng nằm cách trục **7 cm** về bên trái. Hai cân cạnh nhau cách **60 cm**. Từ lối đi, hàng cân ở phía trước, hàng quả cân ở phía sau, đều cách **45 cm**. Xe đứng thẳng hàng với trục của cân 1.\n\nXe có **nam châm điện** ở trước trục bánh **15 cm**, nên đi tới **30 cm** là vừa tầm. **Động cơ C** nâng hạ: góc **360** là chạm quả cân trên sàn, góc **740** là vừa trên mặt đòn cân, góc **850** là cao nhất. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả.",
-  "nguyenLi": "**Quy tắc đòn bẩy.** Tác dụng làm quay của một lực gọi là **mômen lực**, bằng lực nhân với **cánh tay đòn**: M = F × d. Đòn cân nằm ngang khi mômen hai bên bằng nhau: F₁ × d₁ = F₂ × d₂.\n\n**Áp dụng.** Bên trái: kiện nặng gấp *i* lần quả cân, cách trục 7 cm. Bên phải: một quả cân, cách trục *d*. Ta có i × 7 = 1 × d, nên **d = 7 × i**: 7 cm, 14 cm, 21 cm. Kiện nặng gấp ba thì quả cân đứng xa gấp ba. Đây là đại lượng **tỉ lệ thuận**.\n\n**Vì sao chỉ một công thức?** Ba cái cân giống hệt nhau, chỉ khác số *i*. Biến *i* tăng 1 sau mỗi vòng lặp nên một đoạn chương trình dùng cho cả ba. Sang cân kế tiếp, xe đi nốt phần còn lại: 60 − 7 × i.\n\n**Vì sao đòn cân tự đứng yên?** Đòn treo thấp hơn trục quay, nên trọng tâm nằm dưới trục. Lệch một chút thì trọng lực kéo nó về, giống con lắc. Vì vậy đặt lệch vài milimét thì đòn chỉ hơi nghiêng.\n\nNói với học sinh: chơi bập bênh với em nhỏ, bạn nặng hơn nên phải ngồi gần trục, còn em ngồi tận đầu ván thì hai bên mới cân.",
+  "deBai": "Kho hàng có ba **cái cân đòn**. Trên mỗi cân, một **kiện hàng** đang đè đầu trái chúi xuống. Hãy đặt **một quả cân** (vàng) vào bên phải để đòn cân **nằm ngang**.\n\nBa quả cân nặng **bằng nhau**. Kiện **x1** nặng bằng **1** quả cân, kiện **x2** bằng **2** quả, kiện **x3** bằng **3** quả. Mỗi cân chỉ có một quả cân, vậy bạn thay đổi được điều gì?\n\n**Số đo**: vạch đỏ trên sàn cách nhau **7 cm**, vạch xám là **trục cân**. Kiện hàng nào cũng nằm cách trục **7 cm** về bên trái. Hai cân cạnh nhau cách **60 cm**. Từ lối đi, hàng cân ở phía **trước** xe, hàng quả cân ở phía **sau lưng** xe, đều cách **45 cm**. Xe đứng ngay trước trục (vạch xám) của cân 1, sau lưng là quả cân thứ nhất. Mỗi cân có một quả cân nằm đối diện trục như vậy.\n\nXe có **nam châm điện** ở trước trục bánh **15 cm**, nên đi tới **30 cm** là vừa tầm. **Động cơ C** nâng hạ: góc **360** là chạm quả cân trên sàn, góc **740** là vừa trên mặt đòn cân, góc **850** là cao nhất. **Nam châm** ở cổng D: bật thì hút, tắt thì nhả. Nhả xong nên đợi một chút cho quả cân nằm yên.",
+  "nguyenLi": "**Quy tắc đòn bẩy.** Tác dụng làm quay của một lực gọi là **mômen lực**, bằng lực nhân với **cánh tay đòn**: M = F × d. Đòn cân nằm ngang khi mômen hai bên bằng nhau: F₁ × d₁ = F₂ × d₂.\n\n**Áp dụng.** Lực nhỏ vẫn cân được lực lớn, miễn là nó đứng **xa trục** hơn. Muốn biết xa bao nhiêu, viết mômen của bên trái, viết mômen của bên phải rồi cho hai bên bằng nhau. Cùng một quả cân thì khoảng cách cần tìm **tỉ lệ thuận** với độ nặng của kiện hàng.\n\n**Vì sao chỉ một công thức?** Ba cái cân giống hệt nhau, chỉ khác độ nặng của kiện hàng. Tìm được quy luật chung thì cân nào cũng dùng lại được.\n\n**Vì sao đòn cân tự đứng yên?** Đòn treo thấp hơn trục quay, nên trọng tâm nằm dưới trục. Lệch một chút thì trọng lực kéo nó về, giống con lắc. Vì vậy đặt lệch vài milimét thì đòn chỉ hơi nghiêng.\n\nNói với học sinh: chơi bập bênh với em nhỏ, bạn nặng hơn nên phải ngồi gần trục, còn em ngồi tận đầu ván thì hai bên mới cân.",
   "mucTieu": [
     {
       "loai": "canThangBang",
@@ -581,16 +581,12 @@
   "goiY": [
     "Lấy thước kẻ gác lên bút chì, đặt 2 đồng xu một bên và 1 đồng xu bên kia. Đồng xu lẻ phải đứng gần hay xa bút chì hơn?",
     {
-      "noiDung": "Trái: số lần nặng × 7. Phải: 1 × d. Hai bên bằng nhau thì d bằng bao nhiêu với x1, x2, x3?",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Lấy quả cân: quay phải 180, đi 30, C tới 360, D 100 %, C tới 850, lùi 30. Đặt: quay trái 90, đi **7 × i**, quay trái 90, đi 30, C tới 740, dừng D, nghỉ 0,5 giây, C tới 850, lùi 30.",
+      "noiDung": "Với mỗi cân, tính **lực × khoảng cách** của bên trái. Bên phải chỉ có một quả cân, vậy nó phải đứng cách trục bao xa? Lấy quả cân xong, xe đang ở ngay trước trục: nó phải làm gì để thả quả cân lệch khỏi trục đúng khoảng đó?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Sang cân kế: quay phải 90, đi **60 − 7 × i**, quay trái 90, tăng i thêm 1. Đặt i = 1 ở đầu và **lặp 3 lần**. Nhớ nâng C tới 850 trước khi chạy.",
-      "moSauLanThu": 3
+      "noiDung": "Đòn vẫn chúi trái: quả cân đứng quá gần trục, hoặc chưa rời nam châm. Chúi sang phải: đứng quá xa. Cân 1 đúng mà cân 2 sai: hai cân cách nhau 60 cm tính từ **trục**, còn lúc này xe có đang đứng trước trục không? Xe đứng im rất lâu: nam châm đang bị đòn cân chặn phía trên, nó đã lên đủ cao **trước khi** xe tới gần chưa?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 200,

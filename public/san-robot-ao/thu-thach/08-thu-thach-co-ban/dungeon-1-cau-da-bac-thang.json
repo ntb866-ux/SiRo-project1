@@ -21,8 +21,8 @@
       "mau": "xanh"
     }
   },
-  "deBai": "Robot đứng trên phiến đá đầu cầu, mặt hướng **lên trên**. Cây cầu gồm các phiến đá vuông, mỗi phiến rộng **25 cm**, treo trên vực sâu. Ngoài các phiến đá **không có sàn**: đi lệch một chút là robot rơi xuống vực.\n\nHãy cho robot đi theo cây cầu: **sang phải 2 phiến**, **lên 2 phiến**, rồi **sang phải 2 phiến**, và **dừng trên phiến đá xanh** ở cửa ra.",
-  "nguyenLi": "Robot hai bánh đổi hướng bằng cách **quay tại chỗ**: hai bánh quay ngược chiều nhau nên tâm trục bánh gần như đứng yên, chỉ hướng thay đổi. Vì vậy đường đi gấp khúc được tách thành các đoạn **đi thẳng** và các lần **quay 90°**, và thứ tự lệnh quan trọng như thứ tự bước trong một công thức. Quãng đường mỗi đoạn = số phiến × 25 cm. Sai số nhỏ cộng dồn qua từng đoạn (quay lệch 5° rồi đi 50 cm là lệch ngang 50 × sin 5° ≈ 4,4 cm), nên trên cây cầu hẹp robot phải quay thật đúng góc.\n\nNói với học sinh: giống như chỉ đường cho bạn bịt mắt đi trên cầu khỉ: \"quay phải, bước 2 bước, quay trái, bước 2 bước…\". Nói sai một câu hay đảo thứ tự là bạn rơi xuống nước.",
+  "deBai": "Robot đứng trên phiến đá đầu cầu, mặt hướng **lên trên**. Cây cầu gồm các phiến đá vuông, mỗi phiến rộng **25 cm**, treo trên vực sâu. Ngoài các phiến đá **không có sàn**: đi lệch một chút là robot rơi xuống vực. Số ghi sẵn trong khối lệnh chỉ là số mẫu, chưa chắc hợp với sân này.\n\nHãy cho robot đi dọc theo cây cầu và **dừng trên phiến đá xanh** ở cửa ra. Nhìn hình để biết cầu gấp khúc ở đâu, mỗi đoạn có mấy phiến.",
+  "nguyenLi": "Robot hai bánh đổi hướng bằng cách **quay tại chỗ**: hai bánh quay ngược chiều nhau nên tâm trục bánh gần như đứng yên, chỉ hướng thay đổi. Vì vậy đường đi gấp khúc được tách thành các đoạn **đi thẳng** và các lần **quay**, và thứ tự lệnh quan trọng như thứ tự bước trong một công thức nấu ăn. Sai số nhỏ cộng dồn qua từng đoạn (quay lệch 5° rồi đi 1 m là lệch ngang 100 × sin 5° ≈ 8,7 cm), nên trên cây cầu hẹp robot phải đi đúng quãng và quay đúng góc.\n\nNói với học sinh: giống như chỉ đường cho bạn bịt mắt đi trên cầu khỉ. Nói sai một câu hay đảo thứ tự là bạn rơi xuống nước.",
   "dayVuc": -15,
   "khungNhin": {
     "x": 50,
@@ -60,14 +60,14 @@
     }
   ],
   "goiY": [
-    "Lấy ngón tay dò cây cầu trên màn hình: robot phải quay mặt về hướng nào trước khi đi đoạn đầu tiên?",
+    "Lấy ngón tay dò cây cầu trên màn hình. Lúc xuất phát, mũi robot có đang chỉ dọc theo cầu không? Nếu chưa thì việc đầu tiên robot phải làm là gì?",
     {
-      "noiDung": "Cây cầu có 3 đoạn thẳng, mỗi đoạn dài 2 phiến = 50 cm. Giữa hai đoạn là một lần quay 90°: lần thứ nhất quay trái, lần thứ hai quay phải.",
-      "moSauLanThu": 1
+      "noiDung": "Cây cầu gồm những đoạn thẳng dài bằng nhau. Trước mỗi đoạn, robot phải xoay cho mũi chỉ dọc theo đoạn đó. Hai lần xoay liền nhau có cùng chiều không? Cứ tưởng tượng bạn đang ngồi trên xe mà trả lời.",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Một lời giải: **quay phải 90 độ**, **đi tới 50 cm**, **quay trái 90 độ**, **đi tới 50 cm**, **quay phải 90 độ**, **đi tới 50 cm**.",
-      "moSauLanThu": 2
+      "noiDung": "Robot rơi ngay sau một lần rẽ? Xem lúc rẽ nó đã đứng giữa phiến góc chưa, hay còn cách một đoạn. Tính lại độ dài cả đoạn từ số phiến và bề rộng một phiến, rồi so với tổng quãng đường bạn đã ra lệnh.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

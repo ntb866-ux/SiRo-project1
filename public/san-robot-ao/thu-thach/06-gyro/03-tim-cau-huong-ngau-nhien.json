@@ -481,13 +481,19 @@
       "an": true
     }
   },
-  "deBai": "Robot đứng giữa một cái đài treo trên vực. Có **một cây cầu hẹp** dẫn ra ngoài, cuối cầu có một **bức tường đỏ** rộng **60 cm**. Mỗi lần bấm Chạy, cầu nằm ở một **hướng khác**, không bao giờ nằm ngay trước mặt robot.\n\nHãy cho robot quay tìm bức tường bằng **cảm biến khoảng cách**, ngắm cho **thật chính giữa** tường, rồi đi tới **90 cm** để dừng trong vòng tròn xanh.\n\nCầu chỉ rộng **36 cm**. Dừng quay ngay khi vừa thấy tường thì mũi robot mới chỉ vào **mép** tường, robot sẽ đi lệch và rơi.",
-  "nguyenLi": "Bức tường rộng nên robot \"thấy\" nó trong cả một khoảng góc. Từ tâm đài, tường ở xa 115 cm và rộng 60 cm, mép tường lệch khỏi tâm tường một góc α với tan α = 30 : 115, tức khoảng 15°. Chùm siêu âm lại tỏa rộng như ánh đèn pin nên robot còn thấy mép tường sớm hơn vài độ nữa.\n\nBức tường và chùm tia đều **đối xứng**, nên góc lúc bắt đầu thấy (a) và góc lúc vừa hết thấy (b) nằm cách đều hai bên hướng của tâm tường. Hướng cần tìm là **trung bình cộng** (a + b) : 2, tức đường phân giác của góc quét. Con quay cho biết a và b. Đang ở góc b, robot chỉ cần quay ngược lại một nửa góc quét: (b − a) : 2.\n\nVì sao phải ngắm chuẩn? Lệch α độ thì sau quãng đường d robot lệch ngang d·sin α. Đi 90 cm mà lệch 15° là lệch hơn 23 cm, trong khi từ giữa cầu ra mép chỉ có 18 cm.\n\nNói với học sinh: nhắm mắt và quơ tay tìm cái tủ. Bạn ghi nhớ lúc tay vừa chạm tủ và lúc tay vừa rời tủ, giữa hai chỗ đó chính là tâm tủ.",
+  "deBai": "Robot đứng giữa một cái đài treo trên vực. Có **một cây cầu hẹp** dẫn ra ngoài, cuối cầu có một **bức tường đỏ** rộng **60 cm**. Mỗi lần bấm Chạy, cầu nằm ở một **hướng khác**, không bao giờ nằm ngay trước mặt robot.\n\nHãy cho robot quay tìm bức tường bằng **cảm biến khoảng cách**, ngắm cho **thật chính giữa** tường, rồi đi tới **90 cm** để dừng trong vòng tròn xanh.\n\nCầu chỉ rộng **36 cm**. Dừng quay ngay khi vừa thấy tường thì mũi robot mới chỉ vào **mép** tường, robot sẽ đi lệch và dễ rơi. Khi trước mặt chỉ có vực, cảm biến báo một khoảng cách rất lớn. Còn từ chỗ robot đứng tới tường chỉ chừng 115 cm.",
+  "nguyenLi": "Bức tường rộng nên robot \"thấy\" nó trong cả một khoảng góc. Từ tâm đài, tường ở xa 115 cm và rộng 60 cm, mép tường lệch khỏi tâm tường một góc α với tan α = 30 : 115, tức khoảng 15°. Chùm siêu âm lại tỏa rộng như ánh đèn pin nên robot còn thấy mép tường sớm hơn vài độ nữa.\n\nBức tường và chùm tia đều **đối xứng**, nên góc lúc bắt đầu thấy (a) và góc lúc vừa hết thấy (b) nằm cách đều hai bên hướng của tâm tường. Hướng cần tìm nằm chính giữa a và b, tức là **đường phân giác** của góc quét. Con quay cho biết a và b.\n\nVì sao phải ngắm chuẩn? Lệch α độ thì sau quãng đường d robot lệch ngang d·sin α. Đi 90 cm mà lệch 15° là lệch hơn 23 cm, trong khi từ giữa cầu ra mép chỉ có 18 cm.\n\nNói với học sinh: nhắm mắt và quơ tay tìm cái tủ. Bạn ghi nhớ lúc tay vừa chạm tủ và lúc tay vừa rời tủ, giữa hai chỗ đó chính là tâm tủ.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
       "vung": "dich",
       "moTa": "Dừng trong vòng tròn xanh ở cuối cầu"
+    },
+    {
+      "loai": "dungKhoi",
+      "khoi": "sra_goc_quay",
+      "tenKhoi": "góc quay đo bởi con quay",
+      "moTa": "Dùng góc quay của con quay để ngắm giữa tường"
     }
   ],
   "sao": [
@@ -495,13 +501,8 @@
       "moTa": "Qua cầu và dừng trong vòng tròn xanh"
     },
     {
-      "moTa": "Dùng góc quay của con quay, không chạm tường",
+      "moTa": "Không chạm tường",
       "dieuKien": [
-        {
-          "loai": "dungKhoi",
-          "khoi": "sra_goc_quay",
-          "tenKhoi": "góc quay đo bởi con quay"
-        },
         {
           "loai": "khongChamTuong"
         }
@@ -518,14 +519,14 @@
     }
   ],
   "goiY": [
-    "Bật \"Hiện tia đo\" và cho robot quay chậm. Lúc cảm biến vừa thấy tường, mũi robot đã chỉ đúng vào tường chưa?",
+    "Nhắm mắt, duỗi tay và xoay người chậm chậm để tìm cái tủ. Tay chạm tủ lúc nào, rời tủ lúc nào? Muốn chỉ đúng giữa tủ thì bạn cần nhớ những gì?",
     {
-      "noiDung": "Quay chậm sang phải. **Chờ đến khi** khoảng cách < 150 thì ghi góc quay vào biến **a**. Tiếp tục **chờ đến khi** khoảng cách > 150 thì dừng. Tâm tường nằm giữa hai góc đó.",
-      "moSauLanThu": 1
+      "noiDung": "Trong lúc robot xoay, khoảng cách đo được thay đổi ra sao khi mũi xe lướt vào bức tường rồi lướt ra? Có hai khoảnh khắc đáng nhớ. Ở mỗi khoảnh khắc con quay chỉ một góc, góc nào phải cất vào biến kẻo mất? Hướng giữa tường nằm ở đâu so với hai góc đó?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 8 khối: đặt tốc độ 15; xoay phải; chờ khoảng cách < 150; đặt a = góc quay; chờ khoảng cách > 150; dừng; **quay trái (góc quay − a) : 2**; đi tới 90.",
-      "moSauLanThu": 2
+      "noiDung": "Robot rơi khỏi cầu ở mép bên nào? Nếu luôn lệch về phía nó gặp tường trước thì robot dừng quay quá sớm. Nếu lệch về phía kia thì nó quay ngược chưa đủ. Xem bảng số đo lúc nhìn tường và lúc nhìn ra vực để chọn mức phân biệt \"thấy\" với \"không thấy\". Robot phải quay liền một mạch, thật chậm, thì hai góc mới chuẩn. Quay từng nấc nhỏ thì dễ nhảy qua mất mép tường.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

@@ -99,8 +99,8 @@
       "mau": "xanh"
     }
   },
-  "deBai": "Lần này xe nâng phải xếp **thùng thép đỏ** lên một **bệ hàng màu vàng** cao **2,4 cm**, rồi về đỗ ở **ô xanh**.\n\n**Động cơ C** nâng hạ nam châm: quay thêm 360° thì lên khoảng 2,5 cm, cao nhất **850°**. Nam châm chạm nắp thùng khi thùng ở trên sàn tại vị trí **360°**. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả.\n\nNam châm cách trục bánh xe **15 cm** về phía trước. Tâm thùng cách trục bánh lúc đầu **75 cm**. Bệ hàng ở bên phải ô xanh, đi từ tâm ô xanh **40 cm** thì nam châm ở ngay trên bệ.\n\nBạn hãy tính: thùng đứng trên bệ thì động cơ C ở khoảng bao nhiêu độ?",
-  "nguyenLi": "Đưa thùng lên cao h thì xe phải thực hiện công A = P·h, thùng nhận thêm **thế năng** đúng bằng lượng đó. Muốn đặt được thùng lên bệ, đáy thùng phải cao hơn mặt bệ **trước khi** tới gần, nếu không thùng húc vào thành bệ.\n\nBánh răng đổi góc quay thành độ cao: một vòng 360° nâng được một chu vi bánh răng, 3,14 × 0,8 ≈ 2,5 cm. Tỉ lệ thuận cho phép tính ngược: nâng 2,4 cm cần 360 × 2,4 : 2,5 ≈ 345°. Vậy đặt thùng lên bệ là vị trí 360 + 345 ≈ **705°**, làm tròn 720° thì thùng rơi nhẹ xuống khoảng 1 mm.\n\nSau khi ngắt nam châm, phải **nâng lên rồi mới lùi**, nếu không nam châm cọ vào nắp và kéo thùng theo.\n\nNói với học sinh: bạn đặt hộp sữa lên kệ. Bạn giơ hộp cao hơn mặt kệ, đưa vào, hạ xuống cho chạm kệ rồi mới buông tay.",
+  "deBai": "Lần này xe nâng phải xếp **thùng thép đỏ** lên một **bệ hàng màu vàng** cao **2,4 cm**, rồi về đỗ ở **ô xanh**.\n\n**Động cơ C** nâng hạ nam châm: quay thêm 360° thì lên khoảng 2,5 cm, cao nhất **850°**. Nam châm chạm nắp thùng khi thùng ở trên sàn tại vị trí **360°**. **Nam châm** ở cổng D: bật thì hút, tắt thì nhả. Lúc đầu nam châm đang ở vị trí 0°.\n\nQuãng đường xe đi được tính theo **trục bánh xe**. Nam châm nhô ra trước trục bánh **15 cm**. Lúc đầu, tâm thùng ở phía trước, cách trục bánh **75 cm**; tâm ô xanh cũng ở phía trước, cách trục bánh **15 cm**. Bệ hàng ở bên phải ô xanh: khi trục bánh ở tâm ô xanh, xe quay sang phải và đi **40 cm** thì nam châm ở ngay trên bệ. Bạn có **80 giây**.\n\nTính ra giấy trước khi xếp khối: khi thùng **đứng trên bệ** và nam châm chạm nắp thùng, động cơ C ở khoảng bao nhiêu độ? Bạn sẽ cần con số đó trong chương trình.",
+  "nguyenLi": "Đưa thùng lên cao h thì xe phải thực hiện công A = P·h, thùng nhận thêm **thế năng** đúng bằng lượng đó. Muốn đặt được thùng lên bệ, đáy thùng phải cao hơn mặt bệ **trước khi** tới gần, nếu không thùng húc vào thành bệ.\n\nBánh răng đổi góc quay thành độ cao: một vòng 360° nâng được một chu vi bánh răng, 3,14 × 0,8 ≈ 2,5 cm. Góc quay và độ cao **tỉ lệ thuận**, nên biết cần nâng thêm bao nhiêu xentimét thì tính ngược ra được phải quay thêm bao nhiêu độ. Làm tròn dư ra một chút thì thùng chỉ rơi nhẹ khoảng 1 mm.\n\nNgắt điện rồi mà nam châm vẫn tì lên nắp thì còn **ma sát** giữa hai mặt. Xe lùi lúc đó là kéo thùng theo.\n\nNói với học sinh: bạn đặt hộp sữa lên kệ. Giơ thấp thì hộp đụng cạnh kệ, còn buông tay từ trên cao thì hộp rơi đổ.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -136,14 +136,14 @@
     }
   ],
   "goiY": [
-    "Diễn lại bằng tay: lúc nào tay cao nhất, lúc nào chạm nắp thùng, lúc nào chạm bệ?",
+    "Đặt một hộp sữa lên chồng sách. Đáy hộp phải cao hơn mặt sách **từ lúc nào**? Lúc buông tay, đáy hộp đang ở đâu?",
     {
-      "noiDung": "Lấy thùng: C tới 720, đi 60, C tới 360, bật D, C tới **850** (cao nhất). Từ thùng lùi 45 cm là về tâm ô xanh.",
-      "moSauLanThu": 1
+      "noiDung": "Thùng trên bệ cao hơn thùng dưới sàn đúng bằng chiều cao của bệ. Một vòng quay nâng được bao nhiêu xentimét? Vậy phần cao thêm đó ứng với mấy phần của một vòng? Lúc đi ngang vào bệ, nam châm nên cao bằng hay cao hơn mức vừa tính?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 12 khối: C 720; đi 60; C 360; D 100 %; C 850; lùi 45; phải 90; đi 40; C 720; dừng D; C 850; lùi 40.",
-      "moSauLanThu": 2
+      "noiDung": "Thùng húc vào thành bệ: nó chưa được đưa đủ cao trước khi xe quay sang. Thùng rơi đổ: nam châm nhả khi còn cách mặt bệ quá xa. Thùng bị kéo rời bệ lúc xe về: xem nam châm đã rời nắp thùng chưa. Dừng lệch bệ: kiểm tra xe có quay ở đúng tâm ô xanh không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 80

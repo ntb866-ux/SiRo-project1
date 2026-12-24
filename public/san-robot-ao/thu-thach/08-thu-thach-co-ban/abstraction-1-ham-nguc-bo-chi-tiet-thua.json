@@ -44,8 +44,8 @@
     "rong": 220,
     "dai": 220
   },
-  "deBai": "Robot đứng trên một ô sàn trong **hầm ngục treo**. Các ô sàn đá rộng **30 cm**, xung quanh là khoảng tối: đi ra ngoài ô sàn là **rơi**.\n\nHãy đưa robot vào **hộp xanh** và dừng bên trong.\n\nHầm ngục có rất nhiều thứ: người ngoài hành tinh vẫy tay, bí ngô nhảy, quái một mắt đi tuần, cánh cổng sắt, đèn vàng. Đừng để chúng làm bạn rối! Chỉ có hai điều quan trọng: **ô nào có sàn** và **ô nào có vết nứt** (giẫm lên là sập).",
-  "nguyenLi": "Bài này luyện **trừu tượng hóa** (abstraction), một trong bốn trụ cột của tư duy máy tính, cùng với phân rã vấn đề, nhận dạng mẫu và thiết kế thuật toán.\n\nTừ *abstraction* đến từ tiếng Latin *abs-trahere*, nghĩa là \"kéo ra khỏi\": kéo phần cốt lõi ra khỏi đống chi tiết. Tiếng Việt dịch là **trừu tượng** (Hán Việt 抽象: *trừu* là rút ra, *tượng* là hình dạng), cũng là \"rút lấy cái hình chung\".\n\nTrên sân có cả chục vật, nhưng bài toán thật chỉ là một **lưới ô vuông** với ba loại ô: an toàn, nứt, trống. Vẽ lại thành sơ đồ ô (không cần quái vật) thì lời giải hiện ra ngay: đi lên 1 ô, sang trái 2 ô, lên 2 ô. Bản đồ tàu điện ngầm cũng làm đúng như vậy: bỏ hết nhà cửa, đường phố, chỉ giữ các ga và đường nối.\n\nVề vật lí: các ô sàn đứng yên vì có lực nâng (phản lực) cân bằng với trọng lực của robot. Ô nứt bị \"tháo\" khỏi chỗ đỡ nên chỉ còn trọng lực, nó rơi tự do cùng robot.\n\nNói với học sinh: muốn tìm đường, hãy vẽ một bản đồ chỉ có những thứ cần biết, như bản đồ kho báu chỉ có dấu X và các bước đi.",
+  "deBai": "Robot đứng trên một ô sàn trong **hầm ngục treo**. Các ô sàn đá rộng **30 cm** (từ giữa ô này sang giữa ô bên cạnh cũng là 30 cm), xung quanh là khoảng tối: đi ra ngoài ô sàn là **rơi**.\n\nHãy đưa robot vào **hộp xanh** và dừng bên trong.\n\nHầm ngục có rất nhiều thứ: người ngoài hành tinh vẫy tay, bí ngô nhảy, quái một mắt đi tuần, cánh cổng sắt, đèn vàng. Đừng để chúng làm bạn rối! Chỉ có hai điều quan trọng: **ô nào có sàn** và **ô nào có vết nứt** (giẫm lên là sập).",
+  "nguyenLi": "Bài này luyện **trừu tượng hóa** (abstraction), một trong bốn trụ cột của tư duy máy tính, cùng với phân rã vấn đề, nhận dạng mẫu và thiết kế thuật toán.\n\nTừ *abstraction* đến từ tiếng Latin *abs-trahere*, nghĩa là \"kéo ra khỏi\": kéo phần cốt lõi ra khỏi đống chi tiết. Tiếng Việt dịch là **trừu tượng** (Hán Việt 抽象: *trừu* là rút ra, *tượng* là hình dạng), cũng là \"rút lấy cái hình chung\".\n\nTrên sân có cả chục vật, nhưng bài toán thật chỉ là một **lưới ô vuông** với ba loại ô: an toàn, nứt, trống. Vẽ lại thành sơ đồ ô (không cần quái vật) thì đường đi hiện ra rất rõ. Bản đồ tàu điện ngầm cũng làm đúng như vậy: bỏ hết nhà cửa, đường phố, chỉ giữ các ga và đường nối.\n\nVề vật lí: các ô sàn đứng yên vì có lực nâng (phản lực) cân bằng với trọng lực của robot. Ô nứt bị \"tháo\" khỏi chỗ đỡ nên chỉ còn trọng lực, nó rơi tự do cùng robot.\n\nNói với học sinh: muốn tìm đường, hãy vẽ một bản đồ chỉ có những thứ cần biết, như bản đồ kho báu chỉ có dấu X và các bước đi.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -77,17 +77,13 @@
     }
   ],
   "goiY": [
-    "Lấy giấy kẻ ô, vẽ lại hầm ngục: mỗi ô sàn là một ô vuông, đánh dấu ô xuất phát, hộp xanh và ô nứt. Bỏ qua quái vật, cổng, đèn: chúng không làm thay đổi đường đi.",
+    "Lấy giấy kẻ ô, vẽ lại hầm ngục: mỗi ô sàn là một ô vuông, đánh dấu ô xuất phát, hộp xanh và ô nứt. Bạn có cần vẽ quái vật không? Vì sao?",
     {
-      "noiDung": "Từ ô xuất phát, đi thẳng lên thì sau 1 ô là hết sàn. Bên phải có cổng sắt chắn. Vậy phải rẽ **trái**. Ô ngay trên ô bên trái là **ô nứt**, đừng đi lên ở đó.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Đường đi: lên 1 ô, sang trái 2 ô, lên 2 ô. Mỗi ô 30 cm.",
+      "noiDung": "Trên bản đồ của bạn, tô một đường chỉ đi qua ô có sàn, không nứt, không bị cổng chắn. Đường đó đổi hướng ở những ô nào? Mỗi đoạn thẳng dài bao nhiêu ô, tức là bao nhiêu xentimét?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **đi tới 30 cm**, **quay trái 90 độ**, **đi tới 60 cm**, **quay phải 90 độ**, **đi tới 60 cm**.",
+      "noiDung": "Robot rơi: xem nó rơi ở đoạn thẳng thứ mấy, rồi đếm lại số ô của đoạn đó. Quãng đường ghi sẵn trong khối không bằng một ô sàn, bạn đã đổi chưa? Robot rẽ nhầm phía: xoay tờ giấy cho mũi tên cùng hướng với mũi xe rồi hãy chọn trái hay phải.",
       "moSauLanThu": 4
     }
   ],

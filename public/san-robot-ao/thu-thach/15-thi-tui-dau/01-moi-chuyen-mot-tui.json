@@ -164,8 +164,8 @@
     "thoiGian",
     "quangDuong"
   ],
-  "deBai": "Luật thi: mỗi chuyến xe chỉ được mang **một túi đậu**. Hãy chở **bốn túi** từ **vùng nạp** (ô xám) sang **ô sàn** (viền đỏ) trong **95 giây**. Mỗi túi nằm trong ô sàn được **1 điểm**. Túi còn dính nam châm thì chưa có điểm.\n\nVùng nạp lúc nào cũng chỉ có **một túi**. Khi xe đã lấy túi và lùi ra xa, **người nạp** mới đặt túi kế tiếp vào đúng chỗ cũ.\n\n**Số đo**: xe đang nhìn xuống vùng nạp, đi tới **20 cm** thì nam châm ở ngay trên túi. Từ chỗ xuất phát, ô sàn ở bên **trái của xe**. Đi về phía đó **42 cm** thì túi nằm sát mép trong cùng của ô.\n\nNam châm ở trước trục bánh xe **15 cm**. **Động cơ C** nâng hạ nam châm: **360°** là chạm nắp túi nằm trên sàn, **850°** là cao nhất. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả. Góc **500°** là đủ cao để túi khỏi quệt sàn.\n\nNếu chuyến nào cũng đi 42 cm thì túi thứ hai sẽ gặp chuyện gì?",
-  "nguyenLi": "**Việc lặp lại có chu kì.** Lấy, chở, nhả, quay về: xe trở lại đúng chỗ cũ, đúng hướng cũ. Thời gian một vòng gọi là **chu kì** T. Số chuyến làm được trong thời gian t là phần nguyên của t : T. Chu kì 20 giây thì 95 giây được 4 chuyến. Muốn thêm điểm, bạn bớt động tác thừa trong **một** vòng, mọi vòng sau đều nhanh theo. Ví dụ: nâng túi lên 500° là đủ, đừng nâng tới 850°.\n\n**Xếp từ trong ra ngoài.** Hai vật không thể ở cùng một chỗ. Túi đầu đặt xa nhất, mỗi túi sau gần hơn **6 cm**: 42, 36, 30, 24. Đây là **dãy số cách đều**, chỉ cần một biến giảm dần là đủ.\n\n**Vì sao phải ngắt điện rồi mới nâng?** Nam châm điện chỉ có từ tính khi có dòng điện chạy trong cuộn dây. Còn điện mà nâng lên thì nó mang túi theo.\n\nNói với học sinh: xếp ghế vào hội trường thì xếp hàng trong cùng trước. Xếp hàng ngoài trước là tự chặn lối của mình.",
+  "deBai": "Luật thi: mỗi chuyến xe chỉ được mang **một túi đậu**. Hãy chở **bốn túi** từ **vùng nạp** (ô xám) sang **ô sàn** (viền đỏ) trong **95 giây**. Mỗi túi nằm trong ô sàn được **1 điểm**. Túi còn dính nam châm thì chưa có điểm.\n\nVùng nạp lúc nào cũng chỉ có **một túi**. Khi xe đã lấy túi và lùi ra xa, **người nạp** mới đặt túi kế tiếp vào đúng chỗ cũ.\n\n**Số đo**: xe đang nhìn xuống vùng nạp, đi tới **20 cm** thì nam châm ở ngay trên túi. Từ chỗ xuất phát, ô sàn ở bên **trái của xe**. Đi về phía đó **42 cm** thì túi nằm sát mép trong cùng của ô.\n\nNam châm ở trước trục bánh xe **15 cm**. **Động cơ C** nâng hạ nam châm: **360°** là chạm nắp túi nằm trên sàn, **850°** là cao nhất. **Nam châm** ở cổng D: bật thì hút, tắt thì nhả. Lúc bắt đầu, nam châm đang ở **thấp**. Để nguyên vậy mà đi tới thì nó húc đổ túi. Góc **500°** là đủ cao để túi khỏi quệt sàn.\n\nMỗi túi rộng khoảng **5 cm**. Nếu chuyến nào cũng đi 42 cm thì túi thứ hai sẽ gặp chuyện gì?",
+  "nguyenLi": "**Việc lặp lại có chu kì.** Lấy, chở, nhả, quay về: xe trở lại đúng chỗ cũ, đúng hướng cũ. Thời gian một vòng gọi là **chu kì** T. Số chuyến làm được trong thời gian t là phần nguyên của t : T. Muốn thêm điểm, bạn bớt động tác thừa trong **một** vòng, mọi vòng sau đều nhanh theo. Ví dụ: chỉ nâng túi vừa đủ để khỏi quệt sàn.\n\n**Xếp từ trong ra ngoài.** Hai vật không thể ở cùng một chỗ. Túi đầu vào sâu nhất, các túi sau dừng gần dần và cách nhau hơn bề rộng của một túi. Những quãng đường đó tạo thành một **dãy số cách đều**.\n\n**Vì sao phải ngắt điện rồi mới nâng?** Nam châm điện chỉ có từ tính khi có dòng điện chạy trong cuộn dây. Còn điện mà nâng lên thì nó mang túi theo.\n\nNói với học sinh: xếp ghế vào hội trường thì xếp hàng trong cùng trước. Xếp hàng ngoài trước là tự chặn lối của mình.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -220,18 +220,14 @@
     }
   ],
   "goiY": [
-    "Làm một chuyến trước. Kể bằng lời: tới gần, hạ nam châm, hút, nâng, lùi, quay, chở đi, hạ, nhả, nâng, lùi, quay về.",
+    "Lấy bốn cục tẩy và tự chở từng cục từ mép bàn này sang mép bàn kia. Cục đầu bạn đặt trong cùng hay ngoài cùng? Vì sao?",
     {
-      "noiDung": "Lúc đầu nam châm ở thấp, phải nâng C lên **500** trước khi đi tới, kẻo húc đổ túi. Lấy túi: đi 20, C tới 360, D 100 %, C tới 500, lùi 20.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Đặt túi: quay trái 90, đi 42, C tới 360, dừng D, chờ 0,3 giây, C tới 500, lùi 42, quay phải 90. Xe lại nhìn xuống vùng nạp.",
+      "noiDung": "Làm cho được **một chuyến** trước: tới, lấy, chở, đặt, quay về đúng chỗ và đúng hướng cũ. Chuyến sau giống hệt chuyến trước, trừ **một con số**. Đó là số nào, và sau mỗi chuyến nó tăng hay giảm?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đặt biến **quãng** = 42. **Lặp 4 lần** cả chuyến, thay hai số 42 bằng **quãng**, cuối vòng tăng quãng thêm **−6**.",
-      "moSauLanThu": 3
+      "noiDung": "Túi đổ khi xe tới gần: lúc đó nam châm đang cao hay thấp? Túi bị mang ngược về: nam châm đã nhả trước khi được nhấc lên chưa? Túi mới xô túi cũ: so khoảng cách giữa hai lần đặt với bề rộng một túi. Chuyến hai lấy hụt: cuối chuyến một, xe có đứng và nhìn đúng như lúc đầu không?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 110,

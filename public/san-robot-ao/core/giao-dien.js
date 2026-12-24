@@ -194,6 +194,9 @@ SRA.giaoDien = new function() {
     veLaiSaoTrenDau();
     veGoiY();
     let dong = [];
+    // Nói rõ là rơi: học sinh hay tưởng xe tự dừng rồi tăng quãng đường của các khối phía sau
+    if (kq.roi == 'ketMep' && !kq.hoanThanh) dong.push('<li class="chua">' + sraT('Robot bị hụt bánh và mắc lại ở mép đường. Từ chỗ đó trở đi, các khối lệnh không còn tác dụng.', 'A wheel went over the edge and the robot got stuck there. The blocks after that point had no effect.') + '</li>');
+    if (kq.roi == 'roi' && !kq.hoanThanh) dong.push('<li class="chua">' + sraT('Robot đã rơi khỏi đường. Từ chỗ rơi trở đi, các khối lệnh không còn tác dụng.', 'The robot fell off the path. The blocks after that point had no effect.') + '</li>');
     for (let c of kq.mucTieu.chiTiet) dong.push('<li class="' + (c.dat ? 'dat' : 'chua') + '">' + c.lyDo + '</li>');
     if (kq.hetGio) dong.push('<li class="chua">' + sraT('Hết thời gian ' + (SRA.bai.thoiGianToiDa || SRA.THOI_GIAN_TOI_DA) + ' giây cho một lượt chạy.', 'Ran out of the ' + (SRA.bai.thoiGianToiDa || SRA.THOI_GIAN_TOI_DA) + ' s time limit for one run.') + '</li>');
     let dongSao = '';

@@ -431,8 +431,8 @@
     "mauGiua",
     "thoiGian"
   ],
-  "deBai": "Đèn thông minh đã về kho! Mỗi đèn thuộc về **phòng cùng màu**. Hãy mang **ba đèn** từ kho phía dưới lên đặt vào **ô trắng** trong đúng phòng. Mỗi đèn đúng phòng được **20 điểm**.\n\nMỗi lần bấm Chạy, ba đèn trong kho lại **đổi màu và đổi chỗ**, và luôn có một phòng không có đèn mới.\n\nLấy chỗ xe xuất phát làm **gốc tọa độ**, x tăng sang phải, y tăng lên trên. Tâm các phòng (cm):\n\n- phòng 0, **đỏ**: x = **−70**, y = **55**\n- phòng 1, **vàng**: x = **−20**, y = **80**\n- phòng 2, **xanh lá**: x = **25**, y = **60**\n- phòng 3, **xanh dương**: x = **75**, y = **40**\n\nBa ngăn kho ở x = **−40, 0, 40**, cách hành lang **50 cm** về phía dưới. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay: đi tới **24 cm** thì thấy rõ màu đèn, đi thêm **9 cm** thì đèn nằm gọn trong lồng.",
-  "nguyenLi": "**Tọa độ là địa chỉ.** Mỗi điểm trên mặt phẳng ứng với đúng một cặp số (x, y). Muốn đi từ x hiện tại tới x mới thì đi một đoạn bằng **x mới − x cũ**: dương là sang phải, âm là sang trái. Ở đây các phòng nằm không đều nên không có công thức nào như \"40 × số phòng\". Phải **tra bảng**.\n\n**Danh sách là một cái bảng.** Danh sách X giữ bốn hoành độ, danh sách Y giữ bốn tung độ, đánh số từ **0**. Biết đèn thuộc phòng số 2 thì lấy mục 2 của X và mục 2 của Y. Đổi nhà khác chỉ cần đổi tám con số, chương trình giữ nguyên. Robot giao hàng và máy in 3D cũng chạy theo bảng tọa độ.\n\n**Trừ 17 cm** vì vị trí xe tính ở trục bánh, còn đèn nằm trong lồng, trước trục 17 cm.\n\n**Đèn LED tiết kiệm điện thế nào?** Bóng dây tóc nung nóng sợi vonfram tới khoảng 2500 °C, hơn 90 % điện năng biến thành nhiệt. Trong LED, electron rơi xuống mức năng lượng thấp hơn và phát ra ánh sáng trực tiếp, nên cùng độ sáng chỉ tốn chừng 1/6 đến 1/8 điện. Đèn **thông minh** còn tự tắt khi không có người.\n\nNói với học sinh: người đưa thư không nhớ mặt từng nhà. Họ đọc tên, tra địa chỉ trong sổ, rồi đi tới đó.",
+  "deBai": "Đèn thông minh đã về kho! Mỗi đèn thuộc về **phòng cùng màu**. Hãy mang **ba đèn** từ kho phía dưới lên đặt vào **ô trắng** trong đúng phòng. Mỗi đèn đúng phòng được **20 điểm**.\n\nMỗi lần bấm Chạy, ba đèn trong kho lại **đổi màu và đổi chỗ**, và luôn có một phòng không có đèn mới.\n\nLấy chỗ xe xuất phát làm **gốc tọa độ**, x tăng sang phải, y tăng lên trên. Tâm các phòng (cm):\n\n- phòng 0, **đỏ**: x = **−70**, y = **55**\n- phòng 1, **vàng**: x = **−20**, y = **80**\n- phòng 2, **xanh lá**: x = **25**, y = **60**\n- phòng 3, **xanh dương**: x = **75**, y = **40**\n\nBa ngăn kho ở x = **−40, 0, 40**, cách hành lang **50 cm** về phía dưới. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay: từ giữa hành lang, đi về phía kho **24 cm** thì thấy rõ màu đèn, đi thêm **9 cm** thì đèn nằm gọn trong lồng. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.",
+  "nguyenLi": "**Tọa độ là địa chỉ.** Mỗi điểm trên mặt phẳng ứng với đúng một cặp số (x, y). Muốn đi từ x hiện tại tới x mới thì đi một đoạn bằng **x mới − x cũ**: dương là sang phải, âm là sang trái. Ở đây các phòng nằm không đều nên không có công thức nào như \"40 × số phòng\". Phải **tra bảng**.\n\n**Danh sách là một cái bảng.** Nó giữ nhiều con số theo thứ tự, đánh số từ **0**, trùng với số phòng trong đề. Đổi nhà khác thì chỉ cần đổi bảng, chương trình giữ nguyên. Robot giao hàng và máy in 3D cũng chạy theo bảng tọa độ.\n\n**Vị trí của xe tính ở đâu?** Quãng đường của xe tính ở trục bánh, còn đèn nằm trong lồng, phía trước trục. Vì vậy quãng xe đi ngắn hơn quãng đèn cần tới.\n\n**Đèn LED tiết kiệm điện thế nào?** Bóng dây tóc nung nóng sợi vonfram tới khoảng 2500 °C, hơn 90 % điện năng biến thành nhiệt. Trong LED, electron rơi xuống mức năng lượng thấp hơn và phát ra ánh sáng trực tiếp, nên cùng độ sáng chỉ tốn chừng 1/6 đến 1/8 điện. Đèn **thông minh** còn tự tắt khi không có người.\n\nNói với học sinh: người đưa thư không nhớ mặt từng nhà. Họ đọc tên, tra địa chỉ trong sổ, rồi đi tới đó.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -490,18 +490,14 @@
     }
   ],
   "goiY": [
-    "Làm bằng tay một lần: xe đang ở x = −40, cầm đèn xanh dương. Phải đi ngang bao nhiêu, theo chiều nào?",
+    "Chỉ lấy **một đèn** trước. Kho nằm ở phía nào của hành lang, xe phải nhìn về đâu? Đèn chui vào lồng được khi lồng ở trên cao hay dưới thấp? Lùi ra mà đèn đi theo xe là xong bước này.",
     {
-      "noiDung": "Tạo danh sách **X** gồm −70, −20, 25, 75 và danh sách **Y** gồm 55, 80, 60, 40. Mục số 0 là phòng đỏ. Dùng các khối nếu để đổi màu thành số **phòng**.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Khối tự tạo **tới x (a)**: phải 90, đi **a − đang ở**, trái 90, đặt đang ở = a. Biến **đang ở** nhớ hoành độ của xe.",
+      "noiDung": "Người đưa thư cần một **quyển sổ địa chỉ** và biết **mình đang đứng ở đâu**. Trong bài này, quyển sổ ghi những con số nào? Màu đèn vừa nhìn thấy giúp tra sổ ra sao? Biết chỗ đứng và chỗ cần tới thì tính ra quãng đi ngang thế nào?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Lặp 3 lần: tới x (ngăn), quay 180, đi 24, đọc màu, đi 9, hạ lồng, lùi 33, quay 180, tới x (mục phòng của X), đi **(mục phòng của Y) − 17**, giơ lồng, lùi lại, tăng ngăn thêm 40.",
-      "moSauLanThu": 3
+      "noiDung": "Đèn đầu đúng, đèn sau lệch ngang? Xem sau mỗi lần đi ngang, xe có ghi lại chỗ đứng mới không. Đèn vào đúng phòng mà quá sâu thì nhớ rằng đèn ở trước trục bánh. Vào nhầm sang phòng bên cạnh thì xem dòng đầu tiên của sổ mang số mấy.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 240

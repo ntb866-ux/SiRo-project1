@@ -70,3 +70,23 @@ dialog tbody th { white-space: normal !important; min-width: 180px; }
 .ct-dau { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; margin-bottom: 12px; }
 .ct-dau h2 { margin: 0; font-size: 20px; }
 @media (max-width: 600px) { .cuon th, .cuon td { padding: 6px 8px; } #bang .c-ten { min-width: 120px; max-width: 130px; } }
+
+/* Vào lớp, lớp trên máy chủ */
+.hang-nut { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.o-ma { width: 130px; font-variant-numeric: tabular-nums; letter-spacing: .08em; }
+#ma.o-ma { text-transform: uppercase; }
+#mau .o-nhap:last-child { max-width: 170px; }
+#trangThai { margin: 0 0 12px; }
+dialog#hoi { width: min(480px, calc(100vw - 24px)); }
+dialog#hoi h2 { margin-top: 0; }
+.khung-may-chu { background: var(--the); border: solid 1px var(--vien); border-radius: 12px; padding: 14px; margin-bottom: 12px; }
+.khung-may-chu h2 { margin: 0 0 4px; }
+.khung-may-chu form { align-items: flex-end; }
+.khung-may-chu .bao { margin-bottom: 0; }
+.ds-lop { list-style: none; margin: 8px 0 14px; padding: 0; }
+.ds-lop li { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; padding: 10px 0; border-bottom: solid 1px var(--vien); }
+.ds-lop li > div:first-child { min-width: 150px; }
+.ds-lop li span { display: block; color: var(--phu); font-size: 14px; }
+.ds-lop code { font: 600 20px/1 ui-monospace, Consolas, monospace; letter-spacing: .1em; }
+.ds-lop .hang-nut { margin-left: auto; }
+@media (max-width: 600px) { .ds-lop .hang-nut { margin-left: 0; } }

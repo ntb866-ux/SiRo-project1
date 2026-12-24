@@ -543,8 +543,8 @@
       "mau": "vang"
     }
   },
-  "deBai": "Robot đi đưa báo cho **năm nhà** (ô vàng) trong khu phố. Các con đường cách nhau **40 cm**, giữa các con đường là nhà cửa nên robot phải đi theo đường phố.\n\nGhé nhà nào trước cũng được và dừng ở nhà cuối cùng. Nhưng bình của robot có hạn: hãy tìm **thứ tự** sao cho tổng quãng đường **ngắn nhất**. Bảng số đo cho biết robot đã đi bao nhiêu xentimét.\n\nTrước khi lập trình, vẽ khu phố ra giấy và thử ít nhất **ba thứ tự** khác nhau. Nhà gần nhất có nên ghé đầu tiên không?",
-  "nguyenLi": "Đây là **bài toán người giao hàng**. Với 5 nhà có 5 × 4 × 3 × 2 × 1 = **120 thứ tự**. Với 10 nhà đã có hơn 3,6 triệu, nên các hãng giao hàng phải dùng máy tính và vẫn chỉ tìm được lời giải gần tốt nhất.\n\nCách nghĩ tự nhiên là \"luôn đến nhà gần nhất\", gọi là thuật toán **tham lam**. Ở đây cách đó cho 560 cm: robot đi thẳng lên và bỏ sót nhà ở góc dưới trái, cuối cùng phải quay lại rất xa. Lời giải tốt nhất chỉ **400 cm**: chịu đi ngược một đoạn lúc đầu. Lựa chọn tốt nhất ở từng bước chưa chắc cho kết quả tốt nhất cho cả chuyến.\n\nTrong phố ô vuông, khoảng cách giữa hai điểm là **số ô ngang cộng số ô dọc**, không phải đường chéo. Quãng đường ngắn hơn thì công thắng ma sát A = F·s cũng nhỏ hơn, robot đỡ tốn pin.\n\nNói với học sinh: đi siêu thị, bạn sắp danh sách theo từng dãy kệ rồi mới đi. Nếu nhớ món nào đi lấy món đó, bạn sẽ đi qua một dãy kệ nhiều lần.",
+  "deBai": "Robot đi đưa báo cho **năm nhà** (ô vàng) trong khu phố. Từ ngã tư này sang ngã tư kế bên là **40 cm**. Giữa các con đường là nhà cửa nên robot phải đi theo đường phố.\n\nGhé nhà nào trước cũng được và dừng ở nhà cuối cùng. Nhưng pin của robot có hạn: hãy tìm **thứ tự** sao cho tổng quãng đường **ngắn nhất**. Bảng số đo cho biết robot đã đi bao nhiêu xentimét.\n\nTrước khi lập trình, vẽ khu phố ra giấy và thử ít nhất **ba thứ tự** khác nhau, tính quãng đường của từng thứ tự rồi mới chọn. Bạn thử đoán xem: cứ ghé nhà gần nhất trước thì có chắc là ngắn nhất không?",
+  "nguyenLi": "Đây là **bài toán người giao hàng**. Với 5 nhà có 5 × 4 × 3 × 2 × 1 = **120 thứ tự**. Với 10 nhà đã có hơn 3,6 triệu, nên các hãng giao hàng phải dùng máy tính và vẫn chỉ tìm được lời giải gần tốt nhất.\n\nCách nghĩ tự nhiên là \"luôn đến nhà gần nhất\", gọi là thuật toán **tham lam**. Ở đây cách đó cho 560 cm, dài hơn đường ngắn nhất khá nhiều, vì robot bỏ lại một nhà rồi cuối cùng phải quay lại rất xa. Lựa chọn tốt nhất ở từng bước chưa chắc cho kết quả tốt nhất cho cả chuyến.\n\nTrong phố ô vuông, khoảng cách giữa hai điểm là **số ô ngang cộng số ô dọc**, không phải đường chéo. Quãng đường ngắn hơn thì công thắng ma sát A = F·s cũng nhỏ hơn, robot đỡ tốn pin.\n\nNói với học sinh: đi siêu thị, bạn sắp danh sách theo từng dãy kệ rồi mới đi. Nếu nhớ món nào đi lấy món đó, bạn sẽ đi qua một dãy kệ nhiều lần.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -588,12 +588,12 @@
   "goiY": [
     "Nhà nào nằm lẻ loi, xa các nhà còn lại? Nếu để nó đến cuối thì chuyện gì xảy ra?",
     {
-      "noiDung": "Bốn nhà nằm dần về phía trên bên phải. Chỉ có một nhà ở góc dưới bên trái. Thử ghé nhà đó **trước**.",
-      "moSauLanThu": 1
+      "noiDung": "Viết ra giấy hai thứ tự: một thứ tự để nhà lẻ loi ở cuối, một thứ tự để nó ở chỗ khác. Đếm số đoạn đường 40 cm của mỗi thứ tự. Thứ tự nào ít đoạn hơn?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Thứ tự tốt nhất: rẽ trái đi 80 cm tới nhà ở góc dưới trái, lùi 80 cm về chỗ cũ, rồi đi lên 80 cm qua hai nhà, sau đó phải 40, lên 40, phải 40, lên 40.",
-      "moSauLanThu": 2
+      "noiDung": "Robot đụng nhà thường vì rẽ sai phía: xoay tờ giấy cho cùng hướng với robot rồi mới chọn phải hay trái. Bảng số đo lớn hơn số bạn đếm trên giấy thì tìm xem có đoạn nào robot đi hai lần không, và có tránh được không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

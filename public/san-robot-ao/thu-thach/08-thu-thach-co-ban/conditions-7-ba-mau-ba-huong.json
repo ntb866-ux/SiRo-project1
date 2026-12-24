@@ -130,8 +130,8 @@
       "an": true
     }
   },
-  "deBai": "Robot đứng trên một **ô màu** giữa sân, mặt hướng lên trên. Mỗi lần bấm Chạy, ô màu và ô đích (màu lam) đổi ngẫu nhiên. Màu dưới robot cho biết đích ở đâu:\n\n**Đỏ**: đích ở bên trái.\n\n**Xanh lá**: đích ở bên phải.\n\n**Vàng**: đích ở ngay phía trước.\n\nHãy cho robot **đọc màu rồi chọn hướng**, đi vào ô lam và dừng bên trong. Mỗi ô của lưới rộng 25 cm.",
-  "nguyenLi": "Cảm biến màu chiếu ánh sáng trắng xuống sân rồi đo riêng lượng ánh sáng **đỏ, lục, lam** phản xạ lại. Ô đỏ phản xạ chủ yếu ánh sáng đỏ, ô xanh lá phản xạ chủ yếu ánh sáng lục, ô vàng phản xạ **cả đỏ lẫn lục** và hấp thụ lam. So sánh ba phần này, cảm biến phân biệt được ba màu. Mắt dò line hồng ngoại không làm được, vì nó chỉ đo tổng lượng hồng ngoại nên thấy ô vàng sáng như ô trắng.\n\nCó ba trường hợp nhưng chỉ cần **hai câu hỏi**: không phải đỏ, cũng không phải xanh lá, thì chắc chắn là vàng. Tổng quát, n trường hợp loại trừ nhau thì cần n − 1 câu hỏi có hoặc không theo cách hỏi lần lượt.\n\nNói với học sinh: robot nhìn đèn giao thông dưới chân. Đỏ thì quẹo trái, xanh thì quẹo phải, còn lại thì cứ đi thẳng. Màu vàng không cần hỏi, vì hết đỏ và xanh thì chỉ còn vàng.",
+  "deBai": "Robot đứng trên một **ô màu** giữa sân, mặt hướng lên trên. Mỗi lần bấm Chạy, ô màu và ô đích (màu lam) đổi ngẫu nhiên. Màu dưới robot cho biết đích ở đâu:\n\n**Đỏ**: đích ở bên trái.\n\n**Xanh lá**: đích ở bên phải.\n\n**Vàng**: đích ở ngay phía trước.\n\nHãy cho robot **đọc màu rồi chọn hướng**, đi vào ô lam và dừng bên trong. Mỗi ô của lưới rộng 25 cm, ô đích nằm **sát cạnh** ô robot đang đứng. Khối hỏi màu lúc mới lấy ra ghi sẵn màu đen, bấm vào tên màu để đổi.",
+  "nguyenLi": "Cảm biến màu chiếu ánh sáng trắng xuống sân rồi đo riêng lượng ánh sáng **đỏ, lục, lam** phản xạ lại. Ô đỏ phản xạ chủ yếu ánh sáng đỏ, ô xanh lá phản xạ chủ yếu ánh sáng lục, ô vàng phản xạ **cả đỏ lẫn lục** và hấp thụ lam. So sánh ba phần này, cảm biến phân biệt được ba màu. Mắt dò line hồng ngoại không làm được, vì nó chỉ đo tổng lượng hồng ngoại nên thấy ô vàng sáng như ô trắng.\n\nBiết chắc chỉ có một số trường hợp thì loại trừ dần, trường hợp cuối cùng tự lộ ra mà không cần hỏi. Tổng quát, n trường hợp loại trừ nhau thì cần n − 1 câu hỏi có hoặc không.\n\nNói với học sinh: trong hộp chỉ có táo, cam và chuối. Bạn hỏi \"có phải táo không?\", rồi \"có phải cam không?\". Cả hai lần đều nghe \"không\" thì bạn biết ngay đó là quả gì.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -176,14 +176,14 @@
     }
   ],
   "goiY": [
-    "Với màu nào thì robot không cần quay? Hai màu còn lại, mỗi màu cần một khối quay.",
+    "Đặt ba tờ giấy màu dưới chân rồi đóng vai robot. Với mỗi màu, người bạn làm gì trước khi bước đi? Có màu nào bạn chỉ việc bước luôn không?",
     {
-      "noiDung": "Dùng hai khối **nếu … thì** đặt nối nhau: nếu thấy đỏ thì quay trái 90 độ, nếu thấy xanh lá thì quay phải 90 độ. Robot quay tại chỗ nên cảm biến vẫn nằm trên ô màu.",
-      "moSauLanThu": 1
+      "noiDung": "Robot chỉ được nhìn màu **khi còn đứng trên ô màu**. Nhìn xong, nó phải chọn hướng rồi mới đi. Ba trường hợp khác nhau ở việc nào, giống hệt nhau ở việc nào? Việc giống nhau thì viết mấy lần là đủ?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 5 khối: **nếu** thấy đỏ **thì** quay trái 90; **nếu** thấy xanh lá **thì** quay phải 90; **đi tới 25 cm**. Cả ba trường hợp đều đi 25 cm nên chỉ viết khối đi một lần, sau hai khối nếu.",
-      "moSauLanThu": 2
+      "noiDung": "Bấm Chạy vài lần và ghi lại: màu nào đúng, màu nào sai? Chỉ sai ở một màu thì xem lại màu đang chọn trong câu hỏi đó. Đúng hướng mà dừng lệch thì so quãng đường bạn đặt với bề rộng một ô. Đi đúng hướng rồi lại rẽ thêm thì xem robot có đang hỏi màu sau khi đã rời ô không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 20

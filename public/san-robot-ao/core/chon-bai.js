@@ -221,6 +221,27 @@
   });
   veNutXem();
 
+  // Đã nối máy chủ: nút vào lớp, hoặc tên em và tình trạng lưu
+  function veLop() {
+    let em = SRADongBo.em(), cho = SRADongBo.soCho(), $l = document.getElementById('vaoLop');
+    $l.hidden = false;
+    $l.classList.toggle('nguy-hiem', !!(em && em.het));
+    $l.textContent = !em ? sraT('Vào lớp', 'Join your class') : em.bietDanh + ' · ' + em.lop + ' · ' +
+      (em.het ? sraT('cần vào lại lớp', 'join again') : cho ? sraT(cho + ' bài chờ lưu', cho + ' waiting to save') : sraT('đã lưu', 'saved'));
+    // Đã vào lớp thì khỏi nộp tay; muốn dọn máy thì dùng "Rời máy này" ở trang vào lớp, có kiểm tra bài chưa lưu
+    document.getElementById('nopBai').hidden = !!em;
+    document.getElementById('nutXoa').hidden = !!em;
+    if (em) {
+      document.querySelector('[data-chu="gioiThieu"]').textContent = sraT('Chọn một bài để bắt đầu. Mỗi bài có 3 sao, bài làm được lưu ở lớp của bạn.', 'Choose a lesson to start. Each lesson has 3 stars, and your work is saved to your class.');
+      document.querySelector('[data-chu="chuThich"]').firstChild.textContent = sraT('Bài làm được lưu ở lớp và trên trình duyệt này. Sân Robot Ảo dựa trên ', 'Your work is saved to your class and in this browser. Sân Robot Ảo is based on ');
+    }
+  }
+  if (SRAMayChu.bat) {
+    SRADongBo.nghe(veLop);
+    veLop();
+    if (SRADongBo.em()) SRADongBo.lay().then(function(n) { if (n) ve(); }).catch(function() {});
+  }
+
   document.getElementById('nutXoa').addEventListener('click', function() {
     if (confirm(sraT('Xóa toàn bộ sao và bài làm đã lưu trên máy này? Không thể hoàn tác.', 'Delete all stars and saved work on this device? This cannot be undone.'))) {
       SRA.tienDo.xoaTatCa();

@@ -6,7 +6,7 @@ Tệp này sinh tự động bằng `node scripts/code-mau/tao-tai-lieu.js` từ
 
 Mọi bài chạy bằng xe lắp mô-đun (kiểu mBot); robot cũ của GEARS đã bỏ. Robot mẫu của mỗi bài lắp theo cách ghi bên dưới. Dưới đề bài có mục **Xe của bạn** giải thích vì sao lắp như vậy.
 
-- Học sinh không thấy code mẫu. Khung đề bài có mục **Khối cần dùng**: các khối di chuyển, cảm biến, thiết bị lấy tự động từ chương trình mẫu, để rời với số mặc định; kéo hoặc bấm để đưa sang vùng khối. Kiểm tra: `node scripts/code-mau/kiem-tra-khoi-can-dung.js`.
+- Học sinh không thấy code mẫu. Khung đề bài có mục **Khối cần dùng**: các khối di chuyển, cảm biến, thiết bị, điều khiển (đợi, lặp, nếu) và biến lấy tự động từ chương trình mẫu, để rời với số mặc định; kéo hoặc bấm để đưa sang vùng khối. Kiểm tra: `node scripts/code-mau/kiem-tra-khoi-can-dung.js`.
 - Cuối khung đề bài có mục **Dành cho giáo viên**: nhập đúng mật khẩu thì xem được code mẫu, nhớ tới khi đóng tab hoặc bấm **Khóa lại**. Đổi mật khẩu: `node scripts/code-mau/doi-mat-khau.js`; đừng ghi mật khẩu vào kho mã. Khóa chỉ che trên trang, các tệp `code-mau/*.json` vẫn công khai. Nút **Mở code mẫu** trong mục đó lắp lại xe đúng như xe của mẫu (cảm biến đúng chỗ, đúng cổng; bỏ chỗ đã sửa trên bảng lắp ráp) rồi nạp chương trình mẫu vào vùng khối (không ghi đè bài làm đã lưu). Kiểm tra: `node scripts/code-mau/kiem-tra-nut-code-mau.js`.
 - Vào bài, học sinh chọn **Robot mẫu** hoặc **Tự lắp robot** (xe trống, mở luôn bảng Lắp ráp xe). Robot mẫu sửa được hết: tháo, dời, thêm cảm biến và thiết bị, đổi bánh, cơ cấu ở mũi, màu sơn. Trong bảng Lắp ráp xe có hai lựa chọn **Lắp thêm vào robot mẫu** và **Lắp robot từ đầu**, đổi qua lại không mất xe đang lắp. Xe đã sửa hoặc tự lắp lưu riêng cho từng bài trên máy đó; lần sau vào bài có thêm lựa chọn **Dùng tiếp xe này**. Đổi lại lúc nào cũng được ở mục **Xe của bạn**: nút **Lắp ráp xe**, **Đổi robot**, **Về robot mẫu**. Thêm `&chonXe=0` vào địa chỉ bài thì vào thẳng bằng robot mẫu, không hỏi. Kiểm tra: `node scripts/code-mau/kiem-tra-chon-xe.js`.
 - Học sinh dùng xe khác robot mẫu thì mục **Xe của bạn** nêu thiết bị còn thiếu so với robot mẫu, và mục **Khối cần dùng** đổi cổng động cơ theo xe đang dùng.
@@ -2115,7 +2115,7 @@ khi bắt đầu
 
 Bảy khối đầu đưa xe vòng qua ô nứt tới ô vàng, cổng mở. Xe lùi 50 cm qua cổng, rẽ lên hành lang trên. Ở đó xe chờ quái vật lao xuống rồi chờ nó vừa đi khỏi, sau đó chạy thẳng 75 cm tới ô xanh.
 
-### Lối đi lơ lửng: rẽ trái ba lần
+### Lối đi lơ lửng hình chữ C
 
 `08-thu-thach-co-ban/loops-0b-re-trai-ba-lan` · sân `gears-loops-0b` · code mẫu đạt **3 sao** · 3 khối
 

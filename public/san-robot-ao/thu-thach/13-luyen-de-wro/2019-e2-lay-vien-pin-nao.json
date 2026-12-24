@@ -259,8 +259,8 @@
     "quangDuong",
     "thoiGian"
   ],
-  "deBai": "Trạm sạc xe buýt điện đang thiếu pin. Trong phố có **hai viên pin** A và B giống hệt nhau, trạm chỉ cần **một viên**. Hãy chọn một viên, chở tới **trạm sạc** (ô xanh có tia chớp) rồi quay về **bến xe** (ô trắng).\n\nPin A nằm **sát** bến xe. Pin B xa hơn nhiều. Vậy lấy viên nào thì **cả chuyến đi** ngắn hơn? Hãy tính trên giấy trước khi lập trình.\n\nHai **rào chắn trắng** đang chặn đường: đừng làm chúng xê dịch. Đừng đụng vào các ngôi nhà.\n\n**Số đo**: đường phố là lưới ô vuông, mỗi cạnh **45 cm**. Xe đứng ở bến, mũi chỉ sang phải. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.",
-  "nguyenLi": "**Gần xe chưa chắc gần đường.** Cả chuyến gồm ba chặng: bến tới pin, pin tới trạm, trạm về bến. Phải cộng cả ba rồi mới so sánh.\n\n- Pin B nằm **ngay trên đường** tới trạm, nên lấy nó không tốn thêm xentimét nào.\n- Pin A nằm trong **ngõ cụt** vì rào chắn. Xe vào rồi phải quay ra, tốn thêm 28 + 28 = **56 cm** (đã trừ 17 cm lồng nhô ra trước).\n\n**Khoảng cách trong thành phố** không phải đường chim bay. Xe chỉ đi theo phố nên quãng đường là số cạnh ô cộng lại. Bến và trạm cách nhau 4 cạnh theo đường thẳng, nhưng rào chắn bắt xe đi vòng xuống rồi lên, thành **6 cạnh**.\n\n**Đi ngắn thì tốn ít điện.** Khi xe chạy đều, động cơ sinh công để thắng **lực cản**. Công bằng lực cản nhân quãng đường, nên đường dài gấp đôi thì tốn năng lượng gần gấp đôi. Xe điện thật cũng tìm đường theo cách này.\n\nNói với học sinh: trên đường đi học có sẵn tiệm bánh thì ghé mua ở đó. Tiệm sát nhà nhưng ngược đường thì vẫn phải quay lại.",
+  "deBai": "Trạm sạc xe buýt điện đang thiếu pin. Trong phố có **hai viên pin** A và B giống hệt nhau, trạm chỉ cần **một viên**. Hãy chọn một viên, chở tới **trạm sạc** (ô xanh có tia chớp) rồi quay về **bến xe** (ô trắng).\n\nPin A nằm **sát** bến xe. Pin B xa hơn nhiều. Vậy lấy viên nào thì **cả chuyến đi** ngắn hơn? Hãy tính trên giấy trước khi lập trình.\n\nHai **rào chắn trắng** đang chặn đường: đừng làm chúng xê dịch. Đừng đụng vào các ngôi nhà.\n\n**Số đo**: đường phố là lưới ô vuông, mỗi cạnh **45 cm**. Xe đứng ở bến, mũi chỉ sang phải. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.",
+  "nguyenLi": "**Gần xe chưa chắc gần đường.** Cả chuyến gồm ba chặng: bến tới pin, pin tới trạm, trạm về bến. Phải cộng cả ba rồi mới so sánh.\n\nViên nào nằm trong **ngõ cụt** thì xe vào rồi phải quay ra, nên đoạn ngõ đó tính hai lần. Viên nào nằm sẵn trên đường tới trạm thì không tốn thêm đoạn nào.\n\n**Khoảng cách trong thành phố** không phải đường chim bay. Xe chỉ đi theo phố nên quãng đường là số cạnh ô cộng lại. Rào chắn bắt xe đi vòng thì phải cộng cả các cạnh của đoạn vòng.\n\n**Đi ngắn thì tốn ít điện.** Khi xe chạy đều, động cơ sinh công để thắng **lực cản**. Công bằng lực cản nhân quãng đường, nên đường dài gấp đôi thì tốn năng lượng gần gấp đôi. Xe điện thật cũng tìm đường theo cách này.\n\nNói với học sinh: bạn mua bánh trên đường đi học. Tiệm gần nhà nhất chưa chắc giúp bạn đi ít nhất, phải cộng cả đường tới trường rồi mới so.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -316,18 +316,14 @@
     }
   ],
   "goiY": [
-    "Lấy bút tô đường đi cho từng viên pin: bến, pin, trạm sạc, rồi về bến. Đếm số cạnh ô của mỗi đường.",
+    "Lấy bút tô đường đi cho từng viên pin: bến, pin, trạm sạc, rồi về bến. Đường nào ngắn hơn? Sau đó chỉ làm đoạn đầu: từ bến tới lúc pin đi theo xe. Pin chui vào lồng được khi lồng ở trên cao hay dưới thấp?",
     {
-      "noiDung": "Rào chắn ở giữa buộc xe phải đi vòng. Đi vòng phía dưới thì gặp viên pin nào?",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Tới pin B: giơ lồng, đi 45, phải 90, đi 45, trái 90, đi **28** (45 − 17), hạ lồng. Trục bánh còn cách góc phố bên phải 135 − 28 = **107 cm**.",
+      "noiDung": "Chia đường ngắn hơn thành từng đoạn thẳng, ghi độ dài lên từng đoạn. Ở mỗi góc phố, đứng vào chỗ xe: xe rẽ bên trái hay bên phải **của nó**?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đi 107, trái 90, đi 28, giơ lồng. Về bến là đi ngược lại: lùi 28, trái 90, đi 135, phải 90, đi 45, trái 90, đi 45.",
-      "moSauLanThu": 3
+      "noiDung": "Xe dừng sớm hơn quãng bạn đặt? Nó đang đụng cái gì, hoặc đang tì vào viên pin. Lấy hụt pin hay đặt pin quá trạm? Khi pin nằm trong lồng, trục bánh còn cách pin một đoạn. Trừ đoạn đó ở đúng chỗ nào trên đường đi?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 150

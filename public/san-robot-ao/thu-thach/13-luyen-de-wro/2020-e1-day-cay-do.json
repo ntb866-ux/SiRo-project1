@@ -226,8 +226,8 @@
     "vongTrai",
     "thoiGian"
   ],
-  "deBai": "Cơn bão vừa qua làm một **thân cây đổ** nằm chắn giữa phố, xe cứu thương không đi được. Hãy đẩy thân cây sang **bãi cỏ** ở bên kia phố rồi lùi về **vỉa hè**.\n\nMỗi lần bấm Chạy, cây nằm ở **chỗ khác** và **dài ngắn khác nhau**, từ 24 đến 38 cm. Đẩy vào gần một đầu thì cây chỉ xoay đi mà không qua được phố. Phải đẩy vào **giữa thân cây**.\n\n**Cảm biến laze** gắn bên **trái** xe, trước trục bánh **6 cm**, nhìn sang phố. Chỗ trống thì số đo lớn hơn **45 cm**, ngang thân cây thì số đo khoảng **28 cm**.\n\n**Số đo**: xe chạy dọc vỉa hè, cách giữa phố **36 cm**. Mũi xe ở trước trục bánh **13 cm**. Bánh xe quay một vòng thì xe đi **20 cm**. Đừng đụng vào bốn cây còn đứng.",
-  "nguyenLi": "**Vì sao phải đẩy vào giữa?** Thân cây đều từ đầu tới cuối nên **trọng tâm** nằm ở chính giữa. Lực đẩy có đường tác dụng đi qua trọng tâm thì vật chỉ **tịnh tiến**. Đẩy lệch thì lực tạo ra **mô-men** quanh trọng tâm: mô-men = lực × khoảng cách từ trọng tâm tới đường tác dụng của lực. Có mô-men thì cây quay và trượt khỏi mũi xe.\n\n**Tìm điểm giữa mà không biết chiều dài.** Ghi số vòng bánh lúc laze bắt đầu thấy cây (đầu) và lúc hết thấy cây (cuối). Điểm giữa là **trung bình cộng**: (đầu + cuối) : 2. Lấy số vòng bánh hiện tại trừ đi điểm giữa, nhân với 20 cm, ta được quãng đường phải lùi để laze đứng ngang giữa cây.\n\n**Vì sao bớt 6 cm?** Laze ở trước trục bánh 6 cm, mà xe lại quay quanh điểm giữa hai bánh. Vì vậy lùi ít hơn 6 cm thì trục bánh mới ngang giữa thân cây.\n\nNói với học sinh: đặt cây thước trên bàn rồi lấy một ngón tay đẩy. Đẩy ở giữa thì thước đi thẳng, đẩy ở một đầu thì thước xoay.",
+  "deBai": "Cơn bão vừa qua làm một **thân cây đổ** nằm chắn giữa phố, xe cứu thương không đi được. Hãy đẩy thân cây sang **bãi cỏ** ở bên kia phố rồi lùi về **vỉa hè**.\n\nMỗi lần bấm Chạy, cây nằm ở **chỗ khác** và **dài ngắn khác nhau**, từ 24 đến 38 cm. Đẩy vào gần một đầu thì cây chỉ xoay đi mà không qua được phố. Phải đẩy vào **giữa thân cây**.\n\n**Cảm biến laze** gắn bên **trái** xe, nhìn sang phố. Nó nằm phía trước trục hai bánh **6 cm**. Chỗ trống thì số đo lớn hơn **45 cm**, ngang thân cây thì số đo khoảng **28 cm**.\n\n**Số đo**: xe chạy dọc vỉa hè, cách giữa phố **36 cm**. Mũi xe ở trước trục bánh **13 cm**. Bánh xe quay một vòng thì xe đi **20 cm**, và xe luôn đếm được bánh đã lăn bao nhiêu vòng. Đừng đụng vào bốn cây còn đứng.",
+  "nguyenLi": "**Vì sao phải đẩy vào giữa?** Thân cây đều từ đầu tới cuối nên **trọng tâm** nằm ở chính giữa. Lực đẩy có đường tác dụng đi qua trọng tâm thì vật chỉ **tịnh tiến**. Đẩy lệch thì lực tạo ra **mô-men** quanh trọng tâm: mô-men = lực × khoảng cách từ trọng tâm tới đường tác dụng của lực. Có mô-men thì cây quay và trượt khỏi mũi xe.\n\n**Tìm điểm giữa mà không biết chiều dài.** Đi dọc theo một vật, bạn biết lúc nào mình tới đầu này và lúc nào qua khỏi đầu kia. Điểm giữa cách đều hai vị trí đó, tức là **trung bình cộng** của chúng.\n\n**Mắt đo và chỗ quay không trùng nhau.** Laze ở trước trục bánh, còn xe quay quanh điểm giữa hai bánh. Lúc laze ngang giữa cây thì trục bánh chưa ngang giữa cây.\n\nNói với học sinh: đặt cây thước trên bàn rồi lấy một ngón tay đẩy. Đẩy ở giữa thì thước đi thẳng, đẩy ở một đầu thì thước xoay.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -274,16 +274,12 @@
   "goiY": [
     "Cho xe chạy dọc vỉa hè và nhìn số đo của laze. Số đo đổi thế nào khi xe tới đầu cây, rồi khi qua khỏi cây?",
     {
-      "noiDung": "Chạy; chờ đến khi khoảng cách < 45 thì ghi số vòng bánh vào biến **đầu**; chờ đến khi khoảng cách > 45 thì ghi vào biến **cuối**; dừng.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Điểm giữa là (đầu + cuối) : 2 vòng. Xe đã đi quá điểm đó (số vòng hiện tại − điểm giữa) vòng, mỗi vòng 20 cm.",
+      "noiDung": "Bịt mắt, lấy tay men theo cạnh bàn để tìm giữa bàn. Bạn cần để ý **hai lúc** nào? Robot có một con số tăng dần khi bánh lăn. Ở hai lúc đó, nó nên làm gì với con số ấy?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Lùi **20 × (số vòng bánh − (đầu + cuối) : 2) − 6**, quay trái 90, đi tới **54**, lùi **54**.",
-      "moSauLanThu": 3
+      "noiDung": "Xe đi quá xa hoặc quá gần? Con số đếm được là số **vòng**, còn khối đi thì tính bằng **xentimét**. Cây xoay đi thay vì trượt thẳng thì xe đẩy lệch giữa. Lệch cùng một đoạn ở mọi lượt chạy thì nhớ lại: laze có nằm ngay chỗ xe quay không?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

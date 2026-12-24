@@ -194,8 +194,8 @@
       "mau": "xanh"
     }
   },
-  "deBai": "Robot là một chiếc **thuyền** đậu ở cầu tàu bờ dưới. Bến cần tới (ô vàng) nằm **ngay đối diện**, bên kia con sông rộng **120 cm**. Nước chảy từ trái sang phải **9 cm/s**. Các khúc gỗ và chiếc lá trôi đúng bằng tốc độ dòng nước.\n\nĐặt tốc độ **26 %** thì thuyền chạy **15 cm/s so với nước**. Nếu cứ hướng thẳng sang bến, thuyền sẽ dạt đi đâu? Hãy chạy thử với **đi tới 126 cm**.\n\nSau đó tìm cách cập **đúng bến**. Cách hay nhất là **chếch mũi** thuyền một góc sao cho đường đi thật thẳng tắp sang bến.\n\nBa mũi tên trên thuyền: **trắng** là vận tốc so với nước, **xanh** là dòng nước, **đỏ** là vận tốc thật so với bờ. Khối \"đi tới … cm\" đo quãng đường **so với nước**.",
-  "nguyenLi": "Vận tốc phụ thuộc vào vật ta chọn làm mốc. **Công thức cộng vận tốc**: v(thuyền–bờ) = v(thuyền–nước) + v(nước–bờ), cộng theo **vectơ**, tức là đặt mũi tên nối đuôi nhau.\n\nHướng thẳng sang bờ kia: thuyền qua sông sau 120 : 15 = 8 s, trong lúc đó nước mang thuyền đi 9 × 8 = **72 cm** về bên phải.\n\nMuốn mũi tên đỏ chỉ thẳng sang bến, phần chếch ngược dòng của thuyền phải vừa khử dòng nước: 15·sin α = 9, suy ra sin α = 0,6 và α ≈ **37°**. Ba vận tốc 9, 12, 15 làm thành **tam giác vuông 3 : 4 : 5**, nên tốc độ thật sang bờ kia chỉ còn **12 cm/s**. Qua sông mất 120 : 12 = 10 s, và so với nước thuyền đã đi 15 × 10 = **150 cm**.\n\nVậy đi thẳng tới bến lại **lâu hơn** (10 s so với 8 s). Hướng mũi vuông góc với bờ cho thời gian ngắn nhất, chếch mũi cho đường đi ngắn nhất. Nếu nước chảy nhanh hơn thuyền thì không góc nào giúp thuyền sang đúng bến đối diện.\n\nNói với học sinh: bạn đi ngang qua một băng chuyền rộng đang chạy sang phải. Nhìn thẳng mà bước thì bạn sẽ bị đưa sang phải. Muốn tới đúng chỗ đối diện, mỗi bước phải chếch sang trái một chút, vừa đủ bù phần băng chuyền kéo đi.",
+  "deBai": "Robot là một chiếc **thuyền** đậu ở cầu tàu bờ dưới. Bến cần tới (ô vàng) nằm **ngay đối diện**, bên kia con sông rộng **120 cm**. Nước chảy từ trái sang phải **9 cm/s**. Các khúc gỗ và chiếc lá trôi đúng bằng tốc độ dòng nước.\n\nĐặt tốc độ **26 %** thì thuyền chạy **15 cm/s so với nước**. Nếu cứ hướng thẳng sang bến, thuyền sẽ dạt đi đâu? Hãy chạy thử với **đi tới 126 cm**.\n\nSau đó tìm cách cập **đúng bến**. Cách hay nhất là **chếch mũi** thuyền một góc sao cho đường đi thật thẳng tắp sang bến.\n\nBa mũi tên trên thuyền: **trắng** là vận tốc so với nước, **xanh** là dòng nước, **đỏ** là vận tốc thật so với bờ. Khối \"đi tới … cm\" đo quãng đường **so với nước**: khi mũi thuyền chếch, số đó không còn bằng bề rộng sông. Các dòng tốc độ trên bảng chỉ có số lúc thuyền đang chạy.",
+  "nguyenLi": "Vận tốc phụ thuộc vào vật ta chọn làm mốc. **Công thức cộng vận tốc**: v(thuyền–bờ) = v(thuyền–nước) + v(nước–bờ), cộng theo **vectơ**, tức là đặt mũi tên nối đuôi nhau.\n\nHướng thẳng sang bờ kia: thuyền qua sông sau 120 : 15 = 8 s, trong lúc đó nước mang thuyền đi 9 × 8 = **72 cm** về bên phải.\n\nMuốn mũi tên đỏ chỉ thẳng sang bến, phần vận tốc chếch ngược dòng của thuyền phải vừa khử hết dòng nước. Ba mũi tên khi đó làm thành một **tam giác vuông**: cạnh huyền là vận tốc so với nước, một cạnh góc vuông là vận tốc dòng nước, cạnh còn lại là vận tốc thật sang bờ kia. Cạnh góc vuông luôn ngắn hơn cạnh huyền, nên thuyền sang bờ chậm hơn lúc hướng thẳng, và nước trôi dưới đáy thuyền nhiều hơn bề rộng sông.\n\nVậy đi thẳng tới bến lại **lâu hơn**. Hướng mũi vuông góc với bờ cho thời gian ngắn nhất, chếch mũi cho đường đi ngắn nhất. Nếu nước chảy nhanh hơn thuyền thì không góc nào giúp thuyền sang đúng bến đối diện.\n\nNói với học sinh: bạn đi ngang qua một băng chuyền rộng đang chạy sang phải. Nhìn thẳng mà bước thì bạn sẽ bị đưa sang phải. Muốn tới đúng chỗ đối diện, mỗi bước phải chếch sang trái một chút, vừa đủ bù phần băng chuyền kéo đi.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -231,14 +231,14 @@
     }
   ],
   "goiY": [
-    "Chạy thử hướng thẳng và đọc độ lệch ngang. Nước đã mang thuyền đi bao xa, trong mấy giây?",
+    "Bạn bước ngang qua một băng chuyền đang chạy sang phải. Nhìn thẳng mà bước thì bạn tới đâu? Muốn tới đúng chỗ đối diện thì mỗi bước phải đặt chân chếch về phía nào?",
     {
-      "noiDung": "Vẽ mũi tên dòng nước dài 9 ô nằm ngang. Mũi tên của thuyền dài 15 ô, phải nối với nó sao cho mũi tên tổng thẳng đứng. Dùng thước đo góc đo độ chếch, và đo chiều dài mũi tên tổng.",
-      "moSauLanThu": 1
+      "noiDung": "Vẽ ra giấy mũi tên dòng nước dài 9 ô nằm ngang. Mũi tên của thuyền dài 15 ô, quay hướng nào cũng được. Nối đuôi hai mũi tên sao cho điểm cuối nằm thẳng phía trên điểm đầu. Đo góc chếch trên hình. Đi hướng đó thì mỗi giây thuyền sang gần bờ kia được mấy ô?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Mũi chếch **trái 37 độ**, tốc độ thật sang bờ kia 12 cm/s, nên qua sông mất 10 giây và thuyền đi 150 cm so với nước. Lời giải 3 khối: **đặt tốc độ 26 %**, **quay trái 37 độ**, **đi tới 160 cm** (thêm 10 cm để lên hẳn bến).",
-      "moSauLanThu": 2
+      "noiDung": "Tách hai lỗi ra. Nhìn mũi tên đỏ lúc thuyền đang chạy: nó chưa chỉ thẳng sang bến thì sửa **góc**. Mũi tên đỏ thẳng rồi mà thuyền dừng giữa sông hay lố bến thì sửa **quãng đường**: tính thời gian qua sông, rồi tính trong thời gian đó thuyền đi được bao xa so với nước. Nhớ chừa thêm vì thuyền chạy chậm dần lúc sắp dừng mà nước vẫn chảy.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

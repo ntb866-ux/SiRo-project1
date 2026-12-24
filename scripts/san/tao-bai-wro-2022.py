@@ -12,7 +12,14 @@ from PIL import Image, ImageDraw
 _dd = importlib.util.spec_from_file_location('wro', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wro_chung.py'))
 W = importlib.util.module_from_spec(_dd)
 _dd.loader.exec_module(W)
-Ve, vung, hop, san_phang, goi_y, tron, net, chu, tru = W.Ve, W.vung, W.hop, W.san_phang, W.goi_y, W.tron, W.net, W.chu, W.tru
+Ve, vung, hop, san_phang, tron, net, chu, tru = W.Ve, W.vung, W.hop, W.san_phang, W.tron, W.net, W.chu, W.tru
+
+
+def ba_muc(mot, hai, ba):
+    """Ba mức gợi ý, xem docs/huong-dan-them-bai.md mục 3b."""
+    return [mot, {'noiDung': hai, 'moSauLanThu': 2}, {'noiDung': ba, 'moSauLanThu': 4}]
+
+
 BIEN, GIO, HA, CAN_LAP, CAN_KHOI_RIENG, khoi_toi_da = W.BIEN, W.GIO, W.HA, W.CAN_LAP, W.CAN_KHOI_RIENG, W.khoi_toi_da
 NAM = 2022
 CO_NHAT, CO_DAM, DAT, LOI = (156, 194, 122), (148, 187, 114), (139, 104, 74), (224, 208, 172)
@@ -72,10 +79,10 @@ def bo_rua():
         'hienTiaDo': False, 'soDo': ['quangDuong', 'thoiGian'],
         'deBai': 'Bốn con **bọ rùa** đang bò trên lối đi, xe làm vườn chạy qua sẽ cán phải chúng. Hãy dùng **mũi xe** đẩy từng con ra **bãi cỏ** bên ngoài lối đi. Mỗi con được **5 điểm**.\n\n'
                  'Xe đi một vòng theo lối đi hình vuông rồi về ô xuất phát. Mỗi cạnh có một con bọ rùa nằm giữa đường.\n\n'
-                 '**Số đo**: tim lối đi là hình vuông cạnh **60 cm**. Mép ngoài lối đi cách tim **15 cm**, hàng rào trắng cách tim **27 cm**. Mũi xe ở trước trục bánh **13 cm**, bọ rùa rộng **5 cm**.\n\n'
+                 '**Số đo**: đường giữa lối đi là hình vuông cạnh **60 cm**. Mép ngoài lối đi cách đường giữa **15 cm**, hàng rào trắng cách đường giữa **27 cm**. Quãng đường xe đi tính ở **trục hai bánh**. Mũi xe ở trước trục bánh **13 cm**, bọ rùa rộng **5 cm**.\n\n'
                  'Bọ rùa phải nằm **trọn** trên cỏ, nhưng đừng ép nó vào **hàng rào**. Xe phải đi bao nhiêu xentimét thì vừa?',
-        'nguyenLi': '**Đi quá rồi lùi lại.** Xe đi 60 cm là trục bánh tới góc vuông, mũi xe ở 60 + 13 = 73 cm. Mép ngoài lối đi ở 60 + 15 = 75 cm, nên bọ rùa vẫn còn chạm lối đi. Phải đi thêm ít nhất 2 cm. Hàng rào ở 60 + 27 = 87 cm, trừ bọ rùa 5 cm và mũi xe 13 cm thì trục chỉ được tới 69 cm. Vậy quãng đường nằm trong khoảng **62 đến 69 cm**, chọn 65 là ở giữa.\n\n'
-                    '**Quãng đường khác độ dời.** Đi 65 rồi lùi 5: quãng đường là 70 cm, còn độ dời chỉ 60 cm. Nhờ độ dời đúng bằng cạnh hình vuông, xe quay ở đúng góc và bốn cạnh giống hệt nhau, nên vòng lặp dùng được.\n\n'
+        'nguyenLi': '**Xa bao nhiêu thì vừa?** Trục bánh tới góc vuông thì mũi xe đã ở phía trước. Muốn bọ rùa ra hẳn khỏi lối đi, mũi xe phải vượt qua mép ngoài. Muốn không ép nó vào rào, giữa mũi xe và rào phải còn đủ chỗ cho cả con bọ rùa. Hai điều kiện đó cho một **khoảng** quãng đường dùng được, không phải một con số duy nhất.\n\n'
+                    '**Quãng đường khác độ dời.** Quãng đường là tổng mọi đoạn đã đi. Độ dời chỉ tính từ chỗ đầu tới chỗ cuối, có kể chiều. Xe có đứng đúng góc vuông hay không là do độ dời quyết định.\n\n'
                     '**Vì sao bọ rùa dừng lại khi xe lùi?** Mũi xe chỉ đẩy được, không kéo được. Khi xe rời ra, bọ rùa chỉ còn chịu lực **ma sát** với cỏ, lực này ngược chiều chuyển động nên nó dừng gần như ngay.\n\n'
                     'Nói với học sinh: bạn bước 6 bước tới, 1 bước lui. Chân bạn đã bước 7 lần, nhưng bạn chỉ cách chỗ cũ 5 bước.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 10, 'moTa': 'Đưa ít nhất hai con bọ rùa ra bãi cỏ (10 điểm)'}],
@@ -84,10 +91,9 @@ def bo_rua():
             {'moTa': 'Đưa đủ bốn con, hàng rào còn nguyên chỗ', 'dieuKien': ca_bon + [{'loai': 'vatTheConNguyen', 'vatThe': [4, 5, 6, 7]}]},
             {'moTa': 'Đưa đủ bốn con, về ô xuất phát, có vòng lặp, tối đa 5 khối', 'dieuKien': ca_bon + [{'loai': 'dungTrongVung', 'vung': 'nha'}, CAN_LAP, khoi_toi_da(5)]},
         ],
-        'goiY': goi_y('Làm một cạnh trước. Đi đúng 60 cm thì con bọ rùa nằm ở đâu, đã ra hẳn khỏi lối đi chưa?',
-                      'Trục bánh phải đi từ 62 đến 69 cm. Chọn một số ở giữa, ví dụ 65.',
-                      'Đi quá góc 5 cm thì phải lùi 5 cm rồi mới quay phải 90.',
-                      '**Lặp lại 4 lần** { đi tới 65, lùi 5, quay phải 90 }.'),
+        'goiY': ba_muc('Làm một cạnh trước. Đi đúng 60 cm thì con bọ rùa nằm ở đâu, đã ra hẳn khỏi lối đi chưa?',
+                       'Vẽ một cạnh lên giấy ô li: trục bánh, mũi xe, bọ rùa, mép lối đi, hàng rào. Trục bánh phải ở đâu thì bọ rùa ra hết trên cỏ? Đẩy xong, trục bánh có đang ở đúng góc vuông để rẽ không?',
+                       'Con đầu ra cỏ mà các con sau bị trượt? Xem chỗ xe rẽ: nó có nằm giữa lối đi không? Bọ rùa bị ép vào rào thì quãng đi quá dài, còn chạm lối đi thì quá ngắn. Cả hai mép đều tính từ **mũi xe**, không tính từ trục bánh.'),
         'thoiGianToiDa': 90,
     }, {
         'tenXe': 'Xe làm vườn mũi phẳng', 'giaiThichXe': 'Bài này chỉ cần thanh ngang ở mũi để đẩy. Con quay giúp quay đúng 90°.',
@@ -128,9 +134,9 @@ def cat_co():
         'deBai': 'Năm luống cây, **ba luống có cỏ mọc cao**, **hai luống có hoa thấp**. Hãy cắt ngọn cỏ rơi khỏi gốc, và **đừng đụng vào hoa**. Mỗi ngọn cỏ rơi khỏi gốc được **7 điểm**.\n\n'
                  'Mỗi lần bấm Chạy, cỏ và hoa **đổi chỗ**, nên xe phải tự nhận ra.\n\n'
                  '**Số đo**: gốc nào cũng cao **3,5 cm**. Cỏ cao tới **11,5 cm**, hoa chỉ cao tới **6 cm**. Các luống cách nhau **30 cm**, xe đứng cách hàng luống **40 cm**.\n\n'
-                 'Xe có **cảm biến siêu âm** gắn ở độ cao **10,6 cm** và **lưỡi cắt** trước mũi. **Động cơ C** nâng lưỡi: góc 0° thì đáy lưỡi cách sàn **1 cm**, cứ quay **360°** lưỡi lên thêm **2,51 cm**. Lưỡi phải cao hơn gốc cây. Nên quay C tới góc nào?',
-        'nguyenLi': '**Cảm biến cao thì chỉ thấy vật cao.** Siêu âm phát ra một chùm sóng gần như nằm ngang, gặp vật thì dội về. Thời gian đi và về nhân với tốc độ âm thanh (khoảng 343 m/s) rồi chia đôi là khoảng cách. Ở độ cao 10,6 cm, chùm sóng gặp ngọn cỏ 11,5 cm nên dội về sớm. Nó bay qua phía trên bông hoa 6 cm và tới tận tường sau, nên số đo lớn hẳn. So sánh số đo với 40 cm là biết có cỏ hay không.\n\n'
-                    '**Tính độ cao lưỡi cắt.** Đáy lưỡi cao h = 1 + 2,51 × góc : 360. Muốn h khoảng 4,5 cm, cao hơn gốc 1 cm, thì góc = (4,5 − 1) : 2,51 × 360 ≈ **500°**.\n\n'
+                 'Xe có **cảm biến siêu âm** gắn ở độ cao **10,6 cm** và **lưỡi cắt** trước mũi. Lưỡi không tự chạy: xe tiến vào luống thì lưỡi đẩy ngọn cỏ rơi khỏi gốc. **Động cơ C** nâng lưỡi: góc 0° thì đáy lưỡi cách sàn **1 cm**, cứ quay **360°** lưỡi lên thêm **2,51 cm**. Lưỡi phải cao hơn gốc cây. Nên quay C tới góc nào?',
+        'nguyenLi': '**Cảm biến cao thì chỉ thấy vật cao.** Siêu âm phát ra một chùm sóng gần như nằm ngang, gặp vật thì dội về. Thời gian đi và về nhân với tốc độ âm thanh (khoảng 343 m/s) rồi chia đôi là khoảng cách. Ở độ cao 10,6 cm, chùm sóng gặp ngọn cỏ 11,5 cm nên dội về sớm. Nó bay qua phía trên bông hoa 6 cm và tới tận tường sau, nên số đo lớn hẳn.\n\n'
+                    '**Tính độ cao lưỡi cắt.** Lưỡi lên cao đều theo góc quay: góc tăng gấp đôi thì phần nâng thêm cũng gấp đôi. Nhớ cộng độ cao có sẵn lúc góc bằng 0. Lưỡi chỉ cần cao hơn gốc một chút, nên có nhiều góc dùng được.\n\n'
                     '**Vì sao ngọn rơi mà gốc đứng yên?** Lưỡi chỉ đẩy vào ngọn. Lực đẩy lớn hơn **ma sát** giữa ngọn và gốc nên ngọn trượt đi. Khi trọng tâm của ngọn ra ngoài mặt gốc, trọng lực làm nó đổ xuống.\n\n'
                     'Nói với học sinh: bạn giơ tay ngang trán rồi đi qua lớp. Tay chạm người lớn, còn em bé thì chui lọt bên dưới.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 14, 'moTa': 'Cắt ít nhất hai ngọn cỏ (14 điểm)'}],
@@ -139,10 +145,9 @@ def cat_co():
             {'moTa': 'Cắt đủ ba ngọn cỏ, hai bông hoa còn nguyên', 'dieuKien': du},
             {'moTa': 'Cắt đủ, hoa còn nguyên, có vòng lặp và khối nếu, tối đa 12 khối', 'dieuKien': du + [CAN_LAP, CAN_NEU, khoi_toi_da(12)]},
         ],
-        'goiY': goi_y('Bật "Hiện tia đo" và kéo xe tới trước từng luống. Số đo trước cỏ và trước hoa khác nhau thế nào?',
-                      'Lưỡi cao hơn gốc 3,5 cm một chút: quay động cơ C tới khoảng **500**. Cắt một luống: đi tới 27, lùi 27.',
-                      '**Nếu** khoảng cách < 40 thì mới đi tới 27 và lùi 27. Sang luống kế tiếp: quay phải 90, đi 30, quay trái 90.',
-                      'C tới 500; **lặp 5 lần** { **nếu** khoảng cách < 40 { đi 27, lùi 27 }, quay phải 90, đi 30, quay trái 90 }.'),
+        'goiY': ba_muc('Bật "Hiện tia đo" và kéo xe tới trước từng luống. Số đo trước cỏ và trước hoa khác nhau thế nào?',
+                       'Ở mỗi luống, xe hỏi một câu rồi chọn: cắt hay đi tiếp. Nó phải đứng ở đâu khi hỏi? Còn lưỡi cắt: lập bảng góc quay và độ cao lưỡi, rồi tìm độ cao vượt qua gốc mà vẫn chạm ngọn cỏ.',
+                       'Xe bỏ qua cỏ mà lại lao vào hoa? Có cỏ thì sóng dội về sớm hay muộn, số đo lớn hay nhỏ? Gốc cây cũng bị đẩy đi thì lưỡi còn thấp. Các luống sau bị lệch thì xem cắt xong xe đã lùi về đúng hàng chưa.'),
         'thoiGianToiDa': 120,
     }, {
         'tenXe': 'Xe cắt cỏ có lưỡi nâng hạ',
@@ -187,10 +192,10 @@ def cho_co_dai():
         'deBai': 'Ba cây **cỏ dại A, B, C** mọc trong vườn rau. Hãy chở chúng vào thùng ủ phân. **Thùng gần** được **9 điểm** một cây, **thùng xa** được **12 điểm** một cây.\n\n'
                  'Pin chỉ đủ cho xe đi tổng cộng **580 cm**, tính cả lúc lùi. Hãy tìm cách được ít nhất **33 điểm** mà không hết pin. Cây nào vào thùng nào, và chở cây nào trước?\n\n'
                  '**Số đo**: xe đứng ở lối đi giữa, vị trí **x = −60**. Cỏ dại A ở **−90**, B ở **−30**, C ở **30**. Thùng gần ở **−60**, thùng xa ở **90**. Cỏ dại và thùng ủ đều cách lối đi giữa **36 cm**. Thùng rộng 38 cm, nên thả lệch nhau vài xentimét cho hai cây khỏi đụng nhau.\n\n'
-                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.',
-        'nguyenLi': '**Lập bảng trước khi chạy.** Mỗi cây, dù vào thùng nào, cũng tốn một phần cố định: đi vào và lùi ra hai lần, 4 × 19 = 76 cm. Ba cây là 228 cm. Phần còn lại là đi dọc lối, bằng tổng các **khoảng cách trên trục số** |x₂ − x₁|.\n\n'
-                    '**Ba cây vào thùng xa** được 36 điểm nhưng cần khoảng 800 cm, quá pin. **Ba cây vào thùng gần** chỉ được 27 điểm. Muốn 33 điểm thì đúng một cây vào thùng gần: 9 + 12 + 12.\n\n'
-                    '**Cây nào vào thùng gần?** Cây A ở sát thùng gần và xa thùng xa nhất, nên cho A vào thùng gần lợi nhất. Đi −60 → −90 → −60 → −30 → 90 → 30 → 90 là 30 + 30 + 30 + 120 + 60 + 60 = 330 cm. Cộng 228 cm là **558 cm**. Đổi thứ tự hay đổi cây thì ít nhất cũng 618 cm, hết pin.\n\n'
+                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.',
+        'nguyenLi': '**Lập bảng trước khi chạy.** Mỗi chuyến có một phần cố định là các đoạn đi vào và lùi ra, giống nhau ở mọi cách chọn. Phần thay đổi là đi dọc lối, bằng tổng các **khoảng cách trên trục số** |x₂ − x₁|.\n\n'
+                    '**Hai đầu mút.** Tính trước hai cách cực đoan: tất cả vào thùng xa và tất cả vào thùng gần. Một cách nhiều điểm nhưng tốn pin, một cách tiết kiệm nhưng ít điểm. Cách cần tìm nằm ở giữa.\n\n'
+                    '**Thứ tự cũng quan trọng.** Cùng một cách chia cây, đổi thứ tự chở thì quãng đi không giữa hai chuyến cũng đổi. Hãy thử vài thứ tự rồi so với 580 cm.\n\n'
                     'Tìm cách tốt nhất khi tài nguyên có hạn gọi là bài toán **tối ưu**. Xe giao hàng ngày nào cũng giải bài này.\n\n'
                     'Nói với học sinh: bạn có 20 nghìn để mua quà vặt. Không mua món đắt nhất cho cả ba lần được, nên phải chọn lần nào mua món rẻ.',
         'mucTieu': [dict(diem(27), moTa='Chở cả ba cây cỏ dại vào thùng ủ (27 điểm)')],
@@ -199,10 +204,9 @@ def cho_co_dai():
             {'moTa': 'Được ít nhất 33 điểm', 'dieuKien': [diem(33)]},
             {'moTa': 'Được ít nhất 33 điểm và đi không quá 580 cm', 'dieuKien': [diem(33), {'loai': 'quangDuongToiDa', 'cm': 580}]},
         ],
-        'goiY': goi_y('Vẽ trục số từ −90 đến 90, ghi A, B, C và hai thùng lên đó. Cây nào ở gần thùng gần nhất?',
-                      'Lấy một cây: đứng thẳng cột, đi 19, hạ lồng, lùi 19. Thả: quay phải 180, đi 19, giơ lồng, lùi 19, quay phải 180.',
-                      'Khối **tới (nơi)**: quay phải 90, đi **nơi − x**, quay trái 90, đặt x = nơi. Số âm thì xe tự lùi. Khối **chở (cỏ, thùng)** gọi khối tới hai lần.',
-                      'Chở A vào thùng gần trước, rồi B, rồi C vào thùng xa: chở (−90, −60), chở (−30, 81), chở (30, 93).'),
+        'goiY': ba_muc('Chở **một cây** trước. Xe đứng ở −60, cây A ở −90: đi bao xa, về phía nào của xe? Cây nằm bên nào của lối đi, thùng nằm bên nào? Cây chui vào lồng được khi lồng ở trên cao hay dưới thấp?',
+                       'Vẽ trục số, ghi A, B, C và hai thùng lên đó. Muốn đủ điểm thì mấy cây phải vào thùng xa? Lập bảng: mỗi cách chọn một dòng, cộng quãng đường của từng chuyến. Đừng quên đoạn đi không từ thùng về cây kế tiếp.',
+                       'Xe hết pin giữa chừng? So quãng thật với bảng của bạn xem thiếu đoạn nào, thường là đoạn vào và lùi ra ở mỗi cây, mỗi thùng. Cây thứ hai đẩy cây thứ nhất ra khỏi thùng thì xem hai cây có bị thả đúng một chỗ không.'),
         'thoiGianToiDa': 200,
     }, {
         'tenXe': 'Xe chở cỏ có lồng trên cánh tay', 'giaiThichXe': 'Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C nâng hạ. Con quay giúp quay đúng 90° và 180°.',
@@ -244,10 +248,10 @@ def tram_bom():
         'hienTiaDo': False, 'soDo': ['quangDuong', 'thoiGian'],
         'deBai': 'Vườn hết nước vì ba trạm bơm đang tắt. Mỗi trạm có một **trụ công tắc** màu đen, mặt **xanh lá** quay về phía xe. Hãy **đẩy đổ** trụ ra phía sau để mặt xanh lá ngửa lên trên, máy bơm sẽ chạy.\n\n'
                  'Trụ phải **lật** nằm xuống bệ, không phải trượt đi. Đừng đẩy nó đụng vào **hàng rào trắng** phía sau.\n\n'
-                 '**Số đo**: trụ cao **10 cm**, đáy vuông cạnh **6 cm**. Ba trụ cách nhau **40 cm**. Từ chỗ xe đứng tới tâm trụ là **40 cm**.\n\n'
+                 '**Số đo**: trụ cao **10 cm**, đáy vuông cạnh **6 cm**. Ba trụ cách nhau **40 cm**. Từ trục bánh xe tới tâm trụ là **40 cm**, còn đầu đẩy nhô ra phía trước nên chạm trụ sớm hơn. Trụ đã lật mà xe còn tiến nhiều thì trụ bị đẩy ra khỏi bệ.\n\n'
                  'Trước mũi xe có một **đầu đẩy** nâng hạ bằng **động cơ C**: góc **0** là thấp nhất (gần sàn), góc **850** là cao nhất (khoảng 7 cm). Hãy thử đẩy thấp và đẩy cao, xem trụ làm gì khác nhau.',
         'nguyenLi': '**Trượt hay lật?** Khi đẩy, có hai việc tranh nhau. Muốn **trượt**, lực đẩy phải thắng ma sát: F = μP. Muốn **lật** quanh cạnh đáy phía sau, **mô-men** của lực đẩy phải thắng mô-men của trọng lực: F × h = P × 3 (3 cm là nửa đáy). Việc nào cần lực nhỏ hơn thì xảy ra trước.\n\n'
-                    'Suy ra trụ lật khi độ cao đẩy **h > 3 : μ**. Với hệ số ma sát μ khoảng 0,8 thì h phải hơn khoảng **3,8 cm**. Đẩy ở 7 cm thì trụ lật, đẩy sát sàn thì trụ chỉ trượt.\n\n'
+                    'Suy ra trụ lật khi độ cao đẩy **h > 3 : μ**. Hệ số ma sát μ ở đây khoảng 0,8. Hãy tính xem phải đẩy cao hơn bao nhiêu, rồi so với độ cao của đầu đẩy ở hai góc ghi trong đề.\n\n'
                     '**Khi nào nó tự đổ nốt?** Lúc nghiêng, trọng tâm bị nâng lên dần. Khi trọng tâm vượt qua phía trên cạnh đáy, trọng lực đổi vai: đang giữ trụ đứng thì quay sang kéo nó đổ. Từ đó không cần đẩy nữa.\n\n'
                     'Khung bài chấm "đã lật" bằng đúng ý đó: nó đo xem tâm trụ có vồng lên ít nhất 0,5 cm trước khi nằm xuống không. Trụ trượt thì tâm không lên cao.\n\n'
                     'Nói với học sinh: muốn đẩy đổ một chồng sách thì đẩy ở quyển trên cùng. Đẩy quyển dưới cùng thì cả chồng chỉ trượt trên bàn.',
@@ -257,10 +261,9 @@ def tram_bom():
             {'moTa': 'Lật đủ ba trụ, hàng rào còn nguyên chỗ', 'dieuKien': du + [{'loai': 'vatTheConNguyen', 'vatThe': [3, 4, 5]}]},
             {'moTa': 'Lật đủ ba trụ, có vòng lặp, tối đa 8 khối', 'dieuKien': du + [CAN_LAP, khoi_toi_da(8)]},
         ],
-        'goiY': goi_y('Để góc C bằng 0 rồi đẩy thử một trụ. Nó đổ hay chỉ trượt? Bạn sẽ đẩy một cái tủ cao ở chỗ nào để nó đổ?',
-                      'Quay động cơ C tới **850** trước khi đi. Đầu đẩy nằm trước trục bánh khoảng 16 cm, nên đi hơn 21 cm mới chạm trụ.',
-                      'Đẩy một trụ: đi tới **28**, lùi 28. Sang trụ kế: quay phải 90, đi 40, quay trái 90.',
-                      'C tới 850; **lặp 3 lần** { đi tới 28, lùi 28, quay phải 90, đi 40, quay trái 90 }.'),
+        'goiY': ba_muc('Để góc C bằng 0 rồi đẩy thử một trụ. Nó đổ hay chỉ trượt? Bạn sẽ đẩy một cái tủ cao ở chỗ nào để nó đổ?',
+                       'Dựng hộp sữa lên bàn, lấy một ngón tay đẩy ở sát đáy rồi đẩy ở gần đỉnh. Chỗ đẩy nào làm hộp đổ? Robot đổi chỗ đẩy bằng cách nào, và phải đổi trước hay sau khi chạm trụ?',
+                       'Trụ đổ rồi mà chưa được tính, hoặc đụng hàng rào? Xe đẩy quá sâu. Trụ chưa đổ hẳn thì tiến thêm một chút. Trụ thứ hai bị lệch thì xem sau trụ thứ nhất xe đã trở về đúng hàng, đúng hướng chưa.'),
         'thoiGianToiDa': 100,
     }, {
         'tenXe': 'Xe thợ bơm có đầu đẩy nâng hạ', 'giaiThichXe': 'Thanh trượt ở mũi mang đầu đẩy bằng thép, động cơ C đưa lên xuống nên chọn được độ cao đẩy. Con quay giúp quay đúng 90°.',
@@ -322,11 +325,11 @@ def danh_dau():
         'deBai': 'Nhà máy gặp nạn, có **hai người** kẹt trong bốn phòng. Đội cứu hộ ở ngoài cần biết họ ở phòng nào. Hãy tìm hai người, rồi đặt **hai thẻ vàng** vào đúng ô trên **bản đồ**. Mỗi thẻ đúng ô được **19 điểm**.\n\n'
                  'Mỗi lần bấm Chạy, hai người lại ở **phòng khác**.\n\n'
                  '**Số đo**: gọi chỗ xe xuất phát là **x = 0**, mũi xe hướng theo chiều x tăng. Phòng 0, 1, 2, 3 ở **x = 0, 40, 80, 120**. Bản đồ vẽ theo **tỉ lệ 1 : 2**, nên các ô của nó ở **x = 0, 20, 40, 60**. Hai thẻ vàng ở **x = 90** và **x = 115**. Hàng bản đồ và thẻ cách hành lang **50 cm** về bên phải xe.\n\n'
-                 '**Siêu âm** gắn bên trái xe, nhìn thẳng vào phòng. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.',
-        'nguyenLi': '**Tỉ lệ bản đồ là phép nhân.** Tỉ lệ 1 : 2 nghĩa là 1 cm trên bản đồ ứng với 2 cm ngoài thật. Người ở x = 80 thì thẻ đặt ở 80 : 2 = 40. Một phép chia dùng cho mọi phòng, không cần bốn khối "nếu". Hai đại lượng này **tỉ lệ thuận**.\n\n'
-                    '**Siêu âm nhận ra người thế nào?** Phòng trống thì sóng bay tới tận tường sau, số đo khoảng 60 cm. Có người thì sóng dội về sớm, số đo khoảng 30 cm. Chọn ngưỡng ở giữa, 45 cm, là chắc nhất.\n\n'
-                    '**Ghi trước, làm sau.** Xe đi hết bốn phòng và ghi vị trí có người vào một **danh sách**. Sau đó vòng lặp lấy từng mục ra để đặt thẻ. Tách "đo" khỏi "hành động" làm chương trình dễ sửa, và có ba người thì cũng không phải viết lại.\n\n'
-                    '**Độ dời có dấu.** Khối "tới" đi một đoạn nơi − x. Kết quả âm thì xe lùi, nên không cần quay đầu.\n\n'
+                 '**Siêu âm** gắn bên trái xe, nhìn thẳng vào phòng. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.',
+        'nguyenLi': '**Tỉ lệ bản đồ là phép nhân.** Tỉ lệ 1 : 2 nghĩa là 1 cm trên bản đồ ứng với 2 cm ngoài thật. Hai đại lượng này **tỉ lệ thuận**, nên một phép tính dùng được cho mọi phòng.\n\n'
+                    '**Siêu âm nhận ra người thế nào?** Phòng trống thì sóng bay tới tận tường sau, số đo lớn. Có người thì sóng dội về sớm, số đo nhỏ hẳn. Chọn ngưỡng ở khoảng giữa hai số đó là chắc nhất.\n\n'
+                    '**Ghi trước, làm sau.** Xe đi hết bốn phòng và ghi lại chỗ có người, rồi mới đi đặt thẻ. Tách "đo" khỏi "hành động" làm chương trình dễ sửa, và có ba người thì cũng không phải viết lại.\n\n'
+                    '**Độ dời có dấu.** Độ dời bằng chỗ cần tới trừ chỗ đang đứng. Kết quả âm thì xe lùi, nên không cần quay đầu.\n\n'
                     'Nói với học sinh: bạn vẽ sơ đồ lớp trên giấy, 1 cm trên giấy là 1 m ngoài lớp. Bàn cách cửa 4 m thì chấm bút cách cửa 4 cm.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 19, 'moTa': 'Đánh dấu đúng ít nhất một người (19 điểm)'}],
         'sao': [
@@ -335,10 +338,9 @@ def danh_dau():
             {'moTa': 'Đúng cả hai, có vòng lặp và danh sách, trong 120 giây',
              'dieuKien': du + [CAN_LAP, W.can(['lists_create_with', 'lists_setIndex'], 'danh sách', 'a list'), {'loai': 'thoiGianDuoi', 'giay': 120}]},
         ],
-        'goiY': goi_y('Chạy xe dọc hành lang và nhìn số đo siêu âm. Trước phòng có người và phòng trống, số đo khác nhau bao nhiêu?',
-                      'Tạo **danh sách trống**. Lặp 4 lần: nếu khoảng cách < 45 thì thêm x vào danh sách, rồi đi tiếp 40 và tăng x thêm 40.',
-                      'Lấy thẻ: tới x = 90, quay phải 90, đi 33, hạ lồng, lùi 33, quay trái 90. Đặt thẻ cũng vậy nhưng ở cột **p : 2** và giơ lồng ở cuối.',
-                      'Khối **tới (nơi)**: đi **nơi − x**, đặt x = nơi. **Với mỗi p trong danh sách**: tới (thẻ), lấy, tới (p : 2), đặt, tăng thẻ thêm 25.'),
+        'goiY': ba_muc('Chạy xe dọc hành lang và nhìn số đo siêu âm. Trước phòng có người và phòng trống, số đo khác nhau bao nhiêu? Thẻ vàng mới là vật phải chở, còn người thì để yên. Thẻ nằm bên nào của xe?',
+                       'Đội cứu hộ đi hết bốn phòng rồi mới dán thẻ lên bản đồ. Đi qua mỗi phòng, họ ghi gì vào sổ, và chỉ ghi khi nào? Con số ghi trong sổ và chỗ dán thẻ trên bản đồ liên hệ với nhau thế nào?',
+                       'Thẻ vào nhầm ô? Lấy vị trí thật của người, đổi theo tỉ lệ bản đồ trên giấy, rồi so với chỗ xe dừng. Lấy thẻ thứ hai mà không có gì thì xem xe có quay lại đúng chỗ thẻ thứ nhất không. Xe đi sai hẳn thì xem nó có ghi lại chỗ đứng sau mỗi lần đi.'),
         'thoiGianToiDa': 180,
     }, {
         'tenXe': 'Xe trinh sát có siêu âm bên trái và lồng',
@@ -385,9 +387,9 @@ def dap_lua():
         'deBai': 'Nhà máy có **hai phòng cháy** (cột **đỏ**), một phòng có **người** (cột **vàng**), một phòng trống. Hãy đưa **một bình nước** vào **mỗi phòng cháy**. Đúng phòng được **15 điểm**, đưa nước vào phòng không cháy bị **trừ 3 điểm**.\n\n'
                  'Mỗi lần bấm Chạy, đám cháy ở **phòng khác**. Dập xong đám thứ hai thì **dừng**, không đi xem các phòng còn lại.\n\n'
                  '**Số đo**: bốn phòng cách nhau **40 cm**, xe đứng ở hành lang trước phòng 1. Cột lửa cách hành lang **52 cm** về phía trước. Đối diện mỗi phòng có một bình nước, cách hành lang **36 cm** về phía sau.\n\n'
-                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay thấy rõ vật khi vật cách trục bánh **26 cm**.',
-        'nguyenLi': '**Tìm kiếm tuần tự.** Xem lần lượt từng phòng, gặp phòng cháy thì xử lí. Biết trước có đúng hai đám cháy, nên đếm tới 2 là dừng được. Vòng lặp "**lặp cho đến khi**" hợp hơn "lặp 4 lần": may thì xong sau hai phòng, xui mới phải xem cả bốn.\n\n'
-                    '**Nhìn rồi nhớ.** Cảm biến chỉ thấy màu khi xe đang ở gần cột lửa. Lùi ra lấy nước là không thấy nữa. Vì vậy phải cất kết quả vào **biến** ngay lúc nhìn thấy, rồi mới quyết định.\n\n'
+                 'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay thấy rõ vật khi vật cách trục bánh **26 cm**. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.',
+        'nguyenLi': '**Tìm kiếm tuần tự.** Xem lần lượt từng phòng, gặp phòng cháy thì xử lí. Biết trước có đúng hai đám cháy, nên đủ hai là dừng được. May thì xong sau hai phòng, xui mới phải xem cả bốn. Số phòng phải xem không biết trước, chỉ biết khi nào thì đủ.\n\n'
+                    '**Nhìn rồi nhớ.** Cảm biến chỉ thấy màu khi xe đang ở gần cột lửa. Lùi ra lấy nước là không thấy nữa. Vì vậy điều vừa thấy phải được ghi nhớ ngay lúc đó, rồi mới quyết định.\n\n'
                     '**Nước dập lửa thế nào?** Lửa cần ba thứ: chất cháy, khí oxygen và nhiệt độ đủ cao. Nước hoá hơi thu rất nhiều nhiệt, khoảng 2,3 triệu jun cho mỗi kilôgam, nên vật cháy nguội xuống dưới nhiệt độ cháy. Hơi nước còn đẩy bớt không khí ra xa. Cháy xăng dầu hoặc cháy điện thì **không** được dùng nước.\n\n'
                     'Nói với học sinh: bạn mất hai chiếc bút trong bốn ngăn kéo. Tìm đủ hai chiếc rồi thì không cần mở ngăn còn lại.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 12, 'moTa': 'Dập được ít nhất một đám cháy (12 điểm trở lên)'}],
@@ -397,10 +399,9 @@ def dap_lua():
             {'moTa': 'Dập cả hai, không đụng cột lửa và người, dùng khối "lặp cho đến khi"',
              'dieuKien': du + [{'loai': 'vatTheConNguyen', 'vatThe': [9, 10, 11]}, W.can(['controls_whileUntil'], 'lặp cho đến khi', 'repeat until')]},
         ],
-        'goiY': goi_y('Làm với phòng 1 trước: đi tới gần, đọc màu, lùi về. Lùi về rồi thì làm sao nhớ là phòng đó có cháy?',
-                      'Đi 26, **nếu** thấy màu đỏ thì đặt biến **cháy** = 1, lùi 26. Nhớ đặt cháy = 0 trước khi nhìn phòng mới.',
-                      'Lấy nước: quay phải 180, đi 19, hạ lồng, lùi 19. Dập lửa: quay phải 180, đi 18, giơ lồng, lùi 18, tăng **đã dập** thêm 1.',
-                      '**Lặp cho đến khi đã dập = 2** { nhìn phòng; nếu cháy = 1 thì lấy nước và dập; quay phải 90, đi 40, quay trái 90 }.'),
+        'goiY': ba_muc('Làm **một phòng** trước. Lúc xuất phát xe nhìn vào phòng 1, nhưng cột lửa còn quá xa để thấy màu: xe phải đứng ở đâu mới nhìn rõ? Bình nước ở phía ngược lại, vậy nhìn xong thì xe làm gì?',
+                       'Xe cần nhớ hai điều khác nhau: **phòng này** có cháy không, và **đã dập** được mấy đám. Quay lưng đi lấy nước thì xe không còn thấy phòng nữa, nên phải nhớ. Điều nào phải xoá đi khi sang phòng mới, điều nào phải giữ?',
+                       'Bình nước không đi theo xe? Xem lồng ở đâu lúc tiến vào bình. Phòng trống cũng bị đưa nước vào thì xem xe có còn nhớ kết quả của phòng trước không. Bình đụng cột lửa thì nhớ rằng bình ở trước trục bánh.'),
         'thoiGianToiDa': 200,
     }, {
         'tenXe': 'Xe chữa cháy: lồng và cảm biến màu',
