@@ -1,21 +1,26 @@
-// Sân Robot Ảo – mục "Khối cần dùng" trên khung đề bài: các khối di chuyển, cảm biến và thiết bị mà bài
-// cần, để rời từng khối với số mặc định (không phải lời giải). Học sinh kéo khối sang vùng lập trình,
+// Sân Robot Ảo – mục "Khối cần dùng" trên khung đề bài: các khối di chuyển, cảm biến, thiết bị, điều
+// khiển và biến mà bài cần, để rời từng khối với số mặc định (không phải lời giải). Học sinh kéo khối sang vùng lập trình,
 // hoặc bấm vào khối để thêm.
 // Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
 //
 // Danh sách lấy tự động từ chương trình mẫu của bài (code-mau/<mã-bài>.json) nên bài mới không phải khai báo
-// gì thêm. Khối điều khiển, phép toán, biến không nêu ra: học sinh tự nghĩ cách ghép.
+// gì thêm. Phép toán, so sánh và danh sách không nêu ra: học sinh tự nghĩ cách ghép.
 (function() {
-  // Màu khối (style) → nhóm trong mục. Khối kiểu khác (điều khiển, biến…) thì bỏ qua.
-  const NHOM = [
-    { ten: ['Di chuyển', 'Movement'], style: ['sra_chuyen_dong'] },
-    { ten: ['Cảm biến', 'Sensors'], style: ['sra_cam_bien'] },
-    { ten: ['Thiết bị trên xe', 'Devices on the car'], style: ['sra_dong_co', 'sra_but_ve', 'sra_am_thanh'] },
-  ];
   // Khối chạy bánh xe nằm ở nhóm Động cơ của bảng khối, nhưng với học sinh đó là khối di chuyển
   const LA_DI_CHUYEN = ['sra_quay_banh', 'sra_chay_banh', 'sra_chay_4_banh'];
-  // Cùng loại khối nhưng khác các ô này thì hiện thành hai khối (đi tới / đi lùi, động cơ cổng C / cổng D)
-  const O_PHAN_BIET = ['HUONG', 'VIEC', 'port'];
+  const DIEU_KHIEN = ['sleep', 'wait_until', 'controls_repeat_ext', 'sra_lap_mai', 'controls_whileUntil', 'controls_if'];
+  const BIEN = ['variables_set', 'math_change', 'variables_get'];
+  // Màu khối (style) hoặc loại khối → nhóm trong mục. Khối không thuộc nhóm nào thì bỏ qua.
+  const NHOM = [
+    { ten: ['Di chuyển', 'Movement'], style: ['sra_chuyen_dong'], loai: LA_DI_CHUYEN },
+    { ten: ['Cảm biến', 'Sensors'], style: ['sra_cam_bien'] },
+    { ten: ['Thiết bị trên xe', 'Devices on the car'], style: ['sra_dong_co', 'sra_but_ve', 'sra_am_thanh'] },
+    { ten: ['Điều khiển', 'Control'], style: [], loai: DIEU_KHIEN },
+    { ten: ['Biến', 'Variables'], style: [], loai: BIEN },
+  ];
+  // Cùng loại khối nhưng khác các ô này thì hiện thành hai khối (đi tới / đi lùi, động cơ cổng C / cổng D,
+  // lặp cho đến khi / lặp khi)
+  const O_PHAN_BIET = ['HUONG', 'VIEC', 'port', 'MODE'];
   const TI_LE = 0.72;
   const RONG_TOI_DA = 285;      // px, bề rộng của khung đề bài
 
@@ -23,10 +28,31 @@
     return Array.from(khoi.children).find((c) => c.tagName == 'field' && c.getAttribute('name') == ten);
   }
 
+  function coNeuKhong(khoi) {
+    return Array.from(khoi.children).some((c) => c.tagName.toLowerCase() == 'mutation' && c.getAttribute('else') == '1');
+  }
+
+  // Khối biến dùng một tên chung, không lộ tên biến trong chương trình mẫu
+  function taoXmlBien(loai) {
+    const so = (ten, n) => '<value name="' + ten + '"><shadow type="math_number"><field name="NUM">' + n + '</field></shadow></value>';
+    let vao = { variables_set: so('VALUE', 0), math_change: so('DELTA', 1) }[loai] || '';
+    return Blockly.utils.xml.textToDom('<xml><block type="' + loai + '"><field name="VAR">' + Blockly.Msg.VARIABLES_DEFAULT_NAME +
+      '</field>' + vao + '</block></xml>').firstElementChild;
+  }
+
+  // Khối biến chỉ để tạo hoặc gọi một danh sách thì không nêu
+  function laDanhSach(k) {
+    let cha = k.parentNode;
+    if (k.getAttribute('type') == 'variables_get') return cha.tagName == 'value' && cha.getAttribute('name') == 'LIST';
+    return k.getAttribute('type') == 'variables_set' && !!k.querySelector(':scope > value > block[type^="lists_create"], :scope > value > block[type="lists_repeat"]');
+  }
+
   // Khối lấy từ bảng khối (có sẵn số mặc định), ô phân biệt đặt theo chương trình mẫu
   function taoXml(khoiMau, cacBang) {
     let loai = khoiMau.getAttribute('type'), goc = null;
-    for (let bang of cacBang) goc = goc || bang.querySelector('category > block[type="' + loai + '"]');
+    if (BIEN.includes(loai)) return taoXmlBien(loai);
+    for (let bang of cacBang) goc = goc || Array.from(bang.querySelectorAll('category > block[type="' + loai + '"]'))
+      .find((b) => loai != 'controls_if' || coNeuKhong(b) == coNeuKhong(khoiMau));
     let xml = goc ? goc.cloneNode(true) : Blockly.utils.xml.createElement('block');
     xml.setAttribute('type', loai);
     O_PHAN_BIET.forEach(function(ten) {
@@ -57,8 +83,9 @@
     let cacBang = [sanRobotAo.toolboxCoBan(true), blockly.toolboxXml];
     let daCo = {}, ds = [];
     Blockly.utils.xml.textToDom(chuoiXml).querySelectorAll('block').forEach(function(k) {
+      if (laDanhSach(k)) return;
       k = doiNamCham(k);
-      let khoa = [k.getAttribute('type')].concat(O_PHAN_BIET.map((t) => (oCua(k, t) || {}).textContent || '')).join('|');
+      let khoa = [k.getAttribute('type'), coNeuKhong(k)].concat(O_PHAN_BIET.map((t) => (oCua(k, t) || {}).textContent || '')).join('|');
       if (daCo[khoa]) return;
       daCo[khoa] = true;
       ds.push(taoXml(k, cacBang));
@@ -80,7 +107,7 @@
   // Vẽ khối trong vùng lập trình rồi chép hình ra, xong bỏ khối đi. Không báo sự kiện nào nên chương trình
   // của học sinh và lịch sử hoàn tác giữ nguyên.
   function veHinh(xml) {
-    let ws = blockly.displayedWorkspace, khoi;
+    let ws = blockly.displayedWorkspace, khoi, bienCu = ws.getAllVariables().map((b) => b.getId());
     Blockly.Events.disable();
     try {
       khoi = Blockly.Xml.domToBlock(xml, ws);
@@ -95,6 +122,7 @@
       return { g: g, rong: kt.width, cao: kt.height, style: khoi.getStyleName(), chu: chu, coDau: !!khoi.outputConnection };
     } finally {
       if (khoi) khoi.dispose(false);
+      ws.getAllVariables().filter((b) => !bienCu.includes(b.getId())).forEach((b) => ws.deleteVariableById(b.getId()));
       Blockly.Events.enable();
     }
   }
@@ -212,10 +240,10 @@
         '<p class="sra-nho">' + sraT('Kéo khối sang vùng lập trình, hoặc bấm vào khối để thêm. Số trong khối là số mặc định, bạn tự sửa cho đúng bài.',
           'Drag a block to the coding area, or click it to add it. The numbers are defaults: change them to fit the lesson.') + '</p>';
       let khoi = dsKhoi(chuoiXml).map(function(xml) { return { xml: xml, hinh: veHinh(xml) }; });
-      NHOM.forEach(function(n, i) {
+      NHOM.forEach(function(n) {
         let ds = khoi.filter(function(k) {
-          let diChuyen = LA_DI_CHUYEN.includes(k.xml.getAttribute('type'));
-          return diChuyen ? i == 0 : n.style.includes(k.hinh.style);
+          let theoLoai = NHOM.find((m) => m.loai && m.loai.includes(k.xml.getAttribute('type')));
+          return theoLoai ? theoLoai == n : n.style.includes(k.hinh.style);
         });
         if (!ds.length) return;
         let h = document.createElement('h3');

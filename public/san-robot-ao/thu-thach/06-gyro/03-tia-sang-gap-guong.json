@@ -565,8 +565,8 @@
       "an": true
     }
   },
-  "deBai": "Mặt sân là hình vẽ một **gương phẳng** nhìn từ trên xuống. Đèn ở bên phải chiếu một **tia sáng đỏ** tới gương. Robot đứng đúng **điểm tới**, chỗ tia sáng chạm gương, mũi nhìn dọc theo **pháp tuyến** (đường đứt nét vuông góc với gương).\n\nRobot hãy đóng vai tia sáng: đi theo **tia phản xạ** một đoạn **100 cm** để tới **tấm pin mặt trời** màu xanh.\n\nMỗi lần bấm Chạy, đèn chiếu từ một **góc khác**. Vì vậy robot phải tự **đo góc tới** rồi mới tính được hướng đi. Dưới mũi xe có mắt nhìn màu, và khối **góc quay** cho biết robot đã quay bao nhiêu độ từ lúc xuất phát.",
-  "nguyenLi": "**Định luật phản xạ ánh sáng**: tia phản xạ nằm trong mặt phẳng chứa tia tới và pháp tuyến, và **góc phản xạ bằng góc tới**, i′ = i. Cả hai góc đều đo từ **pháp tuyến**, không đo từ mặt gương.\n\nRobot bắt đầu ở hướng pháp tuyến, tức là 0°. Nó quay phải cho tới khi thấy tia đỏ, lúc đó góc quay chính là **góc tới i**. Từ tia tới, quay trái i độ thì về lại pháp tuyến, quay thêm i độ nữa thì tới tia phản xạ. Tổng cộng phải quay trái **2 × i**.\n\nVì sao hai góc bằng nhau? Theo **nguyên lí Fermat**, ánh sáng đi theo đường mất ít thời gian nhất. Trong mọi đường từ đèn chạm gương rồi tới tấm pin, đường có hai góc bằng nhau là **ngắn nhất**.\n\nXe đang quay thì không dừng ngay được, nên góc đo hơi lớn hơn thật. Quay càng chậm thì phần trễ này càng nhỏ. Lệch 1° ở gương thành lệch khoảng 1,7 cm sau 100 cm.\n\nNói với học sinh: ném quả bóng xiên xuống sàn, bóng nảy lên ở phía bên kia và cũng xiên như vậy. Ném gần thẳng đứng thì nảy gần thẳng đứng, ném xiên nhiều thì nảy xiên nhiều.",
+  "deBai": "Mặt sân là hình vẽ một **gương phẳng** nhìn từ trên xuống. Đèn ở bên phải chiếu một **tia sáng đỏ** tới gương. Robot đứng đúng **điểm tới**, chỗ tia sáng chạm gương, mũi nhìn dọc theo **pháp tuyến** (đường đứt nét vuông góc với gương).\n\nRobot hãy đóng vai tia sáng: đi theo **tia phản xạ** một đoạn **100 cm** để tới **tấm pin mặt trời** màu xanh.\n\nMỗi lần bấm Chạy, đèn chiếu từ một **góc khác**. Vì vậy robot phải tự **đo góc tới** (góc giữa tia sáng đỏ và pháp tuyến) rồi mới tính được hướng đi. Dưới mũi xe có mắt nhìn màu (khối ghi sẵn màu đen, bạn phải đổi sang màu của tia sáng), và khối **góc quay** cho biết robot đã quay bao nhiêu độ từ lúc xuất phát.",
+  "nguyenLi": "**Định luật phản xạ ánh sáng**: tia phản xạ nằm trong mặt phẳng chứa tia tới và pháp tuyến, và **góc phản xạ bằng góc tới**, i′ = i. Cả hai góc đều đo từ **pháp tuyến**, không đo từ mặt gương.\n\nRobot bắt đầu ở hướng pháp tuyến, tức là 0°. Vì vậy khi mũi xe chỉ dọc theo tia tới, góc quay đo được chính là **góc tới i**. Tia phản xạ nằm ở phía bên kia pháp tuyến và cũng cách pháp tuyến đúng i độ.\n\nVì sao hai góc bằng nhau? Theo **nguyên lí Fermat**, ánh sáng đi theo đường mất ít thời gian nhất. Trong mọi đường từ đèn chạm gương rồi tới tấm pin, đường có hai góc bằng nhau là **ngắn nhất**.\n\nXe đang quay thì không dừng ngay được, nên góc đo hơi lớn hơn thật. Quay càng chậm thì phần trễ này càng nhỏ. Lệch 1° ở gương thành lệch khoảng 1,7 cm sau 100 cm.\n\nNói với học sinh: ném quả bóng xiên xuống sàn, bóng nảy lên ở phía bên kia và cũng xiên như vậy. Ném gần thẳng đứng thì nảy gần thẳng đứng, ném xiên nhiều thì nảy xiên nhiều.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -598,14 +598,14 @@
     }
   ],
   "goiY": [
-    "Nhìn thước đo góc trên sân: tia tới nằm ở vạch bao nhiêu độ? Tia phản xạ phải nằm ở vạch nào phía bên kia pháp tuyến?",
+    "Vẽ một đường thẳng đứng trên giấy (đường đứt nét trước mũi xe), vẽ thêm một tia xiên bên phải, rồi gấp giấy theo đường thẳng đứng. Tia xiên in sang bên trái ở đâu? Tia sáng bật khỏi gương cũng đối xứng như vậy: nó nằm bên nào của đường đứt nét?",
     {
-      "noiDung": "Cho robot **quay phải mãi** thật chậm, **chờ đến khi** thấy màu đỏ thì dừng. Lúc này khối **góc quay** đang cho biết góc tới i. Từ đây về pháp tuyến phải quay bao nhiêu, rồi quay thêm bao nhiêu nữa?",
-      "moSauLanThu": 1
+      "noiDung": "Lúc xuất phát, tia đỏ nằm bên nào của mũi xe, xoay bên nào thì gặp nó sớm nhất? Robot biết mình đang nhìn dọc tia đỏ nhờ mắt màu, vậy lúc đó con quay cho bạn biết góc nào? Đang đứng ở hướng tia tới, muốn sang hướng tia phản xạ thì phải đi qua pháp tuyến. Mỗi bên pháp tuyến rộng bao nhiêu?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 7 khối: đặt tốc độ 15; quay phải mãi; chờ đến khi thấy đỏ; dừng; đặt tốc độ 50; quay trái **(góc quay × 2)**; đi tới 100 cm.",
-      "moSauLanThu": 2
+      "noiDung": "Xe đi dọc đường đứt nét: nó mới chỉ quay về tới pháp tuyến. Xe quay hoài không dừng: xem lại mắt đang tìm màu gì. Xe tới gần tấm pin mà lệch: xe đang quay thì không dừng ngay được nên góc đo bị thừa, quay thế nào thì phần thừa nhỏ lại?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

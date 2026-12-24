@@ -75,9 +75,9 @@
       ]
     }
   },
-  "maBatDau": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"when_started\" x=\"60\" y=\"40\" deletable=\"false\"><data>Main</data><next><block type=\"comment\"><field name=\"comment\">Đếm vòng bánh: quay 90° thì mỗi bánh lăn 1/4 vòng tròn đường kính 16 cm = 12,6 cm = 0,63 vòng bánh</field><next><block type=\"move_tank_for\"><field name=\"units\">PERCENT</field><field name=\"units2\">ROTATIONS</field><value name=\"left\"><shadow type=\"math_number\"><field name=\"NUM\">50</field></shadow></value><value name=\"right\"><shadow type=\"math_number\"><field name=\"NUM\">-50</field></shadow></value><value name=\"duration\"><shadow type=\"math_number\"><field name=\"NUM\">0.63</field></shadow></value></block></next></block></next></block></xml>",
-  "deBai": "Hôm nay sân bị **đóng băng**, bánh xe rất dễ trượt. Robot ở ô **B4** phải quay phải để **nhìn thẳng vào lá cờ đỏ ở H4** (đúng 90°, theo vạch vàng), rồi đứng yên.\n\nChương trình có sẵn tính góc quay bằng cách **đếm vòng bánh**. Chạy thử xem robot có quay đúng 90° không.\n\nSau đó viết lại chương trình dùng **con quay (gyro)**: cho robot **quay phải mãi**, **chờ đến khi góc quay** đủ lớn, rồi **dừng lại**. Khối \"quay phải … độ\" bị khóa trong bài này.",
-  "nguyenLi": "**Đếm vòng bánh** chỉ biết bánh xe đã quay bao nhiêu, không biết thân robot đã quay bao nhiêu. Trên sân trơn, bánh **trượt**: bánh quay đủ 0,63 vòng mà thân robot quay chưa tới 90°.\n\n**Con quay (gyro)** gắn trên thân robot, đo **tốc độ quay** của thân (bao nhiêu độ mỗi giây). Máy tính trong robot **cộng dồn** tốc độ đó theo thời gian để ra **góc đã quay**: quay 30°/giây trong 3 giây là 90°. Bánh trượt hay không, gyro vẫn đo đúng chuyển động của thân.\n\nNhưng gyro không làm robot dừng ngay được: khi lệnh \"dừng lại\" chạy, robot còn đang quay nên **trôi thêm** vì **quán tính**, trên sân trơn trôi càng xa. Quay chậm lại, hoặc ra lệnh dừng sớm hơn một chút, thì trôi ít.\n\nNói với học sinh: đếm bước chân giống đếm vòng bánh, đi trên băng thì bước nhiều mà không tới. Gyro giống tai trong của bạn: nhắm mắt xoay người, bạn vẫn biết mình đã xoay bao nhiêu.",
+  "maBatDau": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"when_started\" x=\"60\" y=\"40\" deletable=\"false\"><data>Main</data><next><block type=\"comment\"><field name=\"comment\">Đếm vòng bánh: quay 90° thì mỗi bánh lăn 1/4 vòng tròn đường kính 11,4 cm = 9 cm = 0,45 vòng bánh</field><next><block type=\"move_tank_for\"><field name=\"units\">PERCENT</field><field name=\"units2\">ROTATIONS</field><value name=\"left\"><shadow type=\"math_number\"><field name=\"NUM\">50</field></shadow></value><value name=\"right\"><shadow type=\"math_number\"><field name=\"NUM\">-50</field></shadow></value><value name=\"duration\"><shadow type=\"math_number\"><field name=\"NUM\">0.45</field></shadow></value></block></next></block></next></block></xml>",
+  "deBai": "Hôm nay sân bị **đóng băng**, bánh xe rất dễ trượt. Robot ở ô **B4** phải quay phải để **nhìn thẳng vào lá cờ đỏ ở H4** (đúng 90°, theo vạch vàng), rồi đứng yên.\n\nChương trình có sẵn tính góc quay bằng cách **đếm vòng bánh**. Chạy thử xem robot có quay đúng 90° không.\n\nSau đó viết lại chương trình dùng **con quay (gyro)**: robot vừa quay vừa canh **góc quay** của thân mình, và tự dừng đúng lúc. Góc quay được cộng dồn kể từ lần đặt lại về 0 gần nhất. Khối \"quay phải … độ\" bị khóa trong bài này.",
+  "nguyenLi": "**Đếm vòng bánh** chỉ biết bánh xe đã quay bao nhiêu, không biết thân robot đã quay bao nhiêu. Trên sân trơn, bánh **trượt**: bánh quay đủ số vòng đã tính mà thân robot quay chưa tới 90°.\n\n**Con quay (gyro)** gắn trên thân robot, đo **tốc độ quay** của thân (bao nhiêu độ mỗi giây). Máy tính trong robot **cộng dồn** tốc độ đó theo thời gian để ra **góc đã quay**: quay 30°/giây trong 3 giây là 90°. Bánh trượt hay không, gyro vẫn đo đúng chuyển động của thân.\n\nNhưng gyro không làm robot dừng ngay được: khi lệnh \"dừng lại\" chạy, robot còn đang quay nên **trôi thêm** vì **quán tính**, trên sân trơn trôi càng xa. Quay càng nhanh thì trôi càng nhiều.\n\nNói với học sinh: đếm bước chân giống đếm vòng bánh, đi trên băng thì bước nhiều mà không tới. Gyro giống tai trong của bạn: nhắm mắt xoay người, bạn vẫn biết mình đã xoay bao nhiêu.",
   "mucTieu": [
     {
       "loai": "huongCuoi",
@@ -129,18 +129,14 @@
     }
   ],
   "goiY": [
-    "Chạy chương trình có sẵn, đọc thông báo: robot quay được bao nhiêu độ? Vì sao thiếu?",
+    "Bạn mang tất đứng trên sàn trơn rồi xoay người thật nhanh. Lúc bạn muốn dừng, người có dừng ngay không? Nhắm mắt lại, nhờ đâu bạn vẫn biết mình đã xoay chừng bao nhiêu?",
     {
-      "noiDung": "Chương trình dùng gyro gồm 4 khối: **đặt lại góc quay về 0**, **quay phải mãi**, **chờ đến khi** < **góc quay (độ)** > 90 >, **dừng lại**.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Robot quay quá đà? Đó là quán tính. Đặt **tốc độ 10 %** trước khi quay, hoặc cho dừng sớm hơn (ví dụ khi góc quay > 80) rồi chạy thử, đọc góc cuối và chỉnh dần.",
+      "noiDung": "Robot phải làm hai việc cùng lúc: thân đang quay, còn đầu óc canh một con số. Con số đó là gì, đang tăng hay giảm? Tới mức nào thì thôi canh? Sau đó chuyện gì phải xảy ra ngay?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Muốn vừa nhanh vừa chính xác: quay nhanh đến gần đích rồi mới chậm lại. Đặt tốc độ 40 %, quay đến khi góc > 45; rồi đặt tốc độ 10 %, quay tiếp đến khi góc > 88; dừng lại. Chạy thử, đọc góc cuối rồi chỉnh số 88.",
-      "moSauLanThu": 3
+      "noiDung": "Robot quay mãi không dừng: có thể bạn bắt con số phải bằng đúng một giá trị, mà số đo nhảy qua mất. Robot dừng lố: lấy góc cuối trừ góc lúc ra lệnh dừng, bạn được quãng trôi vì **quán tính**. Muốn giảm quãng trôi thì đổi gì? Muốn bù cho nó thì đổi gì? Muốn vừa nhanh vừa chuẩn, nghĩ tới lúc xe buýt vào bến: chạy nhanh ở đâu, chậm ở đâu?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 30

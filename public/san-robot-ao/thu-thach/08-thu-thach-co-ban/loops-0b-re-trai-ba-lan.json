@@ -66,8 +66,8 @@
       "an": true
     }
   },
-  "deBai": "Bảy viên gạch nối thành **lối đi hình chữ C** treo giữa vực tối. Robot đứng ở ô **XP** (trên bên phải), mặt nhìn lên trên. Hãy đưa robot theo lối gạch tới **ô đích màu xanh** (dưới bên phải) và **dừng trong đó**.\n\nĐường thẳng xuống ô đích chỉ dài 50 cm nhưng đi qua vực, nên robot phải đi vòng: sang trái, xuống dưới, rồi sang phải. Mỗi đoạn dài **2 ô = 50 cm**.\n\nNhìn kĩ: ba đoạn đường có giống nhau không? Nếu giống, hãy dùng khối **lặp lại … lần** để viết thật ngắn.",
-  "nguyenLi": "Lối đi gồm **ba chu kì giống hệt nhau**, mỗi chu kì là quay trái 90° rồi đi 50 cm. Sau ba lần quay trái, robot đã quay tổng cộng 3 × 90° = 270°, tức là từ hướng lên trên chuyển sang hướng bên phải, đúng hướng của đoạn cuối. Vòng lặp chỉ viết gọn \"làm lại cặp động tác này 3 lần\"; robot vẫn thực hiện đủ 6 động tác.\n\nĐiều quan trọng là **tìm ra phần lặp lại**: phải đặt lệnh quay **trước** lệnh đi thì ba chu kì mới giống nhau, vì lúc xuất phát robot chưa quay mặt về lối đi.\n\nNói với học sinh: giống như đi cầu thang xoắn, mỗi tầng ta làm đúng một việc \"rẽ rồi bước\". Đếm xem có mấy tầng là biết lặp mấy lần.",
+  "deBai": "Bảy viên gạch nối thành **lối đi hình chữ C** treo giữa vực tối. Robot đứng ở ô **XP** (trên bên phải), mặt nhìn lên trên. Hãy đưa robot theo lối gạch tới **ô đích màu xanh** (dưới bên phải) và **dừng trong đó**.\n\nĐường thẳng xuống ô đích chỉ dài 50 cm nhưng đi qua vực, nên robot phải đi vòng theo lối gạch. Mỗi đoạn dài **2 ô = 50 cm**. Số ghi sẵn trong khối lệnh chỉ là số mẫu, chưa chắc hợp với sân này.\n\nNhìn kĩ: ba đoạn đường có giống nhau không? Nếu giống, hãy dùng khối **lặp lại … lần** để viết thật ngắn.",
+  "nguyenLi": "Khi một nhóm động tác làm đi làm lại y hệt nhau, ta gọi mỗi lần là một **chu kì**. Vòng lặp chỉ giúp viết gọn: robot vẫn thực hiện đủ mọi động tác, hết chu kì này mới sang chu kì kế tiếp.\n\nĐiều quan trọng là **tìm ra phần lặp lại**. Các chu kì chỉ giống nhau khi chúng bắt đầu ở tình huống giống nhau: lúc xuất phát, mũi robot chưa chỉ về lối đi, và ở mỗi góc cũng vậy.\n\nNói với học sinh: giống như đi cầu thang xoắn, tầng nào ta cũng làm đúng những việc như nhau. Đếm xem có mấy tầng là biết lặp mấy lần.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -131,14 +131,14 @@
     }
   ],
   "goiY": [
-    "Đếm số đoạn thẳng robot phải đi và số lần phải rẽ. Mỗi lần rẽ là rẽ trái hay rẽ phải?",
+    "Đóng vai robot đi theo lối gạch và nói thành lời từng động tác. Bạn nghe mình nói lại y hệt những câu nào?",
     {
-      "noiDung": "Viết thử không dùng vòng lặp trước: quay trái 90 độ, đi tới 50 cm, rồi chép thêm. Bạn sẽ thấy cặp khối nào lặp lại mấy lần.",
-      "moSauLanThu": 1
+      "noiDung": "Cho robot đi đúng **một đoạn** rồi dừng lại nhìn. Mũi nó so với đoạn kế tiếp có giống hệt mũi nó so với đoạn đầu lúc xuất phát không? Nếu giống, bạn gom những động tác nào thành một nhóm để làm lại?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 3 khối: **lặp lại 3 lần** { **quay trái 90 độ**, **đi tới 50 cm** }. Đặt khối quay trước khối đi, vì lúc xuất phát robot còn nhìn lên trên.",
-      "moSauLanThu": 2
+      "noiDung": "Robot rơi ngay từ đầu? Lúc xuất phát mũi nó chỉ lên trên, mà phía trên là vực. Robot xoay mấy lần liền tại chỗ rồi mới đi? Khi lặp, nó phải làm **xong cả nhóm** rồi mới quay lại làm nhóm đó lần nữa, nên các động tác của một đoạn phải nằm chung với nhau.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

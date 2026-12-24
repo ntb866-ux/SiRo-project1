@@ -105,14 +105,14 @@
     }
   ],
   "goiY": [
-    "Đứng dậy và tự đi một hình vuông nhỏ trên sàn lớp: mỗi góc bạn quay bao nhiêu độ, quay về phía nào?",
+    "Đứng dậy và tự đi một hình vuông nhỏ trên sàn lớp. Ở mỗi góc bạn xoay người bao nhiêu độ, về phía tay nào?",
     {
-      "noiDung": "Mỗi cạnh dài 3 ô = 75 cm. Một cạnh gồm hai khối: **đi tới 75 cm** rồi **quay phải 90 độ**. Hình vuông có mấy cạnh?",
-      "moSauLanThu": 1
+      "noiDung": "Robot không tự làm tiếp phần còn lại của hình. Đi xong một cạnh, nó cần làm gì để nhìn dọc theo cạnh kế tiếp? Rồi muốn có đủ bốn cạnh thì bạn phải làm gì?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **hạ bút**, rồi 4 lần liền cặp khối **đi tới 75 cm**, **quay phải 90 độ** (tổng 9 khối). Chương trình dài và lặp đi lặp lại, ở chặng 2 bạn sẽ học cách viết ngắn hơn.",
-      "moSauLanThu": 2
+      "noiDung": "Robot rẽ ra ngoài hình? Phải hay trái là tính theo **mặt robot**, không theo màn hình. Đứng dậy, quay người cùng hướng với robot rồi xem cần xoay về tay nào. Về tới nơi mà chưa nhìn lên trên thì đếm xem robot đã xoay mấy lần.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

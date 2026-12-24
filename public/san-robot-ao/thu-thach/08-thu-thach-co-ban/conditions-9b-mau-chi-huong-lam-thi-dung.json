@@ -325,8 +325,8 @@
       "an": true
     }
   },
-  "deBai": "Robot đứng trên một **ô màu**, mặt hướng **lên trên**. Màu dưới robot cho biết phải đi hướng nào: **đỏ** đi sang trái, **xanh lá** đi sang phải, **vàng** đi thẳng.\n\nỞ hướng đó có một **ô lam**, nhưng nó cách robot **25, 50 hoặc 75 cm**, mỗi lần bấm Chạy một khác. Bạn không biết trước quãng đường.\n\nHãy cho robot chọn hướng, chạy **tới khi thấy ô lam** thì dừng lại trong ô đó.",
-  "nguyenLi": "Cảm biến màu được dùng cho hai việc khác nhau. Lúc đầu nó giúp **chọn một trong ba hướng**, hỏi một lần rồi thôi: đó là câu lệnh điều kiện. Trong lúc chạy, nó được đọc **liên tục** để biết khi nào dừng: đó là lặp hoặc chờ cho tới khi điều kiện đúng.\n\nĐi theo quãng đường định sẵn gọi là điều khiển **vòng hở**, robot không biết mình đã tới hay chưa. Chạy tới khi thấy ô lam là điều khiển **vòng kín**: kết quả đo quay lại quyết định chuyển động, nên ô lam ở đâu chương trình cũng đúng.\n\nCảm biến nằm giữa hai bánh nên lúc nó thấy mép ô lam, tâm robot mới tới mép ô. Ô rộng 25 cm, muốn đứng giữa ô thì đi thêm nửa ô.\n\nNói với học sinh: biển chỉ đường cho bạn biết rẽ hướng nào, còn đi bao xa thì cứ đi tới khi thấy cổng trường.",
+  "deBai": "Robot đứng trên một **ô màu**, mặt hướng **lên trên**. Màu dưới robot cho biết phải đi hướng nào: **đỏ** đi sang trái, **xanh lá** đi sang phải, **vàng** đi thẳng.\n\nỞ hướng đó có một **ô lam**, nhưng nó cách robot **25, 50 hoặc 75 cm**, mỗi lần bấm Chạy một khác. Bạn không biết trước quãng đường, nên đặt sẵn một con số thì chỉ có lần đúng, lần sai.\n\nHãy cho robot chọn hướng, chạy **tới khi thấy ô lam** (màu xanh dương) thì dừng lại trong ô đó. Robot không tự biết dừng: bạn phải bảo nó vừa chạy vừa nhìn sàn. Khối hỏi màu lúc mới lấy ra ghi sẵn màu đen, bấm vào tên màu để đổi.",
+  "nguyenLi": "Cảm biến màu được dùng cho hai việc khác nhau. Lúc đầu nó giúp **chọn một trong ba hướng**, nhìn một lần là đủ. Trong lúc chạy, nó phải được đọc **liên tục**, vì khoảnh khắc gặp ô lam có thể tới bất cứ lúc nào.\n\nĐi theo quãng đường định sẵn gọi là điều khiển **vòng hở**, robot không biết mình đã tới hay chưa. Chạy tới khi thấy ô lam là điều khiển **vòng kín**: kết quả đo quay lại quyết định chuyển động, nên ô lam ở đâu chương trình cũng đúng.\n\nCảm biến nằm giữa hai bánh nên lúc nó vừa thấy màu lam, tâm robot mới tới mép ô chứ chưa vào giữa ô.\n\nNói với học sinh: biển chỉ đường cho bạn biết rẽ hướng nào, còn đi bao xa thì cứ đi tới khi thấy cổng trường.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -371,14 +371,14 @@
     }
   ],
   "goiY": [
-    "Chia làm hai việc: quay về đúng hướng, rồi chạy tới khi thấy ô lam. Việc nào hỏi cảm biến một lần, việc nào hỏi liên tục?",
+    "Nhắm mắt đi về phía một tấm thảm, chân trần. Nhờ đâu bạn biết đã tới thảm? Trong lúc đi, bạn dò sàn một lần hay dò liên tục?",
     {
-      "noiDung": "Quay: hai khối **nếu** cho màu đỏ và màu xanh lá, màu vàng không cần quay. Chạy: khối **chạy tới**, rồi **chờ đến khi** thấy màu xanh dương.",
-      "moSauLanThu": 1
+      "noiDung": "Có hai việc: chọn hướng, rồi đi tìm ô lam. Ở việc thứ hai, robot vừa đi vừa phải canh **điều gì** dưới bụng xe? Nếu bảo nó dừng ngay sau khi vừa bắt đầu đi, chuyện gì sẽ xảy ra?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 8 khối: nếu đỏ { trái 90 }; nếu xanh lá { phải 90 }; chạy tới; chờ đến khi thấy xanh dương; dừng; đi tới 10 cm để vào giữa ô.",
-      "moSauLanThu": 2
+      "noiDung": "Xe vừa nhích đã đứng yên: nó chưa kịp canh gì mà đã nhận lệnh dừng. Xe chạy xuyên qua ô lam: nó chỉ nhìn sàn một lần, hoặc đang tìm nhầm màu. Xe đứng ngay mép ô: đo xem từ mép tới giữa ô còn bao xa.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 30

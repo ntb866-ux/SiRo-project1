@@ -26,7 +26,7 @@
     "tien",
     "thoiGian"
   ],
-  "deBai": "Robot đứng ở ô **D1**, đầu hướng lên trên. Vạch đích màu vàng cách robot **90 cm**.\n\n**Bước 1 · Đo.** Chương trình mở sẵn cho hai bánh quay đúng **1 vòng**. Bấm ▶ Chạy rồi đọc **bảng số đo** ở góc sân: robot đi tới được bao nhiêu cm? Số đó chính là **chu vi bánh xe**.\n\n**Bước 2 · Tính.** Muốn đi 90 cm thì bánh phải quay mấy vòng? Sửa số vòng trong khối rồi chạy lại để robot dừng đúng vạch đích.",
+  "deBai": "Robot đứng ở ô **D1**, đầu hướng lên trên. Vạch đích màu vàng cách robot **90 cm**.\n\n**Bước 1 · Đo.** Chương trình mở sẵn cho hai bánh quay đúng **1 vòng**. Bấm ▶ Chạy rồi đọc **bảng số đo** ở góc sân: robot đi tới được bao nhiêu cm? Số đó chính là **chu vi bánh xe**.\n\n**Bước 2 · Tính.** Muốn đi 90 cm thì **mỗi bánh** cần quay mấy vòng? Sửa số vòng của **cả hai bánh** rồi chạy lại để robot dừng đúng vạch đích.",
   "nguyenLi": "Bánh xe lăn không trượt thì **mỗi vòng quay, xe đi được đúng một chu vi bánh**: C = π × d (d là đường kính). Quãng đường = số vòng × chu vi, nên số vòng = quãng đường ÷ chu vi.\n\nĐây cũng là cách đồng hồ đo quãng đường của xe đạp, xe máy hoạt động: máy đếm số vòng bánh rồi nhân với chu vi.\n\nNói với học sinh: lăn một cái bánh có chấm sơn trên mặt bàn, mỗi lần chấm sơn chạm bàn là bánh đã \"in\" xuống bàn một đoạn dài đúng bằng vòng tròn của nó.",
   "mucTieu": [
     {
@@ -74,14 +74,14 @@
     }
   ],
   "goiY": [
-    "Chạy chương trình mở sẵn và đọc dòng **\"Đi tới được\"** trên bảng số đo. 1 vòng bánh = bao nhiêu cm?",
+    "Dán một chấm sơn lên bánh xe đạp rồi dắt xe đi thẳng. Từ lúc chấm chạm đất tới lần chạm đất kế tiếp, xe đi được một đoạn dài bằng cái gì của bánh xe?",
     {
-      "noiDung": "1 vòng bánh đưa robot đi 20 cm. 90 cm gấp mấy lần 20 cm? Số vòng không nhất thiết là số nguyên: bạn gõ được 2,5 hay 3,7 vòng.",
-      "moSauLanThu": 1
+      "noiDung": "Lượt chạy đầu đã cho bạn biết một vòng bánh đưa xe đi bao xa. Đặt những đoạn như vậy nối đuôi nhau trên quãng đường 90 cm thì được mấy đoạn? Có nhất thiết phải là số tròn không?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: 90 ÷ 20 = **4,5 vòng**. Sửa khối thành \"quay bánh trái 4,5 bánh phải 4,5 vòng\".",
-      "moSauLanThu": 3
+      "noiDung": "Xe dừng trước vạch hay lố qua vạch? Lấy số đo trên bảng so với 90, phần thiếu bằng mấy phần của một vòng bánh? Còn nếu xe cong sang một bên thì xem lại: hai bánh có quay cùng số vòng không?",
+      "moSauLanThu": 4
     }
   ],
   "maBatDau": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"when_started\" x=\"60\" y=\"40\" deletable=\"false\"><data>Main</data><next><block type=\"sra_quay_banh\"><field name=\"DON_VI\">VONG</field><value name=\"TRAI\"><shadow type=\"math_number\"><field name=\"NUM\">1</field></shadow></value><value name=\"PHAI\"><shadow type=\"math_number\"><field name=\"NUM\">1</field></shadow></value></block></next></block></xml>",

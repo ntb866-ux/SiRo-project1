@@ -35,8 +35,8 @@
     "tien",
     "lechNgang"
   ],
-  "deBai": "Robot ở ô **B4**, đầu hướng lên trên. Ô đích màu xanh nằm **bên phải**, cách robot 60 cm (đúng 3 vòng bánh).\n\nChỉ được dùng khối **\"quay bánh trái … bánh phải …\"**: muốn xe quay tại chỗ sang phải, cho bánh trái quay tới, bánh phải quay lùi cùng một số độ.\n\nChương trình mở sẵn cho mỗi bánh quay 90 độ rồi đi 3 vòng. Chạy thử, đọc dòng **\"Thân xe đã quay\"**: xe có quay được 90° không? Hãy tìm số độ bánh để **thân xe** quay đúng 90° rồi đi vào ô đích.",
-  "nguyenLi": "Khi xe quay tại chỗ, hai bánh chạy trên **một vòng tròn** có tâm ở giữa hai bánh, đường kính bằng **khoảng cách hai bánh** (b = 11,4 cm). Muốn thân xe quay góc θ, mỗi bánh phải lăn một cung dài s = π × b × θ ÷ 360°.\n\nĐổi ra góc bánh: góc bánh = s ÷ C × 360° = **θ × b ÷ d**. Với b = 11,4 cm, d = 6,37 cm: quay 90° cần 90 × 11,4 ÷ 6,37 ≈ **161°** góc bánh. Hai bánh càng xa nhau, vòng tròn càng to, bánh phải quay càng nhiều.\n\nThực tế còn cần **hiệu chỉnh**: lúc quay tại chỗ bánh có thể trượt một chút, nên mỗi lần chạy thân xe quay lệch đi một hai độ. Người làm robot đo thử rồi chỉnh số, giống hệt bạn đang làm. Sai vài độ nghe thì nhỏ, nhưng **sai số tích lũy theo quãng đường**: lệch 3° thì đi 60 cm đã trượt ngang 3 cm, đi 2 m là trượt 10 cm.\n\nNói với học sinh: hai bạn khoác vai nhau xoay một vòng tại chỗ. Hai bạn đứng càng xa nhau thì mỗi bạn phải bước càng nhiều bước mới quay được một góc vuông.",
+  "deBai": "Robot ở ô **B4**, đầu hướng lên trên. Ô đích màu xanh nằm **bên phải**, cách robot 60 cm (đúng 3 vòng bánh).\n\nChỉ được dùng khối **\"quay bánh trái … bánh phải …\"**: muốn xe quay tại chỗ sang phải, cho bánh trái quay tới, bánh phải quay lùi cùng một số độ (số có dấu trừ là quay lùi). Số độ trong khối là độ **bánh xe** lăn, không phải độ thân xe quay.\n\nChương trình mở sẵn cho mỗi bánh quay 90 độ rồi đi 3 vòng. Chạy thử, đọc dòng **\"Thân xe đã quay\"**: xe có quay được 90° không? Hãy tìm số độ bánh để **thân xe** quay đúng 90° rồi đi vào ô đích.",
+  "nguyenLi": "Khi xe quay tại chỗ, hai bánh chạy trên **một vòng tròn** có tâm ở giữa hai bánh, đường kính bằng **khoảng cách hai bánh** (b = 11,4 cm). Muốn thân xe quay góc θ, mỗi bánh phải lăn một cung dài s = π × b × θ ÷ 360°.\n\nBánh lăn đủ một vòng (360°) thì đi được một chu vi bánh, tức 20 cm. So cung s với 20 cm là biết bánh phải lăn mấy phần của một vòng. Hai bánh càng xa nhau, vòng tròn càng to, bánh phải quay càng nhiều.\n\nThực tế còn cần **hiệu chỉnh**: lúc quay tại chỗ bánh có thể trượt một chút, nên mỗi lần chạy thân xe quay lệch đi một hai độ. Người làm robot đo thử rồi chỉnh số, giống hệt bạn đang làm. Sai vài độ nghe thì nhỏ, nhưng **sai số tích lũy theo quãng đường**: lệch 3° thì đi 60 cm đã trượt ngang 3 cm, đi 2 m là trượt 10 cm.\n\nNói với học sinh: hai bạn khoác vai nhau xoay một vòng tại chỗ. Hai bạn đứng càng xa nhau thì mỗi bạn phải bước càng nhiều bước mới quay được một góc vuông.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -86,14 +86,14 @@
     }
   ],
   "goiY": [
-    "Bánh quay 90° **không** làm thân xe quay 90°. Chạy chương trình mở sẵn và đọc dòng \"Thân xe đã quay\": được bao nhiêu độ?",
+    "Hai bạn khoác vai nhau rồi cùng xoay tại chỗ một góc vuông. Đếm bước chân của mỗi bạn. Đứng xa nhau hơn thì số bước thay đổi thế nào? Hai bánh xe giống hai bạn ở điểm nào?",
     {
-      "noiDung": "Bánh quay 90° thì thân xe quay được khoảng 50°. Muốn thân xe quay gấp gần 2 lần thế thì bánh phải quay khoảng bao nhiêu độ? Thử, đọc bảng số đo, rồi chỉnh dần.",
-      "moSauLanThu": 1
+      "noiDung": "Lượt chạy đầu cho bạn một cặp số: bánh lăn 90 độ, còn thân xe quay được bao nhiêu? Nếu bánh lăn gấp đôi thì thân xe quay chừng bao nhiêu? Vậy muốn thân xe quay đúng góc vuông thì bánh phải lăn gấp mấy lần lúc đầu?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Hai bánh cách nhau 11,4 cm, đường kính bánh 6,37 cm: 90 × 11,4 ÷ 6,37 ≈ **161°**. Khối đầu: \"quay bánh trái 161 bánh phải -161 độ\". Chạy thử, đọc \"Thân xe đã quay\", còn lệch thì nhích thêm vài độ.",
-      "moSauLanThu": 3
+      "noiDung": "Xe chạy lệch lên trên hay lệch xuống dưới ô đích? Đọc dòng \"Thân xe đã quay\" rồi mới sửa: còn thiếu góc hay đã thừa góc? Mỗi lượt chỉ sửa một con số, và nhớ hai bánh phải lăn bằng nhau, ngược chiều nhau.",
+      "moSauLanThu": 4
     }
   ],
   "maBatDau": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"when_started\" x=\"60\" y=\"40\" deletable=\"false\"><data>Main</data><next><block type=\"sra_quay_banh\"><field name=\"DON_VI\">DO</field><value name=\"TRAI\"><shadow type=\"math_number\"><field name=\"NUM\">90</field></shadow></value><value name=\"PHAI\"><shadow type=\"math_number\"><field name=\"NUM\">-90</field></shadow></value><next><block type=\"sra_quay_banh\"><field name=\"DON_VI\">VONG</field><value name=\"TRAI\"><shadow type=\"math_number\"><field name=\"NUM\">3</field></shadow></value><value name=\"PHAI\"><shadow type=\"math_number\"><field name=\"NUM\">3</field></shadow></value></block></next></block></next></block></xml>",

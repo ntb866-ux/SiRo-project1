@@ -622,8 +622,8 @@
       "an": true
     }
   },
-  "deBai": "Trên sân có **ba ô màu** nằm kề nhau, robot đứng trên ô thứ nhất. Ở mỗi ô, màu cho biết hướng đi tiếp **so với hướng robot đang nhìn**: **đỏ** rẽ trái, **xanh lá** rẽ phải, **vàng** đi thẳng. Ô kế tiếp luôn cách **25 cm**.\n\nĐi theo đúng ba ô màu, robot sẽ tới **ô lam**. Mỗi lần bấm Chạy, các màu đổi khác, có 9 trường hợp.\n\nHãy viết **một** chương trình đúng cho mọi trường hợp. Bạn làm được với **6 khối** không?",
-  "nguyenLi": "Mỗi ô có 3 màu, ba ô liên tiếp có tới 3 × 3 × 3 = **27 trường hợp**. Nếu viết riêng từng trường hợp thì chương trình rất dài. Nhưng luật ở ô nào cũng **như nhau**: đọc màu, quay, đi 25 cm. Viết luật một lần rồi **lặp 3 lần** là đủ cho cả 27 trường hợp, vì mỗi lượt lặp đọc lại cảm biến nên có thể quay khác nhau.\n\nHướng quay tính theo **hệ quy chiếu gắn với robot**, không theo sân. Hai lần rẽ trái liên tiếp làm robot quay 180°, nhìn ngược lại lúc đầu. Vì vậy đừng nghĩ \"đỏ là sang bên trái sân\", mà là \"đỏ là sang bên trái **của robot**\".\n\nNói với học sinh: trò tìm kho báu. Tới mỗi trạm bạn mở một mảnh giấy ghi rẽ trái, rẽ phải hay đi thẳng. Trạm nào cũng làm y như nhau: đọc, quay, đi.",
+  "deBai": "Trên sân có **ba ô màu** nằm kề nhau, robot đứng trên ô thứ nhất. Màu của ô **robot đang đứng** cho biết hướng đi tiếp **so với hướng robot đang nhìn**: **đỏ** rẽ trái, **xanh lá** rẽ phải, **vàng** đi thẳng. Ô kế tiếp luôn cách **25 cm**. Tới ô mới thì phải nhìn lại màu, vì mỗi ô một màu khác. Khối hỏi màu lúc mới lấy ra ghi sẵn màu đen, bấm vào tên màu để đổi.\n\nĐi theo đúng ba ô màu, robot sẽ tới **ô lam**. Mỗi lần bấm Chạy, các màu đổi khác, có 9 trường hợp.\n\nHãy viết **một** chương trình đúng cho mọi trường hợp. Bạn làm được với **6 khối** không?",
+  "nguyenLi": "Mỗi ô có 3 màu, ba ô liên tiếp có tới 3 × 3 × 3 = **27 trường hợp**. Nếu viết riêng từng trường hợp thì chương trình rất dài. Nhưng luật ở ô nào cũng **như nhau**: nhìn ô dưới chân, chọn hướng, sang ô kế. Tìm ra phần giống nhau thì một chương trình ngắn dùng được cho cả 27 trường hợp, miễn là mỗi ô robot đều **nhìn lại** màu.\n\nHướng quay tính theo **hệ quy chiếu gắn với robot**, không theo sân. Hai lần rẽ trái liên tiếp làm robot quay 180°, nhìn ngược lại lúc đầu. Vì vậy đừng nghĩ \"đỏ là sang bên trái sân\", mà là \"đỏ là sang bên trái **của robot**\".\n\nNói với học sinh: trò tìm kho báu. Tới mỗi trạm bạn mở một mảnh giấy ghi rẽ trái, rẽ phải hay đi thẳng. Mỗi trạm một mảnh giấy khác, nhưng cách bạn làm ở trạm nào cũng y như nhau.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -674,14 +674,14 @@
     }
   ],
   "goiY": [
-    "Chỉ nghĩ về một ô màu thôi: robot làm gì ở ô đó? Ô thứ hai có luật nào khác không?",
+    "Xếp ba tờ giấy màu trên sàn và tự đi thử. Ở tờ thứ hai, bạn có làm gì khác với ở tờ thứ nhất không? \"Bên trái\" lúc này là bên trái của phòng hay của bạn?",
     {
-      "noiDung": "Ở mỗi ô: nếu đỏ thì quay trái 90, nếu xanh lá thì quay phải 90, rồi đi tới 25 cm. Cảm biến đọc xong mới quay.",
-      "moSauLanThu": 1
+      "noiDung": "Chỉ nghĩ về **một ô**: robot nhìn gì, chọn gì, rồi làm gì để sang ô kế? Làm đúng một ô rồi thì với ba ô bạn cần viết thêm gì, mà không phải chép lại?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 6 khối: **lặp 3 lần** { nếu đỏ { trái 90 }; nếu xanh lá { phải 90 }; đi tới 25 cm }.",
-      "moSauLanThu": 2
+      "noiDung": "Robot đúng ở ô đầu rồi đi thẳng tuột: kiểm tra xem ở ô thứ hai nó có nhìn màu lần nữa không. Robot càng đi càng lệch khỏi giữa ô: so quãng mỗi lần đi với khoảng cách giữa hai ô. Robot rẽ sai từ ô thứ hai: nó nhìn màu trước hay sau khi rời ô?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 40

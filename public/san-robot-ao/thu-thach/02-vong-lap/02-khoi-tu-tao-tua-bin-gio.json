@@ -99,8 +99,8 @@
       "mau": "#6f8f7a"
     }
   },
-  "deBai": "Trên cánh đồng có **ba tua-bin gió** giống hệt nhau, mỗi cái có 3 cánh dài **25 cm**, hai cánh kề nhau tạo góc **120°**. Robot đang đứng ở trục của tua-bin thứ nhất, nhìn lên trên. Tua-bin thứ hai ở phía trước **75 cm**. Từ đó **quay phải** và đi **100 cm** là tới tua-bin thứ ba.\n\nVẽ đủ ba tua-bin. Vì đoạn đường giữa các tua-bin khác nhau, một vòng lặp không gói được cả bài. Hãy dạy robot một lệnh mới: vào nhóm **Khối của tôi**, tạo khối **tua-bin**, đặt các lệnh vẽ một tua-bin vào đó, rồi **gọi** nó ba lần.\n\nNhớ **nhấc bút** khi đi từ chỗ này sang chỗ kia.",
-  "nguyenLi": "Khối tự tạo (hàm, chương trình con) đặt tên cho một nhóm lệnh để dùng lại ở nhiều chỗ. Vòng lặp chỉ dùng được khi các lần lặp nối tiếp nhau và **giống nhau hoàn toàn**; hàm dùng được cả khi giữa các lần gọi có việc khác xen vào.\n\nĐể ghép được ở mọi chỗ, hàm nên **trả robot về trạng thái lúc đầu**: đúng chỗ cũ, đúng hướng cũ, bút đã nhấc. Mỗi cánh đi tới 25 cm rồi lùi 25 cm nên độ dời bằng 0. Ba lần quay 120° cộng lại là 360° nên hướng không đổi. Nhờ vậy, nơi gọi không cần biết bên trong hàm làm gì.\n\nTua-bin gió thật cũng đặt ba cánh cách đều 120°. Ba vectơ dài bằng nhau, lệch nhau 120° thì có **tổng bằng 0**, nên trọng tâm của bộ cánh nằm đúng trên trục và trục không bị lắc khi quay.\n\nNói với học sinh: bạn khắc con dấu một lần rồi đóng lên giấy bao nhiêu chỗ cũng được. Muốn đổi hình, bạn chỉ sửa con dấu, không phải sửa từng chỗ đã đóng.",
+  "deBai": "Trên cánh đồng có **ba tua-bin gió** giống hệt nhau, mỗi cái có 3 cánh dài **25 cm**, hai cánh kề nhau tạo góc **120°**. Robot đang đứng ở trục của tua-bin thứ nhất, nhìn lên trên. Tua-bin thứ hai ở phía trước **75 cm**. Từ đó **quay phải** và đi **100 cm** là tới tua-bin thứ ba.\n\nVẽ đủ ba tua-bin. Vì đoạn đường giữa các tua-bin khác nhau, một vòng lặp không gói được cả bài. Hãy dạy robot một lệnh mới: vào nhóm **Khối của tôi**, tạo khối **tua-bin**, rồi **gọi** nó ba lần. Khối mới lúc đầu còn trống, robot chưa biết tua-bin là gì: bạn phải đặt các lệnh vẽ một tua-bin vào bên trong.\n\nNhớ **nhấc bút** khi đi từ chỗ này sang chỗ kia.",
+  "nguyenLi": "Khối tự tạo (hàm, chương trình con) đặt tên cho một nhóm lệnh để dùng lại ở nhiều chỗ. Vòng lặp chỉ dùng được khi các lần lặp nối tiếp nhau và **giống nhau hoàn toàn**; hàm dùng được cả khi giữa các lần gọi có việc khác xen vào.\n\nĐể ghép được ở mọi chỗ, hàm nên **trả robot về trạng thái lúc đầu**: đúng chỗ cũ, đúng hướng cũ, bút đã nhấc. Nói theo vật lí: **độ dời** của cả lượt vẽ bằng 0, và tổng góc quay là trọn một vòng 360°. Nhờ vậy, nơi gọi không cần biết bên trong hàm làm gì.\n\nTua-bin gió thật cũng đặt ba cánh cách đều 120°. Ba vectơ dài bằng nhau, lệch nhau 120° thì có **tổng bằng 0**, nên trọng tâm của bộ cánh nằm đúng trên trục và trục không bị lắc khi quay.\n\nNói với học sinh: bạn khắc con dấu một lần rồi đóng lên giấy bao nhiêu chỗ cũng được. Muốn đổi hình, bạn chỉ sửa con dấu, không phải sửa từng chỗ đã đóng.",
   "mucTieu": [
     {
       "loai": "veGiongMau",
@@ -140,14 +140,14 @@
     }
   ],
   "goiY": [
-    "Vẽ một tua-bin trước đã. Mỗi cánh: đi tới rồi lùi về trục. Ba cánh cách đều thì mỗi lần quay bao nhiêu độ?",
+    "Vẽ một tua-bin ra giấy mà không nhấc bút. Vẽ xong một cánh, ngòi bút đang ở đâu? Nó phải về chỗ nào thì mới vẽ được cánh kế tiếp?",
     {
-      "noiDung": "Khối **tua-bin** gồm: hạ bút; lặp 3 lần { đi tới 25, lùi 25, quay phải 120 }; nhấc bút. Vẽ xong, robot đứng đúng trục và nhìn đúng hướng cũ.",
-      "moSauLanThu": 1
+      "noiDung": "Làm riêng **một** tua-bin cho đúng đã. Vẽ xong, robot đứng ở đâu, nhìn hướng nào, bút đang hạ hay nhấc? Nếu cả ba điều đó y như lúc chưa vẽ thì bạn đem lệnh mới dùng ở chỗ nào cũng được.",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Chương trình chính: **tua-bin**; đi 75; **tua-bin**; quay phải 90, đi 100; **tua-bin**.",
-      "moSauLanThu": 2
+      "noiDung": "Ra hình tam giác chứ không ra cánh quạt? Robot đã đi tiếp từ đầu cánh mà chưa về trục. Có nét thừa giữa hai tua-bin? Xem lúc đi đường bút đang hạ hay nhấc. Nhiều khối quá thì tìm trong một tua-bin xem có gì làm đi làm lại.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 180

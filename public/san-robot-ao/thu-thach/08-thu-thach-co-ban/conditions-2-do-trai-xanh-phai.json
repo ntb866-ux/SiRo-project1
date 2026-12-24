@@ -97,8 +97,8 @@
   "soDo": [
     "mauGiua"
   ],
-  "deBai": "Robot đứng trên một **ô màu** giữa sân, mặt hướng lên trên. Ô xanh (đích) nằm **sát bên trái hoặc sát bên phải** robot, và đổi chỗ ngẫu nhiên mỗi lần bấm Chạy.\n\nMàu của ô dưới robot cho biết đích ở đâu: ô **đỏ** thì đích ở **bên trái**, ô **xanh lá** thì đích ở **bên phải**. Hãy cho robot **nhìn màu rồi quyết định** rẽ bên nào, đi vào ô xanh và dừng bên trong.\n\nMỗi ô của lưới rộng 25 cm.",
-  "nguyenLi": "Cảm biến màu chiếu ánh sáng trắng xuống sân rồi đo riêng lượng ánh sáng **đỏ, lục, lam** hắt lại. Ô đỏ hấp thụ phần lớn ánh sáng lục và lam, chỉ hắt lại ánh sáng đỏ; ô xanh lá hắt lại chủ yếu ánh sáng lục. So ba phần này, cảm biến biết ô màu gì.\n\nKhối **nếu … thì … không thì** là một **rẽ nhánh**: chương trình chỉ chạy một trong hai nhánh, tùy điều kiện đúng hay sai. Việc giống nhau ở cả hai nhánh (đi tới 25 cm) đặt **sau** khối nếu để chương trình gọn hơn.\n\nNói với học sinh: robot nhìn biển báo dưới chân. Đỏ thì quẹo trái, xanh thì quẹo phải, rồi bước sang ô bên cạnh.",
+  "deBai": "Robot đứng trên một **ô màu** giữa sân, mặt hướng lên trên. **Ô đích** (có chữ ĐÍCH) nằm **sát bên trái hoặc sát bên phải** robot, và đổi chỗ ngẫu nhiên mỗi lần bấm Chạy.\n\nMàu của ô dưới robot cho biết đích ở đâu: ô **đỏ** thì đích ở **bên trái**, ô **xanh lá** thì đích ở **bên phải**. Hãy cho robot **nhìn màu rồi quyết định** rẽ bên nào, đi vào ô đích và dừng bên trong. Ô đích cũng có màu xanh, nhưng màu cần nhìn là màu **ngay dưới robot**.\n\nMỗi ô của lưới rộng 25 cm.",
+  "nguyenLi": "Cảm biến màu chiếu ánh sáng trắng xuống sân rồi đo riêng lượng ánh sáng **đỏ, lục, lam** hắt lại. Ô đỏ hấp thụ phần lớn ánh sáng lục và lam, chỉ hắt lại ánh sáng đỏ; ô xanh lá hắt lại chủ yếu ánh sáng lục. So ba phần này, cảm biến biết ô màu gì.\n\nChương trình **rẽ nhánh** chỉ chạy một trong hai nhánh, tùy câu trả lời đúng hay sai. Nó hỏi đúng một lần rồi đi tiếp, không tự canh màu trên đường. Việc nào giống nhau ở cả hai nhánh thì có thể viết chung một lần.\n\nNói với học sinh: robot đọc biển báo dưới chân rồi mới quẹo, giống bạn đọc biển chỉ đường ở ngã ba.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -151,14 +151,14 @@
     }
   ],
   "goiY": [
-    "Robot chưa cần di chuyển để biết màu: cảm biến màu nằm dưới gầm, ngay trên ô màu. Chỉ cần hỏi: ô dưới mình có phải màu đỏ không?",
+    "Bạn đứng trên một tấm thảm và nhắm mắt, có người nói cho bạn biết màu tấm thảm. Chỉ cần hỏi **một câu** có hoặc không, bạn có biết phải quẹo bên nào không? Câu đó là câu gì?",
     {
-      "noiDung": "Dùng khối **nếu < cảm biến thấy màu đỏ > thì … không thì …**. Nhánh \"thì\": quay trái 90 độ. Nhánh \"không thì\": quay phải 90 độ.",
-      "moSauLanThu": 1
+      "noiDung": "Robot nhận ra màu khi còn đứng yên, vì cảm biến nằm ngay trên ô màu. Trả lời \"có\" thì nó quẹo một bên, \"không\" thì quẹo bên kia. Sau khi quẹo, hai trường hợp còn khác nhau nữa không?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **nếu** thấy đỏ **thì** quay trái 90 **không thì** quay phải 90; sau khối nếu: **đi tới 25 cm**. Cả hai nhánh đều phải đi 25 cm nên đặt khối đi ra ngoài, chỉ viết một lần.",
-      "moSauLanThu": 2
+      "noiDung": "Chạy lại y nguyên mà lúc đạt lúc không? Có thể câu hỏi luôn cho cùng một câu trả lời: xem màu bạn hỏi có thật sự xuất hiện dưới robot không. Robot chạy quá ô đích là nó không tự biết dừng khi tới nơi, bạn phải cho nó biết đi bao xa.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 20
