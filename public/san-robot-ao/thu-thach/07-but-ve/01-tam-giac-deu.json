@@ -57,7 +57,7 @@
       "moTa": "Vẽ được tam giác đều trùng hình mẫu"
     },
     {
-      "moTa": "Về tới đỉnh B2 vẫn nhìn lên trên (đã quay tổng cộng 360°)",
+      "moTa": "Về tới đỉnh B2, nhìn lên trên và chỉ vẽ đúng một vòng",
       "dieuKien": [
         {
           "loai": "huongCuoi",
@@ -67,6 +67,10 @@
         {
           "loai": "dungTrongVung",
           "vung": "xuatPhat"
+        },
+        {
+          "loai": "quangDuongToiDa",
+          "cm": 330
         }
       ]
     },

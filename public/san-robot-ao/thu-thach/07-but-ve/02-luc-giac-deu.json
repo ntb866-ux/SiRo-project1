@@ -57,7 +57,7 @@
       "moTa": "Vẽ được lục giác đều trùng hình mẫu"
     },
     {
-      "moTa": "Về tới đỉnh xuất phát vẫn nhìn lên trên (đã quay đủ 360°)",
+      "moTa": "Về tới đỉnh xuất phát, nhìn lên trên và chỉ vẽ đúng một vòng",
       "dieuKien": [
         {
           "loai": "huongCuoi",
@@ -67,6 +67,10 @@
         {
           "loai": "dungTrongVung",
           "vung": "xuatPhat"
+        },
+        {
+          "loai": "quangDuongToiDa",
+          "cm": 330
         }
       ]
     },
