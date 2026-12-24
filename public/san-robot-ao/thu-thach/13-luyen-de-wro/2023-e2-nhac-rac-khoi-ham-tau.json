@@ -254,7 +254,7 @@
     "thoiGian"
   ],
   "deBai": "Hai con tàu về cảng, mỗi tàu chở một **khối rác** trong **hầm tàu**. Hãy đưa khối **xanh lá** vào khu tái chế xanh lá, khối **vàng** vào khu tái chế vàng.\n\nHầm tàu có **thành cao 1,2 cm**. Kéo ngang thì khối rác vấp vào thành và lật nghiêng, nên phải **nhấc thẳng lên** ít nhất **3 cm** rồi mới lùi ra. Khu tái chế có **hàng rào** chắn phía trên, phải **đi vòng** vào từ bên phải. Đừng đụng đổ hàng rào.\n\n**Số đo** (từ chỗ xe đứng): khối rác ở phía trước **45 cm**, khu tái chế ở phía sau **45 cm**, cùng một cột. Lối đi vòng ở bên phải cột **30 cm**. Tàu thứ hai và khu tái chế của nó giống hệt, dời sang phải **60 cm**.\n\nNam châm ở trước trục bánh **15 cm**. **Động cơ C** nâng hạ nam châm: **360°** là chạm nắp khối rác trên sàn, **850°** là cao nhất. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả.",
-  "nguyenLi": "**Vì sao phải nhấc?** Kéo ngang thì thành hầm chặn phần dưới của khối, còn nam châm kéo phần trên. Hai lực ngược chiều đặt ở hai độ cao khác nhau tạo ra **moment** làm khối lật nghiêng, dễ tuột khỏi nam châm. Nhấc lên cao hơn thành thì không còn gì cản. Động cơ C quay từ 360° tới 850° là 490°, mỗi vòng 360° lên 2,51 cm, vậy khối rác lên 490 : 360 × 2,51 ≈ **3,4 cm**, cao hơn thành hầm 1,2 cm.\n\n**Đi vòng không phải là đi phí.** Đường thẳng ngắn nhất từ tàu tới khu tái chế bị rào chắn. Xe đi ba cạnh của hình chữ nhật: sang phải 30, xuống 45, rồi vào từ bên phải. Robot trong kho hàng cũng tìm đường vòng quanh kệ như vậy.\n\n**Dời hình.** Tàu thứ hai cùng khu của nó là hình thứ nhất **dời sang phải 60 cm**. Phép dời giữ nguyên mọi độ dài và góc quay. Nếu cuối mỗi lượt xe đứng đúng chỗ bắt đầu nhưng dời 60 cm, vẫn nhìn lên, thì chạy lại y nguyên là xong tàu thứ hai.\n\nNói với học sinh: lấy quả trứng ra khỏi vỉ, bạn không kéo ngang mà nhấc thẳng lên. Muốn vào nhà có cổng đóng thì đi vòng sang cửa bên.",
+  "nguyenLi": "**Vì sao phải nhấc?** Kéo ngang thì thành hầm chặn phần dưới của khối, còn nam châm kéo phần trên. Hai lực ngược chiều đặt ở hai độ cao khác nhau tạo ra **moment** làm khối lật nghiêng, dễ tuột khỏi nam châm. Nhấc lên cao hơn thành thì không còn gì cản. Động cơ C quay từ 360° tới 850° là 490°, mỗi vòng 360° lên 2,51 cm, vậy khối rác lên 490 : 360 × 2,51 ≈ **3,4 cm**, cao hơn thành hầm 1,2 cm.\n\n**Đi vòng không phải là đi phí.** Đường thẳng ngắn nhất từ tàu tới khu tái chế bị rào chắn. Đường ngắn nhất xe **đi được** là đường gấp khúc men theo các cạnh của hình chữ nhật. Robot trong kho hàng cũng tìm đường vòng quanh kệ như vậy.\n\n**Dời hình.** Tàu thứ hai cùng khu của nó là hình thứ nhất **dời sang phải 60 cm**. Phép dời giữ nguyên mọi độ dài và góc quay. Nếu cuối mỗi lượt xe đứng đúng chỗ bắt đầu nhưng dời 60 cm, vẫn nhìn lên, thì chạy lại y nguyên là xong tàu thứ hai.\n\nNói với học sinh: lấy quả trứng ra khỏi vỉ, bạn không kéo ngang mà nhấc thẳng lên. Muốn vào nhà có cổng đóng thì đi vòng sang cửa bên.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -336,18 +336,14 @@
     }
   ],
   "goiY": [
-    "Làm con tàu bên trái trước. Lấy: nâng nam châm, đi tới, hạ, hút, nâng, lùi. Nam châm nhô ra trước 15 cm thì phải đi bao nhiêu để tới 45 cm?",
+    "Dùng hai ngón tay gắp cục tẩy ra khỏi hộp bút rồi đặt sang hộp khác. Kể từng việc tay bạn làm. Việc nào phải xong rồi tay mới được rời đi?",
     {
-      "noiDung": "Lấy rác: đi **30**, C tới 360, D 100 %, C tới 850, lùi 30. Đi vòng: phải 90, đi 30, phải 90, đi 45, phải 90. Giờ xe nhìn thẳng vào khu tái chế.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Đặt rác: đi **15**, C tới 360, dừng D, chờ 0,5 giây, C tới 850, lùi 15. Muốn sang tàu thứ hai: phải 90, đi 45, phải 90, đi 30, trái 90.",
+      "noiDung": "Chia một chuyến thành ba phần: **lấy**, **đi vòng**, **đặt**. Xong con tàu bên trái, xe phải đứng ở đâu và nhìn hướng nào thì con tàu bên phải làm được y như cũ?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Tạo hai khối riêng **lấy rác** và **đặt rác**, rồi **lặp 2 lần** cả đường đi. Lệnh nâng C tới 850 lúc đầu để ngoài vòng lặp.",
-      "moSauLanThu": 3
+      "noiDung": "Rác tuột giữa đường, hoặc bị kéo theo khi xe rời khu tái chế? Xem lại thứ tự giữa việc cho nam châm hút, nhả và việc đưa nó lên, xuống. Nam châm dừng lệch khỏi khối rác? Nó nhô ra trước trục bánh 15 cm, cả lúc lấy lẫn lúc đặt.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 150

@@ -163,7 +163,7 @@
     "thoiGian"
   ],
   "deBai": "Buổi diễn sắp bắt đầu mà loa chưa có dây! Hãy mang **hai cuộn dây** vào hai **ô xám** nằm giữa ampli và loa. Mỗi cuộn đặt đúng ô được **15 điểm**. Đừng đụng vào **loa** và **ampli**.\n\nCuộn **đỏ** nằm bên phải, đặt vào ô xám bên phải. Cuộn **xanh** nằm bên trái, đặt vào ô xám bên trái.\n\n**Số đo** (tính từ chỗ xe đứng): cuộn dây ở ngang xe, cách **70 cm**. Ô xám cách trục giữa sân **35 cm** và cao hơn hàng xe **85 cm**.\n\nXe có **cánh tay mang lồng**, động cơ cổng **C**: quay tới góc **80** là giơ lên, góc **0** là hạ xuống trùm lấy cuộn dây. Tâm lồng ở trước trục bánh xe **17 cm**.\n\nHai bên sân khấu giống nhau như soi gương. Bạn có phải viết hai lần không?",
-  "nguyenLi": "Sân khấu có **trục đối xứng** là đường dọc giữa sân. Phép đối xứng trục giữ nguyên mọi **độ dài** nhưng **đổi chiều quay**: quay phải soi gương thành quay trái. Vì vậy đường đi bên trái có cùng các số xentimét với bên phải, chỉ các góc quay đổi dấu.\n\nDùng một biến **bên** bằng 1 hoặc −1. Khối \"quay phải 90 × bên\" quay phải khi bên = 1. Khi bên = −1, nó quay phải −90°, tức là quay trái 90°. Hết một bên thì nhân biến với −1.\n\n**Vì sao phải trừ 17 cm?** Vị trí xe tính ở trục bánh, còn cuộn dây nằm trong lồng, trước trục 17 cm. Muốn lồng tới 70 cm thì trục chỉ đi 70 − 17 = **53 cm**. Muốn cuộn dây lên cao 85 cm thì trục đi 85 − 17 = **68 cm**.\n\nNgoài đời, dây loa nối thành mạch kín cho **dòng điện** từ ampli chạy qua cuộn dây trong loa. Cuộn dây nằm trong từ trường nên bị lực từ đẩy ra hút vào, làm rung màng loa và phát ra âm thanh.\n\nNói với học sinh: đứng trước gương, bạn giơ tay phải thì người trong gương giơ tay bên kia. Tay giơ cao bằng nhau, chỉ khác bên.",
+  "nguyenLi": "Sân khấu có **trục đối xứng** là đường dọc giữa sân. Phép đối xứng trục giữ nguyên mọi **độ dài** nhưng **đổi chiều quay**: quay phải soi gương thành quay trái. Vì vậy đường đi bên trái có cùng các số xentimét với bên phải, chỉ các góc quay đổi dấu.\n\nQuay phải một góc **âm** chính là quay trái. Vì vậy một con số bằng 1 hoặc −1 là đủ để ghi nhớ đang làm bên nào.\n\n**Trục bánh và lồng không ở cùng một chỗ.** Vị trí xe tính ở trục bánh, còn cuộn dây nằm trong lồng, ở phía trước trục. Vì vậy quãng trục bánh đi luôn khác quãng cuộn dây cần tới đúng bằng đoạn đó.\n\nNgoài đời, dây loa nối thành mạch kín cho **dòng điện** từ ampli chạy qua cuộn dây trong loa. Cuộn dây nằm trong từ trường nên bị lực từ đẩy ra hút vào, làm rung màng loa và phát ra âm thanh.\n\nNói với học sinh: đứng trước gương, bạn giơ tay phải thì người trong gương giơ tay bên kia. Tay giơ cao bằng nhau, chỉ khác bên.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -217,18 +217,14 @@
     }
   ],
   "goiY": [
-    "Làm bên phải trước. Kể bằng lời: quay sang cuộn dây, tới gần, hạ lồng, kéo về, quay lên, đẩy tới ô xám, giơ lồng.",
+    "Đứng trước gương rồi quay sang phải, đi ba bước. Người trong gương làm gì? Điều gì giữ nguyên, điều gì đổi?",
     {
-      "noiDung": "Bên phải: giơ lồng; quay phải 90; đi 53; hạ lồng; lùi 18; quay trái 90; đi 68; giơ lồng; lùi 68. Vì sao lùi 18? Vì 53 − 18 = 35, đúng cột của ô xám.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Về chỗ cũ: quay trái 90, đi 35, quay phải 90. Xe lại đứng y như lúc đầu, nên bên trái chỉ cần đổi chiều mọi góc quay.",
+      "noiDung": "Làm xong **một bên** trước, và cho xe về đúng chỗ, đúng hướng lúc đầu. Bên kia dùng lại được những con số nào? Muốn đổi chiều mọi lần quay mà không viết lại, robot có thể dựa vào dấu cộng, trừ của một con số không?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đặt biến **bên** = 1. **Lặp 2 lần**: mọi số 90 thay bằng **90 × bên**, cuối vòng lặp đặt bên = −1 × bên.",
-      "moSauLanThu": 3
+      "noiDung": "Cuộn dây nằm lệch khỏi ô xám? Lúc lồng đang giữ cuộn dây thì cuộn dây ở trước trục bánh 17 cm. Xét riêng hai lần: lúc xe nhìn ngang để kéo dây về đúng cột, và lúc xe nhìn lên để đẩy dây tới ô. Mỗi lần trục bánh dừng ở đâu?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

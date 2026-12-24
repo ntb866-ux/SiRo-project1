@@ -84,8 +84,8 @@ def ve_tinh():
                  'Tính từ dưới lên, quỹ đạo số **1** màu **đỏ**, số **2** màu **vàng**, số **3** màu **xanh lá**, số **4** màu **xanh dương**.\n\n'
                  '**Số đo**: xe đứng ngay dưới chỗ đỗ đầu tiên bên trái, các chỗ đỗ cách nhau **25 cm**. Quỹ đạo 1 cao hơn hàng vệ tinh **22 cm**, mỗi quỹ đạo tiếp theo cao thêm **22 cm** nữa.\n\n'
                  'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ) và **cảm biến màu** nhìn chúc xuống. Đi tới **14 cm** thì thấy rõ màu vệ tinh. Đi thêm **9 cm** thì vệ tinh nằm trong lồng, sát trước mũi xe.',
-        'nguyenLi': '**Độ cao theo số thứ tự.** Quỹ đạo số n cao hơn hàng vệ tinh 22 × n. Vì vậy quãng đẩy là **22 × n**, tỉ lệ thuận với n. Một công thức dùng cho cả bốn quỹ đạo. Mũi xe còn cách vệ tinh khoảng 2 cm lúc hạ lồng, nên vệ tinh dừng thấp hơn chính giữa quỹ đạo 2 cm. Quỹ đạo rộng 17 cm nên sai số đó không sao.\n\n'
-                    '**Số 0 nghĩa là không có gì.** Trước khi đọc màu, đặt bậc = 0. Thấy màu nào thì bậc đổi thành 1, 2, 3 hoặc 4. Nếu đọc xong mà bậc vẫn bằng 0 thì chỗ đó trống, và xe bỏ qua.\n\n'
+        'nguyenLi': '**Độ cao theo số thứ tự.** Các quỹ đạo cách đều nhau nên quãng đẩy **tỉ lệ thuận** với số thứ tự của quỹ đạo. Một công thức dùng cho cả bốn. Mũi xe còn cách vệ tinh khoảng 2 cm lúc hạ lồng, nên vệ tinh dừng thấp hơn chính giữa quỹ đạo 2 cm. Quỹ đạo rộng 17 cm nên sai số đó không sao.\n\n'
+                    '**Chỗ trống cũng là thông tin.** Không thấy màu nào cũng là một câu trả lời, và robot cần một cách để ghi lại câu trả lời đó. Robot không tự quên: điều nó nhớ ở chỗ đỗ trước vẫn còn nguyên cho tới khi bạn cho nó nhớ điều mới.\n\n'
                     '**Vì sao vệ tinh không rơi?** Trọng lực luôn kéo vệ tinh về phía Trái Đất. Nhưng vệ tinh bay ngang rất nhanh, nên trong lúc nó rơi xuống thì mặt đất cũng cong đi. Nó rơi mãi mà không chạm đất. Càng lên cao trọng lực càng yếu nên vệ tinh bay **chậm hơn**: ở độ cao 400 km khoảng 7,7 km/s, còn ở 35 786 km chỉ khoảng 3,1 km/s.\n\n'
                     'Nói với học sinh: quay một viên bi buộc dây quanh đầu. Tay bạn kéo dây vào, viên bi lại muốn bay thẳng ra, nên nó chạy vòng tròn. Trọng lực chính là sợi dây vô hình đó.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 40, 'moTa': 'Ít nhất hai vệ tinh đúng quỹ đạo (40 điểm)'}],
@@ -94,10 +94,11 @@ def ve_tinh():
             {'moTa': 'Cả bốn vệ tinh đúng quỹ đạo', 'dieuKien': du},
             {'moTa': 'Cả bốn vệ tinh, có vòng lặp, tối đa 28 khối', 'dieuKien': du + [CAN_LAP, khoi_toi_da(28)]},
         ],
-        'goiY': goi_y('Làm một chỗ đỗ trước. Xe cần biết điều gì về vệ tinh để biết phải đẩy bao xa?',
-                      'Giơ lồng, đi 14, đọc màu, đi 9, hạ lồng, đẩy tới, giơ lồng, rồi lùi về hàng xe. Vệ tinh đỏ cần đẩy 22 cm. Vệ tinh vàng thì sao?',
-                      'Đặt **bậc** = 0, rồi dùng bốn khối nếu: đỏ thì bậc = 1, vàng 2, xanh lá 3, xanh dương 4. Quãng đẩy = **22 × bậc**.',
-                      '**Lặp 5 lần**: đi 14, đọc màu, **nếu bậc > 0** thì đẩy lên rồi lùi về, lùi 14, quay phải 90, đi 25, quay trái 90.'),
+        'goiY': ['Bạn xách túi lên nhà bạn mình ở tầng 3. Mỗi tầng cao như nhau, vậy muốn biết phải leo bao nhiêu bậc thì bạn cần biết con số nào? Với vệ tinh, điều gì cho robot biết con số đó?',
+                 {'noiDung': 'Robot đổi **màu** thành **số thứ tự** quỹ đạo, rồi từ số thứ tự tính ra quãng đẩy. Gặp chỗ đỗ trống thì số thứ tự nên là mấy để robot biết mà bỏ qua?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Ở chỗ trống mà xe vẫn đẩy như có vệ tinh? Con số robot đang nhớ là của chỗ trống, hay còn sót lại từ vệ tinh trước? Xe lệch dần khỏi hàng thì cộng mọi quãng tới và mọi quãng lùi của một chỗ đỗ, hai tổng có bằng nhau không?',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 240,
     }, {
         'tenXe': 'Xe phóng vệ tinh: lồng và cảm biến màu',
@@ -149,7 +150,7 @@ def don_rac():
                  '- **Mảnh 1**: quay phải **40°**, cách **70 cm**\n- **Mảnh 2**: quay phải **120°**, cách **55 cm**\n- **Mảnh 3**: quay trái **90°**, cách **80 cm**\n\n'
                  'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng ở trước trục bánh **17 cm**. Khi trả rác, giơ lồng sớm một chút để mảnh rác nằm cách tâm trạm hơn **20 cm**, kẻo lúc quay xe hất nó đi.',
         'nguyenLi': '**Hướng và khoảng cách là đủ.** Muốn chỉ một chỗ trên mặt phẳng thì cần hai con số. Bản đồ ô vuông dùng (x, y), còn ra-đa dùng **góc** và **khoảng cách**. Cách thứ hai hợp với xe hơn: xe quay đúng góc rồi đi thẳng.\n\n'
-                    '**Một khối, ba lần dùng.** Ba mảnh rác chỉ khác nhau hai con số, còn các bước thì giống hệt. Vì vậy hãy viết một khối tự tạo có hai chỗ trống là **góc** và **xa**. Quay trái 90° cũng là quay phải **−90°**, nên không cần viết khối khác.\n\n'
+                    '**Một việc, ba lần dùng.** Ba mảnh rác chỉ khác nhau hai con số, còn các bước thì giống hệt. Quay trái cũng là quay phải một góc **âm**, nên mảnh bên trái không phải là trường hợp đặc biệt.\n\n'
                     '**Rác vũ trụ nguy hiểm vì nhanh.** Ở quỹ đạo thấp, mảnh rác bay khoảng 7,7 km/s. Động năng tăng theo **bình phương** tốc độ, nên một mảnh kim loại nhỏ cũng đục thủng được vỏ tàu. Ngoài đó gần như không có không khí cản, nên theo **quán tính** rác cứ bay mãi, có khi hàng trăm năm.\n\n'
                     'Nói với học sinh: bạn bịt mắt bạn mình rồi chỉ đường "quay phải một chút, đi năm bước". Chỉ hai thông tin đó là bạn ấy tới nơi.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 10, 'moTa': 'Đem ít nhất một mảnh rác về trạm (10 điểm)'}],
@@ -158,10 +159,11 @@ def don_rac():
             {'moTa': 'Đem về cả ba, phi hành gia và tấm chắn còn nguyên chỗ', 'dieuKien': ca_ba + [{'loai': 'vatTheConNguyen', 'vatThe': [3, 4, 5, 6, 7]}]},
             {'moTa': 'Đem về cả ba, dùng khối tự tạo, tối đa 14 khối', 'dieuKien': ca_ba + [CAN_KHOI_RIENG, khoi_toi_da(14)]},
         ],
-        'goiY': goi_y('Lấy mảnh 1 trước. Xe quay bao nhiêu độ? Tâm lồng nhô ra trước 17 cm, vậy trục bánh đi bao nhiêu xentimét?',
-                      'Mảnh 1: giơ lồng, quay phải 40, đi 70 − 17 = **53**, hạ lồng, lùi **49**, giơ lồng, lùi **4**, quay trái 40. Vì sao tách thành 49 và 4?',
-                      'Mảnh 2 và 3 làm y như vậy, chỉ đổi góc và khoảng cách. Tạo khối **lấy rác** có hai tham số **góc** và **xa**.',
-                      'Khối **lấy rác (góc, xa)**: phải góc; đi xa − 17; hạ lồng; lùi xa − 21; giơ lồng; lùi 4; trái góc. Gọi ba lần: (40, 70), (120, 55), (**−90**, 80).'),
+        'goiY': ['Chỉ đường cho một bạn bị bịt mắt đi lấy chiếc ghế rồi mang về đúng chỗ đang đứng. Bạn cần nói với bạn ấy hai thông tin nào?',
+                 {'noiDung': 'Ba mảnh rác lấy theo **cùng một cách**, chỉ khác hai con số. Viết cách lấy đó ra giấy, chừa trống hai chỗ. Lấy xong một mảnh, xe phải đứng ở đâu, nhìn hướng nào thì hai con số của mảnh kế tiếp mới còn đúng?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Mảnh rác bị hất văng khi xe quay? Nhìn xem lúc xe về giữa trạm, mảnh rác còn dính sát mũi xe hay đã ở xa hơn. Muốn nó nằm lại xa hơn một chút thì phải giơ lồng trước hay sau khi xe về hẳn tới tâm?',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 150,
     }, {
         'tenXe': 'Xe dọn rác có lồng trên cánh tay', 'giaiThichXe': 'Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C nâng hạ. Con quay giúp quay đúng hướng của từng mảnh rác.',
@@ -215,7 +217,7 @@ def mau_da():
                  '**Số đo**: gốc tọa độ ở giữa sân, xe đứng ở x = **−30**, nhìn lên trên. Các chỗ lấy mẫu ở x = **−30, 0, 30**, các phòng ở x = **−75** và **75**. Tất cả đều cách lối đi **40 cm** về phía trên hoặc phía dưới.\n\n'
                  'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Từ lối đi, tới **14 cm** thì **cảm biến màu** thấy rõ mẫu đá, đi thêm **9 cm** thì mẫu nằm trong lồng.',
         'nguyenLi': '**Hai dấu chỉ bốn góc.** Mỗi phòng ứng với một cặp số: *ngang* là −1 (trái) hoặc 1 (phải), *dọc* là 1 (trên) hoặc −1 (dưới). Hai lựa chọn nhân hai lựa chọn là **4 góc**. Đó cũng là bốn góc phần tư của mặt phẳng tọa độ.\n\n'
-                    '**Dấu làm thay câu "nếu".** Xe đang ở hoành độ x, phòng ở 75 × ngang, nên độ dời là **75 × ngang − x**. Kết quả âm thì khối "đi tới" tự chạy lùi. Góc quay **90 × dọc** cũng vậy: quay trái 90° để nhìn lên, hoặc quay trái −90° để nhìn xuống. Một đoạn chương trình giao được cho cả bốn phòng.\n\n'
+                    '**Dấu cho biết chiều.** Độ dời bằng hoành độ đích trừ hoành độ đang đứng. Kết quả dương là sang phải, âm là sang trái. Góc quay cũng có dấu: quay trái một góc âm chính là quay phải. Nhờ dấu, bốn phòng không cần bốn đoạn chương trình riêng.\n\n'
                     '**Đường về là đường đi viết ngược.** Muốn về chỗ cũ, làm các bước theo thứ tự ngược lại và đổi chiều từng bước: tới thành lùi, trái thành phải.\n\n'
                     '**Vì sao phải lấy mẫu đá?** Đất Sao Hỏa có màu đỏ gạch vì chứa **sắt oxit**, giống gỉ sắt. Màu của đá cho biết nó phản xạ ánh sáng nào, từ đó đoán được khoáng chất bên trong. Có loại khoáng chỉ hình thành khi có nước, nên mẫu đá kể lại quá khứ của hành tinh.\n\n'
                     'Nói với học sinh: để chỉ một góc lớp học, bạn chỉ cần trả lời hai câu: trái hay phải, trên hay dưới.',
@@ -225,10 +227,11 @@ def mau_da():
             {'moTa': 'Cả bốn mẫu đá đúng phòng, các tảng đá nâu còn nguyên chỗ', 'dieuKien': du + [{'loai': 'vatTheConNguyen', 'vatThe': [0, 1, 2, 3]}]},
             {'moTa': 'Cả bốn mẫu, có vòng lặp và khối tự tạo, tối đa 45 khối', 'dieuKien': du + [CAN_LAP, CAN_KHOI_RIENG, khoi_toi_da(45)]},
         ],
-        'goiY': goi_y('Làm một chỗ lấy mẫu trước: tới gần, đọc màu, lấy, lùi về lối đi. Nếu chỗ đó trống thì xe phải làm gì?',
-                      'Dùng hai biến **ngang** và **dọc**. Đỏ: −1 và 1. Vàng: 1 và 1. Xanh lá: −1 và −1. Xanh dương: 1 và −1. Đặt ngang = 0 trước khi đọc để biết chỗ trống.',
-                      'Khối **giao mẫu**: quay cho xe nhìn sang phải, đi **75 × ngang − x**, quay trái **90 × dọc**, đi 23, giơ lồng, rồi làm ngược lại để về. Biến **bên** là 1 khi xe đang nhìn lên, −1 khi nhìn xuống, nên bước quay đầu tiên là phải **90 × bên**.',
-                      'Vòng ngoài **lặp 3** cột, vòng trong **lặp 2** bên. Cuối vòng trong: quay phải 180, bên = −1 × bên. Cuối vòng ngoài: phải 90, đi 30, trái 90, tăng x thêm 30.'),
+        'goiY': ['Chỉ một góc lớp học mà chỉ được trả lời hai câu có hai lựa chọn. Bạn hỏi hai câu nào? Bốn phòng thí nghiệm có chỉ được bằng cách đó không?',
+                 {'noiDung': 'Nhìn màu xong, robot cần biết hai điều: phòng ở **bên nào** và ở **phía nào**. Quãng đường tới phòng còn tùy xe đang đứng ở cột nào. Muốn tính quãng đó thì lấy số nào trừ số nào?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Xe đi lạc sau khi giao mẫu đầu tiên? Đường về là đường đi viết ngược: bước cuối làm trước, mọi chiều đều đổi. Lấy mẫu ở hàng dưới mới lạc thì để ý: xe đang nhìn xuống, nên bên phải của xe là bên nào của sân?',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 330,
     }, {
         'tenXe': 'Xe lấy mẫu: lồng và cảm biến màu',
@@ -290,8 +293,8 @@ def cho_nuoc():
                  'Thành bể cao **0,8 cm**. Phải nâng ít nhất tới góc nào thì đáy thùng mới qua được thành bể?' % DI_BE,
         'nguyenLi': '**Đo bằng tiếng vọng.** Cảm biến phát một xung siêu âm rồi chờ tiếng vọng. Âm đi tới thùng nước rồi quay về nên quãng đường âm chạy gấp đôi khoảng cách: **d = v × t : 2**. Trên Trái Đất v khoảng 340 m/s. Trên Sao Hỏa không khí rất loãng và lạnh, âm chỉ chạy khoảng **240 m/s**, nên cảm biến mang từ Trái Đất lên phải chỉnh lại công thức. Trong giả lập này số đo đã được chỉnh sẵn.\n\n'
                     '**Vì sao đi đúng bằng số đo?** Tâm nam châm nhô ra trước cảm biến khoảng 1,7 cm, bằng nửa bề rộng thùng. Khi cảm biến tới chỗ mặt trước thùng thì nam châm tới đúng giữa thùng.\n\n'
-                    '**Đo một lần, dùng hai lần.** Cất số đo vào biến **xa**. Đi tới *xa*, rồi lùi đúng *xa* thì về giữa sân. Không cất vào biến thì lúc quay về, xe không biết mình đã đi bao nhiêu.\n\n'
-                    '**Nâng qua thành bể.** Lên 0,8 cm cần 360 × 0,8 : 2,51 ≈ **115°**. Vậy góc phải lớn hơn 360 + 115 = **475°**. Nâng hẳn lên 590° cho chắc.\n\n'
+                    '**Số đo thay đổi khi xe đi.** Càng tới gần tháp, số đo càng nhỏ. Tới nơi rồi mới đo thì không còn biết mình đã đi bao xa. Muốn về đúng chỗ cũ, robot phải giữ lại con số của lúc xuất phát.\n\n'
+                    '**Nâng qua thành bể.** Độ cao nâng lên **tỉ lệ thuận** với góc quay của động cơ C. Biết 360° lên được bao nhiêu xentimét thì tính được góc cần quay thêm để lên cao hơn thành bể. Nên nâng dư một chút, vì thùng có thể hơi nghiêng.\n\n'
                     '**Khối lượng và trọng lượng.** Thùng nước trên Sao Hỏa vẫn có **khối lượng** như trên Trái Đất, nhưng **trọng lượng** P = m × g nhỏ hơn, vì g ở đó chỉ khoảng **3,7 m/s²** so với 9,8 m/s². Thùng 1 kg nặng 9,8 N ở đây, còn trên đó chỉ nặng 3,7 N.\n\n'
                     'Nói với học sinh: bạn đứng trước vách núi và hét to. Tiếng vọng về càng muộn thì vách núi càng xa. Còn lên Sao Hỏa, chiếc cặp nặng 5 kg xách nhẹ như chưa tới 2 kg, dù sách vở bên trong vẫn đủ.',
         'mucTieu': [trong[0]],
@@ -301,10 +304,11 @@ def cho_nuoc():
             {'moTa': 'Đủ hai thùng, dùng vòng lặp và biến, tối đa 18 khối',
              'dieuKien': trong + [CAN_LAP, W.can(['variables_set'], 'đặt biến', 'set a variable'), khoi_toi_da(18)]},
         ],
-        'goiY': goi_y('Làm thùng bên phải trước. Xe phải đo khoảng cách lúc nào: trước hay sau khi quay về phía tháp?',
-                      'Nâng C lên **590** trước. Lấy nước: quay phải 90, đặt **xa** = khoảng cách siêu âm, đi xa, C tới 360, D 100 %, C tới 590, lùi xa.',
-                      'Đặt nước: quay phải 90, đi %d, hạ C tới **370**, dừng D, chờ 0,5 giây, C tới 590, lùi %d. Giờ xe đang nhìn xuống. Quay phải 90 nữa thì nhìn thấy gì?' % (DI_BE, DI_BE),
-                      'Quay phải 90 là nhìn thấy tháp bên trái. Mọi bước lặp lại y hệt, nên cho cả đoạn vào khối **lặp 2 lần**.'),
+        'goiY': ['Đứng nhìn một bức tường và đoán xem cách bao nhiêu bước, rồi quay lưng lại đoán tiếp. Lúc nào bạn đoán được? Robot cũng vậy: nó phải nhìn về đâu thì mới đo được tháp nước?',
+                 {'noiDung': 'Mỗi lượt chạy tháp đứng xa gần khác nhau, nên quãng đi không viết sẵn được. Robot phải giữ con số nào để đi tới, rồi còn quay về đúng giữa sân? Và nó phải lấy con số đó **vào lúc nào**?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Thùng nước vướng thành bể? Tính xem từ lúc nam châm chạm nắp thùng, động cơ C phải quay thêm bao nhiêu độ để lên 0,8 cm. Xe tới không đúng thùng? Lúc đo, xe đã đứng yên và nhìn thẳng về phía tháp chưa? Đo lại khi đã đi rồi thì số đo còn dùng để về được không?',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 180,
     }, {
         'tenXe': 'Xe chở nước: nam châm điện và siêu âm',

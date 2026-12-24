@@ -480,7 +480,7 @@
     "mauGiua"
   ],
   "deBai": "Đội cứu hộ đi trước để lại một **tấm bia năm vòng màu** cạnh nạn nhân. Mỗi màu là một số:\n\n- đen **−2**, đỏ **−1**, vàng **0**, xanh lá **+1**, xanh dương **+2**\n\n**Cộng cả năm vòng** lại, kể cả khi hai vòng cạnh nhau cùng màu. Tổng cho biết tình trạng nạn nhân, cũng là số **hộp cứu thương** cần lấy:\n\n- **0**: không bị thương. **1**: ổn định. **2**: bị thương nặng.\n\nHãy đọc bia rồi tới đỗ ở **trạm mang đúng số đó**. Mỗi lần bấm Chạy là một tấm bia khác.\n\n**Số đo**: mỗi vòng rộng **6 cm**. Từ chỗ xuất phát, mỗi lần đi tới 6 cm thì **cảm biến màu** ở mũi nằm giữa vòng kế tiếp. Đọc xong vòng thứ năm, quay phải 90: trạm **0** cách xe **50 cm**, các trạm cách nhau **35 cm**.",
-  "nguyenLi": "**Cộng số nguyên âm và dương.** Mỗi vòng làm tổng **tăng** hoặc **giảm**. Ví dụ đen, xanh dương, xanh lá, vàng, xanh lá: (−2) + 2 + 1 + 0 + 1 = **2**. Hai số đối nhau như −2 và +2 triệt tiêu nhau.\n\n**Biến cộng dồn.** Robot không nhớ năm màu. Nó chỉ giữ **một con số** là tổng tới lúc này, gặp vòng mới thì sửa con số đó. Máy tính tiền ở siêu thị cũng làm vậy. Phải đặt tổng về 0 trước khi bắt đầu.\n\n**Từ tổng ra quãng đường.** Trạm n cách bia 50 + 35 × n (cm). Đây là **hàm bậc nhất**: 50 là chỗ bắt đầu, 35 là phần tăng thêm mỗi trạm. Một công thức thay cho ba khối \"nếu\".\n\n**Vì sao phải cộng, không dùng luôn một màu?** Một màu đọc sai là sai ngay. Tấm bia buộc robot đọc đúng **cả năm** chỗ, và nhiều tấm bia khác nhau có thể cho cùng một tổng, nên không thể đoán mò.\n\nNói với học sinh: chơi cờ cá ngựa trên trục số. Thẻ xanh thì tiến, thẻ đỏ thì lùi. Hết năm thẻ, bạn đang đứng ở số mấy?",
+  "nguyenLi": "**Cộng số nguyên âm và dương.** Mỗi vòng làm tổng **tăng** hoặc **giảm**. Ví dụ đen, xanh dương, xanh lá, vàng, xanh lá: (−2) + 2 + 1 + 0 + 1 = **2**. Hai số đối nhau như −2 và +2 triệt tiêu nhau.\n\n**Biến cộng dồn.** Robot không nhớ năm màu. Nó chỉ giữ **một con số** là tổng tới lúc này, gặp vòng mới thì sửa con số đó. Máy tính tiền ở siêu thị cũng làm vậy. Phải đặt tổng về 0 trước khi bắt đầu.\n\n**Từ tổng ra quãng đường.** Các trạm cách đều nhau, nên quãng đường là một **hàm bậc nhất** của tổng: một phần cố định để tới trạm 0, cộng một phần tăng đều theo số trạm. Một phép tính dùng cho mọi tấm bia.\n\n**Vì sao phải cộng, không dùng luôn một màu?** Một màu đọc sai là sai ngay. Tấm bia buộc robot đọc đúng **cả năm** chỗ, và nhiều tấm bia khác nhau có thể cho cùng một tổng, nên không thể đoán mò.\n\nNói với học sinh: chơi cờ cá ngựa trên trục số. Thẻ xanh thì tiến, thẻ đỏ thì lùi. Hết năm thẻ, bạn đang đứng ở số mấy?",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -533,14 +533,14 @@
     }
   ],
   "goiY": [
-    "Tính tay trước: bia xanh lá, đen, xanh dương, đỏ, xanh lá có tổng bằng mấy?",
+    "Tính tay trước: bia xanh lá, đen, xanh dương, đỏ, xanh lá có tổng bằng mấy? Lúc tính, bạn có cần nhớ cả năm màu không, hay chỉ nhớ một con số?",
     {
-      "noiDung": "Đặt biến **tổng** = 0. **Lặp 5 lần**: đi tới 6, rồi hỏi màu. Thấy đen thì tăng tổng thêm −2, thấy đỏ thì −1, thấy xanh lá thì 1, thấy xanh dương thì 2. Vàng thì không cần làm gì.",
-      "moSauLanThu": 1
+      "noiDung": "Robot đọc từng vòng và luôn giữ **tổng tới lúc này**. Trước vòng đầu tiên, tổng bằng mấy? Gặp mỗi màu thì tổng đổi thế nào? Đọc đủ năm vòng rồi, làm sao từ tổng tính ra quãng đường tới trạm?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Đọc xong, quay phải 90 rồi đi tới **50 + 35 × tổng**.",
-      "moSauLanThu": 2
+      "noiDung": "Đỗ sai trạm? Che bớt sân, tự cộng tấm bia của lượt vừa chạy rồi so với trạm xe tới. Lệch thì xem màu nào đang cộng sai hoặc bị bỏ qua, và robot đã đọc đủ năm vòng, mỗi vòng đúng một lần chưa.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

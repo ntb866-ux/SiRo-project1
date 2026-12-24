@@ -67,7 +67,7 @@ def do_ca_voi():
                  'Xe có **cánh tay mang lồng**, động cơ cổng **C**: **80** là giơ, **0** là hạ. Tâm lồng ở trước trục bánh **17 cm**. Khi xe đã quay mặt về bên trái ở ô xuất phát, đi thêm **20 cm** là cá voi nằm giữa vùng ngắm.',
         'nguyenLi': '**Tiếng vọng đo khoảng cách.** Cảm biến phát ra một tiếng siêu âm rồi đợi tiếng dội lại. Âm đi tới vật và quay về nên quãng đường gấp đôi khoảng cách: d = v × t : 2. Trong không khí âm đi khoảng 340 m/s, nên vật cách 30 cm thì tiếng vọng về sau chưa tới 0,002 giây.\n\n'
                     '**Nhiều loài cá voi cũng làm vậy.** Cá voi có răng, cá heo phát tiếng lách cách rồi nghe tiếng dội để tìm mồi trong nước tối. Trong nước biển âm đi khoảng 1500 m/s, nhanh hơn trong không khí hơn 4 lần.\n\n'
-                    '**Đếm để nhớ đường về.** Xe không biết trước cá voi ở đâu, nên dùng vòng lặp **cho đến khi** nghe thấy vật ở gần. Mỗi lần đi 35 cm thì biến **n** tăng 1. Tìm thấy rồi, quãng đường về ô xuất phát là 35 × n. Không đếm thì tìm được cá voi mà lại quên đường về.\n\n'
+                    '**Đếm để nhớ đường về.** Xe không biết trước cá voi ở đâu, nên cũng không biết trước mình sẽ đi bao xa. Các vòng cách đều nhau, vì vậy quãng đường đã đi **tỉ lệ thuận** với số vòng đã ghé. Không đếm thì tìm được cá voi mà lại quên đường về.\n\n'
                     'Nói với học sinh: bạn bịt mắt đi dọc hành lang, vừa đi vừa gõ tường, tới chỗ nghe tiếng khác thì dừng. Muốn quay lại đúng chỗ cũ, bạn phải đếm bước chân lúc đi.',
         'mucTieu': trong,
         'sao': [
@@ -75,10 +75,11 @@ def do_ca_voi():
             {'moTa': 'San hô còn nguyên, xe thả cá voi rồi lùi về ô trắng', 'dieuKien': [{'loai': 'vatTheConNguyen', 'vatThe': [0, 1, 2]}, {'loai': 'dungTrongVung', 'vung': 'nha'}]},
             {'moTa': 'Dùng cảm biến khoảng cách và biến, tối đa 16 khối', 'dieuKien': [W.can(['sra_khoang_cach'], 'khoảng cách', 'distance'), CAN_BIEN, khoi_toi_da(16)]},
         ],
-        'goiY': goi_y('Giả sử cá voi luôn ở vòng 1. Kể bằng lời: giơ lồng, đi 35, quay trái, tới gần, hạ lồng, kéo về lối đi, quay trái, đi về.',
-                      'Tới gần: lối đi cách tâm vòng 37 cm, lồng ở trước trục bánh 17 cm, nên đi 37 − 17 = **20 cm**. Hạ lồng rồi lùi đúng 20 cm.',
-                      'Chưa biết vòng nào thì dùng **lặp lại cho đến khi** khoảng cách **< 45**: mỗi lần đi 35. Bạn cần nhớ điều gì để biết đường về?',
-                      'Đặt biến **n** = 0, mỗi lần đi 35 thì tăng n thêm 1. Lúc về đi **20 + 35 × n**, giơ lồng, rồi lùi 20.'),
+        'goiY': ['Bịt mắt đi dọc hành lang có bốn cửa, chỉ một cửa đang mở. Nhờ đâu bạn biết mình vừa tới cửa mở? Muốn quay về chỗ cũ, bạn phải nhớ điều gì từ lúc đi?',
+                 {'noiDung': 'Robot ghé từng vòng tròn và nghe xem vòng đó có cá voi không. Số vòng phải ghé mỗi lượt chạy một khác. Robot cần giữ lại **con số nào** để lúc về biết đường dài bao nhiêu?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Lồng trùm hụt cá voi? Vẽ xe nhìn từ trên xuống, ghi hai số đề cho: tâm vòng cách lối đi bao xa, tâm lồng ở trước trục bánh bao xa. Trục bánh phải đi bao nhiêu? Nếu lấy được mà thả sai chỗ, hãy so đường về của lượt cá voi ở gần với lượt cá voi ở xa.',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 120,
     }, {
         'tenXe': 'Xe dò cá voi: siêu âm bên hông và lồng',
@@ -130,7 +131,7 @@ def rac_tau():
                  '**Số đo** (từ chỗ xe đứng): khối rác ở phía trước **45 cm**, khu tái chế ở phía sau **45 cm**, cùng một cột. Lối đi vòng ở bên phải cột **30 cm**. Tàu thứ hai và khu tái chế của nó giống hệt, dời sang phải **60 cm**.\n\n'
                  'Nam châm ở trước trục bánh **15 cm**. **Động cơ C** nâng hạ nam châm: **360°** là chạm nắp khối rác trên sàn, **850°** là cao nhất. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả.',
         'nguyenLi': '**Vì sao phải nhấc?** Kéo ngang thì thành hầm chặn phần dưới của khối, còn nam châm kéo phần trên. Hai lực ngược chiều đặt ở hai độ cao khác nhau tạo ra **moment** làm khối lật nghiêng, dễ tuột khỏi nam châm. Nhấc lên cao hơn thành thì không còn gì cản. Động cơ C quay từ 360° tới 850° là 490°, mỗi vòng 360° lên 2,51 cm, vậy khối rác lên 490 : 360 × 2,51 ≈ **3,4 cm**, cao hơn thành hầm 1,2 cm.\n\n'
-                    '**Đi vòng không phải là đi phí.** Đường thẳng ngắn nhất từ tàu tới khu tái chế bị rào chắn. Xe đi ba cạnh của hình chữ nhật: sang phải 30, xuống 45, rồi vào từ bên phải. Robot trong kho hàng cũng tìm đường vòng quanh kệ như vậy.\n\n'
+                    '**Đi vòng không phải là đi phí.** Đường thẳng ngắn nhất từ tàu tới khu tái chế bị rào chắn. Đường ngắn nhất xe **đi được** là đường gấp khúc men theo các cạnh của hình chữ nhật. Robot trong kho hàng cũng tìm đường vòng quanh kệ như vậy.\n\n'
                     '**Dời hình.** Tàu thứ hai cùng khu của nó là hình thứ nhất **dời sang phải 60 cm**. Phép dời giữ nguyên mọi độ dài và góc quay. Nếu cuối mỗi lượt xe đứng đúng chỗ bắt đầu nhưng dời 60 cm, vẫn nhìn lên, thì chạy lại y nguyên là xong tàu thứ hai.\n\n'
                     'Nói với học sinh: lấy quả trứng ra khỏi vỉ, bạn không kéo ngang mà nhấc thẳng lên. Muốn vào nhà có cổng đóng thì đi vòng sang cửa bên.',
         'mucTieu': [dict(vao(0))],
@@ -140,10 +141,11 @@ def rac_tau():
              'dieuKien': [vao(0), vao(1), {'loai': 'vatTheNhacCao', 'vatThe': 0, 'cao': 3}, {'loai': 'vatTheNhacCao', 'vatThe': 1, 'cao': 3}, {'loai': 'vatTheConNguyen', 'vatThe': [2, 3]}]},
             {'moTa': 'Cả hai khối đúng khu, có vòng lặp và khối tự tạo', 'dieuKien': [vao(0), vao(1), CAN_LAP, CAN_KHOI_RIENG]},
         ],
-        'goiY': goi_y('Làm con tàu bên trái trước. Lấy: nâng nam châm, đi tới, hạ, hút, nâng, lùi. Nam châm nhô ra trước 15 cm thì phải đi bao nhiêu để tới 45 cm?',
-                      'Lấy rác: đi **30**, C tới 360, D 100 %, C tới 850, lùi 30. Đi vòng: phải 90, đi 30, phải 90, đi 45, phải 90. Giờ xe nhìn thẳng vào khu tái chế.',
-                      'Đặt rác: đi **15**, C tới 360, dừng D, chờ 0,5 giây, C tới 850, lùi 15. Muốn sang tàu thứ hai: phải 90, đi 45, phải 90, đi 30, trái 90.',
-                      'Tạo hai khối riêng **lấy rác** và **đặt rác**, rồi **lặp 2 lần** cả đường đi. Lệnh nâng C tới 850 lúc đầu để ngoài vòng lặp.'),
+        'goiY': ['Dùng hai ngón tay gắp cục tẩy ra khỏi hộp bút rồi đặt sang hộp khác. Kể từng việc tay bạn làm. Việc nào phải xong rồi tay mới được rời đi?',
+                 {'noiDung': 'Chia một chuyến thành ba phần: **lấy**, **đi vòng**, **đặt**. Xong con tàu bên trái, xe phải đứng ở đâu và nhìn hướng nào thì con tàu bên phải làm được y như cũ?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Rác tuột giữa đường, hoặc bị kéo theo khi xe rời khu tái chế? Xem lại thứ tự giữa việc cho nam châm hút, nhả và việc đưa nó lên, xuống. Nam châm dừng lệch khỏi khối rác? Nó nhô ra trước trục bánh 15 cm, cả lúc lấy lẫn lúc đặt.',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 150,
     }, {
         'tenXe': 'Xe cẩu rác có nam châm điện',
@@ -203,8 +205,8 @@ def cap_quang():
                  'Bốn trạm nằm phía trên lối đi, biển màu nằm **trên lối đi**, trước mỗi trạm. Hai trạm có biển xám là trạm không dùng. Mỗi lần bấm Chạy, các biển lại **đổi chỗ**. Đường đi dài, nên hãy đọc biển **một lần** rồi nhớ.\n\n'
                  '**Số đo**: xe nhìn sang phải. Đi **32 cm** là tới trước trạm 1, các trạm cách nhau **32 cm**. Khi xe dừng đúng trước trạm, **cảm biến màu** dưới gầm nằm ngay trên biển. Trạm cách lối đi **45 cm**. Cuộn cáp ở bên trái chỗ xuất phát, máy chủ ở bên phải, mỗi thứ cách **40 cm**.\n\n'
                  'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.',
-        'nguyenLi': '**Thu thập trước, hành động sau.** Chương trình có hai phần. Phần một chỉ đọc biển và cất **số thứ tự** trạm vào hai biến *cáp* và *máy*. Phần hai không cần nhìn biển nữa, chỉ tính quãng đường 32 × số trạm. Cách dò lần lượt từ đầu đến cuối gọi là **tìm kiếm tuần tự**.\n\n'
-                    '**Hai việc giống nhau, khác hai con số.** Lấy cáp thì quay trái, lấy máy chủ thì quay phải. Khối tự tạo *chở (góc, trạm)* nhận góc −90 hoặc 90 và số trạm, nên viết một lần dùng được hai lần. Quay phải −90° chính là quay trái 90°.\n\n'
+        'nguyenLi': '**Thu thập trước, hành động sau.** Phần đầu chỉ đọc biển và nhớ. Phần sau không cần nhìn biển nữa, chỉ dùng điều đã nhớ để tính đường đi. Cách dò lần lượt từ đầu đến cuối gọi là **tìm kiếm tuần tự**.\n\n'
+                    '**Hai việc giống nhau.** Lấy cáp và lấy máy chủ có cùng các bước, chỉ khác phía phải quay và trạm phải tới. Quay phải một góc âm chính là quay trái, nên hai phía cũng chỉ là hai con số khác nhau.\n\n'
                     '**Vì sao gọi là cáp quang?** Sợi thuỷ tinh mảnh dẫn **ánh sáng** thay cho dòng điện. Ánh sáng đi trong lõi, gặp lớp vỏ có chiết suất nhỏ hơn dưới góc tới đủ lớn thì **phản xạ toàn phần**, không lọt ra ngoài. Nhờ vậy tín hiệu đi hàng chục kilômét mới cần khuếch đại. Phần lớn dữ liệu giữa các châu lục đi qua cáp dưới đáy biển.\n\n'
                     'Nói với học sinh: đi siêu thị, bạn đọc bảng chỉ dẫn xem sữa ở dãy mấy, bánh ở dãy mấy, ghi ra giấy, rồi mới đẩy xe đi lấy. Không ai chạy qua lại để đọc bảng từng món.',
         'mucTieu': [vao[0]],
@@ -213,10 +215,11 @@ def cap_quang():
             {'moTa': 'Cả cuộn cáp và máy chủ vào đúng trạm, phao chắn còn nguyên', 'dieuKien': vao + [{'loai': 'vatTheConNguyen', 'vatThe': [2, 3]}]},
             {'moTa': 'Đủ cả hai, có vòng lặp và khối tự tạo, trong 150 giây', 'dieuKien': vao + [CAN_LAP, CAN_KHOI_RIENG, {'loai': 'thoiGianDuoi', 'giay': 150}]},
         ],
-        'goiY': goi_y('Chia làm hai phần: đi hết bốn trạm để **đọc biển**, lùi về, rồi mới **chở**. Phần một cần nhớ những con số nào?',
-                      'Phần một: đặt i = 0; **lặp 4 lần** { tăng i thêm 1; đi 32; nếu thấy vàng thì đặt *cáp* = i; nếu thấy xanh dương thì đặt *máy* = i }. Xong thì lùi 128.',
-                      'Chở cáp: quay trái 90, đi 23, hạ lồng, lùi 23, quay phải 90, đi 32 × cáp, quay trái 90, đi 28, giơ lồng, rồi quay về theo đường cũ. Vì sao là 23 và 28?',
-                      'Tạo khối **chở (góc, trạm)**: phải góc, đi 23, hạ, lùi 23, trái góc, đi 32 × trạm, trái 90, đi 28, giơ, lùi 28, phải 90, lùi 32 × trạm. Gọi với (−90, cáp) và (90, máy).'),
+        'goiY': ['Đi qua bốn tấm biển một lần rồi che hết lại. Bạn cần ghi gì ra giấy để vẫn chở đúng hai món hàng?',
+                 {'noiDung': 'Khi đi qua các trạm, robot cần luôn biết mình đang ở trạm thứ mấy. Gặp biển vàng thì nó ghi lại điều gì? Chuyến chở cáp và chuyến chở máy chủ giống nhau ở đâu, khác nhau ở **hai điều** nào?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Hàng vào sai trạm? So trạm xe rẽ vào với tấm biển đúng: lệch luôn một trạm thì xem lại lúc nào robot đếm, trước hay sau khi tới biển. Hàng nằm ngoài trạm? Tâm lồng ở trước trục bánh 17 cm, cả lúc lấy lẫn lúc đặt.',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 200,
     }, {
         'tenXe': 'Xe kéo cáp: lồng và cảm biến màu dưới gầm',
@@ -273,7 +276,7 @@ def gian_pin():
                  'Mỗi giàn quay quanh một trục đứng ở đầu trái của cần. Xe đẩy cần từ phía dưới lên bằng **mũi phẳng**.\n\n'
                  '**Số đo**: ba ô trắng cách nhau **50 cm**, xe bắt đầu ở ô 1. Từ ô trắng đi tới **26 cm** thì mũi xe **vừa chạm** cần. Mỗi giàn có vạch đỏ ghi khoảng cách từ **trục** tới **mép trái của mũi xe**: giàn 1 là **8 cm**, giàn 2 là **12 cm**, giàn 3 là **16 cm**.\n\n'
                  'Chạm rồi thì phải đẩy thêm bao nhiêu để cần xoay 45°? Đẩy thiếu hay đẩy quá đều lệch hướng nắng, mỗi giàn chỉ được lệch tối đa **8°**. Xoay xong nhớ lùi xe ra.',
-        'nguyenLi': '**Tam giác vuông cân.** Trục, chỗ cần lúc đầu và mép mũi xe tạo thành một tam giác vuông. Cạnh nằm ngang là khoảng cách *r* từ trục tới mép mũi xe, cạnh đứng là đoạn đẩy *d*. Góc 45° thì tam giác vuông **cân**, nên **d = r**. Giàn 1 đẩy 8 cm, giàn 2 đẩy 12 cm, giàn 3 đẩy 16 cm. Tổng quát: tan(góc) = d : r.\n\n'
+        'nguyenLi': '**Tam giác vuông.** Trục, chỗ cần lúc đầu và mép mũi xe tạo thành một tam giác vuông. Cạnh nằm ngang là khoảng cách *r* từ trục tới mép mũi xe, cạnh đứng là đoạn đẩy *d*. Hai cạnh đó quyết định góc xoay: tan(góc) = d : r. Riêng góc 45° thì tam giác có dạng đặc biệt, thử vẽ ra để thấy.\n\n'
                     '**Ba tam giác đồng dạng.** Đẩy càng xa trục thì phải đẩy càng dài mới được cùng một góc. Bù lại, **lực** cần dùng nhỏ hơn: moment lực bằng lực nhân cánh tay đòn. Vì vậy tay nắm cửa luôn ở xa bản lề.\n\n'
                     '**Vì sao ba giàn xoay cùng một góc?** Mặt Trời ở rất xa nên các tia nắng tới sân coi như **song song**.\n\n'
                     '**Vì sao phải vuông góc với nắng?** Cùng một tấm pin, quay nghiêng đi góc θ so với hướng đón thẳng thì phần nắng hứng được chỉ còn cos θ. Lệch 45° thì còn khoảng 71 %, lệch 60° còn một nửa.\n\n'
@@ -284,10 +287,11 @@ def gian_pin():
             {'moTa': 'Xoay đúng cả ba giàn pin', 'dieuKien': vao},
             {'moTa': 'Cả ba giàn đúng, dùng vòng lặp và biến, tối đa 9 khối', 'dieuKien': vao + [CAN_LAP, CAN_BIEN, khoi_toi_da(9)]},
         ],
-        'goiY': goi_y('Vẽ ra giấy giàn 1: trục, cần nằm ngang, cần sau khi xoay 45°. Mũi xe chạm cần ở đâu? Đó là tam giác gì?',
-                      'Tam giác vuông có góc 45° là tam giác vuông cân, nên đoạn đẩy bằng khoảng cách tới trục. Giàn 1: đi 26 + 8 = **34**, rồi lùi 34.',
-                      'Sang ô kế tiếp: quay phải 90, đi 50, quay trái 90. Giàn 2 đi 26 + 12, giàn 3 đi 26 + 16. Con số nào thay đổi, mỗi lần thêm bao nhiêu?',
-                      'Đặt biến **r** = 8. **Lặp 3 lần** { đi 26 + r; lùi 26 + r; phải 90; đi 50; trái 90; tăng r thêm 4 }.'),
+        'goiY': ['Vẽ giàn 1 lên giấy ô vuông. Nối ba điểm: trục, chỗ mũi xe vừa chạm cần, chỗ mũi xe khi cần đã xoay xong. Đó là tam giác gì? Hai cạnh góc vuông dài thế nào so với nhau?',
+                 {'noiDung': 'Ba giàn chỉ khác nhau **một con số**, và con số đó thay đổi đều từ giàn này sang giàn kia. Robot nên nhớ con số nào, và sau mỗi giàn thì sửa nó ra sao?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Cần xoay thiếu hoặc quá? Quãng xe đi gồm hai đoạn: từ ô trắng tới lúc vừa chạm, rồi đoạn đẩy. Bạn đã tính đủ hai đoạn chưa? Giàn 1 đúng mà giàn 2 sai thì xem đoạn đẩy ở giàn 2 có còn là số của giàn 1 không.',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 120,
     }, {
         'tenXe': 'Xe đẩy cần mũi phẳng', 'giaiThichXe': 'Mũi xe phẳng đẩy vào cần cam của giàn pin. Con quay giữ cho xe đi thẳng và quay đúng 90°.',

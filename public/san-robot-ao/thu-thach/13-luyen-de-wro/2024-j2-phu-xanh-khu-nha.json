@@ -280,7 +280,7 @@
     "thoiGian"
   ],
   "deBai": "Ba ngôi nhà đang chờ **chậu cây xanh**. Hãy đẩy chậu 1 và chậu 2 vào **sân xám** trước hai chung cư, đẩy chậu 3 vào **trong nhà**. Sau đó **đóng cửa trượt** (màu cam) lại để giữ mát. Mỗi việc được **10 điểm**.\n\nĐừng làm xê dịch hai **chung cư** và **hàng rào** trắng.\n\n**Số đo**: ba cột cách nhau **45 cm**, xe đứng dưới cột 1. Tâm ba chậu cách trục bánh xe **20 cm**. Tính từ trục bánh xe lên tới tâm chỗ đặt: sân 1 là **55 cm**, sân 2 là **75 cm**, trong nhà là **104 cm**. Mũi xe ở trước trục bánh **13 cm**, nửa bề dày chậu khoảng **2,5 cm**.\n\n**Cửa trượt** dài **26 cm**, nằm bên phải lối vào. Đẩy vào **đầu bên phải** của cửa, theo hướng sang trái, cửa trượt **26 cm** là kín. Cửa cao hơn hàng xe **91 cm**. Đầu phải của cửa cách cột 3 là **40 cm**.\n\nViệc nào phải làm sau cùng? Vì sao?",
-  "nguyenLi": "**Khối có tham số.** Giao ba chậu là một việc làm ba lần, chỉ khác quãng đường. Khối *giao cây (quãng)* nhận con số đó từ ngoài vào, giống hàm f(x): cùng một quy tắc, x khác nhau thì kết quả khác nhau. Quãng = khoảng cách tới chỗ đặt − 13 − 2,5: được khoảng **40**, **60** và **89** cm.\n\n**Thứ tự quan trọng.** Đóng cửa trước thì chậu không vào được. Việc \"cây ở trong nhà\" là **điều kiện cần** của việc \"đóng cửa\". Kĩ sư vẽ các mối phụ thuộc như vậy thành sơ đồ trước khi lên lịch thi công.\n\n**Đẩy đúng trục.** Mũi xe đẩy vào đầu cửa, đường của lực đi qua **trọng tâm** nên cửa trượt thẳng. Đẩy lệch thì lực có cánh tay đòn, sinh ra **mômen** làm cửa xoay ngang. Đẩy chậu cây cũng vậy: mũi xe phải chạm đúng giữa chậu.\n\n**Cây làm mát nhà thế nào?** Tán lá che nắng, và lá **thoát hơi nước**. Mỗi gam nước bay hơi lấy đi khoảng **2400 J** nhiệt từ lá và không khí. Đóng cửa thì chặn **đối lưu**, không khí nóng bên ngoài không tràn vào.\n\nNói với học sinh: cất đồ ăn vào tủ lạnh rồi mới đóng cửa tủ. Không ai làm ngược lại, và cũng không ai quên bước đóng cửa.",
+  "nguyenLi": "**Một việc, nhiều con số.** Giao ba chậu là một việc làm ba lần, chỉ khác quãng đường. Nó giống hàm f(x): cùng một quy tắc, x khác nhau thì kết quả khác nhau. Quãng xe đi luôn ngắn hơn khoảng cách tới chỗ đặt, vì mũi xe và nửa chậu cây đã nằm sẵn ở phía trước trục bánh.\n\n**Thứ tự quan trọng.** Đóng cửa trước thì chậu không vào được. Việc \"cây ở trong nhà\" là **điều kiện cần** của việc \"đóng cửa\". Kĩ sư vẽ các mối phụ thuộc như vậy thành sơ đồ trước khi lên lịch thi công.\n\n**Đẩy đúng trục.** Mũi xe đẩy vào đầu cửa, đường của lực đi qua **trọng tâm** nên cửa trượt thẳng. Đẩy lệch thì lực có cánh tay đòn, sinh ra **mômen** làm cửa xoay ngang. Đẩy chậu cây cũng vậy: mũi xe phải chạm đúng giữa chậu.\n\n**Cây làm mát nhà thế nào?** Tán lá che nắng, và lá **thoát hơi nước**. Mỗi gam nước bay hơi lấy đi khoảng **2400 J** nhiệt từ lá và không khí. Đóng cửa thì chặn **đối lưu**, không khí nóng bên ngoài không tràn vào.\n\nNói với học sinh: cất đồ ăn vào tủ lạnh rồi mới đóng cửa tủ. Không ai làm ngược lại, và cũng không ai quên bước đóng cửa.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -334,18 +334,14 @@
     }
   ],
   "goiY": [
-    "Giao chậu 1 trước: đi tới, lùi về, sang cột kế. Ba lần giao giống nhau ở đâu, khác nhau ở con số nào?",
+    "Cất đồ ăn vào tủ lạnh rồi đóng cửa tủ: đổi thứ tự được không? Ba lần giao chậu cây giống nhau ở đâu, khác nhau ở con số nào?",
     {
-      "noiDung": "Sân 1 cách 55 cm. Chậu nằm trước mũi xe nên xe chỉ đi 55 − 13 − 2,5 ≈ **40**. Tính tương tự cho 75 và 104.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Khối **giao cây (quãng)**: đi quãng, lùi quãng, quay phải 90, đi 45, quay trái 90. Gọi ba lần với 40, 60, 89. Sau đó xe ở bên phải cột 3, cách **45 cm**.",
+      "noiDung": "Đề cho khoảng cách từ **trục bánh** tới **tâm** chỗ đặt. Nhưng phần nào của xe chạm vào chậu, và chạm vào phần nào của chậu? Vẽ xe và chậu nhìn từ bên hông rồi tính quãng xe phải đi.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đóng cửa: xe phải vòng ra bên phải cửa. Quay phải 90, đi 13, quay trái 90, đi 91, quay trái 90, rồi đi **31**. Mũi xe đi 5 cm thì chạm cửa, đẩy thêm 26 cm là kín.",
-      "moSauLanThu": 3
+      "noiDung": "Cửa không nhúc nhích hoặc xoay ngang? Xe phải đẩy vào đầu bên phải của cửa. Vậy trước khi đẩy, xe phải đứng bên nào của cửa? Từ lúc giao xong chậu 3, xe đang ở cột nào, và mũi xe dài 13 cm có đủ chỗ để quay vào không?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 150

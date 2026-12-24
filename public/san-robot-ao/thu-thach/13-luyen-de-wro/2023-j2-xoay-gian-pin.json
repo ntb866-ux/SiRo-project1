@@ -373,7 +373,7 @@
     "thoiGian"
   ],
   "deBai": "Buổi sáng, Mặt Trời ở góc **trên bên trái** sân. Ba **giàn pin** đang đứng sai hướng. Hãy đẩy **cần cam** để mỗi giàn xoay đúng **45°**, nằm dọc theo **vạch cam** vẽ trên sân. Khi đó tia nắng (vạch vàng) chiếu vuông góc vào mặt pin.\n\nMỗi giàn quay quanh một trục đứng ở đầu trái của cần. Xe đẩy cần từ phía dưới lên bằng **mũi phẳng**.\n\n**Số đo**: ba ô trắng cách nhau **50 cm**, xe bắt đầu ở ô 1. Từ ô trắng đi tới **26 cm** thì mũi xe **vừa chạm** cần. Mỗi giàn có vạch đỏ ghi khoảng cách từ **trục** tới **mép trái của mũi xe**: giàn 1 là **8 cm**, giàn 2 là **12 cm**, giàn 3 là **16 cm**.\n\nChạm rồi thì phải đẩy thêm bao nhiêu để cần xoay 45°? Đẩy thiếu hay đẩy quá đều lệch hướng nắng, mỗi giàn chỉ được lệch tối đa **8°**. Xoay xong nhớ lùi xe ra.",
-  "nguyenLi": "**Tam giác vuông cân.** Trục, chỗ cần lúc đầu và mép mũi xe tạo thành một tam giác vuông. Cạnh nằm ngang là khoảng cách *r* từ trục tới mép mũi xe, cạnh đứng là đoạn đẩy *d*. Góc 45° thì tam giác vuông **cân**, nên **d = r**. Giàn 1 đẩy 8 cm, giàn 2 đẩy 12 cm, giàn 3 đẩy 16 cm. Tổng quát: tan(góc) = d : r.\n\n**Ba tam giác đồng dạng.** Đẩy càng xa trục thì phải đẩy càng dài mới được cùng một góc. Bù lại, **lực** cần dùng nhỏ hơn: moment lực bằng lực nhân cánh tay đòn. Vì vậy tay nắm cửa luôn ở xa bản lề.\n\n**Vì sao ba giàn xoay cùng một góc?** Mặt Trời ở rất xa nên các tia nắng tới sân coi như **song song**.\n\n**Vì sao phải vuông góc với nắng?** Cùng một tấm pin, quay nghiêng đi góc θ so với hướng đón thẳng thì phần nắng hứng được chỉ còn cos θ. Lệch 45° thì còn khoảng 71 %, lệch 60° còn một nửa.\n\nNói với học sinh: cầm quyển vở hứng mưa. Giơ mặt vở thẳng về phía mưa bay tới thì ướt nhiều nhất, quay cạnh vở về phía mưa thì gần như không ướt.",
+  "nguyenLi": "**Tam giác vuông.** Trục, chỗ cần lúc đầu và mép mũi xe tạo thành một tam giác vuông. Cạnh nằm ngang là khoảng cách *r* từ trục tới mép mũi xe, cạnh đứng là đoạn đẩy *d*. Hai cạnh đó quyết định góc xoay: tan(góc) = d : r. Riêng góc 45° thì tam giác có dạng đặc biệt, thử vẽ ra để thấy.\n\n**Ba tam giác đồng dạng.** Đẩy càng xa trục thì phải đẩy càng dài mới được cùng một góc. Bù lại, **lực** cần dùng nhỏ hơn: moment lực bằng lực nhân cánh tay đòn. Vì vậy tay nắm cửa luôn ở xa bản lề.\n\n**Vì sao ba giàn xoay cùng một góc?** Mặt Trời ở rất xa nên các tia nắng tới sân coi như **song song**.\n\n**Vì sao phải vuông góc với nắng?** Cùng một tấm pin, quay nghiêng đi góc θ so với hướng đón thẳng thì phần nắng hứng được chỉ còn cos θ. Lệch 45° thì còn khoảng 71 %, lệch 60° còn một nửa.\n\nNói với học sinh: cầm quyển vở hứng mưa. Giơ mặt vở thẳng về phía mưa bay tới thì ướt nhiều nhất, quay cạnh vở về phía mưa thì gần như không ướt.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -455,18 +455,14 @@
     }
   ],
   "goiY": [
-    "Vẽ ra giấy giàn 1: trục, cần nằm ngang, cần sau khi xoay 45°. Mũi xe chạm cần ở đâu? Đó là tam giác gì?",
+    "Vẽ giàn 1 lên giấy ô vuông. Nối ba điểm: trục, chỗ mũi xe vừa chạm cần, chỗ mũi xe khi cần đã xoay xong. Đó là tam giác gì? Hai cạnh góc vuông dài thế nào so với nhau?",
     {
-      "noiDung": "Tam giác vuông có góc 45° là tam giác vuông cân, nên đoạn đẩy bằng khoảng cách tới trục. Giàn 1: đi 26 + 8 = **34**, rồi lùi 34.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Sang ô kế tiếp: quay phải 90, đi 50, quay trái 90. Giàn 2 đi 26 + 12, giàn 3 đi 26 + 16. Con số nào thay đổi, mỗi lần thêm bao nhiêu?",
+      "noiDung": "Ba giàn chỉ khác nhau **một con số**, và con số đó thay đổi đều từ giàn này sang giàn kia. Robot nên nhớ con số nào, và sau mỗi giàn thì sửa nó ra sao?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đặt biến **r** = 8. **Lặp 3 lần** { đi 26 + r; lùi 26 + r; phải 90; đi 50; trái 90; tăng r thêm 4 }.",
-      "moSauLanThu": 3
+      "noiDung": "Cần xoay thiếu hoặc quá? Quãng xe đi gồm hai đoạn: từ ô trắng tới lúc vừa chạm, rồi đoạn đẩy. Bạn đã tính đủ hai đoạn chưa? Giàn 1 đúng mà giàn 2 sai thì xem đoạn đẩy ở giàn 2 có còn là số của giàn 1 không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

@@ -462,7 +462,7 @@
     "thoiGian"
   ],
   "deBai": "Hai bờ biển sắp nối Internet với nhau. Hãy đưa **cuộn cáp vàng** tới trạm có **biển vàng** và **máy chủ xanh dương** tới trạm có **biển xanh dương**. Đừng đụng hai **phao chắn đỏ**.\n\nBốn trạm nằm phía trên lối đi, biển màu nằm **trên lối đi**, trước mỗi trạm. Hai trạm có biển xám là trạm không dùng. Mỗi lần bấm Chạy, các biển lại **đổi chỗ**. Đường đi dài, nên hãy đọc biển **một lần** rồi nhớ.\n\n**Số đo**: xe nhìn sang phải. Đi **32 cm** là tới trước trạm 1, các trạm cách nhau **32 cm**. Khi xe dừng đúng trước trạm, **cảm biến màu** dưới gầm nằm ngay trên biển. Trạm cách lối đi **45 cm**. Cuộn cáp ở bên trái chỗ xuất phát, máy chủ ở bên phải, mỗi thứ cách **40 cm**.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.",
-  "nguyenLi": "**Thu thập trước, hành động sau.** Chương trình có hai phần. Phần một chỉ đọc biển và cất **số thứ tự** trạm vào hai biến *cáp* và *máy*. Phần hai không cần nhìn biển nữa, chỉ tính quãng đường 32 × số trạm. Cách dò lần lượt từ đầu đến cuối gọi là **tìm kiếm tuần tự**.\n\n**Hai việc giống nhau, khác hai con số.** Lấy cáp thì quay trái, lấy máy chủ thì quay phải. Khối tự tạo *chở (góc, trạm)* nhận góc −90 hoặc 90 và số trạm, nên viết một lần dùng được hai lần. Quay phải −90° chính là quay trái 90°.\n\n**Vì sao gọi là cáp quang?** Sợi thuỷ tinh mảnh dẫn **ánh sáng** thay cho dòng điện. Ánh sáng đi trong lõi, gặp lớp vỏ có chiết suất nhỏ hơn dưới góc tới đủ lớn thì **phản xạ toàn phần**, không lọt ra ngoài. Nhờ vậy tín hiệu đi hàng chục kilômét mới cần khuếch đại. Phần lớn dữ liệu giữa các châu lục đi qua cáp dưới đáy biển.\n\nNói với học sinh: đi siêu thị, bạn đọc bảng chỉ dẫn xem sữa ở dãy mấy, bánh ở dãy mấy, ghi ra giấy, rồi mới đẩy xe đi lấy. Không ai chạy qua lại để đọc bảng từng món.",
+  "nguyenLi": "**Thu thập trước, hành động sau.** Phần đầu chỉ đọc biển và nhớ. Phần sau không cần nhìn biển nữa, chỉ dùng điều đã nhớ để tính đường đi. Cách dò lần lượt từ đầu đến cuối gọi là **tìm kiếm tuần tự**.\n\n**Hai việc giống nhau.** Lấy cáp và lấy máy chủ có cùng các bước, chỉ khác phía phải quay và trạm phải tới. Quay phải một góc âm chính là quay trái, nên hai phía cũng chỉ là hai con số khác nhau.\n\n**Vì sao gọi là cáp quang?** Sợi thuỷ tinh mảnh dẫn **ánh sáng** thay cho dòng điện. Ánh sáng đi trong lõi, gặp lớp vỏ có chiết suất nhỏ hơn dưới góc tới đủ lớn thì **phản xạ toàn phần**, không lọt ra ngoài. Nhờ vậy tín hiệu đi hàng chục kilômét mới cần khuếch đại. Phần lớn dữ liệu giữa các châu lục đi qua cáp dưới đáy biển.\n\nNói với học sinh: đi siêu thị, bạn đọc bảng chỉ dẫn xem sữa ở dãy mấy, bánh ở dãy mấy, ghi ra giấy, rồi mới đẩy xe đi lấy. Không ai chạy qua lại để đọc bảng từng món.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -538,18 +538,14 @@
     }
   ],
   "goiY": [
-    "Chia làm hai phần: đi hết bốn trạm để **đọc biển**, lùi về, rồi mới **chở**. Phần một cần nhớ những con số nào?",
+    "Đi qua bốn tấm biển một lần rồi che hết lại. Bạn cần ghi gì ra giấy để vẫn chở đúng hai món hàng?",
     {
-      "noiDung": "Phần một: đặt i = 0; **lặp 4 lần** { tăng i thêm 1; đi 32; nếu thấy vàng thì đặt *cáp* = i; nếu thấy xanh dương thì đặt *máy* = i }. Xong thì lùi 128.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Chở cáp: quay trái 90, đi 23, hạ lồng, lùi 23, quay phải 90, đi 32 × cáp, quay trái 90, đi 28, giơ lồng, rồi quay về theo đường cũ. Vì sao là 23 và 28?",
+      "noiDung": "Khi đi qua các trạm, robot cần luôn biết mình đang ở trạm thứ mấy. Gặp biển vàng thì nó ghi lại điều gì? Chuyến chở cáp và chuyến chở máy chủ giống nhau ở đâu, khác nhau ở **hai điều** nào?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Tạo khối **chở (góc, trạm)**: phải góc, đi 23, hạ, lùi 23, trái góc, đi 32 × trạm, trái 90, đi 28, giơ, lùi 28, phải 90, lùi 32 × trạm. Gọi với (−90, cáp) và (90, máy).",
-      "moSauLanThu": 3
+      "noiDung": "Hàng vào sai trạm? So trạm xe rẽ vào với tấm biển đúng: lệch luôn một trạm thì xem lại lúc nào robot đếm, trước hay sau khi tới biển. Hàng nằm ngoài trạm? Tâm lồng ở trước trục bánh 17 cm, cả lúc lấy lẫn lúc đặt.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 200

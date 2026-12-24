@@ -221,7 +221,7 @@
     "thoiGian"
   ],
   "deBai": "Một chú **cá voi** lạc vào vịnh và nằm ở **một trong bốn vòng tròn trắng**. Mỗi lần bấm Chạy, nó lại ở vòng khác. Hãy tìm cá voi rồi đưa nó về **vùng ngắm cá voi** (ô viền xanh đậm bên trái ô xuất phát). Đừng làm đổ **san hô**.\n\nXe nhìn sang **phải**. **Cảm biến siêu âm** gắn ở hông **trái**, nên khi chạy dọc lối đi nó luôn nhìn về phía các vòng tròn. Ngang vòng có cá voi, nó đọc khoảng **30 cm**. Ngang vòng trống, nó thấy tường phía xa và đọc khoảng **74 cm**.\n\n**Số đo**: vòng 1 cách chỗ xuất phát **35 cm**, các vòng cách nhau **35 cm**. Tâm vòng tròn cách lối đi **37 cm**.\n\nXe có **cánh tay mang lồng**, động cơ cổng **C**: **80** là giơ, **0** là hạ. Tâm lồng ở trước trục bánh **17 cm**. Khi xe đã quay mặt về bên trái ở ô xuất phát, đi thêm **20 cm** là cá voi nằm giữa vùng ngắm.",
-  "nguyenLi": "**Tiếng vọng đo khoảng cách.** Cảm biến phát ra một tiếng siêu âm rồi đợi tiếng dội lại. Âm đi tới vật và quay về nên quãng đường gấp đôi khoảng cách: d = v × t : 2. Trong không khí âm đi khoảng 340 m/s, nên vật cách 30 cm thì tiếng vọng về sau chưa tới 0,002 giây.\n\n**Nhiều loài cá voi cũng làm vậy.** Cá voi có răng, cá heo phát tiếng lách cách rồi nghe tiếng dội để tìm mồi trong nước tối. Trong nước biển âm đi khoảng 1500 m/s, nhanh hơn trong không khí hơn 4 lần.\n\n**Đếm để nhớ đường về.** Xe không biết trước cá voi ở đâu, nên dùng vòng lặp **cho đến khi** nghe thấy vật ở gần. Mỗi lần đi 35 cm thì biến **n** tăng 1. Tìm thấy rồi, quãng đường về ô xuất phát là 35 × n. Không đếm thì tìm được cá voi mà lại quên đường về.\n\nNói với học sinh: bạn bịt mắt đi dọc hành lang, vừa đi vừa gõ tường, tới chỗ nghe tiếng khác thì dừng. Muốn quay lại đúng chỗ cũ, bạn phải đếm bước chân lúc đi.",
+  "nguyenLi": "**Tiếng vọng đo khoảng cách.** Cảm biến phát ra một tiếng siêu âm rồi đợi tiếng dội lại. Âm đi tới vật và quay về nên quãng đường gấp đôi khoảng cách: d = v × t : 2. Trong không khí âm đi khoảng 340 m/s, nên vật cách 30 cm thì tiếng vọng về sau chưa tới 0,002 giây.\n\n**Nhiều loài cá voi cũng làm vậy.** Cá voi có răng, cá heo phát tiếng lách cách rồi nghe tiếng dội để tìm mồi trong nước tối. Trong nước biển âm đi khoảng 1500 m/s, nhanh hơn trong không khí hơn 4 lần.\n\n**Đếm để nhớ đường về.** Xe không biết trước cá voi ở đâu, nên cũng không biết trước mình sẽ đi bao xa. Các vòng cách đều nhau, vì vậy quãng đường đã đi **tỉ lệ thuận** với số vòng đã ghé. Không đếm thì tìm được cá voi mà lại quên đường về.\n\nNói với học sinh: bạn bịt mắt đi dọc hành lang, vừa đi vừa gõ tường, tới chỗ nghe tiếng khác thì dừng. Muốn quay lại đúng chỗ cũ, bạn phải đếm bước chân lúc đi.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -279,18 +279,14 @@
     }
   ],
   "goiY": [
-    "Giả sử cá voi luôn ở vòng 1. Kể bằng lời: giơ lồng, đi 35, quay trái, tới gần, hạ lồng, kéo về lối đi, quay trái, đi về.",
+    "Bịt mắt đi dọc hành lang có bốn cửa, chỉ một cửa đang mở. Nhờ đâu bạn biết mình vừa tới cửa mở? Muốn quay về chỗ cũ, bạn phải nhớ điều gì từ lúc đi?",
     {
-      "noiDung": "Tới gần: lối đi cách tâm vòng 37 cm, lồng ở trước trục bánh 17 cm, nên đi 37 − 17 = **20 cm**. Hạ lồng rồi lùi đúng 20 cm.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Chưa biết vòng nào thì dùng **lặp lại cho đến khi** khoảng cách **< 45**: mỗi lần đi 35. Bạn cần nhớ điều gì để biết đường về?",
+      "noiDung": "Robot ghé từng vòng tròn và nghe xem vòng đó có cá voi không. Số vòng phải ghé mỗi lượt chạy một khác. Robot cần giữ lại **con số nào** để lúc về biết đường dài bao nhiêu?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đặt biến **n** = 0, mỗi lần đi 35 thì tăng n thêm 1. Lúc về đi **20 + 35 × n**, giơ lồng, rồi lùi 20.",
-      "moSauLanThu": 3
+      "noiDung": "Lồng trùm hụt cá voi? Vẽ xe nhìn từ trên xuống, ghi hai số đề cho: tâm vòng cách lối đi bao xa, tâm lồng ở trước trục bánh bao xa. Trục bánh phải đi bao nhiêu? Nếu lấy được mà thả sai chỗ, hãy so đường về của lượt cá voi ở gần với lượt cá voi ở xa.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

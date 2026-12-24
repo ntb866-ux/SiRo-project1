@@ -54,8 +54,8 @@ def noi_day_loa():
                  'Xe có **cánh tay mang lồng**, động cơ cổng **C**: quay tới góc **80** là giơ lên, góc **0** là hạ xuống trùm lấy cuộn dây. Tâm lồng ở trước trục bánh xe **17 cm**.\n\n'
                  'Hai bên sân khấu giống nhau như soi gương. Bạn có phải viết hai lần không?',
         'nguyenLi': 'Sân khấu có **trục đối xứng** là đường dọc giữa sân. Phép đối xứng trục giữ nguyên mọi **độ dài** nhưng **đổi chiều quay**: quay phải soi gương thành quay trái. Vì vậy đường đi bên trái có cùng các số xentimét với bên phải, chỉ các góc quay đổi dấu.\n\n'
-                    'Dùng một biến **bên** bằng 1 hoặc −1. Khối "quay phải 90 × bên" quay phải khi bên = 1. Khi bên = −1, nó quay phải −90°, tức là quay trái 90°. Hết một bên thì nhân biến với −1.\n\n'
-                    '**Vì sao phải trừ 17 cm?** Vị trí xe tính ở trục bánh, còn cuộn dây nằm trong lồng, trước trục 17 cm. Muốn lồng tới 70 cm thì trục chỉ đi 70 − 17 = **53 cm**. Muốn cuộn dây lên cao 85 cm thì trục đi 85 − 17 = **68 cm**.\n\n'
+                    'Quay phải một góc **âm** chính là quay trái. Vì vậy một con số bằng 1 hoặc −1 là đủ để ghi nhớ đang làm bên nào.\n\n'
+                    '**Trục bánh và lồng không ở cùng một chỗ.** Vị trí xe tính ở trục bánh, còn cuộn dây nằm trong lồng, ở phía trước trục. Vì vậy quãng trục bánh đi luôn khác quãng cuộn dây cần tới đúng bằng đoạn đó.\n\n'
                     'Ngoài đời, dây loa nối thành mạch kín cho **dòng điện** từ ampli chạy qua cuộn dây trong loa. Cuộn dây nằm trong từ trường nên bị lực từ đẩy ra hút vào, làm rung màng loa và phát ra âm thanh.\n\n'
                     'Nói với học sinh: đứng trước gương, bạn giơ tay phải thì người trong gương giơ tay bên kia. Tay giơ cao bằng nhau, chỉ khác bên.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 15, 'moTa': 'Đặt đúng ít nhất một cuộn dây (15 điểm)'}],
@@ -64,10 +64,11 @@ def noi_day_loa():
             {'moTa': 'Đặt đúng cả hai, loa và ampli còn nguyên chỗ', 'dieuKien': ca_hai + [{'loai': 'vatTheConNguyen', 'vatThe': [2, 3, 4]}]},
             {'moTa': 'Đặt đúng cả hai, chỉ viết một lần cho hai bên (vòng lặp), tối đa 18 khối', 'dieuKien': ca_hai + [CAN_LAP, khoi_toi_da(18)]},
         ],
-        'goiY': goi_y('Làm bên phải trước. Kể bằng lời: quay sang cuộn dây, tới gần, hạ lồng, kéo về, quay lên, đẩy tới ô xám, giơ lồng.',
-                      'Bên phải: giơ lồng; quay phải 90; đi 53; hạ lồng; lùi 18; quay trái 90; đi 68; giơ lồng; lùi 68. Vì sao lùi 18? Vì 53 − 18 = 35, đúng cột của ô xám.',
-                      'Về chỗ cũ: quay trái 90, đi 35, quay phải 90. Xe lại đứng y như lúc đầu, nên bên trái chỉ cần đổi chiều mọi góc quay.',
-                      'Đặt biến **bên** = 1. **Lặp 2 lần**: mọi số 90 thay bằng **90 × bên**, cuối vòng lặp đặt bên = −1 × bên.'),
+        'goiY': ['Đứng trước gương rồi quay sang phải, đi ba bước. Người trong gương làm gì? Điều gì giữ nguyên, điều gì đổi?',
+                 {'noiDung': 'Làm xong **một bên** trước, và cho xe về đúng chỗ, đúng hướng lúc đầu. Bên kia dùng lại được những con số nào? Muốn đổi chiều mọi lần quay mà không viết lại, robot có thể dựa vào dấu cộng, trừ của một con số không?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Cuộn dây nằm lệch khỏi ô xám? Lúc lồng đang giữ cuộn dây thì cuộn dây ở trước trục bánh 17 cm. Xét riêng hai lần: lúc xe nhìn ngang để kéo dây về đúng cột, và lúc xe nhìn lên để đẩy dây tới ô. Mỗi lần trục bánh dừng ở đâu?',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 120,
     }, {
         'tenXe': 'Xe kéo dây có lồng trên cánh tay', 'giaiThichXe': 'Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C nâng hạ. Con quay giúp quay đúng 90°.',
@@ -119,9 +120,9 @@ def xep_not_nhac():
                  'Mỗi lần bấm Chạy, bốn nốt lại **đổi chỗ**. Bốn ô trên khuông thì không đổi. Từ trái sang phải: **đỏ** (cột 0), **vàng** (cột 1), **xanh lá** (cột 2), **xanh dương** (cột 3).\n\n'
                  '**Số đo**: các cột cách nhau **40 cm**. Xe đứng ở lối giữa, ngay cột 0. Hàng nốt nhạc cách lối giữa **50 cm** về phía trước, khuông nhạc cách **50 cm** về phía sau.\n\n'
                  'Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay nhìn chúc xuống: đi tới **24 cm** thì nó thấy rõ màu nốt nhạc, đi thêm **9 cm** thì nốt nằm gọn trong lồng.',
-        'nguyenLi': '**Vị trí là một con số.** Đánh số bốn cột 0, 1, 2, 3 như trên trục số. Đi từ cột *ô* tới cột *n* thì độ dời là **n − ô** cột, mỗi cột 40 cm. Kết quả **dương** là sang phải, **âm** là sang trái, bằng **0** là đứng yên. Khối "đi tới" nhận số âm thì xe lùi, nên một công thức 40 × (n − ô) dùng cho mọi trường hợp.\n\n'
+        'nguyenLi': '**Vị trí là một con số.** Đánh số bốn cột 0, 1, 2, 3 như trên trục số. Độ dời là số cột đích **trừ** số cột đang đứng. Kết quả **dương** là sang phải, **âm** là sang trái, bằng **0** là đứng yên. Một phép trừ dùng cho mọi trường hợp.\n\n'
                     '**Cảm biến màu làm việc thế nào?** Nó chiếu ánh sáng trắng rồi đo phần đỏ, lục, lam dội về. Vật đỏ hấp thụ lục và lam, chỉ phản xạ đỏ. Vật vàng phản xạ cả đỏ lẫn lục.\n\n'
-                    '**Đổi màu thành số.** Bốn khối "nếu" biến màu đọc được thành số cột đích. Từ đó về sau chương trình chỉ làm toán với con số, không cần nhớ màu nữa. Nhờ vậy 24 cách xáo trộn đều dùng chung một chương trình.\n\n'
+                    '**Đổi màu thành số.** Mỗi màu ứng với đúng một cột. Đổi được màu thành số cột rồi thì chương trình chỉ còn làm toán, không cần nhớ màu nữa. Nhờ vậy 24 cách xáo trộn đều dùng chung một chương trình.\n\n'
                     'Nói với học sinh: bạn đang ở tầng 3 và muốn xuống tầng 1. Lấy 1 − 3 = −2: đi 2 tầng, dấu trừ nghĩa là đi xuống.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 40, 'moTa': 'Ít nhất hai nốt đúng ô màu (40 điểm)'}],
         'sao': [
@@ -129,10 +130,11 @@ def xep_not_nhac():
             {'moTa': 'Cả bốn nốt đúng ô màu', 'dieuKien': du},
             {'moTa': 'Cả bốn nốt đúng, có vòng lặp và khối tự tạo, trong 210 giây', 'dieuKien': du + [CAN_LAP, CAN_KHOI_RIENG, {'loai': 'thoiGianDuoi', 'giay': 210}]},
         ],
-        'goiY': goi_y('Làm một nốt trước: tới gần, đọc màu, lấy vào lồng, lùi về lối giữa. Giờ xe cần biết điều gì để đi tiếp?',
-                      'Lấy nốt: giơ lồng, đi 24, đọc màu, đi 9, hạ lồng, lùi 33. Đặt nốt: quay phải 180, đi 36, giơ lồng, lùi 36, quay phải 180.',
-                      'Dùng bốn khối nếu để đặt biến **đích**: đỏ là 0, vàng là 1, xanh lá là 2, xanh dương là 3. Dùng biến **ô** nhớ xe đang ở cột nào.',
-                      'Khối **tới cột (n)**: quay phải 90, đi **40 × (n − ô)**, quay trái 90, đặt ô = n. Vòng lặp 4 lần: tới cột (cột), lấy nốt, tới cột (đích), đặt nốt, tăng cột thêm 1.'),
+        'goiY': ['Bạn đang ở tầng 3, thang máy hỏi bạn muốn tới tầng mấy. Nó tính số tầng phải đi và đi lên hay đi xuống bằng cách nào? Robot đi giữa các cột nhạc có giống vậy không?',
+                 {'noiDung': 'Lấy nốt nhạc xong, robot cần biết **hai con số**: nốt này phải tới cột nào, và xe đang ở cột nào. Con số thứ nhất lấy từ đâu? Con số thứ hai thay đổi lúc nào?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Nốt đầu đúng mà các nốt sau lệch cột? Mỗi lần xe sang cột khác, robot có sửa lại điều nó nhớ về chỗ đang đứng không? Đặt xong một nốt, xe phải tự tìm về cột của nốt kế tiếp ở hàng trên, và cột đó không phải lúc nào cũng nằm bên phải.',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 260,
     }, {
         'tenXe': 'Xe xếp nốt nhạc: lồng và cảm biến màu',
@@ -187,8 +189,8 @@ def dung_thap():
                  'Sáu lối đi toả ra từ giữa sân, hai lối cạnh nhau lệch **60°**. Đỉnh số nào nằm **đối diện** đế số đó. Xe đứng giữa sân, nhìn lên đế số 3. Quay phải 60° là nhìn thấy đỉnh số 1.\n\n'
                  'Từ giữa sân đi thẳng **30 cm** thì nam châm ở ngay trên đỉnh hoặc ngay trên đế. **Động cơ C** nâng hạ nam châm: quay **360°** thì lên **2,51 cm**, cao nhất là **850°**. Ở góc **360°**, nam châm chạm nắp đỉnh tháp đang nằm trên sàn. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả.\n\n'
                  'Đế 1 có **1 bậc**, đế 2 có **2 bậc**, đế 3 có **3 bậc**, mỗi bậc cao **0,42 cm**. Trước khi lập trình, hãy tính: đặt lên từng đế thì động cơ C dừng ở góc nào?',
-        'nguyenLi': '**Mỗi bậc thêm một góc bằng nhau.** Bánh răng quay 360° thì thanh trượt lên 2,51 cm, bằng chu vi bánh răng. Lên thêm một bậc 0,42 cm cần 360 × 0,42 : 2,51 ≈ **60°**. Vậy ba lần đặt dừng ở 420°, 480°, 540°. Đây là **hàm bậc nhất** của số tháp i: góc = 360 + 60 × i.\n\n'
-                    '**Đường đi lặp lại nhờ đối xứng.** Đỉnh và đế cùng số **đối xứng qua tâm sân**, nên lấy xong chỉ cần quay nửa vòng 180°. Mỗi lượt xe quay 60 + 180 = 240°. Sau ba lượt là 720°, đúng hai vòng, xe lại nhìn hướng ban đầu.\n\n'
+        'nguyenLi': '**Mỗi bậc thêm một góc bằng nhau.** Bánh răng quay một vòng thì thanh trượt lên một đoạn bằng chu vi bánh răng. Vì vậy độ cao **tỉ lệ thuận** với góc quay, và các bậc cao bằng nhau thì góc thêm vào cũng bằng nhau. Góc dừng là một **hàm bậc nhất** của số bậc.\n\n'
+                    '**Đường đi lặp lại nhờ đối xứng.** Đỉnh và đế cùng số **đối xứng qua tâm sân**, còn sáu lối đi chia đều một vòng. Nhờ vậy, đứng ở tâm thì ba tháp trông giống hệt nhau, chỉ xoay đi một góc.\n\n'
                     '**Vì sao tháp đứng vững?** Trọng lực đặt ở **trọng tâm**. Khi đường thẳng đứng qua trọng tâm còn rơi vào trong mặt tựa thì vật không đổ. Đặt lệch ra mép đế thì trọng tâm ra ngoài mặt tựa và đỉnh tháp lật xuống.\n\n'
                     '**Nhả trước, nhấc lên sau.** Nam châm điện mất gần hết từ tính khi ngắt dòng. Còn điện mà nâng lên thì nó kéo đỉnh tháp theo.\n\n'
                     'Nói với học sinh: bạn đặt cốc nước lên bậc thang. Bậc cao hơn thì tay giơ cao hơn đúng một bậc, và phải đặt vào giữa bậc thì cốc mới không rơi.',
@@ -200,10 +202,11 @@ def dung_thap():
             {'moTa': 'Dựng đủ ba tháp, dùng vòng lặp và biến, tối đa 18 khối',
              'dieuKien': thap + [CAN_LAP, W.can(['variables_set', 'math_change'], 'biến (đặt hoặc tăng)', 'a variable'), khoi_toi_da(18)]},
         ],
-        'goiY': goi_y('Làm tháp số 1 trước. Kể bằng lời: quay tới đỉnh, đi, hạ, hút, nâng, lùi, quay tới đế, đi, hạ, nhả, nâng, lùi.',
-                      'Trước hết nâng C lên **850** cho nam châm khỏi húc đỉnh tháp. Lấy: phải 60, đi 30, C tới 360, D 100 %, C tới 850, lùi 30.',
-                      'Đặt tháp 1: phải 180, đi 30, C tới **420** (360 + một bậc 60), dừng D, chờ 0,5 giây, C tới 850, lùi 30. Giờ quay phải 60 thì xe nhìn thấy gì?',
-                      '**Lặp 3 lần** với biến i từ 1: các lệnh giống hệt nhau, chỉ có góc đặt là **360 + 60 × i**. Cuối vòng lặp tăng i thêm 1.'),
+        'goiY': ['Bạn chồng ba cốc giấy lên ba bậc thang khác nhau. Lần nào tay cũng làm y như nhau, chỉ có một thứ đổi. Đó là gì, và nó đổi đều hay không đều?',
+                 {'noiDung': 'Dựng xong tháp 1 rồi cho xe dừng ở giữa sân. Từ hướng đang nhìn, xe phải quay bao nhiêu để thấy đỉnh số 2? Góc đó có giống lúc đầu không? Nếu giống thì cả ba tháp dùng chung một cách làm, chỉ khác độ cao đặt.',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Đỉnh tháp rơi hoặc bị nhấc theo nam châm? Nam châm nhả lúc đỉnh còn lơ lửng thì đỉnh rơi, chưa nhả mà đã nâng thì đỉnh đi theo. Mỗi bậc cao 0,42 cm ứng với bao nhiêu độ của động cơ C? Cộng thêm số bậc của **đúng** đế đang đặt.',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 180,
     }, {
         'tenXe': 'Xe dựng tháp có nam châm điện',
@@ -258,7 +261,7 @@ def quet_duong():
                  'Quanh đường có **rào đỏ** (bên phải), **rào trắng** (phía trên) và **chim vẹt đá** (bên trái). Đừng làm chúng xê dịch.\n\n'
                  '**Số đo**: đường rộng **48 cm**, dài **60 cm**. Xe đứng dưới mép trái của đường, trục bánh cách mép dưới **24 cm**. Mũi xe ở trước trục bánh **13 cm** và quét được một vệt rộng khoảng **10 cm**.',
         'nguyenLi': '**Quét phủ kín.** Không biết đất ở đâu thì chia mặt đường thành các **làn** song song rồi đi hết từng làn. Cách này chắc chắn không sót, dù đất rơi thế nào. Máy cắt cỏ và robot hút bụi đời mới cũng chạy như vậy.\n\n'
-                    '**Mấy làn là đủ?** Lấy bề rộng đường chia cho bề rộng vệt quét: 48 : 10 = 4,8. Phải làm tròn **lên** thành **5 làn**, vì 4 làn thì còn một dải chưa quét. Hai làn cách nhau hơi **ít hơn** 10 cm để vệt sau chồng lên vệt trước một chút.\n\n'
+                    '**Mấy làn là đủ?** Lấy bề rộng đường chia cho bề rộng vệt quét. Kết quả lẻ thì phải làm tròn **lên**, vì làm tròn xuống sẽ còn một dải chưa quét. Hai làn nên cách nhau hơi **ít hơn** bề rộng vệt quét, để vệt sau chồng lên vệt trước một chút.\n\n'
                     '**Đẩy bao xa?** Cục đất chuyển động khi lực đẩy của mũi xe lớn hơn **ma sát** với mặt gạch. Xe dừng thì ma sát làm nó dừng gần như ngay. Vậy mũi xe phải đi quá mép trên một chút, nhưng đừng quá xa kẻo tới rào trắng.\n\n'
                     'Nói với học sinh: lau bảng thì bạn kéo khăn từng vệt sát nhau từ trái sang phải. Quẹt lung tung thì lâu hơn mà vẫn còn sót chữ.',
         'mucTieu': [{'loai': 'diemToiThieu', 'diem': 12, 'moTa': 'Đẩy ít nhất sáu cục đất ra khỏi đường (12 điểm)'}],
@@ -267,10 +270,11 @@ def quet_duong():
             {'moTa': 'Sạch cả mười cục đất (20 điểm)', 'dieuKien': [{'loai': 'diemToiThieu', 'diem': 20}]},
             {'moTa': 'Rào và chim vẹt còn nguyên chỗ, có vòng lặp, tối đa 7 khối', 'dieuKien': [GIU, CAN_LAP, khoi_toi_da(7)]},
         ],
-        'goiY': goi_y('Quét một làn trước: đi tới cho mũi xe vượt mép trên, rồi lùi về chỗ cũ. Trục bánh phải đi bao nhiêu xentimét?',
-                      'Trục bánh cách mép dưới 24 cm, đường dài 60 cm, mũi xe nhô 13 cm: 24 + 60 − 13 = **71** cm là mũi vừa tới mép trên. Đi **72** cho chắc.',
-                      'Sang làn kế tiếp: quay phải 90, đi **9,5**, quay trái 90. Đường rộng 48 cm thì cần mấy làn?',
-                      '**Lặp lại 5 lần** { đi tới 72, lùi 72, quay phải 90, đi tới 9,5, quay trái 90 }.'),
+        'goiY': ['Lau bảng sao cho không sót chữ nào mà mắt nhắm. Bạn kéo khăn thế nào? Khăn rộng bằng một gang tay thì phải kéo mấy lần mới hết bảng?',
+                 {'noiDung': 'Quét sạch **một làn** rồi dừng lại nhìn. Xe đang đứng ở đâu, nhìn hướng nào? Muốn làn thứ hai quét y như làn thứ nhất thì xe phải làm gì trước?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Còn sót đất giữa hai làn? So khoảng cách giữa hai làn với bề rộng vệt quét. Còn sót ở mép trên? Đo từ trục bánh tới mép trên của đường, rồi nhớ rằng mũi xe đi trước trục bánh. Rào trắng bị xô thì quãng đó đang thừa.',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 150,
     }, {
         'tenXe': 'Xe quét mũi phẳng', 'giaiThichXe': 'Không cần cánh tay hay cảm biến khoảng cách, chỉ dùng thanh ngang ở mũi để đẩy đất. Con quay giữ cho các làn song song.',
