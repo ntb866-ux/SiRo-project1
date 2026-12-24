@@ -79,8 +79,8 @@
       ]
     }
   },
-  "deBai": "Trên một hàng ngang có ba hình: **tam giác đều** cạnh **40 cm**, **hình vuông** cạnh **30 cm** và **lục giác đều** cạnh **24 cm**. Góc dưới trái của các hình cách đều nhau **60 cm**. Robot đứng ở góc dưới trái của tam giác, nhìn sang phải.\n\nHãy vẽ cả ba hình. Bạn có thể viết ba đoạn chương trình khác nhau, nhưng có cách gọn hơn: tạo **một khối** tên **đa giác** có hai **đầu vào** là **n** (số cạnh) và **canh** (độ dài cạnh), rồi gọi nó ba lần với các số khác nhau.\n\nĐể thêm đầu vào: vào nhóm **Khối của tôi**, kéo khối định nghĩa ra, bấm vào **bánh răng** trên khối đó.",
-  "nguyenLi": "Đi hết một vòng quanh đa giác, robot lại nhìn về hướng cũ, nên tổng các góc quay luôn bằng **360°**, dù hình có mấy cạnh. Đa giác đều có n góc quay bằng nhau, nên mỗi góc quay là **360° : n**. Tam giác quay 120°, hình vuông 90°, lục giác 60°.\n\nVì mọi đa giác đều theo **cùng một quy luật**, chỉ khác hai con số, ta viết quy luật một lần và để hai con số đó thành **tham số**. Công thức vật lí cũng như vậy: s = v·t dùng cho cả con kiến và máy bay, chỉ thay giá trị của v và t.\n\nCho n lớn dần thì góc quay nhỏ dần và hình càng giống đường tròn. Archimedes đã dùng đa giác 96 cạnh để tính số π.\n\nNói với học sinh: khối có tham số giống máy pha nước. Bạn chỉ có một cái máy, nhưng chọn vị cam hay vị chanh, cốc to hay cốc nhỏ thì ra ly khác nhau.",
+  "deBai": "Trên một hàng ngang có ba hình: **tam giác đều** cạnh **40 cm**, **hình vuông** cạnh **30 cm** và **lục giác đều** cạnh **24 cm**. Góc dưới trái của các hình cách đều nhau **60 cm**. Robot đứng ở góc dưới trái của tam giác, nhìn sang phải.\n\nHãy vẽ cả ba hình. Bạn có thể viết ba đoạn chương trình khác nhau, nhưng có cách gọn hơn: tạo **một khối** tên **đa giác** có hai **đầu vào** là **n** (số cạnh) và **canh** (độ dài cạnh), rồi gọi nó ba lần với các số khác nhau. Đầu vào là chỗ trống trên khối: gọi khối và điền số nào thì bên trong khối, n và canh mang số đó.\n\nĐể thêm đầu vào: vào nhóm **Khối của tôi**, kéo khối định nghĩa ra, bấm vào **bánh răng** trên khối đó.",
+  "nguyenLi": "Đi hết một vòng quanh đa giác, robot lại nhìn về hướng cũ, nên tổng các góc quay luôn bằng **360°**, dù hình có mấy cạnh. Đa giác đều có các góc quay bằng nhau, nên một vòng được chia đều cho số cạnh. Ví dụ hình tám cạnh đều quay mỗi lần 360° : 8 = 45°.\n\nVì mọi đa giác đều theo **cùng một quy luật**, chỉ khác hai con số, ta viết quy luật một lần và để hai con số đó thành **tham số**. Công thức vật lí cũng như vậy: s = v·t dùng cho cả con kiến và máy bay, chỉ thay giá trị của v và t.\n\nCho n lớn dần thì góc quay nhỏ dần và hình càng giống đường tròn. Archimedes đã dùng đa giác 96 cạnh để tính số π.\n\nNói với học sinh: khối có tham số giống máy pha nước. Bạn chỉ có một cái máy, nhưng chọn vị cam hay vị chanh, cốc to hay cốc nhỏ thì ra ly khác nhau.",
   "mucTieu": [
     {
       "loai": "veGiongMau",
@@ -122,12 +122,12 @@
   "goiY": [
     "Viết ba đoạn chương trình vẽ ba hình ra giấy, đặt cạnh nhau. Những con số nào khác nhau, phần nào giống hệt?",
     {
-      "noiDung": "Trong khối **đa giác**: hạ bút, **lặp lại n lần** { đi tới **canh**, quay trái (**360 : n**) }, nhấc bút.",
-      "moSauLanThu": 1
+      "noiDung": "Những con số khác nhau thì để thành chỗ trống, mỗi lần gọi khối bạn điền số vào. Còn một số nữa cũng khác nhau mà bạn không điền: góc xoay. Biết số cạnh rồi thì robot tự tính góc đó bằng cách nào?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 10 khối: khối **đa giác** như trên (5 khối), chương trình chính: đa giác(3, 40), đi 60, đa giác(4, 30), đi 60, đa giác(6, 24).",
-      "moSauLanThu": 2
+      "noiDung": "Hình vuông đúng mà hai hình kia hở hoặc chồng nét? Góc xoay trong khối đang là một con số cố định nên chỉ hợp với một hình. Robot biết làm phép chia, hãy để nó tự chia một vòng cho số bạn điền lúc gọi. Có nét thừa giữa hai hình thì xem lúc đi đường bút đang hạ hay nhấc. Hình úp xuống dưới thì xem lại chiều xoay.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 150
