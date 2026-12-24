@@ -347,7 +347,7 @@
   "hienTiaDo": true,
   "thoiGianToiDa": 200,
   "deBai": "Robot hút bụi phải dọn sạch **phòng khách**: đi qua cả **4 vết bụi** (ô nâu). Robot không có bản đồ, không biết phòng dài bao nhiêu: ghế sofa mỗi ngày bị kê ở một chỗ khác (mỗi lần bấm Chạy là một chỗ).\n\nRobot chỉ có **công tắc chạm** ở tấm cản phía mũi. Hãy cho robot đi kiểu **cắt cỏ**: chạy thẳng tới khi đâm vào ghế hay tường, lùi một chút, quay sang làn bên cạnh (mỗi làn rộng 25 cm), rồi chạy ngược lại. Pin chỉ đủ cho robot đi **6 làn**.\n\nRobot xuất phát ở góc dưới trái của phòng, mũi chỉ lên.",
-  "nguyenLi": "**Công tắc chạm là cảm biến số.** Bên trong tấm cản có một công tắc hành trình: hai lá kim loại được lò xo giữ tách nhau. Tấm cản bị ép thì hai lá chạm nhau, dòng điện đi qua, mạch đọc được **1** (\"đang chạm\"); thả ra thì lò xo đẩy tách, mạch đọc **0**. Chỉ có hai giá trị, không có \"chạm một nửa\", nên gọi là tín hiệu **số** (digital). Robot hút bụi thật cũng có tấm cản như vậy phía trước, đâm vào chân bàn là biết.\n\n**Lực tương tác.** Khi tấm cản ép vào ghế, ghế cũng ép lại tấm cản một lực bằng như vậy, ngược chiều (định luật III Newton). Chính lực ghế ép lại đó nén lò xo và đóng công tắc.\n\n**Đi kiểu cắt cỏ.** Hai làn liền nhau ngược chiều: làn đi lên thì cuối làn quay phải, làn đi xuống thì cuối làn quay trái. Một lượt lặp gồm một làn lên và một làn xuống, nên 6 làn là **lặp 3 lần**. Robot không cần biết phòng dài bao nhiêu, vì công tắc báo khi nào hết làn.\n\nNói với học sinh: đi trong phòng tối, bạn giơ tay ra trước, chạm tường thì biết tới nơi. Tay bạn chỉ báo \"chạm\" hay \"chưa chạm\".",
+  "nguyenLi": "**Công tắc chạm là cảm biến số.** Bên trong tấm cản có một công tắc hành trình: hai lá kim loại được lò xo giữ tách nhau. Tấm cản bị ép thì hai lá chạm nhau, dòng điện đi qua, mạch đọc được **1** (\"đang chạm\"); thả ra thì lò xo đẩy tách, mạch đọc **0**. Chỉ có hai giá trị, không có \"chạm một nửa\", nên gọi là tín hiệu **số** (digital). Robot hút bụi thật cũng có tấm cản như vậy phía trước, đâm vào chân bàn là biết.\n\n**Lực tương tác.** Khi tấm cản ép vào ghế, ghế cũng ép lại tấm cản một lực bằng như vậy, ngược chiều (định luật III Newton). Chính lực ghế ép lại đó nén lò xo và đóng công tắc.\n\n**Đi kiểu cắt cỏ.** Hai làn liền nhau ngược chiều, nên \"bên phải\" của robot cũng đổi phía theo. Tìm được đoạn đường mà robot kết thúc với **cùng hướng nhìn như lúc bắt đầu** thì đoạn đó làm lại được mãi. Robot không cần biết phòng dài bao nhiêu, vì công tắc báo khi nào hết làn.\n\nNói với học sinh: đi trong phòng tối, bạn giơ tay ra trước, chạm tường thì biết tới nơi. Tay bạn chỉ báo \"chạm\" hay \"chưa chạm\".",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -401,14 +401,14 @@
     }
   ],
   "goiY": [
-    "Một làn: **chạy tới mãi**, **đợi đến khi** cảm biến chạm đang bị nhấn, **dừng**, **lùi 5 cm**. Chạy thử xem robot dừng ở đâu.",
+    "Nhìn ai đó cắt cỏ hoặc lau nhà theo từng làn. Hết một làn, người đó làm những động tác nào để sang làn bên cạnh và quay ngược lại?",
     {
-      "noiDung": "Sang làn bên phải sau khi đi lên: **quay phải 90**, **đi tới 25**, **quay phải 90**. Sau khi đi xuống thì sang phải bằng **quay trái 90**, **đi tới 25**, **quay trái 90**.",
-      "moSauLanThu": 1
+      "noiDung": "Cho robot dọn **một làn** rồi sang được làn thứ hai trước đã. Robot không biết phòng dài bao nhiêu, vậy điều gì báo cho nó biết đã hết làn? Tới cuối làn thứ hai, robot đang nhìn xuống dưới: muốn sang làn kế tiếp cùng phía thì nó quay giống lần trước hay khác?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 15 khối: **lặp lại 3 lần** { chạy tới mãi; đợi đến khi đang chạm; dừng; lùi 5; quay phải 90; đi tới 25; quay phải 90; chạy tới mãi; đợi đến khi đang chạm; dừng; lùi 5; quay trái 90; đi tới 25; quay trái 90 }.",
-      "moSauLanThu": 2
+      "noiDung": "Robot cứ đi vòng tròn ở hai làn đầu? Đứng lên làm robot: đi hết hai làn, đọc to mỗi lần bạn quay trái hay quay phải. Hai cuối làn đó có giống nhau không? Vậy đoạn nào mới thật sự được làm đi làm lại y hệt? Robot kẹt vào tường lúc quay thì xem nó đã rời tường đủ xa chưa.",
+      "moSauLanThu": 4
     }
   ]
 }

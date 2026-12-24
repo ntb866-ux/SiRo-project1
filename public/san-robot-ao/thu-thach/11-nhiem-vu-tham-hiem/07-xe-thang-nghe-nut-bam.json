@@ -249,7 +249,7 @@
     }
   ],
   "deBai": "Xe thang đi lau bóng đèn đường. Người thợ đi bên cạnh và ra lệnh bằng **nút trên xe**. Mỗi lần bấm, xe làm **đúng một việc**, theo thứ tự:\n\n1. nâng thang (cánh tay ở cổng C) lên **60 độ**\n2. chạy tới\n3. dừng lại\n4. hạ thang về **0 độ**\n\nBấm Chạy rồi tự tay bấm nút tròn hiện trên sân (hoặc bấm thẳng vào xe). Mỗi lượt cột đèn ở một chỗ khác, nên **bạn** phải nhìn và bấm đúng lúc để xe dừng trong **ô sáng vàng** dưới đèn.",
-  "nguyenLi": "Nút bấm là cảm biến **số**: chỉ có hai trạng thái, đang bấm hoặc không. Ngón tay bạn chạm nút khoảng 0,1 đến 0,3 giây, còn chương trình hỏi nút mấy chục lần mỗi giây. Nếu chỉ \"chờ đến khi nút được bấm\" rồi làm việc tiếp theo, chương trình có thể thấy **cùng một lần bấm** hai lần và nhảy qua một việc. Vì vậy phải chờ nút **thả ra** trước, rồi mới chờ bấm. Lúc chuyển từ thả sang bấm gọi là **sườn lên** của tín hiệu.\n\nXe cũng không dừng ngay lúc bạn thấy ô vàng. Mắt nhìn, não quyết định, tay bấm mất khoảng **0,2 đến 0,3 giây** (thời gian phản xạ), trong lúc đó xe vẫn chạy thêm quãng đường s = v · t. Sau đó xe còn trượt thêm chút nữa khi phanh. Đây là lí do người lái ô tô phải giữ khoảng cách.\n\nNói với học sinh: trò \"đèn xanh đèn đỏ\". Nghe hô \"dừng\", bạn vẫn bước thêm nửa bước. Chạy càng nhanh, nửa bước ấy càng dài.",
+  "nguyenLi": "Nút bấm là cảm biến **số**: chỉ có hai trạng thái, đang bấm hoặc không. Ngón tay bạn chạm nút khoảng 0,1 đến 0,3 giây, còn chương trình hỏi nút mấy chục lần mỗi giây. Vì vậy chương trình có thể thấy **cùng một lần bấm** hai lần và nhảy qua một việc. \"Nút đang bị giữ\" và \"nút vừa được bấm\" là hai chuyện khác nhau. Lúc tín hiệu đổi từ thả sang bấm gọi là **sườn lên**, và mỗi lần bấm chỉ có đúng một sườn lên.\n\nXe cũng không dừng ngay lúc bạn thấy ô vàng. Mắt nhìn, não quyết định, tay bấm mất khoảng **0,2 đến 0,3 giây** (thời gian phản xạ), trong lúc đó xe vẫn chạy thêm quãng đường s = v · t. Sau đó xe còn trượt thêm chút nữa khi phanh. Đây là lí do người lái ô tô phải giữ khoảng cách.\n\nNói với học sinh: trò \"đèn xanh đèn đỏ\". Nghe hô \"dừng\", bạn vẫn bước thêm nửa bước. Chạy càng nhanh, nửa bước ấy càng dài.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -298,14 +298,14 @@
     }
   ],
   "goiY": [
-    "Có bốn việc và bốn lần đợi. Trước mỗi việc, xe phải đợi điều gì xảy ra?",
+    "Rủ một bạn chơi thử: bạn vỗ tay ra lệnh, người kia làm \"xe\" và mỗi cái vỗ chỉ làm một việc trong đề. Cần mấy cái vỗ? Lúc nghe cái vỗ thứ ba, \"xe\" đang đứng yên hay vẫn đang đi?",
     {
-      "noiDung": "Xe làm liền hai việc sau một lần bấm? Vì ngón tay chưa kịp nhấc ra. Đợi \"**không phải** nút đang được bấm\" trước, rồi mới đợi \"nút đang được bấm\".",
-      "moSauLanThu": 1
+      "noiDung": "Không ai biết trước đèn ở đâu, nên quãng đường không phải con số bạn đoán mà do lúc bạn bấm quyết định. Xe có thể vừa chạy vừa chờ lệnh: hễ chưa có lệnh dừng thì bánh vẫn quay. Việc nào trong bốn việc đang phải chờ một cái bấm, việc nào chưa?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Tạo khối riêng **đợi bấm**: { chờ đến khi không phải (nút được bấm), chờ đến khi (nút được bấm) }. Chương trình: đợi bấm, động cơ C tới 60°, đợi bấm, chạy tới mãi, đợi bấm, dừng, đợi bấm, động cơ C tới 0°.",
-      "moSauLanThu": 2
+      "noiDung": "Xe làm liền hai việc sau một lần bấm? Ngón tay bạn giữ nút lâu hơn xe tưởng nhiều. Lúc xe chờ lệnh kế tiếp, ngón tay đã nhấc ra chưa, và xe có kiểm tra chuyện đó không? Nếu cách chờ của bạn lặp lại nhiều lần giống nhau, hãy đặt tên cho nó để chỉ phải viết một lần.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

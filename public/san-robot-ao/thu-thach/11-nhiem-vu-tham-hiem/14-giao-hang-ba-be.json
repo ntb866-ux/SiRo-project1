@@ -162,7 +162,7 @@
       "mau": "xanh"
     }
   },
-  "deBai": "Kho có **ba thùng thép** ở bên trái lối đi. Mỗi thùng phải giao sang **bệ vàng** đối diện ở bên phải. Ba bệ **cao thấp khác nhau**. Giao xong cả ba thì về đỗ ở **ô xanh**.\n\nCác hàng cách nhau **50 cm**, robot đang đứng ở hàng thứ nhất. Ở mỗi hàng, đi từ giữa lối **20 cm** sang trái thì nam châm ở ngay trên thùng, đi **20 cm** sang phải thì ở ngay trên bệ.\n\n**Động cơ C** nâng hạ nam châm: **360°** là chạm nắp thùng nằm trên sàn, **850°** là cao nhất. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả. Số ghi cạnh mỗi bệ là góc C để thùng vừa chạm bệ: **430, 510, 590**.\n\nBa lần giao giống nhau, chỉ khác **một con số**. Bạn viết ba lần, hay viết một lần?",
+  "deBai": "Kho có **ba thùng thép** ở bên trái lối đi. Mỗi thùng phải giao sang **bệ vàng** đối diện ở bên phải. Ba bệ **cao thấp khác nhau**. Giao xong cả ba thì về đỗ ở **ô xanh**.\n\nCác hàng cách nhau **50 cm**, robot đang đứng ở hàng thứ nhất. Nam châm nằm ở **phía mũi xe**. Ở mỗi hàng, từ giữa lối nhìn về phía thùng rồi đi tới **20 cm** thì nam châm ở ngay trên thùng; nhìn về phía bệ rồi đi tới **20 cm** thì ở ngay trên bệ.\n\n**Động cơ C** nâng hạ nam châm: **360°** là chạm nắp thùng nằm trên sàn, **850°** là cao nhất. Cổng **D** là **nam châm**: hút thì giữ thùng, tắt thì nhả thùng. Số ghi cạnh mỗi bệ là góc C để thùng vừa chạm bệ: **430, 510, 590**.\n\nBa lần giao giống nhau, chỉ khác **một con số**. Bạn viết ba lần, hay viết một lần?",
   "nguyenLi": "Đây là cấu trúc **khối có tham số**. Phần giống nhau nằm trong khối \"giao hàng\", phần khác nhau (độ cao bệ) đưa vào từ ngoài. Giống công thức trong vật lí: P = m·g viết một lần, đổi m thì dùng cho mọi vật.\n\nSố 430, 510, 590 từ đâu ra? Bánh răng đường kính 0,8 cm quay một vòng 360° thì thanh trượt lên 3,14 × 0,8 ≈ 2,5 cm. Mỗi **80°** ứng với gần **0,56 cm**. Bệ sau cao hơn bệ trước chừng đó nên số tăng đều 80, độ cao **tỉ lệ thuận** với góc quay.\n\nNhấc thùng 30 g lên 3,4 cm cần công A = P·h ≈ 0,3 N × 0,034 m ≈ **0,01 J**. Đặt lên bệ càng cao thì thùng giữ lại càng nhiều **thế năng**. Phải nâng quá mép bệ **trước khi** tới gần, vì lực đẩy ngang vào thành bệ chỉ làm thùng rơi.\n\nNói với học sinh: mẹ nhờ bạn cất ba hộp sữa lên ba ngăn tủ. Việc cất hộp nào cũng vậy, chỉ khác \"ngăn mấy\". Mẹ chỉ cần nói tên ngăn, không dạy lại cách cất.",
   "mucTieu": [
     {
@@ -219,18 +219,14 @@
     }
   ],
   "goiY": [
-    "Làm cho hàng thứ nhất trước. Kể lại bằng lời: sang trái lấy, nâng cao, sang phải, hạ xuống, nhả, nâng lên, về giữa.",
+    "Kể thành lời việc bưng một hộp từ sàn bên trái đặt lên kệ bên phải. Lúc nào tay phải nâng cao, lúc nào mới được hạ? Vì sao không vừa đi vừa hạ?",
     {
-      "noiDung": "Lấy hàng: trái 90, đi 20, C tới 360, D 100 %, C tới 850, lùi 20. Sang bệ: quay phải **180**, đi 20, C tới **430**, dừng D, C tới 850, lùi 20, trái 90.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Gom cả đoạn đó thành khối **giao hàng** có tham số **độ**, thay số 430 bằng **độ**. Trước khi đi lấy thùng đầu tiên, nhớ nâng C lên 850 cho nam châm khỏi húc thùng.",
+      "noiDung": "Làm cho xong **hàng thứ nhất** đã, xe quay về giữa lối và nhìn lên trên như lúc đầu. Trước mỗi lần xe lăn bánh, tự hỏi: nam châm đang cao hay thấp, có vướng thùng hay bệ không? So hàng một với hàng hai: những con số nào giữ nguyên, con số nào đổi? Số đổi đó nên được đưa vào từ đâu?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Chương trình chính 7 khối: C tới 850, giao hàng (430), đi 50, giao hàng (510), đi 50, giao hàng (590), đi 50.",
-      "moSauLanThu": 3
+      "noiDung": "Thùng bị húc đi mất trước khi kịp hút? Xem nam châm ở độ cao nào lúc xe chạy tới thùng **đầu tiên**. Thùng rơi cạnh bệ thì xem thùng có được nâng cao hơn mép bệ trước khi tới gần không, và nam châm nhả lúc thùng đã chạm bệ chưa. Hàng hai lệch hết thì xem xong hàng một xe có đứng đúng giữa lối, nhìn đúng hướng không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 200
