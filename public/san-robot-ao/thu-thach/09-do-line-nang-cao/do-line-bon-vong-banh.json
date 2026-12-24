@@ -70,8 +70,8 @@
       "an": true
     }
   },
-  "deBai": "Huấn luyện viên điền kinh dặn robot: \"Chạy theo vạch đen, hết đúng **bốn vòng bánh xe** thì dừng.\" Bánh lăn một vòng được **20 cm**, vậy robot phải đi **80 cm** dọc theo vạch. Trên vạch không có dấu hiệu gì để biết chỗ dừng.\n\nTrong động cơ có **bộ đếm vòng**. Khối \"số vòng bánh trái (phải) đã lăn\" cho biết bánh đó đã quay bao nhiêu vòng từ lúc bấm Chạy.\n\nDưới gầm có hai **mắt dò line**, mỗi mắt lệch 3 cm sang một bên vạch. Có lượt robot chạy **vòng sang phải**, có lượt **vòng sang trái**.\n\nNhìn bảng số đo khi chạy: hai bánh có lăn bằng nhau không? Vậy nên tin bánh nào?",
-  "nguyenLi": "Bộ đếm vòng (encoder) là đĩa nam châm gắn sau động cơ, quay qua một cảm biến từ. Mỗi lần cực từ lướt qua là một xung điện, đếm xung thì biết trục quay bao nhiêu. Quãng đường s = số vòng × chu vi bánh.\n\nTrên đường cong, hai bánh vẽ hai cung **đồng tâm**. Vạch có bán kính 42 cm, bánh ngoài đi cung bán kính khoảng 47 cm, bánh trong 36 cm. Khi tâm xe đi 80 cm thì bánh ngoài lăn khoảng **4,5 vòng**, bánh trong chỉ **3,5 vòng**.\n\nChỉ đọc bánh ngoài thì dừng sớm, chỉ đọc bánh trong thì dừng muộn. **Trung bình cộng** của hai bánh đúng bằng quãng đường của điểm giữa xe, dù đường cong về phía nào. Trung bình bằng 4 tức là **tổng bằng 8**.\n\nCách tính vị trí từ số vòng bánh gọi là **odometry**. Đồng hồ quãng đường của ô tô cũng đếm vòng quay như vậy.\n\nNói với học sinh: hai bạn khoác tay nhau đi vòng quanh sân. Bạn ngoài bước 45 bước, bạn trong 35 bước. Hỏi hai bạn đã đi bao xa thì lấy số ở giữa: 40 bước.",
+  "deBai": "Huấn luyện viên điền kinh dặn robot: \"Chạy theo vạch đen, hết đúng **bốn vòng bánh xe** thì dừng.\" Bánh lăn một vòng được **20 cm**, vậy robot phải đi **80 cm** dọc theo vạch. Trên vạch không có dấu hiệu gì để biết chỗ dừng.\n\nTrong động cơ có **bộ đếm vòng**. Khối \"số vòng bánh trái (phải) đã lăn\" cho biết bánh đó đã quay bao nhiêu vòng từ lúc bấm Chạy.\n\nDưới gầm có hai **mắt dò line**, mỗi mắt lệch 3 cm sang một bên vạch. Hai mắt dùng chung một khối: bấm vào ô trên khối để chọn mắt **trái** hay **phải**. Robot không tự đi theo vạch cong: chương trình phải liên tục nhìn hai mắt và chỉnh lái, trong lúc đó vẫn canh số vòng bánh. Có lượt robot chạy **vòng sang phải**, có lượt **vòng sang trái**.\n\nNhìn **bảng số đo** ở góc dưới bên trái sân khi xe chạy: số vòng của hai bánh có bằng nhau không? Nếu khác nhau thì phải dùng hai con số đó thế nào để biết **cả xe** đã đi bao xa?",
+  "nguyenLi": "Bộ đếm vòng (encoder) là đĩa nam châm gắn sau động cơ, quay qua một cảm biến từ. Mỗi lần cực từ lướt qua là một xung điện, đếm xung thì biết trục quay bao nhiêu. Quãng đường s = số vòng × chu vi bánh.\n\nTrên đường cong, hai bánh vẽ hai cung **đồng tâm**. Vạch có bán kính 42 cm, bánh ngoài đi cung bán kính khoảng 47 cm, bánh trong 36 cm. Vì vậy trong cùng một thời gian, bánh ngoài lăn nhiều vòng hơn bánh trong.\n\nChỉ đọc bánh ngoài thì dừng sớm, chỉ đọc bánh trong thì dừng muộn. Điểm giữa xe đi trên cung nằm **chính giữa** hai cung kia, nên quãng đường của nó cũng nằm chính giữa.\n\nCách tính vị trí từ số vòng bánh gọi là **odometry**. Đồng hồ quãng đường của ô tô cũng đếm vòng quay như vậy.\n\nNói với học sinh: hai bạn khoác tay nhau đi vòng quanh sân. Bạn ngoài phải bước nhiều hơn, bạn trong bước ít hơn. Hỏi cả cặp đã đi bao xa thì không thể chỉ hỏi một bạn.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -116,18 +116,14 @@
     }
   ],
   "goiY": [
-    "Phần dò line bạn đã biết. Ở bài này, \"lặp lại đến khi\" phải đợi điều gì thay cho vạch ngang?",
+    "Hai bạn khoác tay nhau đi vòng quanh sân trường, mỗi người tự đếm bước. Ai đếm được nhiều hơn? Muốn biết cả cặp đã đi bao nhiêu bước thì tính thế nào từ hai con số?",
     {
-      "noiDung": "Thử dừng khi bánh trái > 4 vòng, chạy cả hai chiều. Chiều nào robot dừng sớm, chiều nào dừng muộn? Vì sao?",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Lấy cả hai bánh: dừng khi **số vòng bánh trái + số vòng bánh phải > 8**.",
+      "noiDung": "Robot làm hai việc cùng lúc: bám vạch cong, và canh xem đã đủ quãng đường chưa. Bám vạch thì phải nhìn đi nhìn lại suốt đường. Vậy điều kiện để **thôi** nhìn vạch và dừng lại là gì? Điều kiện đó có dùng số của cả hai bánh không, để vòng trái hay vòng phải đều đúng?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "**Lặp lại đến khi** (trái + phải > 8) { **nếu** sáng trái < 50 thì chạy bánh 0, 35; **không thì nếu** sáng phải < 50 thì chạy bánh 35, 0; **không thì** chạy bánh 30, 30 }, rồi **dừng**.",
-      "moSauLanThu": 3
+      "noiDung": "**Xe văng khỏi vạch rồi đứng:** chưa lo đếm vòng vội, làm cho xe chạy hết một vòng vạch đã. Mắt nào tối thì mũi xe phải chếch về phía đó. **Lượt dừng sớm, lượt dừng muộn:** bạn đang tin một bánh. **Dừng quá sớm ở mọi lượt:** cộng hai số vòng trong bảng số đo lúc xe dừng, rồi tự tính xem khi cả xe đi đủ bốn vòng thì tổng đó phải là bao nhiêu.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60
