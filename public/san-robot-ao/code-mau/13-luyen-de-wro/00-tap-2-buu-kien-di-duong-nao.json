@@ -32,7 +32,13 @@
     ],
     [
       "di",
-      24
+      70
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      0
     ],
     [
       "neu",
@@ -42,16 +48,6 @@
         "RED"
       ],
       [
-        [
-          "di",
-          9
-        ],
-        [
-          "dongCoToi",
-          "C",
-          50,
-          0
-        ],
         [
           "di",
           40
@@ -64,31 +60,13 @@
         ],
         [
           "lui",
-          73
+          110
         ]
       ],
       [
         [
-          "di",
-          9
-        ],
-        [
-          "dongCoToi",
-          "C",
-          50,
-          0
-        ],
-        [
           "lui",
-          33
-        ],
-        [
-          "phai",
-          180
-        ],
-        [
-          "di",
-          38
+          40
         ],
         [
           "dongCoToi",
@@ -98,11 +76,11 @@
         ],
         [
           "lui",
-          38
+          30
         ]
       ]
     ]
   ],
-  "giaiThichCode": "Đi 24 cm thì bưu kiện cách trục bánh 26 cm, đủ gần để đọc màu. Đỏ thì chụp rồi đi tiếp 40 cm. Xanh dương thì chụp, lùi về chỗ xuất phát, quay lại phía sau, đi 55 − 17 = 38 cm rồi thả.",
+  "giaiThichCode": "Phần đầu giống bài trước: giơ lồng, đi 70 cm, chụp. Bưu kiện đã nằm ở chỗ lồng nên cảm biến đọc đúng màu. Đỏ thì đi tiếp 40 cm, xanh dương thì lùi 40 cm, rồi thả và về chỗ xuất phát.",
   "sao": 3
 }

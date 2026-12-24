@@ -1,7 +1,7 @@
 {
   "worldName": "custom",
   "tenSan": "Trạm bưu kiện",
-  "moTaSan": "Lối đi thẳng ở giữa sân. Bưu kiện đứng trên nền tối phía trước xe. Ô đỏ ở xa hơn, ô xanh dương ở phía sau xe. Sân 110 cm × 230 cm có tường.",
+  "moTaSan": "Lối đi thẳng ở giữa sân. Bưu kiện đứng trên nền tối phía trước xe. Ô đỏ ở xa hơn bưu kiện, ô xanh dương nằm giữa xe và bưu kiện. Sân 110 cm × 230 cm có tường.",
   "options": {
     "imageURL": "san-robot-ao/san/wro-tap-buu-kien/nen.png",
     "groundType": "box",

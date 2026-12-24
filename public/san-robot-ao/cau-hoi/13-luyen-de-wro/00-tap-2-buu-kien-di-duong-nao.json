@@ -21,14 +21,14 @@
       "viSao": "Màu đỏ đã đúng nên phần chung và phần của màu đỏ ổn. Lỗi nằm ở phần dành cho màu còn lại."
     },
     {
-      "hoi": "Ô xanh dương ở sau xe. Vì sao xe phải quay đầu rồi mới tới thả?",
-      "dung": "Lồng ở phía trước mũi xe, nên mũi phải nhìn về ô đó",
+      "hoi": "Các bài sau tính số đo từ trục bánh. Bưu kiện cách trục bánh 50 cm, lồng ở trước trục bánh 17 cm. Đi bao nhiêu thì lồng tới bưu kiện?",
+      "dung": "33 cm",
       "sai": [
-        "Vì động cơ của xe không chạy lùi được",
-        "Vì cảm biến màu chỉ thấy khi xe đang quay",
-        "Vì quay đầu thì quãng đường ngắn hơn"
+        "50 cm",
+        "67 cm",
+        "17 cm"
       ],
-      "viSao": "Lồng luôn ở trước trục bánh. Muốn lồng tới một chỗ thì mũi xe hướng về chỗ đó là dễ nhất."
+      "viSao": "Lồng đã ở sẵn phía trước 17 cm, nên chỉ còn 50 − 17 = 33 cm."
     },
     {
       "hoi": "Chạy một lần thấy đạt. Vì sao vẫn nên chạy thêm vài lần?",
