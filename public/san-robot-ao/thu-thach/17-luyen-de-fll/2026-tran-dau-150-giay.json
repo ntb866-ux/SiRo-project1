@@ -325,7 +325,7 @@
     "thoiGian"
   ],
   "deBai": "Trận đấu thật! Xe có đúng **150 giây**. Hết giờ thì dừng và tính điểm ngay. Bàn đấu có nhiều nhiệm vụ, tổng cộng **110 điểm**. Bạn tự chọn làm việc nào, theo thứ tự nào.\n\nĐẩy **nắp hầm ủ** (nâu) vào ô nâu: **20 điểm**.\nKéo mỗi **hạt giống** (vàng) vào trạm trồng cây: **10 điểm**.\nĐưa **loài chủ chốt** (tím) lên bệ phục hồi: **30 điểm**.\nĐẩy **cửa sổ trời** (xanh) vào ô xanh: **20 điểm**.\nLàm xê dịch **nhà nhện** hoặc **nhà ốc sên**: **trừ 10 điểm** mỗi nhà.\n\n**Số đo** (lối đi là vạch giữa bàn, xe đứng ở x = 0): nắp hầm ủ ở **0**, ba hạt giống ở **40, 70, 100**, loài chủ chốt ở **140**, cửa sổ trời ở **160**, bệ phục hồi ở **190**, hạt giống thứ tư ở **192**. Hạt giống và loài chủ chốt cách lối đi **38 cm** về phía trên. Tâm trạm trồng cây cách lối đi **32 cm** về phía dưới, chỉ nằm dưới ba hạt giống đầu. Nắp hầm và cửa sổ trời cách lối đi **24 cm**, cần đẩy tới **47 cm**.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**, mũi xe trước trục bánh **13 cm**.",
-  "nguyenLi": "**Điểm chia cho thời gian.** Việc nào đáng làm trước? Hãy tính **điểm mỗi giây**. Đẩy nắp hầm mất khoảng 8 giây được 20 điểm: 2,5 điểm mỗi giây. Kéo một hạt giống mất khoảng 22 giây được 10 điểm: chưa tới 0,5 điểm mỗi giây. Đội mạnh làm việc có tỉ số cao trước, để lỡ hết giờ thì chỉ mất việc ít điểm.\n\n**Bỏ bớt cũng là chiến thuật.** Hạt giống thứ tư ở rất xa trạm. Đi lấy nó tốn thời gian của cả một lượt dài mà chỉ được 10 điểm.\n\n**Quãng đường là chi phí.** Các việc nằm dọc theo lối đi, nên đi một mạch từ trái sang phải thì không phải quay lại. Kĩ sư lập lịch cho máy trong nhà máy cũng cân hai điều này: giá trị của việc và quãng đường tới việc đó.\n\n**Tốc độ có giá của nó.** Chạy nhanh thì xong nhiều việc, nhưng động năng tăng theo bình phương vận tốc nên phanh khó hơn và dễ lệch.\n\nNói với học sinh: làm bài kiểm tra 45 phút, bạn làm câu dễ nhiều điểm trước, câu khó ít điểm để cuối.",
+  "nguyenLi": "**Điểm chia cho thời gian.** Việc nào đáng làm trước? Hãy tính **điểm mỗi giây**. Một việc 20 điểm làm trong 8 giây đáng giá hơn hẳn một việc 10 điểm làm trong 22 giây: 2,5 điểm mỗi giây so với chưa tới 0,5. Đội mạnh làm việc có tỉ số cao trước, để lỡ hết giờ thì chỉ mất việc ít điểm.\n\n**Bỏ bớt cũng là chiến thuật.** Hạt giống thứ tư ở rất xa trạm. Đi lấy nó tốn thời gian của cả một lượt dài mà chỉ được 10 điểm.\n\n**Quãng đường là chi phí.** Các việc nằm dọc theo lối đi, nên đi một mạch từ trái sang phải thì không phải quay lại. Kĩ sư lập lịch cho máy trong nhà máy cũng cân hai điều này: giá trị của việc và quãng đường tới việc đó.\n\n**Tốc độ có giá của nó.** Chạy nhanh thì xong nhiều việc, nhưng động năng tăng theo bình phương vận tốc nên phanh khó hơn và dễ lệch.\n\nNói với học sinh: làm bài kiểm tra 45 phút, bạn làm câu dễ nhiều điểm trước, câu khó ít điểm để cuối.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -363,18 +363,14 @@
     }
   ],
   "goiY": [
-    "Kẻ bảng ba cột: nhiệm vụ, điểm, số giây bạn đoán. Chia điểm cho số giây rồi xếp hạng.",
+    "Kẻ bảng ba cột: nhiệm vụ, điểm, số giây bạn đoán. Chia điểm cho số giây rồi xếp hạng. Việc nào nên làm trước, việc nào bỏ cũng được?",
     {
-      "noiDung": "Nắp hầm ở ngay trước mặt: đi **30,5** rồi lùi **30,5**. Vì sao? Mũi xe cộng nửa bề dày nắp là 15,5 cm, và 46 − 15,5 = 30,5.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Một hạt giống: đi 21, hạ lồng, lùi 21, phải 180, đi 15, giơ lồng, lùi 15. Sang hạt kế tiếp: trái 90, đi 30, trái 90. **Lặp 3 lần**.",
+      "noiDung": "Viết xong **một** nhiệm vụ, chạy thử, xem đồng hồ hết bao nhiêu giây rồi mới viết nhiệm vụ sau. Trước khi rời một nhiệm vụ, xe đang đứng ở đâu và nhìn hướng nào? Kết thúc mỗi việc ở cùng một chỗ trên lối đi thì việc tiếp theo dễ tính hơn bao nhiêu?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Loài chủ chốt: đi 21, hạ lồng, lùi 21, phải 90, đi 33, giơ lồng, lùi 13. Lúc này quay trái 90 là cửa sổ trời ở ngay trước mặt. Xong hết mà còn thời gian thì nhìn đồng hồ rồi quyết định có lấy hạt thứ tư không.",
-      "moSauLanThu": 3
+      "noiDung": "Lồng chụp trượt, hoặc nắp chưa vào ô? Số đo trong đề tính từ **trục bánh**, còn lồng và mũi xe thì ở phía trước trục. Vẽ xe và vật lên giấy rồi trừ đi phần nhô ra đó. Bị trừ điểm mà không rõ vì sao? Xem trên sân lúc xe quay: đuôi xe hoặc vật đang kéo có quét qua nhà nhện, nhà ốc sên không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 170,

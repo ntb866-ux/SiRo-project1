@@ -607,8 +607,8 @@
     "thoiGian"
   ],
   "nguong": 20,
-  "deBai": "Trong **tổ** (vòng tròn tối) có sáu vật màu xanh lá. Năm vật là **lá** khô cần dọn. Một vật là con **bọ muỗm** đang giả làm lá. Hãy **đẩy cả năm chiếc lá ra khỏi tổ** mà **không đụng vào bọ muỗm**. Mỗi lần bấm Chạy, con bọ lại đổi chỗ.\n\nCảm biến màu gọi cả hai là **xanh lá**, nên hỏi \"thấy màu gì?\" thì không phân biệt được. Lá màu nhạt, bọ màu đậm. Hãy nhìn bảng số đo và tìm con số nào **khác nhau** giữa hai vật.\n\n**Số đo**: xe đứng ở tâm tổ. Sáu vật cách nhau **60°**, cách trục bánh xe **27 cm**. Tổ có bán kính **40 cm**. Đi tới **30 cm** là mũi xe đẩy lá ra ngoài.",
-  "nguyenLi": "**Độ sáng phản xạ.** Cảm biến đo phần ánh sáng **đỏ** dội về từ vật. Xanh nhạt là xanh lá pha thêm nhiều ánh sáng trắng, trong đó có cả đỏ, nên số đo cao. Xanh đậm hấp thụ gần hết ánh sáng đỏ, nên số đo thấp. Cùng gọi là xanh lá nhưng hai con số khác nhau hơn gấp đôi.\n\n**Chọn ngưỡng.** Lấy số đo của lá và của bọ, rồi chọn một số ở **khoảng giữa**: (số của lá + số của bọ) : 2. Ngưỡng nằm giữa thì số đo có dao động một chút cũng không nhầm.\n\n**Ngụy trang** là kết quả của chọn lọc tự nhiên. Con bọ nào giống lá hơn thì chim khó thấy hơn, sống lâu hơn và để lại nhiều con hơn. Qua rất nhiều thế hệ, cả loài ngày càng giống lá.\n\n**Quay đủ vòng.** Sáu vật cách đều nhau nên mỗi lần quay 360 : 6 = 60°.\n\nNói với học sinh: hai người bạn cùng mặc áo xanh. Hỏi \"áo màu gì\" thì không biết ai là ai, phải hỏi thêm \"xanh nhạt hay xanh đậm\".",
+  "deBai": "Trong **tổ** (vòng tròn tối) có sáu vật màu xanh lá. Năm vật là **lá** khô cần dọn. Một vật là con **bọ muỗm** đang giả làm lá. Hãy **đẩy cả năm chiếc lá ra khỏi tổ** mà **không đụng vào bọ muỗm**. Mỗi lần bấm Chạy, con bọ lại đổi chỗ.\n\nCảm biến màu gọi cả hai là **xanh lá**, nên hỏi \"thấy màu gì?\" thì không phân biệt được. Lá màu nhạt, bọ màu đậm. Hãy nhìn bảng số đo và tìm con số nào **khác nhau** giữa hai vật.\n\nTrước mũi xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ lên, 0 là hạ xuống). Lồng đang hạ thì che bớt tầm nhìn của cảm biến.\n\n**Số đo**: xe đứng ở tâm tổ. Sáu vật cách nhau **60°**, cách trục bánh xe **27 cm**. Tổ có bán kính **40 cm**. Đi tới **30 cm** là mũi xe đẩy lá ra ngoài.",
+  "nguyenLi": "**Độ sáng phản xạ.** Cảm biến đo phần ánh sáng **đỏ** dội về từ vật. Xanh nhạt là xanh lá pha thêm nhiều ánh sáng trắng, trong đó có cả đỏ, nên số đo cao. Xanh đậm hấp thụ gần hết ánh sáng đỏ, nên số đo thấp. Cùng gọi là xanh lá nhưng hai con số khác nhau hơn gấp đôi.\n\n**Chọn ngưỡng.** Số đo nào cũng dao động một chút. Chọn mốc sát số của lá hay sát số của bọ thì dễ nhầm, chọn mốc cách xa cả hai thì chắc hơn.\n\n**Ngụy trang** là kết quả của chọn lọc tự nhiên. Con bọ nào giống lá hơn thì chim khó thấy hơn, sống lâu hơn và để lại nhiều con hơn. Qua rất nhiều thế hệ, cả loài ngày càng giống lá.\n\nNói với học sinh: hai người bạn cùng mặc áo xanh. Hỏi \"áo màu gì\" thì không biết ai là ai, phải hỏi thêm \"xanh nhạt hay xanh đậm\".",
   "mucTieu": [
     {
       "loai": "vatTheConNguyen",
@@ -691,18 +691,14 @@
     }
   ],
   "goiY": [
-    "Cho xe quay từng 60° rồi dừng lại, đọc bảng số đo. Ghi lại độ sáng của cả sáu vật. Số nào khác hẳn năm số kia?",
+    "Hai người cùng mặc áo xanh, một người xanh nhạt, một người xanh đậm. Hỏi \"áo màu gì\" thì không phân biệt được. Robot có con số nào thay cho câu hỏi đó?",
     {
-      "noiDung": "Dọn một chiếc lá: đi 30, lùi 30. Xe về đúng tâm nên sẵn sàng nhìn vật kế tiếp.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Dùng khối **nếu** độ sáng **>** ngưỡng thì dọn. Ngưỡng là số ở giữa số đo của lá và của bọ.",
+      "noiDung": "Cho xe quay lần lượt về từng vật và ghi lại số đo của cả sáu vật. Số nào khác hẳn năm số kia? Ở mỗi vật, robot phải tự quyết định: đẩy hay bỏ qua. Đẩy xong thì xe phải ở đâu để nhìn được vật kế tiếp?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Giơ lồng (C tới 80) để không vướng. **Lặp 6 lần** { nếu độ sáng > ngưỡng thì đi 30, lùi 30; quay phải 60 }.",
-      "moSauLanThu": 3
+      "noiDung": "Xe quay đủ vòng mà không đẩy chiếc lá nào, hoặc đẩy luôn con bọ? Lấy số bạn chọn làm mốc rồi so với số đo của lá và số đo của bọ: mốc có nằm **giữa** hai số đó không, và bạn đang hỏi \"lớn hơn\" hay \"bé hơn\"? Số đo của lá mà chưa tới 30 thì xem có thứ gì trên xe đang che mất lá không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

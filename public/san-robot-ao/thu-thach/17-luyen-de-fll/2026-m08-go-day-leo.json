@@ -482,7 +482,7 @@
     "thoiGian"
   ],
   "deBai": "Dây leo quấn quanh **thân cây cổ thụ** thành hình xoắn ốc và đang siết chặt nó. Hãy cho xe chạy dọc theo dây, **từ trong ra ngoài**, để gỡ lần lượt **mười hai mấu dây**, rồi dừng ở **ô xanh dương**.\n\nĐường xoắn ốc gồm **bốn nửa đường tròn** nối nhau. Bán kính lần lượt là **25, 35, 45, 55 cm**. Xe luôn rẽ về bên **trái**.\n\n**Số đo**: hai bánh xe cách nhau **11,4 cm**, nên mỗi bánh cách tâm xe **5,7 cm**. Đường kính bánh là **6,37 cm**. Khối \"quay bánh trái … bánh phải … vòng\" cho hai bánh lăn số vòng khác nhau và xong cùng lúc.\n\nTrên một nửa đường tròn, bánh nào phải lăn nhiều hơn?",
-  "nguyenLi": "**Hai bánh đi trên hai đường tròn đồng tâm.** Khi tâm xe vạch nửa đường tròn bán kính r, bánh trái ở phía trong có bán kính **r − 5,7**, bánh phải ở phía ngoài có bán kính **r + 5,7**.\n\n**Số π tự biến mất.** Nửa đường tròn bán kính R dài πR. Bánh đường kính d lăn một vòng được πd. Số vòng cần lăn là πR : πd = **R : d**. Vậy bánh trái lăn (r − 5,7) : 6,37 vòng, bánh phải lăn (r + 5,7) : 6,37 vòng.\n\n**Xoắn ốc từ các nửa đường tròn.** Mỗi nửa vòng, bán kính tăng 10 cm. Chỗ nối, hai cung có **chung tiếp tuyến** nên xe đi trơn tru, không phải dừng lại quay.\n\n**Vì sao phải gỡ dây?** Dây leo quấn chặt ép lên lớp vỏ, nơi có mạch rây đưa chất dinh dưỡng từ lá xuống rễ. Dây còn che nắng của lá cây chủ. Khi gỡ, người ta đi ngược chiều quấn, kéo mạnh thì vỏ cây sẽ rách.\n\nNói với học sinh: hai người nắm tay nhau chạy vòng quanh cột cờ. Người ở ngoài phải chạy nhanh hơn mới giữ được hàng.",
+  "nguyenLi": "**Hai bánh đi trên hai đường tròn đồng tâm.** Hai bánh gắn cứng ở hai bên tâm xe, nên khi tâm xe vạch một đường tròn thì mỗi bánh vạch một đường tròn riêng, cùng tâm. Bánh ở phía trong đi đường ngắn hơn, bánh ở phía ngoài đi đường dài hơn, dù cả hai xuất phát và tới nơi cùng lúc.\n\n**Số π tự biến mất.** Quãng đường cong và quãng đường bánh lăn một vòng đều là một phần của đường tròn, nên cả hai đều có π. Lấy quãng này chia cho quãng kia để ra số vòng thì π bị triệt tiêu, bạn không cần tới số 3,14.\n\n**Xoắn ốc từ các nửa đường tròn.** Chỗ nối, hai cung có **chung tiếp tuyến** nên xe đi trơn tru, không phải dừng lại quay.\n\n**Vì sao phải gỡ dây?** Dây leo quấn chặt ép lên lớp vỏ, nơi có mạch rây đưa chất dinh dưỡng từ lá xuống rễ. Dây còn che nắng của lá cây chủ. Khi gỡ, người ta đi ngược chiều quấn, kéo mạnh thì vỏ cây sẽ rách.\n\nNói với học sinh: hai người nắm tay nhau chạy vòng quanh cột cờ. Người ở ngoài phải chạy nhanh hơn mới giữ được hàng.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -580,18 +580,14 @@
     }
   ],
   "goiY": [
-    "Lấy compa vẽ nửa đường tròn bán kính 25. Vẽ thêm hai nửa đường tròn cho hai bánh xe. Bán kính của chúng là bao nhiêu?",
+    "Lấy compa vẽ nửa đường tròn bán kính 25 cho tâm xe. Vẽ thêm hai nửa đường tròn cho hai bánh. Bánh nào đi đường dài hơn, và bán kính của hai đường đó là bao nhiêu?",
     {
-      "noiDung": "Nửa vòng đầu: bánh trái (25 − 5,7) : 6,37 ≈ **3,03** vòng, bánh phải (25 + 5,7) : 6,37 ≈ **4,82** vòng.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Làm thêm nửa vòng thứ hai với bán kính 35. Hai lần tính khác nhau ở con số nào? Cất con số đó vào biến **r**.",
+      "noiDung": "Tính cho **nửa vòng đầu** trước: mỗi bánh phải đi quãng dài bao nhiêu xentimét, và như vậy là bánh lăn mấy vòng? Chạy thử thấy đúng rồi mới tính nửa vòng thứ hai. Trong hai lần tính, con số nào thay đổi, con số nào giữ nguyên?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đặt **r** = 25. **Lặp 4 lần** { quay bánh trái **(r − 5,7) : 6,37**, bánh phải **(r + 5,7) : 6,37** vòng; tăng r thêm 10 }.",
-      "moSauLanThu": 3
+      "noiDung": "Xe đi thẳng thay vì cong, hoặc cong mà lệch khỏi dây? Hai bánh phải lăn **khác nhau**, và số vòng thường là **số lẻ**: làm tròn thành số chẵn là xe đã trượt khỏi dây. So góc thân xe quay được với nửa vòng tròn: thiếu thì hai bánh chênh nhau chưa đủ. Nửa vòng đầu đúng mà các nửa vòng sau sai thì xem bán kính có lớn dần lên không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120
