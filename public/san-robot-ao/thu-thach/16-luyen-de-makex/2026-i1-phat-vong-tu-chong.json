@@ -367,8 +367,8 @@
     "quayThan",
     "thoiGian"
   ],
-  "deBai": "Robot là người đưa thư. Bốn **vòng thép** nằm **chồng lên nhau** ở phía trước xe. Từ trên xuống dưới: **đỏ, vàng, xanh dương, xanh lá**. Hãy đưa mỗi vòng về **khu cùng màu** ở góc sân.\n\n**Tính điểm**: vòng nằm trong khu đúng màu được **10 điểm**. Vòng nằm trúng **ô nhỏ ở tâm** khu được **50 điểm**.\n\n**Số đo** (xe ở giữa sân): đi thẳng **23 cm** thì nam châm ở ngay trên chồng vòng. Bốn khu nằm ở hướng **45°, 135°, 225°, 315°** tính theo chiều kim đồng hồ từ hướng ban đầu, theo thứ tự đỏ, vàng, xanh dương, xanh lá. Từ giữa sân đi **50 cm** thì nam châm ở ngay trên ô tâm.\n\n**Động cơ C** nâng hạ nam châm, cao nhất là **850**. Khi chồng còn **4 vòng**, nam châm hút được vòng trên cùng ở góc **670**. Bớt một vòng thì phải hạ thấp thêm **200**. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả. Thả vòng xuống sàn ở góc **80**.",
-  "nguyenLi": "**Ngăn xếp: vào sau, ra trước.** Chồng vòng chỉ cho lấy cái trên cùng. Vòng đặt xuống cuối cùng lại được lấy ra đầu tiên. Khoa học máy tính gọi cách cất này là **ngăn xếp** (stack). Nút \"hoàn tác\" cũng là một ngăn xếp: việc làm sau cùng được gỡ ra trước.\n\n**Độ cao giảm đều.** Mỗi vòng dày 1,4 cm. Bánh răng quay 360° thì thanh trượt đi 2,51 cm, nên một vòng ứng với 360 × 1,4 : 2,51 ≈ **200°**. Lượt lấy thứ i, góc động cơ C là **870 − 200 × i**: 670, 470, 270, 70. Đây là hàm bậc nhất có hệ số âm.\n\n**Hướng tăng đều.** Bốn góc sân cách nhau 90°, nên khu thứ i ở hướng **90 × i − 45**.\n\n**Vì sao nam châm không nhấc cả chồng?** Lực hút giảm rất nhanh theo khoảng cách. Vòng thứ hai cách nam châm thêm 1,4 cm nên lực hút lên nó không thắng nổi trọng lượng.\n\nNói với học sinh: chồng đĩa trong bếp. Đĩa rửa xong sau cùng nằm trên cùng, và được lấy ra dùng đầu tiên.",
+  "deBai": "Robot là người đưa thư. Bốn **vòng thép** nằm **chồng lên nhau** ở phía trước xe. Từ trên xuống dưới: **đỏ, vàng, xanh dương, xanh lá**. Hãy đưa mỗi vòng về **khu cùng màu** ở góc sân.\n\n**Tính điểm**: vòng nằm trong khu đúng màu được **10 điểm**. Vòng nằm trúng **ô nhỏ ở tâm** khu được **50 điểm**.\n\n**Số đo** (xe ở giữa sân): đi thẳng **23 cm** thì nam châm ở ngay trên chồng vòng. Bốn khu nằm ở hướng **45°, 135°, 225°, 315°** tính theo chiều kim đồng hồ (quay sang **phải**) từ hướng xe nhìn lúc đầu, theo thứ tự đỏ, vàng, xanh dương, xanh lá. Từ giữa sân đi **50 cm** thì nam châm ở ngay trên ô tâm.\n\n**Động cơ C** nâng hạ nam châm, cao nhất là **850**. Khi chồng còn **4 vòng**, nam châm chạm vòng trên cùng khi động cơ C ở góc **670**. Bớt một vòng thì phải hạ thấp thêm **200**. **Nam châm** ở cổng D: bật thì hút, tắt thì nhả.\n\n**Chú ý**: lúc bắt đầu, nam châm đang ở **thấp**: phải đưa lên cao trước khi tới gần chồng vòng. Thả vòng xuống sàn ở góc **80**.",
+  "nguyenLi": "**Ngăn xếp: vào sau, ra trước.** Chồng vòng chỉ cho lấy cái trên cùng. Vòng đặt xuống cuối cùng lại được lấy ra đầu tiên. Khoa học máy tính gọi cách cất này là **ngăn xếp** (stack). Nút \"hoàn tác\" cũng là một ngăn xếp: việc làm sau cùng được gỡ ra trước.\n\n**Độ cao giảm đều.** Mỗi vòng dày 1,4 cm. Bánh răng quay 360° thì thanh trượt đi 2,51 cm, nên một vòng ứng với 360 × 1,4 : 2,51 ≈ **200°**. Sau mỗi lượt lấy, góc phải hạ tới giảm đi cùng một lượng. Đây là **hàm bậc nhất** có hệ số âm.\n\n**Hướng tăng đều.** Bốn góc sân cách nhau 90°, nên sau mỗi lượt, góc phải quay cũng tăng thêm cùng một lượng.\n\n**Vì sao nam châm không nhấc cả chồng?** Lực hút giảm rất nhanh theo khoảng cách. Vòng thứ hai cách nam châm thêm 1,4 cm nên lực hút lên nó không thắng nổi trọng lượng.\n\nNói với học sinh: chồng đĩa trong bếp. Đĩa rửa xong sau cùng nằm trên cùng, và được lấy ra dùng đầu tiên.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -421,18 +421,14 @@
     }
   ],
   "goiY": [
-    "Vòng nào lấy được trước? Kể bằng lời một chuyến: tới chồng, hạ, hút, nâng, lùi, quay, đi, hạ, nhả, nâng, về chỗ cũ.",
+    "Chồng bốn cuốn vở lên nhau rồi lấy từng cuốn, chỉ được chạm cuốn trên cùng. Lần thứ hai, tay bạn phải xuống sâu hơn lần đầu bao nhiêu?",
     {
-      "noiDung": "Vòng đỏ: C tới 850; đi 23; C tới **670**; D 100 %; chờ 0,5; C tới 850; lùi 23; phải 45; đi 50; C tới **80**; dừng D; chờ 0,5; C tới 850; lùi 50; trái 45.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Vòng vàng: chỉ đổi hai số. Góc C là 670 − 200 = 470, góc quay là 45 + 90 = 135. Vòng sau nữa thì sao?",
+      "noiDung": "Mang được **một vòng** về khu của nó và trở lại đúng chỗ cũ đã. Chuyến thứ hai chỉ khác chuyến đầu ở **hai con số**. Đó là hai số nào? Lập bảng bốn chuyến xem mỗi số đổi đều thế nào.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "**Lặp 4 lần** với biến i từ 1: hạ C tới **870 − 200 × i**, quay **90 × i − 45**. Cuối vòng lặp tăng i thêm 1.",
-      "moSauLanThu": 3
+      "noiDung": "Chồng vòng đổ: nam châm có đang cao khi xe tới gần không? Vòng không lên theo: nó chưa chạm, hoặc chưa kịp hút đã bị kéo đi. Vòng đúng khu mà lệch ô tâm: xe có quay ngay tại **giữa sân** không? Chuyến sau sai hướng: chuyến trước đã trả xe về hướng ban đầu chưa?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 240

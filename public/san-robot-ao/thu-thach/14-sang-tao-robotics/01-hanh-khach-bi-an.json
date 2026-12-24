@@ -641,8 +641,8 @@
       "an": true
     }
   },
-  "deBai": "Ga trung tâm vừa phát một **thẻ chỉ định** màu (trong khung vàng, ngay trước xe). Ở bốn trạm dọc đường có **bốn hành khách** bốn màu khác nhau. Hãy tìm hành khách **cùng màu với thẻ** và đón về **ga** (ô xanh lá nhạt bên trái).\n\nMỗi lần bấm Chạy, màu thẻ và chỗ đứng của các hành khách lại **đổi**. Đừng đụng vào những người không được gọi.\n\n**Số đo**: xe đứng ở lối đi, nhìn thẳng vào thẻ. Bốn trạm nằm bên phải, cách nhau **36 cm**. Thẻ và các hành khách đều cách lối đi **45 cm**.\n\nXe có **cánh tay mang lồng** (động cơ cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** đọc rõ khi xe đi tới **21 cm**, đi thêm **7 cm** thì khách nằm trong lồng.",
-  "nguyenLi": "**Tìm kiếm tuần tự.** Xe không biết trước khách đứng ở đâu, nên hỏi lần lượt từng trạm: \"có phải bạn không?\". Gặp đúng thì dừng. May thì tìm 1 lần, xui thì 4 lần, trung bình (1 + 2 + 3 + 4) : 4 = **2,5 lần**. Khối \"lặp cho đến khi\" hợp với việc này, vì ta biết **điều kiện dừng** mà không biết trước **số lần**.\n\n**Hai biến, hai việc.** Biến **cần** nhớ màu của thẻ từ đầu đến cuối. Biến **trạm** đếm xe đã qua bao nhiêu trạm. Lúc về, quãng đường là **36 × trạm**, không cần đoán.\n\n**Cảm biến màu** phát ánh sáng trắng rồi đo phần đỏ, lục, lam dội lại. Vật đỏ hấp thụ lục và lam, vật vàng phản xạ cả đỏ lẫn lục. Đổi màu thành số thì xe so sánh hai màu bằng một phép \"=\".\n\nNói với học sinh: bạn ra sân bay đón người lạ, tay cầm bảng tên. Bạn nhìn từng người đi ra, so với bảng, đúng người thì thôi không nhìn nữa.",
+  "deBai": "Ga trung tâm vừa phát một **thẻ chỉ định** màu (trong khung vàng, ngay trước xe). Ở bốn trạm dọc đường có **bốn hành khách** bốn màu khác nhau. Hãy tìm hành khách **cùng màu với thẻ** và đón về **ga** (ô xanh lá nhạt bên trái).\n\nMỗi lần bấm Chạy, màu thẻ và chỗ đứng của các hành khách lại **đổi**. Đừng đụng vào những người không được gọi.\n\n**Số đo**: xe đứng ở lối đi, nhìn thẳng vào thẻ. Bốn trạm nằm bên phải, cách nhau **36 cm**. Thẻ và các hành khách đều cách lối đi **45 cm**, tính từ trục bánh xe khi xe đứng ở lối đi. Trạm 1 cách chỗ xuất phát 36 cm về bên phải.\n\nXe có **cánh tay mang lồng** (động cơ cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Lồng úp từ trên xuống: **hạ** thì vật bị nhốt trong lồng và đi theo xe, **giơ** thì vật được thả ra. Từ lối đi, quay mặt về phía thẻ hoặc khách: đi tới **21 cm** thì **cảm biến màu** đọc rõ, đi thêm **7 cm** thì khách nằm trong lồng. Rời khỏi thẻ là xe không còn nhìn thấy nó nữa. Khối hỏi màu lúc mới lấy ra ghi sẵn màu đen, bấm vào tên màu để đổi.",
+  "nguyenLi": "**Tìm kiếm tuần tự.** Xe không biết trước khách đứng ở đâu, nên hỏi lần lượt từng trạm: \"có phải bạn không?\". Gặp đúng thì dừng. May thì tìm 1 lần, xui thì 4 lần, trung bình (1 + 2 + 3 + 4) : 4 = **2,5 lần**. Việc này có **điều kiện dừng** rõ ràng mà không biết trước **số lần**.\n\n**Biến là trí nhớ của xe.** Cảm biến chỉ biết màu **đang** ở trước mặt. Điều gì đã qua mà còn dùng lại thì phải cất vào biến. Các trạm cách đều, nên quãng đường đã đi **tỉ lệ thuận** với số trạm đã qua.\n\n**Cảm biến màu** phát ánh sáng trắng rồi đo phần đỏ, lục, lam dội lại. Vật đỏ hấp thụ lục và lam, vật vàng phản xạ cả đỏ lẫn lục. Biến cất được con số chứ không cất được màu, nên người ta quy ước mỗi màu một con số.\n\nNói với học sinh: bạn ra sân bay đón người lạ, tay cầm bảng tên. Bạn nhìn từng người đi ra, so với bảng, đúng người thì thôi không nhìn nữa.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -687,18 +687,14 @@
     }
   ],
   "goiY": [
-    "Xe phải nhớ điều gì sau khi nhìn thẻ? Nhớ bằng cách nào khi thẻ đã ở xa?",
+    "Nhìn một tờ giấy màu, cất nó đi, rồi đi tìm trong phòng món đồ cùng màu. Trong đầu bạn đang giữ điều gì? Robot không có trí nhớ như bạn, vậy nó giữ điều đó ở đâu?",
     {
-      "noiDung": "Đi 21 rồi đổi màu thành số bằng các khối nếu: đỏ là 0, xanh lá là 1, xanh dương là 2, còn lại là 3. Cất vào biến **cần**, rồi lùi 21.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Đặt **thấy** = −1, **trạm** = 0. **Lặp cho đến khi thấy = cần**: quay phải 90, đi 36, quay trái 90, tăng trạm 1, đi 21, đọc màu vào biến **thấy**, lùi 21.",
+      "noiDung": "Ở mỗi trạm, robot làm cùng một việc rồi tự hỏi: \"có phải người này không?\". Nó cần so **hai điều** nào với nhau? Lúc quay về ga, nó còn phải biết thêm điều gì, và phải bắt đầu đếm điều đó từ khi nào?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Ra khỏi vòng lặp là xe đang đứng trước đúng người: đi 28, hạ lồng, lùi 28, quay trái 90, đi **36 × trạm**, giơ lồng, lùi 17.",
-      "moSauLanThu": 3
+      "noiDung": "Xe đi lạc giữa hai trạm: ghé xong một trạm, xe có lùi đúng bằng quãng đã tiến và nhìn lại đúng hướng cũ không? Xe bỏ qua đúng người: lúc nhìn khách, xe có đứng cách khách y như lúc nhìn thẻ không? Xe đón nhầm: cho xe dừng ngay sau khi xem thẻ, con số trên bảng biến có đúng màu thẻ không? Về hụt ga: so một lượt khách ở gần với một lượt khách ở xa.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 150,
