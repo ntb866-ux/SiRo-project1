@@ -2115,7 +2115,7 @@ khi bắt đầu
 
 Bảy khối đầu đưa xe vòng qua ô nứt tới ô vàng, cổng mở. Xe lùi 50 cm qua cổng, rẽ lên hành lang trên. Ở đó xe chờ quái vật lao xuống rồi chờ nó vừa đi khỏi, sau đó chạy thẳng 75 cm tới ô xanh.
 
-### Lối đi lơ lửng: rẽ trái ba lần
+### Lối đi lơ lửng hình chữ C
 
 `08-thu-thach-co-ban/loops-0b-re-trai-ba-lan` · sân `gears-loops-0b` · code mẫu đạt **3 sao** · 3 khối
 
