@@ -21,7 +21,7 @@
     }
   },
   "deBai": "Robot đang đứng ở ô **D2**, mặt hướng lên trên. Hãy lập trình cho robot **đi thẳng tới ô D6** (ô màu xanh) và **dừng lại bên trong ô**.\n\nMỗi ô của lưới rộng 25 cm.",
-  "nguyenLi": "Khi hai bánh quay cùng chiều, cùng tốc độ, robot đi thẳng. Mỗi vòng quay, bánh xe lăn được một đoạn bằng chu vi bánh (π × đường kính). Muốn đi 100 cm, robot cần quay bánh đủ số vòng để tổng quãng đường lăn bằng 100 cm.\n\nNói với học sinh: bánh xe giống cái thước cuộn tròn. Lăn một vòng là đo được một đoạn bằng vòng ngoài của bánh.",
+  "nguyenLi": "Khi hai bánh quay cùng chiều, cùng tốc độ, robot đi thẳng. Mỗi vòng quay, bánh xe lăn được một đoạn bằng chu vi bánh (π × đường kính). Muốn đi xa gấp đôi thì bánh phải quay số vòng gấp đôi. Robot đếm số vòng bánh để biết mình đã đi được bao xa.\n\nNói với học sinh: bánh xe giống cái thước cuộn tròn. Lăn một vòng là đo được một đoạn bằng vòng ngoài của bánh.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -55,14 +55,14 @@
     }
   ],
   "goiY": [
-    "Đếm xem từ ô D2 lên ô D6 robot phải đi qua mấy ô. Mỗi ô 25 cm, vậy quãng đường là bao nhiêu cm?",
+    "Đặt ngón tay lên ô robot đang đứng rồi đi từng ô lên ô xanh. Ngón tay sang ô mới mấy lần?",
     {
-      "noiDung": "Trong nhóm khối Di chuyển có khối **đi tới … cm**. Một khối này đủ để robot đi thẳng rồi tự dừng.",
-      "moSauLanThu": 1
+      "noiDung": "Robot không nhìn thấy ô xanh. Nó chỉ đi đúng quãng đường mà bạn ghi. Mỗi ô dài 25 cm, vậy từ số ô vừa đếm bạn tính quãng đường thế nào?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Quãng đường là 4 × 25 = **100 cm**, nên dùng khối \"đi tới 100 cm\". Ở chế độ Nâng cao (đếm vòng bánh): mỗi vòng bánh lăn được một chu vi = 3,14 × đường kính bánh, số vòng = 100 ÷ chu vi.",
-      "moSauLanThu": 2
+      "noiDung": "Robot dừng sớm quá? Số có sẵn trên khối chỉ là số mẫu, bạn phải sửa cho đúng bài. Thừa đúng một ô thì xem lại: bạn có đếm luôn cả ô robot đang đứng không?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 30

@@ -66,10 +66,12 @@ const CA = {
     { ten: 'không lặp', sao: 2, ma: [['but'], ['di', 100], ['phai', 120], ['di', 100], ['phai', 120], ['di', 100], ['phai', 120]] },
     { ten: 'quay 60° (nhầm góc trong)', sao: 0, ma: [['but'], ['lap', 3, [['di', 100], ['phai', 60]]]] },
     { ten: 'quên hạ bút', sao: 0, ma: [['lap', 3, [['di', 100], ['phai', 120]]]] },
+    { ten: 'vẽ thừa một vòng', sao: 2, ma: [['but'], ['lap', 6, [['di', 100], ['phai', 120]]]] },
   ],
   '07-but-ve/02-luc-giac-deu': [
     { ten: 'lặp 6 lần, quay 60°', sao: 3, ma: [['but'], ['lap', 6, [['di', 50], ['phai', 60]]]] },
     { ten: 'thiếu một cạnh', sao: 0, ma: [['but'], ['lap', 5, [['di', 50], ['phai', 60]]]] },
+    { ten: 'vẽ thừa một vòng', sao: 2, ma: [['but'], ['lap', 12, [['di', 50], ['phai', 60]]]] },
     { ten: 'quay 120°', sao: 0, ma: [['but'], ['lap', 6, [['di', 50], ['phai', 120]]]] },
   ],
   '07-but-ve/03-ngoi-sao-5-canh': [

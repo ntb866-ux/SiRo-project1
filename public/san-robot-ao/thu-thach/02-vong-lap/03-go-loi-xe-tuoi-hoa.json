@@ -68,8 +68,8 @@
     }
   },
   "maBatDau": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"when_started\" x=\"60\" y=\"40\" deletable=\"false\"><data>Main</data><next><block type=\"controls_repeat_ext\"><value name=\"TIMES\"><shadow type=\"math_number\"><field name=\"NUM\">2</field></shadow></value><statement name=\"DO\"><block type=\"sra_quay\"><field name=\"HUONG\">PHAI</field><value name=\"DO\"><shadow type=\"math_number\"><field name=\"NUM\">45</field></shadow></value><next><block type=\"sra_di\"><field name=\"HUONG\">TOI</field><value name=\"CM\"><shadow type=\"math_number\"><field name=\"NUM\">63</field></shadow></value><next><block type=\"sra_quay\"><field name=\"HUONG\">PHAI</field><value name=\"DO\"><shadow type=\"math_number\"><field name=\"NUM\">90</field></shadow></value><next><block type=\"sra_di\"><field name=\"HUONG\">TOI</field><value name=\"CM\"><shadow type=\"math_number\"><field name=\"NUM\">36</field></shadow></value><next><block type=\"sra_quay\"><field name=\"HUONG\">PHAI</field><value name=\"DO\"><shadow type=\"math_number\"><field name=\"NUM\">45</field></shadow></value></block></next></block></next></block></next></block></next></block></statement></block></next></block></xml>",
-  "deBai": "Bạn cùng lớp đã viết sẵn chương trình cho **xe tưới hoa**: đi theo lối zíc zắc, ghé đủ **sáu luống hoa** (ô lam) từ dưới lên trên rồi dừng ở luống số 6. Mỗi đoạn đường dài **36 cm**, chỗ ngoặt là góc vuông.\n\nNhưng chương trình có **đúng ba lỗi**: một số bị gõ nhầm, một chỗ quay sai chiều và một số lần lặp sai. Khung đã đủ khối, bạn **không cần thêm hay bớt khối nào**.\n\nBấm Chạy, quan sát xem robot sai **từ chỗ nào đầu tiên**, sửa một lỗi, rồi chạy lại.",
-  "nguyenLi": "Tìm lỗi (debug) là làm một **thí nghiệm khoa học** nhỏ: dự đoán robot sẽ đi thế nào, chạy thử, so sánh, rồi đặt giả thuyết xem khối nào gây ra chỗ khác nhau. Mỗi lượt chỉ sửa **một** chỗ, vì đổi hai thứ cùng lúc thì không biết thứ nào có tác dụng. Trong vật lí, đó là nguyên tắc chỉ thay đổi một đại lượng và giữ nguyên các đại lượng khác.\n\nNên sửa lỗi xuất hiện **sớm nhất** trước. Robot đi theo hướng và vị trí của bước trước, nên một lỗi ở đầu làm mọi bước sau trông đều sai.\n\nCó một phép kiểm tra nhanh cho vòng lặp này: sau mỗi vòng, robot phải nhìn lại hướng ban đầu, tức là các góc quay cộng lại bằng 0. Quay phải tính dương, quay trái tính âm: 45 − 90 + 45 = **0°**. Nếu là 45 + 90 + 45 = 180° thì chắc chắn có góc sai chiều.\n\nNói với học sinh: bóng đèn không sáng thì bạn thử thay bóng, rồi mới thử công tắc, rồi mới thử dây. Thay cả ba thứ một lúc thì đèn sáng nhưng bạn không biết cái gì đã hỏng.",
+  "deBai": "Bạn cùng lớp đã viết sẵn chương trình cho **xe tưới hoa**: đi theo lối zíc zắc, ghé đủ **sáu luống hoa** (ô lam) từ dưới lên trên rồi dừng ở luống số 6. Mỗi đoạn đường giữa hai luống hoa dài **36 cm**. Tới luống hoa, đường gập lại thành một góc vuông.\n\nNhưng chương trình có **đúng ba lỗi**: một số bị gõ nhầm, một chỗ quay sai chiều và một số lần lặp sai. Khung đã đủ khối, bạn **không cần thêm hay bớt khối nào**.\n\nBấm Chạy, quan sát xem robot sai **từ chỗ nào đầu tiên**, sửa một lỗi, rồi chạy lại.",
+  "nguyenLi": "Tìm lỗi (debug) là làm một **thí nghiệm khoa học** nhỏ: dự đoán robot sẽ đi thế nào, chạy thử, so sánh, rồi đặt giả thuyết xem khối nào gây ra chỗ khác nhau. Mỗi lượt chỉ sửa **một** chỗ, vì đổi hai thứ cùng lúc thì không biết thứ nào có tác dụng. Trong vật lí, đó là nguyên tắc chỉ thay đổi một đại lượng và giữ nguyên các đại lượng khác.\n\nNên sửa lỗi xuất hiện **sớm nhất** trước. Robot đi theo hướng và vị trí của bước trước, nên một lỗi ở đầu làm mọi bước sau trông đều sai.\n\nCó một phép kiểm tra nhanh cho vòng lặp này: sau mỗi vòng, robot phải nhìn lại hướng ban đầu, tức là các góc quay cộng lại bằng 0. Quay phải tính dương, quay trái tính âm. Ví dụ quay phải 30° rồi quay trái 30° thì tổng là 30 − 30 = 0°, robot nhìn lại hướng cũ. Tổng khác 0° thì chắc chắn có một góc sai.\n\nNói với học sinh: bóng đèn không sáng thì bạn thử thay bóng, rồi mới thử công tắc, rồi mới thử dây. Thay cả ba thứ một lúc thì đèn sáng nhưng bạn không biết cái gì đã hỏng.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -122,14 +122,14 @@
     }
   ],
   "goiY": [
-    "Robot đi đúng đoạn nào và bắt đầu sai ở đoạn nào? Khối nào điều khiển đoạn sai đầu tiên đó?",
+    "Robot đi đúng đoạn nào và bắt đầu sai ở đoạn nào? Khối nào điều khiển đoạn sai **đầu tiên** đó?",
     {
-      "noiDung": "Đoạn thứ nhất dài quá: so số trong khối \"đi tới\" với 36 cm. Sửa xong thì xem ở chỗ ngoặt robot quay về bên nào.",
-      "moSauLanThu": 1
+      "noiDung": "Đọc từng dòng của chương trình và lấy ngón tay đi theo trên sân. So con số trong dòng đó với con số trong đề, so chiều rẽ với đường zíc zắc. Dòng nào làm ngón tay rời khỏi đường?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Ba chỗ cần sửa: **63** thành **36** (gõ ngược hai chữ số), quay **phải** 90 thành quay **trái** 90, lặp **2** lần thành **3** lần.",
-      "moSauLanThu": 2
+      "noiDung": "Zíc zắc là rẽ sang bên này rồi rẽ ngược sang bên kia. Hết một vòng lặp, robot phải nhìn lên trên như lúc đầu; chưa được thì có chỗ quay sai chiều. Robot đi đúng mà dừng giữa chừng thì đếm: mỗi vòng lặp ghé được mấy luống hoa?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

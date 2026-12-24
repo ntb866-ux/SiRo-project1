@@ -67,8 +67,8 @@
       "receiveShadows": false
     }
   ],
-  "deBai": "Xe mecanum mang máy quay phim, ống kính gắn ở **mũi xe** và phải **luôn hướng lên trên** (về phía khán đài). Xe đi một vòng quanh sân khấu tròn ở giữa sân, ngược chiều kim đồng hồ: từ mốc Nam qua mốc **Đông**, mốc **Bắc**, mốc **Tây** rồi **về lại mốc Nam**.\n\nSuốt đường đi thân xe không được quay quá 10°, không chạm sân khấu.",
-  "nguyenLi": "**Chuyển động tịnh tiến trên đường cong.** Một vật chuyển động tịnh tiến khi mọi điểm trên nó đi những đường giống hệt nhau và thân vật không xoay. Đường đi không nhất thiết thẳng: cabin của **vòng đu quay** đi theo đường tròn nhưng luôn thẳng đứng, đó là tịnh tiến trên quỹ đạo tròn. Xe trong bài cũng vậy: vận tốc đổi hướng liên tục, còn thân xe giữ nguyên hướng.\n\nXe 2 bánh muốn đổi hướng đi thì phải quay thân xe. Xe mecanum đổi hướng đi bằng cách đổi tỉ lệ tốc độ 4 bánh: hợp lực của 4 bánh đổi hướng, nhưng mômen (tác dụng làm quay) của chúng quanh tâm xe vẫn cân bằng nên thân không quay. Con quay đo góc lệch nhỏ và chỉnh lại.\n\nVòng lặp giúp viết gọn: mỗi lần lặp đi một đoạn thẳng rồi **giảm biến hướng** đi một lượng bằng nhau. Giảm 90° mỗi lần (4 đoạn) thì đường đi là hình vuông đứng trên một đỉnh, giảm 45° (8 đoạn) thì là bát giác, gần tròn hơn. Tổng các lần đổi hướng luôn là 360°.\n\nNói với học sinh: hãy nhìn cabin đu quay, nó đi một vòng tròn lớn mà người ngồi trong cabin không bao giờ bị lộn ngược.",
+  "deBai": "Xe mecanum mang máy quay phim, ống kính gắn ở **mũi xe** và phải **luôn hướng lên trên** (về phía khán đài). Xe đi một vòng quanh sân khấu tròn ở giữa sân, ngược chiều kim đồng hồ: từ mốc Nam qua mốc **Đông**, mốc **Bắc**, mốc **Tây** rồi **về lại mốc Nam**. Nhìn từ trên xuống, Đông ở bên phải sân khấu, Bắc ở phía trên, Tây ở bên trái.\n\nSuốt đường đi thân xe không được quay quá 10°, không chạm sân khấu.\n\nHướng đi tính theo mũi xe: 0° là đi lên, 90° là đi ngang sang phải, 180° là lùi. Xe đổi hướng đi mà thân xe không quay. \"Biến hướng\" là một biến bạn tự tạo (nhóm Biến) để nhớ hướng đi hiện tại. Biến thả được vào chỗ ghi số độ của khối đi theo hướng. Mỗi ô vuông trên sân có cạnh **25 cm**.",
+  "nguyenLi": "**Chuyển động tịnh tiến trên đường cong.** Một vật chuyển động tịnh tiến khi mọi điểm trên nó đi những đường giống hệt nhau và thân vật không xoay. Đường đi không nhất thiết thẳng: cabin của **vòng đu quay** đi theo đường tròn nhưng luôn thẳng đứng, đó là tịnh tiến trên quỹ đạo tròn. Xe trong bài cũng vậy: vận tốc đổi hướng liên tục, còn thân xe giữ nguyên hướng.\n\nXe 2 bánh muốn đổi hướng đi thì phải quay thân xe. Xe mecanum đổi hướng đi bằng cách đổi tỉ lệ tốc độ 4 bánh: hợp lực của 4 bánh đổi hướng, nhưng mômen (tác dụng làm quay) của chúng quanh tâm xe vẫn cân bằng nên thân không quay. Con quay đo góc lệch nhỏ và chỉnh lại.\n\nVòng lặp giúp viết gọn: đường tròn được thay bằng một đa giác đều, các cạnh dài bằng nhau và hướng đi đổi đều nhau ở mỗi đỉnh. Đa giác càng nhiều cạnh thì càng gần tròn. Tổng các lần đổi hướng luôn là 360°.\n\nNói với học sinh: hãy nhìn cabin đu quay, nó đi một vòng tròn lớn mà người ngồi trong cabin không bao giờ bị lộn ngược.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -127,14 +127,14 @@
     }
   ],
   "goiY": [
-    "Từ mốc Nam tới mốc Đông là đi chéo lên bên phải: hướng 45°. Từ Đông tới Bắc là chéo lên bên trái: hướng -45°. Mỗi đoạn dài khoảng 85 cm (đường chéo của hình vuông cạnh 60 cm).",
+    "Cầm điện thoại quay một người bạn đứng giữa phòng, bạn đi vòng quanh mà mặt luôn nhìn về một bức tường. Lúc nào bạn bước ngang, lúc nào bước lùi, lúc nào bước chéo?",
     {
-      "noiDung": "Bốn hướng lần lượt là 45, -45, -135, -225. Mỗi lần hướng **giảm 90**. Tạo biến \"hướng\" (nhóm Biến), đặt bằng 45, rồi lặp 4 lần: đi theo hướng (biến hướng) 85 cm, thay đổi biến hướng một lượng -90.",
-      "moSauLanThu": 1
+      "noiDung": "Vẽ sân khấu và bốn mốc ra giấy, nối các mốc bằng những đoạn thẳng không cắt sân khấu. Mỗi đoạn, xe đi về hướng bao nhiêu độ so với mũi xe? So hai đoạn liền nhau: hướng thay đổi bao nhiêu, tăng hay giảm? Có gì lặp lại không?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Đi bát giác cho tròn hơn: đặt hướng = 67,5; lặp 8 lần: **đi theo hướng** (hướng) được 45,9 cm, **thay đổi** hướng một lượng -45.",
-      "moSauLanThu": 2
+      "noiDung": "Xe đi đúng đoạn đầu rồi văng ra ngoài: ở đoạn thứ hai hướng đi đổi sai phía hoặc chưa hề đổi. Lặp lại cùng một con số thì xe chỉ đi tiếp đường cũ, vậy con số nào phải khác đi sau mỗi đoạn? Xe chạm sân khấu: đoạn thẳng cắt qua hình tròn, cần chia vòng đi thành nhiều đoạn ngắn hơn hoặc đi rộng ra. Đi hết vòng mà không về mốc Nam: cộng mọi lần đổi hướng lại, đã đủ một vòng tròn chưa?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

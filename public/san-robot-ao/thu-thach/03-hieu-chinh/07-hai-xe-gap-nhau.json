@@ -98,8 +98,8 @@
       "mau": "xanh"
     }
   },
-  "deBai": "Robot phải trao một gói hàng cho **xe taxi**. Hai xe ở hai đầu đường, cách nhau **200 cm**, và chạy **ngược chiều** nhau trên hai làn. Ngay khi robot lăn bánh, taxi cũng khởi hành, chạy đều **15 cm/s** và không dừng lại.\n\nMuốn trao hàng, robot phải **dừng đúng lúc hai xe ngang nhau**. Chọn tốc độ cho robot, rồi **tính** xem sau **mấy giây** hai xe gặp nhau.\n\nThử thách thêm: hãy gặp nhau ngay tại **trạm** (ô xanh), cách chỗ robot xuất phát **80 cm**. Khi đó robot phải chạy tốc độ nào?\n\nDùng ba khối: **chạy bánh trái … % bánh phải … %**, **chờ … giây**, **dừng**. Với xe này, **1 %** cho tốc độ khoảng **0,58 cm/s**.",
-  "nguyenLi": "Vật chuyển động thẳng đều có **phương trình chuyển động** x = x₀ + v·t. Chọn gốc tọa độ ở chỗ robot, chiều dương hướng về phía taxi:\n\nRobot: x₁ = v·t. Taxi: x₂ = 200 − 15·t, có dấu trừ vì taxi chạy ngược chiều dương.\n\nGặp nhau nghĩa là **cùng một chỗ, cùng một lúc**: x₁ = x₂, suy ra t = 200 : (v + 15). Hai xe chạy ngược chiều nên khoảng cách giữa chúng giảm nhanh bằng **tổng hai tốc độ**.\n\nMuốn gặp ở trạm thì đi ngược lại: taxi phải đi 200 − 80 = 120 cm, mất 120 : 15 = **8 s**. Robot có đúng 8 s để đi 80 cm, nên v = 80 : 8 = **10 cm/s**, tức là 10 : 0,58 ≈ **17 %**. Trên đồ thị x theo t, đây là chỗ hai đường thẳng cắt nhau.\n\nKhối \"đi tới … cm\" không hợp ở bài này: nó phanh từ từ ở vài xentimét cuối để dừng đúng chỗ, nên chuyển động không còn đều và robot tới trễ hơn một giây.\n\nNói với học sinh: bạn và một người bạn ở hai đầu sân trường đi lại gần nhau. Mỗi giây bạn đi 1 bước, bạn kia đi 2 bước, thì mỗi giây hai người gần nhau thêm 3 bước. Đếm xem sân dài mấy lần 3 bước là biết sau mấy giây thì gặp.",
+  "deBai": "Robot phải trao một gói hàng cho **xe taxi**. Hai xe ở hai đầu đường, cách nhau **200 cm**, và chạy **ngược chiều** nhau trên hai làn. Ngay khi robot lăn bánh, taxi cũng khởi hành, chạy đều **15 cm/s** và không dừng lại.\n\nMuốn trao hàng, robot phải **dừng đúng lúc hai xe ngang nhau**. Chọn tốc độ cho robot, rồi **tính** xem sau **mấy giây** hai xe gặp nhau.\n\nThử thách thêm: hãy gặp nhau ngay tại **trạm** (ô xanh), cách chỗ robot xuất phát **80 cm**. Khi đó robot phải chạy tốc độ nào?\n\nDùng ba khối: **chạy bánh trái … % bánh phải … %**, **đợi … giây**, **dừng lại**. Trong lúc đợi, hai bánh vẫn quay theo lệnh gần nhất. Với xe này, **1 %** cho tốc độ khoảng **0,58 cm/s**.",
+  "nguyenLi": "Vật chuyển động thẳng đều có **phương trình chuyển động** x = x₀ + v·t. Chọn gốc tọa độ ở chỗ robot, chiều dương hướng về phía taxi:\n\nRobot: x₁ = v·t. Taxi: x₂ = 200 − 15·t, có dấu trừ vì taxi chạy ngược chiều dương.\n\nGặp nhau nghĩa là **cùng một chỗ, cùng một lúc**: x₁ = x₂. Hai xe chạy ngược chiều nên khoảng cách giữa chúng giảm nhanh bằng **tổng hai tốc độ**.\n\nMuốn gặp ở trạm thì nghĩ ngược lại: chỗ gặp đã biết, taxi chạy đều nên biết luôn lúc taxi tới đó. Robot có đúng chừng ấy thời gian để đi phần đường của mình. Trên đồ thị x theo t, đây là chỗ hai đường thẳng cắt nhau.\n\nKhối \"đi tới … cm\" không hợp ở bài này: nó phanh từ từ ở vài xentimét cuối để dừng đúng chỗ, nên chuyển động không còn đều và robot tới trễ hơn một giây.\n\nNói với học sinh: bạn và một người bạn ở hai đầu sân trường đi lại gần nhau. Mỗi giây bạn đi 1 bước, bạn kia đi 2 bước, thì mỗi giây hai người gần nhau thêm 3 bước. Đếm xem sân dài mấy lần 3 bước là biết sau mấy giây thì gặp.",
   "mucTieu": [
     {
       "loai": "gapNhau",
@@ -140,14 +140,14 @@
     }
   ],
   "goiY": [
-    "Sau 1 giây, robot đi được bao nhiêu và taxi đi được bao nhiêu? Khoảng cách 200 cm giảm đi mấy xentimét?",
+    "Hai bạn đứng ở hai đầu sân đi lại gần nhau, một bạn mỗi giây đi 1 bước, bạn kia mỗi giây đi 2 bước. Sau mỗi giây, khoảng cách giữa hai bạn ngắn đi mấy bước?",
     {
-      "noiDung": "Lập bảng t, x₁ = v·t, x₂ = 200 − 15·t cho từng giây. Gặp nhau ở dòng có x₁ = x₂. Với trạm: taxi mất mấy giây để tới đó?",
-      "moSauLanThu": 1
+      "noiDung": "Chọn trước một tốc độ cho robot rồi đổi ra xentimét mỗi giây. Taxi cũng đang chạy, vậy mỗi giây hai xe gần nhau thêm bao nhiêu? Khoảng cách 200 cm hết sau mấy giây? Còn nếu muốn gặp ở trạm, taxi phải đi quãng đường nào và mất bao lâu?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Taxi tới trạm sau 120 : 15 = 8 giây. Robot đi 80 cm trong 8 giây là 10 cm/s, tức 17 %. Lời giải 3 khối: **chạy bánh trái 17 % bánh phải 17 %**, **chờ 8 giây**, **dừng**.",
-      "moSauLanThu": 2
+      "noiDung": "Lúc robot dừng, taxi đã đi qua hay còn chưa tới? Chưa tới nghĩa là robot dừng quá sớm. Kiểm tra lại: quãng đường robot đi cộng quãng đường taxi đi có đủ 200 cm không? Lỗi hay gặp là tính như thể taxi đứng yên.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60
