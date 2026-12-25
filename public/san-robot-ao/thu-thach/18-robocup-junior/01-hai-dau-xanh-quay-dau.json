@@ -387,14 +387,14 @@
     }
   ],
   "goiY": [
-    "Làm bài \"Dò line cứu hộ\" ở Chặng 10 trước. Bài này chỉ thêm **một** trường hợp vào chỗ đọc dấu.",
+    "Chơi trò này với bạn: bạn cầm cờ xanh ở tay trái, tay phải, cả hai tay, hoặc không cầm. Người kia chỉ được hỏi từng câu trả lời \"có\" hoặc \"không\". Hỏi câu nào trước để khỏi nhầm lúc bạn cầm cờ ở cả hai tay?",
     {
-      "noiDung": "Hai mắt dò line **cùng** thấy đen là đang ở ngã tư. Lúc đó hỏi theo thứ tự: cả hai bên có dấu? Chỉ bên trái? Chỉ bên phải?",
-      "moSauLanThu": 1
+      "noiDung": "Trước hết cho xe **chỉ bám vạch**, chưa nghĩ tới dấu xanh. Mắt bên nào thấy đen thì xe phải lái về bên nào? Robot hỏi câu đó một lần, hay phải hỏi liên tục suốt đường? Xe bám được vạch rồi mới tới ngã tư: hai mắt cho dấu hiệu gì khác lúc đi trên đường thẳng? Lúc đó xe nên dừng hẳn rồi mới đọc dấu.",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "**Nếu** cổng 7 thấy xanh lá **và** cổng 8 thấy xanh lá: quay phải 180. **Không thì nếu** cổng 7 thấy xanh lá: đi 12, quay trái 90. **Không thì nếu** cổng 8 thấy xanh lá: đi 12, quay phải 90. **Không thì** đi 10.",
-      "moSauLanThu": 2
+      "noiDung": "Gặp hai dấu mà xe vẫn rẽ? Nhìn xem câu hỏi nào được trả lời \"có\" trước tiên. Rẽ rồi mà mất vạch? Hai mắt nằm trước trục bánh, nên lúc mắt thấy ngã tư thì trục bánh chưa tới. Xe cần làm gì trước khi rẽ?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

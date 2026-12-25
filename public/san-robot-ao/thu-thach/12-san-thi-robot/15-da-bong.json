@@ -201,7 +201,7 @@
   ],
   "hienTiaDo": false,
   "thoiGianToiDa": 90,
-  "deBai": "Sút **bóng** vào **gôn trống** ở phía trên sân.\n\nXe đang đứng **giữa bóng và gôn**, mũi quay về phía bóng. Đẩy ngay thì bóng lăn ra xa gôn, nên phải **vòng ra sau bóng** rồi mới sút.\n\nLuật: xe không được vượt qua **vạch đen**. Bóng phải tự lăn phần đường còn lại (60 cm) vào gôn.\n\nMỗi lần bấm Chạy, chỗ của xe và của bóng lại đổi. Bóng có đường kính 11 cm. Xe có **siêu âm** và một **mắt dò line** ở mũi.",
+  "deBai": "Sút **bóng** vào **gôn trống** ở phía trên sân.\n\nXe đang đứng **giữa bóng và gôn**, mũi quay về phía bóng. Trên hình sân, gôn ở phía trên, bóng ở phía dưới, nên mũi xe đang chỉ **xuống**, lưng xe quay về gôn. Đẩy ngay thì bóng lăn ra xa gôn, nên phải **vòng ra sau bóng** rồi mới sút.\n\nLuật: xe không được vượt qua **vạch đen**. Bóng phải tự lăn phần đường còn lại (60 cm) vào gôn.\n\nMỗi lần bấm Chạy, chỗ của xe và của bóng lại đổi. Bóng có đường kính 11 cm. Xe có **siêu âm** và một **mắt dò line** ở mũi.",
   "nguyenLi": "**Lực và hướng chuyển động.** Bóng lăn theo hướng của lực đẩy. Muốn bóng đi về phía gôn thì xe phải đứng ở phía đối diện, để bóng nằm giữa xe và gôn.\n\n**Quán tính.** Xe dừng ở vạch nhưng bóng không gắn vào xe, nên bóng giữ vận tốc đang có và lăn tiếp. Bóng chậm dần vì ma sát lăn và lực cản không khí. Vận tốc lúc rời xe càng lớn thì bóng lăn càng xa.\n\n**Năng lượng.** Động năng của bóng là ½·m·v². Nhanh gấp đôi thì năng lượng gấp bốn.\n\nNói với học sinh: muốn sút về phía gôn, bạn phải chạy ra sau quả bóng. Chân dừng lại rồi mà bóng vẫn lăn.",
   "mucTieu": [
     {
@@ -255,14 +255,14 @@
     }
   ],
   "goiY": [
-    "Vẽ ra giấy: gôn, xe, bóng. Muốn bóng đi lên thì xe phải ở phía dưới bóng.",
+    "Quả bóng nằm giữa sân, gôn ở phía trên hình sân. Muốn bóng lăn lên phía trên thì chân bạn phải đặt ở phía nào của bóng? Xe đang ở phía nào?",
     {
-      "noiDung": "Chạy tới khi khoảng cách < 12 rồi dừng: bóng luôn ở đúng một chỗ trước mũi xe. Từ đó đi vòng: phải 90, đi 25, trái 90, đi 60, trái 90, đi 25, trái 90.",
-      "moSauLanThu": 1
+      "noiDung": "Bóng mỗi lần nằm một chỗ, nên xe phải tới gần bóng tới mức nào đó rồi mới bắt đầu đi vòng. Xe dừng cách bóng bao xa là nhờ cảm biến. Từ chỗ dừng đó, vẽ đường vòng ra giấy: né sang bên bao nhiêu, đi qua bóng bao nhiêu, rồi quay lại thế nào để mặt xe nhìn về gôn?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Sút: đặt tốc độ 100, **chạy tới mãi**, **đợi đến khi** độ sáng giữa < 30, **dừng**. Thêm **đợi 5 giây** ở cuối để bóng lăn tới gôn trước khi chấm.",
-      "moSauLanThu": 2
+      "noiDung": "Xe đã vòng ra sau mà đẩy hụt? Cho xe dừng hẳn ngay trước lúc sút rồi nhìn sân: bóng có nằm thẳng trước mũi xe không, hay xe đang đứng ngang bóng? Siêu âm nằm ở mũi, nên quãng đi qua bóng phải tính cả thân xe. Bóng lăn chưa tới gôn đã dừng thì nhớ: bóng rời xe với tốc độ nào thì lăn đi với tốc độ đó: lúc nào trong bài cần chậm, lúc nào cần nhanh? Bóng tới gôn mà vẫn chưa được sao thì xem chương trình đã kết thúc **trước** khi bóng lăn tới nơi chưa.",
+      "moSauLanThu": 4
     }
   ]
 }

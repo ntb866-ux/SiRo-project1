@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vật cách trục bánh 60 cm, tâm lồng trước trục bánh 17 cm. Đi tới bao nhiêu thì lồng ở ngay trên vật?",
+      "dung": "43 cm",
+      "sai": [
+        "60 cm",
+        "77 cm",
+        "17 cm"
+      ],
+      "viSao": "Lồng đã ở sẵn phía trước trục bánh 17 cm nên chỉ còn 60 − 17 = 43 cm."
+    },
+    {
+      "hoi": "Đi tới vật khi lồng còn đang hạ thì chuyện gì xảy ra?",
+      "dung": "Thành lồng húc vào vật, vật không vào trong lồng",
+      "sai": [
+        "Lồng tự nâng lên rồi trùm xuống vật",
+        "Vật chui vào lồng từ phía trước",
+        "Xe tự dừng lại khi lồng chạm vật"
+      ],
+      "viSao": "Lồng đang hạ thì thành lồng sát mặt sàn, chặn vật ở bên ngoài."
+    },
+    {
+      "hoi": "Vì sao lồng giơ lên thì chậu cây ở lại, không chạy theo xe?",
+      "dung": "Không còn thành lồng đẩy, ma sát giữ chậu đứng yên",
+      "sai": [
+        "Chậu cây nặng thêm khi ra khỏi lồng",
+        "Lồng đẩy chậu xuống nên chậu dính vào sàn",
+        "Xe chạy nhanh hơn nên chậu không theo kịp"
+      ],
+      "viSao": "Chậu trượt đi được là nhờ thành lồng đẩy thắng ma sát. Hết lực đẩy thì chậu đứng lại."
+    },
+    {
+      "hoi": "Lồng đã trùm chậu, xe lùi 40 cm. Chậu đi được bao nhiêu?",
+      "dung": "Khoảng 40 cm, bằng quãng xe đi",
+      "sai": [
+        "23 cm, vì phải trừ 17 cm",
+        "57 cm, vì phải cộng 17 cm",
+        "0 cm, vì chậu không có bánh"
+      ],
+      "viSao": "Chậu nằm trong lồng, lồng gắn với xe, nên cả ba đi cùng một quãng. Chỉ trừ 17 cm khi tính từ trục bánh tới một vật chưa được chụp."
+    }
+  ]
+}

@@ -242,8 +242,8 @@
     }
   ],
   "ketThucSauGiay": 22,
-  "deBai": "Trước mặt robot là một chiếc **xe giao hàng**. Nó lúc chạy nhanh, lúc chạy chậm, có lúc **dừng hẳn**, và mỗi lần bấm Chạy lại chạy một kiểu khác. Robot phải **bám theo**, giữ khe hở khoảng **20 cm**: quá gần thì đâm, quá xa thì mất dấu.\n\nLượt chạy tự kết thúc sau **22 giây**, nên bạn dùng được khối **lặp mãi**. Khe hở hiện ở khung trạng thái trong lúc chạy.\n\nCách \"gần thì dừng, xa thì chạy\" làm robot giật cục. Hãy cho **tốc độ phụ thuộc vào khoảng cách**.",
-  "nguyenLi": "Đây là **điều khiển tỉ lệ**, nguyên lí của hệ thống giữ khoảng cách trên ô tô. Gọi e = khoảng cách đo được − 20 là **sai lệch**. Đặt tốc độ hai bánh bằng **K × e**. Còn xa thì e lớn, xe chạy nhanh; tới gần thì e nhỏ dần, xe tự chậm lại; đúng 20 cm thì e = 0, xe đứng yên; quá gần thì e âm, xe **tự lùi**.\n\nKhi xe trước chạy đều với tốc độ v, robot cũng phải chạy với tốc độ v, nên e không thể bằng 0: robot luôn chậm lại phía sau một đoạn e = v/K. K lớn thì đoạn này nhỏ, nhưng K quá lớn thì robot phản ứng gắt và dao động quanh vị trí cân bằng, giống một lò xo quá cứng. Bài này K từ 3 đến 5 chạy tốt.\n\nNói với học sinh: tưởng tượng có một sợi dây thun nối robot với xe trước. Xe trước chạy xa thì dây căng, kéo robot chạy nhanh. Lại gần thì dây chùng, robot chạy chậm lại.",
+  "deBai": "Trước mặt robot là một chiếc **xe giao hàng**. Nó lúc chạy nhanh, lúc chạy chậm, có lúc **dừng hẳn**, và mỗi lần bấm Chạy lại chạy một kiểu khác. Robot phải **bám theo**, giữ khe hở khoảng **20 cm**: quá gần thì đâm, quá xa thì mất dấu.\n\nLượt chạy tự kết thúc sau **22 giây**, nên bạn dùng được khối **lặp mãi**. Khe hở hiện ở khung trạng thái trong lúc chạy.\n\nCách \"gần thì dừng, xa thì chạy\" làm robot giật cục. Hãy để robot **tự tính tốc độ từ khoảng cách đo được**: càng xa càng nhanh, càng gần càng chậm. Tốc độ của bánh có thể là số âm, khi đó bánh quay lùi.",
+  "nguyenLi": "Đây là **điều khiển tỉ lệ**, nguyên lí của hệ thống giữ khoảng cách trên ô tô. Phần khoảng cách hơn hoặc kém mức muốn giữ gọi là **sai lệch**. Tốc độ robot tỉ lệ với sai lệch: sai lệch gấp đôi thì tốc độ gấp đôi. Nhờ vậy xe còn xa thì chạy nhanh, tới gần thì tự chậm lại, đúng mức thì đứng yên, quá gần thì **tự lùi**.\n\nKhi xe trước chạy đều với tốc độ v, robot cũng phải chạy với tốc độ v, nên sai lệch không thể bằng 0: robot luôn tụt lại phía sau một đoạn. Hệ số tỉ lệ lớn thì đoạn này nhỏ, nhưng lớn quá thì robot phản ứng gắt và dao động quanh vị trí cân bằng, giống một lò xo quá cứng.\n\nNói với học sinh: tưởng tượng có một sợi dây thun nối robot với xe trước. Xe trước chạy xa thì dây căng, kéo robot chạy nhanh. Lại gần thì dây chùng, robot chạy chậm lại.",
   "mucTieu": [
     {
       "loai": "giuKhoangCach",
@@ -288,12 +288,12 @@
   "goiY": [
     "Khi khoảng cách là 40 cm, 25 cm, 20 cm và 10 cm, bạn muốn robot chạy nhanh hay chậm, tới hay lùi?",
     {
-      "noiDung": "Tốc độ cần bằng 0 khi khoảng cách bằng 20 và tăng dần khi xa hơn. Biểu thức (khoảng cách − 20) làm đúng việc đó, nhưng còn hơi nhỏ, nên nhân thêm một số K.",
-      "moSauLanThu": 1
+      "noiDung": "Robot phải tính lại tốc độ liên tục, mỗi lần theo khoảng cách vừa đo. Kẻ một bảng hai cột trên giấy: khoảng cách, và tốc độ bạn muốn lúc đó. Ở đúng 20 cm thì tốc độ là bao nhiêu? Phép tính nào biến cột thứ nhất thành cột thứ hai?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 2 khối: **lặp mãi** { **chạy bánh trái** (khoảng cách − 20) × 4 **bánh phải** (khoảng cách − 20) × 4 }. Nếu xe chạy lâu bị lệch hướng, trừ **góc quay** ở bánh trái và cộng **góc quay** ở bánh phải.",
-      "moSauLanThu": 2
+      "noiDung": "Robot bị bỏ lại xa? Xem khe hở lúc đó và tự tính thử: tốc độ ra được bao nhiêu, có đuổi kịp không? Robot giật tới giật lui? Tốc độ đang đổi quá gắt khi khe hở chỉ đổi chút ít. Cách tính vẫn giữ nguyên, bạn phóng to hay thu nhỏ kết quả bao nhiêu lần thì vừa?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 40

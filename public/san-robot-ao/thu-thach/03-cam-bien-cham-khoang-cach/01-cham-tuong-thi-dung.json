@@ -115,8 +115,8 @@
       }
     }
   ],
-  "deBai": "Phía trước robot có một bức tường. Mỗi lần bấm ▶ Chạy, tường lại đứng ở một chỗ khác (gần, vừa hoặc xa), nên bạn **không thể đếm trước số cm**.\n\nHãy cho robot **chạy tới cho đến khi cảm biến chạm ở mũi xe bị nhấn**, rồi **dừng lại** và **kêu bíp** để báo đã tới tường.\n\nThanh cản ở mũi xe sáng vàng lúc bị nhấn. Ô \"Cảm biến chạm\" phía dưới cho biết cảm biến đang đọc gì.",
-  "nguyenLi": "**Cảm biến chạm** là một công tắc. Thanh cản ở mũi xe bị ép vào tường thì hai lá kim loại bên trong chạm nhau, mạch điện đóng lại, bộ điều khiển đọc được \"đang bị nhấn\" (đúng/sai, 1 hoặc 0). Cảm biến không cho biết tường còn xa bao nhiêu, nó chỉ báo khi **đã chạm**. Vì thế chương trình phải hỏi cảm biến liên tục (khối **chờ đến khi**) và dừng motor ngay lúc nhận được tín hiệu.\n\nNói với học sinh: bạn đi trong phòng tối, giơ tay ra phía trước. Tay chạm tường thì bạn dừng bước. Bạn không cần biết tường xa bao nhiêu.",
+  "deBai": "Phía trước robot có một bức tường. Mỗi lần bấm ▶ Chạy, tường lại đứng ở một chỗ khác (gần, vừa hoặc xa), nên bạn **không thể đếm trước số cm**.\n\nHãy cho robot tự tìm tới tường: vừa chạm tường là **đứng hẳn lại** và **kêu bíp** để báo. Robot chỉ có một **cảm biến chạm** ở mũi xe để biết điều đó. Robot húc vào tường mà bánh vẫn quay thì chưa tính là đã dừng.\n\nThanh cản ở mũi xe sáng vàng lúc bị nhấn. Ô \"Cảm biến chạm\" phía dưới cho biết cảm biến đang đọc gì.",
+  "nguyenLi": "**Cảm biến chạm** là một công tắc. Thanh cản ở mũi xe bị ép vào tường thì hai lá kim loại bên trong chạm nhau, mạch điện đóng lại, bộ điều khiển đọc được \"đang bị nhấn\" (đúng/sai, 1 hoặc 0). Cảm biến không cho biết tường còn xa bao nhiêu, nó chỉ báo khi **đã chạm**. Cảm biến cũng không nhắc robot: chương trình hỏi lúc nào thì nó trả lời đúng lúc đó. Hỏi một lần lúc xuất phát thì câu trả lời luôn là \"chưa chạm\", dù lát nữa robot sẽ tới tường. Động cơ thì khác: đã bật là quay mãi, cho tới khi có lệnh khác.\n\nNói với học sinh: bạn đi trong phòng tối, giơ tay ra phía trước. Tay chạm tường thì bạn dừng bước. Bạn không cần biết tường xa bao nhiêu.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -153,14 +153,14 @@
     }
   ],
   "goiY": [
-    "Robot không biết tường ở đâu. Nó chỉ biết một điều: thanh cản ở mũi đã bị nhấn hay chưa. Vậy robot nên làm gì **trong lúc** thanh cản chưa bị nhấn?",
+    "Bạn đi trong phòng tối, giơ tay ra phía trước. Bạn để ý bàn tay mình từ lúc nào tới lúc nào? Nếu chỉ để ý một lần lúc vừa bước đi thì chuyện gì xảy ra?",
     {
-      "noiDung": "Ba việc theo thứ tự: bật motor cho robot **chạy tới** (không ghi số cm), **chờ đến khi** cảm biến chạm bị nhấn, rồi **dừng**. Khối \"chờ đến khi\" ở nhóm Điều khiển, khối \"cảm biến chạm đang bị nhấn?\" ở nhóm Cảm biến.",
-      "moSauLanThu": 1
+      "noiDung": "Robot chỉ biết một điều: thanh cản ở mũi đã bị nhấn hay chưa. Nó phải để ý điều đó **suốt lúc đang chạy**. Chương trình của bạn hỏi cảm biến mấy lần, và hỏi vào lúc nào?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **chạy tới** → **chờ đến khi** ⟨cảm biến chạm đang bị nhấn?⟩ → **dừng** → **bíp**.",
-      "moSauLanThu": 2
+      "noiDung": "Robot húc tường mà bánh vẫn quay, hoặc đứng yên ngay từ đầu? Lấy ngón tay chỉ vào chương trình và đoán robot đã làm tới dòng nào khi nó **vừa rời chỗ xuất phát**. Lúc đó thanh cản đã chạm gì chưa? Robot có việc gì để làm trong suốt quãng đường tới tường không?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 30

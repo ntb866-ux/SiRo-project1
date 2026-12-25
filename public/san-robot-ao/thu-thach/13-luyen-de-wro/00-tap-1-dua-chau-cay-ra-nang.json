@@ -1,0 +1,116 @@
+{
+  "tieuDe": "Đưa chậu cây ra nắng",
+  "tieuDeEn": "Move the plant into the sun",
+  "thuTu": 1,
+  "san": "wro-tap-chau-cay",
+  "anhBai": "san/wro-tap-chau-cay/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -60,
+    "goc": 0
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        0,
+        27,
+        1.8
+      ],
+      "size": [
+        3.6,
+        4.6
+      ],
+      "color": "#15803D",
+      "physicsOptions": {
+        "mass": 40,
+        "friction": 0.4,
+        "restitution": 0,
+        "dampLinear": 0.3,
+        "dampAngular": 0.6
+      },
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "chậu cây",
+      "tenEn": "plant pot"
+    }
+  ],
+  "vung": {
+    "nang": {
+      "x": 0,
+      "y": -13,
+      "rong": 20,
+      "dai": 20,
+      "ten": "ô nắng",
+      "tenEn": "sunny square",
+      "an": true
+    },
+    "cho": {
+      "x": 0,
+      "y": -60,
+      "rong": 14,
+      "dai": 14,
+      "ten": "chỗ xuất phát",
+      "tenEn": "start",
+      "an": true
+    }
+  },
+  "hienTiaDo": false,
+  "soDo": [
+    "tien",
+    "thoiGian"
+  ],
+  "deBai": "Chậu cây đang ở trong bóng râm. Hãy kéo nó **ngược về phía xe**, tới **ô nắng** màu vàng rồi để nó lại đó.\n\nBài này tập **một việc**: lấy một vật và thả một vật. Mọi thứ nằm trên một đường thẳng, xe không cần quay.\n\n**Số đo**: lúc xuất phát, **lồng** ở mũi xe cách chậu cây **70 cm**. Ô nắng nằm giữa xe và chậu cây, cách chậu cây **40 cm**. Xe đi bao nhiêu thì lồng đi bấy nhiêu.\n\nXe có **cánh tay mang lồng**, động cơ cổng **C**: góc **80** là giơ, góc **0** là hạ. Lồng **không nhấc** vật lên, nó dùng như cái cốc úp lên viên bi:\n\n**Lồng giơ**: xe đi qua phía trên vật, không đụng vật. **Lồng hạ khi vật nằm ngay dưới**: vật bị nhốt trong lồng, xe đi đâu vật theo đó. **Lồng hạ mà chưa có vật**: đi tới thì chỉ húc vật ra xa hơn.\n\nLúc xuất phát, lồng đang **hạ**.",
+  "nguyenLi": "**Hai điểm trên cùng một chiếc xe.** Trục bánh và lồng gắn cứng vào nhau, nên lúc nào cũng cách nhau đúng một quãng. Xe đi thẳng bao nhiêu thì mọi điểm trên xe đi bấy nhiêu, đó là **chuyển động tịnh tiến**.\n\n**Lồng làm chậu đi theo thế nào?** Lồng không nhấc chậu lên. Thành lồng chạm vào chậu và **đẩy** nó, thắng **lực ma sát** của mặt sàn. Lồng giơ lên thì không còn gì đẩy, ma sát giữ chậu đứng yên.\n\nNói với học sinh: úp cái cốc lên viên bi rồi trượt cốc trên bàn, bi đi theo cốc. Nhấc cốc lên thì bi ở lại. Cốc úp sẵn xuống bàn rồi mới tới gần thì chỉ húc bi văng ra.",
+  "mucTieu": [
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": [
+        0
+      ],
+      "vung": "nang",
+      "moTa": "Chậu cây nằm trong ô nắng"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Chậu cây nằm trong ô nắng"
+    },
+    {
+      "moTa": "Để chậu lại rồi đưa xe về chỗ xuất phát",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "cho"
+        }
+      ]
+    },
+    {
+      "moTa": "Về chỗ xuất phát, tối đa 7 khối",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "cho"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 7
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Lấy cái cốc và viên bi ra thử: muốn úp được cốc lên bi thì lúc đưa cốc tới gần, cốc phải ở trên cao hay sát mặt bàn? Cái lồng của xe lúc xuất phát đang ở đâu?",
+    {
+      "noiDung": "Vẽ một đường thẳng ra giấy, chấm chỗ cái lồng, chỗ ô nắng và chỗ chậu cây lúc xuất phát. Lồng phải ở đúng chỗ nào thì mới hạ xuống được? Khi lồng đã chụp chậu rồi thì hai thứ đi cùng nhau, vậy phải đi về phía nào, bao xa?",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Cho xe dừng ngay trước khi chụp rồi nhìn từ trên xuống: chậu nằm giữa lồng, còn ở phía trước, hay đã lọt ra sau? Chậu bị húc đi thì lồng đang ở quá thấp. Chậu vượt qua ô nắng rồi theo xe về luôn thì xe quên làm việc gì khi tới nơi?",
+      "moSauLanThu": 4
+    }
+  ],
+  "thoiGianToiDa": 90
+}

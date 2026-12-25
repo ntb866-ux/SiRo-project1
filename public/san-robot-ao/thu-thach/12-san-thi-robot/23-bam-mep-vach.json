@@ -1,0 +1,89 @@
+{
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "tieuDe": "Bám mép vạch",
+  "tieuDeEn": "Follow the edge of the line",
+  "thuTu": 45,
+  "san": "bam-mep-vach",
+  "viTriBatDau": {
+    "x": -104,
+    "y": -21.5,
+    "goc": 90
+  },
+  "vung": {
+    "giua": {
+      "x": 0,
+      "y": 0,
+      "rong": 40,
+      "dai": 60,
+      "ten": "khúc cong",
+      "tenEn": "the bend",
+      "an": true
+    },
+    "dich": {
+      "x": 82.9,
+      "y": 23.4,
+      "rong": 24,
+      "dai": 24,
+      "ten": "vạch đích",
+      "tenEn": "finish line",
+      "an": true
+    }
+  },
+  "soDo": [
+    "doSangGiua",
+    "doSangPhai"
+  ],
+  "nguong": 50,
+  "thoiGianToiDa": 60,
+  "deBai": "Bài tập trước khi vào **Đường đua dò line**. Đường ở đây chỉ dài khoảng 2 m và cong nhẹ một lần. Hãy cho xe đi dọc vạch tới **vạch ngang dày** rồi dừng.\n\nXe không tự bám vạch. Nó chỉ đi theo hai tốc độ bạn đặt cho hai bánh, nên chương trình phải **hỏi mắt giữa nhiều lần** và chỉnh hai bánh sau mỗi lần hỏi.\n\nXe có 2 mắt dò line dưới mũi, chọn mắt trong ô nhỏ của khối đo độ sáng:\n\n- **Mắt giữa** (trên khối ghi là trái, ở cổng 3) nằm đúng trên **mép phải** của vạch. Xe lệch sang phải thì mắt thấy trắng, lệch sang trái thì thấy đen.\n- **Mắt phải** (cổng 5) nằm trên nền trắng. Tới vạch ngang thì **cả hai mắt** cùng thấy đen.\n\nKhối đo độ sáng dùng được nhiều lần, mỗi khối chọn một mắt.\n\nNền trắng cho số đo khoảng 90, vạch đen khoảng 10, đúng mép thì khoảng 50.",
+  "nguyenLi": "**Vì sao bám mép mà không bám giữa vạch?** Ở giữa vạch, lệch sang trái hay sang phải thì mắt cũng thấy trắng như nhau, xe không biết phải nắn về bên nào. Ở mép thì hai bên khác nhau: một bên đen, một bên trắng.\n\n**Số đo cho biết lệch bao nhiêu.** Mắt nhìn một đốm nhỏ trên sàn. Đốm nằm nửa trên vạch, nửa trên nền thì số đo ở khoảng giữa. Càng lệch, số đo càng xa khoảng giữa đó. Vì vậy xe có thể nắn nhẹ khi lệch ít và nắn mạnh khi lệch nhiều. Cách này gọi là **lái tỉ lệ**.\n\n**Xe rẽ nhờ đâu?** Hai bánh quay khác tốc độ thì xe cong về phía bánh chậm.\n\nNói với học sinh: bạn đi men theo mép thảm trong phòng tối. Chân thấy êm là đang ở trên thảm, thấy lạnh là đã bước ra ngoài.",
+  "mucTieu": [
+    {
+      "loai": "denVung",
+      "vung": "giua",
+      "moTa": "Đi qua khúc cong"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng ở vạch đích"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đi hết đường và dừng ở vạch đích"
+    },
+    {
+      "moTa": "Lái tỉ lệ: dùng khối phép tính (+ − × ÷)",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "math_arithmetic",
+          "tenKhoi": "phép tính (+ − × ÷)",
+          "tenKhoiEn": "arithmetic (+ − × ÷)"
+        }
+      ]
+    },
+    {
+      "moTa": "Về đích trong 12 giây",
+      "dieuKien": [
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 12
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Đặt ngón tay lên mép một tờ giấy đen, nhắm mắt lại và nhờ bạn đọc \"đen\" hoặc \"trắng\". Nghe \"trắng\" thì bạn nhích tay về phía nào? Nghe \"đen\" thì sao? Bạn phải nghe bao nhiêu lần mới đi hết mép giấy?",
+    {
+      "noiDung": "Mỗi lần hỏi mắt giữa, xe chỉ cần chọn một trong hai kiểu cong: về phía vạch hoặc ra xa vạch. Muốn xe cong về một phía thì bánh nào phải chậm lại? Còn lúc nào thì xe thôi hỏi và dừng hẳn?",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Nhìn xe chạy: nó bỏ vạch ngay từ đầu thì có thể hai kiểu cong đang bị đổi chỗ cho nhau. Nó theo được đoạn thẳng rồi văng ở khúc cong thì so độ chênh hai bánh với độ cong của đường. Nó dừng ngay khi vừa chạy thì xem lại câu hỏi về vạch đích: chỉ riêng mắt giữa thấy đen thì đã chắc là tới đích chưa? Mắt nào chỉ gặp đen ở vạch đích?",
+      "moSauLanThu": 4
+    }
+  ]
+}

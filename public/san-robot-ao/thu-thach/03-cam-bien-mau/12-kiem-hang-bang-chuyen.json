@@ -1784,8 +1784,8 @@
       "an": true
     }
   },
-  "deBai": "Robot làm nhân viên **kiểm hàng**. Khi bấm Chạy, băng chuyền đưa từng món hàng đi ngang trước mũi robot. Hàng **xanh lá** là đạt, hàng **đỏ** là **lỗi**.\n\nHãy **đếm số hàng lỗi**, rồi báo kết quả: **quay phải** và đi tới ô ghi đúng con số đó. Robot đang đứng ở ô số 0, mỗi ô cách nhau **22 cm**. Ví dụ có 3 món lỗi thì đi 66 cm.\n\nMỗi lượt chạy, số món, thứ tự, **độ dài** từng món và khoảng cách giữa chúng đều khác. Món cuối cùng luôn đi qua trước giây thứ **20**, nên tới lúc đó robot có thể ngừng đếm.\n\nRobot có một cảm biến **màu nhìn xa** ở mũi. Hãy cẩn thận: cảm biến đọc nhiều lần mỗi giây, mà một món hàng đi qua mất tới nửa giây hoặc hơn.",
-  "nguyenLi": "Cảm biến không biết \"món hàng\" là gì, nó chỉ trả lời câu \"ngay lúc này có thấy đỏ không?\". Món hàng dài 8 cm trên băng chạy 16 cm/s nằm trước mắt đọc khoảng t = s : v = 8 : 16 = **0,5 giây**. Trong lúc đó chương trình hỏi hàng chục lần và lần nào cũng nhận câu trả lời \"có\". Nếu cứ thấy đỏ là cộng 1 thì một món bị đếm thành hàng chục món.\n\nCách đúng là đếm **sự kiện** thay vì đếm **trạng thái**. Sự kiện là lúc tín hiệu chuyển từ \"không đỏ\" sang \"đỏ\", trong điện tử gọi là **sườn lên** của tín hiệu. Đếm xong một món thì phải **chờ đến khi hết đỏ** rồi mới đếm tiếp.\n\nVì sao không chờ một số giây cố định? Món dài 18 cm cần hơn 1,1 giây để đi qua, còn hai món ngắn liền nhau có khi chỉ cách nhau chừng 1,3 giây. Chờ ngắn thì đếm trùng món dài, chờ lâu thì bỏ sót món sau. Chờ theo sự kiện đúng với mọi độ dài.\n\nVật đỏ phản xạ chủ yếu ánh sáng đỏ và hấp thụ phần lớn ánh sáng lục, lam. Cảm biến so ba phần này với nhau để biết màu. Dây chuyền thật trong nhà máy cũng dùng cảm biến quang đếm sản phẩm theo đúng nguyên tắc này.\n\nNói với học sinh: bạn đứng ở cổng trường đếm số bạn mặc áo đỏ. Mỗi bạn đi qua, bạn đếm một tiếng rồi đợi bạn ấy đi khỏi. Bạn không đếm \"một, hai, ba\" liên tục suốt lúc một người đang bước qua cổng.",
+  "deBai": "Robot làm nhân viên **kiểm hàng**. Khi bấm Chạy, băng chuyền đưa từng món hàng đi ngang trước mũi robot. Hàng **xanh lá** là đạt, hàng **đỏ** là **lỗi**.\n\nHãy **đếm số hàng lỗi**, rồi báo kết quả: **quay phải** và đi tới ô ghi đúng con số đó. Robot đang đứng ở ô số 0, mỗi ô cách nhau **22 cm**. Ví dụ có 3 món lỗi thì đi 66 cm.\n\nMỗi lượt chạy, số món, thứ tự, **độ dài** từng món và khoảng cách giữa chúng đều khác. Món cuối cùng luôn đi qua trước giây thứ **20**, nên tới lúc đó robot có thể ngừng đếm.\n\nRobot có một cảm biến **màu nhìn xa** ở mũi. Trên khối cảm biến màu, bấm vào ô màu để đổi từ màu đen sang màu bạn muốn hỏi. Khối cho biết đã qua bao nhiêu giây nằm trong nhóm **Cảm biến**, khối để nhớ số đếm nằm trong nhóm **Biến**.\n\nHãy cẩn thận: chương trình hỏi cảm biến được nhiều lần mỗi giây, mà một món hàng đi qua mất tới nửa giây hoặc hơn. Một món hàng có thể bị hỏi trúng nhiều lần.",
+  "nguyenLi": "Cảm biến không biết \"món hàng\" là gì, nó chỉ trả lời câu \"ngay lúc này có thấy đỏ không?\". Món hàng dài 8 cm trên băng chạy 16 cm/s nằm trước mắt đọc khoảng t = s : v = 8 : 16 = **0,5 giây**. Trong lúc đó chương trình hỏi hàng chục lần và lần nào cũng nhận câu trả lời \"có\". Nếu cứ thấy đỏ là cộng 1 thì một món bị đếm thành hàng chục món.\n\nCách đúng là đếm **sự kiện** thay vì đếm **trạng thái**. Sự kiện là lúc tín hiệu chuyển từ \"không đỏ\" sang \"đỏ\", trong điện tử gọi là **sườn lên** của tín hiệu. Mỗi món hàng dù dài hay ngắn cũng chỉ có một lần chuyển như vậy.\n\nVì sao không cho robot nghỉ một số giây cố định sau mỗi món? Món dài 18 cm cần hơn 1,1 giây để đi qua, còn hai món ngắn liền nhau có khi chỉ cách nhau chừng 1,3 giây. Nghỉ ngắn thì đếm trùng món dài, nghỉ lâu thì bỏ sót món sau.\n\nVật đỏ phản xạ chủ yếu ánh sáng đỏ và hấp thụ phần lớn ánh sáng lục, lam. Cảm biến so ba phần này với nhau để biết màu. Dây chuyền thật trong nhà máy cũng dùng cảm biến quang đếm sản phẩm theo đúng nguyên tắc này.\n\nNói với học sinh: bạn đứng ở cổng trường đếm số bạn mặc áo đỏ. Bạn không đếm \"một, hai, ba\" liên tục suốt lúc một người đang bước qua cổng. Vậy bạn dựa vào đâu để biết đã tới lượt người khác?",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -1825,18 +1825,14 @@
     }
   ],
   "goiY": [
-    "Nhìn bảng số đo lúc một món đỏ đi qua: chữ \"đỏ\" hiện ra trong bao lâu? Trong lúc đó robot nên cộng thêm mấy lần?",
+    "Bạn đứng ở cổng, đếm số bạn mặc áo đỏ đi qua. Một bạn áo đỏ đi rất chậm qua cổng thì bạn đếm mấy? Nhờ đâu bạn không đếm bạn ấy hai lần?",
     {
-      "noiDung": "Tạo biến **lỗi**, đặt bằng 0. Lặp lại: nếu thấy đỏ thì tăng **lỗi** thêm 1. Sau khi tăng, robot phải chờ điều gì xảy ra rồi mới được đếm tiếp?",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Sau khối tăng biến, đặt **chờ đến khi** ⟨**không** ⟨thấy màu đỏ⟩⟩. Để biết lúc nào ngừng đếm, dùng **lặp cho đến khi** ⟨đồng hồ > 20⟩.",
+      "noiDung": "Trong suốt thời gian băng chuyền chạy, robot đứng yên mà canh. Thử đóng vai robot: một bạn kéo tờ giấy đỏ **chậm** qua trước mắt bạn, một bạn khác liên tục hỏi \"có thấy đỏ không?\". Bạn trả lời \"có\" bao nhiêu lần cho một tờ giấy? Lúc nào bạn mới chắc rằng đó là tờ **khác**? Và nhờ đâu robot biết đã tới lúc thôi canh?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 7 khối: đặt **lỗi** = 0; **lặp cho đến khi** ⟨đồng hồ > 20⟩ { **nếu** ⟨thấy đỏ⟩ { tăng **lỗi** thêm 1; **chờ đến khi** ⟨không thấy đỏ⟩ } }; quay phải 90; đi tới **lỗi × 22** cm.",
-      "moSauLanThu": 3
+      "noiDung": "**Số đếm lớn hơn nhiều so với số món:** một món bị đếm nhiều lần. Cho băng chuyền đưa một món dài qua rồi nhìn số đếm nhảy lúc nào. **Số đếm là 1 hoặc 0:** robot chỉ nhìn băng chuyền một lần. **Hết giờ mà xe vẫn đứng:** robot đang đợi một món hàng không bao giờ tới nữa, hãy xem lúc hết hàng nó đang chờ gì. Tự kiểm: nhìn băng chuyền tự đếm món đỏ, rồi so với số trong bảng theo dõi biến lúc xe bắt đầu quay.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

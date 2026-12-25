@@ -393,8 +393,8 @@
     "quayThan",
     "thoiGian"
   ],
-  "deBai": "Ba ngọn tháp cổ bị gãy: **đỉnh tháp** văng ra xa, chỉ còn **đế tháp** ở chỗ cũ. Hãy đặt đỉnh số **1, 2, 3** lên đúng đế số **1, 2, 3**. Đỉnh phải đứng thẳng, và đừng làm xê dịch đế.\n\nSáu lối đi toả ra từ giữa sân, hai lối cạnh nhau lệch **60°**. Đỉnh số nào nằm **đối diện** đế số đó. Xe đứng giữa sân, nhìn lên đế số 3. Quay phải 60° là nhìn thấy đỉnh số 1.\n\nTừ giữa sân đi thẳng **30 cm** thì nam châm ở ngay trên đỉnh hoặc ngay trên đế. **Động cơ C** nâng hạ nam châm: quay **360°** thì lên **2,51 cm**, cao nhất là **850°**. Ở góc **360°**, nam châm chạm nắp đỉnh tháp đang nằm trên sàn. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả.\n\nĐế 1 có **1 bậc**, đế 2 có **2 bậc**, đế 3 có **3 bậc**, mỗi bậc cao **0,42 cm**. Trước khi lập trình, hãy tính: đặt lên từng đế thì động cơ C dừng ở góc nào?",
-  "nguyenLi": "**Mỗi bậc thêm một góc bằng nhau.** Bánh răng quay 360° thì thanh trượt lên 2,51 cm, bằng chu vi bánh răng. Lên thêm một bậc 0,42 cm cần 360 × 0,42 : 2,51 ≈ **60°**. Vậy ba lần đặt dừng ở 420°, 480°, 540°. Đây là **hàm bậc nhất** của số tháp i: góc = 360 + 60 × i.\n\n**Đường đi lặp lại nhờ đối xứng.** Đỉnh và đế cùng số **đối xứng qua tâm sân**, nên lấy xong chỉ cần quay nửa vòng 180°. Mỗi lượt xe quay 60 + 180 = 240°. Sau ba lượt là 720°, đúng hai vòng, xe lại nhìn hướng ban đầu.\n\n**Vì sao tháp đứng vững?** Trọng lực đặt ở **trọng tâm**. Khi đường thẳng đứng qua trọng tâm còn rơi vào trong mặt tựa thì vật không đổ. Đặt lệch ra mép đế thì trọng tâm ra ngoài mặt tựa và đỉnh tháp lật xuống.\n\n**Nhả trước, nhấc lên sau.** Nam châm điện mất gần hết từ tính khi ngắt dòng. Còn điện mà nâng lên thì nó kéo đỉnh tháp theo.\n\nNói với học sinh: bạn đặt cốc nước lên bậc thang. Bậc cao hơn thì tay giơ cao hơn đúng một bậc, và phải đặt vào giữa bậc thì cốc mới không rơi.",
+  "deBai": "Ba ngọn tháp cổ bị gãy: **đỉnh tháp** văng ra xa, chỉ còn **đế tháp** ở chỗ cũ. Hãy đặt đỉnh số **1, 2, 3** lên đúng đế số **1, 2, 3**. Đỉnh phải đứng thẳng, và đừng làm xê dịch đế.\n\nSáu lối đi toả ra từ giữa sân, hai lối cạnh nhau lệch **60°**. Đỉnh số nào nằm **đối diện** đế số đó. Xe đứng giữa sân, nhìn lên đế số 3. Quay phải 60° là nhìn thấy đỉnh số 1.\n\nTừ giữa sân đi thẳng **30 cm** thì nam châm ở ngay trên đỉnh hoặc ngay trên đế. **Động cơ C** nâng hạ nam châm: quay **360°** thì lên **2,51 cm**, cao nhất là **850°**. Ở góc **360°**, nam châm chạm nắp đỉnh tháp đang nằm trên sàn. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả. Lúc xuất phát, động cơ C ở góc **0°**, nam châm đang ở thấp nhất.\n\nĐế 1 có **1 bậc**, đế 2 có **2 bậc**, đế 3 có **3 bậc**, mỗi bậc cao **0,42 cm**. Trước khi lập trình, hãy tính: đặt lên từng đế thì động cơ C dừng ở góc nào?",
+  "nguyenLi": "**Mỗi bậc thêm một góc bằng nhau.** Bánh răng quay một vòng thì thanh trượt lên một đoạn bằng chu vi bánh răng. Vì vậy độ cao **tỉ lệ thuận** với góc quay, và các bậc cao bằng nhau thì góc thêm vào cũng bằng nhau. Góc dừng là một **hàm bậc nhất** của số bậc.\n\n**Đường đi lặp lại nhờ đối xứng.** Đỉnh và đế cùng số **đối xứng qua tâm sân**, còn sáu lối đi chia đều một vòng. Nhờ vậy, đứng ở tâm thì ba tháp trông giống hệt nhau, chỉ xoay đi một góc.\n\n**Vì sao tháp đứng vững?** Trọng lực đặt ở **trọng tâm**. Khi đường thẳng đứng qua trọng tâm còn rơi vào trong mặt tựa thì vật không đổ. Đặt lệch ra mép đế thì trọng tâm ra ngoài mặt tựa và đỉnh tháp lật xuống.\n\n**Nhả trước, nhấc lên sau.** Nam châm điện mất gần hết từ tính khi ngắt dòng. Còn điện mà nâng lên thì nó kéo đỉnh tháp theo.\n\nNói với học sinh: bạn đặt cốc nước lên bậc thang. Bậc cao hơn thì tay giơ cao hơn đúng một bậc, và phải đặt vào giữa bậc thì cốc mới không rơi.",
   "mucTieu": [
     {
       "loai": "thapDung",
@@ -512,18 +512,14 @@
     }
   ],
   "goiY": [
-    "Làm tháp số 1 trước. Kể bằng lời: quay tới đỉnh, đi, hạ, hút, nâng, lùi, quay tới đế, đi, hạ, nhả, nâng, lùi.",
+    "Bạn chồng ba cốc giấy lên ba bậc thang khác nhau. Lần nào tay cũng làm y như nhau, chỉ có một thứ đổi. Đó là gì, và nó đổi đều hay không đều?",
     {
-      "noiDung": "Trước hết nâng C lên **850** cho nam châm khỏi húc đỉnh tháp. Lấy: phải 60, đi 30, C tới 360, D 100 %, C tới 850, lùi 30.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Đặt tháp 1: phải 180, đi 30, C tới **420** (360 + một bậc 60), dừng D, chờ 0,5 giây, C tới 850, lùi 30. Giờ quay phải 60 thì xe nhìn thấy gì?",
+      "noiDung": "Dựng xong tháp 1 rồi cho xe dừng ở giữa sân. Từ hướng đang nhìn, xe phải quay bao nhiêu để thấy đỉnh số 2? Góc đó có giống lúc đầu không? Nếu giống thì cả ba tháp dùng chung một cách làm, chỉ khác độ cao đặt.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "**Lặp 3 lần** với biến i từ 1: các lệnh giống hệt nhau, chỉ có góc đặt là **360 + 60 × i**. Cuối vòng lặp tăng i thêm 1.",
-      "moSauLanThu": 3
+      "noiDung": "Đỉnh tháp rơi hoặc bị nhấc theo nam châm? Nam châm nhả lúc đỉnh còn lơ lửng thì đỉnh rơi, chưa nhả mà đã nâng thì đỉnh đi theo. Mỗi bậc cao 0,42 cm ứng với bao nhiêu độ của động cơ C? Cộng thêm số bậc của **đúng** đế đang đặt.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 180

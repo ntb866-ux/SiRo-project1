@@ -975,8 +975,8 @@
       "vatThe": 20
     }
   ],
-  "deBai": "Robot từ **nhà** (ô lam) vào rừng tìm **kho báu**. Các lối mòn cắt nhau thành ô vuông cạnh **40 cm**. Bốn ngã tư đầu tiên có thẻ màu chỉ đường: **đỏ** là rẽ trái, **xanh lá** là rẽ phải, **vàng** là đi thẳng. Qua đủ bốn thẻ, đi thêm **40 cm** là tới kho báu.\n\nLấy được kho báu rồi, robot phải **quay về nhà bằng đúng lối cũ**. Nhưng robot đi khỏi thẻ nào thì con sóc tha mất thẻ đó, nên lúc về không còn thẻ để đọc. Robot phải **tự nhớ** đường đã đi.\n\nMỗi lần bấm Chạy, đường đi đổi khác. Bài mở ở chế độ khối **Nâng cao**, các khối danh sách nằm trong nhóm **Danh sách**.\n\nTrước khi lập trình, hãy đi thử: rẽ phải, đi thẳng, rẽ trái, rồi quay lưng đi ngược về chỗ cũ. Lần rẽ **đầu tiên** lúc về là rẽ bên nào?",
-  "nguyenLi": "Muốn đi ngược một con đường thì phải đổi **hai thứ**. Một là **thứ tự**: ngã rẽ gặp sau cùng lúc đi lại là ngã rẽ gặp đầu tiên lúc về. Hai là **chiều quay**: lúc đi rẽ phải thì lúc về rẽ trái.\n\nTrong tin học, cách nhớ \"vào sau, ra trước\" gọi là **ngăn xếp** (stack). Nút Hoàn tác trên máy tính cũng dùng ngăn xếp: việc làm sau cùng được gỡ ra trước tiên. Ở bài này, mỗi góc quay mới được chèn vào **đầu** danh sách, nên khi đọc danh sách từ đầu tới cuối, robot gặp ngã rẽ gần nhất trước.\n\nTrong hình học, mỗi bước \"quay góc a rồi đi 40 cm\" là một **phép dời hình**. Phép ngược của \"làm A rồi làm B\" là \"gỡ B rồi gỡ A\". Về tới nhà thì **độ dời** của cả chuyến bằng 0, dù **quãng đường** đã đi là 400 cm.\n\nNói với học sinh: buổi sáng bạn đi tất rồi mới đi giày. Tối về, bạn phải cởi giày trước rồi mới cởi được tất. Việc làm sau thì gỡ trước.",
+  "deBai": "Robot từ **nhà** (ô lam) vào rừng tìm **kho báu**. Các lối mòn cắt nhau thành ô vuông cạnh **40 cm**. Bốn ngã tư đầu tiên có thẻ màu chỉ đường: **đỏ** là rẽ trái, **xanh lá** là rẽ phải, **vàng** là đi thẳng. Qua đủ bốn thẻ, đi thêm **40 cm** là tới kho báu.\n\nLấy được kho báu rồi, robot phải **quay về nhà bằng đúng lối cũ**. Nhưng robot đi khỏi thẻ nào thì con sóc tha mất thẻ đó, nên lúc về không còn thẻ để đọc. Robot phải **tự nhớ** đường đã đi.\n\nMỗi lần bấm Chạy, đường đi đổi khác. Để nhớ, dùng **danh sách**: một dãy ô nhớ xếp theo thứ tự. Bài này mở sẵn bảng khối **Nâng cao**, các khối danh sách nằm trong nhóm **Danh sách**.\n\nTrước khi lập trình, hãy đi thử: rẽ phải, đi thẳng, rẽ trái, rồi quay lưng đi ngược về chỗ cũ. Lần rẽ **đầu tiên** lúc về là rẽ bên nào? Viết ra giấy hai dòng: các lần rẽ lúc đi, và các lần rẽ lúc về, rồi so hai dòng với nhau.",
+  "nguyenLi": "Muốn đi ngược một con đường thì phải đổi **hai thứ**. Một là **thứ tự**: ngã rẽ gặp sau cùng lúc đi lại là ngã rẽ gặp đầu tiên lúc về. Hai là **chiều quay**: lúc đi rẽ phải thì lúc về rẽ trái.\n\nTrong tin học, cách nhớ \"vào sau, ra trước\" gọi là **ngăn xếp** (stack). Nút Hoàn tác trên máy tính cũng dùng ngăn xếp: việc làm sau cùng được gỡ ra trước tiên. Một chồng đĩa cũng vậy: đĩa đặt lên sau cùng là đĩa được lấy ra đầu tiên.\n\nTrong hình học, mỗi bước \"quay góc a rồi đi 40 cm\" là một **phép dời hình**. Phép ngược của \"làm A rồi làm B\" là \"gỡ B rồi gỡ A\". Về tới nhà thì **độ dời** của cả chuyến bằng 0, dù **quãng đường** đã đi là 400 cm.\n\nNói với học sinh: buổi sáng bạn đi tất rồi mới đi giày. Tối về, bạn phải cởi giày trước rồi mới cởi được tất. Việc làm sau thì gỡ trước.",
   "mucTieu": [
     {
       "loai": "denVung",
@@ -1017,14 +1017,14 @@
     }
   ],
   "goiY": [
-    "Vẽ một đường đi có ba ngã rẽ ra giấy, ghi \"trái\" hoặc \"phải\" ở mỗi ngã. Bây giờ xoay tờ giấy, đi từ cuối về đầu và ghi lại. So hai dãy chữ: thứ tự thế nào, trái phải thế nào?",
+    "Đi thử thật trên sàn: rẽ phải, đi thẳng, rẽ trái, rồi quay lưng về chỗ cũ, vừa đi vừa ghi lại các lần rẽ. So hai dòng trên giấy: thứ tự khác nhau thế nào, bên rẽ khác nhau thế nào?",
     {
-      "noiDung": "Đổi mỗi màu thành một góc: đỏ −90, xanh lá 90, vàng 0, cất vào biến **goc**. Rồi **chèn goc vào vị trí đầu tiên** của danh sách **duong**, và quay phải **goc** độ. Tới kho báu thì quay phải 180 để quay đầu.",
-      "moSauLanThu": 1
+      "noiDung": "Lúc đi, ở mỗi thẻ robot vừa làm theo thẻ vừa cất lại một món để nhớ. Lúc về, món cất **sau cùng** phải được lấy ra **trước tiên**. Bạn có thể lo chuyện đảo thứ tự lúc cất vào hoặc lúc lấy ra. Cách nào gọn hơn? Và một món \"rẽ phải\" lúc về phải hiểu thành gì?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lúc về: quay phải 180, đi tới 40, rồi **với mỗi thành phần buoc trong danh sách duong** { quay **trái** buoc độ, đi tới 40 cm }. Vì chèn vào đầu, danh sách đã xếp sẵn theo thứ tự lúc về.",
-      "moSauLanThu": 2
+      "noiDung": "**Tới kho báu mà về sai ngay ngã đầu:** xem danh sách trong bảng theo dõi biến lúc xe đứng ở kho báu, món đầu tiên có phải là ngã rẽ gần kho báu nhất không. **Đúng ngã nhưng rẽ ngược bên:** nhớ lại dòng thứ hai trên giấy. **Lệch đúng một ô:** ở kho báu robot quay đầu lại rồi, nó cần **đi trước rồi rẽ** hay rẽ trước rồi đi? So với lúc đi thì ngược lại.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 150

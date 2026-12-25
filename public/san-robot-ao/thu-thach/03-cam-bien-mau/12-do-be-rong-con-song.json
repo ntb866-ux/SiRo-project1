@@ -551,8 +551,8 @@
       "an": true
     }
   },
-  "deBai": "Kĩ sư cần biết **con sông rộng bao nhiêu** để làm cầu, nhưng robot **không được xuống nước**. Mỗi lần bấm Chạy, sông rộng một kiểu.\n\nSát mép nước bờ bên kia có một **ngọn đèn**. Bờ bên này có một **cọc đỏ** ở mép nước, lệch sang phải **90 cm** so với đèn. Đèn chiếu vào cọc, cọc đổ một **bóng đen** dài trên bờ.\n\nRobot đứng cách cọc **30 cm** về bên phải, cách mép nước **15 cm**, lưng quay về phía sông. Hãy cho robot đi ra xa sông tới khi gặp **bóng của cọc**, đo quãng đường đó, rồi **tính** bề rộng con sông.\n\nBáo kết quả trên cây thước vàng: trở về chỗ xuất phát (số **0**), quay phải và đi đúng số xentimét bằng **bề rộng sông**.",
-  "nguyenLi": "Ánh sáng **truyền thẳng**, nên đèn, cọc và bóng của cọc nằm trên cùng **một đường thẳng**. Đường này tạo ra hai tam giác vuông. Tam giác lớn nằm trên sông, có hai cạnh góc vuông là **bề rộng sông** và **90 cm**. Tam giác nhỏ nằm trên bờ, có hai cạnh góc vuông là **khoảng cách từ mép nước tới bóng** và **30 cm**.\n\nHai góc ở cọc là hai góc **đối đỉnh** nên bằng nhau, vì vậy hai tam giác **đồng dạng**: các cạnh tương ứng tỉ lệ với nhau. Vì 90 : 30 = **3**, bề rộng sông gấp 3 lần khoảng cách từ mép nước tới bóng.\n\nRobot xuất phát cách mép nước 15 cm, nên khoảng cách đó là **15 cộng quãng đường robot đi**. Ví dụ đi 12 cm thì gặp bóng: sông rộng (15 + 12) × 3 = **81 cm**.\n\nNhân 3 thì **sai số cũng nhân 3**: đo lệch 1 cm trên bờ thành lệch 3 cm trên sông. Vì vậy robot nên đi từng bước nhỏ 1 cm. Người đo đạc ngày xưa cũng làm thế này, chỉ dùng cọc và dây, và truyền thuyết kể rằng Thales đã đo khoảng cách tới tàu ngoài biển bằng tam giác.\n\nNói với học sinh: tấm ảnh nhỏ và tấm ảnh phóng to 3 lần có cùng hình dạng. Đo một cây trên ảnh nhỏ được 2 cm thì biết ngay trên ảnh lớn nó cao 6 cm, không cần đo ảnh lớn.",
+  "deBai": "Kĩ sư cần biết **con sông rộng bao nhiêu** để làm cầu, nhưng robot **không được xuống nước**. Mỗi lần bấm Chạy, sông rộng một kiểu.\n\nSát mép nước bờ bên kia có một **ngọn đèn**. Bờ bên này có một **cọc đỏ** ở mép nước, lệch sang phải **90 cm** so với đèn. Đèn chiếu vào cọc, cọc đổ một **bóng đen** dài trên bờ.\n\nRobot đứng cách cọc **30 cm** về bên phải, cách mép nước **15 cm**, lưng quay về phía sông. Hãy cho robot đi **tới** (ra xa sông) cho tới khi cảm biến màu dưới gầm gặp **bóng đen của cọc**, nhớ xem đã đi bao nhiêu xentimét, rồi **tính** bề rộng con sông. Để nhớ và tính, dùng khối trong nhóm **Biến** và nhóm **Phép toán**.\n\nBáo kết quả trên **cây thước vàng** vẽ trên sân: vạch số **0** của thước ở ngay chỗ robot xuất phát. Robot **lùi** về chỗ đó, quay phải rồi đi dọc thước đúng số xentimét bằng **bề rộng sông**.",
+  "nguyenLi": "Ánh sáng **truyền thẳng**, nên đèn, cọc và bóng của cọc nằm trên cùng **một đường thẳng**. Đường này tạo ra hai tam giác vuông. Tam giác lớn nằm trên sông, có hai cạnh góc vuông là **bề rộng sông** và **90 cm**. Tam giác nhỏ nằm trên bờ, có hai cạnh góc vuông là **khoảng cách từ mép nước tới bóng** và **30 cm**.\n\nHai góc ở cọc là hai góc **đối đỉnh** nên bằng nhau, vì vậy hai tam giác **đồng dạng**: các cạnh tương ứng tỉ lệ với nhau. Biết tỉ số giữa hai cạnh 90 cm và 30 cm thì biết tam giác lớn gấp mấy lần tam giác nhỏ.\n\nCạnh của tam giác nhỏ tính từ **mép nước**, còn robot lại xuất phát ở chỗ cách mép nước một đoạn. Đừng quên đoạn đó.\n\nPhóng to hình thì **sai số cũng phóng to** theo: đo lệch một chút trên bờ thành lệch nhiều hơn trên sông. Vì vậy phải đo thật sát. Người đo đạc ngày xưa cũng làm thế này, chỉ dùng cọc và dây, và truyền thuyết kể rằng Thales đã đo khoảng cách tới tàu ngoài biển bằng tam giác.\n\nNói với học sinh: một tấm ảnh nhỏ và tấm ảnh phóng to của nó có cùng hình dạng. Đo cái cây trên ảnh nhỏ, biết ảnh lớn gấp mấy lần, là biết cái cây trên ảnh lớn cao bao nhiêu mà không cần đo ảnh lớn.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -589,14 +589,14 @@
     }
   ],
   "goiY": [
-    "Vẽ ra giấy: đèn, cọc, bóng cọc và mép nước. Bạn thấy hai tam giác nào có hình dạng giống nhau? Tam giác lớn gấp mấy lần tam giác nhỏ?",
+    "Vẽ ra giấy: con sông, ngọn đèn bên kia, cái cọc bên này, và tia sáng đi thẳng từ đèn qua cọc tới bờ. Bạn thấy hai tam giác chạm nhau ở cọc. Cạnh nào bạn đã biết trong đề, cạnh nào robot đo được, cạnh nào là bề rộng sông?",
     {
-      "noiDung": "Tạo biến **d** = 15 (robot đang cách mép nước 15 cm). **Lặp lại cho đến khi** thấy màu đen { đi tới 1 cm, tăng **d** thêm 1 }. Lúc này **d** là cạnh của tam giác nhỏ.",
-      "moSauLanThu": 1
+      "noiDung": "Robot có hai việc: đi tìm bóng mà **vẫn nhớ** đã đi bao xa, rồi đổi con số nhớ được thành bề rộng sông. Hai cạnh đã biết của hai tam giác hơn nhau mấy lần thì hai cạnh kia cũng hơn nhau từng ấy lần. Quãng robot đi có phải là trọn cạnh của tam giác nhỏ không, hay còn thiếu một đoạn?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 7 khối: đặt **d** = 15; **lặp cho đến khi** thấy đen { đi tới 1; tăng **d** thêm 1 }; lùi **(d − 15)**; quay phải 90; đi tới **(d × 3)** cm.",
-      "moSauLanThu": 2
+      "noiDung": "**Xe không bao giờ thấy bóng, đi tới tận mép sân:** cái bóng rất hẹp. Nếu mỗi bước xe đi dài hơn bề rộng bóng thì nó bước qua luôn mà không kịp nhìn, hãy để ý xe nhìn xuống sân ở những chỗ nào. **Dừng gần đúng nhưng lệch vài xentimét:** cũng do bước đi dài. **Lệch nhiều và lượt nào cũng thiếu:** tự đo trên hình vẽ xem cạnh tam giác nhỏ bắt đầu từ mép nước hay từ chỗ robot đứng.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

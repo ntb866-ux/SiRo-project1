@@ -899,7 +899,7 @@
   ],
   "hienTiaDo": false,
   "thoiGianToiDa": 200,
-  "deBai": "Xe tự lái phải chạy **một vòng** quanh khối tường đen theo chiều kim đồng hồ rồi dừng lại ở ô xuất phát. Giữa mỗi cạnh đường có một **cột màu** làm biển báo:\n\n- **Cột đỏ**: đi qua **bên phải** của cột.\n- **Cột xanh lá**: đi qua **bên trái** của cột.\n\nTrái, phải tính theo chiều xe đang chạy. Mỗi lần bấm Chạy, màu cột và chỗ đứng của cột lại đổi.\n\nSố đo: đường rộng 100 cm, xe chạy giữa đường. Xe có **siêu âm** ở mũi, **cảm biến màu nhìn xa** và **con quay** trên nắp.",
+  "deBai": "Xe tự lái phải chạy **một vòng** quanh khối tường đen theo chiều kim đồng hồ rồi dừng lại ở ô xuất phát. Giữa mỗi cạnh đường có một **cột màu** làm biển báo:\n\n- **Cột đỏ**: đi qua **bên phải** của cột.\n- **Cột xanh lá**: đi qua **bên trái** của cột.\n\nTrái, phải tính theo chiều xe đang chạy. Mỗi lần bấm Chạy, màu cột và chỗ đứng của cột lại đổi.\n\nSố đo: đường rộng 100 cm, xe chạy giữa đường. Cột đứng giữa đường, ngay trước mặt xe, qua khỏi cột mới tới góc rẽ. Xe có **siêu âm** ở mũi, **cảm biến màu nhìn xa** và **con quay** trên nắp. Đầu siêu âm nằm trước tâm xe khoảng 12 cm. Cảm biến màu chỉ đọc chắc khi mũi xe còn cách cột khoảng 10 cm trở lại. Khối hỏi màu lúc lấy ra đang để màu đen, nhớ chọn lại.",
   "nguyenLi": "**Cảm nhận, quyết định, hành động.** Xe tự lái nào cũng lặp ba bước này. Siêu âm trả lời \"có gì phía trước không, cách bao xa?\". Cảm biến màu trả lời \"đó là biển gì?\". Chương trình chọn đường, hai bánh thực hiện.\n\n**Siêu âm** phát âm thanh 40 kHz rồi đo thời gian tiếng vang quay về. Khoảng cách = tốc độ âm thanh × thời gian ÷ 2, chia 2 vì âm thanh đi một lượt và về một lượt.\n\n**Vì sao phải tới gần mới đọc màu?** Chùm nhìn của cảm biến màu loe ra như đèn pin. Ở xa, cột chỉ chiếm một phần chùm sáng nên màu bị lẫn với nền. Tới gần thì cột chiếm phần lớn chùm sáng, màu đọc được mới chắc.\n\n**Hai loại vật cản.** Cột và tường đều làm siêu âm báo gần. Ở đây thứ tự luôn là cột rồi tới tường ở góc đường, nên chương trình biết đang gặp cái nào.\n\nNói với học sinh: bạn đi trong hành lang đông người. Thấy người phía trước thì nhìn xem họ nhường bên nào, rồi mới bước tránh sang bên đó.",
   "mucTieu": [
     {
@@ -971,14 +971,14 @@
     }
   ],
   "goiY": [
-    "Bốn cạnh đường giống hệt nhau. Làm xong một cạnh (gặp cột, né cột, tới góc thì rẽ phải) rồi đặt vào **lặp lại 4 lần**.",
+    "Đứng dậy và đi một vòng quanh cái bàn theo chiều kim đồng hồ. Ở mỗi cạnh bàn bạn làm những việc gì? Việc nào lặp lại y hệt ở cạnh sau?",
     {
-      "noiDung": "Gặp cột: **chạy tới mãi**, **đợi đến khi** khoảng cách < 10, **dừng**. **Nếu** thấy màu đỏ thì né sang phải: phải 90, đi 24, trái 90, đi 48, trái 90, đi 24, phải 90. **Không thì** làm ngược lại, đổi trái thành phải.",
-      "moSauLanThu": 1
+      "noiDung": "Làm xong **một cạnh** đường trước. Trên một cạnh, xe gặp hai thứ làm số đo khoảng cách nhỏ đi: thứ nào tới trước, thứ nào tới sau? Gặp mỗi thứ thì xe làm gì? Vẽ đường né một cột ra giấy, vẽ cả thân xe chứ đừng chỉ vẽ một nét: lúc xe quẹo về giữa đường, cả xe đã qua khỏi cột chưa?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Tới góc: sau khi né cột, xe lại ở giữa đường. **Chạy tới mãi**, **đợi đến khi** khoảng cách < 38 (tường ngoài), **dừng**, quay phải 90. Hết 4 lần lặp là xe về ô xuất phát.",
-      "moSauLanThu": 2
+      "noiDung": "Cạnh đầu đúng mà cạnh sau lệch dần? Sau khi né và rẽ góc, tâm xe có còn ở **giữa đường** không? Vẽ xe đứng đúng giữa góc đường: từ tâm xe tới tường trước mặt là bao nhiêu, và từ đầu siêu âm tới tường là bao nhiêu? Xe rẽ sớm quá hay muộn quá thì cạnh sau sẽ lệch về phía nào?",
+      "moSauLanThu": 4
     }
   ]
 }

@@ -299,8 +299,8 @@
     }
   ],
   "thoiGianToiDa": 200,
-  "deBai": "Trong phòng có **hai nạn nhân** nằm trên đường giữa sân. Hãy đưa từng người về đúng khu:\n\n- Nạn nhân **xanh lá** (bị nhẹ): về **khu an toàn** bên trái.\n- Nạn nhân **đỏ** (bị nặng): về **khu cấp cứu** bên phải.\n\nMỗi lần bấm Chạy, màu và chỗ nằm của hai người lại đổi.\n\nXe có một **cánh tay mang lồng** ở mũi, động cơ cổng **C**: quay tới góc **80** là giơ lồng lên, quay tới góc **0** là hạ xuống. Hạ lồng trùm lên nạn nhân thì xe đi đâu, nạn nhân đi theo đó. **Cảm biến màu nhìn xa** phía trước thấy được màu nạn nhân.",
-  "nguyenLi": "**Phân loại rồi mới hành động.** Cứu hộ thật cũng làm vậy: người đến trước gắn thẻ màu cho từng nạn nhân, đỏ là cần cấp cứu ngay, xanh lá là còn tự đi được. Đội sau nhìn thẻ mà đưa đi.\n\n**Vì sao dùng lồng mà không đẩy?** Khi đẩy bằng mũi phẳng, xe quay là vật văng ra. Lồng chặn vật cả bốn phía nên xe đi lùi hay quay thì vật vẫn đi theo. Khi xe quay, thanh lồng đẩy vật về phía tâm quay. Lực đó làm vật chuyển động tròn cùng với xe, gọi là **lực hướng tâm**.\n\n**Nhớ màu vào biến.** Lúc đã áp sát, nạn nhân khuất dưới cảm biến nên không đọc màu được nữa. Phải đọc màu khi còn ở xa rồi cất vào biến: 1 là rẽ phải, −1 là rẽ trái.\n\nNói với học sinh: úp cái cốc lên viên bi rồi kéo cốc đi. Viên bi phải đi theo, kể cả khi bạn rẽ ngang.",
+  "deBai": "Trong phòng có **hai nạn nhân** nằm trên đường giữa sân. Hãy đưa từng người về đúng khu:\n\n- Nạn nhân **xanh lá** (bị nhẹ): về **khu an toàn** bên trái.\n- Nạn nhân **đỏ** (bị nặng): về **khu cấp cứu** bên phải.\n\nMỗi lần bấm Chạy, màu và chỗ nằm của hai người lại đổi.\n\nXe có một **cánh tay mang lồng** ở mũi, động cơ cổng **C**: quay tới góc **80** là giơ lồng lên, quay tới góc **0** là hạ xuống. Hạ lồng trùm lên nạn nhân thì xe đi đâu, nạn nhân đi theo đó. Lúc xuất phát lồng đang ở dưới. Lồng chỉ trùm trúng khi nạn nhân đã nằm sát mũi xe. **Cảm biến màu nhìn xa** ở mũi thấy được màu nạn nhân khi tới gần.\n\nSố đo: tâm mỗi khu cách đường giữa sân 85 cm sang hai bên.",
+  "nguyenLi": "**Phân loại rồi mới hành động.** Cứu hộ thật cũng làm vậy: người đến trước gắn thẻ màu cho từng nạn nhân, đỏ là cần cấp cứu ngay, xanh lá là còn tự đi được. Đội sau nhìn thẻ mà đưa đi.\n\n**Vì sao dùng lồng mà không đẩy?** Khi đẩy bằng mũi phẳng, xe quay là vật văng ra. Lồng chặn vật cả bốn phía nên xe đi lùi hay quay thì vật vẫn đi theo. Khi xe quay, thanh lồng đẩy vật về phía tâm quay. Lực đó làm vật chuyển động tròn cùng với xe, gọi là **lực hướng tâm**.\n\n**Nhớ màu vào biến.** Lúc đã áp sát, nạn nhân khuất dưới cảm biến nên không đọc màu được nữa. Muốn dùng lại một điều đã thấy trước đó thì cất nó vào biến, giống như ghi vào giấy nháp.\n\nNói với học sinh: úp cái cốc lên viên bi rồi kéo cốc đi. Viên bi phải đi theo, kể cả khi bạn rẽ ngang.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -367,14 +367,14 @@
     }
   ],
   "goiY": [
-    "Làm một nạn nhân trước. Giơ lồng lên, chạy chậm tới khi cảm biến thấy đỏ **hoặc** xanh lá rồi dừng. Đọc màu ngay lúc này.",
+    "Úp cái cốc lên viên bi rồi kéo đi. Muốn úp trúng, bạn phải đưa cốc tới đâu rồi mới hạ xuống? Trước khi xuất phát, cái lồng của xe đang ở trên cao hay sát đất?",
     {
-      "noiDung": "Đi thêm 16 cm cho nạn nhân chạm vào mũi xe, rồi hạ lồng (động cơ C quay tới góc 0). Áp sát như vậy thì lần nào nạn nhân cũng nằm đúng một chỗ dưới lồng.",
-      "moSauLanThu": 1
+      "noiDung": "Cứu được **một nạn nhân** trước đã. Kể thành lời từng việc, từ lúc thấy màu tới lúc thả người đó ra ở đúng khu. Khi đã úp lồng, cảm biến còn nhìn thấy màu không? Vậy xe phải biết màu từ lúc nào và giữ điều đó ở đâu? Xong người thứ nhất, xe phải về chỗ nào, quay mặt hướng nào để tìm người thứ hai?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Đặt biến hướng = 1 nếu thấy đỏ, = −1 nếu không. Quay phải (90 × hướng), đi 65, giơ lồng, lùi 65, quay phải (−90 × hướng). Xe lại ở giữa sân, mũi chỉ lên. Đặt tất cả vào **lặp lại 2 lần**.",
-      "moSauLanThu": 2
+      "noiDung": "Lồng hạ xuống trúng đầu nạn nhân hoặc hụt ra ngoài? Cho xe dừng ngay trước khi hạ và nhìn từ bên cạnh: nạn nhân đã **chạm mũi xe** chưa? Mỗi lần dừng cách một kiểu thì không úp trúng đều được. Còn nếu một màu đúng mà màu kia đi ngược, xem hướng quay lúc đi và lúc về có đối nhau không.",
+      "moSauLanThu": 4
     }
   ]
 }

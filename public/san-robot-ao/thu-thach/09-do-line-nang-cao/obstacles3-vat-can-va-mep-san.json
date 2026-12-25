@@ -818,8 +818,8 @@
   ],
   "nguong": 65,
   "hienTiaDo": true,
-  "deBai": "Sân này **không có tường**: mặt sàn ghép từ các tấm, ra ngoài tấm là **khoảng trống**, xe đi ra đó thì rơi.\n\nĐường đen chạy thẳng, có **ba hộp** chắn ngay trên đường. Xe phải dò theo đường, gặp hộp thì **vòng qua** rồi bắt lại đường. Ở chỗ có hộp, sàn **lệch** sang một bên: một bên đường rộng, bên kia chỉ còn **15 cm** sàn. Mỗi lần bấm ▶ Chạy, sàn có thể lệch sang bên khác.\n\nTới **cuối đường** (ô vàng) thì **dừng lại**, đừng chạy tiếp kẻo rơi khỏi sân.",
-  "nguyenLi": "**Siêu âm** đo khoảng cách tới vật phía trước bằng thời gian tiếng vang: khi số đo nhỏ hơn khoảng 15 cm là có vật cản, phải rời đường để vòng qua.\n\n**Mắt dò line** (TCRT5000) chiếu tia hồng ngoại xuống sàn và đo phần ánh sáng dội lại. Vạch đen hút ánh sáng nên số đo nhỏ. Ra khỏi mép sàn thì bên dưới mắt **không có gì** để dội lại, số đo gần 0, còn tối hơn cả vạch đen. Đây là cách robot hút bụi thật nhận ra mép cầu thang (\"cảm biến chống rơi\"). Lúc vòng qua hộp, xe đi ở chỗ không có vạch, nên mắt nào bỗng thấy tối là xe đang ở **mép sàn**: lùi lại và vòng phía bên kia.\n\nCuối đường, vạch hết nhưng sàn vẫn còn: cả ba mắt cùng thấy **sáng** là dấu hiệu dừng.\n\nNói với học sinh: robot \"nhìn\" sàn bằng mắt dưới gầm. Thấy đen là vạch, thấy đen ở chỗ không có vạch là vực, thấy trắng hết là hết đường.",
+  "deBai": "Sân này **không có tường**: mặt sàn ghép từ các tấm, ra ngoài tấm là **khoảng trống**, xe đi ra đó thì rơi.\n\nĐường đen chạy thẳng, có **ba hộp** chắn ngay trên đường. Xe phải dò theo đường, gặp hộp thì **vòng qua** rồi bắt lại đường. Ở chỗ có hộp, sàn **lệch** sang một bên: một bên đường còn nhiều sàn để đi vòng, bên kia từ đường ra tới mép chỉ có **15 cm**, đi vòng bên đó là rơi. Mỗi lần bấm ▶ Chạy, bên hẹp có thể đổi chỗ, nên robot phải tự biết bên nào đi được.\n\nTới **cuối đường** (ô vàng) thì **dừng lại**, đừng chạy tiếp kẻo rơi khỏi sân.\n\nXe có siêu âm nhìn phía trước và **ba mắt dò line** dưới **mũi** xe: trái, giữa, phải. Cả ba mắt dùng chung một khối: bấm vào ô trên khối để chọn mắt. Mắt dò line chỉ đo sáng tối, **không nhận ra màu** của ô đích. Quan sát bảng số đo khi mắt ở trên nền, trên vạch đen, và khi mắt thò ra ngoài mép sàn.",
+  "nguyenLi": "**Siêu âm** đo khoảng cách tới vật phía trước bằng thời gian tiếng vang: số đo càng nhỏ thì vật càng gần.\n\n**Mắt dò line** (TCRT5000) chiếu tia hồng ngoại xuống sàn và đo phần ánh sáng dội lại. Vạch đen hút ánh sáng nên số đo nhỏ. Ra khỏi mép sàn thì bên dưới mắt **không có gì** để dội lại, số đo gần 0, còn tối hơn cả vạch đen. Đây là cách robot hút bụi thật nhận ra mép cầu thang (\"cảm biến chống rơi\"). Cùng một số đo nhỏ có thể mang hai nghĩa, vạch hay vực, tùy lúc đó xe đang ở đâu.\n\nNói với học sinh: robot \"nhìn\" sàn bằng mắt dưới gầm. Cùng là \"tối\", nhưng tối ở trên đường và tối ở chỗ lẽ ra không có gì thì không giống nhau.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -870,14 +870,14 @@
     }
   ],
   "goiY": [
-    "Chương trình chính vẫn là bám vạch. Thêm một câu hỏi trong mỗi vòng lặp: **siêu âm có thấy vật cản gần không?** Có thì vòng qua, không thì bám vạch tiếp.",
+    "Bạn đi trong phòng tối, chỉ có cây gậy dò sàn. Gậy chạm sàn thì yên tâm, gậy hụt xuống thì sao? Với ba mắt dưới mũi xe, lúc \"hụt\" thì số đo lớn hay nhỏ, giống nền trắng hay giống vạch đen?",
     {
-      "noiDung": "Vòng qua hộp theo hình chữ U vuông: quay 90°, đi ngang 25 cm, quay lại hướng cũ, đi thẳng qua hộp, quay về phía đường, chạy tới khi mắt giữa thấy vạch, đi thêm 12 cm (mắt dưới mũi nằm trước trục bánh 12 cm) rồi quay lại hướng cũ. Lúc đi thẳng qua hộp, hãy **đi từng đoạn 2 cm** và sau mỗi đoạn xem mắt dò: mắt nào tối là xe đang ở mép sàn. Đi đoạn dài hơn thì bi tự do ở đầu xe có thể đã ra khỏi sàn trước khi xe kịp thấy.",
-      "moSauLanThu": 1
+      "noiDung": "Gặp hộp, robot rời đường sang một bên và **vừa đi ngang vừa dò sàn**. Nếu sàn còn thì vòng tiếp, nếu sàn hết thì làm gì? Việc dò sàn phải diễn ra từng chút một, hay đi hết một đoạn dài rồi mới dò? Còn ở cuối đường, vạch biến mất mà sàn vẫn còn thì ba mắt cho ra bộ số nào?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **lặp cho đến khi** cả ba mắt > 65 { **nếu** khoảng cách < 15 **thì** [vòng qua hộp] **không thì** [bám vạch] }; đi tới 6 cm; **dừng lại**. Vòng qua hộp: dùng biến **bên** (1 = phải, -1 = trái) và biến **xong**. Lặp đến khi xong = 1: quay về phía **bên** 90°, đi 25 cm, quay ngược 90°; đặt **d** = 0; lặp đến khi d ≥ 60 hoặc có mắt < 65 { đi 2 cm; d tăng 2 }; nếu d ≥ 60 thì xong = 1, không thì lùi d cm, quay về phía đường, đi 25 cm, quay lại hướng cũ, đổi **bên** = -**bên**. Xong thì quay về phía đường, chạy tới khi mắt giữa < 65, đi 12 cm, quay lại hướng cũ. Cả ba mắt cùng sáng thì chưa chắc đã hết đường: quay phải 15° xem lại, rồi quay trái 30° xem lại; vẫn sáng hết mới là hết đường, đi thêm 6 cm vào sâu trong ô vàng rồi dừng.",
-      "moSauLanThu": 2
+      "noiDung": "Cho xe chạy tới cuối đường ở quãng chưa có hộp trước, rồi mới thêm việc vòng. **Rơi khi đang đi ngang:** xe đi một mạch rồi mới dò. Chia đoạn đó thành nhiều bước ngắn. **Vừa rời đường đã tưởng là vực:** lúc mới quay, mắt còn nằm trên chính vạch đen, đợi mắt ra khỏi vạch rồi hãy dò. **Vòng xong nhưng dừng luôn cạnh hộp:** lúc vòng, cả ba mắt cũng thấy sáng như ở cuối đường, vậy dấu hiệu cuối đường chỉ được tin khi xe đang làm việc gì? **Không vòng được bên thứ hai:** kiểm tra xe đã về đúng chỗ rời đường chưa. **Xe đứng đúng chỗ mà vẫn 0 sao:** cho bánh xe đứng lại chưa phải là hết chương trình, tìm phần nào vẫn quay vòng mãi sau khi xe đã đứng.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 480

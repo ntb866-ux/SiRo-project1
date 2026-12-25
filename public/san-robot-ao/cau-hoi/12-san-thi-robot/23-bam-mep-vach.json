@@ -1,0 +1,34 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao xe bám mép vạch dễ hơn bám giữa vạch?",
+      "dung": "Ở mép, lệch hai bên cho hai số đo khác nhau",
+      "sai": [
+        "Mép vạch tối hơn giữa vạch",
+        "Ở mép, xe chạy nhanh hơn",
+        "Mắt dò line chỉ đọc được ở mép"
+      ],
+      "viSao": "Một bên là đen, một bên là trắng, nên xe biết phải nắn về phía nào."
+    },
+    {
+      "hoi": "Bánh trái chạy nhanh hơn bánh phải thì xe cong về bên nào?",
+      "dung": "Bên phải",
+      "sai": [
+        "Bên trái",
+        "Vẫn đi thẳng",
+        "Đi lùi"
+      ],
+      "viSao": "Xe cong về phía bánh chậm, vì bánh nhanh lăn được quãng dài hơn."
+    },
+    {
+      "hoi": "Mắt giữa đọc 50, tức là đúng mép vạch. Khi lái tỉ lệ thì hai bánh nên thế nào?",
+      "dung": "Chạy gần đều nhau",
+      "sai": [
+        "Bánh trái dừng hẳn",
+        "Bánh phải nhanh gấp đôi",
+        "Cả hai dừng lại"
+      ],
+      "viSao": "Độ lệch gần 0 nên phần nắn cũng gần 0."
+    }
+  ]
+}

@@ -431,8 +431,8 @@
     "quangDuong",
     "thoiGian"
   ],
-  "deBai": "Ba cây cổ thụ có cành nặng sắp gãy. Mỗi cây có một **đòn bẩy**. Hãy ấn **đầu cam** (vòng tròn vàng) xuống để **đầu nâu** nâng cành lên khoảng **6 cm**, vừa đủ cho người chăm cây chèn gậy chống. Nâng thấp hơn **5,2 cm** thì chưa đủ, cao hơn **7,2 cm** thì cành bị bẻ gãy.\n\n**Số đo**: chỗ ấn luôn cách trục **8 cm**. Đầu nâu cách trục **16 cm** (đòn 1), **24 cm** (đòn 2), **32 cm** (đòn 3). Ba ô trắng cách nhau **55 cm**. Từ ô trắng đi tới **15 cm** thì đầu ấn nằm đúng trên vòng tròn vàng.\n\nXe ấn bằng đầu thanh trượt, **động cơ C**: **850°** là cao nhất, **618°** là vừa chạm đòn bẩy. Từ đó cứ giảm **143°** là ấn xuống thêm **1 cm**. Ấn xong đưa C về 850 rồi mới lùi xe.\n\nẤn cả ba đòn sâu như nhau thì có đúng không?",
-  "nguyenLi": "**Đòn bẩy đổi lực lấy quãng đường.** Hai đầu quay cùng một góc quanh trục, nên đầu nào xa trục hơn thì đi được quãng dài hơn, đúng theo tỉ số hai tay đòn. Tay dài gấp **k** lần tay ngắn thì ấn 1 cm, đầu kia lên **k** cm.\n\n**Tính độ sâu.** Muốn đầu nâu lên 6 cm thì ấn 6 : k cm. Đòn 1 có k = 2, ấn 3 cm. Đòn 2 có k = 3, ấn 2 cm. Đòn 3 có k = 4, ấn 1,5 cm. Mỗi cm là 143°, nên 6 cm là 860°, và động cơ C phải tới góc **618 − 860 : k**.\n\n**Cái giá phải trả.** Quy tắc moment: F₁ × d₁ = F₂ × d₂. Đầu kia lên cao gấp 4 thì phải ấn mạnh gấp 4 lần trọng lượng cành. Công hai bên vẫn bằng nhau, đòn bẩy không cho thêm năng lượng.\n\n**Tỉ lệ nghịch.** k tăng thì độ sâu 6 : k giảm, tích của chúng luôn bằng 6.\n\nNói với học sinh: chơi bập bênh, bạn ngồi gần trục nhún một chút thì bạn ở đầu xa đã bay lên cao. Nhưng bạn ngồi gần phải nặng hơn nhiều mới nhấc nổi.",
+  "deBai": "Ba cây cổ thụ có cành nặng sắp gãy. Mỗi cây có một **đòn bẩy**. Hãy ấn **đầu cam** (vòng tròn vàng) xuống để **đầu nâu** nâng cành lên khoảng **6 cm**, vừa đủ cho người chăm cây chèn gậy chống. Nâng thấp hơn **5,2 cm** thì chưa đủ, cao hơn **7,2 cm** thì cành bị bẻ gãy.\n\n**Số đo**: chỗ ấn luôn cách trục **8 cm**. Đầu nâu cách trục **16 cm** (đòn 1), **24 cm** (đòn 2), **32 cm** (đòn 3). Ba ô trắng cách nhau **55 cm**. Từ ô trắng đi tới **15 cm** thì đầu ấn nằm đúng trên vòng tròn vàng.\n\nXe ấn bằng đầu thanh trượt, **động cơ C**: **850°** là cao nhất, **618°** là vừa chạm đòn bẩy. Từ đó cứ giảm **143°** là ấn xuống thêm **1 cm**. Lúc xuất phát thanh trượt đang ở **thấp**, cứ thế đi vào thì nó húc đòn bẩy và xe kẹt lại. Ấn xong cũng đưa C về 850 rồi mới lùi xe.\n\nẤn cả ba đòn sâu như nhau thì có đúng không?",
+  "nguyenLi": "**Đòn bẩy đổi lực lấy quãng đường.** Hai đầu quay cùng một góc quanh trục, nên đầu nào xa trục hơn thì đi được quãng dài hơn, đúng theo tỉ số hai tay đòn. Tay dài gấp **k** lần tay ngắn thì ấn 1 cm, đầu kia lên **k** cm.\n\n**Ấn sâu như nhau thì sai.** Cùng một độ sâu, đòn nào có tay dài hơn thì đầu kia lên cao hơn. Muốn ba cành lên bằng nhau thì đòn có tay càng dài càng phải ấn nông.\n\n**Cái giá phải trả.** Quy tắc moment: F₁ × d₁ = F₂ × d₂. Đầu kia lên cao gấp 4 thì phải ấn mạnh gấp 4 lần trọng lượng cành. Công hai bên vẫn bằng nhau, đòn bẩy không cho thêm năng lượng.\n\n**Tỉ lệ nghịch.** k tăng bao nhiêu lần thì độ sâu cần ấn giảm bấy nhiêu lần, còn tích của chúng không đổi.\n\nNói với học sinh: chơi bập bênh, bạn ngồi gần trục nhún một chút thì bạn ở đầu xa đã bay lên cao. Nhưng bạn ngồi gần phải nặng hơn nhiều mới nhấc nổi.",
   "mucTieu": [
     {
       "loai": "vatTheNhacCao",
@@ -521,18 +521,14 @@
     }
   ],
   "goiY": [
-    "Vẽ đòn 1 ra giấy: chỗ ấn cách trục 8 cm, đầu nâu cách trục 16 cm. Chỗ ấn xuống 1 cm thì đầu nâu lên mấy cm?",
+    "Vẽ đòn 1 ra giấy: chỗ ấn cách trục 8 cm, đầu nâu cách trục 16 cm. Chỗ ấn xuống 1 cm thì đầu nâu lên mấy cm? Đòn 2 và đòn 3 thì sao?",
     {
-      "noiDung": "Đòn 1: ấn 3 cm, tức là giảm 3 × 143 = 429 độ. Đưa C tới 850, đi 15, C tới 618 − 429 = **189**, C tới 850, lùi 15.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Lập bảng k = 2, 3, 4 và độ sâu 6 : k. Đổi độ sâu ra độ bằng cách nhân 143. Bạn thấy 6 × 143 ≈ 860 xuất hiện ở đâu?",
+      "noiDung": "Làm cho nâng được **cành thứ nhất** trước. Muốn đầu nâu lên 6 cm thì chỗ ấn phải xuống bao nhiêu, và động cơ C phải quay thêm bao nhiêu độ kể từ lúc vừa chạm? Kẻ bảng cho cả ba đòn rồi tìm xem con số nào giống nhau ở cả ba dòng.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Đặt **k** = 2. **Lặp 3 lần** { đi 15; C tới **618 − 860 : k**; C tới 850; lùi 15; phải 90; đi 55; trái 90; tăng k thêm 1 }.",
-      "moSauLanThu": 3
+      "noiDung": "Cành lên chưa đủ, hoặc bị bẻ gãy? Đọc độ cao cành trên bảng kết quả rồi so với 6 cm: ấn thiếu hay thừa? Nhớ rằng C **giảm** thì thanh đi xuống, và phải tính từ lúc vừa chạm đòn chứ không tính từ chỗ cao nhất. Đòn 1 đúng mà đòn 2, 3 gãy cành thì bạn đang ấn cả ba sâu như nhau.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 150

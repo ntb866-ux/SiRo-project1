@@ -505,7 +505,7 @@
     "thoiGian"
   ],
   "deBai": "Robot là **thủ môn**, đứng trước khung thành vàng, mặt nhìn ra sân. Tiền đạo đối phương dẫn **quả bóng đỏ** chạy qua chạy lại suốt **18 giây**. Hãy cho thủ môn **trượt ngang theo bóng**, luôn đứng **ngay trước bóng**.\n\nBóng nằm lệch lúc đầu, và chỉ bắt đầu lăn khi thủ môn nhúc nhích. Mỗi lần bấm Chạy, đường bóng lại đổi.\n\nXe có **bánh mecanum** nên đi ngang được mà không quay thân. **Camera** ở mũi, khối \"camera: vị trí ngang của màu đỏ\" cho biết bóng ở đâu trong ảnh: **số âm** là bên trái, **0** là chính giữa, **số dương** là bên phải.\n\n**Số đo**: khối chạy 4 bánh. Muốn trượt sang **phải** thì A và D quay lùi, B và C quay tới, cùng một tốc độ. Đổi dấu cả bốn thì trượt sang trái.",
-  "nguyenLi": "**Lệch bao nhiêu, chạy bấy nhiêu.** Lấy độ lệch của bóng trong ảnh nhân với một hệ số (ví dụ 8) thành tốc độ trượt ngang. Bóng lệch nhiều thì chạy nhanh, gần giữa thì chậm lại, đúng giữa thì đứng yên. Đó là **điều khiển tỉ lệ**. Dấu của độ lệch tự chọn chiều, không cần khối \"nếu\".\n\n**Phản hồi âm.** Xe trượt làm bóng trở về giữa ảnh, độ lệch giảm, tốc độ giảm theo. Kết quả quay lại làm **bớt** chính nguyên nhân sinh ra nó. Hệ số quá nhỏ thì đuổi không kịp, quá lớn thì xe lắc qua lắc lại.\n\n**Vì sao xe trượt ngang được?** Con lăn trên bánh mecanum nghiêng 45°. Lực ở mỗi bánh vì thế chéo 45°, gồm một phần dọc và một phần ngang. Khi A, D lùi và B, C tới, bốn phần dọc **khử nhau**, bốn phần ngang **cộng lại**.\n\n**Luôn có một chút trễ.** Bóng chạy đều thì thủ môn phải lệch một chút mới có tốc độ để chạy theo. Vì thế chấm điểm cho phép lệch vài xentimét.\n\nNói với học sinh: cầm chổi dựng đứng trên lòng bàn tay. Chổi nghiêng nhiều thì tay chạy nhanh, nghiêng ít thì nhích nhẹ.",
+  "nguyenLi": "**Lệch nhiều thì chạy nhanh, lệch ít thì chạy chậm.** Đúng giữa thì đứng yên. Cách lái mà tốc độ **tỉ lệ** với độ lệch gọi là **điều khiển tỉ lệ**. Độ lệch có dấu, nên nó cho biết cả chiều phải chạy.\n\n**Phản hồi âm.** Xe trượt làm bóng trở về giữa ảnh, độ lệch giảm, tốc độ giảm theo. Kết quả quay lại làm **bớt** chính nguyên nhân sinh ra nó. Hệ số quá nhỏ thì đuổi không kịp, quá lớn thì xe lắc qua lắc lại.\n\n**Vì sao xe trượt ngang được?** Con lăn trên bánh mecanum nghiêng 45°. Lực ở mỗi bánh vì thế chéo 45°, gồm một phần dọc và một phần ngang. Khi A, D lùi và B, C tới, bốn phần dọc **khử nhau**, bốn phần ngang **cộng lại**.\n\n**Luôn có một chút trễ.** Bóng chạy đều thì thủ môn phải lệch một chút mới có tốc độ để chạy theo. Vì thế chấm điểm cho phép lệch vài xentimét.\n\nNói với học sinh: cầm chổi dựng đứng trên lòng bàn tay. Chổi nghiêng nhiều thì tay chạy nhanh, nghiêng ít thì nhích nhẹ.",
   "mucTieu": [
     {
       "loai": "baoSatVat",
@@ -559,14 +559,14 @@
     }
   ],
   "goiY": [
-    "Xem dòng \"Màu đỏ trong ảnh\" ở bảng số đo. Khi bóng ở bên trái, con số đó âm hay dương?",
+    "Xem dòng \"Màu đỏ trong ảnh\" ở bảng số đo. Khi bóng ở bên trái, con số đó âm hay dương? Bóng lệch xa hơn thì con số đổi thế nào?",
     {
-      "noiDung": "Cách dễ: **lặp lại cho đến khi** đồng hồ > 20 { **nếu** camera > 5 thì đi ngang mãi sang phải, **không thì nếu** camera < −5 thì đi ngang mãi sang trái, **không thì** dừng }.",
-      "moSauLanThu": 1
+      "noiDung": "Bóng lăn suốt 18 giây, nên nhìn một lần là không đủ. Mỗi lần nhìn, robot phải tự trả lời: trượt về **bên nào** và trượt **nhanh hay chậm**. Con số của camera trả lời được cả hai câu không?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Mượt hơn: đặt **lực** = 8 × camera, rồi chạy 4 bánh: A = 0 − lực, B = lực, C = lực, D = 0 − lực. Lặp liên tục tới khi đồng hồ > 20.",
-      "moSauLanThu": 2
+      "noiDung": "Xe trượt ngược hướng bóng? Kiểm tra dấu của tốc độ từng bánh khi bóng ở bên phải. Xe đuổi không kịp, hoặc lắc qua lắc lại? So tốc độ xe khi bóng lệch ít với khi bóng lệch nhiều, rồi thử đổi mức mạnh nhẹ đó.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 40

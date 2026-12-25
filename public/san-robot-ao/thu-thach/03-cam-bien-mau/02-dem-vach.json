@@ -56,8 +56,8 @@
     "mauGiua"
   ],
   "nguong": 50,
-  "deBai": "Robot chạy trên một làn đường có **6 vạch đen** cắt ngang. Hãy cho robot **dừng đúng ở vạch số 4**.\n\nRobot xuất phát ở một trong ba chỗ khác nhau, khoảng cách giữa các vạch cũng không đều, nên phải **đếm** số vạch đã đi qua bằng cảm biến màu.\n\nGợi ý quan sát: trên biểu đồ độ sáng, mỗi lần robot đi qua một vạch thì đường đo **tụt xuống rồi lên lại**. Đếm số lần tụt xuống là biết đã qua mấy vạch.",
-  "nguyenLi": "Mỗi vạch đen làm số đo độ sáng **đổi trạng thái hai lần**: sáng → tối (bắt đầu vào vạch) rồi tối → sáng (ra khỏi vạch). Muốn đếm đúng, chương trình phải đếm **lúc chuyển** từ sáng sang tối, không đếm \"đang tối\": robot đi qua vạch dày 3 cm mất khoảng 0,1 giây, trong lúc đó vòng lặp đã kiểm tra cảm biến rất nhiều lần. Vì vậy sau khi thấy tối, robot phải **chờ sáng trở lại** rồi mới đếm vạch tiếp theo. Máy đếm trong đời sống (cổng đếm người, máy đếm sản phẩm trên băng chuyền) cũng đếm theo cách này.\n\nNói với học sinh: giống đếm bậc thang khi đi lên, mỗi bậc chỉ đếm một lần lúc đặt chân lên, đứng trên bậc lâu bao nhiêu cũng không đếm thêm.",
+  "deBai": "Robot chạy trên một làn đường có **6 vạch đen** cắt ngang. Hãy cho robot **dừng đúng ở vạch số 4**.\n\nRobot xuất phát ở một trong ba chỗ khác nhau, khoảng cách giữa các vạch cũng không đều, nên phải **đếm** số vạch đã đi qua bằng **mắt dò line** dưới gầm (khối \"độ sáng phản xạ\").\n\nQuan sát: cho robot chạy thẳng qua các vạch và nhìn **biểu đồ độ sáng** ở góc dưới bên trái sân. Mỗi vạch để lại một chỗ **tụt xuống** trên đường đo. Để robot nhớ được số đếm, dùng khối trong nhóm **Biến**.",
+  "nguyenLi": "Mỗi vạch đen làm số đo độ sáng **đổi trạng thái hai lần**: sáng → tối (bắt đầu vào vạch) rồi tối → sáng (ra khỏi vạch). Robot đi qua vạch dày 3 cm mất khoảng 0,1 giây, trong lúc đó chương trình kịp hỏi cảm biến rất nhiều lần, lần nào cũng nghe trả lời \"đang tối\". Vì vậy muốn đếm đúng thì phải đếm **lần chuyển trạng thái**, không đếm số lần nghe chữ \"tối\". Máy đếm trong đời sống (cổng đếm người, máy đếm sản phẩm trên băng chuyền) cũng đếm theo cách này.\n\nNói với học sinh: giống đếm bậc thang khi đi lên, mỗi bậc chỉ đếm một lần lúc đặt chân lên, đứng trên bậc lâu bao nhiêu cũng không đếm thêm.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -110,14 +110,14 @@
     }
   ],
   "goiY": [
-    "Đi qua một vạch gồm hai việc: **chờ đến khi thấy đen**, rồi **chờ đến khi thấy trắng** (ra khỏi vạch). Vạch số 4 thì cần qua mấy vạch trước nó?",
+    "Bạn nhắm mắt, có người dắt đi ngang qua mấy tấm thảm nhỏ. Bạn đếm thảm bằng lòng bàn chân. Chân đứng trên một tấm thảm lâu thì bạn có đếm thêm không? Nhờ đâu bạn biết mình đã sang tấm **mới**?",
     {
-      "noiDung": "Cách 1: **đi tới mãi**, **lặp lại 3 lần** { chờ đến khi thấy đen; chờ đến khi thấy trắng }, rồi **chờ đến khi thấy đen** lần nữa và **dừng lại**.",
-      "moSauLanThu": 1
+      "noiDung": "Một vạch gồm hai chuyện nối nhau: mắt **đi vào** chỗ tối, rồi mắt **đi ra** chỗ sáng. Robot cần để ý đủ cả hai chuyện mới xong một vạch, và phải nhớ mình đã xong mấy vạch. Chương trình của bạn đang để ý một chuyện hay cả hai?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Cách 2 (3 sao): tạo biến **số vạch**, đặt bằng 0. **Đi tới mãi**, **lặp cho đến khi** số vạch = 4 { chờ đến khi độ sáng > 50; chờ đến khi độ sáng < 50; thay đổi số vạch thêm 1 }, rồi **dừng lại**. Thử bỏ khối \"chờ đến khi độ sáng > 50\" xem robot đếm sai thế nào.",
-      "moSauLanThu": 2
+      "noiDung": "**Dừng ngay vạch đầu** dù bảo đếm nhiều: robot đứng trên một vạch mà đếm liền mấy lần, hãy xem nó có đợi ra khỏi vạch chưa. **Dừng lố, xe nằm ở chỗ trắng sau vạch:** ở vạch cuối cùng robot cần dừng lúc vào vạch hay lúc đã ra khỏi vạch? So việc phải làm ở vạch cuối với việc ở mỗi vạch trước: có giống hệt nhau không? **Xe đứng đúng chỗ mà vẫn 0 sao:** cho bánh xe đứng lại chưa phải là hết chương trình. Tìm xem phần nào vẫn còn quay vòng mãi sau khi xe đã đứng, và làm sao để nó biết đường mà kết thúc. Cách tự kiểm: bảo robot dừng ở vạch 1, rồi vạch 2, đúng cả hai rồi mới tăng lên.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 40

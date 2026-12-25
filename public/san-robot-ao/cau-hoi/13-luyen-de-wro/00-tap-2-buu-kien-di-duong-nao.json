@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao xe phải tới gần rồi mới hỏi cảm biến màu?",
+      "dung": "Ở xa, cảm biến đo lẫn cả màu của nền",
+      "sai": [
+        "Ở xa, bưu kiện tự đổi sang màu khác",
+        "Cảm biến cần nóng lên rồi mới chạy được",
+        "Lồng phải chạm vào vật thì mới biết màu"
+      ],
+      "viSao": "Chùm sáng loe rộng dần. Ở xa, phần lớn ánh sáng chiếu vào nền chứ không vào bưu kiện."
+    },
+    {
+      "hoi": "Bưu kiện đỏ thì đúng, xanh dương lại bị đưa vào ô đỏ. Nên xem lại chỗ nào trước?",
+      "dung": "Phần việc xe làm khi màu không phải là đỏ",
+      "sai": [
+        "Tốc độ chạy của xe",
+        "Góc giơ của lồng",
+        "Vị trí của ô đỏ trên sân"
+      ],
+      "viSao": "Màu đỏ đã đúng nên phần chung và phần của màu đỏ ổn. Lỗi nằm ở phần dành cho màu còn lại."
+    },
+    {
+      "hoi": "Các bài sau tính số đo từ trục bánh. Bưu kiện cách trục bánh 50 cm, lồng ở trước trục bánh 17 cm. Đi bao nhiêu thì lồng tới bưu kiện?",
+      "dung": "33 cm",
+      "sai": [
+        "50 cm",
+        "67 cm",
+        "17 cm"
+      ],
+      "viSao": "Lồng đã ở sẵn phía trước 17 cm, nên chỉ còn 50 − 17 = 33 cm."
+    },
+    {
+      "hoi": "Chạy một lần thấy đạt. Vì sao vẫn nên chạy thêm vài lần?",
+      "dung": "Lần vừa rồi có thể chỉ thử một trong hai màu",
+      "sai": [
+        "Vì chạy nhiều lần thì xe đi thẳng hơn",
+        "Vì cảm biến màu nhớ dần màu bưu kiện",
+        "Vì số sao được cộng dồn qua các lần chạy"
+      ],
+      "viSao": "Chương trình có hai đường đi. Đường nào chưa chạy thử thì chưa biết đúng hay sai."
+    }
+  ]
+}

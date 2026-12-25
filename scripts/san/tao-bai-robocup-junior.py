@@ -84,9 +84,11 @@ def hai_dau_xanh():
             {'moTa': 'Không lạc sang dải đỏ sai, xong trong 60 giây', 'dieuKien': [{'loai': 'khongVaoVung', 'vung': 'nham'}, {'loai': 'thoiGianDuoi', 'giay': 60}]},
             {'moTa': 'Dùng mắt dò line và cảm biến màu, tối đa 20 khối', 'dieuKien': [CAN_SANG, CAN_MAU, khoi_toi_da(20)]},
         ],
-        'goiY': goi_y('Làm bài "Dò line cứu hộ" ở Chặng 10 trước. Bài này chỉ thêm **một** trường hợp vào chỗ đọc dấu.',
-                      'Hai mắt dò line **cùng** thấy đen là đang ở ngã tư. Lúc đó hỏi theo thứ tự: cả hai bên có dấu? Chỉ bên trái? Chỉ bên phải?',
-                      '**Nếu** cổng 7 thấy xanh lá **và** cổng 8 thấy xanh lá: quay phải 180. **Không thì nếu** cổng 7 thấy xanh lá: đi 12, quay trái 90. **Không thì nếu** cổng 8 thấy xanh lá: đi 12, quay phải 90. **Không thì** đi 10.'),
+        'goiY': ['Chơi trò này với bạn: bạn cầm cờ xanh ở tay trái, tay phải, cả hai tay, hoặc không cầm. Người kia chỉ được hỏi từng câu trả lời "có" hoặc "không". Hỏi câu nào trước để khỏi nhầm lúc bạn cầm cờ ở cả hai tay?',
+                 {'noiDung': 'Trước hết cho xe **chỉ bám vạch**, chưa nghĩ tới dấu xanh. Mắt bên nào thấy đen thì xe phải lái về bên nào? Robot hỏi câu đó một lần, hay phải hỏi liên tục suốt đường? Xe bám được vạch rồi mới tới ngã tư: hai mắt cho dấu hiệu gì khác lúc đi trên đường thẳng? Lúc đó xe nên dừng hẳn rồi mới đọc dấu.',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Gặp hai dấu mà xe vẫn rẽ? Nhìn xem câu hỏi nào được trả lời "có" trước tiên. Rẽ rồi mà mất vạch? Hai mắt nằm trước trục bánh, nên lúc mắt thấy ngã tư thì trục bánh chưa tới. Xe cần làm gì trước khi rẽ?',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 120,
     }, {
         'tenXe': 'Xe dò line cứu hộ: 2 mắt dò line, 2 cảm biến màu',
@@ -140,9 +142,9 @@ def tim_loi_ra():
                  '**Số đo**: tường cách giữa phòng **60 cm**, vạch ở cửa cách giữa phòng **55 cm**. Qua cửa mở, siêu âm đo được xa hơn **90 cm**. '
                  'Xe có **siêu âm** ở mũi và **mắt dò line** dưới mũi, trước trục bánh 12 cm. Sàn phòng màu **xám**, độ sáng khoảng **47**.',
         'nguyenLi': '**Hai câu hỏi, hai cảm biến.** Siêu âm trả lời "cửa này có mở không?" từ xa, khỏi phải đi tới từng cửa. Nhưng nó không biết vạch trên sàn màu gì. Mắt dò line trả lời câu đó, chỉ khi đã tới sát vạch.\n\n'
-                    '**Ba mức sáng, hai ngưỡng.** Vạch đen hấp thụ gần hết ánh sáng: khoảng **10**. Sàn xám dội một nửa: khoảng **47**. Vạch bạc dội gần hết: khoảng **85**. Muốn tách ba mức cần **hai** ngưỡng, đặt vào giữa các mức: 25 và 75.\n\n'
+                    '**Ba mức sáng, hai ngưỡng.** Vạch đen hấp thụ gần hết ánh sáng: khoảng **10**. Sàn xám dội một nửa: khoảng **47**. Vạch bạc dội gần hết: khoảng **85**. Muốn tách ba mức thì một ngưỡng không đủ, cần **hai**, mỗi ngưỡng nằm giữa hai mức cạnh nhau.\n\n'
                     '**Vì sao kim loại sáng?** Trong kim loại có rất nhiều **êlectron tự do**. Ánh sáng tới làm chúng dao động và phát lại ánh sáng gần như nguyên vẹn. Bề mặt nhẵn thì ánh sáng dội theo một hướng, đó là **phản xạ gương**. Giấy trắng cũng dội nhiều nhưng tỏa ra mọi hướng, gọi là **phản xạ khuếch tán**.\n\n'
-                    '**Thử sai có hệ thống.** Gặp vạch bạc thì về đúng giữa phòng rồi thử cửa kế tiếp. Nhờ luôn quay về cùng một chỗ, phép đo ở cửa sau vẫn đúng.\n\n'
+                    '**Thử sai có hệ thống.** Phép đo từ giữa phòng chỉ đúng khi robot thật sự ở giữa phòng. Vì vậy lần thử sai nào cũng phải kết thúc ở cùng một chỗ.\n\n'
                     'Nói với học sinh: lạc trong trung tâm thương mại, bạn đứng ở sảnh giữa, nhìn quanh xem lối nào thông, tới nơi đọc biển. Sai thì quay về sảnh, đừng đi lang thang.',
         'mucTieu': [{'loai': 'dungTrongVung', 'vung': 'ra', 'moTa': 'Ra ngoài qua vạch đen'}],
         'sao': [
@@ -150,9 +152,11 @@ def tim_loi_ra():
             {'moTa': 'Không đi ra lối vào, không chạm tường', 'dieuKien': [{'loai': 'khongVaoVung', 'vung': 'vao'}, KHONG_CHAM]},
             {'moTa': 'Dùng siêu âm và mắt dò line, tối đa 13 khối', 'dieuKien': [CAN_KC, CAN_SANG, khoi_toi_da(13)]},
         ],
-        'goiY': goi_y('Quay từng góc 90° và xem số đo siêu âm. Cửa bịt đo được bao nhiêu, cửa mở đo được bao nhiêu?',
-                      '**Lặp lại cho đến khi** khoảng cách > 70: quay phải 90. Vậy là xe đang nhìn ra một cửa mở. Chạy tới, **chờ đến khi** độ sáng < 25 **hoặc** > 75 rồi dừng.',
-                      'Nếu độ sáng > 75 là vạch bạc: lùi 43 về giữa phòng, quay phải 90, tìm tiếp. Đặt tất cả vào **lặp lại cho đến khi** độ sáng < 25. Ra khỏi vòng lặp thì đi tới 42.'),
+        'goiY': ['Tắt đèn, đứng giữa phòng, cầm một cây gậy dài. Bạn tìm cửa mở bằng cách nào mà không phải đi tới từng bức tường? Tới cửa rồi, bạn sờ gì dưới sàn để biết đúng lối ra?',
+                 {'noiDung': 'Robot làm hai việc nối nhau: **tìm hướng có cửa mở**, rồi **tới tận cửa xem vạch**. Mỗi việc dùng cảm biến nào? Nếu vạch cho biết đây là lối vào thì robot phải trở lại đâu để việc tìm kiếm còn đúng?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Xe lao qua vạch? Vạch chỉ rộng vài xentimét. Đi xong một bước dài rồi mới hỏi sàn thì đã nhảy qua vạch. Robot có thể **đang chạy mà vẫn hỏi** không? Nhận nhầm vạch? Đặt xe lên sàn, lên vạch đen, lên vạch bạc rồi ghi ba số đo được. Muốn phân biệt hai thứ thì so với một số nằm **ở giữa** hai số đó. Ba thứ thì cần mấy số ở giữa? Lùi về mà húc tường thì đo lại từ vạch tới giữa phòng, nhớ mắt dò line ở trước trục bánh 12 cm.',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 90,
     }, {
         'tenXe': 'Xe thoát hiểm: siêu âm và mắt dò line',
@@ -200,11 +204,10 @@ def bia_nam_vong():
                  '**Cộng cả năm vòng** lại, kể cả khi hai vòng cạnh nhau cùng màu. Tổng cho biết tình trạng nạn nhân, cũng là số **hộp cứu thương** cần lấy:\n\n'
                  '- **0**: không bị thương. **1**: ổn định. **2**: bị thương nặng.\n\n'
                  'Hãy đọc bia rồi tới đỗ ở **trạm mang đúng số đó**. Mỗi lần bấm Chạy là một tấm bia khác.\n\n'
-                 '**Số đo**: mỗi vòng rộng **6 cm**. Từ chỗ xuất phát, mỗi lần đi tới 6 cm thì **cảm biến màu** ở mũi nằm giữa vòng kế tiếp. '
-                 'Đọc xong vòng thứ năm, quay phải 90: trạm **0** cách xe **50 cm**, các trạm cách nhau **35 cm**.',
+                 '**Số đo**: mỗi vòng rộng **6 cm**. Từ chỗ xuất phát, mỗi lần đi tới 6 cm thì **cảm biến màu** ở mũi nằm giữa vòng kế tiếp. Các trạm xếp thành một hàng ở **bên phải** vòng thứ năm: trạm **0** cách xe **50 cm**, trạm sau cách trạm trước **35 cm**.',
         'nguyenLi': '**Cộng số nguyên âm và dương.** Mỗi vòng làm tổng **tăng** hoặc **giảm**. Ví dụ đen, xanh dương, xanh lá, vàng, xanh lá: (−2) + 2 + 1 + 0 + 1 = **2**. Hai số đối nhau như −2 và +2 triệt tiêu nhau.\n\n'
                     '**Biến cộng dồn.** Robot không nhớ năm màu. Nó chỉ giữ **một con số** là tổng tới lúc này, gặp vòng mới thì sửa con số đó. Máy tính tiền ở siêu thị cũng làm vậy. Phải đặt tổng về 0 trước khi bắt đầu.\n\n'
-                    '**Từ tổng ra quãng đường.** Trạm n cách bia 50 + 35 × n (cm). Đây là **hàm bậc nhất**: 50 là chỗ bắt đầu, 35 là phần tăng thêm mỗi trạm. Một công thức thay cho ba khối "nếu".\n\n'
+                    '**Từ tổng ra quãng đường.** Các trạm cách đều nhau, nên tổng tăng thêm 1 thì quãng đường cũng tăng thêm một đoạn không đổi. Quãng đường và tổng liên hệ với nhau bằng một **hàm bậc nhất**.\n\n'
                     '**Vì sao phải cộng, không dùng luôn một màu?** Một màu đọc sai là sai ngay. Tấm bia buộc robot đọc đúng **cả năm** chỗ, và nhiều tấm bia khác nhau có thể cho cùng một tổng, nên không thể đoán mò.\n\n'
                     'Nói với học sinh: chơi cờ cá ngựa trên trục số. Thẻ xanh thì tiến, thẻ đỏ thì lùi. Hết năm thẻ, bạn đang đứng ở số mấy?',
         'mucTieu': [{'loai': 'dungTrongVung', 'vung': 'dung', 'moTa': 'Đỗ ở trạm mang đúng số của tấm bia'}],
@@ -213,9 +216,11 @@ def bia_nam_vong():
             {'moTa': 'Đỗ đúng trạm, dùng vòng lặp và cảm biến màu', 'dieuKien': [CAN_LAP, CAN_MAU]},
             {'moTa': 'Tính quãng đường bằng phép tính, tối đa 15 khối', 'dieuKien': [can(['math_arithmetic'], 'phép tính', 'arithmetic'), khoi_toi_da(15)]},
         ],
-        'goiY': goi_y('Tính tay trước: bia xanh lá, đen, xanh dương, đỏ, xanh lá có tổng bằng mấy?',
-                      'Đặt biến **tổng** = 0. **Lặp 5 lần**: đi tới 6, rồi hỏi màu. Thấy đen thì tăng tổng thêm −2, thấy đỏ thì −1, thấy xanh lá thì 1, thấy xanh dương thì 2. Vàng thì không cần làm gì.',
-                      'Đọc xong, quay phải 90 rồi đi tới **50 + 35 × tổng**.'),
+        'goiY': ['Tính tay trước: bia xanh lá, đen, xanh dương, đỏ, xanh lá có tổng bằng mấy? Lúc tính, bạn có cần nhớ cả năm màu không, hay chỉ nhớ một con số?',
+                 {'noiDung': 'Robot đọc từng vòng và luôn giữ **tổng tới lúc này**. Trước vòng đầu tiên, tổng bằng mấy? Gặp mỗi màu thì tổng đổi thế nào? Đọc đủ năm vòng rồi, làm sao từ tổng tính ra quãng đường tới trạm?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Đỗ sai trạm? Che bớt sân, tự cộng tấm bia của lượt vừa chạy rồi so với trạm xe tới. Lệch thì xem màu nào đang cộng sai hoặc bị bỏ qua, và robot đã đọc đủ năm vòng, mỗi vòng đúng một lần chưa.',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 60,
     }, {
         'tenXe': 'Xe đọc bia: cảm biến màu ở mũi',
@@ -271,10 +276,10 @@ def kham_pha():
                  '- Ô **xanh lá**: nạn nhân bị nhẹ. Đứng yên, sáng đèn báo **2 giây**.\n\n'
                  'Mỗi lần bấm Chạy là một mê cung khác. Không có vạch nào cho biết đã đi hết mê cung. Làm sao robot **biết chắc** mình không bỏ sót ai?\n\n'
                  '**Số đo**: mỗi ô **40 cm**. Đứng giữa ô, siêu âm đo tường ngay trước mặt khoảng **6 cm**, lối mở thì hơn **40 cm**. **Cảm biến màu** ở mũi, trước trục bánh 12 cm.',
-        'nguyenLi': '**Tay phải lần theo tường.** Ở mỗi ô: thử rẽ phải, không được thì thẳng, rồi trái, cuối cùng mới quay lại. Bốn bức tường ngoài và mọi vách trong đều **dính liền nhau**, nên tay phải sẽ lướt qua **toàn bộ** mặt tường rồi trở lại đúng chỗ bắt đầu.\n\n'
+        'nguyenLi': '**Tay phải lần theo tường.** Bốn bức tường ngoài và mọi vách trong đều **dính liền nhau**, nên bàn tay phải không rời tường sẽ lướt qua **toàn bộ** mặt tường rồi trở lại đúng chỗ bắt đầu.\n\n'
                     '**Mê cung là một cái cây.** Coi mỗi ô là một điểm, mỗi lối đi là một đoạn nối. Mê cung không có vòng kín gọi là **cây**: 9 điểm thì có đúng 8 đoạn. Đi hết cây và về gốc thì mỗi đoạn đi **hai lần**: 2 × 8 = **16** ô. Tin học gọi cách đi này là **duyệt theo chiều sâu**.\n\n'
                     '**Vì sao gặp lại ô vàng là xong?** Ô xuất phát chỉ có **một** lối. Muốn về tới đó thì phải đi hết mọi nhánh phía trong. Nếu ô xuất phát có hai lối, robot có thể về nhà khi mới đi một nửa.\n\n'
-                    '**Bước đầu tiên phải tách riêng.** Lúc bắt đầu, cảm biến đã thấy màu vàng. Nếu vào vòng lặp ngay, robot tưởng đã về nhà và đứng im.\n\n'
+                    '**Lúc đi và lúc về trông giống nhau.** Ô vàng là nơi xuất phát, cũng là nơi kết thúc. Cảm biến màu chỉ thấy màu vàng, nó không biết robot sắp đi hay đã về.\n\n'
                     'Nói với học sinh: vào viện bảo tàng, bạn đặt tay phải lên tường và không nhấc ra. Đi mãi sẽ qua hết các phòng rồi về lại cửa chính.',
         'mucTieu': [NHA, {'loai': 'denVung', 'vung': 'do', 'moTa': 'Tới được ô nạn nhân đỏ'}],
         'sao': [
@@ -282,10 +287,11 @@ def kham_pha():
             {'moTa': 'Báo đủ cả ba nạn nhân, đúng thời gian, không chạm tường', 'dieuKien': [DO, XANH, KHONG_CHAM]},
             {'moTa': 'Báo đủ cả ba nạn nhân, dùng khối tự tạo và khối đèn báo', 'dieuKien': [DO, XANH, W.CAN_KHOI_RIENG, CAN_DEN]},
         ],
-        'goiY': goi_y('Vẽ một mê cung nhỏ ra giấy, đặt bút ở ô xuất phát và luôn đi sát tường bên phải. Bút đi qua mấy ô thì về nhà?',
-                      'Tạo khối **đi một ô**: quay phải 90; **lặp lại cho đến khi** khoảng cách > 25 { quay trái 90 }; đi tới 40.',
-                      'Cuối khối đó, xem màu: thấy đỏ thì sáng đèn báo 5 giây, thấy xanh lá thì sáng 2 giây.',
-                      'Chương trình chính: **đi một ô**, rồi **lặp lại cho đến khi** thấy vàng { **đi một ô** }.'),
+        'goiY': ['Vẽ một mê cung nhỏ ra giấy, đặt bút ở ô xuất phát và luôn đi sát tường bên phải. Bút đi qua mấy ô thì về nhà? Có ô nào bị bỏ sót không?',
+                 {'noiDung': 'Ở mỗi ô, robot làm cùng một chuỗi việc: tìm hướng đi kế tiếp, sang ô mới, xem ô đó có nạn nhân không. Siêu âm chỉ nhìn phía trước, vậy robot phải làm gì để biết lối bên phải có mở không?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Robot đứng im ngay từ đầu? Lúc xuất phát, cảm biến màu đang nhìn thấy màu gì, và màu đó có nghĩa gì với chương trình của bạn? Robot chạy hoài mà bỏ sót nhánh? Tay phải luôn chạm tường thì vừa vào một ô mới, phải thử **hướng nào trước tiên**, bị chặn thì thử hướng nào kế tiếp? Gặp nạn nhân rồi mà không về? Cứ giữ đúng cách đi đó thì có tới nhà không, và robot phải nhớ điều gì để biết lúc nào được dừng?',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 260,
     }, {
         'tenXe': 'Xe khám phá: siêu âm và cảm biến màu ở mũi',
@@ -333,7 +339,7 @@ def thu_mon():
                  'Bóng nằm lệch lúc đầu, và chỉ bắt đầu lăn khi thủ môn nhúc nhích. Mỗi lần bấm Chạy, đường bóng lại đổi.\n\n'
                  'Xe có **bánh mecanum** nên đi ngang được mà không quay thân. **Camera** ở mũi, khối "camera: vị trí ngang của màu đỏ" cho biết bóng ở đâu trong ảnh: **số âm** là bên trái, **0** là chính giữa, **số dương** là bên phải.\n\n'
                  '**Số đo**: khối chạy 4 bánh. Muốn trượt sang **phải** thì A và D quay lùi, B và C quay tới, cùng một tốc độ. Đổi dấu cả bốn thì trượt sang trái.',
-        'nguyenLi': '**Lệch bao nhiêu, chạy bấy nhiêu.** Lấy độ lệch của bóng trong ảnh nhân với một hệ số (ví dụ 8) thành tốc độ trượt ngang. Bóng lệch nhiều thì chạy nhanh, gần giữa thì chậm lại, đúng giữa thì đứng yên. Đó là **điều khiển tỉ lệ**. Dấu của độ lệch tự chọn chiều, không cần khối "nếu".\n\n'
+        'nguyenLi': '**Lệch nhiều thì chạy nhanh, lệch ít thì chạy chậm.** Đúng giữa thì đứng yên. Cách lái mà tốc độ **tỉ lệ** với độ lệch gọi là **điều khiển tỉ lệ**. Độ lệch có dấu, nên nó cho biết cả chiều phải chạy.\n\n'
                     '**Phản hồi âm.** Xe trượt làm bóng trở về giữa ảnh, độ lệch giảm, tốc độ giảm theo. Kết quả quay lại làm **bớt** chính nguyên nhân sinh ra nó. Hệ số quá nhỏ thì đuổi không kịp, quá lớn thì xe lắc qua lắc lại.\n\n'
                     '**Vì sao xe trượt ngang được?** Con lăn trên bánh mecanum nghiêng 45°. Lực ở mỗi bánh vì thế chéo 45°, gồm một phần dọc và một phần ngang. Khi A, D lùi và B, C tới, bốn phần dọc **khử nhau**, bốn phần ngang **cộng lại**.\n\n'
                     '**Luôn có một chút trễ.** Bóng chạy đều thì thủ môn phải lệch một chút mới có tốc độ để chạy theo. Vì thế chấm điểm cho phép lệch vài xentimét.\n\n'
@@ -344,9 +350,11 @@ def thu_mon():
             {'moTa': 'Theo sát hơn: lệch không quá 9 cm trong 85 % thời gian', 'dieuKien': [{'loai': 'baoSatVat', 'vatThe': 2, 'saiSo': 9, 'phanTram': 85, 'quanh': 'quả bóng', 'quanhEn': 'the ball', 'moTa': 'Theo sát bóng hơn'}]},
             {'moTa': 'Dùng camera, thân xe lệch không quá 12°, tối đa 10 khối', 'dieuKien': [can(['sra_camera_lech'], 'camera: vị trí ngang của màu', 'camera: sideways position'), {'loai': 'giuHuong', 'goc': 90, 'saiSo': 12}, khoi_toi_da(10)]},
         ],
-        'goiY': goi_y('Xem dòng "Màu đỏ trong ảnh" ở bảng số đo. Khi bóng ở bên trái, con số đó âm hay dương?',
-                      'Cách dễ: **lặp lại cho đến khi** đồng hồ > 20 { **nếu** camera > 5 thì đi ngang mãi sang phải, **không thì nếu** camera < −5 thì đi ngang mãi sang trái, **không thì** dừng }.',
-                      'Mượt hơn: đặt **lực** = 8 × camera, rồi chạy 4 bánh: A = 0 − lực, B = lực, C = lực, D = 0 − lực. Lặp liên tục tới khi đồng hồ > 20.'),
+        'goiY': ['Xem dòng "Màu đỏ trong ảnh" ở bảng số đo. Khi bóng ở bên trái, con số đó âm hay dương? Bóng lệch xa hơn thì con số đổi thế nào?',
+                 {'noiDung': 'Bóng lăn suốt 18 giây, nên nhìn một lần là không đủ. Mỗi lần nhìn, robot phải tự trả lời: trượt về **bên nào** và trượt **nhanh hay chậm**. Con số của camera trả lời được cả hai câu không?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Xe trượt ngược hướng bóng? Kiểm tra dấu của tốc độ từng bánh khi bóng ở bên phải. Xe đuổi không kịp, hoặc lắc qua lắc lại? So tốc độ xe khi bóng lệch ít với khi bóng lệch nhiều, rồi thử đổi mức mạnh nhẹ đó.',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 40,
     }, {
         'tenXe': 'Thủ môn mecanum có camera',
@@ -393,9 +401,9 @@ def song_vu():
                  '- **Lùi** 40 cm về chỗ cũ.\n\n'
                  'Mở màn, robot sáng đèn báo **ba nháy ngắn** để đếm 3, 2, 1. Gấu trúc nhìn robot: robot lăn bánh thì gấu trúc bắt đầu múa. Hai bạn phải luôn **ngang hàng** nhau. Đừng ra khỏi viền đen, đừng sang làn của bạn diễn.\n\n'
                  '**Số đo**: tốc độ **1 %** ứng với khoảng **0,58 cm/s**. Khối **đồng hồ** đếm giây từ lúc đặt lại.',
-        'nguyenLi': '**Từ nhịp ra tốc độ.** Tiến 40 cm trong 5 giây là v = s ÷ t = 40 ÷ 5 = **8 cm/s**, khoảng 14 %. Nhưng khối "đi tới" tăng tốc lúc đầu và chậm dần khi gần đích, nên phải đặt nhỉnh hơn: khoảng **18 %**.\n\n'
+        'nguyenLi': '**Từ nhịp ra tốc độ.** Vận tốc trung bình là v = s ÷ t. Nhưng xe tăng tốc lúc đầu và chậm dần khi gần đích, nên muốn kịp nhịp thì phải đặt tốc độ nhỉnh hơn con số vừa tính.\n\n'
                     '**Sai số cộng dồn.** Mỗi động tác lệch 0,5 giây thì sau 9 động tác đã lệch **4,5 giây**, khán giả thấy rõ. Nhạc công không đếm riêng từng nốt mà nghe **nhịp chung**. Robot cũng vậy: xong động tác thì **chờ đồng hồ** tới đúng mốc rồi mới làm tiếp. Sai số bị xoá ở mỗi mốc.\n\n'
-                    'Các mốc là giây 5, 10, 15, … Cất mốc vào biến **nhịp**, mỗi động tác tăng thêm **5**. Nhờ vậy robot phải làm nhanh hơn nhịp một chút rồi chờ. Làm chậm hơn nhịp thì không có gì để chờ.\n\n'
+                    'Vì vậy robot phải làm nhanh hơn nhịp một chút rồi chờ. Làm chậm hơn nhịp thì không có gì để chờ.\n\n'
                     '**Đồng bộ ở khắp nơi.** Vệ tinh định vị, mạng điện thoại và nhà ga đều phải khớp đồng hồ. Vệ tinh lệch một phần triệu giây thì vị trí trên bản đồ lệch khoảng 300 m, vì ánh sáng đi 300 m trong thời gian đó.\n\n'
                     'Nói với học sinh: xếp hàng tập thể dục, bạn không nhìn chân người bên cạnh mà nghe tiếng hô. Lỡ chậm một nhịp thì tiếng hô sau kéo bạn về đúng hàng.',
         'mucTieu': [dict(BAM(12, 80), moTa='Ngang hàng gấu trúc (lệch không quá 12 cm) ít nhất 80 % thời gian')],
@@ -405,10 +413,11 @@ def song_vu():
             {'moTa': 'Có ba nháy đèn mở màn, vòng lặp và đồng hồ, kết thúc ở vòng tròn dưới',
              'dieuKien': [{'loai': 'tinMorse', 'tin': 'S', 'moTa': 'Đúng ba nháy đèn ngắn'}, CAN_LAP, can(['sra_dong_ho'], 'đồng hồ', 'timer'), {'loai': 'dungTrongVung', 'vung': 'cho'}]},
         ],
-        'goiY': goi_y('Múa một câu trước: đi tới 40, quay phải 360, lùi 40. Robot nhanh hay chậm hơn gấu trúc ở động tác nào?',
-                      'Đặt lại đồng hồ ngay trước khi múa. Tiến xong, **chờ đến khi** đồng hồ > 5. Xoay xong, chờ đến khi đồng hồ > 10. Lùi xong, chờ đến khi đồng hồ > 15.',
-                      'Câu sau có mốc 20, 25, 30. Tạo khối **chờ nhịp**: tăng biến **nhịp** thêm 5, rồi chờ đến khi đồng hồ > **nhịp**. Gọi khối này sau mỗi động tác.',
-                      'Mở màn: lặp 3 lần { sáng đèn báo 0,4 giây; nghỉ 0,4 giây }. Tốc độ tiến và lùi khoảng 18, tốc độ xoay khoảng 50. Điệu múa: lặp 3 lần.'),
+        'goiY': ['Cả lớp vỗ tay theo nhịp trống. Bạn lỡ vỗ sớm một cái thì cái sau bạn làm gì để khớp lại? Robot nghe "tiếng trống" bằng gì?',
+                 {'noiDung': 'Mỗi động tác có đúng 5 giây. Robot làm xong **sớm** thì phải đợi tới đâu? Làm xong **muộn** thì có đợi được không? Vậy nên chọn tốc độ nhanh hơn hay chậm hơn nhịp một chút?',
+                  'moSauLanThu': 2},
+                 {'noiDung': 'Câu đầu khớp mà câu sau lệch dần? Các mốc nhịp phải tính từ lúc bắt đầu múa, không phải từ lúc xong động tác trước. Lệch ngay từ đầu? Xem đồng hồ bắt đầu đếm lúc nào: trước hay sau ba nháy đèn mở màn.',
+                  'moSauLanThu': 4}],
         'thoiGianToiDa': 90,
     }, {
         'tenXe': 'Xe vũ công',
