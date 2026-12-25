@@ -89,8 +89,8 @@
       "mau": "xanh"
     }
   },
-  "deBai": "Robot là một chiếc **xe nâng**: ở mũi có thanh trượt lên xuống mang **nam châm điện**. **Thùng thép đỏ** nằm sát dãy container nên không đẩy đi đâu được. Hãy nhấc nó lên, lùi ra rồi chở tới **kho hàng** (ô xanh).\n\n**Động cơ C** nâng hạ nam châm: vị trí 0° là thấp nhất, quay thêm 1 vòng (360°) thì lên khoảng 2,5 cm. Ở vị trí **360°**, mặt nam châm vừa chạm nắp thùng; ở **720°** nó cao hơn nắp thùng 2,5 cm. **Động cơ D** là nam châm: chạy 100 % là hút, dừng là nhả.\n\nNam châm cách trục bánh xe **15 cm** về phía trước. Tâm thùng cách trục bánh **75 cm**. Tâm kho ở bên phải **55 cm** và phía trên **15 cm** so với trục bánh lúc đầu.\n\nBài này dùng khối động cơ, nên bảng khối mở ở chế độ **Nâng cao**.",
-  "nguyenLi": "Nam châm điện là cuộn dây quấn quanh lõi sắt. Có dòng điện thì lõi bị từ hóa và hút sắt thép, ngắt dòng thì gần như mất từ tính nên thùng rơi ra. Lực hút **giảm rất nhanh theo khe hở**: khe 1 cm chỉ còn khoảng 1 % lực khi áp sát. Vì vậy phải hạ nam châm **chạm** nắp thùng rồi mới bật.\n\nBánh răng và thanh răng đổi chuyển động **quay** của động cơ thành chuyển động **thẳng**: quay một vòng thì thanh trượt đi được một đoạn bằng chu vi bánh răng, s = π·d = 3,14 × 0,8 ≈ 2,5 cm.\n\nNhấc hẳn thùng lên thì không còn ma sát giữa thùng và sàn, xe chỉ phải thắng trọng lực một lần lúc nâng, công A = P·h. Kéo lê thì phải thắng ma sát trên suốt quãng đường. **Thứ tự** các bước cũng quan trọng: giơ cao, tới nơi, hạ, bật, nâng, chở đi, hạ, tắt.\n\nNói với học sinh: bạn nhặt kẹp giấy bằng nam châm. Phải đưa nam châm sát kẹp mới dính, nhấc lên rồi mới mang đi. Nam châm điện có thêm công tắc để thả ra đúng chỗ.",
+  "deBai": "Robot là một chiếc **xe nâng**: ở mũi có thanh trượt lên xuống mang **nam châm điện**. **Thùng thép đỏ** nằm sát dãy container nên không đẩy đi đâu được. Hãy nhấc nó lên, lùi ra rồi chở tới **kho hàng** (ô xanh).\n\n**Động cơ C** nâng hạ nam châm: vị trí 0° là thấp nhất, quay thêm 1 vòng (360°) thì lên khoảng 2,5 cm. Ở vị trí **360°**, mặt nam châm vừa chạm nắp thùng; ở **720°** nó cao hơn nắp thùng 2,5 cm. **Nam châm** ở cổng D: bật thì hút, tắt thì nhả. Lúc đầu nam châm đang ở vị trí 0°.\n\nQuãng đường xe đi được tính theo **trục bánh xe**. Nam châm nhô ra trước trục bánh **15 cm**. Tâm thùng cách trục bánh **75 cm**. Tâm kho ở bên phải **55 cm** và phía trên **15 cm** so với trục bánh lúc đầu. Bạn có **60 giây**, nên đừng đặt tốc độ động cơ quá chậm.\n\nBài này dùng khối động cơ, nên bảng khối mở ở chế độ **Nâng cao**.",
+  "nguyenLi": "Nam châm điện là cuộn dây quấn quanh lõi sắt. Có dòng điện thì lõi bị từ hóa và hút sắt thép, ngắt dòng thì gần như mất từ tính nên thùng rơi ra. Lực hút **giảm rất nhanh theo khe hở**: khe 1 cm chỉ còn khoảng 1 % lực khi áp sát. Vì vậy phải hạ nam châm **chạm** nắp thùng rồi mới bật.\n\nBánh răng và thanh răng đổi chuyển động **quay** của động cơ thành chuyển động **thẳng**: quay một vòng thì thanh trượt đi được một đoạn bằng chu vi bánh răng, s = π·d = 3,14 × 0,8 ≈ 2,5 cm.\n\nNhấc hẳn thùng lên thì không còn ma sát giữa thùng và sàn, xe chỉ phải thắng trọng lực một lần lúc nâng, công A = P·h. Kéo lê thì phải thắng ma sát trên suốt quãng đường. **Thứ tự** các bước cũng quan trọng: làm đúng việc mà sai lúc thì thùng vẫn nằm lại.\n\nNói với học sinh: bạn nhặt kẹp giấy bằng nam châm. Phải đưa nam châm sát kẹp mới dính, nhấc lên rồi mới mang đi. Nam châm điện có thêm công tắc để thả ra đúng chỗ.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -127,14 +127,14 @@
     }
   ],
   "goiY": [
-    "Dùng tay của bạn làm nam châm và diễn lại từng bước. Lúc nào tay phải giơ cao, lúc nào phải hạ?",
+    "Để cục tẩy trên bàn rồi đóng vai xe nâng, bàn tay là nam châm. Bàn tay phải cao hay thấp lúc **tới gần**, lúc **lấy**, lúc **mang đi**, lúc **thả**?",
     {
-      "noiDung": "Muốn nam châm nằm ngay trên thùng, xe đi 75 − 15 = **60 cm**, nam châm phải giơ sẵn từ trước. Hạ xuống 360°, bật nam châm, nâng lên 720°.",
-      "moSauLanThu": 1
+      "noiDung": "Muốn nam châm nằm đúng trên nắp thùng, trục bánh xe phải dừng ở đâu? Vẽ một đường thẳng, ghi xe, nam châm và thùng lên đó rồi tính. Lấy được thùng rồi, vẽ tiếp tam giác đường đi từ dãy container tới kho.",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 10 khối: C tới 720°; đi 60; C tới 360°; chạy D 100 %; C tới 720°; lùi 45; quay phải 90; đi 40; C tới 360°; dừng D.",
-      "moSauLanThu": 2
+      "noiDung": "Thùng không nhúc nhích: xem lúc bật, mặt nam châm có **chạm** nắp thùng không. Xe húc vào thùng: nam châm đã được giơ lên trước khi xe tới chưa, và bạn đã trừ phần nhô ra trước chưa? Thùng nằm lệch kho: chỗ thả cũng tính từ nam châm, không tính từ trục bánh.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

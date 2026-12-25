@@ -699,7 +699,7 @@
   ],
   "hienTiaDo": false,
   "thoiGianToiDa": 150,
-  "deBai": "Một trong bốn phòng đang có **cây nến** cháy. Hãy cho xe tìm đúng phòng, chạy vào **vòng tròn trắng** quanh cây nến và **đứng yên 2 giây** để quạt tắt lửa. Đừng chạm vào nến.\n\nMỗi lần bấm Chạy, nến ở một phòng khác.\n\nSố đo: xe xuất phát giữa hành lang, mũi chỉ lên. Đi tới **60 cm** là đứng giữa hai cửa đầu tiên, đi thêm **60 cm** nữa là đứng giữa hai cửa sau. Phòng trống thì từ giữa hành lang đo tới tường cuối phòng khoảng 100 cm. Xe có **siêu âm** ở mũi.",
+  "deBai": "Một trong bốn phòng đang có **cây nến** cháy. Hãy cho xe tìm đúng phòng, chạy vào **vòng tròn trắng** quanh cây nến và **đứng yên 2 giây** để quạt tắt lửa. Đừng chạm vào nến.\n\nMỗi lần bấm Chạy, nến ở một phòng khác.\n\nSố đo: xe xuất phát giữa hành lang, mũi chỉ lên. Đi tới **60 cm** là đứng giữa hai cửa đầu tiên, đi thêm **60 cm** nữa là đứng giữa hai cửa sau. Quay mặt vào một phòng trống mà đo thì được khoảng 100 cm, là tới tường cuối phòng. Xe có **siêu âm** ở mũi.",
   "nguyenLi": "**Tìm bằng cách đo chỗ khác thường.** Biết trước phòng trống sâu bao nhiêu thì chỉ cần đứng ở cửa đo một lần: số đo ngắn hơn hẳn nghĩa là có vật đứng trong phòng. Không cần vào từng phòng.\n\n**Lính cứu hoả thật** và robot chữa cháy thật còn dùng cảm biến hồng ngoại. Lửa nóng phát rất nhiều hồng ngoại. Cường độ nhận được giảm theo **bình phương khoảng cách**: xa gấp đôi thì yếu đi bốn lần. Trên sân ảo, nến là một cái cột nên ta tìm bằng siêu âm.\n\n**Vì sao quạt tắt được lửa?** Lửa cần chất cháy, khí oxi và nhiệt. Gió thổi hơi nến đang cháy ra xa bấc và làm nguội, thiếu một trong ba thứ là lửa tắt.\n\nNói với học sinh: tìm bạn chơi trốn tìm, bạn chỉ cần đứng ở cửa ngó vào từng phòng, không phải đi hết phòng.",
   "mucTieu": [
     {
@@ -764,14 +764,14 @@
     }
   ],
   "goiY": [
-    "Đi 60 cm rồi quay trái 90, xem khoảng cách là bao nhiêu khi phòng có nến và khi phòng trống. Chọn một ngưỡng ở giữa.",
+    "Chơi trốn tìm, bạn đứng ở cửa phòng ngó vào. Phòng trống và phòng có người khác nhau ở chỗ nào? Nếu bạn chỉ có một cây thước thay cho mắt thì sao?",
     {
-      "noiDung": "Ngưỡng 80 cm là vừa. Nhìn phòng bên trái, chưa thấy nến thì quay phải 180 để nhìn phòng bên phải. Vẫn chưa thấy thì quay trái 90, đi tới 60, quay trái 90 để nhìn phòng bên trái kế tiếp.",
-      "moSauLanThu": 1
+      "noiDung": "Phòng trống đo được khoảng bao nhiêu cm, đề đã cho. Phòng có nến thì số đo sẽ thế nào? Đứng giữa hành lang có hai phòng đối diện nhau: xem xong phòng này, xe làm gì để xem phòng kia? Không phòng nào có thì sao?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Khung chương trình: đi 60; trái 90; **lặp lại cho đến khi** (khoảng cách < 80) { phải 180; **nếu** khoảng cách > 80 thì { trái 90; đi 60; trái 90 } }. Ra khỏi vòng lặp là đang nhìn thẳng vào nến: chạy tới cho đến khi khoảng cách < 12, dừng, nghỉ 2 giây.",
-      "moSauLanThu": 2
+      "noiDung": "Bạn đang đoán xem nến ở phòng nào? Nến đổi chỗ mỗi lần, nên xe phải **đo rồi mới chọn**. Tìm đúng phòng rồi mà xe đâm vào nến, hoặc dừng ngoài vòng trắng, thì nhớ rằng siêu âm đang nhìn thẳng vào nến: số đo nhỏ dần cho bạn biết lúc nào đã đủ gần. Tới nơi, xe phải đứng yên đủ lâu rồi chương trình mới được kết thúc. Còn nếu xe đi lạc hành lang, vẽ mũi tên hướng mặt xe sau từng lần quay.",
+      "moSauLanThu": 4
     }
   ]
 }

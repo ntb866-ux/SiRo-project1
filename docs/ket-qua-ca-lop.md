@@ -1,6 +1,6 @@
 # Học sinh nộp kết quả, giáo viên xem cả lớp
 
-Web không có máy chủ, nên kết quả đi theo đường học sinh tự nộp. Không có gì được gửi tự động, và **không đưa tệp kết quả của học sinh vào repo này vì repo công khai**.
+Đây là cách nộp tay, dùng khi lớp không vào lớp trên máy chủ (cách tự động: [may-chu.md](may-chu.md)). Kết quả đi theo đường học sinh tự nộp, không có gì được gửi tự động, và **không đưa tệp kết quả của học sinh vào repo này vì repo công khai**.
 
 ## Học sinh
 

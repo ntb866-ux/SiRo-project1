@@ -380,7 +380,7 @@
   ],
   "ketThucSauGiay": 75,
   "deBai": "Robot hút bụi chạy quanh phòng ngủ, dọn **tám đám bụi** nằm dọc bốn bức tường. Nhưng chủ nhà dặn: \"**Đèn sáng là tôi còn thức, đừng chạy ồn. Đèn tắt hẵng làm.**\"\n\nTrong đêm, chủ nhà còn dậy bật đèn vài lần, **mỗi đêm một giờ khác**. Đèn bật thì robot **đứng yên**, đèn tắt lại làm tiếp. Sau **75 giây** trời sáng và robot tự tắt.\n\nTrên mạch chủ có **cảm biến ánh sáng**. Khối \"độ sáng phòng\" cho số từ 0 (tối đen) tới 100 (rất sáng). Bấm Chạy rồi xem bảng số đo: đèn sáng là khoảng bao nhiêu, đèn tắt là khoảng bao nhiêu?\n\nSiêu âm ở mũi giúp robot biết sắp tới tường để **quay phải 90**.",
-  "nguyenLi": "Cảm biến ánh sáng là một linh kiện bán dẫn. Mỗi hạt ánh sáng (photon) đủ năng lượng rơi vào sẽ giải phóng một electron. Phòng càng sáng thì càng nhiều electron tự do, dòng điện càng lớn, con số đọc được càng cao.\n\nSố đo lúc nào cũng nhấp nháy vài đơn vị. Vì vậy đặt **ngưỡng** ở khoảng giữa hai mức: sáng khoảng 86, tối khoảng 5, chọn **50**. Đặt ngưỡng 85 thì chỉ một chút dao động cũng làm robot đổi ý liên tục.\n\nRobot có hai câu hỏi, câu nào hỏi trước? \"Đèn có đang sáng không?\" quan trọng hơn, vì nó quyết định **có làm việc hay không**. Chỉ khi tối mới cần hỏi tiếp \"phía trước có tường không?\". Đó là hai khối **nếu** lồng nhau.\n\nĐèn đường tự bật lúc chập tối cũng làm đúng việc này, chỉ ngược lại: tối thì bật, sáng thì tắt.\n\nNói với học sinh: trò \"Bà Ba ngủ chưa?\". Bà nhắm mắt thì các bạn rón rén đi, bà mở mắt thì tất cả đứng im. Phải nhìn mắt bà suốt, không phải chỉ nhìn một lần lúc bắt đầu.",
+  "nguyenLi": "Cảm biến ánh sáng là một linh kiện bán dẫn. Mỗi hạt ánh sáng (photon) đủ năng lượng rơi vào sẽ giải phóng một electron. Phòng càng sáng thì càng nhiều electron tự do, dòng điện càng lớn, con số đọc được càng cao.\n\nSố đo lúc nào cũng nhấp nháy vài đơn vị. Vì vậy đặt **ngưỡng** ở khoảng giữa hai mức sáng và tối. Đặt ngưỡng sát một mức thì chỉ một chút dao động cũng làm robot đổi ý liên tục.\n\nRobot có hai câu hỏi, câu nào hỏi trước? \"Đèn có đang sáng không?\" quan trọng hơn, vì nó quyết định **có làm việc hay không**. Câu \"phía trước có tường không?\" chỉ có ích khi robot đang được phép chạy.\n\nĐèn đường tự bật lúc chập tối cũng làm đúng việc này, chỉ ngược lại: tối thì bật, sáng thì tắt.\n\nNói với học sinh: trò \"Bà Ba ngủ chưa?\". Bà nhắm mắt thì các bạn rón rén đi, bà mở mắt thì tất cả đứng im. Phải nhìn mắt bà suốt, không phải chỉ nhìn một lần lúc bắt đầu.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -431,14 +431,14 @@
     }
   ],
   "goiY": [
-    "Làm robot chạy vòng quanh phòng trước, chưa cần để ý tới đèn: gặp tường thì quay phải, không thì chạy tới.",
+    "Chơi trò \"Bà Ba ngủ chưa?\": bạn nhìn mắt bà một lần lúc bắt đầu, hay nhìn suốt? Nếu vừa phải canh mắt bà vừa phải tránh tường, bạn canh cái nào trước?",
     {
-      "noiDung": "Bây giờ bọc phần đó trong một khối **nếu … không thì**: tối thì làm phần trên, sáng thì làm gì?",
-      "moSauLanThu": 1
+      "noiDung": "Bỏ qua đèn đã, cho robot chạy được vòng quanh phòng: trong lúc chạy nó cứ hỏi trước mặt có tường gần không. Khi phần đó chạy tốt, thêm câu hỏi về đèn. Lúc đèn sáng, số đo lớn hay nhỏ? Câu nào quyết định robot **có được làm việc hay không**? Câu đó phải đứng ngoài hay đứng trong câu hỏi về tường?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "**Lặp mãi** { **nếu** độ sáng phòng < 50 thì { **nếu** khoảng cách < 20 thì quay phải 90, **không thì** chạy tới mãi }, **không thì** dừng lại }.",
-      "moSauLanThu": 2
+      "noiDung": "Đèn sáng mà robot vẫn chạy, hay đèn tắt mà nó lại đứng? Nhìn bảng số đo ở cả hai lúc rồi đọc to câu hỏi về đèn của bạn: câu ấy đúng vào lúc nào? Mỗi trường hợp bạn đã bảo robot làm gì? Còn sót một hai đám bụi mà trời đã sáng? Đi từng đoạn ngắn rồi dừng thì tốn giờ hơn vừa lăn vừa hỏi. Sót đám bụi ở góc phòng thì xem robot quay khi còn cách tường bao xa.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

@@ -28,8 +28,8 @@
     "tocDo",
     "tien"
   ],
-  "deBai": "Robot phải đi tới **đúng 100 cm** (vạch vàng) trong **đúng 4 giây**, như một chiếc xe chạy đều theo lịch.\n\nChương trình mở sẵn cho hai bánh chạy 50 % trong 4 giây. Chạy thử: robot đi xa quá. Hãy tính và chỉnh **tốc độ %** sao cho đủ 4 giây thì robot vừa tới vạch.\n\nDùng bảng số đo: **\"Bánh quay nhanh\"** cho biết bánh quay bao nhiêu vòng mỗi giây, **\"Tốc độ\"** cho biết xe đi bao nhiêu cm mỗi giây.",
-  "nguyenLi": "Muốn đi 100 cm trong 4 giây thì tốc độ xe phải là v = 100 ÷ 4 = **25 cm/s**. Xe đi nhờ bánh lăn: **v = ω × r**, hay dễ tính hơn: v = (số vòng mỗi giây) × chu vi bánh. Bánh chu vi 20 cm nên bánh phải quay 25 ÷ 20 = **1,25 vòng/giây** (450°/s).\n\nĐộng cơ ở 100 % quay 1050°/s (giả lập giới hạn thực tế ở 800°/s), tỉ lệ thuận với số %. Vậy cần 450 ÷ 1050 ≈ **43 %**. Chạy thử sẽ thấy thiếu vài cm, vì lúc khởi động xe mất khoảng 0,2 giây để tăng tốc từ 0: phải nhích lên **44 %**. Đây là việc hiệu chỉnh: lí thuyết cho con số gần đúng, đo thật để chỉnh cho đúng.\n\nNói với học sinh: muốn đến trường đúng giờ, bạn chia quãng đường cho thời gian để biết phải đi nhanh cỡ nào, rồi đi nhanh hơn một chút vì lúc đầu còn phải khởi hành.",
+  "deBai": "Robot phải đi tới **đúng 100 cm** (vạch vàng) trong **đúng 4 giây**, như một chiếc xe chạy đều theo lịch.\n\nChương trình mở sẵn cho hai bánh chạy 50 % trong 4 giây. Chạy thử: robot đi xa quá. Hãy tính **tốc độ %** cần dùng, rồi chỉnh thêm để robot tới đúng vạch, đúng giờ. Đồng hồ tính tới lúc xe **đứng hẳn**: hết số giây trong khối \"đợi … giây\", bánh còn lăn thêm một chút.\n\nDùng bảng số đo: **\"Bánh quay nhanh\"** cho biết bánh quay bao nhiêu vòng mỗi giây, **\"Tốc độ\"** cho biết xe đi bao nhiêu cm mỗi giây. Xe dừng thì hai dòng này về 0, nên hãy đọc lúc xe **đang chạy**.",
+  "nguyenLi": "Muốn đi 100 cm trong 4 giây thì tốc độ xe phải là v = 100 ÷ 4 = **25 cm/s**. Xe đi nhờ bánh lăn: **v = ω × r**, hay dễ tính hơn: v = (số vòng mỗi giây) × chu vi bánh. Biết chu vi bánh là 20 cm thì tính được bánh phải quay mấy vòng mỗi giây.\n\nTốc độ bánh **tỉ lệ thuận** với số %, nên đo ở một mức là suy ra được mức cần dùng. Chạy thử vẫn thấy lệch một chút, vì lúc khởi hành xe cần thời gian tăng tốc từ 0, còn lúc hãm bánh lăn thêm một đoạn nữa mới dừng. Đây là việc hiệu chỉnh: lí thuyết cho con số gần đúng, đo thật để chỉnh cho đúng.\n\nNói với học sinh: muốn đến trường đúng giờ, bạn chia quãng đường cho thời gian để biết phải đi nhanh cỡ nào, rồi đi thử một lần, xem tới sớm hay muộn để chỉnh lại.",
   "mucTieu": [
     {
       "loai": "diDuoc",
@@ -88,14 +88,14 @@
     }
   ],
   "goiY": [
-    "100 cm trong 4 giây thì mỗi giây xe phải đi bao nhiêu cm?",
+    "Nhà cách trường 1200 bước, bạn có 10 phút. Mỗi phút phải đi mấy bước? Làm giống vậy với xe: 100 cm trong 4 giây thì mỗi giây xe phải đi bao nhiêu?",
     {
-      "noiDung": "Xe cần 25 cm/s. Chạy thử với 50 % và đọc dòng \"Tốc độ\" trên bảng số đo: 50 % cho bao nhiêu cm/s? Tốc độ tỉ lệ với số %, hãy tính số % cần dùng.",
-      "moSauLanThu": 1
+      "noiDung": "Ở 50 %, mỗi giây xe đi được bao nhiêu xentimét? Đọc lúc xe đang chạy. Số phần trăm giảm một nửa thì tốc độ giảm thế nào? Từ đó tính xem tốc độ bạn cần ứng với bao nhiêu phần trăm.",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "50 % cho khoảng 29 cm/s. Cần 25 cm/s nên số % là 50 × 25 ÷ 29 ≈ 43 %. Chạy thử 43 % sẽ thấy thiếu khoảng 2 cm vì xe mất một chút thời gian tăng tốc, nên dùng **44 %** cho cả hai bánh.",
-      "moSauLanThu": 3
+      "noiDung": "Có hai số để so: xe đi được bao xa và đi trong bao lâu. Đúng quãng đường mà trễ giờ là vì xe còn lăn sau lệnh dừng, đồng hồ vẫn chạy. Muốn tới sớm hơn mà quãng đường không đổi thì phải đổi cả hai con số trong chương trình: số nào tăng, số nào giảm? Mỗi lần chỉ nhích một chút.",
+      "moSauLanThu": 4
     }
   ],
   "maBatDau": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"when_started\" x=\"60\" y=\"40\" deletable=\"false\"><data>Main</data><next><block type=\"sra_chay_banh\"><value name=\"TRAI\"><shadow type=\"math_number\"><field name=\"NUM\">50</field></shadow></value><value name=\"PHAI\"><shadow type=\"math_number\"><field name=\"NUM\">50</field></shadow></value><next><block type=\"sleep\"><field name=\"units\">SECONDS</field><value name=\"seconds\"><shadow type=\"math_number\"><field name=\"NUM\">4</field></shadow></value><next><block type=\"sra_dung\"></block></next></block></next></block></next></block></xml>",

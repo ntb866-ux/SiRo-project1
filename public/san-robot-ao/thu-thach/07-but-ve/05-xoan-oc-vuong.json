@@ -97,8 +97,8 @@
       ]
     }
   },
-  "deBai": "Hình mẫu là một đường **xoắn ốc vuông** bắt đầu từ tâm sân. Cạnh thứ nhất dài **10 cm**, mỗi cạnh sau dài hơn cạnh trước **10 cm**, cạnh thứ mười dài **100 cm**. Sau mỗi cạnh robot **quay phải 90°**.\n\nHãy hạ bút và vẽ chồng khít lên hình mẫu. Viết từng cạnh thì cần hơn 20 khối. Bạn có thể vẽ cả hình với **6 khối**, nếu độ dài cạnh là một **biến**.",
-  "nguyenLi": "Độ dài các cạnh 10, 20, 30, … 100 là một **cấp số cộng** có công sai 10. Trong vòng lặp, hai việc giữ nguyên là \"đi\" và \"quay 90°\", chỉ có độ dài thay đổi. Phần thay đổi được cất vào **biến**: mỗi vòng dùng giá trị hiện tại rồi tăng nó lên cho vòng sau.\n\nTổng quãng đường là tổng của cấp số cộng: (10 + 100) × 10 : 2 = **550 cm**. Nếu quên tăng biến, robot vẽ đi vẽ lại một hình vuông cạnh 10 cm. Nếu tăng 5 thay vì 10, các vòng xoắn sít lại một nửa: công sai quyết định khoảng cách giữa hai vòng kề nhau (ở đây là 20 cm).\n\nNói với học sinh: biến giống như tờ giấy nhớ ghi số bước cần đi. Đi xong một cạnh, bạn gạch số cũ, viết số mới lớn hơn 10, rồi đi cạnh kế theo số mới.",
+  "deBai": "Hình mẫu là một đường **xoắn ốc vuông** bắt đầu từ tâm sân. Cạnh thứ nhất dài **10 cm**, cạnh thứ hai **20 cm**, cạnh thứ ba **30 cm**, cứ dài thêm đều như vậy cho tới cạnh cuối cùng **100 cm**. Các góc đều vuông.\n\nHãy hạ bút và vẽ chồng khít lên hình mẫu. Viết từng cạnh thì cần hơn 20 khối. Bạn có thể vẽ cả hình với **6 khối**, nếu robot **nhớ** được một con số và tự sửa nó.",
+  "nguyenLi": "Độ dài các cạnh 10, 20, 30, … 100 là một **cấp số cộng** có công sai 10. Phần nào thay đổi sau mỗi cạnh thì cất vào **biến**. Biến chỉ giữ **một** giá trị tại một thời điểm: ghi giá trị mới thì giá trị cũ mất đi, nên cả mười độ dài không nằm sẵn trong biến cùng lúc.\n\nTổng quãng đường là tổng của cấp số cộng: (10 + 100) × 10 : 2 = **550 cm**. Công sai quyết định khoảng cách giữa hai vòng xoắn kề nhau: công sai càng nhỏ, các vòng càng sít lại.\n\nNói với học sinh: biến giống như bảng tỉ số trong trận bóng: lúc nào cũng chỉ hiện một con số, ai muốn biết thì nhìn lên bảng, và có bàn thắng thì con số được thay.",
   "mucTieu": [
     {
       "loai": "veGiongMau",
@@ -147,12 +147,12 @@
   "goiY": [
     "Ghi ra giấy độ dài ba cạnh đầu. Từ cạnh này sang cạnh sau, số nào đổi và số nào giữ nguyên?",
     {
-      "noiDung": "Tạo biến **canh**, đặt bằng 10 trước vòng lặp. Trong vòng lặp, khối \"đi tới … cm\" nhận biến **canh** thay cho con số.",
-      "moSauLanThu": 1
+      "noiDung": "Biến giống tờ giấy nhớ chỉ ghi được **một** con số, viết số mới thì số cũ mất. Muốn đi cạnh nào, robot phải nhìn vào tờ giấy đó. Lúc bắt đầu tờ giấy ghi số mấy, và khi nào thì viết lại số mới?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 6 khối: hạ bút; đặt **canh** = 10; **lặp lại 10 lần** { đi tới **canh** cm, quay phải 90 độ, tăng **canh** thêm 10 }.",
-      "moSauLanThu": 2
+      "noiDung": "Cạnh nào cũng dài bằng nhau? Robot chưa nhìn vào tờ giấy nhớ, hoặc mỗi lượt lặp lại viết về số ban đầu. Thiếu mất cạnh ngắn nhất ở giữa hình? Xem robot sửa con số trước khi đi hay sau khi đi. Đếm số cạnh robot vẽ được rồi so với hình mẫu.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 180

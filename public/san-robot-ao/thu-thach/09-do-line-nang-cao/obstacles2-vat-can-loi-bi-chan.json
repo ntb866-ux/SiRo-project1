@@ -560,8 +560,8 @@
     "khoangCach"
   ],
   "nguong": 65,
-  "deBai": "Đường đen chạy thẳng lên, có một khúc lượn. **Ba vật cản** (khối tím 20 × 20 cm) nằm ngay trên đường. Cạnh mỗi vật cản có thêm một **khối chặn** ở bên trái hoặc bên phải, nên chỉ **một phía** đi vòng được:\n\n- vật cản 1: khối chặn nằm **trước** vật cản, sát chỗ xe dừng;\n- vật cản 2: khối chặn nằm **ngang** vật cản, khe giữa hai khối chỉ 9 cm, xe không lọt;\n- vật cản 3: khối chặn nằm **sau** vật cản, chắn chỗ quay về đường.\n\nMỗi lần bấm ▶ Chạy, khối chặn có thể đổi bên. Robot phải **bám vạch**, dùng **cảm biến siêu âm** để phát hiện vật cản và tìm phía còn trống, vòng qua rồi **quay lại đường**, cuối cùng **dừng ở vạch đích** (thanh đen ngang trong ô vàng).",
-  "nguyenLi": "Bài ghép hai cảm biến. **Mắt dò line** (hồng ngoại) đo ánh sáng phản xạ từ mặt sân: nền trắng phản xạ nhiều, vạch đen hấp thụ gần hết. **Cảm biến siêu âm** phát xung âm thanh tần số 40 kHz và đo thời gian tiếng vọng quay về: khoảng cách = vận tốc âm (≈ 343 m/s) × thời gian ÷ 2.\n\nSiêu âm chỉ nhìn **phía trước** trong một hình nón hẹp (khoảng ±20°). Vì vậy muốn biết bên nào bị chặn, robot phải **quay mặt** về phía đó rồi đo. Khối chặn ngang hay sau vật cản không nằm ngay bên cạnh xe, nên robot phải **đi ngang một đoạn rồi nhìn lên** mới thấy nó. Sóng âm gặp mặt vật **nghiêng quá** (tia đi gần như song song với mặt, lệch hơn khoảng 45° so với phương vuông góc) thì phản xạ đi chỗ khác, không quay về cảm biến: cảm biến \"không thấy\" mặt đó. Vì vậy phải nhìn **thẳng vào** mặt khối chặn.\n\nĐây là cách robot thật dò đường: mỗi lần đo chỉ trả lời một câu hỏi \"phía trước có gì không, cách bao xa\".\n\nNói với học sinh: siêu âm giống như dơi kêu rồi nghe tiếng vọng. Dơi phải quay đầu về hướng nào thì mới \"nghe\" được hướng đó.",
+  "deBai": "Đường đen chạy thẳng lên, có một khúc lượn. **Ba vật cản** (khối tím 20 × 20 cm) nằm ngay trên đường. Cạnh mỗi vật cản có thêm một **khối chặn** ở bên trái hoặc bên phải, nên chỉ **một phía** đi vòng được:\n\n- vật cản 1: khối chặn nằm **trước** vật cản, sát chỗ xe dừng;\n- vật cản 2: khối chặn nằm **ngang** vật cản, khe giữa hai khối chỉ 9 cm, hẹp hơn thân xe nên xe không lọt;\n- vật cản 3: khối chặn nằm **sau** vật cản, chắn chỗ quay về đường.\n\nMỗi lần bấm ▶ Chạy, khối chặn có thể đổi bên. Robot phải **bám vạch**, dùng **cảm biến siêu âm** để phát hiện vật cản và tìm phía còn trống, vòng qua rồi **quay lại đường**, cuối cùng **dừng ở vạch đích** (thanh đen ngang trong ô vàng).\n\nSiêu âm gắn ở **mũi xe**, chỉ đo được phía trước mũi: muốn xem bên nào thì xe phải quay mặt về bên đó. Dưới gầm có **ba mắt dò line**: trái, giữa, phải. Cả ba dùng chung một khối: bấm vào ô trên khối để chọn mắt. Mắt dò line chỉ đo sáng tối, **không nhận ra màu** của ô đích.",
+  "nguyenLi": "Bài ghép hai cảm biến. **Mắt dò line** (hồng ngoại) đo ánh sáng phản xạ từ mặt sân: nền trắng phản xạ nhiều, vạch đen hấp thụ gần hết. **Cảm biến siêu âm** phát xung âm thanh tần số 40 kHz và đo thời gian tiếng vọng quay về: khoảng cách = vận tốc âm (≈ 343 m/s) × thời gian ÷ 2.\n\nSiêu âm chỉ nhìn **phía trước** trong một hình nón hẹp (khoảng ±20°). Vì vậy muốn biết bên nào bị chặn, robot phải **quay mặt** về phía đó rồi đo. Có khối chặn nằm khuất, đứng ở chỗ này không thấy mà phải dời xe sang chỗ khác mới thấy. Sóng âm gặp mặt vật **nghiêng quá** (tia đi gần như song song với mặt, lệch hơn khoảng 45° so với phương vuông góc) thì phản xạ đi chỗ khác, không quay về cảm biến: cảm biến \"không thấy\" mặt đó. Vì vậy phải nhìn **thẳng vào** mặt khối chặn.\n\nĐây là cách robot thật dò đường: mỗi lần đo chỉ trả lời một câu hỏi \"phía trước có gì không, cách bao xa\".\n\nNói với học sinh: siêu âm giống như dơi kêu rồi nghe tiếng vọng. Dơi phải quay đầu về hướng nào thì mới \"nghe\" được hướng đó.",
   "dauDich": {"x": 0, "y": 126, "rong": 26, "dai": 26},
   "mucTieu": [
     {
@@ -603,18 +603,14 @@
     }
   ],
   "goiY": [
-    "Chia bài thành từng phần: **bám vạch cho tới khi** siêu âm đo được vật cản gần (dưới 12 cm), **vòng qua**, rồi làm lại cho vật cản sau. Vật cản 2 và 3 giống nhau (khối chặn ở ngang hoặc sau vật cản) nên phần của chúng **lặp 2 lần**; vật cản 1 khác (khối chặn ở ngay cạnh xe) nên viết riêng.",
+    "Đứng trước một cái bàn chắn lối, bên trái hoặc bên phải có thể bị ghế chặn. Bạn chỉ được nhìn thẳng trước mũi mình. Bạn sẽ quay người và bước thế nào để biết bên nào đi được? Có chỗ nào đứng tại bàn thì không thấy ghế không?",
     {
-      "noiDung": "Làm sao biết bên nào trống? Ở **vật cản 1**, **quay phải 90°** rồi đo: dưới 24 cm là khối chặn ở ngay bên phải. Ở **vật cản 2, 3**: **đi lùi cho tới khi** khoảng cách > 16 cm, **quay phải 90°**, **đi ngang 25 cm**, **quay trái 90°** cho mặt hướng lên rồi đo: dưới 50 cm nghĩa là khối chặn nằm phía trước, phải sang bên trái: quay trái, đặt tốc độ 20 %, **đi tới mãi**, **đợi đến khi** mắt giữa < 65 (xe vừa băng qua vạch), **đi tới 25 cm**, quay phải.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Vật cản 2 nằm ngay sau khúc lượn, nên lúc dừng mũi xe thường lệch. Trước khi quay 90°, cho xe **quay chậm tới khi** góc quay (con quay) về 0, rồi **đặt lại góc quay về 0**. Nhớ **đặt lại góc quay về 0** ngay đầu chương trình.",
+      "noiDung": "Với mỗi vật cản, robot **thử** một bên: quay sang, nhìn, đi một đoạn, lại nhìn. Gặp vật chắn ở bước nào thì quay về chỗ cũ và thử bên kia. Trên hình sân, đánh dấu ba chỗ khối chặn có thể nằm. Đứng ở đâu và nhìn về hướng nào thì thấy được từng chỗ? Có cách nhìn nào dùng chung cho cả ba vật cản không?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Vòng qua khi đã đứng đúng phía: **đi tới 60 cm** (qua hẳn vật cản), quay về phía đường, đặt tốc độ 20 %, **đi tới mãi**, **đợi đến khi** mắt giữa < 65, **dừng lại**, quay lên rồi đặt lại tốc độ 50 %. Đừng đi thêm: bên kia vạch có thể có khối chặn. Sau 3 vật cản: bám vạch **cho đến khi** mắt trái < 65 **và** mắt phải < 65 (vạch đích), **dừng lại**.",
-      "moSauLanThu": 3
+      "noiDung": "**Xe quay qua quay lại tại chỗ:** sau khi quay, siêu âm nhìn sang chỗ khác nên câu hỏi \"có vật không\" đổi câu trả lời. Đo xong thì đi hết đoạn vòng rồi hãy hỏi lại. **Chỉ qua được vật cản 1:** hai khối chặn kia không ở sát chỗ xe dừng, đứng tại đó nhìn sang là chưa đủ. **Vòng xong lại đi ngược hoặc bỏ đường:** lúc gặp lại vạch, xe đang cắt ngang vạch, nó phải quay về phía nào để đi tiếp lên trên? **Đang vòng thì lệch hẳn đường:** sau khúc lượn thân xe đã nghiêng sẵn, đọc góc quay trước khi vòng để biết nghiêng bao nhiêu. Tắt bật Hiện tia đo để xem tia chạm vào đâu.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 240

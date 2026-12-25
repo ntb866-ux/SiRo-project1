@@ -661,8 +661,8 @@
       "an": true
     }
   },
-  "deBai": "Robot bảo vệ đi tuần theo **đường đen** quanh ngôi nhà, theo chiều kim đồng hồ. Đường đen là một **đa giác**, nhưng mỗi lần bấm Chạy lại là một hình khác: tam giác, tứ giác, ngũ giác hoặc lục giác, không hình nào đều.\n\nHãy cho robot đi **đúng một vòng** rồi tự dừng ở **trạm xuất phát** (ô lam). Mắt dò line không phân biệt được ô lam, và robot không biết trước hình có mấy cạnh. Vậy robot biết mình đã đi hết một vòng nhờ đâu?\n\n**Thí nghiệm:** xem dòng góc quay trên bảng số đo. Ở mỗi đỉnh, ghi lại robot quay thêm bao nhiêu độ. Đó là **góc ngoài** của đa giác. Cộng các góc ngoài của từng hình rồi so sánh các tổng với nhau.",
-  "nguyenLi": "Ở mỗi đỉnh, robot đổi từ hướng cạnh cũ sang hướng cạnh mới. Góc nó quay là **góc ngoài** = 180° − góc trong. Đi hết một vòng, robot lại nhìn đúng hướng ban đầu, tức là thân nó đã quay trọn một vòng. Vì vậy tổng các góc ngoài của **mọi** đa giác lồi đều bằng **360°**, dù có 3 hay 100 cạnh.\n\nTừ đó suy ra tổng góc trong: n đỉnh, mỗi đỉnh góc trong cộng góc ngoài bằng 180°, nên tổng góc trong là n × 180° − 360° = **(n − 2) × 180°**. Tam giác 180°, tứ giác 360°, ngũ giác 540°.\n\nCon quay cộng dồn mọi thay đổi hướng. Lúc bám vạch, xe lắc qua lắc lại vài độ, nhưng phần quay phải và quay trái triệt tiêu nhau, chỉ còn lại phần đổi hướng thật ở các đỉnh. Vì có lắc nên ta dừng ở **350°** thay vì chờ đúng 360°. Ngưỡng này an toàn, vì trước đỉnh cuối cùng tổng mới chỉ khoảng 235° đến 280°.\n\nNói với học sinh: đi bộ một vòng quanh hồ, dù hồ hình gì, khi về chỗ cũ và nhìn lại hướng cũ thì bạn đã xoay người đúng một vòng.",
+  "deBai": "Robot bảo vệ đi tuần theo **đường đen** quanh ngôi nhà, theo chiều kim đồng hồ. Đường đen là một **đa giác**, nhưng mỗi lần bấm Chạy lại là một hình khác: tam giác, tứ giác, ngũ giác hoặc lục giác, không hình nào đều.\n\nHãy cho robot đi **đúng một vòng** rồi tự dừng ở **trạm xuất phát** (ô lam). Mắt dò line không phân biệt được ô lam, và robot không biết trước hình có mấy cạnh. Vậy robot biết mình đã đi hết một vòng nhờ đâu?\n\nMuốn bám đường, robot phải canh vạch đen và lái liên tục. Góc quay được cộng dồn từ lúc xuất phát: quay phải thì tăng, quay trái thì giảm.\n\n**Thí nghiệm:** xem dòng \"Thân xe đã quay\" trên bảng số đo. Ở mỗi đỉnh, ghi lại robot quay thêm bao nhiêu độ. Đó là **góc ngoài** của đa giác. Cộng các góc ngoài của từng hình rồi so sánh các tổng với nhau.",
+  "nguyenLi": "Ở mỗi đỉnh, robot đổi từ hướng cạnh cũ sang hướng cạnh mới. Góc nó quay là **góc ngoài** = 180° − góc trong. Đi hết một vòng, robot lại nhìn đúng hướng ban đầu, tức là thân nó đã quay trọn một vòng. Vì vậy tổng các góc ngoài của **mọi** đa giác lồi đều bằng **360°**, dù có 3 hay 100 cạnh.\n\nTừ đó suy ra tổng góc trong: n đỉnh, mỗi đỉnh góc trong cộng góc ngoài bằng 180°, nên tổng góc trong là n × 180° − 360° = **(n − 2) × 180°**. Tam giác 180°, tứ giác 360°, ngũ giác 540°.\n\nCon quay cộng dồn mọi thay đổi hướng. Lúc bám vạch, xe lắc qua lắc lại vài độ, nhưng phần quay phải và quay trái triệt tiêu nhau, chỉ còn lại phần đổi hướng thật ở các đỉnh. Vì có lắc nên lúc về tới trạm, số đo không khít đúng con số lí thuyết. Trước đỉnh cuối cùng, tổng mới chỉ khoảng 235° đến 280°.\n\nNói với học sinh: đi bộ một vòng quanh hồ, dù hồ hình gì, khi về chỗ cũ và nhìn lại hướng cũ thì bạn đã xoay người đúng một vòng.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -718,14 +718,14 @@
     }
   ],
   "goiY": [
-    "Chỉ cần robot bám được vạch đen trước đã. Chạy vài lượt với các hình khác nhau và nhìn góc quay lúc robot về tới trạm. Các số đó có gì giống nhau?",
+    "Đi bộ một vòng quanh cái bàn, luôn nhìn về phía trước. Về chỗ cũ, nhìn lại hướng cũ thì người bạn đã xoay tổng cộng mấy vòng? Đổi sang cái bàn ba cạnh hay sáu cạnh thì kết quả có đổi không?",
     {
-      "noiDung": "Bám **mép trái** của vạch: thấy đen thì lái sang trái, thấy trắng thì lái sang phải. Ở mỗi đỉnh mắt ra ngoài nền trắng, robot tự quay phải cho tới khi gặp cạnh mới. Đặt cả đoạn đó trong khối **lặp cho đến khi** có điều kiện về góc quay.",
-      "moSauLanThu": 1
+      "noiDung": "Robot làm hai việc lồng vào nhau. Việc nhỏ: bám một mép vạch. Mắt thấy đen là đang lấn vào vạch, mắt thấy trắng là đang ra khỏi vạch. Mỗi trường hợp phải cong về phía nào để trở lại đúng mép? Việc lớn: cứ làm việc nhỏ hoài cho tới khi biết chắc mình đã đi đủ một vòng. Con số nào cho biết điều đó mà không cần đếm cạnh?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 6 khối: đặt lại góc; **lặp cho đến khi** góc quay > 350 { **nếu** độ sáng < 50 thì chạy bánh trái 10 %, bánh phải 35 %, nếu không thì chạy bánh trái 35 %, bánh phải 0 % }; dừng.",
-      "moSauLanThu": 2
+      "noiDung": "Xe đi thẳng ra khỏi vạch: nó chỉ nhìn vạch một lần, hoặc xe chạy nhanh quá nên mắt lướt qua vạch trước khi kịp bẻ lái, hoặc hai bánh chênh nhau chưa đủ để qua đỉnh góc. Xe đi hết vòng này sang vòng khác: xem số đo góc lúc xe về ngang trạm, so với con số bạn đang bắt nó chờ. Xe lắc qua lắc lại nên số đo có thể nhảy qua đúng con số đó. Nên hỏi \"bằng\" hay hỏi cách khác?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

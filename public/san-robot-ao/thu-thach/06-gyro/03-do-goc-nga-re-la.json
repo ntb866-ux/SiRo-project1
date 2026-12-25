@@ -230,8 +230,8 @@
       "an": true
     }
   },
-  "deBai": "Trên **đường vàng** có hai ngã rẽ. Ở ngã rẽ thứ nhất, một **vạch đen** chỉ hướng rẽ sang phải. Ở ngã rẽ thứ hai không có vạch nào, nhưng bản đồ ghi: **\"rẽ đúng góc như ngã rẽ thứ nhất, đi 70 cm là tới kho báu\"**.\n\nNgã rẽ thứ nhất cách robot **40 cm**, ngã rẽ thứ hai cách ngã rẽ thứ nhất **55 cm**. Mỗi lần bấm Chạy, vạch đen chỉ một **góc khác**, nên không thể ghi sẵn số độ.\n\nHãy cho robot **tự đo góc** bằng con quay: đứng ở ngã rẽ thứ nhất, quay tới khi mắt dò line thấy vạch đen, **ghi nhớ** góc quay vào một biến, rồi dùng lại ở ngã rẽ thứ hai. Đường vàng và nền sân đều sáng đối với mắt dò line, chỉ vạch đen là tối.",
-  "nguyenLi": "Con quay đo **tốc độ góc** ω, robot cộng dồn ω·Δt ra **góc đã quay** θ. Đặt lại góc về 0 khi đang nhìn dọc đường vàng thì số đo lúc nhìn dọc vạch đen chính là góc giữa hai con đường. Robot đã trở thành một cái **thước đo góc**.\n\nỞ hai ngã rẽ, robot rẽ cùng một góc so với đường vàng. Hai góc đó ở vị trí **đồng vị**, và chúng bằng nhau, nên đường tới kho báu **song song** với vạch đen.\n\nVạch đen có bề rộng, nên phép đo có **sai số hệ thống**. Mắt dò line nằm trước tâm quay 12 cm, vạch rộng 3,5 cm chiếm khoảng 3,5 : 12 radian, tức là gần **17°**. Nếu ghi góc ngay lúc vừa thấy đen, robot mới chỉ tới **mép gần** của vạch và đo thiếu khoảng 8°. Đi 70 cm với góc lệch 8° thì lệch ngang 70 × sin 8° ≈ **10 cm**. Muốn đo đúng, ghi góc ở **cả hai mép** rồi lấy **trung bình cộng**: phần thiếu và phần thừa triệt tiêu nhau.\n\nNói với học sinh: muốn biết tâm một cánh cửa, bạn không chỉ ngón tay vào mép cửa. Bạn chỉ vào mép trái, chỉ vào mép phải, rồi lấy chính giữa.",
+  "deBai": "Trên **đường vàng** có hai ngã rẽ. Ở ngã rẽ thứ nhất, một **vạch đen** chỉ hướng rẽ sang phải. Ở ngã rẽ thứ hai không có vạch nào, nhưng bản đồ ghi: **\"rẽ đúng góc như ngã rẽ thứ nhất, đi 70 cm là tới kho báu\"**.\n\nNgã rẽ thứ nhất cách robot **40 cm**, ngã rẽ thứ hai cách ngã rẽ thứ nhất **55 cm**. Mỗi lần bấm Chạy, vạch đen chỉ một **góc khác**, nên không thể ghi sẵn số độ.\n\nHãy cho robot **tự đo góc** của vạch đen bằng con quay ở ngã rẽ thứ nhất, **ghi nhớ** số đo vào một biến (nhóm Biến) để dùng lại ở ngã rẽ thứ hai. Đo xong, robot đang nhìn theo vạch đen, mà ngã rẽ thứ hai lại nằm trên đường vàng. Đường vàng và nền sân đều sáng đối với mắt dò line, chỉ vạch đen là tối.",
+  "nguyenLi": "Con quay đo **tốc độ góc** ω, robot cộng dồn ω·Δt ra **góc đã quay** θ. Đặt lại góc về 0 khi đang nhìn dọc đường vàng thì số đo lúc nhìn dọc vạch đen chính là góc giữa hai con đường. Robot đã trở thành một cái **thước đo góc**.\n\nỞ hai ngã rẽ, robot rẽ cùng một góc so với đường vàng. Hai góc đó ở vị trí **đồng vị**, và chúng bằng nhau, nên đường tới kho báu **song song** với vạch đen.\n\nVạch đen có bề rộng, nên phép đo có **sai số hệ thống**. Mắt dò line nằm trước tâm quay 12 cm, vạch rộng 3,5 cm chiếm khoảng 3,5 : 12 radian, tức là gần **17°**. Lúc vừa thấy đen, robot mới chỉ tới **mép gần** của vạch, còn thiếu khoảng 8° mới tới giữa vạch. Đi 70 cm với góc lệch 8° thì lệch ngang 70 × sin 8° ≈ **10 cm**.\n\nNói với học sinh: muốn biết tâm một cánh cửa, bạn không chỉ ngón tay vào mép cửa. Phải biết cả hai mép ở đâu thì mới biết giữa ở đâu.",
   "mucTieu": [
     {
       "loai": "denVung",
@@ -279,14 +279,14 @@
     }
   ],
   "goiY": [
-    "Đứng ở ngã rẽ thứ nhất và nhìn dọc đường vàng, góc quay phải là bao nhiêu? Robot biết mình đã nhìn đúng vạch đen nhờ cảm biến nào?",
+    "Đứng nhìn dọc một con đường, giơ tay chỉ thẳng rồi xoay người tới khi tay chỉ dọc con đường khác. Bạn đã xoay bao nhiêu độ? Nếu sang ngã rẽ khác mà phải xoay y như vậy thì bạn cần nhớ điều gì?",
     {
-      "noiDung": "Đặt lại góc về 0, đi 40 cm, **quay phải mãi**, **chờ đến khi** độ sáng < 50, rồi đặt biến **a** = góc quay. Sau đó phải quay về hướng cũ trước khi đi tiếp: quay trái đúng bằng **góc quay** hiện tại. Quay chậm (8 %) thì đo chính xác hơn.",
-      "moSauLanThu": 1
+      "noiDung": "Robot có một con mắt nhìn xuống sàn và một con số cho biết nó đã xoay bao nhiêu. Lúc nào thì con số đó đúng bằng góc của ngã rẽ? Nó phải được cất đi trước khi robot xoay tiếp, vì sao? Trước khi tới ngã rẽ thứ hai, robot phải nhìn về hướng nào?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 13 khối: đặt lại góc; đi 40; đặt tốc độ 8 %; quay phải mãi; chờ độ sáng < 50; đặt **a** = góc quay; chờ độ sáng > 50; đặt **b** = góc quay; dừng; quay trái (góc quay); đi 55; quay phải ((a + b) : 2); đi 70.",
-      "moSauLanThu": 2
+      "noiDung": "Xem robot sai ở đâu trước: ngã rẽ thứ nhất, đoạn đường vàng, hay ngã rẽ thứ hai? Xoay hoài không thấy vạch: mắt có quét ngang vạch không, robot có canh liên tục không? Rời khỏi đường vàng: nó chưa quay về hướng cũ. Tới gần kho báu mà lệch một bên: góc bạn cất là góc lúc chạm mép vạch hay lúc ở giữa vạch?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

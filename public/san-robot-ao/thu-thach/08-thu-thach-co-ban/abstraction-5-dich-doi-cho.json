@@ -288,8 +288,8 @@
       "an": true
     }
   },
-  "deBai": "Các phiến đá **25 cm** nổi trên biển, nhiều phiến chẳng dẫn tới đâu. Robot nhìn **lên trên**. Có hai thứ **đổi chỗ** sau mỗi lần bấm Chạy:\n\n**Ô vàng** mở cổng nằm ở góc dưới hoặc góc trên của cột bên phải.\n\n**Cửa ra** nằm ngay trên hoặc ngay dưới một **ô màu** ở bên trái, sau cánh cổng. Ô màu **xanh lá**: cửa ra ở **phía trên**. Ô màu **đỏ**: cửa ra ở **phía dưới**.\n\nLối tắt bên trái có một **ô nứt** sẽ sập. Hãy viết **một** chương trình tới được cửa ra trong mọi trường hợp.",
-  "nguyenLi": "Đây là bài về **trừu tượng hóa**: giữ lại điều quan trọng, bỏ qua chi tiết không ảnh hưởng tới lời giải. Có 2 × 2 = 4 trường hợp, nhưng hãy xét từng thứ thay đổi.\n\nVị trí ô vàng thay đổi, nhưng con đường tới cổng **đi qua cả hai chỗ** nó có thể nằm. Dù ở đâu robot cũng sẽ giẫm lên, nên chương trình **không cần biết** nó ở đâu. Vị trí cửa ra thì khác: tới ngã ba robot buộc phải chọn, nên phải **hỏi cảm biến màu** một lần. Bốn trường hợp rút lại còn một câu hỏi.\n\nCon cá voi, chiếc thuyền và các phiến đá thừa không ảnh hưởng gì, robot không cần quan tâm.\n\nNói với học sinh: bạn đi học qua một dãy phố có hai cửa hàng bánh, hôm nay chỉ một tiệm mở cửa. Đường nào cũng đi ngang cả hai tiệm thì bạn khỏi cần hỏi trước tiệm nào mở.",
+  "deBai": "Các phiến đá **25 cm** nổi trên biển, nhiều phiến chẳng dẫn tới đâu. Robot nhìn **lên trên**. Có hai thứ **đổi chỗ** sau mỗi lần bấm Chạy:\n\n**Ô vàng**: robot giẫm lên thì cánh cổng mở. Nó nằm ở cột phiến đá **bên phải**, cách cột robot đang đứng 2 ô, tại một trong hai chỗ: **cùng hàng** với robot lúc xuất phát, hoặc **cao hơn 3 ô**. Cổng chưa mở thì chặn đường.\n\n**Cửa ra** nằm sát một **ô màu** ở bên trái, đi qua cánh cổng thì tới. Robot phải đứng **trên ô màu** mới đọc được màu. Ô **xanh lá**: cửa ra ở phiến phía **trên** ô màu. Ô **đỏ**: cửa ra ở phiến phía **dưới**. Trên và dưới là tính theo màn hình.\n\nLối tắt bên trái có một **ô nứt** sẽ sập. Hãy viết **một** chương trình tới được cửa ra trong mọi trường hợp.",
+  "nguyenLi": "Đây là bài về **trừu tượng hóa**: giữ lại điều quan trọng, bỏ qua chi tiết không ảnh hưởng tới cách làm. Có 2 × 2 = 4 trường hợp, nhưng hãy xét từng thứ thay đổi.\n\nCó thứ thay đổi mà robot **không cần biết**, vì chọn đường khéo thì nó ở chỗ nào cũng không sao. Có thứ thay đổi mà robot **buộc phải biết**, vì tới đó nó phải chọn một trong hai phía. Phân biệt được hai loại này thì bốn trường hợp rút lại còn rất ít câu hỏi.\n\nCon cá voi, chiếc thuyền và các phiến đá thừa không ảnh hưởng gì, robot không cần quan tâm.\n\nNói với học sinh: bạn đi học qua một dãy phố có hai cửa hàng bánh, hôm nay chỉ một tiệm mở cửa. Đường nào cũng đi ngang cả hai tiệm thì bạn khỏi cần hỏi trước tiệm nào mở.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -334,14 +334,14 @@
     }
   ],
   "goiY": [
-    "Vẽ hai chỗ ô vàng có thể nằm. Có con đường nào đi qua **cả hai** chỗ không?",
+    "Vẽ sơ đồ các phiến đá lên giấy ô vuông, đánh dấu **cả hai** chỗ ô vàng có thể nằm. Có con đường nào khiến bạn khỏi cần biết hôm nay ô vàng ở đâu không?",
     {
-      "noiDung": "Đi sang phải 50, lên 75, sang trái 75: robot đã qua cả hai chỗ của ô vàng, cổng đã mở, và đang đứng trên ô màu.",
-      "moSauLanThu": 1
+      "noiDung": "Trên sơ đồ, tìm ngã rẽ mà robot buộc phải chọn một trong hai phía. Robot phải **đứng ở đâu** thì mới nhìn được màu để chọn? Lúc tới đó, mũi xe đang quay về phía nào của màn hình?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 10 khối: phải 90, đi 50, trái 90, đi 75, trái 90, đi 75, **nếu** thấy xanh lá **thì** phải 90 **không thì** trái 90, đi 25.",
-      "moSauLanThu": 2
+      "noiDung": "Robot sập xuống biển: nó vừa đi vào phiến nứt hoặc bước hụt khỏi phiến đá, đếm lại số ô của đoạn đó, mỗi ô 25 cm. Robot đụng cổng: nó tới cổng **trước khi** ghé ô vàng. Đặt bút chì lên sơ đồ và kéo thử cả đường đi, tới chỗ nào phải rẽ thì đếm số ô. Tới ô màu rồi mà lúc đúng lúc sai: đặt mình vào chỗ người lái, \"phía trên màn hình\" lúc đó là bên tay nào?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

@@ -131,8 +131,8 @@
     "quangDuong",
     "thoiGian"
   ],
-  "deBai": "Ba cây **cỏ dại A, B, C** mọc trong vườn rau. Hãy chở chúng vào thùng ủ phân. **Thùng gần** được **9 điểm** một cây, **thùng xa** được **12 điểm** một cây.\n\nPin chỉ đủ cho xe đi tổng cộng **580 cm**, tính cả lúc lùi. Hãy tìm cách được ít nhất **33 điểm** mà không hết pin. Cây nào vào thùng nào, và chở cây nào trước?\n\n**Số đo**: xe đứng ở lối đi giữa, vị trí **x = −60**. Cỏ dại A ở **−90**, B ở **−30**, C ở **30**. Thùng gần ở **−60**, thùng xa ở **90**. Cỏ dại và thùng ủ đều cách lối đi giữa **36 cm**. Thùng rộng 38 cm, nên thả lệch nhau vài xentimét cho hai cây khỏi đụng nhau.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**.",
-  "nguyenLi": "**Lập bảng trước khi chạy.** Mỗi cây, dù vào thùng nào, cũng tốn một phần cố định: đi vào và lùi ra hai lần, 4 × 19 = 76 cm. Ba cây là 228 cm. Phần còn lại là đi dọc lối, bằng tổng các **khoảng cách trên trục số** |x₂ − x₁|.\n\n**Ba cây vào thùng xa** được 36 điểm nhưng cần khoảng 800 cm, quá pin. **Ba cây vào thùng gần** chỉ được 27 điểm. Muốn 33 điểm thì đúng một cây vào thùng gần: 9 + 12 + 12.\n\n**Cây nào vào thùng gần?** Cây A ở sát thùng gần và xa thùng xa nhất, nên cho A vào thùng gần lợi nhất. Đi −60 → −90 → −60 → −30 → 90 → 30 → 90 là 30 + 30 + 30 + 120 + 60 + 60 = 330 cm. Cộng 228 cm là **558 cm**. Đổi thứ tự hay đổi cây thì ít nhất cũng 618 cm, hết pin.\n\nTìm cách tốt nhất khi tài nguyên có hạn gọi là bài toán **tối ưu**. Xe giao hàng ngày nào cũng giải bài này.\n\nNói với học sinh: bạn có 20 nghìn để mua quà vặt. Không mua món đắt nhất cho cả ba lần được, nên phải chọn lần nào mua món rẻ.",
+  "deBai": "Ba cây **cỏ dại A, B, C** mọc trong vườn rau. Hãy chở chúng vào thùng ủ phân. **Thùng gần** được **9 điểm** một cây, **thùng xa** được **12 điểm** một cây.\n\nPin chỉ đủ cho xe đi tổng cộng **580 cm**, tính cả lúc lùi. Hãy tìm cách được ít nhất **33 điểm** mà không hết pin. Cây nào vào thùng nào, và chở cây nào trước?\n\n**Số đo**: xe đứng ở lối đi giữa, vị trí **x = −60**. Cỏ dại A ở **−90**, B ở **−30**, C ở **30**. Thùng gần ở **−60**, thùng xa ở **90**. Cỏ dại và thùng ủ đều cách lối đi giữa **36 cm**. Thùng rộng 38 cm, nên thả lệch nhau vài xentimét cho hai cây khỏi đụng nhau.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.",
+  "nguyenLi": "**Lập bảng trước khi chạy.** Mỗi chuyến có một phần cố định là các đoạn đi vào và lùi ra, giống nhau ở mọi cách chọn. Phần thay đổi là đi dọc lối, bằng tổng các **khoảng cách trên trục số** |x₂ − x₁|.\n\n**Hai đầu mút.** Tính trước hai cách cực đoan: tất cả vào thùng xa và tất cả vào thùng gần. Một cách nhiều điểm nhưng tốn pin, một cách tiết kiệm nhưng ít điểm. Cách cần tìm nằm ở giữa.\n\n**Thứ tự cũng quan trọng.** Cùng một cách chia cây, đổi thứ tự chở thì quãng đi không giữa hai chuyến cũng đổi. Hãy thử vài thứ tự rồi so với 580 cm.\n\nTìm cách tốt nhất khi tài nguyên có hạn gọi là bài toán **tối ưu**. Xe giao hàng ngày nào cũng giải bài này.\n\nNói với học sinh: bạn có 20 nghìn để mua quà vặt. Không mua món đắt nhất cho cả ba lần được, nên phải chọn lần nào mua món rẻ.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -168,18 +168,14 @@
     }
   ],
   "goiY": [
-    "Vẽ trục số từ −90 đến 90, ghi A, B, C và hai thùng lên đó. Cây nào ở gần thùng gần nhất?",
+    "Chở **một cây** trước. Xe đứng ở −60, cây A ở −90: đi bao xa, về phía nào của xe? Cây nằm bên nào của lối đi, thùng nằm bên nào? Cây chui vào lồng được khi lồng ở trên cao hay dưới thấp?",
     {
-      "noiDung": "Lấy một cây: đứng thẳng cột, đi 19, hạ lồng, lùi 19. Thả: quay phải 180, đi 19, giơ lồng, lùi 19, quay phải 180.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Khối **tới (nơi)**: quay phải 90, đi **nơi − x**, quay trái 90, đặt x = nơi. Số âm thì xe tự lùi. Khối **chở (cỏ, thùng)** gọi khối tới hai lần.",
+      "noiDung": "Vẽ trục số, ghi A, B, C và hai thùng lên đó. Muốn đủ điểm thì mấy cây phải vào thùng xa? Lập bảng: mỗi cách chọn một dòng, cộng quãng đường của từng chuyến. Đừng quên đoạn đi không từ thùng về cây kế tiếp.",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Chở A vào thùng gần trước, rồi B, rồi C vào thùng xa: chở (−90, −60), chở (−30, 81), chở (30, 93).",
-      "moSauLanThu": 3
+      "noiDung": "Xe hết pin giữa chừng? So quãng thật với bảng của bạn xem thiếu đoạn nào, thường là đoạn vào và lùi ra ở mỗi cây, mỗi thùng. Cây thứ hai đẩy cây thứ nhất ra khỏi thùng thì xem hai cây có bị thả đúng một chỗ không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 200

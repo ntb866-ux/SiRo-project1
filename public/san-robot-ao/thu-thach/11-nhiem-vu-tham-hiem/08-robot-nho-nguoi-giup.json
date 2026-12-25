@@ -259,7 +259,7 @@
     }
   ],
   "deBai": "Robot mang thuốc dọc hành lang bệnh viện tới **tấm thảm xanh dương** trước phòng bệnh. Trên đường có những thùng hàng ai đó để quên, **mỗi lượt một số lượng và vị trí khác**. Robot không đẩy nổi, cũng không có chỗ để lách.\n\nNhưng quanh đó có người sẵn lòng giúp. Hãy viết chương trình: thấy thùng trước mặt thì **dừng lại và đợi**. Người đó dời thùng đi rồi **bấm nút trên xe** để báo \"xong rồi, đi tiếp nhé\".\n\nKhi chạy, **bạn** là người giúp: xe đứng yên trước thùng thì bấm nút tròn trên sân. Xe còn đang chạy thì người ta không dám lại gần.",
-  "nguyenLi": "Mắt siêu âm phát tiếng kêu 40 000 Hz (tai người không nghe được) rồi đo thời gian tiếng vang dội về. Âm đi rồi về nên khoảng cách d = v · t / 2, với v khoảng 340 m/s. Thùng cách 17 cm thì tiếng vang về sau đúng **một phần nghìn giây**.\n\nPhải đặt ngưỡng dừng lớn hơn quãng phanh. Xe có **quán tính**: lệnh dừng phát ra rồi, xe vẫn trượt thêm vài xentimét. Ngưỡng 15 cm chừa đủ chỗ cho việc đó và cho tay người thò vào.\n\nRobot loại này gọi là **cobot**, robot làm việc cạnh người. Mỗi bên làm phần mình giỏi: robot đi mãi không mệt, người nhìn ra vật lạ và nhấc được đồ. Nút bấm là lời nói chung giữa hai bên: robot không đoán, nó đợi người xác nhận.\n\nNói với học sinh: bạn bưng chồng sách cao tới cửa đóng. Bạn không húc vào cửa. Bạn đứng lại, đợi người mở cửa nói \"đi đi\", rồi mới bước tiếp.",
+  "nguyenLi": "Mắt siêu âm phát tiếng kêu 40 000 Hz (tai người không nghe được) rồi đo thời gian tiếng vang dội về. Âm đi rồi về nên khoảng cách d = v · t / 2, với v khoảng 340 m/s. Thùng cách 17 cm thì tiếng vang về sau đúng **một phần nghìn giây**.\n\nPhải đặt ngưỡng dừng lớn hơn quãng phanh. Xe có **quán tính**: lệnh dừng phát ra rồi, xe vẫn trượt thêm vài xentimét. Ngưỡng tốt chừa đủ chỗ cho việc đó và cho tay người thò vào.\n\nRobot loại này gọi là **cobot**, robot làm việc cạnh người. Mỗi bên làm phần mình giỏi: robot đi mãi không mệt, người nhìn ra vật lạ và nhấc được đồ. Nút bấm là lời nói chung giữa hai bên: robot không đoán, nó đợi người xác nhận.\n\nNói với học sinh: bạn bưng chồng sách cao tới cửa đóng. Bạn không húc vào cửa. Bạn đứng lại, đợi người mở cửa nói \"đi đi\", rồi mới bước tiếp.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -303,14 +303,14 @@
     }
   ],
   "goiY": [
-    "Bạn không biết trước có mấy thùng. Vậy nên lặp một số lần cố định, hay lặp đến khi thấy điều gì?",
+    "Bạn bưng khay nước đi dọc hành lang, không biết sẽ gặp mấy chỗ bị chắn. Trong lúc đi, bạn cứ tự hỏi mình câu gì? Khi nào thì bạn biết là đã tới nơi?",
     {
-      "noiDung": "Trong vòng lặp chỉ có một câu hỏi: trước mặt có gì gần hơn 15 cm không? Có thì dừng và đợi bấm nút. Không thì chạy tới.",
-      "moSauLanThu": 1
+      "noiDung": "Suốt dọc đường, robot hỏi đi hỏi lại một câu: trước mặt có vật gì gần không? Có thì nó làm gì, đợi ai? Không thì nó làm gì? Số thùng mỗi lượt một khác, vậy điều gì cho robot biết là nên thôi hỏi?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "**Lặp lại đến khi** (thấy màu xanh dương) { **nếu** khoảng cách < 15 thì { dừng, chờ đến khi nút được bấm } **không thì** { chạy tới mãi } }, rồi dừng.",
-      "moSauLanThu": 2
+      "noiDung": "Robot dừng ở thùng đầu rồi húc thùng thứ hai? Câu hỏi \"có gì trước mặt không\" được hỏi một lần hay suốt đường? Robot đứng yên mãi sau khi bạn bấm nút? Xem sau khi có người bấm, robot có được bảo đi tiếp không. Robot đứng sát thùng quá thì chọn con số lớn hơn, chừa chỗ cho quãng xe còn trôi.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

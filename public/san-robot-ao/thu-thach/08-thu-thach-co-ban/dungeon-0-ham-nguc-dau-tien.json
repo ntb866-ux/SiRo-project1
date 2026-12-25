@@ -75,8 +75,8 @@
       "an": true
     }
   },
-  "deBai": "Robot đứng trên một **tấm đá** trong hầm ngục, mặt hướng lên trên. Các tấm đá rộng **25 cm** treo lơ lửng trên vực dung nham, không có tường chắn: đi lệch là rơi.\n\nHãy đưa robot đi theo các tấm đá tới **cửa ra** (ô xanh) và **dừng trong đó**.",
-  "nguyenLi": "Muốn tới đích an toàn, robot phải đi **đúng quãng đường** và **quay đúng góc**. Quãng đường robot đi bằng số vòng bánh nhân với chu vi bánh, nên khối \"đi tới 50 cm\" thực ra là \"quay bánh đủ số vòng để lăn được 50 cm\". Khi quay tại chỗ, hai bánh lăn ngược chiều quanh điểm giữa trục bánh, nên robot đổi hướng mà không rời tâm tấm đá.\n\nChia đường đi thành từng đoạn thẳng nối với nhau bằng các góc vuông là cách lập trình phổ biến nhất của robot di chuyển: đo đoạn, đo góc, rồi ghép lệnh theo thứ tự.\n\nNói với học sinh: giống chỉ đường cho bạn bịt mắt, \"bước 2 bước, quay trái, bước 2 bước, quay trái, bước 1 bước\". Nói sai một con số là bạn rơi xuống hố.",
+  "deBai": "Robot đứng trên một **tấm đá** trong hầm ngục, mặt hướng lên trên. Các tấm đá rộng **25 cm** treo lơ lửng trên vực dung nham, không có tường chắn: đi lệch là rơi. Số ghi sẵn trong khối lệnh chỉ là số mẫu, chưa chắc hợp với sân này.\n\nHãy đưa robot đi theo các tấm đá tới **cửa ra** (ô xanh) và **dừng trong đó**.",
+  "nguyenLi": "Muốn tới đích an toàn, robot phải đi **đúng quãng đường** và **quay đúng góc**. Quãng đường robot đi bằng số vòng bánh nhân với chu vi bánh, nên ra lệnh đi một quãng thực ra là \"quay bánh đủ số vòng để lăn hết quãng đó\". Khi quay tại chỗ, hai bánh lăn ngược chiều quanh điểm giữa trục bánh, nên robot đổi hướng mà không rời tâm tấm đá.\n\nChia đường đi thành từng đoạn thẳng nối với nhau bằng các góc vuông là cách lập trình phổ biến nhất của robot di chuyển: đo đoạn, đo góc, rồi ghép lệnh theo thứ tự. Mỗi đoạn hụt vài xentimét thì sai số **cộng dồn**, càng về sau càng lệch.\n\nNói với học sinh: giống chỉ đường cho bạn bịt mắt đi từng bước và quay từng lần. Nói sai một con số là bạn rơi xuống hố.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -120,14 +120,14 @@
     }
   ],
   "goiY": [
-    "Lấy ngón tay vẽ đường đi trên màn hình: đi lên mấy tấm, quay hướng nào, rồi đi tiếp mấy tấm? Mỗi tấm 25 cm.",
+    "Đứng lên và đóng vai robot trên các tấm đá, mũi chân là mũi xe. Bạn bước mấy tấm thì phải xoay người? Lúc xoay, bạn xoay về tay trái hay tay phải của mình?",
     {
-      "noiDung": "Đường đi gồm 3 đoạn thẳng: lên 2 tấm (50 cm), sang trái 2 tấm (50 cm), xuống 1 tấm (25 cm). Giữa hai đoạn là một lần quay trái 90 độ.",
-      "moSauLanThu": 1
+      "noiDung": "Đường đi gồm nhiều đoạn thẳng, giữa hai đoạn là một chỗ rẽ. Với mỗi đoạn, bạn cần biết nó đi qua mấy tấm đá, tức là dài bao nhiêu xentimét. Còn ở chỗ rẽ thứ hai, mũi robot đang chỉ về đâu trên màn hình?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **đi tới 50 cm**, **quay trái 90 độ**, **đi tới 50 cm**, **quay trái 90 độ**, **đi tới 25 cm**.",
-      "moSauLanThu": 2
+      "noiDung": "Robot rơi ở khúc rẽ? Trước khi quay, nó phải đứng ngay **giữa** tấm đá góc. Hãy so quãng đường bạn ra lệnh với bề rộng tấm đá nhân số tấm: thiếu vài xentimét ở mỗi tấm thì sau hai tấm đã lệch bao nhiêu?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60,

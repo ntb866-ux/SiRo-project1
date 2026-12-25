@@ -490,7 +490,7 @@
     }
   ],
   "deBai": "Bão thổi **ba chiếc thùng** ra giữa đường, cách nhau **50 cm**. Chiếc đầu tiên cách xe **50 cm**. Vị trí thì biết trước, nhưng **màu thì mỗi lượt một khác**.\n\n- Thùng **xanh lá** là của vườn rau: đẩy sang bên **phải**.\n- Thùng **xanh dương** là của bến cá: đẩy sang bên **trái**.\n\nDọn sạch đường, trả đủ ba thùng về đúng bên rồi dừng ở **ô xanh cuối đường**. Mặt đường rộng 44 cm, thùng phải ra hẳn ngoài mặt đường.",
-  "nguyenLi": "Cảm biến màu chiếu ánh sáng trắng vào thùng rồi đo phần đỏ, lục, lam dội lại. Sơn xanh lá **hấp thụ** phần đỏ và lam, chỉ hắt lại nhiều phần lục. Cảm biến không \"thấy màu\" như ta, nó so ba con số và chọn số lớn nhất. Ở xa, ánh sáng dội về yếu dần nên phải tới gần khoảng 2 đến 4 cm mới đọc chắc.\n\nMuốn thùng sang phải thì lực đẩy phải hướng sang phải, nên xe phải **vòng sang bên trái** thùng rồi mới đẩy. Xe đẩy đúng giữa thùng thì thùng trượt thẳng. Đẩy lệch về một bên thì có thêm **mô-men lực**, thùng vừa trượt vừa xoay. Thùng dừng ngay khi thôi đẩy vì **ma sát trượt** tiêu hết động năng.\n\nHai trường hợp là **ảnh gương** của nhau qua trục đường: đổi mọi chữ trái thành phải là xong.\n\nNói với học sinh: muốn đẩy cái tủ sang phải, bạn phải đứng bên trái tủ. Bạn nhìn nhãn dán trên tủ trước, rồi mới chọn đứng bên nào.",
+  "nguyenLi": "Cảm biến màu chiếu ánh sáng trắng vào thùng rồi đo phần đỏ, lục, lam dội lại. Sơn xanh lá **hấp thụ** phần đỏ và lam, chỉ hắt lại nhiều phần lục. Cảm biến không \"thấy màu\" như ta, nó so ba con số và chọn số lớn nhất. Ở xa, ánh sáng dội về yếu dần nên phải tới thật gần mới đọc chắc.\n\nMuốn thùng sang phải thì lực đẩy phải hướng sang phải, nên xe phải **vòng sang bên trái** thùng rồi mới đẩy. Xe đẩy đúng giữa thùng thì thùng trượt thẳng. Đẩy lệch về một bên thì có thêm **mô-men lực**, thùng vừa trượt vừa xoay. Thùng dừng ngay khi thôi đẩy vì **ma sát trượt** tiêu hết động năng.\n\nHai trường hợp là **ảnh gương** của nhau qua trục đường. Làm đúng một bên thì bên kia chỉ là soi gương.\n\nNói với học sinh: muốn đẩy cái tủ sang phải, bạn phải đứng bên trái tủ. Bạn nhìn nhãn dán trên tủ trước, rồi mới chọn đứng bên nào.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -556,14 +556,14 @@
     }
   ],
   "goiY": [
-    "Làm với một thùng trước. Xe phải đứng ở phía nào của thùng để đẩy nó sang phải?",
+    "Đặt một hộp giấy lên bàn. Muốn hộp trượt sang phải thì tay bạn phải đặt ở bên nào của hộp? Tay đang ở phía trước hộp thì phải đi vòng thế nào để tới được bên đó?",
     {
-      "noiDung": "Từ chỗ xuất phát đi **28 cm** là mũi xe sát thùng, đọc được màu. Dọn xong hãy đưa xe về **đúng chỗ thùng vừa đứng**, mặt nhìn lên trên. Khi đó thùng kế tiếp lại cách đúng 50 cm.",
-      "moSauLanThu": 1
+      "noiDung": "Làm cho đúng **một thùng** đã. Xe tới sát thùng để đọc màu, chọn bên, vòng sang đứng ngang thùng rồi mới đẩy. Vẽ đường vòng ra giấy và ghi số xentimét từng đoạn. Đẩy xong, xe nên về đứng ở đâu, nhìn hướng nào, để thùng thứ hai trông y như thùng thứ nhất?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Trong vòng **lặp 3 lần**: đi tới 28, **nếu** thấy xanh lá thì { trái 90, tới 25, phải 90, tới 22, phải 90, tới 45, lùi 20, trái 90 } **không thì** làm y như vậy nhưng đổi trái với phải. Sau vòng lặp đi tới 40.",
-      "moSauLanThu": 2
+      "noiDung": "Đọc màu lúc đúng lúc sai? Xem mũi xe còn cách thùng bao xa khi nó đọc: phải thật gần nhưng chưa đụng. Thùng ra chưa hết mặt đường, hoặc xoay ngang? Xem xe đẩy vào **giữa** thùng hay vào góc, và quãng đẩy có đủ cho cả thùng ra khỏi mép không. Thùng thứ hai bị húc thì so chỗ xe đứng lúc xong thùng một với lúc xuất phát.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 150

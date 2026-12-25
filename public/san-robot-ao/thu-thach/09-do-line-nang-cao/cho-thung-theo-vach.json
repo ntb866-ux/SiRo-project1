@@ -90,8 +90,8 @@
   "nguong": 50,
   "hienTiaDo": false,
   "thoiGianToiDa": 120,
-  "deBai": "Xe chở hàng trong xưởng chạy theo vạch đen. Nhiệm vụ có **ba việc nối tiếp**:\n\n1. **Lấy hàng**: thùng cam nằm trên vạch, cách trục bánh xe **57 cm**. Tới nơi thì hạ lồng trùm lên thùng.\n2. **Dò line**: kéo thùng đi theo vạch, qua ba khúc cua, tới **vạch ngang dày**.\n3. **Thả hàng**: dừng ở vạch ngang, giơ lồng để thùng nằm lại trong **ô cam**, rồi **lùi ra 25 cm**.\n\nLồng treo ở đầu cánh tay, động cơ cổng **C**: quay tới góc **80** là giơ lên, góc **0** là hạ xuống. Lồng hạ xuống thì trùm lấy vật cách trục bánh **17 cm**.\n\nDưới gầm có hai **mắt dò line**, mỗi mắt lệch 3 cm sang một bên vạch.",
-  "nguyenLi": "**Chia việc lớn thành việc nhỏ.** Lấy, chở, thả là ba chương trình ngắn. Làm chạy được từng phần rồi mới ghép. Khi ghép, phải để ý **chỗ nối**: lấy hàng xong thì xe phải còn nằm trên vạch, vì phần dò line bắt đầu từ đúng chỗ đó.\n\n**Dò line bằng hai mắt.** Vạch nằm giữa hai mắt thì cả hai thấy nền trắng, ánh sáng phản xạ nhiều. Vạch đen hấp thụ ánh sáng nên mắt nào thấy tối là vạch đang ở phía đó, xe phải lái về phía ấy. Cả hai mắt cùng tối thì chỉ có thể là vạch ngang: đó là tín hiệu dừng.\n\n**Vì sao thùng đi theo được cả khi cua?** Theo quán tính, thùng muốn đi thẳng. Thanh lồng đẩy ngang vào thùng, tạo ra lực hướng tâm bẻ hướng chuyển động của nó. Ma sát với sàn thì luôn kéo thùng lại, nên thùng nằm sát thanh trước hoặc thanh bên của lồng tùy lúc.\n\nNói với học sinh: úp cái rổ lên quả bóng rồi vừa kéo rổ vừa đi theo đường kẻ trên sân. Tới vạch đích thì nhấc rổ lên, đi lùi ra, bóng ở lại.",
+  "deBai": "Xe chở hàng trong xưởng chạy theo vạch đen. Nhiệm vụ có **ba việc nối tiếp**:\n\n1. **Lấy hàng**: thùng cam nằm trên vạch, cách trục bánh xe **57 cm**. Tới nơi thì hạ lồng trùm lên thùng.\n2. **Dò line**: kéo thùng đi theo vạch, qua ba khúc cua, tới **vạch ngang dày**.\n3. **Thả hàng**: dừng ở vạch ngang, giơ lồng để thùng nằm lại trong **ô cam**, rồi **lùi ra 25 cm**.\n\nLồng treo ở đầu cánh tay, động cơ cổng **C**: quay tới góc **80** là giơ lên, góc **0** là hạ xuống. Lúc hạ xuống, **tâm lồng** nằm trước trục bánh **17 cm**: thùng phải ở đúng chỗ đó thì lồng mới trùm được. Lồng đang giơ thì xe mới chạy tới gần thùng mà không đẩy nó.\n\nDưới gầm có hai **mắt dò line**, mỗi mắt lệch 3 cm sang một bên vạch. Hai mắt dùng chung một khối: bấm vào ô trên khối để chọn mắt **trái** hay **phải**. Robot không tự đi theo vạch: chương trình phải liên tục nhìn hai mắt và chỉnh lái. **Vạch ngang dày** là thanh đen nằm ngang đường, đủ rộng để che cả hai mắt cùng lúc.",
+  "nguyenLi": "**Chia việc lớn thành việc nhỏ.** Lấy, chở, thả là ba chương trình ngắn. Làm chạy được từng phần rồi mới ghép. Khi ghép, phải để ý **chỗ nối**: lấy hàng xong thì xe phải còn nằm trên vạch, vì phần dò line bắt đầu từ đúng chỗ đó.\n\n**Dò line bằng hai mắt.** Vạch nằm giữa hai mắt thì cả hai thấy nền trắng, ánh sáng phản xạ nhiều. Vạch đen hấp thụ ánh sáng nên mắt nào thấy tối là vạch đang ở phía đó, tức là xe đã lệch sang phía kia.\n\n**Vì sao thùng đi theo được cả khi cua?** Theo quán tính, thùng muốn đi thẳng. Thanh lồng đẩy ngang vào thùng, tạo ra lực hướng tâm bẻ hướng chuyển động của nó. Ma sát với sàn thì luôn kéo thùng lại, nên thùng nằm sát thanh trước hoặc thanh bên của lồng tùy lúc.\n\nNói với học sinh: úp cái rổ lên quả bóng rồi vừa kéo rổ vừa đi theo đường kẻ trên sân. Tới vạch đích thì nhấc rổ lên, đi lùi ra, bóng ở lại.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -142,14 +142,14 @@
     }
   ],
   "goiY": [
-    "Làm riêng phần lấy hàng trước: giơ lồng, đi tới, hạ lồng. Thùng cách 57 cm, lồng trùm vật cách 17 cm, vậy phải đi bao nhiêu?",
+    "Đặt một cục tẩy lên đường kẻ, úp cái cốc lên rồi kéo cốc đi dọc đường kẻ. Trước khi úp, tay bạn phải dừng ở đâu so với cục tẩy? Trên đường đi, bạn nhìn vào đâu để biết tay đang lệch?",
     {
-      "noiDung": "Phần dò line: **lặp lại cho đến khi** sáng trái < 50 **và** sáng phải < 50. Bên trong: **nếu** sáng trái < 50 thì lái sang trái, **không thì nếu** sáng phải < 50 thì lái sang phải, **không thì** chạy thẳng. Hết vòng lặp thì dừng.",
-      "moSauLanThu": 1
+      "noiDung": "Làm từng việc rồi mới ghép. Việc 1: từ trục bánh tới thùng 57 cm, mà lồng úp xuống ở phía trước trục bánh, vậy xe có cần đi hết 57 cm không? Việc 2: lúc nào cả hai mắt đều sáng, lúc nào chỉ một mắt tối, lúc nào hai mắt cùng tối? Mỗi trường hợp xe làm gì, và phải nhìn lại bao nhiêu lần?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Số đã thử: C tới 80, đi 40, C tới 0. Chạy thẳng 40, 40; lái sang trái -10, 45; lái sang phải 45, -10. Cuối cùng: dừng, C tới 80, lùi 25.",
-      "moSauLanThu": 2
+      "noiDung": "**Thùng bị đẩy đi hoặc lồng úp trượt:** dừng chương trình ngay sau lúc hạ lồng, nhìn từ bên cạnh xem thùng ở trước hay sau tâm lồng. **Xe đi thẳng, bỏ qua khúc cua:** việc nhìn hai mắt chỉ làm một lần, hoặc bạn lái ngược bên. **Dừng giữa chừng:** xem có khúc cua nào hai mắt cùng tối vì xe lắc quá mạnh, thử lái nhẹ và chậm lại. **Thùng bị kéo theo lúc lùi:** lồng đã giơ lên hẳn chưa?",
+      "moSauLanThu": 4
     }
   ]
 }

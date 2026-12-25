@@ -41,8 +41,8 @@
       "mau": "#e0a800"
     }
   },
-  "deBai": "Vẽ **ngôi sao năm cánh** bằng một nét liền, không nhấc bút: 5 đoạn thẳng, mỗi đoạn dài **100 cm**.\n\nRobot đứng ở chân trái của ngôi sao, đã nhìn sẵn về phía **đỉnh trên cùng**. Ở mỗi đầu nhọn robot **rẽ phải**. Đầu nhọn của ngôi sao có góc **36°**.\n\nThử tính trước: robot quay mấy lần, mỗi lần bao nhiêu độ, tổng cộng bao nhiêu độ?",
-  "nguyenLi": "Ở mỗi đầu nhọn góc 36°, robot phải quay góc ngoài 180° − 36° = **144°**. Năm lần quay: 5 × 144° = **720°**, tức **hai vòng**, chứ không phải một vòng như hình vuông hay lục giác. Lí do: ngôi sao không phải đa giác lồi, nét vẽ quấn quanh tâm ngôi sao **hai lần** (thử dùng ngón tay lần theo nét vẽ, đếm số lần ngón tay đi vòng quanh tâm).\n\nQuy tắc đầy đủ: tổng góc quay = 360° × số vòng quấn quanh tâm. Đa giác lồi quấn 1 vòng, ngôi sao 5 cánh quấn 2 vòng.\n\nNói với học sinh: vẽ ngôi sao, robot phải xoay người hai vòng mới về đúng hướng ban đầu.",
+  "deBai": "Vẽ **ngôi sao năm cánh** bằng một nét liền, không nhấc bút: 5 đoạn thẳng, mỗi đoạn dài **100 cm**.\n\nRobot đứng ở chân trái của ngôi sao, đã nhìn sẵn về phía **đỉnh trên cùng**. Ở mỗi đầu nhọn robot **rẽ phải**. Đầu nhọn của ngôi sao có góc **36°**, đó là góc **của hình**, không phải góc robot quay.\n\nThử tính trước: robot quay mấy lần, mỗi lần bao nhiêu độ? Lấy ngón tay lần theo nét vẽ và đếm: ngón tay đi quanh tâm ngôi sao mấy vòng?",
+  "nguyenLi": "Ở mỗi đầu nhọn, robot phải quay **góc ngoài**, là góc ghép với góc trong thành một góc bẹt 180°. Góc 36° rất nhọn nên góc ngoài rất lớn: robot gần như quay đầu lại.\n\nCộng năm lần quay được **hai vòng** (720°), chứ không phải một vòng như hình vuông hay lục giác. Lí do: ngôi sao không phải đa giác lồi, nét vẽ quấn quanh tâm **hai lần**. Quy tắc đầy đủ là: tổng góc quay = 360° × số vòng quấn quanh tâm. Đa giác lồi quấn 1 vòng, ngôi sao năm cánh quấn 2 vòng.\n\nNói với học sinh: vẽ ngôi sao, robot phải xoay người hai vòng mới về đúng hướng ban đầu.",
   "mucTieu": [
     {
       "loai": "veGiongMau",
@@ -89,14 +89,14 @@
     }
   ],
   "goiY": [
-    "Đầu nhọn của ngôi sao rất nhọn (36°), nên robot phải quay gần như quay đầu lại. Nhiều hơn hay ít hơn 90°?",
+    "Đặt bút chì dọc theo cạnh thứ nhất, đầu bút chỉ về đỉnh trên cùng. Xoay bút cho nó chỉ dọc cạnh kế tiếp. Bút chỉ lệch đi một chút hay gần như quay ngược lại?",
     {
-      "noiDung": "Góc quay = 180° − 36°. Ngôi sao có 5 đoạn thẳng nên robot làm 5 lần { đi, quay }.",
-      "moSauLanThu": 1
+      "noiDung": "Góc ghi trong đề nằm **bên trong** đầu nhọn. Robot tới đầu nhọn thì vẫn nhìn thẳng ra ngoài. Quay ngược hẳn lại là nửa vòng, nhưng robot không cần quay hết nửa vòng. Nó thiếu đúng góc nào?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **hạ bút**, rồi **lặp lại 5 lần** { **đi tới 100 cm**, **quay phải 144 độ** }. 5 × 144° = 720°: hai vòng!",
-      "moSauLanThu": 2
+      "noiDung": "Nét vẽ uốn vòng ra ngoài, không thành sao? Robot xoay ít quá. Gần thành sao mà các đầu nhọn không khớp thì con số còn lệch một hai độ: hãy tính, đừng làm tròn. Tự kiểm: cộng mọi lần xoay phải vừa đúng hai vòng.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

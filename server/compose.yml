@@ -1,0 +1,24 @@
+# Chạy trên N100: docker compose up -d --build (tệp .env nằm cạnh tệp này, xem docs/may-chu.md)
+services:
+  may-chu:
+    build:
+      context: ..
+      dockerfile: server/Dockerfile
+    restart: unless-stopped
+    environment:
+      MAT_KHAU_GIAO_VIEN: ${MAT_KHAU_GIAO_VIEN:?}
+      KHOA_BI_MAT: ${KHOA_BI_MAT:?}
+      NGUON_CHO_PHEP: ${NGUON_CHO_PHEP:-https://ntb866-ux.github.io}
+      SAU_CLOUDFLARE: "1"
+    volumes:
+      - du-lieu:/du-lieu
+    # Không mở cổng ra ngoài: Tunnel nối vào http://may-chu:8787 trong mạng riêng của Docker
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    restart: unless-stopped
+    command: tunnel run
+    environment:
+      TUNNEL_TOKEN: ${TUNNEL_TOKEN:?}
+    depends_on: [may-chu]
+volumes:
+  du-lieu:

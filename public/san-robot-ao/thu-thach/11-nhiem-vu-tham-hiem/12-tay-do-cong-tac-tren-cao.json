@@ -604,8 +604,8 @@
       ]
     }
   ],
-  "deBai": "Nhà máy có **ba hộp đèn** treo bên phải hành lang, cách nhau **45 cm**. Hộp đầu tiên cách xe **45 cm**. Muốn bật đèn thì đẩy tay từ dưới lên **chạm đáy hộp**.\n\nMỗi lượt, các hộp treo **cao thấp khác nhau** nên không thể ghi sẵn góc nâng tay. May là đầu cánh tay có một **công tắc chạm**: nó bị nhấn đúng lúc tay đụng hộp.\n\nVới mỗi hộp: chạy tới ngang hộp, **quay phải 90**, nâng tay từ từ (động cơ **C**, 30 %) **đến khi công tắc bị nhấn** thì dừng tay, hạ tay về **0 độ**, rồi quay trái 90 để đi tiếp.",
-  "nguyenLi": "Lệnh \"nâng tay tới 40 độ\" là làm theo **số nhớ sẵn**. Hộp thấp hơn thì tay đẩy cong giá, hộp cao hơn thì tay chưa tới. Lệnh \"nâng **đến khi** công tắc bị nhấn\" là làm theo **phản hồi**: tay tự tìm ra độ cao, dù hộp treo ở đâu.\n\nBên trong công tắc hành trình là hai lá kim loại. Bình thường chúng hở nhau, mạch **hở**, không có dòng điện. Con lăn bị đẩy vào thì hai lá chạm nhau, mạch **kín**, bộ điều khiển đọc được tín hiệu \"đang bị nhấn\".\n\nĐầu tay chuyển động trên **cung tròn** quanh khớp vai. Tay dài 7 cm nâng góc α thì đầu tay lên cao thêm 7 × sin α. Lúc α nhỏ, tay nâng thêm vài độ là lên cao thấy rõ. Lúc gần thẳng đứng, nâng thêm nhiều độ mà hầu như không cao hơn.\n\nVì sao phải nâng chậm? Từ lúc công tắc đóng tới lúc động cơ dừng có một khoảng trễ. Quay càng nhanh thì trong khoảng đó tay ép vào hộp càng mạnh. Thang máy, máy in 3D, cửa cuốn đều dùng công tắc hành trình để biết đã chạm mốc.\n\nNói với học sinh: bạn vào phòng tối, giơ tay sờ dọc tường tìm công tắc đèn. Bạn không biết nó cao bao nhiêu, nhưng đụng tới là biết ngay.",
+  "deBai": "Nhà máy có **ba hộp đèn** treo bên phải hành lang, cách nhau **45 cm**. Hộp đầu tiên cách xe **45 cm**. Muốn bật đèn thì đẩy tay từ dưới lên **chạm đáy hộp**.\n\nMỗi lượt, các hộp treo **cao thấp khác nhau** nên không thể ghi sẵn góc nâng tay. May là đầu cánh tay có một **công tắc chạm**: nó bị nhấn đúng lúc tay đụng hộp.\n\nCánh tay là động cơ cổng **C**, góc **0 độ** là nằm ngang. Tay chỉ với tới hộp khi xe đứng ngang hộp và mũi xe quay về phía hộp. Hãy nâng tay **từ từ** (khoảng 30 %), chạm được là thôi đẩy ngay kẻo cong giá đèn. Nhớ cất tay về 0 độ trước khi xe đi tiếp.",
+  "nguyenLi": "Lệnh \"nâng tay tới 40 độ\" là làm theo **số nhớ sẵn**. Hộp thấp hơn thì tay đẩy cong giá, hộp cao hơn thì tay chưa tới. Cách kia là làm theo **phản hồi**: để cảm biến báo khi nào tới nơi. Tay tự tìm ra độ cao, dù hộp treo ở đâu.\n\nBên trong công tắc hành trình là hai lá kim loại. Bình thường chúng hở nhau, mạch **hở**, không có dòng điện. Con lăn bị đẩy vào thì hai lá chạm nhau, mạch **kín**, bộ điều khiển đọc được tín hiệu \"đang bị nhấn\".\n\nĐầu tay chuyển động trên **cung tròn** quanh khớp vai. Tay dài 7 cm nâng góc α thì đầu tay lên cao thêm 7 × sin α. Lúc α nhỏ, tay nâng thêm vài độ là lên cao thấy rõ. Lúc gần thẳng đứng, nâng thêm nhiều độ mà hầu như không cao hơn.\n\nVì sao phải nâng chậm? Từ lúc công tắc đóng tới lúc động cơ dừng có một khoảng trễ. Quay càng nhanh thì trong khoảng đó tay ép vào hộp càng mạnh. Thang máy, máy in 3D, cửa cuốn đều dùng công tắc hành trình để biết đã chạm mốc.\n\nNói với học sinh: bạn vào phòng tối, giơ tay sờ dọc tường tìm công tắc đèn. Bạn không biết nó cao bao nhiêu, nhưng đụng tới là biết ngay.",
   "mucTieu": [
     {
       "loai": "batDenBangTay",
@@ -652,14 +652,14 @@
     }
   ],
   "goiY": [
-    "Khối \"quay động cơ tới góc\" cần biết trước góc. Ở đây có biết không? Khối nào cho động cơ chạy mãi rồi bạn tự ra lệnh dừng?",
+    "Nhắm mắt, đưa tay từ dưới mặt bàn lên cho tới khi chạm bàn. Bạn có biết trước bàn cao bao nhiêu không? Điều gì bảo tay bạn dừng?",
     {
-      "noiDung": "**Chạy động cơ C ở 30 %**, **chờ đến khi** cảm biến chạm đang bị nhấn, **dừng động cơ C**. Rồi quay động cơ C tới góc 0.",
-      "moSauLanThu": 1
+      "noiDung": "Có hai cách ra lệnh cho tay: \"tới đúng góc này\" và \"cứ nâng, khi nào tôi bảo thì thôi\". Độ cao hộp mỗi lượt một khác, cách nào dùng được? Với cách đó, ai bảo tay thôi nâng? Sau khi đèn sáng, tay và xe phải trở lại thế nào để đi tiếp tới hộp sau?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "**Lặp lại 3 lần** { đi tới 45; quay phải 90; chạy động cơ C 30 %; chờ đến khi bị nhấn; dừng động cơ C; động cơ C tới 0; quay trái 90 }.",
-      "moSauLanThu": 2
+      "noiDung": "Tay cứ ép vào hộp? Từ lúc chạm tới lúc tay thôi đẩy, xe có đang bận việc khác không, và động cơ đã được bảo dừng chưa? Thử nâng chậm lại. Xe vướng giá đèn thì xem lúc xe quay đi, tay đã hạ hết chưa. Hộp thứ hai bị trượt thì xem xe có nhìn dọc hành lang như lúc đầu không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

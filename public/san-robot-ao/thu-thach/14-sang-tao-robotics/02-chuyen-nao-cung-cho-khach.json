@@ -640,8 +640,8 @@
       "diem": 30
     }
   ],
-  "deBai": "Bốn hành khách đang chờ ở bốn địa điểm, nhưng **không ai** đứng ở nơi mình muốn tới. Màu của khách cho biết nơi cần đến: **đỏ** cột 0, **xanh lá** cột 1, **xanh dương** cột 2, **vàng** cột 3.\n\nĐón khách ở hàng trên, trả khách ở **ô cùng màu** hàng dưới. Đúng nơi được **30 điểm**, nhầm nơi được **15 điểm**. Mỗi lần bấm Chạy, khách lại đổi chỗ.\n\nXăng có hạn! Muốn đủ 3 sao thì xe đi không quá **790 cm**. Hãy nghĩ xem: trả khách xong, xe nên đón ai tiếp theo?\n\n**Số đo**: các cột cách nhau **40 cm**. Hàng khách chờ và hàng ô trả khách đều cách lối đi **45 cm**. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Đi tới **21 cm** thì cảm biến đọc rõ màu, đi thêm **7 cm** thì khách nằm trong lồng.",
-  "nguyenLi": "**Đi theo vòng khép kín.** Trả khách ở cột nào thì cột đó cũng đang có người chờ, vậy đón luôn người đó. Người này lại dẫn xe tới cột kế tiếp. Sau bốn chuyến, xe trở về đúng cột ban đầu. Trong toán học, đó là một **chu trình** của phép hoán vị.\n\n**Vì sao tiết kiệm?** Nếu làm lần lượt cột 0, 1, 2, 3 thì sau mỗi lần trả khách, xe phải chạy **không tải** về cột kế tiếp. Đi theo chu trình thì mọi đoạn chạy ngang đều có khách. Ngoài đời, xe tải và máy bay chở hàng cũng cố có hàng cho **chiều về**.\n\n**Độ dời có dấu.** Từ cột *ô* tới cột *đích*, độ dời là 40 × (đích − ô). Số dương thì sang phải, số âm thì xe lùi sang trái. Mỗi chuyến xe quay 90° + 90° + 180° = **360°**, nên đầu chuyến nào cũng nhìn lên.\n\n**Quãng đường và độ dời khác nhau.** Sau bốn chuyến, tổng độ dời ngang bằng **0** vì xe về chỗ cũ, nhưng quãng đường thì không bằng 0.\n\nNói với học sinh: bốn bạn ngồi nhầm ghế của nhau. Bạn A đứng dậy tới ghế của mình thì bạn B đang ngồi đó phải đứng dậy tới ghế của B, cứ thế đến khi ai cũng đúng ghế.",
+  "deBai": "Bốn hành khách đang chờ ở bốn địa điểm, nhưng **không ai** đứng ở nơi mình muốn tới. Màu của khách cho biết nơi cần đến: **đỏ** cột 0, **xanh lá** cột 1, **xanh dương** cột 2, **vàng** cột 3.\n\nKhách chờ ở hàng **phía trên** màn hình, nơi trả là các **ô màu** ở hàng **phía dưới**, lối đi nằm giữa hai hàng. Xe xuất phát ở lối đi, ngay **cột 0** (cột ngoài cùng bên trái), mặt nhìn lên hàng khách. Mỗi chuyến chở một khách tới **ô cùng màu**. Đúng nơi được **30 điểm**, nhầm nơi được **15 điểm**. Mỗi lần bấm Chạy, khách lại đổi chỗ.\n\nXăng có hạn! Muốn đủ 3 sao thì xe đi không quá **790 cm**. Hãy nghĩ xem: trả khách xong, xe nên đón ai tiếp theo?\n\n**Số đo**: các cột cách nhau **40 cm**. Hàng khách chờ và hàng ô trả khách đều cách lối đi **45 cm**. Xe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Lồng úp từ trên xuống: **hạ** thì vật bị nhốt trong lồng và đi theo xe, **giơ** thì vật được thả ra. Đi tới **21 cm** thì cảm biến đọc rõ màu, đi thêm **7 cm** thì khách nằm trong lồng. Khối hỏi màu lúc mới lấy ra ghi sẵn màu đen, bấm vào tên màu để đổi.",
+  "nguyenLi": "**Đi theo vòng khép kín.** Mỗi khách chỉ tới một cột khác. Nối các mũi tên \"đang đứng ở đâu, muốn tới đâu\" lại thì được một vòng khép kín qua cả bốn cột. Trong toán học, đó là một **chu trình** của phép hoán vị.\n\n**Vì sao tiết kiệm?** Nếu làm lần lượt cột 0, 1, 2, 3 thì sau mỗi lần trả khách, xe phải chạy **không tải** về cột kế tiếp. Ngoài đời, xe tải và máy bay chở hàng cũng cố có hàng cho **chiều về**.\n\n**Độ dời có dấu.** Từ cột 1 sang cột 3 và từ cột 3 về cột 1 có cùng độ dài nhưng ngược chiều. Người ta ghi chiều bằng **dấu**: lấy số cột cuối trừ số cột đầu, ra số dương là sang phải, số âm là sang trái. Mỗi chuyến, tổng các góc quay phải là số nguyên vòng thì chuyến sau xe mới lại nhìn về hướng cũ.\n\n**Quãng đường và độ dời khác nhau.** Sau bốn chuyến, tổng độ dời ngang bằng **0** vì xe về chỗ cũ, nhưng quãng đường thì không bằng 0.\n\nNói với học sinh: bốn bạn ngồi nhầm ghế của nhau. Bạn A đứng dậy tới ghế của mình thì bạn B đang ngồi đó phải đứng dậy tới ghế của B, cứ thế đến khi ai cũng đúng ghế.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -681,16 +681,12 @@
   "goiY": [
     "Lấy bốn tờ giấy màu xếp lệch chỗ rồi chơi thử. Trả khách xong bạn đang đứng ở cột nào? Ở cột đó còn ai không?",
     {
-      "noiDung": "Đón khách: đi 21, đổi màu thành số vào biến **đích** (0, 1, 2, 3), đi 7, hạ lồng, lùi 28.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Trả khách: quay phải 90, đi **40 × (đích − ô)**, quay phải 90, đi 28, giơ lồng, lùi 28, quay phải 180.",
+      "noiDung": "Ở mỗi chuyến, robot phải biết hai điều: **mình đang ở cột nào** và **khách muốn tới cột nào**. Từ hai điều đó, làm sao biết phải đi ngang bao xa và về phía nào? Trả xong thì điều nào phải sửa lại?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Trả xong thì đặt **ô = đích**: xe đang ở cột đó và đón luôn người đang chờ. **Lặp 4 lần**, không cần quay lại cột cũ.",
-      "moSauLanThu": 3
+      "noiDung": "Chuyến đầu đúng mà chuyến sau sai: khách có còn trong lồng lúc xe chạy ngang không? Cuối chuyến, xe có đứng ở lối đi và nhìn lên hàng khách như lúc đầu không? Bảng biến có ghi đúng cột xe đang đứng không? Đủ bốn khách mà vượt 790 cm: tìm đoạn xe chạy ngang mà trong lồng trống không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 240,

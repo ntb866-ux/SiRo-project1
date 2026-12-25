@@ -121,8 +121,8 @@
     }
   ],
   "chuyenDongTheoXe": true,
-  "deBai": "Trên sân có vẽ một **đồ thị**: trục ngang là thời gian t (giây), trục đứng là vị trí s (cm) của robot trên làn chạy bên phải. Thang đo của đồ thị và của làn chạy **bằng nhau**.\n\nHãy cho robot chạy **đúng như đồ thị**. Khi robot bắt đầu lăn bánh, một khối cam chạy dọc đồ thị và một khối cam nữa chạy cạnh làn. Robot phải đi ngang hàng với nó suốt **13 giây**.\n\nĐồ thị có bốn đoạn. Với mỗi đoạn, hãy đọc: robot đi mấy xentimét, trong mấy giây, tới hay lùi? Dùng khối **chạy bánh trái … % bánh phải … %** và khối **chờ**. Với xe này, **1 %** cho tốc độ khoảng **0,58 cm/s**.",
-  "nguyenLi": "Trên đồ thị vị trí theo thời gian, **độ dốc là vận tốc**: v = Δs/Δt.\n\nĐoạn 1: 60 cm trong 4 s, v = **15 cm/s**. Đoạn 2: nằm ngang, Δs = 0 nên robot **đứng yên**, dù thời gian vẫn trôi. Đoạn 3 dốc hơn: 40 cm trong 2 s, v = **20 cm/s**. Đoạn 4 dốc xuống: −60 cm trong 4 s, v = **−15 cm/s**, dấu trừ nghĩa là chạy **lùi**.\n\nTốc độ xe tỉ lệ với phần trăm công suất, nên muốn 15 cm/s thì đặt 15 : 0,58 ≈ 26 %, muốn 20 cm/s thì đặt khoảng 34 %. Tại các chỗ gãy, đồ thị đòi vận tốc đổi ngay lập tức, nghĩa là gia tốc lớn vô hạn. Robot thật cần một thời gian ngắn để tăng tốc và hãm, nên luôn lệch một chút ở đó.\n\nNói với học sinh: đồ thị này không phải hình con đường. Robot chỉ chạy lên xuống trên một đường thẳng. Đồ thị là cuốn nhật kí ghi \"giây này đang ở đâu\": dốc đứng là đi nhanh, nằm ngang là đứng nghỉ, dốc xuống là quay về.",
+  "deBai": "Trên sân có vẽ một **đồ thị**: trục ngang là thời gian t (giây), trục đứng là vị trí s (cm) của robot trên làn chạy bên phải. Thang đo của đồ thị và của làn chạy **bằng nhau**.\n\nHãy cho robot chạy **đúng như đồ thị**. Khi robot bắt đầu lăn bánh, một khối cam chạy dọc đồ thị và một khối cam nữa chạy cạnh làn. Robot phải đi ngang hàng với nó suốt **13 giây**.\n\nĐồ thị có bốn đoạn. Với mỗi đoạn, hãy đọc: robot đi mấy xentimét, trong mấy giây, tới hay lùi? Dùng khối **chạy bánh trái … % bánh phải … %** và khối **đợi … giây**. Trong lúc đợi, hai bánh vẫn quay theo lệnh gần nhất. Với xe này, **1 %** cho tốc độ khoảng **0,58 cm/s**.",
+  "nguyenLi": "Trên đồ thị vị trí theo thời gian, **độ dốc là vận tốc**: v = Δs/Δt.\n\nĐoạn dốc lên: s tăng, robot chạy tới, dốc càng đứng thì chạy càng nhanh. Đoạn nằm ngang: Δs = 0 nên robot **đứng yên**, dù thời gian vẫn trôi. Đoạn dốc xuống: Δs âm nên vận tốc âm, nghĩa là chạy **lùi**.\n\nTốc độ xe tỉ lệ với phần trăm công suất, nên có vận tốc rồi thì suy ra được số phần trăm. Tại các chỗ gãy, đồ thị đòi vận tốc đổi ngay lập tức, nghĩa là gia tốc lớn vô hạn. Robot thật cần một thời gian ngắn để tăng tốc và hãm, nên luôn lệch một chút ở đó.\n\nNói với học sinh: đồ thị này không phải hình con đường. Robot chỉ chạy lên xuống trên một đường thẳng. Đồ thị là cuốn nhật kí ghi \"giây này đang ở đâu\": dốc đứng là đi nhanh, nằm ngang là đứng nghỉ, dốc xuống là quay về.",
   "mucTieu": [
     {
       "loai": "baoSatVat",
@@ -157,14 +157,14 @@
     }
   ],
   "goiY": [
-    "Lấy ngón tay di theo đồ thị từ trái sang phải và đếm giây. Lúc nào ngón tay đi ngang? Lúc đó robot làm gì?",
+    "Lấy ngón tay di theo đồ thị từ trái sang phải và đếm giây. Có lúc nào ngón tay không lên cũng không xuống? Lúc đó robot đang làm gì?",
     {
-      "noiDung": "Tính vận tốc từng đoạn bằng s chia t, rồi chia cho 0,58 để ra số phần trăm. Đoạn cuối dốc xuống nên số phần trăm là số âm.",
-      "moSauLanThu": 1
+      "noiDung": "Lập một bảng cho bốn đoạn: mấy giây, đi được mấy xentimét, tới hay lùi. Mỗi giây robot phải đi bao nhiêu xentimét? 1 % cho bao nhiêu xentimét mỗi giây, vậy cần mấy phần trăm?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 9 khối: chạy bánh 26 26, chờ 4 giây; dừng, chờ 3 giây; chạy bánh 34 34, chờ 2 giây; chạy bánh −26 −26, chờ 4 giây; dừng.",
-      "moSauLanThu": 2
+      "noiDung": "Nhìn khối cam chạy cạnh làn: robot bắt đầu tách khỏi nó ở giây thứ mấy? Giây đó thuộc đoạn nào của đồ thị? Chỉ sửa đoạn đó. Hay kẹt nhất là đoạn nằm ngang: robot vẫn trôi đi trong lúc đếm giờ vì chưa ai bảo hai bánh ngừng quay.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 40

@@ -66,7 +66,7 @@
       "receiveShadows": false
     }
   ],
-  "deBai": "Hai ô tô (đỏ và xanh) đỗ sát **lề phải** của sân. Giữa chúng có một **khe trống dài 26 cm**, xe mecanum của bạn dài gần 19 cm.\n\nHãy đưa xe vào khe và **đỗ dọc theo lề** như ô tô thật: mũi xe vẫn chỉ lên trên, thân xe nằm gọn giữa hai xe, không chạm xe nào và không chạm lề.\n\nÔ tô thường phải lùi tới lùi lui nhiều lần mới vào được khe hẹp. Xe bánh mecanum có cách khác: **đi ngang**.",
+  "deBai": "Hai ô tô (đỏ và xanh) đỗ sát **lề phải** của sân. Giữa chúng có một **khe trống dài 26 cm**, xe mecanum của bạn dài gần 19 cm.\n\nHãy đưa xe vào khe và **đỗ dọc theo lề** như ô tô thật: mũi xe vẫn chỉ lên trên, thân xe nằm gọn giữa hai xe, không chạm xe nào và không chạm lề.\n\nÔ tô thường phải lùi tới lùi lui nhiều lần mới vào được khe hẹp. Xe bánh mecanum có cách khác: **đi ngang**. Mỗi ô vuông trên sân có cạnh **25 cm**, bạn dùng để ước lượng quãng đường. Khe nằm ở phía trên, bên phải chỗ xe xuất phát.",
   "nguyenLi": "**Vì sao bánh mecanum đi ngang được?** Mỗi bánh mecanum có các con lăn nhỏ đặt chéo 45° quanh vành. Con lăn quay tự do quanh trục của nó, nên mặt sàn chỉ đẩy được bánh theo **dọc trục con lăn**, tức là theo phương chéo 45°. Mỗi bánh vì thế đẩy xe theo một hướng chéo, gồm một phần \"tới hoặc lùi\" và một phần \"sang ngang\".\n\nKhi đi ngang sang phải, bánh A (sau trái) và D (trước phải) quay tới, bánh B (sau phải) và C (trước trái) quay lùi. Phần \"tới\" của A, D và phần \"lùi\" của B, C bằng nhau, ngược chiều nên **triệt tiêu nhau**; phần \"sang phải\" của cả bốn bánh cùng chiều nên **cộng lại**. Hợp lực chỉ còn hướng sang phải: đó là **tổng hợp lực** theo quy tắc hình bình hành. Các lực lại đặt đối xứng quanh tâm xe nên không làm xe quay.\n\nNói với học sinh: bốn bạn cùng đẩy một cái bàn theo bốn hướng chéo. Hai bạn đẩy chéo lên, hai bạn đẩy chéo xuống, phần lên và phần xuống \"cãi nhau\" hết, chỉ còn phần sang ngang, nên bàn trượt ngang.",
   "mucTieu": [
     {
@@ -104,14 +104,14 @@
     }
   ],
   "goiY": [
-    "Trước hết đi thẳng lên cho tới khi xe nằm ngang hàng với khe. Mỗi ô lưới là 25 cm, đếm ô để tính quãng đường.",
+    "Đứng cạnh một dãy bàn có một chỗ trống, mặt nhìn thẳng dọc theo dãy bàn. Làm sao vào chỗ trống mà không xoay người? Bạn bắt đầu bước ngang khi vai đang ở chỗ nào?",
     {
-      "noiDung": "Xe xuất phát ở x = 40, khe ở sát lề x = 100. Xe rộng gần 14 cm, muốn mép phải cách lề 2 cm thì tâm xe ở x = 91. Dùng khối **đi ngang sang phải … cm** trong nhóm Di chuyển.",
-      "moSauLanThu": 1
+      "noiDung": "Xe phải tới đúng một vị trí rồi mới chui vào khe được. Ở đó, giữa thân xe phải ngang với chỗ nào của khe? Nếu bước sang phải trước rồi mới chạy lên thì vướng gì? Đếm ô vuông trên sân để ước lượng: từ chỗ xe tới vị trí đó xa chừng nào, rồi từ đó vào khe xa chừng nào?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 2 khối: **đi tới 78 cm**, rồi **đi ngang sang phải 51 cm**.",
-      "moSauLanThu": 2
+      "noiDung": "Nhìn chỗ xe dừng: nó thấp hơn khe, cao hơn khe hay ngang khe? Thấp hay cao thì sửa đoạn đi tới trước, đừng đụng đến đoạn đi ngang. Ngang khe rồi mà chưa vào thì mới sửa đoạn đi ngang. Khe dài hơn xe chừng 7 cm, nghĩa là mỗi đầu chỉ thừa khoảng 3 cm, nên mỗi lần sửa vài xentimét thôi. Vào được khe rồi mới lo chuyện sát lề.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

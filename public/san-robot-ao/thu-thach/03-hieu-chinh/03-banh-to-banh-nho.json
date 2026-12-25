@@ -39,8 +39,8 @@
     "thoiGian",
     "tocDo"
   ],
-  "deBai": "Cùng một chiếc xe, cùng hai motor, lắp được **bánh to** hoặc **bánh nhỏ**. Vạch đích cách xe **60 cm**.\n\nVới **từng cỡ bánh** (bấm nút ở mục \"Chọn robot\" để đổi):\n1. Chạy chương trình mở sẵn (quay bánh 1 vòng), đọc bảng số đo để biết chu vi bánh.\n2. Tính số vòng cần quay rồi cho robot dừng đúng vạch đích.\n\nGhi lại kết quả: cùng 1 vòng bánh, robot nào đi xa hơn? Ở cùng tốc độ quay, robot nào chạy nhanh hơn?",
-  "nguyenLi": "Mỗi vòng bánh xe đi được một chu vi C = π × d, nên **bánh to đi xa hơn sau mỗi vòng**. Bánh quay với tốc độ góc ω (vòng/giây) thì xe đi với tốc độ **v = ω × C = ω × 2πr**, thường viết gọn là **v = ω × r** (ω đo bằng radian/giây). Cùng một motor, cùng ω, bánh có bán kính r gấp đôi thì xe chạy nhanh gấp đôi.\n\nĐổi lại, bánh to khó dừng đúng chỗ hơn: sai 0,1 vòng là sai 3 cm, trong khi bánh nhỏ chỉ sai 1,5 cm. Đó là lí do xe đua dùng bánh to, còn robot cần chính xác thì hay dùng bánh nhỏ (hoặc bộ giảm tốc).\n\nNói với học sinh: bạn đạp xe đạp trẻ con và xe đạp người lớn cùng một nhịp chân, xe bánh to đi nhanh hơn hẳn.",
+  "deBai": "Cùng một chiếc xe, cùng hai motor, lắp được **bánh to** hoặc **bánh nhỏ**. Vạch đích cách xe **60 cm**.\n\nVới **từng cỡ bánh** (bấm nút ở mục \"Chọn robot\" để đổi):\n1. Cho bánh quay đúng 1 vòng, đọc bảng số đo để biết chu vi bánh. Đổi bánh rồi thì phải đo lại.\n2. Tính số vòng cần quay rồi cho robot dừng đúng vạch đích.\n\nGhi số đo của cả hai xe vào vở rồi so sánh: cùng 1 vòng bánh, robot nào đi xa hơn? Ở cùng tốc độ quay, robot nào chạy nhanh hơn?",
+  "nguyenLi": "Mỗi vòng bánh xe đi được một chu vi C = π × d, nên **bánh to đi xa hơn sau mỗi vòng**. Bánh quay với tốc độ góc ω (vòng/giây) thì xe đi với tốc độ **v = ω × C = ω × 2πr**, thường viết gọn là **v = ω × r** (ω đo bằng radian/giây). Cùng một motor, cùng ω, bánh có bán kính r gấp đôi thì xe chạy nhanh gấp đôi.\n\nĐổi lại, bánh to khó dừng đúng chỗ hơn: cùng quay lố 0,1 vòng, bánh to đi lố xa gấp đôi bánh nhỏ. Đó là lí do xe đua dùng bánh to, còn robot cần chính xác thì hay dùng bánh nhỏ (hoặc bộ giảm tốc).\n\nNói với học sinh: bạn đạp xe đạp trẻ con và xe đạp người lớn cùng một nhịp chân, xe bánh to đi nhanh hơn hẳn.",
   "mucTieu": [
     {
       "loai": "diDuoc",
@@ -90,14 +90,14 @@
     }
   ],
   "goiY": [
-    "Chạy 1 vòng với mỗi robot và ghi lại số \"Đi tới được\". Đó là chu vi bánh của robot đó.",
+    "Lấy hai cái nắp tròn, một to một nhỏ, lăn mỗi cái đúng một vòng trên bàn. Cái nào đi xa hơn? Muốn hai cái đi xa bằng nhau thì cái nào phải lăn nhiều vòng hơn?",
     {
-      "noiDung": "Bánh to: 1 vòng đi 30 cm. Bánh nhỏ: 1 vòng đi 15 cm. 60 cm bằng mấy lần mỗi số đó?",
-      "moSauLanThu": 1
+      "noiDung": "Với cỡ bánh đang lắp, một vòng đưa xe đi bao xa? Quãng 60 cm chứa mấy đoạn như vậy? Đổi sang bánh kia thì con số nào vẫn giữ nguyên, con số nào phải đo lại?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: robot bánh to quay **2 vòng** (60 ÷ 30), robot bánh nhỏ quay **4 vòng** (60 ÷ 15). Nhớ đổi robot rồi sửa số vòng, chạy cả hai lần.",
-      "moSauLanThu": 3
+      "noiDung": "Xe bánh này dừng đúng vạch mà đổi bánh thì sai hẳn? Có thể bạn đang dùng số vòng của bánh cũ. Nhìn bảng số đo: xe đi được bao nhiêu xentimét sau bấy nhiêu vòng? Chia hai số đó cho nhau rồi so với số bạn ghi trong vở.",
+      "moSauLanThu": 4
     }
   ],
   "maBatDau": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"when_started\" x=\"60\" y=\"40\" deletable=\"false\"><data>Main</data><next><block type=\"sra_quay_banh\"><field name=\"DON_VI\">VONG</field><value name=\"TRAI\"><shadow type=\"math_number\"><field name=\"NUM\">1</field></shadow></value><value name=\"PHAI\"><shadow type=\"math_number\"><field name=\"NUM\">1</field></shadow></value></block></next></block></xml>",

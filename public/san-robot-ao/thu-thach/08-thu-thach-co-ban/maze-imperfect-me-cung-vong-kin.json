@@ -45,8 +45,8 @@
     "mauTuong": "#8D6E63"
   },
   "ketThucKhiVao": "loiRa",
-  "deBai": "Robot bị thả vào **giữa** mê cung 5 × 5 ô, mỗi ô **40 cm**, mặt hướng **lên trên**. **Lối ra** (ô xanh) ở góc trên bên phải. Mỗi lần bấm Chạy, mê cung đổi khác.\n\nMê cung này có **vòng kín**. Nếu bạn dùng lại quy tắc bàn tay phải của bài trước, robot sẽ đi vòng quanh một cụm tường **mãi mãi**. Bạn hãy thử một lần để thấy.\n\nHãy sửa chương trình để robot nhận ra mình đang đi vòng và thoát ra. Cần thêm **một biến** để nhớ tổng góc đã quay.",
-  "nguyenLi": "Quy tắc bàn tay phải chỉ chắc chắn đúng khi bức tường bạn đang men theo nối liền với tường bao. Ở đây robot bắt đầu cạnh một **cụm tường rời**, giống hòn đảo giữa hồ: men theo bờ đảo thì chỉ đi vòng quanh đảo.\n\n**Thuật toán Pledge** dùng một biến ghi **tổng góc đã quay** t: quay phải thì cộng 90, quay trái thì trừ 90. Khi t = 0, robot đang nhìn đúng hướng ban đầu nên cứ đi thẳng, không cần men tường. Gặp tường thì quay trái và bắt đầu men tường. Khi nào t trở về 0 thì **rời tường** đi thẳng tiếp. Đi trọn một vòng quanh đảo thì tổng góc quay là ±360° chứ không phải 0, nên robot không nhầm vòng kín với đường thẳng.\n\nNhờ vậy robot luôn thoát khỏi mọi hòn đảo và tới được tường bao. Từ đó nó men theo tường bao, và lối ra nằm sát tường bao nên thế nào cũng gặp.\n\nNói với học sinh: bạn đi lạc trong rừng và có la bàn. Bạn quyết định luôn đi về hướng Bắc. Gặp hồ thì men theo bờ hồ, nhưng cứ khi nào quay lại đúng hướng Bắc mà phía trước trống thì đi tiếp, không ở lại quanh hồ nữa.",
+  "deBai": "Robot bị thả vào **giữa** mê cung 5 × 5 ô, mỗi ô **40 cm**, mặt hướng **lên trên**. **Lối ra** (ô xanh) ở góc trên bên phải. Mỗi lần bấm Chạy, mê cung đổi khác.\n\nMê cung này có **vòng kín**. Nếu bạn dùng lại quy tắc \"tay phải luôn chạm tường\" của bài **Mê cung ngẫu nhiên**, robot sẽ đi vòng quanh một cụm tường **mãi mãi**. Bạn hãy thử một lần để thấy.\n\nHãy sửa chương trình để robot nhận ra mình đang đi vòng và thoát ra. Cần thêm **một biến** (nhóm **Biến**) để nhớ tổng góc đã quay. Robot chạm vào ô lối ra là lượt chạy tự kết thúc.",
+  "nguyenLi": "Quy tắc bàn tay phải chỉ chắc chắn đúng khi bức tường bạn đang men theo nối liền với tường bao. Ở đây robot bắt đầu cạnh một **cụm tường rời**, giống hòn đảo giữa hồ: men theo bờ đảo thì chỉ đi vòng quanh đảo.\n\n**Thuật toán Pledge** nhớ **tổng góc đã quay**, trong đó quay phải và quay trái mang dấu ngược nhau. Tổng đó cho biết robot đang nhìn đúng hướng ban đầu hay không, và đã quấn quanh đảo bao nhiêu. Đi trọn một vòng quanh đảo thì tổng là ±360° chứ không phải 0, dù mũi robot lại chỉ về hướng cũ. Nhờ vậy robot phân biệt được \"đã thật sự thoát\" với \"vừa đi hết một vòng\", điều mà chỉ nhìn hướng thì không biết.\n\nRời được mọi hòn đảo thì robot tới tường bao. Lối ra nằm sát tường bao nên thế nào cũng gặp.\n\nNói với học sinh: bạn đi lạc trong rừng, chọn một hướng rồi cứ đi. Gặp hồ thì men theo bờ, nhưng phải nhớ mình đã xoay bao nhiêu để biết lúc nào được bỏ bờ hồ mà đi tiếp.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -77,14 +77,14 @@
     }
   ],
   "goiY": [
-    "Chạy thử quy tắc bàn tay phải và nhìn đường đi. Robot quay phải nhiều hơn hay quay trái nhiều hơn sau mỗi vòng?",
+    "Quấn một sợi chỉ quanh cái cốc trọn một vòng: đầu chỉ lại chỉ về hướng cũ, nhưng sợi chỉ thì đã quấn. Robot đi một vòng quanh cụm tường thì cái gì giống lúc đầu, cái gì khác lúc đầu?",
     {
-      "noiDung": "Tạo biến **t** bằng 0. Mỗi lần quay phải thì tăng t thêm 90, mỗi lần quay trái thì tăng t thêm −90. Chỉ quay phải để thử khi **t khác 0**.",
-      "moSauLanThu": 1
+      "noiDung": "Robot cần một \"sổ ghi\": mỗi lần xoay thì ghi thêm vào, xoay bên này và xoay bên kia phải ghi ngược dấu nhau. Đọc sổ, robot biết khi nào đang **tự do đi theo hướng ban đầu** và khi nào đang **men tường**. Hai lúc đó, robot cư xử khác nhau ở chỗ nào?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 9 khối: đặt t = 0; **lặp mãi** { **nếu** t ≠ 0 { quay phải 90; tăng t 90 }; **lặp cho đến khi** khoảng cách > 25 { quay trái 90; tăng t −90 }; đi tới 40 }.",
-      "moSauLanThu": 2
+      "noiDung": "Robot vẫn đi vòng? Mở bảng theo dõi biến và nhìn con số trong sổ: có lần xoay nào mà sổ không đổi không, kể cả những lần xoay để dò tường? Nếu sổ ghi đủ thì xem lại: lúc sổ báo \"đang nhìn hướng ban đầu\", robot có còn đi tìm tường để men không?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 600

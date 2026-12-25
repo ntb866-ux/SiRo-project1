@@ -130,8 +130,8 @@
       "mau": "lam"
     }
   },
-  "deBai": "Con đường là một **vòng vuông**, tâm hai góc kề nhau cách nhau **50 cm**, treo trên vực. Robot đứng ở góc dưới bên trái, mặt hướng **lên trên**. Ba góc còn lại, mỗi góc có một **đồng xu**.\n\nNhặt đủ **ba đồng xu** mà không rơi xuống vực: robot đi vào giữa góc là nhặt được xu. Sau đó quay **về ô xuất phát** (ô lam) để lấy thêm sao.",
-  "nguyenLi": "Đi hết một vòng kín rồi trở về đúng hướng ban đầu thì tổng các góc quay luôn bằng **360°**. Hình vuông có 4 góc như nhau nên mỗi góc quay 360° : 4 = **90°**. Với đa giác đều n cạnh, mỗi góc robot phải quay 360° : n.\n\nVì 4 cạnh dài bằng nhau và 4 góc quay bằng nhau, cả vòng là 4 lần lặp của cặp lệnh \"đi 50 cm, quay phải 90°\". Sai số góc cũng lặp theo: mỗi góc quay thiếu 2° thì sau 4 góc robot lệch 8°, nên xe dùng con quay để quay chính xác.\n\nNói với học sinh: đi vòng quanh sân trường hình vuông, tới góc nào bạn cũng làm y như nhau: rẽ phải rồi đi hết cạnh. Đi đủ bốn cạnh là về chỗ cũ.",
+  "deBai": "Con đường là một **vòng vuông**, tâm hai góc kề nhau cách nhau **50 cm**, treo trên vực. Số ghi sẵn trong khối lệnh chỉ là số mẫu, chưa chắc hợp với sân này. Robot đứng ở góc dưới bên trái, mặt hướng **lên trên**. Ba góc còn lại, mỗi góc có một **đồng xu**.\n\nNhặt đủ **ba đồng xu** mà không rơi xuống vực: robot đi vào giữa góc là nhặt được xu. Sau đó quay **về ô xuất phát** (ô lam) để lấy thêm sao.",
+  "nguyenLi": "Đi hết một vòng kín rồi trở về đúng hướng ban đầu thì tổng các góc quay luôn bằng **360°**. Vòng có các góc như nhau thì mỗi góc quay một phần bằng nhau của 360°: đa giác đều n cạnh thì mỗi góc robot quay 360° : n.\n\nCạnh nào cũng dài bằng nhau, góc nào cũng quay như nhau, nên cả vòng là một nhóm động tác làm đi làm lại. Sai số góc cũng lặp theo: mỗi góc quay thiếu 2° thì sau 4 góc robot lệch 8°, nên xe dùng con quay để quay chính xác.\n\nNói với học sinh: đi vòng quanh sân trường hình vuông, tới góc nào bạn cũng làm y như nhau.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -176,14 +176,14 @@
     }
   ],
   "goiY": [
-    "Robot làm gì ở cạnh thứ nhất? Ở cạnh thứ hai robot có làm khác đi không?",
+    "Robot làm gì ở cạnh thứ nhất? Sang cạnh thứ hai nó có phải làm khác đi không?",
     {
-      "noiDung": "Mỗi cạnh gồm hai lệnh: **đi tới 50 cm**, **quay phải 90 độ**. Muốn về lại chỗ cũ thì phải đi mấy cạnh?",
-      "moSauLanThu": 1
+      "noiDung": "Dạy robot đi trọn **một cạnh** và chuẩn bị sẵn sàng cho cạnh kế tiếp: lúc đó nó đứng ở đâu, mũi chỉ về đâu? Nhặt đủ xu thì đi mấy cạnh, còn muốn về tới ô lam thì đi mấy cạnh?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 3 khối: **lặp lại 4 lần** { đi tới 50 cm, quay phải 90 độ }. Nếu chỉ lặp 3 lần, robot nhặt đủ xu nhưng dừng ở góc cuối.",
-      "moSauLanThu": 2
+      "noiDung": "Robot rẽ vào giữa rồi rơi xuống lỗ? Nó quay khi chưa tới góc: so quãng đường bạn ra lệnh với khoảng cách giữa tâm hai góc trong đề. Đổi số lần lặp không cứu được nếu mỗi cạnh vẫn ngắn.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

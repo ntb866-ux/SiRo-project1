@@ -58,8 +58,8 @@
     "doSangPhai"
   ],
   "nguong": 50,
-  "deBai": "Đường này có **góc vuông** và **khúc cua hẹp**. Robot dò đường có **ba cảm biến màu** cạnh nhau: trái, giữa, phải (cách nhau 3 cm). Hãy cho robot đi hết đường tới **ô đích xanh lá** rồi dừng.\n\nThử trước: chương trình một cảm biến của bài 4 có qua được góc vuông không? Sau đó dùng thêm cảm biến trái và phải.",
-  "nguyenLi": "Một cảm biến chỉ biết \"đang trên đen hay trắng\", không biết vạch nằm **bên nào**. Ở góc vuông, vạch rẽ ngoặt mà cảm biến đã đi quá: robot mất vạch. Ba cảm biến đặt cạnh nhau cho biết **vị trí** của vạch: giữa thấy đen thì đi thẳng, trái thấy đen thì vạch lệch sang trái nên quay trái, phải thấy đen thì quay phải. Khoảng cách 3 cm được chọn để không có \"vùng mù\": vạch rộng 2 cm, mỗi cảm biến nhìn một vòng tròn rộng khoảng 2,6 cm, nên lúc nào ít nhất một cảm biến cũng thấy vạch (thử nghiệm của dự án: cách 6 cm trở lên thì robot hay mất vạch ở khúc cua gắt).\n\nNói với học sinh: một mắt nhắm lại thì khó biết đồ vật ở bên nào, hai ba \"mắt\" thì robot biết vạch đang chạy sang trái hay sang phải.",
+  "deBai": "Đường này có **góc vuông** và **khúc cua hẹp**. Robot có **ba mắt dò line** cạnh nhau dưới gầm: trái, giữa, phải (cách nhau 3 cm). Cả ba dùng chung một khối: bấm vào ô trên khối để chọn mắt **trái**, **giữa** hay **phải**. Hãy cho robot đi hết đường tới **ô đích xanh lá** rồi dừng.\n\nThử trước: nếu chỉ dùng một mắt như bài **Dò đường bằng 1 cảm biến** thì xe có qua được góc vuông không? Sau đó dùng thêm mắt trái và mắt phải.\n\nMắt dò line không biết màu, nhưng ô xanh lá cho số đo **nằm giữa** số của nền trắng và số của vạch đen. Nhìn bảng số đo lúc xe vào ô đích để tìm dấu hiệu dừng.",
+  "nguyenLi": "Một cảm biến chỉ biết \"đang trên đen hay trắng\", không biết vạch nằm **bên nào**. Ở góc vuông, vạch rẽ ngoặt mà cảm biến đã đi quá: robot mất vạch. Ba mắt đặt cạnh nhau cho biết **vị trí** của vạch: mắt nào thấy đen thì vạch đang nằm ngay dưới mắt đó. Khoảng cách 3 cm được chọn để không có \"vùng mù\": vạch rộng 2 cm, mỗi cảm biến nhìn một vòng tròn rộng khoảng 2,6 cm, nên lúc nào ít nhất một cảm biến cũng thấy vạch (thử nghiệm của dự án: cách 6 cm trở lên thì robot hay mất vạch ở khúc cua gắt).\n\nNói với học sinh: một mắt nhắm lại thì khó biết đồ vật ở bên nào, hai ba \"mắt\" thì robot biết vạch đang chạy sang trái hay sang phải.",
   "dauDich": {"x": 80, "y": -22, "rong": 24, "dai": 24},
   "mucTieu": [
     {
@@ -84,7 +84,7 @@
       "moTa": "Đi hết đường cua gắt và dừng ở ô đích"
     },
     {
-      "moTa": "Dùng cả 3 cảm biến màu",
+      "moTa": "Dùng cả 3 mắt dò line",
       "dieuKien": [
         {
           "loai": "dungCamBien",
@@ -103,14 +103,14 @@
     }
   ],
   "goiY": [
-    "Có ba trường hợp: vạch ở giữa, vạch lệch trái, vạch lệch phải. Mỗi trường hợp robot nên làm gì?",
+    "Đặt ba ngón tay cạnh nhau lên một đường kẻ đen, ngón giữa nằm trên đường. Trượt tay dọc theo đường tới chỗ đường gập góc vuông: ngón nào chạm đường kẻ? Bàn tay phải xoay về phía nào để ngón giữa trở lại đường?",
     {
-      "noiDung": "Dùng khối **nếu … thì … không thì** lồng nhau: nếu cảm biến **trái** thấy đen thì quay trái tại chỗ (chạy bánh trái -20 % bánh phải 40 %), không thì nếu cảm biến **phải** thấy đen thì quay phải, không thì đi thẳng.",
-      "moSauLanThu": 1
+      "noiDung": "Mỗi lúc, vạch chỉ có thể nằm dưới mắt trái, mắt giữa, mắt phải, hoặc lọt ra ngoài cả ba. Lập bảng bốn dòng ra giấy, mỗi dòng ghi xe nên làm gì. Robot tra bảng này mấy lần trong suốt chuyến đi? Dòng \"cả ba đều trắng\" thường xảy ra ở giữa khúc cua: lúc đó xe nên đổi ý hay cứ làm tiếp việc đang làm?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **lặp cho đến khi** < cảm biến giữa thấy xanh lá > { **nếu** độ sáng cảm biến trái < 50 **thì** chạy bánh trái -20 % phải 40 % **không thì** { **nếu** độ sáng cảm biến phải < 50 **thì** chạy bánh trái 40 % phải -20 % **không thì** chạy bánh trái 35 % phải 35 % } }, rồi **dừng lại**.",
-      "moSauLanThu": 2
+      "noiDung": "**Xe đi một đoạn rồi đứng yên:** chương trình mới tra bảng một lần. **Mất vạch ở góc vuông:** xem lúc mất vạch xe đang quay hay đang lao thẳng, quay chậm lại một chút. **Không dừng ở ô xanh, hoặc dừng nhầm giữa đường:** cho xe đứng trong ô đích, chép ba số đo ra giấy rồi so với lúc đi trên vạch và lúc ở nền trắng. Trên đường, có lúc nào mắt trái và mắt phải **cùng một lúc** cho số giống như ở ô đích không? **Xe đứng đúng chỗ mà vẫn 0 sao:** cho bánh xe đứng lại chưa phải là hết chương trình, tìm phần nào vẫn quay vòng mãi sau khi xe đã đứng.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

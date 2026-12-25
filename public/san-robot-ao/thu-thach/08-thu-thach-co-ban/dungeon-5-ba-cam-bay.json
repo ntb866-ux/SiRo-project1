@@ -378,8 +378,8 @@
       "an": true
     }
   },
-  "deBai": "Căn hầm này gộp cả ba cạm bẫy bạn đã gặp. Mỗi phiến đá rộng **25 cm**, robot bắt đầu với mặt hướng **lên trên**, cửa ra là **ô xanh** ở góc trên bên trái.\n\n**Ô nứt** ngay trước mặt sẽ sập khi robot bước vào, nên không đi đường tắt được.\n\n**Cổng sắt** chặn đường vòng. Cổng chỉ mở khi robot vào **ô vàng**.\n\n**Quái vật ma** cứ **6 giây** lại lao xuống chắn hành lang trên cùng một lần. Mỗi lần bấm Chạy nó ở một chỗ khác trong lượt tuần tra, nên hãy dùng cảm biến khoảng cách.\n\nĐưa robot tới ô xanh mà không rơi và không đụng quái vật.",
-  "nguyenLi": "Bài toán lớn được **chia nhỏ** thành ba bài toán con, mỗi bài đã có lời giải: chọn đường tránh ô sập, kích hoạt công tắc trước khi qua cổng, và chờ đúng lúc quái vật vừa rời đi. Điều cần để ý là **thứ tự** và **chỗ nối** giữa các phần: phần sau bắt đầu đúng ở vị trí và hướng mà phần trước để lại.\n\nQuái vật chuyển động **tuần hoàn** với chu kì 6 s, hành lang bị chắn khoảng 2 s và trống khoảng 4 s. Robot cần khoảng 3 s để băng qua. Vì vậy phải bắt đúng thời điểm trạng thái đổi từ \"bị chắn\" sang \"trống\": chờ thấy quái vật, rồi chờ nó đi khỏi.\n\nNói với học sinh: nấu một bữa cơm là nhiều món nhỏ ghép lại. Bạn làm xong và nếm thử từng món rồi mới dọn lên, chứ không đợi xong hết mới biết món nào hỏng.",
+  "deBai": "Căn hầm này gộp cả ba cạm bẫy bạn đã gặp. Mỗi phiến đá rộng **25 cm**, robot bắt đầu với mặt hướng **lên trên**, cửa ra là **ô xanh** ở góc trên bên trái.\n\n**Ô nứt** nằm trên lối tắt, cách robot hai phiến về phía trước. Robot bước vào là nó sập, nên phải rẽ trước khi tới đó.\n\n**Cổng sắt** chặn đường vòng. Cổng chỉ mở khi robot vào **ô vàng**.\n\n**Quái vật ma** cứ **6 giây** lại lao xuống chắn hành lang trên cùng một lần. Mỗi lần bấm Chạy nó ở một chỗ khác trong lượt tuần tra, nên hãy dùng cảm biến khoảng cách.\n\nĐưa robot tới ô xanh mà không rơi và không đụng quái vật.",
+  "nguyenLi": "Bài toán lớn được **chia nhỏ** thành ba bài toán con, mỗi bài đã gặp riêng: chọn đường tránh ô sập, kích hoạt công tắc trước khi qua cổng, và chọn đúng lúc để băng qua chỗ quái vật tuần tra. Điều cần để ý là **thứ tự** và **chỗ nối** giữa các phần: phần sau bắt đầu đúng ở vị trí và hướng mà phần trước để lại.\n\nQuái vật chuyển động **tuần hoàn** với chu kì 6 s, hành lang bị chắn khoảng 2 s và trống khoảng 4 s. Robot cần khoảng 3 s để băng qua, nên chỉ vừa kịp khi xuất phát ở đầu khoảng trống.\n\nNói với học sinh: nấu một bữa cơm là nhiều món nhỏ ghép lại. Bạn làm xong và nếm thử từng món rồi mới dọn lên, chứ không đợi xong hết mới biết món nào hỏng.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -415,14 +415,14 @@
     }
   ],
   "goiY": [
-    "Chia đường đi thành ba chặng: tới ô vàng, quay lại qua cổng, băng qua hành lang của quái vật. Viết và chạy thử từng chặng.",
+    "Vẽ căn hầm ra giấy và đánh dấu ba cạm bẫy. Robot phải gặp cạm bẫy nào trước, cạm bẫy nào sau? Vì sao không đổi thứ tự được?",
     {
-      "noiDung": "Tới ô vàng: đi 25, phải, đi 75, trái, đi 25, phải, đi 25. Từ ô vàng **đi lùi 50 cm** thì qua cổng mà không cần quay đầu.",
-      "moSauLanThu": 1
+      "noiDung": "Làm từng chặng, chạy đúng rồi mới nối chặng sau: tới ô vàng, quay lại qua cổng, rồi băng qua hành lang của quái vật. Ở chặng đầu, đường vòng đổi hướng mấy lần, mỗi đoạn mấy phiến? Cuối mỗi chặng, ghi lại robot đứng ở phiến nào và mũi chỉ về đâu. Muốn cảm biến thấy quái vật thì mũi xe phải nhìn về đâu?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Sau khi lùi: quay trái, đi 25, quay trái. Lúc này robot nhìn dọc hành lang. **Chờ đến khi** khoảng cách < 25, **chờ đến khi** khoảng cách > 25, rồi đi 75. Cả bài là 14 khối.",
-      "moSauLanThu": 2
+      "noiDung": "Tìm chặng hỏng đầu tiên, đừng sửa chặng sau vội. Rơi trên đường tới ô vàng: đếm lại số phiến của từng đoạn. Đụng quái vật: nhìn xem lúc robot lên đường, quái vật vừa rời đi hay sắp quay lại, và nhớ lại cách bạn đã qua mặt nó ở bài Lách qua quái vật tuần tra.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90
