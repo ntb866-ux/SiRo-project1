@@ -332,8 +332,8 @@
       "an": true
     }
   },
-  "deBai": "Robot giao hàng tới một trong **tám nhà** đánh số **0 đến 7**. Số nhà được ghi bằng **ba ô mật mã** trên đường: ô **đen** là số **1**, ô **trắng** là số **0**. Đây là một số **nhị phân**, chữ số hàng cao đọc trước.\n\nBa ô cách nhau **25 cm**, ô đầu cách robot **25 cm**. Đường ngang cách ô cuối **27 cm**. Nhà số 0 nằm ngay đầu đường ngang, mỗi nhà sau cách nhà trước **25 cm**.\n\nMỗi lần bấm Chạy, mật mã đổi khác. Robot phải tự đọc, tự đổi ra số và dừng **trước đúng nhà**.\n\nVí dụ: đen, trắng, đen là 101 trong hệ nhị phân, bằng 4 + 0 + 1 = **5**.",
-  "nguyenLi": "Hệ thập phân dùng mười chữ số, mỗi hàng gấp 10 lần hàng bên phải. Hệ **nhị phân** chỉ dùng 0 và 1, mỗi hàng gấp **2** lần hàng bên phải: 4, 2, 1. Ba chữ số nhị phân (3 **bit**) viết được 2 × 2 × 2 = **8** số, từ 0 đến 7.\n\nMáy tính dùng nhị phân vì trong mạch điện dễ phân biệt hai trạng thái: có điện áp hay không. Mã vạch và đĩa CD cũng vậy, cảm biến chỉ cần biết ánh sáng phản xạ **nhiều** hay **ít**. Ở bài này, ô trắng phản xạ hầu hết ánh sáng, ô đen hấp thụ hầu hết.\n\nKhi các chữ số đến **lần lượt**, có một cách đổi rất gọn: mỗi lần đọc thêm một chữ số thì **nhân số đang có với 2** rồi cộng chữ số mới. Với 101: 0 → 0 × 2 + 1 = 1 → 1 × 2 + 0 = 2 → 2 × 2 + 1 = 5.\n\nNói với học sinh: bạn có ba tờ tiền giấy mệnh giá 4 đồng, 2 đồng và 1 đồng. Ô đen là lấy tờ đó, ô trắng là bỏ qua. Cộng lại sẽ ra số nhà, và số nào từ 0 đến 7 cũng ghép được.",
+  "deBai": "Robot giao hàng tới một trong **tám nhà** đánh số **0 đến 7**. Số nhà được ghi bằng **ba ô mật mã** trên đường: ô **đen** là số **1**, ô **trắng** là số **0**. Đây là một số **nhị phân**, chữ số hàng cao đọc trước.\n\nBa ô cách nhau **25 cm**, ô đầu cách robot **25 cm**. Đường ngang cách ô cuối **27 cm**. Tới đường ngang, robot rẽ **phải** vào phố. Nhà số 0 nằm ngay **chỗ rẽ**, mỗi nhà sau cách nhà trước **25 cm**.\n\nMỗi lần bấm Chạy, mật mã đổi khác. Robot phải tự đọc, tự đổi ra số và dừng **trước đúng nhà**. Không có khối nào đổi sẵn: bạn dùng một **biến** và phép tính để robot tự cộng dồn ra số nhà.\n\nVí dụ: đen, trắng, đen là 101 trong hệ nhị phân, bằng 4 + 0 + 1 = **5**.",
+  "nguyenLi": "Hệ thập phân dùng mười chữ số, mỗi hàng gấp 10 lần hàng bên phải. Hệ **nhị phân** chỉ dùng 0 và 1, mỗi hàng gấp **2** lần hàng bên phải: 4, 2, 1. Ba chữ số nhị phân (3 **bit**) viết được 2 × 2 × 2 = **8** số, từ 0 đến 7.\n\nMáy tính dùng nhị phân vì trong mạch điện dễ phân biệt hai trạng thái: có điện áp hay không. Mã vạch và đĩa CD cũng vậy, cảm biến chỉ cần biết ánh sáng phản xạ **nhiều** hay **ít**. Ở bài này, ô trắng phản xạ hầu hết ánh sáng, ô đen hấp thụ hầu hết.\n\nKhi các chữ số đến **lần lượt** thì chữ số đọc trước cứ bị đẩy dần sang hàng cao hơn. Trong hệ thập phân cũng vậy: nghe \"năm\" rồi nghe thêm \"hai\" thì số 5 trong đầu bạn thành 52.\n\nNói với học sinh: bạn có ba tờ tiền giấy mệnh giá 4 đồng, 2 đồng và 1 đồng. Ô đen là lấy tờ đó, ô trắng là bỏ qua. Cộng lại sẽ ra số nhà, và số nào từ 0 đến 7 cũng ghép được.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -377,14 +377,14 @@
     }
   ],
   "goiY": [
-    "Trên đường cạnh ba ô có ghi 4, 2, 1. Ô đen thì cộng thêm số đó. Bạn cần một biến để giữ tổng.",
+    "Lấy ba mảnh giấy ghi 4, 2, 1 làm ba tờ tiền. Bạn của bạn đọc \"đen, trắng, đen\", bạn nhặt những tờ nào? Thử thêm \"trắng, đen, đen\". Trong lúc nghe, bạn phải nhớ **một** con số hay ba con số?",
     {
-      "noiDung": "Muốn dùng vòng lặp, hãy làm mỗi lần giống nhau: đi tới 25, đặt **so** = **so × 2**, nếu thấy màu đen thì tăng **so** thêm 1.",
-      "moSauLanThu": 1
+      "noiDung": "Chuyến đi có hai phần: đọc ba ô để ra một con số, rồi dùng con số đó để biết đi bao xa trong phố. Ô đen đầu tiên và ô đen cuối cùng có đáng giá như nhau không? Muốn tới nhà số 1 thì đi thêm bao nhiêu, nhà số 2, số 3 thì sao? Bạn thấy quy luật gì?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 9 khối: đặt **so** = 0; lặp 3 lần { đi 25; đặt so = so × 2; nếu thấy đen thì tăng so thêm 1 }; đi 27; quay phải 90; đi tới (**so × 25**).",
-      "moSauLanThu": 2
+      "noiDung": "Tách ra mà kiểm. **Phần đọc:** nhìn bảng theo dõi biến lúc xe vừa qua ô thứ ba, so với số bạn tự nhẩm bằng ba tờ tiền. Nếu lượt nào robot cũng chỉ ra 0, 1, 2 hoặc 3 thì nó đang **đếm số ô đen**, chưa phân biệt ô trước với ô sau. **Phần đi:** nhà số 0 là trường hợp dễ quên, lúc đó robot rẽ xong có đi nữa không? Lệch đúng một nhà thì xem lại bạn bắt đầu tính từ nhà nào.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

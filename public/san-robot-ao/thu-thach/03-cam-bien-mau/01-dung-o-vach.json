@@ -48,8 +48,8 @@
     "mauGiua"
   ],
   "nguong": 50,
-  "deBai": "Phía trước robot có một **vạch đen** chạy ngang sân. Hãy cho robot **đi thẳng và dừng lại ngay trên vạch**.\n\nMỗi lần bấm Chạy, robot xuất phát ở **một chỗ khác** (một trong ba dấu chữ V màu cam), nên không đo trước quãng đường được. Hãy dùng **cảm biến màu** dưới gầm robot: nó nhìn xuống sân và cho biết mặt sân sáng hay tối.\n\nQuan sát bảng số đo góc trên bên trái: độ sáng đổi thế nào khi robot đi từ nền trắng vào vạch đen?",
-  "nguyenLi": "Cảm biến màu có một đèn chiếu xuống sân và một tế bào quang điện đo **ánh sáng hắt ngược lại**. Mặt trắng **phản xạ** gần hết ánh sáng nên số đo cao (gần 100); mặt đen **hấp thụ** gần hết ánh sáng nên số đo thấp (gần 0). Chương trình chọn một **ngưỡng** ở giữa, ví dụ 50: số đo nhỏ hơn ngưỡng thì coi là \"đang ở trên vạch đen\".\n\nNói với học sinh: giống như bạn soi đèn pin xuống sàn. Chỗ sàn trắng sáng lóa, chỗ thảm đen gần như không thấy ánh đèn hắt lại. Robot chỉ cần hỏi: \"chỗ này sáng hay tối?\"",
+  "deBai": "Phía trước robot có một **vạch đen** chạy ngang sân. Hãy cho robot **đi thẳng và dừng lại ngay trên vạch**.\n\nMỗi lần bấm Chạy, robot xuất phát ở **một chỗ khác** (một trong ba dấu chữ V màu cam), nên không đo trước quãng đường được. Hãy dùng **cảm biến dò line** dưới gầm robot (gọi tắt là **mắt dò line**): nó nhìn xuống sân và cho một con số, gọi là **độ sáng phản xạ**, cho biết mặt sân sáng hay tối.\n\nLúc robot chạy, nhìn **bảng số đo** và **biểu đồ độ sáng** ở góc dưới bên trái sân. Khi robot đi từ nền trắng vào vạch đen, con số độ sáng **tăng hay giảm**?",
+  "nguyenLi": "Mắt dò line có một đèn chiếu xuống sân và một tế bào quang điện đo **ánh sáng hắt ngược lại**. Mặt trắng **phản xạ** gần hết ánh sáng nên số đo cao (gần 100); mặt đen **hấp thụ** gần hết ánh sáng nên số đo thấp (gần 0). Người lập trình tự chọn một **ngưỡng**, tức là một con số ranh giới nằm giữa số đo của nền trắng và số đo của vạch đen. So số đo với ngưỡng là biết mắt đang ở phía nào của ranh giới.\n\nNói với học sinh: giống như bạn soi đèn pin xuống sàn. Chỗ sàn trắng sáng lóa, chỗ thảm đen gần như không thấy ánh đèn hắt lại. Robot chỉ cần hỏi: \"chỗ này sáng hay tối?\"",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -69,7 +69,7 @@
   ],
   "sao": [
     {
-      "moTa": "Dừng trên vạch đen nhờ cảm biến màu"
+      "moTa": "Dừng trên vạch đen nhờ cảm biến dò line"
     },
     {
       "moTa": "So độ sáng phản xạ với ngưỡng (dùng khối \"độ sáng phản xạ\")",
@@ -92,14 +92,14 @@
     }
   ],
   "goiY": [
-    "Robot không biết trước vạch ở xa bao nhiêu. Nó phải **vừa đi vừa nhìn** xuống sân. Khối nào cho robot đi mãi, không dừng sau một số cm?",
+    "Bạn nhắm mắt, đi chân trần từ nền gạch tới tấm thảm và phải dừng ngay khi chạm thảm. Bạn hỏi lòng bàn chân **một lần** lúc mới bước đi, hay hỏi **suốt lúc đi**? Robot cũng cần làm như vậy với mắt dò line.",
     {
-      "noiDung": "Ba bước: **đi tới mãi** → **chờ đến khi** cảm biến thấy tối → **dừng lại**. Khối \"chờ đến khi\" nằm ở nhóm Điều khiển.",
-      "moSauLanThu": 1
+      "noiDung": "Robot có ba việc: lăn bánh, để ý mặt sân, dừng. Việc \"để ý\" phải diễn ra **trong lúc bánh vẫn đang lăn**, chứ không phải sau khi xe đã đi hết một quãng. Trong chương trình của bạn, lúc robot nhìn xuống sân thì bánh xe còn lăn hay đã đứng?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **đi tới mãi**, **chờ đến khi** < **độ sáng phản xạ cảm biến giữa** nhỏ hơn **50** >, **dừng lại**. Phép so sánh \"nhỏ hơn\" ở nhóm Phép toán.",
-      "moSauLanThu": 2
+      "noiDung": "Hai chỗ hay kẹt. **Robot đứng ngay chỗ xuất phát hoặc chạy qua luôn:** xem lại dấu so sánh, đọc to thành câu \"số đo lớn hơn…\" hay \"nhỏ hơn…\" rồi đối chiếu với bảng số đo. **Chưa biết chọn ranh giới bao nhiêu:** ghi ra giấy số đo lúc mắt ở nền trắng và lúc mắt ở trên vạch, rồi lấy một số cách xa cả hai. **Xe đứng đúng chỗ mà vẫn 0 sao:** cho bánh xe đứng lại chưa phải là hết chương trình. Tìm xem phần nào vẫn còn quay vòng mãi sau khi xe đã đứng, và làm sao để nó biết đường mà kết thúc.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 30

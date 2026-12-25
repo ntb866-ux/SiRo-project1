@@ -263,8 +263,8 @@
       "mau": "lam"
     }
   },
-  "deBai": "Robot chạy trên phố và phải qua **hai ngã tư**. Trước mỗi ngã tư có một **ô đèn** trên mặt đường: **đỏ** là phải chờ, **xanh lá** là được đi. Tâm ô đèn thứ nhất cách robot **40 cm**, tâm ô đèn thứ hai cách ô thứ nhất **70 cm**, điểm đến cách ô thứ hai **70 cm**.\n\nMỗi lần bấm Chạy, thời điểm đèn chuyển xanh lại **khác nhau**. Có khi robot tới nơi thì đèn đã xanh sẵn. Hãy tới **điểm đến** mà không vượt đèn đỏ lần nào.",
-  "nguyenLi": "Ở các bài màu trước, màu trên sân đứng yên và robot di chuyển để đọc nó. Bài này ngược lại: robot **đứng yên** trên ô đèn còn **màu thay đổi theo thời gian**. Khối \"chờ đến khi\" hỏi cảm biến liên tục, nhiều lần mỗi giây, và chỉ cho chạy tiếp khi câu trả lời là đúng. Cách này gọi là **thăm dò** (polling).\n\nCảm biến màu chiếu ánh sáng trắng rồi đo riêng phần đỏ, lục, lam phản xạ lại. Mặt đỏ phản xạ chủ yếu ánh sáng đỏ, mặt xanh lá phản xạ chủ yếu ánh sáng lục, nên khi đèn đổi màu, tỉ lệ ba phần này đổi theo.\n\n\"Chờ 5 giây\" là điều khiển **theo thời gian** (vòng hở): đúng hay sai phụ thuộc may rủi. \"Chờ đến khi thấy xanh\" là điều khiển **theo sự kiện** (vòng kín): đúng với mọi thời điểm, và nếu đèn đã xanh thì không tốn giây nào.\n\nNói với học sinh: bạn đứng ở vạch dừng và nhìn đèn. Bạn không nhắm mắt đếm tới năm rồi đi, mà nhìn cho tới khi đèn xanh.",
+  "deBai": "Robot chạy trên phố và phải qua **hai ngã tư**. Trước mỗi ngã tư có một **ô đèn** trên mặt đường: **đỏ** là phải chờ, **xanh lá** là được đi. Tâm ô đèn thứ nhất cách robot **40 cm**, tâm ô đèn thứ hai cách ô thứ nhất **70 cm**, điểm đến cách ô thứ hai **70 cm**.\n\nMỗi lần bấm Chạy, thời điểm đèn chuyển xanh lại **khác nhau**. Có khi robot tới nơi thì đèn đã xanh sẵn, lúc đó đi luôn được. Hãy tới **điểm đến** mà không vượt đèn đỏ lần nào.\n\nCảm biến màu dưới gầm nhìn thấy ô đèn khi xe đứng trên ô. Trên khối cảm biến màu, bấm vào ô màu để đổi sang màu bạn muốn hỏi.",
+  "nguyenLi": "Ở các bài màu trước, màu trên sân đứng yên và robot di chuyển để đọc nó. Bài này ngược lại: robot **đứng yên** trên ô đèn còn **màu thay đổi theo thời gian**. Muốn biết màu đã đổi hay chưa thì một lần nhìn là không đủ. Hỏi đi hỏi lại cảm biến nhiều lần mỗi giây gọi là **thăm dò** (polling).\n\nCảm biến màu chiếu ánh sáng trắng rồi đo riêng phần đỏ, lục, lam phản xạ lại. Mặt đỏ phản xạ chủ yếu ánh sáng đỏ, mặt xanh lá phản xạ chủ yếu ánh sáng lục, nên khi đèn đổi màu, tỉ lệ ba phần này đổi theo.\n\n\"Chờ 5 giây\" là điều khiển **theo thời gian** (vòng hở): đúng hay sai phụ thuộc may rủi. Đợi một dấu hiệu nhìn thấy được là điều khiển **theo sự kiện** (vòng kín): đúng với mọi thời điểm, và nếu đèn đã xanh thì không tốn giây nào.\n\nNói với học sinh: bạn đứng ở vạch dừng và nhìn đèn. Có ai nhắm mắt đếm tới năm rồi đi không? Vì sao cách đó nguy hiểm?",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -304,14 +304,14 @@
     }
   ],
   "goiY": [
-    "Robot dừng ở đâu thì cảm biến màu dưới gầm nằm đúng trên ô đèn?",
+    "Bạn đi xe đạp tới đèn đỏ. Bạn nhắm mắt đếm tới năm rồi đi, hay làm cách khác? Cách nào vẫn đúng khi hôm nay đèn đỏ lâu hơn hôm qua?",
     {
-      "noiDung": "Đi tới giữa ô đèn, rồi dùng **chờ đến khi** ⟨thấy màu xanh lá⟩. Nếu đèn đã xanh sẵn thì khối này cho qua ngay.",
-      "moSauLanThu": 1
+      "noiDung": "Lúc xe đứng trên ô đèn, có hai tình huống: đèn còn đỏ, hoặc đèn đã xanh sẵn. Với mỗi tình huống, bạn muốn robot làm gì? Có cách nào chỉ cần **một** khối mà đúng cho cả hai, và không phải đoán đèn đỏ bao lâu?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 5 khối: đi tới 40 cm; **lặp lại 2 lần** { **chờ đến khi** ⟨thấy xanh lá⟩, đi tới 70 cm }.",
-      "moSauLanThu": 2
+      "noiDung": "**Lượt được lượt không:** chương trình của bạn đang trông vào thời gian, hoặc chỉ nhìn đèn đúng một lần. Bấm Chạy năm lần liền, cả năm lần đều qua mới là đúng. **Robot đứng mãi ở ô đèn:** xem bảng số đo ghi màu gì lúc đèn xanh, và khối của bạn đang hỏi màu gì. **Vượt đèn ở ô thứ hai:** ô nào cũng cần nhìn đèn, không riêng ô đầu.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60
