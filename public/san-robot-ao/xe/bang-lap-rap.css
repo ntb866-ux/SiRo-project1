@@ -265,3 +265,17 @@
 .sra-lr-chia::after { content: ''; position: absolute; top: 50%; right: 3px; width: 4px; height: 44px; margin-top: -22px; border-radius: 2px; background: #cbd5e1; }
 .sra-lr-chia:hover::after, .sra-lr-chia:focus-visible::after { background: var(--lr-chinh); }
 .sra-lr-bang.hep .sra-lr-chia { display: none; }
+
+/* Khay chia nhóm: cảm biến, cơ cấu nâng hạ, đầu công tác */
+.sra-lr-nhom-khay { flex: none; display: flex; flex-wrap: wrap; gap: 3px; }
+.sra-lr-nhom-khay button { flex: 1 1 auto; padding: 4px 2px; border: solid 1px var(--lr-vien); border-radius: 6px; background: #fff; color: var(--lr-chu); font: inherit; font-size: 11.5px; cursor: pointer; white-space: nowrap; }
+.sra-lr-nhom-khay button:hover { border-color: var(--lr-chinh); color: var(--lr-chinh); }
+.sra-lr-nhom-khay button.chon { background: var(--lr-chinh); border-color: var(--lr-chinh); color: #fff; font-weight: 600; }
+.sra-lr-ten-nhom { font-size: 12px; font-weight: 700; color: var(--lr-phu); padding: 2px 4px 0; }
+
+/* Hai ô nối nhau ở đầu sơ đồ: cơ cấu nâng và đầu công tác */
+.sra-lr-vung-co { fill: rgba(255, 255, 255, 0.55); }
+.sra-lr-noi-co.trong { opacity: 0.45; }
+.sra-lr-ten-o { font-size: 1.05px; font-weight: 700; }
+.sra-lr-ten-o, .sra-lr-ten-o + text { pointer-events: none; }
+.sra-lr-ten-co { font-size: 0.92px; font-weight: 700; fill: var(--lr-chu); pointer-events: none; }
