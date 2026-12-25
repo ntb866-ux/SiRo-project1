@@ -1,0 +1,99 @@
+{
+  "bai": "12-san-thi-robot/23-bam-mep-vach",
+  "tenXe": "Xe tập bám mép vạch: 2 mắt dò line",
+  "giaiThichXe": "Giống xe của bài Đường đua dò line: mắt giữa nằm trên mép phải của vạch, mắt phải nằm trên nền trắng để nhận ra vạch đích.",
+  "xe": {
+    "sa": [],
+    "duoi": [
+      {
+        "loai": "doLine",
+        "x": 0
+      },
+      {
+        "loai": "doLine",
+        "x": 3
+      }
+    ],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#dc2626"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "lapDen",
+      [
+        "va",
+        [
+          "<",
+          [
+            "sang",
+            "PHAI"
+          ],
+          50
+        ],
+        [
+          "<",
+          [
+            "sang",
+            "GIUA"
+          ],
+          50
+        ]
+      ],
+      [
+        [
+          "datBien",
+          "lệch",
+          [
+            "-",
+            [
+              "sang",
+              "GIUA"
+            ],
+            50
+          ]
+        ],
+        [
+          "banh",
+          [
+            "-",
+            45,
+            [
+              "*",
+              0.4,
+              [
+                "bien",
+                "lệch"
+              ]
+            ]
+          ],
+          [
+            "+",
+            45,
+            [
+              "*",
+              0.4,
+              [
+                "bien",
+                "lệch"
+              ]
+            ]
+          ]
+        ]
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Mỗi vòng lặp đo độ lệch khỏi mép vạch, rồi cho hai bánh chênh nhau theo độ lệch đó. Cả hai mắt cùng thấy đen thì dừng.",
+  "sao": 3
+}

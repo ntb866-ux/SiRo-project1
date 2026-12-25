@@ -1,0 +1,34 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao xe phải tới gần cột rồi mới hỏi màu?",
+      "dung": "Ở xa, cột chỉ chiếm một phần chùm nhìn nên màu lẫn với nền",
+      "sai": [
+        "Ở xa, siêu âm che mất cảm biến màu",
+        "Cột chỉ đổi màu khi xe tới gần",
+        "Tới gần thì xe chạy chậm lại"
+      ],
+      "viSao": "Chùm nhìn loe ra. Tới gần thì cột chiếm phần lớn chùm nhìn."
+    },
+    {
+      "hoi": "Xe né sang phải 24 cm. Muốn trở lại giữa đường thì làm gì?",
+      "dung": "Đi về bên trái 24 cm",
+      "sai": [
+        "Đi về bên trái 48 cm",
+        "Đi tới thêm 24 cm",
+        "Quay phải một lần nữa"
+      ],
+      "viSao": "Lệch sang bên này bao nhiêu thì phải lệch về bên kia đúng bấy nhiêu."
+    },
+    {
+      "hoi": "Siêu âm nằm trước tâm xe 12 cm và đang đo được 38 cm tới tường. Tâm xe cách tường bao nhiêu?",
+      "dung": "50 cm",
+      "sai": [
+        "26 cm",
+        "38 cm",
+        "62 cm"
+      ],
+      "viSao": "38 cm cộng thêm 12 cm từ đầu siêu âm về tâm xe."
+    }
+  ]
+}

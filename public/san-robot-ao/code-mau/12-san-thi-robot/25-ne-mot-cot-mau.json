@@ -1,0 +1,142 @@
+{
+  "bai": "12-san-thi-robot/25-ne-mot-cot-mau",
+  "tenXe": "Xe tự lái: siêu âm ở mũi, cảm biến màu nhìn xa trên trụ",
+  "giaiThichXe": "Giống xe của bài Xe tự lái né cột màu. Siêu âm ở giá mũi đo khoảng cách, cảm biến màu nhìn xa đặt trên trụ cao để nhìn qua đầu siêu âm.",
+  "xe": {
+    "sa": [
+      {
+        "gia": "truoc",
+        "u": 0,
+        "goc": 0,
+        "cao": 5.6
+      }
+    ],
+    "duoi": [],
+    "gam": [],
+    "son": {
+      "khung": "#263238"
+    },
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      },
+      {
+        "loai": "servo",
+        "x": 0,
+        "z": 4.5,
+        "nghieng": 0,
+        "xoay": 0,
+        "tay": "don",
+        "gan": [
+          "mauXa"
+        ]
+      }
+    ]
+  },
+  "chuongTrinh": [
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        10
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "neu",
+      [
+        "mau",
+        "GIUA",
+        "RED"
+      ],
+      [
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          24
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          48
+        ],
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          24
+        ],
+        [
+          "phai",
+          90
+        ]
+      ],
+      [
+        [
+          "trai",
+          90
+        ],
+        [
+          "di",
+          24
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          48
+        ],
+        [
+          "phai",
+          90
+        ],
+        [
+          "di",
+          24
+        ],
+        [
+          "trai",
+          90
+        ]
+      ]
+    ],
+    [
+      "chay"
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "kc"
+        ],
+        38
+      ]
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Chạy tới gần cột, đọc màu, né sang bên đúng rồi về giữa đường, chạy tới khi cách tường đủ gần thì dừng.",
+  "sao": 3
+}

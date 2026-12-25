@@ -1,0 +1,34 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Siêu âm vừa thấy lon mà xe quay ngay thì mũi xe sẽ thế nào?",
+      "dung": "Lệch khỏi lon, vì trục bánh chưa ngang lon",
+      "sai": [
+        "Chỉ đúng giữa lon",
+        "Đẩy lon mạnh hơn",
+        "Quay thiếu góc"
+      ],
+      "viSao": "Chùm siêu âm loe ra và đầu đo nằm trước trục bánh, nên xe thấy lon sớm."
+    },
+    {
+      "hoi": "Vì sao lon tuột khỏi mũi xe khi đang đẩy?",
+      "dung": "Mũi xe tì lệch khỏi giữa lon",
+      "sai": [
+        "Lon quá nhẹ",
+        "Siêu âm bị tắt",
+        "Vạch gôn quá xa"
+      ],
+      "viSao": "Lực đặt lệch tâm làm lon xoay và trượt sang bên."
+    },
+    {
+      "hoi": "Chưa có lon thì siêu âm đo được khoảng 150 cm, có lon thì khoảng 45 cm. Mốc nào phân biệt được chắc nhất?",
+      "dung": "90 cm",
+      "sai": [
+        "10 cm",
+        "45 cm",
+        "160 cm"
+      ],
+      "viSao": "Mốc nằm giữa hai số đo thì ít nhầm nhất."
+    }
+  ]
+}
