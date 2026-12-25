@@ -97,6 +97,7 @@ body.sra-che-do nav .panelControlsArea + .sra-chay-hang { margin-left: 0; }
   box-sizing: border-box; box-shadow: 0 24px 60px rgba(23, 35, 63, .35); font-size: 15px;
 }
 .sra-hop .sra-robot { display: block; height: 132px; margin: -4px auto 2px; }
+.sra-hop .sra-nut-hang .sra-nut { flex: 1 1 auto; white-space: nowrap; }
 .sra-hop h2 { text-align: center; margin: 0 0 4px; font-size: 24px; }
 .sra-ly-do { padding-left: 0; list-style: none; }
 .sra-ly-do li { padding: 3px 0 3px 24px; position: relative; }

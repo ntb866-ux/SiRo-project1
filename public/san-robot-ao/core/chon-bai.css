@@ -146,7 +146,7 @@ footer a { color: var(--chinh); }
   .muc-chinh a { padding: 7px 10px; font-size: 14px; }
   header .dau-trang { order: 3; flex-basis: 100%; padding-left: 0; border-left: 0; }
   header > .ngon-ngu { margin-left: auto; }
-  .phai-dau { gap: 6px; flex: 1; justify-content: flex-end; }
+  .phai-dau { gap: 6px; flex: 1 0 100%; flex-wrap: nowrap; }
   .phai-dau .nut { font-size: 13px; padding: 7px 9px; }
   .phai-dau .ngon-ngu button { padding: 4px 7px; }
   .phai-dau .tong-ket { font-size: 14px; margin-right: auto; }
