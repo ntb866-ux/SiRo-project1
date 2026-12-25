@@ -198,7 +198,16 @@ SRA.giaoDien = new function() {
     if (kq.roi == 'ketMep' && !kq.hoanThanh) dong.push('<li class="chua">' + sraT('Robot bị hụt bánh và mắc lại ở mép đường. Từ chỗ đó trở đi, các khối lệnh không còn tác dụng.', 'A wheel went over the edge and the robot got stuck there. The blocks after that point had no effect.') + '</li>');
     if (kq.roi == 'roi' && !kq.hoanThanh) dong.push('<li class="chua">' + sraT('Robot đã rơi khỏi đường. Từ chỗ rơi trở đi, các khối lệnh không còn tác dụng.', 'The robot fell off the path. The blocks after that point had no effect.') + '</li>');
     for (let c of kq.mucTieu.chiTiet) dong.push('<li class="' + (c.dat ? 'dat' : 'chua') + '">' + c.lyDo + '</li>');
-    if (kq.hetGio) dong.push('<li class="chua">' + sraT('Hết thời gian ' + (SRA.bai.thoiGianToiDa || SRA.THOI_GIAN_TOI_DA) + ' giây cho một lượt chạy.', 'Ran out of the ' + (SRA.bai.thoiGianToiDa || SRA.THOI_GIAN_TOI_DA) + ' s time limit for one run.') + '</li>');
+    if (kq.hetGio) {
+      // Hay gặp: xe dừng đúng chỗ rồi mà vòng lặp vẫn quay, học sinh tưởng máy chấm sai
+      let giay = SRA.bai.thoiGianToiDa || SRA.THOI_GIAN_TOI_DA;
+      let lyDo = !kq.conChay
+        ? sraT('Hết thời gian ' + giay + ' giây cho một lượt chạy.', 'Ran out of the ' + giay + ' s time limit for one run.')
+        : kq.mucTieu.dat
+          ? sraT('Chương trình chưa kết thúc nên chưa được sao: hết ' + giay + ' giây mà vẫn còn khối đang chạy, dù các việc trên đã đạt.', 'No stars yet because the program never finished: after ' + giay + ' s some blocks were still running, even though everything above is done.')
+          : sraT('Chương trình chưa kết thúc: hết ' + giay + ' giây mà vẫn còn khối đang chạy.', 'The program never finished: after ' + giay + ' s some blocks were still running.');
+      dong.push('<li class="chua">' + lyDo + '</li>');
+    }
     let dongSao = '';
     if (kq.hoanThanh) {
       for (let i = 0; i < 3; i++) {
