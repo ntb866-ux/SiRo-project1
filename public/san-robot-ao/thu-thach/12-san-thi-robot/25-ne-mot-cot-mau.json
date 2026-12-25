@@ -1,0 +1,338 @@
+{
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "tieuDe": "Né một cột màu",
+  "tieuDeEn": "Dodge one colour pillar",
+  "thuTu": 75,
+  "san": "ne-mot-cot-mau",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -82,
+    "goc": 0
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -20,
+            10
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": 25,
+          "y": -20,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai": {
+          "x": -25,
+          "y": -20,
+          "rong": 46,
+          "dai": 14
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -14,
+            10
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": -25,
+          "y": -14,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai": {
+          "x": 25,
+          "y": -14,
+          "rong": 46,
+          "dai": 14
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -26,
+            10
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": -25,
+          "y": -26,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai": {
+          "x": 25,
+          "y": -26,
+          "rong": 46,
+          "dai": 14
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -10,
+            10
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": 25,
+          "y": -10,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai": {
+          "x": -25,
+          "y": -10,
+          "rong": 46,
+          "dai": 14
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -27,
+            10
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#DC2626",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột đỏ",
+          "tenEn": "red pillar"
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": 25,
+          "y": -27,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai": {
+          "x": -25,
+          "y": -27,
+          "rong": 46,
+          "dai": 14
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -18,
+            10
+          ],
+          "size": [
+            8,
+            8,
+            20
+          ],
+          "color": "#16A34A",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "cột xanh lá",
+          "tenEn": "green pillar"
+        }
+      ],
+      "vung": {
+        "dung": {
+          "x": -25,
+          "y": -18,
+          "rong": 46,
+          "dai": 14
+        },
+        "sai": {
+          "x": 25,
+          "y": -18,
+          "rong": 46,
+          "dai": 14
+        }
+      }
+    }
+  ],
+  "hienTiaDo": false,
+  "vung": {
+    "dung": {
+      "x": 25,
+      "y": -20,
+      "rong": 46,
+      "dai": 14,
+      "ten": "bên đúng của cột",
+      "tenEn": "correct side of the pillar",
+      "an": true
+    },
+    "sai": {
+      "x": -25,
+      "y": -20,
+      "rong": 46,
+      "dai": 14,
+      "ten": "bên sai của cột",
+      "tenEn": "wrong side of the pillar",
+      "an": true
+    },
+    "dich": {
+      "x": 0,
+      "y": 50,
+      "rong": 40,
+      "dai": 24,
+      "ten": "ô đích",
+      "tenEn": "finish box"
+    }
+  },
+  "soDo": [
+    "quangDuong",
+    "thoiGian"
+  ],
+  "thoiGianToiDa": 90,
+  "deBai": "Bài tập trước khi vào **Xe tự lái né cột màu**. Ở đây chỉ có một đoạn đường thẳng và **một cột** đứng giữa đường:\n\n- **Cột đỏ**: đi qua **bên phải** của cột.\n- **Cột xanh lá**: đi qua **bên trái** của cột.\n\nQua khỏi cột, xe trở lại giữa đường và dừng trong **ô viền xanh lá**. Mỗi lần bấm Chạy, màu cột và chỗ đứng của cột lại đổi.\n\nSố đo:\n\n- Cột vuông, cạnh 8 cm. Xe rộng khoảng 16 cm, xuất phát giữa đường, mũi chỉ thẳng vào cột.\n- **Siêu âm** (cổng 3) nằm ở mũi, trước tâm xe khoảng 12 cm. Nó đo từ đầu siêu âm tới vật gần nhất phía trước.\n- **Cảm biến màu nhìn xa** chỉ đọc đúng khi mũi xe cách cột khoảng 10 cm hoặc gần hơn, đứng xa hơn thì hay đọc sai. Khối hỏi màu lúc lấy ra đang để màu đen, nhớ đổi sang màu của cột.\n- Tâm ô đích cách bức tường cuối đường 50 cm. Khi xe đã ở giữa đường và mũi chỉ thẳng về phía trước, siêu âm đo được khoảng cách tới bức tường đó.",
+  "nguyenLi": "**Cảm nhận, quyết định, hành động.** Siêu âm trả lời \"phía trước có vật không, cách bao xa?\". Cảm biến màu trả lời \"đó là cột gì?\". Chương trình chọn bên, hai bánh thực hiện.\n\n**Vì sao phải tới gần mới hỏi màu?** Chùm nhìn của cảm biến loe ra như đèn pin. Ở xa, cột chỉ chiếm một phần nhỏ của chùm sáng nên màu bị lẫn với nền.\n\n**Đường tránh cân hai bên.** Xe lệch sang phải bao nhiêu thì phải lệch về trái đúng bấy nhiêu mới trở lại giữa đường. Xe cũng có chiều dài: đầu xe qua khỏi cột rồi mà đuôi xe có thể chưa qua.\n\nNói với học sinh: bạn đi trong hành lang, gặp một bạn đứng giữa lối. Bạn bước sang bên, đi qua hẳn, rồi mới bước về giữa lối.",
+  "mucTieu": [
+    {
+      "loai": "denVung",
+      "vung": "dung",
+      "moTa": "Đi qua đúng bên của cột"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich",
+      "moTa": "Dừng trong ô đích"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Qua đúng bên của cột, dừng trong ô đích"
+    },
+    {
+      "moTa": "Không đi sang bên sai, không chạm cột hay tường",
+      "dieuKien": [
+        {
+          "loai": "khongVaoVung",
+          "vung": "sai",
+          "moTa": "Không đi sai bên của cột"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng siêu âm và khối \"nếu\", xong trong 40 giây",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_khoang_cach"
+          ],
+          "tenKhoi": "khoảng cách (siêu âm)",
+          "tenKhoiEn": "distance (ultrasonic)"
+        },
+        {
+          "loai": "dungKhoi",
+          "khoi": "controls_if",
+          "tenKhoi": "nếu … thì",
+          "tenKhoiEn": "if … then"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 40
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Đặt một cái ghế giữa lối đi rồi tự đi vòng qua bên phải ghế. Bạn đã bước theo những hướng nào, và bước sang bên mấy lần? Trước đó, bạn cần biết hai điều gì về cái ghế?",
+    {
+      "noiDung": "Làm cho **một màu** chạy đúng trước. Xe phải biết lúc nào đã tới đủ gần, rồi mới hỏi màu. Vẽ đường tránh ra giấy, vẽ cả thân xe: xe phải đi dọc theo cột bao xa thì đuôi xe mới qua khỏi? Màu kia thì đường tránh khác ở chỗ nào?",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Bấm Chạy nhiều lần và xem lượt nào hỏng. Chỉ hỏng với một màu thì xem lại câu hỏi màu và chỗ đứng của xe lúc hỏi. Chạm cột lúc quay về thì xe quay về sớm quá. Về tới giữa đường rồi thì nhìn xem mũi xe đang chỉ về đâu. Dừng lệch ô đích thì vẽ xe đứng đúng giữa ô: lúc đó đầu siêu âm cách tường bao nhiêu?",
+      "moSauLanThu": 4
+    }
+  ]
+}

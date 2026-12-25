@@ -1,0 +1,66 @@
+{
+  "bai": "12-san-thi-robot/24-vong-quanh-mot-cot",
+  "tenXe": "Xe gọn chỉ có con quay",
+  "giaiThichXe": "Giống xe của bài Vòng quanh ba cột: chỉ cần con quay để đo góc thân xe.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "son": {
+      "khung": "#ef6c00"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "di",
+      55
+    ],
+    [
+      "goc0"
+    ],
+    [
+      "banh",
+      24,
+      40
+    ],
+    [
+      "cho",
+      [
+        "<",
+        [
+          "goc"
+        ],
+        -264
+      ]
+    ],
+    [
+      "dung"
+    ],
+    [
+      "trai",
+      [
+        "+",
+        270,
+        [
+          "goc"
+        ]
+      ]
+    ],
+    [
+      "di",
+      55
+    ],
+    [
+      "dung"
+    ]
+  ],
+  "giaiThichCode": "Đi tới ngang cột, đặt góc về 0, cho hai bánh chạy khác tốc độ, đợi gần đủ góc thì dừng, quay bù phần còn thiếu rồi chạy thẳng vào ô đích.",
+  "sao": 3
+}

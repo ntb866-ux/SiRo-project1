@@ -1,0 +1,143 @@
+{
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "tieuDe": "Vòng quanh một cột",
+  "tieuDeEn": "Around one post",
+  "thuTu": 55,
+  "san": "vong-quanh-mot-cot",
+  "viTriBatDau": {
+    "x": 22,
+    "y": -45,
+    "goc": 0
+  },
+  "vung": {
+    "phai": {
+      "x": 25,
+      "y": 10,
+      "rong": 26,
+      "dai": 26,
+      "ten": "bên phải cột",
+      "tenEn": "right of the post",
+      "an": true
+    },
+    "tren": {
+      "x": 0,
+      "y": 35,
+      "rong": 26,
+      "dai": 26,
+      "ten": "phía trên cột",
+      "tenEn": "above the post",
+      "an": true
+    },
+    "trai": {
+      "x": -25,
+      "y": 10,
+      "rong": 26,
+      "dai": 26,
+      "ten": "bên trái cột",
+      "tenEn": "left of the post",
+      "an": true
+    },
+    "duoi": {
+      "x": 0,
+      "y": -15,
+      "rong": 26,
+      "dai": 26,
+      "ten": "phía dưới cột",
+      "tenEn": "below the post",
+      "an": true
+    },
+    "dich": {
+      "x": 55,
+      "y": -12,
+      "rong": 30,
+      "dai": 30,
+      "ten": "ô về đích",
+      "tenEn": "finish box"
+    }
+  },
+  "vatThe": [
+    {
+      "type": "cylinder",
+      "position": [
+        0,
+        10,
+        6.0
+      ],
+      "size": [
+        12,
+        8
+      ],
+      "color": "#EA7317",
+      "physicsOptions": "fixed",
+      "castShadows": false,
+      "receiveShadows": false,
+      "ten": "cột",
+      "tenEn": "post"
+    }
+  ],
+  "soDo": [
+    "quayThan",
+    "quangDuong",
+    "thoiGian"
+  ],
+  "thoiGianToiDa": 60,
+  "deBai": "Bài tập trước khi vào **Vòng quanh ba cột**. Ở đây chỉ có một cột. Cho xe vòng quanh cột **ngược chiều kim đồng hồ**, rồi đi vào ô viền xanh lá và dừng.\n\nXe phải đi qua bốn phía của cột theo đúng thứ tự: **phải, trên, trái, dưới** (nhìn hình sân từ trên xuống).\n\nSố đo:\n\n- Xe xuất phát ở dưới, mũi chỉ lên. Đi tới **55 cm** thì xe ở ngay bên phải cột, đứng đúng trên vòng tròn mờ, mũi vẫn chỉ lên. Từ chỗ này xe bắt đầu vòng.\n- Vòng tròn mờ quanh cột có bán kính 22 cm, là đường nên đi của điểm giữa hai bánh.\n- Ô đích nằm ngang với phía dưới của vòng tròn, tâm ô cách cột 55 cm về bên phải.\n- Con quay đếm góc: quay phải thì số tăng, quay trái thì số giảm (ra số âm).",
+  "nguyenLi": "**Cung tròn.** Hai bánh nằm trên cùng một trục. Khi xe đi vòng, bánh ngoài phải lăn quãng dài hơn bánh trong trong cùng thời gian, nên phải quay nhanh hơn. Gọi R là bán kính vòng, b là khoảng cách hai bánh (xe này 11,4 cm):\n\ntốc độ bánh trong ÷ tốc độ bánh ngoài = (R − b/2) ÷ (R + b/2)\n\nHai tốc độ càng gần nhau thì vòng càng to.\n\nVòng sang phải thì mọi thứ đổi bên: bánh trái thành bánh ngoài và số đo góc tăng lên.\n\n**Đo góc bằng con quay.** Đi một phần tư vòng tròn thì thân xe quay 90°. Con quay đo góc thật của thân xe, nên cho biết xe đã đi được bao nhiêu phần của vòng.\n\nNói với học sinh: hai bạn khoác vai đi quanh một cái cây. Bạn ở ngoài phải bước dài hơn, nếu không thì cả hai không đi vòng được.",
+  "mucTieu": [
+    {
+      "loai": "quaCacVung",
+      "vung": [
+        "phai",
+        "tren",
+        "trai",
+        "duoi"
+      ],
+      "theoThuTu": true,
+      "moTa": "Vòng quanh cột: phải, trên, trái, dưới"
+    },
+    {
+      "loai": "dungTrongVung",
+      "vung": "dich"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Vòng quanh cột rồi dừng ở ô đích"
+    },
+    {
+      "moTa": "Không chạm cột",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Chạy cung tròn bằng khối chạy hai bánh, xong trong 25 giây",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_chay_banh",
+          "tenKhoi": "chạy bánh trái … bánh phải …",
+          "tenKhoiEn": "run left wheel … right wheel …"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 25
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Hai bạn khoác vai đi vòng quanh một cái ghế, ngược chiều kim đồng hồ. Bạn bên trái hay bạn bên phải phải bước dài hơn? Hai bạn đó là hai bánh nào của xe?",
+    {
+      "noiDung": "Dùng bút chì đi thử trên hình: từ bên phải cột vòng lên trên, sang trái rồi xuống dưới. Lúc vào vòng mũi bút chỉ hướng nào, lúc ra khỏi vòng chỉ hướng nào? Vậy thân xe đã quay bao nhiêu độ, và xe biết đủ góc nhờ cái gì?",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Xe vòng mãi không dừng thì xem số đo \"Thân xe đã quay\": khi vòng sang trái, số đó tăng hay giảm, và điều kiện dừng của bạn có bao giờ đúng không? Xe chạm cột hoặc vòng quá rộng thì so tỉ số hai bánh của bạn với tỉ số ở phần \"Vì sao robot làm được vậy?\". Ra khỏi vòng mà mũi xe chưa chỉ đúng về ô đích thì phần góc thiếu phải quay bù.",
+      "moSauLanThu": 4
+    }
+  ]
+}
