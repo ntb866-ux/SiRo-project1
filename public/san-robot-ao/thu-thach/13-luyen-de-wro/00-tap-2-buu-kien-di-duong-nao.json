@@ -1,0 +1,182 @@
+{
+  "tieuDe": "Bưu kiện đi đường nào?",
+  "tieuDeEn": "Which way does the parcel go?",
+  "thuTu": 2,
+  "san": "wro-tap-buu-kien",
+  "anhBai": "san/wro-tap-buu-kien/thumb.png",
+  "robot": "co-ban",
+  "cheDo": "nang-cao",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -80,
+    "goc": 0
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            7,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#DC2626",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bưu kiện đỏ",
+          "tenEn": "red parcel"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 0,
+          "vung": "oDo",
+          "diem": 10
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            7,
+            1.8
+          ],
+          "size": [
+            3.6,
+            4.6
+          ],
+          "color": "#2563EB",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.6
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "bưu kiện xanh dương",
+          "tenEn": "blue parcel"
+        }
+      ],
+      "diemSo": [
+        {
+          "vatThe": 0,
+          "vung": "oXanh",
+          "diem": 10
+        }
+      ]
+    }
+  ],
+  "diemSo": [
+    {
+      "vatThe": 0,
+      "vung": "oDo",
+      "diem": 10
+    }
+  ],
+  "vung": {
+    "oDo": {
+      "x": 0,
+      "y": 47,
+      "rong": 20,
+      "dai": 20,
+      "ten": "ô đỏ",
+      "tenEn": "red square",
+      "an": true
+    },
+    "oXanh": {
+      "x": 0,
+      "y": -33,
+      "rong": 20,
+      "dai": 20,
+      "ten": "ô xanh dương",
+      "tenEn": "blue square",
+      "an": true
+    },
+    "cho": {
+      "x": 0,
+      "y": -80,
+      "rong": 14,
+      "dai": 14,
+      "ten": "chỗ xuất phát",
+      "tenEn": "start",
+      "an": true
+    }
+  },
+  "hienTiaDo": false,
+  "soDo": [
+    "mauGiua",
+    "tien",
+    "thoiGian"
+  ],
+  "deBai": "Trước mặt xe có **một bưu kiện**. Bưu kiện **đỏ** thì đưa tới **ô đỏ** ở xa hơn. Bưu kiện **xanh dương** thì kéo ngược về **ô xanh dương** ở gần xe hơn.\n\nMỗi lần bấm Chạy, màu bưu kiện có thể **khác lần trước**. Cùng một chương trình phải làm đúng với cả hai màu, nên hãy chạy vài lần để thử.\n\n**Số đo** (giống bài trước): lúc xuất phát, **lồng** cách bưu kiện **70 cm**. Ô đỏ và ô xanh dương nằm hai bên bưu kiện, mỗi ô cách bưu kiện **40 cm**.\n\nLồng dùng như bài trước: cổng **C**, góc 80 là giơ, góc 0 là hạ, lúc xuất phát đang hạ. Đầu tay có thêm **cảm biến màu** nhìn vào chỗ cái lồng. Nó chỉ thấy đúng màu khi bưu kiện đã ở **ngay chỗ lồng**. Còn ở xa thì nó không nhận ra màu nào.",
+  "nguyenLi": "**Vì sao phải tới gần mới biết màu?** Cảm biến chiếu ánh sáng ra rồi đo phần dội về. Vật đỏ **phản xạ** nhiều ánh sáng đỏ, vật xanh dương phản xạ nhiều ánh sáng xanh. Ở xa, chùm sáng loe rộng, phần lớn chiếu vào nền chứ không vào vật, nên cảm biến đo lẫn màu của nền.\n\n**Biết rồi mới quyết định.** Xe chỉ biết màu vào đúng lúc nó hỏi cảm biến. Hỏi khi còn xa thì câu trả lời sai, và chương trình đi theo câu trả lời sai đó.\n\nNói với học sinh: nhận thư thì đọc địa chỉ trước rồi mới chọn đường đi. Đứng cách phong bì mười bước thì chưa đọc được chữ.",
+  "mucTieu": [
+    {
+      "loai": "diemToiThieu",
+      "diem": 10,
+      "moTa": "Bưu kiện nằm trong ô cùng màu"
+    },
+    {
+      "loai": "dungCamBien",
+      "toiThieu": 1,
+      "moTa": "Chương trình có hỏi cảm biến màu"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Bưu kiện nằm trong ô cùng màu, có dùng cảm biến màu"
+    },
+    {
+      "moTa": "Xong việc thì xe về chỗ xuất phát",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "cho"
+        }
+      ]
+    },
+    {
+      "moTa": "Về chỗ xuất phát, tối đa 11 khối",
+      "dieuKien": [
+        {
+          "loai": "dungTrongVung",
+          "vung": "cho"
+        },
+        {
+          "loai": "soKhoiToiDa",
+          "khoi": 11
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Bạn là người đưa thư. Bạn đọc màu bưu kiện **trước** hay **sau** khi chọn đường đi? Lúc xe mới xuất phát, bưu kiện đã ở chỗ cảm biến nhìn thấy chưa?",
+    {
+      "noiDung": "Kể thành lời hai câu chuyện: một câu cho bưu kiện đỏ, một câu cho bưu kiện xanh dương. Đoạn đầu hai câu giống nhau tới lúc nào? Từ lúc nào thì hai câu khác nhau?",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Màu này đúng, màu kia sai? Chạy vài lần, ghi lại từng màu rồi chỉ sửa đường đi của màu sai. Màu nào cũng đi cùng một đường thì xem bảng số đo: đúng lúc xe hỏi, dòng màu đang hiện gì?",
+      "moSauLanThu": 4
+    }
+  ],
+  "thoiGianToiDa": 90
+}

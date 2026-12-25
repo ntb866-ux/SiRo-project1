@@ -1,0 +1,59 @@
+{
+  "bai": "13-luyen-de-wro/00-tap-1-dua-chau-cay-ra-nang",
+  "tenXe": "Xe mang lồng",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long"
+    },
+    "son": {
+      "khung": "#15803d"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "di",
+      70
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      0
+    ],
+    [
+      "lui",
+      40
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "lui",
+      30
+    ]
+  ],
+  "giaiThichCode": "Giơ lồng rồi đi 70 cm thì lồng ở ngay trên chậu. Chụp xong thì lùi 40 cm là chậu vào ô nắng. Thả rồi lùi thêm 70 − 40 = 30 cm là về chỗ cũ.",
+  "sao": 3
+}
