@@ -30,13 +30,14 @@
 
   // Chữ cố định của trang theo ngôn ngữ (cùng khoá LANG với trang chính)
   const CHU = {
+    baiHoc: ['Bài học', 'Lessons'],
     tieuDe: ['Chọn bài', 'Choose a lesson'],
     gioiThieu: ['Chọn một bài để bắt đầu. Mỗi bài có 3 sao, tiến độ được lưu ngay trên máy này.', 'Choose a lesson to start. Each lesson has 3 stars, and your progress is saved on this device.'],
     theoChang: ['Theo chặng', 'By stage'],
     theoBuoi: ['Theo buổi học', 'By session'],
     dangTai: ['Đang tải danh sách bài…', 'Loading lessons…'],
     nopBai: ['Nộp kết quả', 'Submit results'],
-    lopHoc: ['Giáo viên: tổng hợp kết quả lớp', 'Teachers: class results'],
+    lopHoc: ['Kết quả cả lớp', 'Class results'],
     xoa: ['Xóa tiến độ trên máy này', 'Clear progress on this device'],
     tuDo: ['Lập trình tự do', 'Free programming'],
     chuThich: ['Tiến độ chỉ lưu trong trình duyệt này. Đổi máy, dùng chế độ ẩn danh hoặc xóa dữ liệu trình duyệt thì tiến độ sẽ mất. ' +
@@ -105,11 +106,69 @@
     return '<div class="the loi-bai" data-bai="' + an(id) + '"><div class="so">' + so + '</div><div><b>' + an(id) + '</b><br>' + sraT('Không đọc được tệp bài.', 'Could not read the lesson file.') + '</div></div>';
   }
 
+  // ---------- Mục lục bên trái, thẻ làm tiếp ----------
+
+  const NHOM = [['coBan', 'Cơ bản', 'Basics'], ['camBien', 'Cảm biến', 'Sensors'], ['thuThach', 'Thử thách', 'Challenges'], ['luyenThi', 'Luyện thi', 'Competition practice']];
+  let mucLuc = '';
+
+  function dongMucLuc(neo, ten, co, tren) {
+    return '<a href="#' + neo + '"' + (co == tren ? ' class="xong"' : '') + '>' + an(ten) + '<span>' + co + '/' + tren + '</span></a>';
+  }
+
+  // Trong mục lục bỏ số chặng: "Chặng 1 · Di chuyển" thành "Di chuyển"
+  function tenGon(c) { return (en && c.tenEn || c.ten).replace(/^[^·]*·\s*/, ''); }
+
+  function mucLucTheoChang(danhSach, saoChang) {
+    return NHOM.map(function(n) {
+      let dong = danhSach.chang.map(function(c, i) {
+        return (c.nhom || 'thuThach') == n[0] ? dongMucLuc('chang-' + c.id, tenGon(c), saoChang[i], c.bai.length * 3) : '';
+      }).join('');
+      return dong && '<h2>' + sraT(n[1], n[2]) + '</h2>' + dong;
+    }).join('');
+  }
+
+  // Tô mục đang xem khi cuộn
+  function doiChieuMucLuc() {
+    let $m = document.getElementById('mucLuc'), chon = null;
+    let cac = Array.from($m.querySelectorAll('a')).filter(function(a) {
+      let e = document.getElementById(a.hash.slice(1));
+      return e && !e.hidden;
+    });
+    cac.forEach(function(a) { if (!chon || document.getElementById(a.hash.slice(1)).getBoundingClientRect().top < 140) chon = a; });
+    if (!chon || chon.classList.contains('dang-o')) return;
+    $m.querySelectorAll('.dang-o').forEach(function(a) { a.classList.remove('dang-o'); a.removeAttribute('aria-current'); });
+    chon.classList.add('dang-o');
+    chon.setAttribute('aria-current', 'true');
+    // chỉ cuộn trong mục lục, không kéo cả trang
+    if ($m.scrollWidth > $m.clientWidth) $m.scrollLeft = chon.offsetLeft - $m.offsetLeft - 16;
+    else if (chon.offsetTop < $m.scrollTop || chon.offsetTop > $m.scrollTop + $m.clientHeight - 60) $m.scrollTop = chon.offsetTop - $m.clientHeight / 2;
+  }
+  let hen = 0;
+  window.addEventListener('scroll', function() {
+    if (!hen) hen = requestAnimationFrame(function() { hen = 0; doiChieuMucLuc(); });
+  }, { passive: true });
+
+  // Bài vừa làm gần nhất; đã đủ 3 sao thì bài kế tiếp. Chưa làm bài nào thì bài đầu tiên.
+  function veLamTiep(ids, bai, tienDo) {
+    let gan = ids.filter(function(id) { return bai[id] && tienDo[id] && tienDo[id].capNhat; })
+      .sort(function(a, b) { return tienDo[a].capNhat < tienDo[b].capNhat ? 1 : -1; })[0];
+    let id = gan || ids[0];
+    if (gan && tienDo[gan].sao == 3) id = ids.slice(ids.indexOf(gan) + 1).find(function(i) { return bai[i] && (tienDo[i] || {}).sao != 3; }) || gan;
+    let $l = document.getElementById('lamTiep'), d = bai[id], td = tienDo[id] || {};
+    if (!d) return;
+    $l.innerHTML = '<img src="anh-bai/' + an(id) + '.jpg" alt="" width="480" height="270">' +
+      '<div class="noi"><p class="nho">' + (!gan ? sraT('Bắt đầu từ đây', 'Start here') : id == gan ? sraT('Đang làm dở', 'In progress') : sraT('Bài tiếp theo của bạn', 'Your next lesson')) + '</p>' +
+      '<h2>' + an(en && d.tieuDeEn || d.tieuDe) + '</h2>' + SRALocBai.dongNhan(id) + '<div>' + sao(td.sao || 0) + '</div>' +
+      '<a class="nut-vang" href="../index.html?baiTap=' + encodeURIComponent(id) + '">' + (id == gan ? sraT('Làm tiếp', 'Continue') : sraT('Vào bài', 'Open lesson')) + '</a></div>';
+    $l.hidden = false;
+  }
+
   function veTheoBuoi(lt, bai, tienDo) {
     let soBuoi = 0;
     let html = '<p class="mo-ta dau-lo-trinh">' + an(en && lt.moTaEn || lt.moTa) + '</p>';
     lt.chuong.forEach(function(c) {
       html += '<section class="chang"><div class="dau-chang"><h2>' + an(en && c.tenEn || c.ten) + '</h2></div>';
+      mucLuc += '<h2>' + an(en && c.tenEn || c.ten) + '</h2>';
       c.buoi.forEach(function(b) {
         soBuoi++;
         let the = '', xong = 0, so = 0;
@@ -123,6 +182,7 @@
         };
         b.bai.forEach(function(id) { them(id, false); });
         (b.lamThem || []).forEach(function(id) { them(id, true); });
+        mucLuc += dongMucLuc('buoi-' + soBuoi, soBuoi + '. ' + (en && b.tenEn || b.ten), xong, b.bai.length);
         html += '<div class="buoi" id="buoi-' + soBuoi + '"><div class="dau-chang"><h3>' + sraT('Buổi ', 'Session ') + soBuoi + ' · ' + an(en && b.tenEn || b.ten) + '</h3>' +
           '<span class="xong-buoi">' + xong + ' / ' + b.bai.length + sraT(' bài đạt', ' passed') + '</span>' +
           (giaoVien ? '<a class="phieu-day" href="phieu-day.html?buoi=' + soBuoi + '">' + sraT('Phiếu dạy', 'Teaching sheet (Vietnamese)') + '</a>' : '') + '</div>' +
@@ -163,7 +223,7 @@
     ).concat(SRALocBai.doc(danhSach)));
 
     let tienDo = SRA.tienDo.tatCa();
-    let tongSao = 0, toiDa = 0;
+    let tongSao = 0, toiDa = 0, saoCacChang = [];
     let html = '', coBai = true;
     danhSach.chang.forEach(function(c, ci) {
       let saoChang = 0;
@@ -184,13 +244,15 @@
         if (khoa) the += '<div class="' + lop + '" data-bai="' + an(id) + '">' + noiDung + '</div>';
         else the += '<a class="' + lop + '" data-bai="' + an(id) + '" href="../index.html?baiTap=' + encodeURIComponent(id) + '">' + noiDung + '</a>';
       });
+      saoCacChang.push(saoChang);
       html +=
-        '<section class="chang">' +
+        '<section class="chang" id="chang-' + an(c.id) + '">' +
           '<div class="dau-chang"><h2>' + an(en && c.tenEn || c.ten) + '</h2><span class="dem">' + saoChang + ' / ' + (c.bai.length * 3) + ' ★</span></div>' +
           (c.moTa ? '<p class="mo-ta">' + an(en && c.moTaEn || c.moTa) + '</p>' : '') +
           '<div class="luoi">' + the + '</div>' +
         '</section>';
     });
+    mucLuc = xem == 'buoi' ? '' : mucLucTheoChang(danhSach, saoCacChang);
     if (xem == 'buoi') {
       try {
         html = veTheoBuoi(await SRALoTrinh.doc(''), bai, tienDo);
@@ -200,11 +262,14 @@
       }
     }
     $ds.innerHTML = html;
+    document.getElementById('mucLuc').innerHTML = mucLuc;
+    veLamTiep(ids, bai, tienDo);
     if (coBai) SRALocBai.apDung(document.getElementById('locBai'), $ds);
     // Mở kèm #buoi-5: các buổi vừa mới dựng xong nên phải tự cuộn tới
-    let neo = /^#buoi-\d+$/.test(location.hash) && document.getElementById(location.hash.slice(1));
+    let neo = /^#(buoi|chang)-[\w.-]+$/.test(location.hash) && document.getElementById(location.hash.slice(1));
     if (neo) neo.scrollIntoView();
-    document.getElementById('tongKet').innerHTML = '<span class="to">' + tongSao + '</span> / ' + toiDa + ' ★';
+    doiChieuMucLuc();
+    document.getElementById('tongKet').innerHTML = tongSao + ' / ' + toiDa;
   }
 
   document.querySelectorAll('#cachXem button').forEach(function(b) {

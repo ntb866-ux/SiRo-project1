@@ -21,7 +21,7 @@ window.SRA = SRA;
 
 SRA.khungSan = new function() {
   let self = this;
-  const MAU = { nen: '#A2B3C3', thanh: '#1E3A5F', nep: '#F4F6F8', goc: '#F59E0B', day: '#22304A' };
+  const MAU = { nen: '#DCE8F8', thanh: '#17233F', nep: '#F4F6F8', goc: '#FFC526', day: '#22304A' };
   const DAY_TUONG = 4.5, CAO_TUONG = 7.7;   // cm, như tường của các sân
   const OP = 0.06;                          // cm: lớp ốp nhô ra khỏi mặt tường
   const LE_KHAY = 15;                       // cm: khoảng trống giữa sàn treo và thành khay

@@ -6,7 +6,7 @@ window.SRA = SRA;
 
 SRA.giaoDien = new function() {
   let self = this;
-  let $khung, $trangThai, $goiY, $nutGoiY, $saoTrenDau, $phu;
+  let $khung, $trangThai, $goiY, $nutGoiY, $saoTrenDau, $phu, $nutChay;
   let soGoiYDaMo = 0;
 
   // Chữ thường → HTML an toàn; hỗ trợ **đậm** và xuống dòng
@@ -99,21 +99,25 @@ SRA.giaoDien = new function() {
         '</div>' +
         '<div class="sra-chan">' +
           '<div class="sra-trang-thai">' + sraT('Đang tải sân…', 'Loading field…') + '</div>' +
-          '<div class="sra-nut-hang">' +
-            '<button class="sra-nut chinh sra-nut-chay">▶ ' + sraT('Chạy', 'Run') + '</button>' +
-            '<button class="sra-nut phu sra-nut-dat-lai">↺ ' + sraT('Đặt lại', 'Reset') + '</button>' +
-          '</div>' +
         '</div>' +
       '</aside>';
+    let nutChay =
+          '<div class="sra-nut-hang sra-chay-hang">' +
+            '<button class="sra-nut sra-nut-chay">▶ ' + sraT('Chạy', 'Run') + '</button>' +
+            '<button class="sra-nut phu sra-nut-dat-lai">↺ ' + sraT('Đặt lại', 'Reset') + '</button>' +
+          '</div>';
     $khung = $(html);
     $('main').prepend($khung);
+    // Chạy và Đặt lại ở thanh công cụ: thu gọn đề bài hay đổi thẻ trên điện thoại vẫn bấm được
+    $nutChay = $(nutChay);
+    $('main > nav').append($nutChay);
     $saoTrenDau = $khung.find('.sra-sao-dau');
     $trangThai = $khung.find('.sra-trang-thai');
     $goiY = $khung.find('.sra-goi-y');
     $nutGoiY = $khung.find('.sra-nut-goi-y');
 
-    $khung.find('.sra-nut-chay').on('click', SRA.chay);
-    $khung.find('.sra-nut-dat-lai').on('click', SRA.datLai);
+    $nutChay.find('.sra-nut-chay').on('click', SRA.chay);
+    $nutChay.find('.sra-nut-dat-lai').on('click', SRA.datLai);
     $khung.find('.sra-ve').on('click', function(e) { e.preventDefault(); moBaiDanhSach(); });
 
     soGoiYDaMo = SRA.tienDo.bai(bai.id).goiYDaXem || 0;
@@ -158,7 +162,7 @@ SRA.giaoDien = new function() {
     }
   }
 
-  // Khối lệnh bên trái, sân bên phải, cùng hiện một lúc
+  // Sân bên trái, khối lệnh bên phải, cùng hiện một lúc
   function batCheDoCanhNhau() {
     $('#navSim').hide();
     simPanel.onInActive = function() {};
@@ -186,7 +190,7 @@ SRA.giaoDien = new function() {
   this.hienTrangThai = function(chu, loai) {
     if (!$trangThai) return;
     $trangThai.attr('class', 'sra-trang-thai ' + (loai || '')).text(chu);
-    $khung.find('.sra-nut-chay').text(loai == 'dang-chay' ? '■ ' + sraT('Dừng', 'Stop') : '▶ ' + sraT('Chạy', 'Run'));
+    $nutChay.find('.sra-nut-chay').toggleClass('dang-chay', loai == 'dang-chay').text(loai == 'dang-chay' ? '■ ' + sraT('Dừng', 'Stop') : '▶ ' + sraT('Chạy', 'Run'));
     if (loai != 'dang-chay') veGoiY();
   };
 
@@ -223,6 +227,7 @@ SRA.giaoDien = new function() {
     let html =
       '<div class="sra-phu">' +
         '<div class="sra-hop ' + (kq.hoanThanh ? 'dat' : 'chua') + '">' +
+          '<img class="sra-robot" src="hinh-anh/thuong-hieu/' + (kq.hoanThanh ? 'robot-an-mung' : 'robot-chua-dat') + '.svg" alt="">' +
           '<h2>' + tieuDe + '</h2>' +
           veSao(kq.sao, 'rat-lon') +
           '<ul class="sra-ly-do">' + dong.join('') + '</ul>' +

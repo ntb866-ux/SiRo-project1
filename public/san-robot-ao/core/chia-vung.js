@@ -4,8 +4,8 @@
 (function() {
   const KHOA = 'sra.chiaVung';
   const MAC_DINH = { ngang: 60, doc: 50, khungThu: false };
-  const NGANG = [22, 78];       // % rộng vùng lập trình khi kéo
-  const DOC = [20, 80];         // % cao vùng lập trình khi xếp dọc (màn hẹp)
+  const NGANG = [22, 78];       // % rộng vùng lập trình (bên phải) khi kéo
+  const DOC = [20, 80];         // % cao vùng lập trình (ở dưới) khi xếp dọc (màn hẹp)
   let tt = Object.assign({}, MAC_DINH);
   try { Object.assign(tt, JSON.parse(localStorage.getItem(KHOA) || '{}')); } catch (e) {}
 
@@ -30,7 +30,7 @@
     if (ch) {
       let doc = xepDoc();
       ch.setAttribute('aria-orientation', doc ? 'horizontal' : 'vertical');
-      ch.setAttribute('aria-valuenow', Math.round(doc ? tt.doc : tt.ngang));
+      ch.setAttribute('aria-valuenow', Math.round(100 - (doc ? tt.doc : tt.ngang)));
     }
   }
 
@@ -63,9 +63,9 @@
     ch.setAttribute('aria-valuemin', 22); ch.setAttribute('aria-valuemax', 78);
     ch.setAttribute('aria-label', sraT('Kéo để đổi chỗ giữa vùng lập trình và sân mô phỏng', 'Drag to trade space between coding area and simulator'));
     ch.innerHTML =
-      '<button type="button" class="sra-chia-nut sra-chia-ve-sau" tabindex="-1" title="' + sraT('Cho sân mô phỏng rộng hơn', 'Give the simulator more room') + '">◂</button>' +
+      '<button type="button" class="sra-chia-nut sra-chia-ve-sau" tabindex="-1" title="' + sraT('Cho vùng lập trình rộng hơn', 'Give the coding area more room') + '">◂</button>' +
       '<span class="sra-chia-tay" aria-hidden="true"></span>' +
-      '<button type="button" class="sra-chia-nut sra-chia-ve-truoc" tabindex="-1" title="' + sraT('Cho vùng lập trình rộng hơn', 'Give the coding area more room') + '">▸</button>';
+      '<button type="button" class="sra-chia-nut sra-chia-ve-truoc" tabindex="-1" title="' + sraT('Cho sân mô phỏng rộng hơn', 'Give the simulator more room') + '">▸</button>';
     panels.appendChild(ch);
 
     let keo = false;
@@ -78,7 +78,7 @@
     ch.addEventListener('pointermove', function(e) {
       if (!keo) return;
       let r = panels.getBoundingClientRect();
-      datTiLe(xepDoc() ? (e.clientY - r.top) / r.height * 100 : (e.clientX - r.left) / r.width * 100);
+      datTiLe(xepDoc() ? (r.bottom - e.clientY) / r.height * 100 : (r.right - e.clientX) / r.width * 100);
     });
     function thoi(e) {
       if (!keo) return;
@@ -95,8 +95,8 @@
     ch.addEventListener('keydown', function(e) {
       let doc = xepDoc(), buoc = e.shiftKey ? 10 : 2, t = tiLeHienTai();
       let giam = doc ? 'ArrowUp' : 'ArrowLeft', tang = doc ? 'ArrowDown' : 'ArrowRight';
-      if (e.key == giam) t -= buoc; else if (e.key == tang) t += buoc;
-      else if (e.key == 'Home') t = 0; else if (e.key == 'End') t = 100;
+      if (e.key == giam) t += buoc; else if (e.key == tang) t -= buoc;     // vùng lập trình ở bên phải (bên dưới)
+      else if (e.key == 'Home') t = 100; else if (e.key == 'End') t = 0;
       else if (e.key == 'Enter') t = doc ? MAC_DINH.doc : MAC_DINH.ngang;
       else return;
       e.preventDefault(); datTiLe(t);
@@ -106,13 +106,38 @@
       let t = tiLeHienTai();
       datTiLe(Math.abs(t - muc) < 1 ? mac : muc);
     }
-    ch.querySelector('.sra-chia-ve-sau').addEventListener('click', function() { nhuong(xepDoc() ? DOC[0] : NGANG[0], xepDoc() ? MAC_DINH.doc : MAC_DINH.ngang); });
-    ch.querySelector('.sra-chia-ve-truoc').addEventListener('click', function() { nhuong(xepDoc() ? DOC[1] : NGANG[1], xepDoc() ? MAC_DINH.doc : MAC_DINH.ngang); });
+    ch.querySelector('.sra-chia-ve-sau').addEventListener('click', function() { nhuong(xepDoc() ? DOC[1] : NGANG[1], xepDoc() ? MAC_DINH.doc : MAC_DINH.ngang); });
+    ch.querySelector('.sra-chia-ve-truoc').addEventListener('click', function() { nhuong(xepDoc() ? DOC[0] : NGANG[0], xepDoc() ? MAC_DINH.doc : MAC_DINH.ngang); });
 
+    dungTab();
     window.matchMedia('(max-width: 900px)').addListener(function() { ap(); baoDoiNhe(); });
     ap();
     setTimeout(baoDoiKichThuoc, 50);
     return true;
+  }
+
+  // Điện thoại: ba thẻ, mỗi lúc hiện một vùng (kiểu dáng ở thu-thach.css). Bấm Chạy thì tự sang thẻ Sân.
+  const TAB = [['de', 'Đề bài', 'Lesson'], ['san', 'Sân', 'Field'], ['khoi', 'Lập trình', 'Code']];
+  function moTab(ma) {
+    TAB.forEach(function(t) {
+      document.body.classList.toggle('sra-tab-' + t[0], t[0] == ma);
+      document.querySelector('#sraTab [data-tab="' + t[0] + '"]').setAttribute('aria-pressed', t[0] == ma);
+    });
+    document.querySelector('main').style.setProperty('--sra-dinh-tab', document.querySelector('main > nav').offsetHeight + document.getElementById('sraTab').offsetHeight + 'px');
+    baoDoiKichThuoc();
+  }
+  function dungTab() {
+    let t = document.createElement('div');
+    t.id = 'sraTab';
+    t.innerHTML = TAB.map(function(x) { return '<button type="button" data-tab="' + x[0] + '">' + sraT(x[1], x[2]) + '</button>'; }).join('');
+    t.addEventListener('click', function(e) { let b = e.target.closest('button'); if (b) moTab(b.getAttribute('data-tab')); });
+    document.querySelector('main > nav').after(t);
+    document.querySelector('.sra-nut-chay').addEventListener('click', function() { moTab('san'); });
+    // Bấm khối ở mục Khối cần dùng là thêm khối: sang thẻ Lập trình để thấy khối vừa thêm
+    document.getElementById('sraKhung').addEventListener('click', function(e) {
+      if (e.target.closest('.sra-khoi-hang button')) moTab('khoi');
+    });
+    moTab('de');
   }
 
   (function cho() { if (!dung()) setTimeout(cho, 150); })();

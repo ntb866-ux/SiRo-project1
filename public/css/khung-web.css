@@ -1,0 +1,113 @@
+/* Blocksbot – khung trang lập trình: thanh trên, thanh công cụ, nút trên sân, hộp thoại. GPL v3.
+   Nạp sau main.css và widgets.css của GEARS, chỉ đổi cách hiện, không đổi id hay lớp của GEARS.
+   Màu và phông chữ lấy ở mau-chung.css. */
+body { background: var(--bb-san); color: var(--bb-muc); font-family: var(--bb-phong); }
+button, input, select, textarea { font-family: inherit; }
+:focus-visible { outline: 3px solid var(--bb-cam); outline-offset: 1px; }
+
+/* ---------- Thanh trên ---------- */
+body > header { height: 52px; flex: none; padding: 0 16px; gap: 12px; box-sizing: border-box; background: #fff; color: var(--bb-muc); border-bottom: solid 1px var(--bb-vien); }
+body > header .gearsIcon { height: 34px; margin: 0; }
+body > header .ten-trang { font-weight: 600; }
+body > header #projectName, body > header #robotName { width: 210px; min-width: 0; margin: 0; padding: 7px 12px; font: inherit; font-size: 15px; background: var(--bb-nen); color: inherit; border: solid 1px transparent; border-radius: 10px; }
+body > header #projectName:hover, body > header #projectName:focus { border-color: var(--bb-vien); background: #fff; }
+body > header #projectName::placeholder { color: var(--bb-phu); }
+body > header .language { padding: 8px 10px; border-radius: 10px; }
+body > header .language:hover { background: var(--bb-nen); }
+body > header .language { margin-left: auto; }
+body > header .sraCheDo { margin-left: auto; }
+body > header .sraCheDo + .language { margin-left: 0; }
+
+/* ---------- Thanh công cụ ---------- */
+main { min-height: 0; }
+main > nav { margin: 0; flex: none; min-height: 48px; box-sizing: border-box; padding: 5px 12px; gap: 4px 10px; background: var(--bb-nen); border-bottom: solid 1px var(--bb-vien); font-size: 15px; }
+nav ul.panelTabs { padding: 3px; gap: 2px; background: #D9E4F4; border-radius: 11px; }
+nav ul.panelTabs li, nav ul.panelTabs li.active { margin: 0; padding: 6px 14px; border: 0; border-radius: 9px; background: none; color: var(--bb-phu); font-size: 15px; font-weight: 600; }
+nav ul.panelTabs li:hover { background: rgba(255, 255, 255, .55); }
+nav ul.panelTabs li.active { background: #fff; color: var(--bb-muc); box-shadow: 0 1px 3px rgba(23, 35, 63, .2); }
+nav .menuBar { margin: 0; gap: 2px; }
+nav .menuBar .menuItem { padding: 8px 11px; border-radius: 9px; color: var(--bb-muc); font-weight: 600; white-space: nowrap; }
+nav .menuBar .menuItem:hover { background: #fff; color: var(--bb-xanh-dam); }
+.saveBlockly, .savePython { color: var(--bb-xanh-dam); margin: 0 4px; }
+
+ul.menuDropDown { min-width: 180px; padding: 6px; box-sizing: border-box; background: #fff; border: solid 1px var(--bb-vien); border-radius: 12px; box-shadow: 0 10px 28px rgba(23, 35, 63, .18); }
+ul.menuDropDown li { padding: 9px 12px; border-radius: 8px; color: var(--bb-muc); font-weight: 600; font-size: 15px; }
+ul.menuDropDown li:hover { background: var(--bb-xanh-nhat); }
+ul.menuDropDown li.underline { border-bottom: 0; margin-bottom: 11px; position: relative; }
+ul.menuDropDown li.underline::after { content: ''; position: absolute; left: 6px; right: 6px; bottom: -6px; height: 1px; background: var(--bb-vien); }
+ul.menuDropDown li.underline:last-child { margin-bottom: 0; }
+ul.menuDropDown li.underline:last-child::after { display: none; }
+ul.menuDropDown .tick { color: #15803d; }
+.blocklyEditor #blocklyPages { padding: 7px 14px; background: #fff; border-color: var(--bb-vien); border-radius: 10px; color: var(--bb-muc); font-weight: 600; font-size: 14px; }
+
+/* ---------- Nút trên sân: ô trắng xếp dọc ở mép trái, máy quay ở mép phải ---------- */
+#simPanel { background: var(--bb-san); }
+#simPanel > :is(.runSim, .world, .reset, .sensors, .ruler.closed, .joystick.closed, .hubButtons.closed), #simPanel > .cameraSelector.closed {
+  width: 42px; height: 42px !important; box-sizing: border-box; padding: 0; display: flex; align-items: center; justify-content: center;
+  background: #fff; color: var(--bb-muc); opacity: 1; font-size: 22px; border-radius: 12px; box-shadow: var(--bb-bong);
+}
+#simPanel > :is(.runSim, .world, .reset, .sensors, .ruler.closed, .joystick.closed, .hubButtons.closed):hover, #simPanel > .cameraSelector.closed:hover { background: var(--bb-xanh-nhat); }
+#simPanel > :is(.runSim, .world, .reset, .ruler, .joystick, .hubButtons) { left: 14px; }
+#simPanel > .runSim.runSim.runSim { top: 14px; background: var(--bb-vang); }
+#simPanel > .runSim.runSim.runSim:hover { background: var(--bb-vang-dam); }
+#simPanel > .world { top: 64px; }
+#simPanel > .reset { top: 114px; }
+#simPanel > .ruler { top: 164px; }
+#simPanel > .joystick { top: 214px; }
+#simPanel > .hubButtons { top: 264px; }
+#simPanel > .cameraSelector { top: 14px; right: 14px; }
+#simPanel > .sensors { top: 64px; right: 14px; }
+#simPanel > :is(.ruler, .joystick, .hubButtons).closed .icon { margin: 0; font-size: 100%; }
+#simPanel > :is(.ruler, .joystick, .hubButtons).closed > :not(.icon) { display: none; }
+#simPanel > .cameraSelector.closed > * { margin: 0; }
+#simPanel > .cameraSelector.closed > :not(.camera) { display: none; }
+#simPanel > :is(.ruler, .joystick, .hubButtons, .cameraSelector):not(.closed) { background: #fff; color: var(--bb-muc); opacity: 1; border-radius: 14px; box-shadow: var(--bb-bong); z-index: 3; }
+#simPanel > .ruler:not(.closed) { font-size: 25px; }
+#simPanel > .cameraSelector:not(.closed) { font-size: 40px; }
+#simPanel > .sensorReadings { top: 114px; right: 14px; background: rgba(255, 255, 255, .95); border-radius: 14px; box-shadow: var(--bb-bong); font-size: 14px; }
+.sensorReadings .sensorReading table.sensorValues td { border: solid 1px var(--bb-vien); color: var(--bb-xanh-dam); padding: 2px 6px; }
+.worldInfo { background: var(--bb-muc); border-radius: 12px; font-size: 150%; }
+
+.console { height: 38px; background: var(--bb-muc); opacity: 1; font-size: 15px; }
+.console.open { height: 210px; }
+.console .chevron { right: 10px; }
+.console .clear { right: 13px; top: 1.2em; }
+.console .content { top: 9px; bottom: 9px; left: 14px; right: 46px; }
+.console .content .error { color: #FF9C9C; }
+
+/* ---------- Python ---------- */
+.python { background: var(--bb-muc); }
+.python #filesRow #filesList .file { background: #2A3A5E; color: #C3CFE4; border-color: var(--bb-muc); }
+.python #filesRow #filesList .file.selected { background: #2F3129; }
+
+/* ---------- Hộp thoại ---------- */
+.dialogScreen { background: rgba(23, 35, 63, .5); }
+.dialogScreen > .dialogWindow { top: 8%; max-height: 84%; background: #fff; color: var(--bb-muc); border: 0; border-radius: 18px; font-size: 16px; box-shadow: 0 24px 60px rgba(23, 35, 63, .35); }
+.dialogScreen > .dialogWindow > .dialogTitle { padding: 16px 22px 12px; font-size: 20px; border-bottom: solid 1px var(--bb-vien); }
+.dialogScreen > .dialogWindow > .dialogBody { padding: 14px 22px; }
+.dialogScreen > .dialogWindow > .dialogButtonsRow { padding: 12px 22px 18px; border-top: solid 1px var(--bb-vien); }
+.dialogScreen > .dialogWindow > .dialogButtonsRow > button { margin-left: 8px; padding: 9px 20px; font-weight: 600; border: solid 1px var(--bb-vien); border-radius: 11px; background: #fff; color: var(--bb-muc); cursor: pointer; }
+.dialogScreen > .dialogWindow > .dialogButtonsRow > button:hover { border-color: var(--bb-xanh); }
+.dialogScreen > .dialogWindow > .dialogButtonsRow .btn-success { background: var(--bb-xanh); border-color: var(--bb-xanh); color: #fff; }
+.dialogScreen > .dialogWindow > .dialogButtonsRow .btn-success:hover { background: var(--bb-xanh-dam); }
+.dialogScreen > .dialogWindow :is(select, input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=color]), textarea) { font-size: 16px; padding: 8px 10px; box-sizing: border-box; background: #fff; color: var(--bb-muc); border: solid 1px var(--bb-vien) !important; border-radius: 10px; }
+.dialogScreen > .dialogWindow :is(.description, .configurations, .images, .items, .text, table, th, td, .select) { border-color: var(--bb-vien) !important; }
+.dialogScreen > .dialogWindow :is(.description, .configurations, .images, .items) { border-radius: 12px; }
+.dialogScreen > .dialogWindow a { color: var(--bb-xanh-dam); }
+.dialogWindow .selectWorld .configurations .configuration .configurationTitle { color: var(--bb-phu); }
+.dialogWindow .tooltip { border-bottom-color: var(--bb-phu); }
+.dialogWindow .tooltip .tooltiptext { background: var(--bb-muc); color: #fff; }
+.toastMsg { background: var(--bb-muc); border-radius: 14px; box-shadow: var(--bb-bong); }
+
+/* ---------- Màn hẹp ---------- */
+@media (max-width: 900px) {
+  main > nav { flex-wrap: wrap; }
+  nav .menuBar { overflow-x: auto; scrollbar-width: none; }
+  nav .menuItem:nth-last-child(-n+2) ul.menuDropDown { left: auto !important; right: 8px; }
+}
+@media (max-width: 600px) {
+  body > header { padding: 0 10px; gap: 8px; }
+  body > header #projectName { width: auto; flex: 1; }
+  nav .menuBar .menuItem { padding: 7px 8px; font-size: 14px; }
+  main > nav { padding: 5px 8px; }
+}

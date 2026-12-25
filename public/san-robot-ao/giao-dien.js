@@ -1692,7 +1692,6 @@ var sanRobotAo = new function() {
 
   // Tên sản phẩm và công tắc chế độ ở đầu trang
   this.dauTrang = function() {
-    $('header > div').first().text(self.TEN_SAN_PHAM);
     $('header .gearsIcon').attr('alt', self.TEN_SAN_PHAM);
     let $cong = $(
       '<div class="sraCheDo" role="group">' +
@@ -1718,9 +1717,9 @@ var sanRobotAo = new function() {
       .prependTo('.menuBar');
 
     let css =
-      '.sraCheDo{display:inline-flex;margin:0 12px;border:1px solid rgba(255,255,255,.6);border-radius:16px;overflow:hidden;vertical-align:middle}' +
-      '.sraCheDo button{background:transparent;color:inherit;border:0;padding:4px 12px;font:inherit;font-size:14px;cursor:pointer}' +
-      '.sraCheDo button.active{background:#fff;color:#0b5394;font-weight:600}' +
+      '.sraCheDo{display:inline-flex;flex:none;padding:3px;gap:2px;background:var(--bb-nen);border-radius:11px}' +
+      '.sraCheDo button{background:transparent;border:0;border-radius:9px;padding:6px 12px;font:inherit;font-size:14px;font-weight:600;color:var(--bb-phu);cursor:pointer}' +
+      '.sraCheDo button.active{background:#fff;color:var(--bb-muc);box-shadow:0 1px 3px rgba(23,35,63,.2)}' +
       'body.sra-co-ban #navPython, body.sra-co-ban .pythonMenu{display:none !important}';
     $('<style id="sraCss"></style>').text(css).appendTo('head');
   };

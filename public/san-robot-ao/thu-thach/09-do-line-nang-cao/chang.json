@@ -1,5 +1,6 @@
 {
   "thuTu": 70,
+  "nhom": "camBien",
   "ten": "Chặng 7 · Dò line nâng cao",
   "tenEn": "Stage 7 · Advanced line following",
   "moTa": "Các sân dò line của GEARS: vạch đứt, vật cản chắn đường. Robot phải tự xử lí khi mất vạch.",

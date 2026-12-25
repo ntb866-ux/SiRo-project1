@@ -1,5 +1,6 @@
 {
   "thuTu": 80,
+  "nhom": "camBien",
   "ten": "Chặng 5 · Con quay (gyro)",
   "tenEn": "Stage 5 · Gyro",
   "moTa": "Cảm biến con quay đo tốc độ quay, cộng dồn ra góc hướng: quay chính xác trên sân trơn và tự giữ hướng khi bị đẩy lệch.",

@@ -1,12 +1,12 @@
 /* Blocksbot – bảng lắp ráp xe (kéo thả cảm biến). GPL v3. */
 .sra-lr-bang {
-  --lr-nen: #ffffff; --lr-chu: #1f2937; --lr-phu: #5b6472; --lr-vien: #d1d5db;
-  --lr-chinh: #2563eb; --lr-nhan: #15803d; --lr-nhan-nen: #dcfce7; --lr-san: #eef1f5;
+  --lr-nen: #ffffff; --lr-chu: #17233f; --lr-phu: #55637c; --lr-vien: #d3ddec;
+  --lr-chinh: #2673dd; --lr-nhan: #15803d; --lr-nhan-nen: #dcfce7; --lr-san: #edf3fc;
   position: absolute; top: 8px; left: 8px; width: var(--lr-rong, 640px); height: calc(100% - 64px); max-height: calc(100% - 64px); z-index: 30;
   display: flex; flex-direction: column; gap: 8px;
   box-sizing: border-box; padding: 10px 12px 12px;
   background: var(--lr-nen); color: var(--lr-chu);
-  border: solid 1px var(--lr-vien); border-radius: 10px;
+  border: solid 1px var(--lr-vien); border-radius: 14px;
   box-shadow: 0 6px 24px rgba(15, 23, 42, 0.22);
   font-size: 14.5px; line-height: 1.4; overflow: hidden;
   -webkit-user-select: none; user-select: none;
