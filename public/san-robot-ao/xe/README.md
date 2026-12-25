@@ -84,6 +84,7 @@ Xe có 7 vùng gắn cảm biến: bốn giá siêu âm (mũi, trái, phải, đ
 
 Bảng lắp ráp làm theo cách kéo thả của Tinkercad. Bảng rộng ra theo khung mô phỏng (640 đến 960 px, chừa phần còn lại để thấy xe 3D); sơ đồ, bảng thuộc tính và khay linh kiện là ba cột cuộn riêng. Khay là các thẻ lớn, mỗi thẻ một cảm biến (hình, tên, số còn lại, mô tả, chỗ gắn); cuộn chuột trên khay một nấc là sang cảm biến kế tiếp, đầu khay có dòng "k/n" cho biết đang ở cảm biến thứ mấy. Kéo thả từ thẻ vẫn như cũ:
 
+- **Cơ cấu nâng và đầu công tác.** Khay chia ba nhóm (Cảm biến, Nâng hạ, Đầu công tác), nút ở đầu khay nhảy tới từng nhóm. Đầu sơ đồ có hai ô nối nhau: "Cơ cấu nâng" (`mui`) và "Đầu công tác" (`dauCo`). Kéo thẻ vào ô, hoặc thả thẳng lên xe 3D: trong lúc kéo, chỗ nhận trên xe hiện hộp xanh. Mỗi thứ chỉ có một chỗ nên thả đâu trên xe cũng được. Thả thẻ khác lên thì thay cái cũ; đầu công tác không hợp với cơ cấu mới thì về khay. Thả đầu công tác khi chưa có cơ cấu thì nó bắt vào giá cố định. Khoá mô-đun là `co` và `co:dau`; cấu hình lưu vẫn là trường `co` như trước.
 - **Bám lưới.** Vị trí làm tròn theo bước 0,5 cm; giữ Alt khi thả thì bước 0,1 cm. Góc xoay bám 15°; giữ Shift thì bám 45°, giữ Alt thì 5°.
 - **Hút.** Thả gần một cảm biến khác (chỗ đó không đủ rộng) thì cảm biến tự trượt tới chỗ trống gần nhất trong 1,5 cm. Thả ngay lên một cảm biến khác cùng vùng thì hai cảm biến đổi chỗ; kéo từ khay thả lên thì cảm biến cũ về khay.
 - **Xem trước.** Trong lúc kéo, vùng nhận được tô xanh và sơ đồ vẽ luôn kết quả nếu thả ở đó: bóng mờ của cảm biến, dây, số cổng, thước đo. Chỗ không thả được hiện bóng đỏ kèm lời giải thích.
@@ -181,7 +182,7 @@ Nam châm điện kiểu KK-P20/15 (đường kính 2 cm, cao 1,5 cm, 30 g, gi�
 
 ### Cơ cấu công tác ở mũi
 
-Chỉ gắn ở mũi: đuôi khung là chỗ dây của các mô-đun dưới gầm đi lên mạch chủ. Tấm công tác bắt trên hai chân giá phía mũi, cao hơn ổ cắm của mô-đun dưới mũi; tấm cản của cảm biến chạm chiếm cùng chỗ nên không lắp cùng được, và siêu âm mũi tự nâng lên cho cơ cấu đi bên dưới (7,3 cm với giá cố định và cánh tay, 9,4 cm với thanh trượt). Chọn trong mục "Cơ cấu công tác ở mũi xe" của bảng lắp ráp:
+Chỉ gắn ở mũi: đuôi khung là chỗ dây của các mô-đun dưới gầm đi lên mạch chủ. Tấm công tác bắt trên hai chân giá phía mũi, cao hơn ổ cắm của mô-đun dưới mũi; tấm cản của cảm biến chạm chiếm cùng chỗ nên không lắp cùng được, và siêu âm mũi tự nâng lên cho cơ cấu đi bên dưới (7,3 cm với giá cố định và cánh tay, 9,4 cm với thanh trượt). Kéo thẻ từ khay, hoặc chọn trong mục "Cơ cấu công tác ở mũi xe" của bảng lắp ráp:
 
 - **Giá cố định**: đầu công tác bắt cứng trước mũi, sát sân.
 - **Cánh tay 1 đoạn**: motor N20 1:298 quay tay quanh trục ngang (`ArmActuator`). 0° là nằm ngang, dương là nâng. Giới hạn góc tính từ hình học (tới đó thì đụng phần khác của xe), ví dụ −35°…76° khi có siêu âm mũi, −35°…90° khi không.
@@ -275,6 +276,7 @@ node scripts/xe/kiem-tra-chuyen-dong.js     # 15 phép đo chuyển động so v
 node scripts/xe/kiem-tra-cam-bien.js        # 27 phép đo cảm biến với đáp số biết trước
 node scripts/xe/kiem-tra-ir.js              # chế độ tương tự và số của mắt dò line, đèn báo, Python, bảng lắp ráp
 node scripts/xe/kiem-tra-servo.js           # hướng lắp, tay quay, chương trình Python điều khiển servo, bảng lắp ráp
+node scripts/xe/kiem-tra-keo-co-cau.js      # kéo thả cơ cấu nâng, đầu công tác lên sơ đồ và lên xe 3D (SIRO_PHAN=1|2|3 để chạy song song)
 node scripts/xe/kiem-tra-co-cau.js          # nam châm, cánh tay, cần cẩu, thanh trượt, kẹp gắp, bảng lắp ráp, 7 robot mẫu
 node scripts/xe/kiem-tra-thiet-bi.js        # laze, lidar, camera, màu nhìn xa, súng bắn bi (tầm xa so với ném xiên), bảng lắp ráp
 node scripts/xe/kiem-tra-kep.js             # kẹp gắp song song: gắp, nâng, giữ, thả

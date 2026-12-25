@@ -169,7 +169,7 @@ console.log('1. Cấu hình');
   await page.evaluate(() => SRABangLapRap.choDungXong());
   let b2 = await page.evaluate(() => ({ co: SRABangLapRap.cauHinh.co, cham: SRABangLapRap.cauHinh.duoi.some((m) => m.loai == 'cham'), tb: $('.sra-lr-thong-bao').text() }));
   bc.dong(!!b2.co && !b2.cham, 'Đã có cơ cấu ở mũi thì không gắn được cảm biến chạm', b2.tb);
-  await bam('[data-thao="co"]');
+  await bam('.sra-lr-ds-cong [data-thao="co"]');
   let b3 = await page.evaluate(() => ({ co: SRABangLapRap.cauHinh.co, n: robot.components.filter((c) => /^out[C-Z]/.test(c.port)).length }));
   bc.dong(!b3.co && b3.n == 0, 'Nút "Tháo" ở dòng động cơ tháo cơ cấu');
   await bam('[data-co-kieu="coDinh"]');
