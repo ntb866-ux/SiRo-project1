@@ -1363,6 +1363,35 @@ khi bắt đầu
 
 Biến huong là hướng chuẩn (bội của 90°). Mỗi vòng lặp đọc ba cảm biến đúng một lần vào biến: độ sáng trái, độ sáng phải và lech = góc quay − huong. Mắt bên nào dưới 50 là đang nằm trên thanh ngang của góc vuông: xe đi 4 cm, quay 90° về bên đó, đổi huong ±90° và đếm góc. Ngoài góc vuông, xe lái tỉ lệ: s = lech + 0,2 × (phai − trai), bánh trái 10 − s, bánh phải 10 + s. Phần gyro giữ đúng hướng chuẩn, phần hai mắt bên kéo xe về giữa vạch; ở khoảng trống hai mắt cùng trắng nên xe chỉ giữ hướng và đi thẳng tới mảnh sau. Rẽ đủ 12 góc thì đi thêm 2 cm vào ô đích và dừng.
 
+### Vòng qua một khối
+
+`09-do-line-nang-cao/mot-vat-can` · sân `mot-vat-can` · code mẫu đạt **3 sao** · 19 khối
+
+**Xe: Xe ba mắt gầm và siêu âm.** siêu âm trên giá mũi; mắt dò line dưới gầm (x = -3, z = 4 cm); mắt dò line dưới gầm (x = 0, z = 4 cm); mắt dò line dưới gầm (x = 3, z = 4 cm); con quay trên nắp.
+
+Cùng chiếc xe của bài Dò line qua vật cản 1: siêu âm trên giá trước để thấy khối, mắt dò line dưới gầm (trước trục bánh 4 cm) để tìm lại đường, con quay để quay đúng 90°.
+
+```
+khi bắt đầu
+    đặt tốc độ 40 %
+    đi tới mãi
+    chờ đến khi (khoảng cách < 10)
+    dừng lại
+    quay phải 90 độ
+    đi tới 25 cm
+    quay trái 90 độ
+    đi tới 50 cm
+    quay trái 90 độ
+    đặt tốc độ 25 %
+    đi tới mãi
+    chờ đến khi (độ sáng giữa < 65)
+    dừng lại
+    đi tới 4 cm
+    quay phải 90 độ
+```
+
+Xe chạy tới khi siêu âm đo dưới 10 cm thì dừng, vòng theo ba cạnh hình chữ nhật (ra 25 cm, dọc 50 cm, rồi quay vào). Cạnh cuối không đo bằng cm mà chạy chậm tới khi mắt giữa thấy đen. Đi thêm 4 cm cho trục bánh nằm trên đường rồi mới quay phải 90°.
+
 ### Dò line qua vật cản 1
 
 `09-do-line-nang-cao/obstacles1-vong-qua-vat-can` · sân `gears-obstacles1` · code mẫu đạt **3 sao** · 40 khối
