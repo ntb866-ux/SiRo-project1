@@ -3152,6 +3152,24 @@ khi bắt đầu
 
 Đi tới đọc màu. Đỏ: vòng sang phải kiện hàng, quay mặt sang trái, đẩy vào vùng đỏ. Xanh lá: đẩy thẳng lên. Còn lại (xanh dương): vòng sang trái, đẩy sang phải.
 
+### Bám mép vạch
+
+`12-san-thi-robot/23-bam-mep-vach` · sân `bam-mep-vach` · code mẫu đạt **3 sao** · 17 khối
+
+**Xe: Xe tập bám mép vạch: 2 mắt dò line.** mắt dò line dưới mũi (x = 0 cm); mắt dò line dưới mũi (x = 3 cm); con quay trên nắp.
+
+Giống xe của bài Đường đua dò line: mắt giữa nằm trên mép phải của vạch, mắt phải nằm trên nền trắng để nhận ra vạch đích.
+
+```
+khi bắt đầu
+    lặp đến khi (độ sáng phải < 50) và (độ sáng giữa < 50)
+        đặt lệch = (độ sáng giữa - 50)
+        chạy bánh trái (45 - (0,4 * lệch)) % bánh phải (45 + (0,4 * lệch)) %
+    dừng lại
+```
+
+Mỗi vòng lặp đo độ lệch khỏi mép vạch, rồi cho hai bánh chênh nhau theo độ lệch đó. Cả hai mắt cùng thấy đen thì dừng.
+
 ### Đường đua dò line
 
 `12-san-thi-robot/05-duong-dua-do-line` · sân `duong-dua-toc-do` · code mẫu đạt **3 sao** · 17 khối
@@ -3171,6 +3189,28 @@ khi bắt đầu
 Mỗi vòng lặp đo xe lệch khỏi mép vạch bao nhiêu (độ sáng − 50), rồi chia tốc độ cho hai bánh theo số đo đó: lệch ít lái ít, lệch nhiều lái nhiều. Khi cả hai mắt cùng thấy đen là tới vạch đích thì dừng.
 
 > Máy yếu đọc cảm biến thưa hơn nên xe dễ lạc ở cua. Khi đó giảm tốc độ xuống 40 và k xuống 0,4.
+
+### Vòng quanh một cột
+
+`12-san-thi-robot/24-vong-quanh-mot-cot` · sân `vong-quanh-mot-cot` · code mẫu đạt **3 sao** · 12 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Giống xe của bài Vòng quanh ba cột: chỉ cần con quay để đo góc thân xe.
+
+```
+khi bắt đầu
+    đi tới 55 cm
+    đặt lại góc quay
+    chạy bánh trái 24 % bánh phải 40 %
+    chờ đến khi (góc quay < -264)
+    dừng lại
+    quay trái (270 + góc quay) độ
+    đi tới 55 cm
+    dừng lại
+```
+
+Đi tới ngang cột, đặt góc về 0, cho hai bánh chạy khác tốc độ, đợi gần đủ góc thì dừng, quay bù phần còn thiếu rồi chạy thẳng vào ô đích.
 
 ### Vòng quanh ba cột
 
@@ -3230,6 +3270,42 @@ khi bắt đầu
 ```
 
 Ở mỗi nút: quay trái, chưa thấy vạch thì quay phải dần cho tới khi thấy, rồi đi sang nút kế tiếp. Thấy đỏ thì dừng.
+
+### Né một cột màu
+
+`12-san-thi-robot/25-ne-mot-cot-mau` · sân `ne-mot-cot-mau` · code mẫu đạt **3 sao** · 26 khối
+
+**Xe: Xe tự lái: siêu âm ở mũi, cảm biến màu nhìn xa trên trụ.** siêu âm trên giá mũi; con quay trên nắp; servo trên nắp.
+
+Giống xe của bài Xe tự lái né cột màu. Siêu âm ở giá mũi đo khoảng cách, cảm biến màu nhìn xa đặt trên trụ cao để nhìn qua đầu siêu âm.
+
+```
+khi bắt đầu
+    đi tới mãi
+    chờ đến khi (khoảng cách < 10)
+    dừng lại
+    nếu mắt giữa thấy RED thì
+        quay phải 90 độ
+        đi tới 24 cm
+        quay trái 90 độ
+        đi tới 48 cm
+        quay trái 90 độ
+        đi tới 24 cm
+        quay phải 90 độ
+    không thì
+        quay trái 90 độ
+        đi tới 24 cm
+        quay phải 90 độ
+        đi tới 48 cm
+        quay phải 90 độ
+        đi tới 24 cm
+        quay trái 90 độ
+    đi tới mãi
+    chờ đến khi (khoảng cách < 38)
+    dừng lại
+```
+
+Chạy tới gần cột, đọc màu, né sang bên đúng rồi về giữa đường, chạy tới khi cách tường đủ gần thì dừng.
 
 ### Xe tự lái né cột màu
 
@@ -3292,6 +3368,28 @@ khi bắt đầu
 ```
 
 Đẩy lon đi chậm tới khi mắt ở mũi không còn thấy mặt bàn thì dừng. Lùi vào trong, quay đầu, chạy về tới khi thấy màu đỏ, đi thêm 10 cm cho cả xe vào hẳn khu nhà.
+
+### Đẩy một lon vào gôn
+
+`12-san-thi-robot/26-day-mot-lon` · sân `day-mot-lon` · code mẫu đạt **3 sao** · 12 khối
+
+**Xe: Xe gom lon: siêu âm nhìn sang trái, mắt dò line ở mũi.** siêu âm trên giá trái; mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Giống xe của bài Gom lon vào gôn. Siêu âm ở giá bên trái tìm lon trong lúc xe chạy, mắt dò line ở mũi nhận ra vạch gôn.
+
+```
+khi bắt đầu
+    đi tới mãi
+    chờ đến khi (khoảng cách < 60)
+    dừng lại
+    đi tới 11 cm
+    quay trái 90 độ
+    đi tới mãi
+    chờ đến khi (độ sáng giữa < 50)
+    dừng lại
+```
+
+Chạy ngang tới khi siêu âm thấy lon, đi thêm cho trục bánh ngang lon, quay trái rồi đẩy tới khi mắt ở mũi thấy vạch gôn.
 
 ### Gom lon vào gôn
 
