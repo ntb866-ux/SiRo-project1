@@ -266,8 +266,8 @@
       ]
     }
   ],
-  "deBai": "Robot làm **bảo vệ ban đêm**. Nó đi vòng quanh nhà kho theo đường vàng, một hình vuông cạnh **90 cm**, hết vòng này tới vòng khác.\n\nBất cứ lúc nào, một **thùng đỏ** lạ có thể xuất hiện trên đường tuần tra. Có khi nó nằm sẵn, có khi robot đi hết một vòng rồi nó mới hiện ra. Thấy thùng ở gần phía trước thì robot **dừng ngay**, không được đụng vào.\n\nBạn không biết trước robot sẽ đi bao nhiêu vòng. Vậy vòng lặp phải dừng nhờ **điều gì**?",
-  "nguyenLi": "Có ba kiểu lặp. **Lặp n lần** dùng khi biết trước số lần. **Lặp mãi** dùng khi không bao giờ dừng. **Lặp đến khi** dùng khi biết **dấu hiệu dừng** mà không biết lúc nào nó tới. Bảo vệ đi tuần là kiểu thứ ba.\n\nDấu hiệu phải được hỏi thường xuyên. Nếu trong vòng lặp là \"đi 90 rồi quay\", robot chỉ nhìn đường **một lần mỗi cạnh** và sẽ húc vào thùng ở giữa cạnh. Chia cạnh thành sáu bước **15 cm** thì mỗi cạnh nó nhìn sáu lần. Trong kĩ thuật, việc hỏi cảm biến đều đặn gọi là **lấy mẫu**, và phải lấy mẫu nhanh hơn sự việc xảy ra.\n\nSiêu âm đo thời gian tiếng vang đi về. Vật cách 25 cm thì âm đi 50 cm, mất 0,5 : 340 ≈ 1,5 phần nghìn giây. So với một bước đi gần một giây thì coi như tức thì.\n\nNói với học sinh: bạn chơi nhạc và ghế, đi vòng quanh ghế không biết bao nhiêu vòng. Bạn vừa đi vừa lắng nghe. Nhạc tắt là dừng, chứ không đợi đi hết vòng.",
+  "deBai": "Robot làm **bảo vệ ban đêm**. Nó đi vòng quanh nhà kho theo đường vàng, một hình vuông cạnh **90 cm**, hết vòng này tới vòng khác.\n\nBất cứ lúc nào, một **thùng đỏ** lạ có thể xuất hiện trên đường tuần tra. Có khi nó nằm sẵn, có khi robot đi hết một vòng rồi nó mới hiện ra. Thấy thùng ở gần phía trước thì robot **dừng ngay và nghỉ luôn**, không được đụng vào. Khi đụng thùng, bảng kết quả ghi là \"chạm tường\".\n\nBạn không biết trước robot sẽ đi bao nhiêu vòng. Vậy vòng lặp phải dừng nhờ **điều gì**?",
+  "nguyenLi": "Có ba kiểu lặp. **Lặp n lần** dùng khi biết trước số lần. **Lặp mãi** dùng khi không bao giờ dừng. **Lặp cho đến khi** dùng khi biết **dấu hiệu dừng** mà không biết lúc nào nó tới.\n\nDấu hiệu phải được hỏi thường xuyên. Nếu trong vòng lặp là \"đi 90 rồi quay\", robot chỉ nhìn đường **một lần mỗi cạnh** và sẽ húc vào thùng ở giữa cạnh. Đi từng bước ngắn thì mỗi cạnh nó nhìn được nhiều lần. Trong kĩ thuật, việc hỏi cảm biến đều đặn gọi là **lấy mẫu**, và phải lấy mẫu nhanh hơn sự việc xảy ra.\n\nSiêu âm đo thời gian tiếng vang đi về. Vật cách 25 cm thì âm đi 50 cm, mất 0,5 : 340 ≈ 1,5 phần nghìn giây. So với một bước đi gần một giây thì coi như tức thì.\n\nNói với học sinh: bạn chơi nhạc và ghế, đi vòng quanh ghế không biết bao nhiêu vòng. Bạn vừa đi vừa lắng nghe. Nhạc tắt là dừng, chứ không đợi đi hết vòng.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -294,7 +294,7 @@
       ]
     },
     {
-      "moTa": "Dùng \"lặp lại đến khi\", tối đa 7 khối",
+      "moTa": "Dùng \"lặp lại cho đến khi\", tối đa 7 khối",
       "dieuKien": [
         {
           "loai": "dungKhoi",
@@ -312,12 +312,12 @@
   "goiY": [
     "Nếu robot đi một mạch 90 cm, lúc nó đang ở giữa cạnh thì ai canh chừng phía trước?",
     {
-      "noiDung": "Đi từng bước 15 cm. Dùng biến **bước** để đếm. Đủ **6** bước là tới góc: quay phải 90 và đếm lại từ 0.",
-      "moSauLanThu": 1
+      "noiDung": "Robot phải nhìn đường nhiều lần trên mỗi cạnh, chứ không chỉ một lần ở góc. Vậy câu hỏi \"có thùng không?\" phải được hỏi lại sau mỗi **đoạn ngắn**. Đi từng đoạn ngắn thì robot nhớ điều gì để biết đã tới góc?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "**Lặp lại đến khi** khoảng cách < 25 { **nếu** bước = 6 thì { quay phải 90, đặt bước = 0 }, đi tới 15, tăng bước thêm 1 }. Nhớ đặt bước = 0 trước vòng lặp.",
-      "moSauLanThu": 2
+      "noiDung": "Robot thấy thùng, khựng lại rồi vẫn húc tới? Bánh xe dừng không có nghĩa là chương trình kết thúc: những đoạn còn lại của cạnh vẫn chạy tiếp. Đếm xem bạn có mấy vòng lặp lồng nhau, và câu \"có thùng không?\" làm **kết thúc** vòng nào. Nếu chỉ kết thúc vòng ngoài thì robot còn đi hết cạnh mới nghỉ. Có cách nào chỉ cần **một** vòng lặp, còn chuyện tới góc thì để robot tự đếm? Rẽ sai từ góc thứ hai thì xem số đếm có được bắt đầu lại không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 200

@@ -121,8 +121,8 @@
     "mauGiua",
     "thoiGian"
   ],
-  "deBai": "Trường quay có ba **máy quay** đen đặt trên đường trượt rất trơn. Hãy đẩy từng máy lấy đà rồi **phanh lại ở vạch đỏ**, để máy tự trượt tiếp và dừng trong **ô xanh**. Xe không được chạy theo máy qua khỏi vạch đỏ.\n\n**Số đo**: ba đường cách nhau **50 cm**. Vạch **đen** là số 0 của thước. Tâm ô xanh cách vạch đen **10 cm** ở đường 1, **20 cm** ở đường 2, **30 cm** ở đường 3. Máy quay được lệch tối đa **4 cm**.\n\n**Cảm biến màu** dưới gầm thấy vạch đỏ thì dùng khối **dừng** để phanh gấp. Khối \"đi tới … cm\" tự giảm tốc từ từ nên máy quay gần như không trượt.\n\nChạy thử đường 1 với tốc độ **44 %** trước. Muốn máy trượt xa **gấp đôi** thì tốc độ có phải gấp đôi không?",
-  "nguyenLi": "**Quán tính.** Khi xe phanh, máy quay vẫn giữ vận tốc đang có và rời khỏi mũi xe. Không còn lực đẩy, chỉ còn **lực ma sát** làm nó chậm dần rồi dừng.\n\n**Quãng trượt tỉ lệ với bình phương vận tốc.** Lúc rời xe, máy có động năng ½mv². Ma sát μmg lấy hết phần năng lượng đó sau quãng đường s, nên ½mv² = μmgs, suy ra **s = v² : (2μg)**. Khối lượng m triệt tiêu: máy nặng hay nhẹ đều trượt xa như nhau.\n\n**Tính tốc độ.** Trượt xa gấp 2 thì v chỉ gấp √2 ≈ 1,41 lần: 44 × 1,41 ≈ **62**. Trượt xa gấp 3 thì v gấp √3 ≈ 1,73 lần: 44 × 1,73 ≈ **76**.\n\n**Ngoài đời**: xe chạy nhanh gấp đôi thì quãng đường phanh dài gấp **bốn**. Vì vậy đường trơn phải giảm tốc độ và giữ khoảng cách xa hơn.\n\nNói với học sinh: đẩy cốc nước trên mặt bàn trơn rồi buông tay. Đẩy nhanh hơn một chút là cốc trượt xa hơn rất nhiều.",
+  "deBai": "Trường quay có ba **máy quay** đen đặt trên đường trượt rất trơn. Hãy đẩy từng máy lấy đà rồi **phanh lại ở vạch đỏ**, để máy tự trượt tiếp và dừng trong **ô xanh**. Xe không được chạy theo máy qua khỏi vạch đỏ.\n\n**Số đo**: ba đường cách nhau **50 cm**. Vạch **đen** là số 0 của thước. Tâm ô xanh cách vạch đen **10 cm** ở đường 1, **20 cm** ở đường 2, **30 cm** ở đường 3. Máy quay được lệch tối đa **4 cm**.\n\n**Cảm biến màu** dưới gầm nhìn thấy vạch đỏ. Phải phanh thật gấp thì máy mới trượt: khối \"đi tới … cm\" tự giảm tốc từ từ nên máy quay gần như đứng lại cùng xe. Xong một đường, xe phải lùi lại đủ xa vạch đỏ rồi mới sang đường bên cạnh, để còn chỗ lấy đà.\n\nChạy thử đường 1 với tốc độ **44 %** trước. Muốn máy trượt xa **gấp đôi** thì tốc độ có phải gấp đôi không?",
+  "nguyenLi": "**Quán tính.** Khi xe phanh, máy quay vẫn giữ vận tốc đang có và rời khỏi mũi xe. Không còn lực đẩy, chỉ còn **lực ma sát** làm nó chậm dần rồi dừng.\n\n**Quãng trượt tỉ lệ với bình phương vận tốc.** Lúc rời xe, máy có động năng ½mv². Ma sát μmg lấy hết phần năng lượng đó sau quãng đường s, nên ½mv² = μmgs, suy ra **s = v² : (2μg)**. Khối lượng m triệt tiêu: máy nặng hay nhẹ đều trượt xa như nhau.\n\n**Ngoài đời**: xe chạy nhanh gấp đôi thì quãng đường phanh không dài gấp đôi mà dài gấp **bốn**. Vì vậy đường trơn phải giảm tốc độ và giữ khoảng cách xa hơn.\n\nNói với học sinh: đẩy cốc nước trên mặt bàn trơn rồi buông tay. Đẩy nhanh hơn một chút là cốc trượt xa hơn rất nhiều.",
   "mucTieu": [
     {
       "loai": "vatTheTrongVung",
@@ -194,18 +194,14 @@
     }
   ],
   "goiY": [
-    "Dùng khối \"đi tới 45 cm\" xem máy quay có trượt không. Vì sao nó dừng cùng lúc với xe?",
+    "Thử đẩy máy quay bằng khối \"đi tới\" vài chục xentimét. Vì sao nó dừng gần như cùng lúc với xe? Muốn nó trượt tiếp thì lúc xe dừng phải khác đi thế nào?",
     {
-      "noiDung": "Đường 1: đặt tốc độ 44, **chạy tới**, **chờ đến khi** thấy **đỏ**, **dừng**. Sau đó lùi 40, đặt tốc độ 50, quay phải 90, đi 50, quay trái 90.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Đường 2 xa gấp đôi: thử 88 rồi thử 62, so sánh quãng trượt trên thước. Số nào gần đúng? Bình phương từng số lên rồi so với đường 1.",
+      "noiDung": "Làm cho chạy tốt **đường 1** trước, rồi mới sang đường 2. Ở đường 2 thử một tốc độ gấp đôi đường 1, đọc quãng trượt trên thước rồi so với đường 1: gấp mấy lần? Từ đó bạn đoán lại tốc độ cần dùng. Muốn máy lên đủ tốc độ thì xe cần một đoạn lấy đà dài chừng nào?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Tạo danh sách **tốc độ** gồm 44, 62, 76. Dùng khối **với mỗi mục v trong danh sách** để làm cả ba đường.",
-      "moSauLanThu": 3
+      "noiDung": "Bảng ghi máy quay chưa nằm trong ô mà bạn không rõ nó thiếu hay thừa? Nhìn thước trên sân: máy dừng **trước** hay **sau** tâm ô xanh, lệch mấy xentimét? Tính **bình phương** tốc độ đã dùng rồi chia cho quãng trượt, làm vậy với hai lần chạy khác nhau. Hai kết quả đó gần bằng nhau cho bạn biết điều gì về lần chạy sau?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 120

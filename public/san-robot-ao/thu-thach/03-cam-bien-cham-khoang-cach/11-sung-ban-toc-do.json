@@ -202,7 +202,7 @@
     }
   },
   "deBai": "Robot làm **trạm đo tốc độ**. Khi bấm Chạy, một chiếc xe đua ở phía trước chạy **đều** ra xa robot. Mỗi lượt xe chạy một tốc độ khác và xuất phát ở một chỗ khác.\n\nHãy đo xem xe chạy bao nhiêu **cm/s**, rồi báo kết quả bằng cách **quay phải và đi tới đúng số đó** trên cây thước vàng. Trên thước, **1 cm/s** dài **6 cm**. Ví dụ đo được 10 cm/s thì đi 60 cm.\n\nRobot có một mắt **siêu âm** ở mũi. Một lần đo chỉ cho biết xe đang ở đâu, chưa cho biết xe chạy nhanh hay chậm.",
-  "nguyenLi": "**Tốc độ** là quãng đường đi được trong một đơn vị thời gian: v = Δs : Δt. Robot đứng yên, nên khoảng cách đo được tăng thêm bao nhiêu thì xe đi được bấy nhiêu. Đo lần một được d₁, chờ 2 giây, đo lần hai được d₂, vậy **v = (d₂ − d₁) : 2**.\n\nKhông cần biết xe xuất phát ở đâu, vì phép trừ đã bỏ vị trí đầu đi. Chờ lâu hơn thì chính xác hơn: siêu âm sai khoảng 0,5 cm, chia cho 2 giây chỉ còn sai 0,25 cm/s, còn chia cho 0,2 giây thì sai tới 2,5 cm/s.\n\nMáy bắn tốc độ laze của cảnh sát giao thông làm đúng như vậy, chỉ khác là đo hàng trăm lần trong nửa giây. Máy dùng sóng radar thì theo cách khác, dựa vào **hiệu ứng Doppler**: sóng dội về từ xe đang chạy có tần số thay đổi.\n\nNói với học sinh: bạn chụp hai tấm ảnh một con ốc sên cách nhau một phút. Một tấm ảnh không cho biết ốc bò nhanh hay chậm, nhưng so hai tấm thì bạn đo được ngay.",
+  "nguyenLi": "**Tốc độ** là quãng đường đi được trong một đơn vị thời gian: v = Δs : Δt. Robot đứng yên, nên khoảng cách đo được tăng thêm bao nhiêu thì xe đi được bấy nhiêu.\n\nKhông cần biết xe xuất phát ở đâu, vì phép trừ đã bỏ vị trí đầu đi. Hai lần đo cách nhau càng lâu thì càng chính xác: siêu âm sai khoảng 0,5 cm, nếu hai lần đo chỉ cách nhau 0,2 giây thì tốc độ sai tới 2,5 cm/s. Nhưng lâu quá thì xe chạy khỏi tầm đo.\n\nMáy bắn tốc độ laze của cảnh sát giao thông làm đúng như vậy, chỉ khác là đo hàng trăm lần trong nửa giây. Máy dùng sóng radar thì theo cách khác, dựa vào **hiệu ứng Doppler**: sóng dội về từ xe đang chạy có tần số thay đổi.\n\nNói với học sinh: bạn chụp hai tấm ảnh một con ốc sên cách nhau một phút. Một tấm ảnh không cho biết ốc bò nhanh hay chậm, nhưng so hai tấm thì bạn đo được ngay.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -234,14 +234,14 @@
     }
   ],
   "goiY": [
-    "Lúc đầu xe cách robot 40 cm, 2 giây sau cách 60 cm. Mỗi giây xe đi được mấy xentimét?",
+    "Lúc đầu xe cách robot 40 cm, một lát sau cách 60 cm. Bấy nhiêu đã đủ để nói xe chạy nhanh hay chậm chưa? Bạn còn cần biết thêm điều gì?",
     {
-      "noiDung": "Đặt **d1** = khoảng cách, chờ 2 giây, đặt **v** = (khoảng cách − d1) : 2.",
-      "moSauLanThu": 1
+      "noiDung": "Một lần nhìn chỉ cho biết xe đang ở đâu. Robot phải nhìn **mấy lần**, và giữa các lần nhìn phải có gì? Khi nhìn lần sau thì số của lần trước đã đổi mất, vậy robot giữ nó lại bằng cách nào?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 5 khối: đặt **d1** = khoảng cách; chờ 2 giây; đặt **v** = (khoảng cách − d1) : 2; quay phải 90; đi tới **v × 6** cm.",
-      "moSauLanThu": 2
+      "noiDung": "Lượt này báo đúng mà lượt sau sai? Mỗi lượt xe chạy một tốc độ khác, nên quãng đi trên thước phải do robot **tính ra**. Lượt nào cũng dài hay ngắn hơn cùng một số lần? Kiểm tra hai điều: phần xa thêm đó xe đi trong **mấy giây**, và mỗi 1 cm/s ứng với bao nhiêu xentimét trên thước.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 40

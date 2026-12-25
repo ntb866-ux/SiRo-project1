@@ -378,8 +378,8 @@
       "mau": "xanh"
     }
   },
-  "deBai": "Robot kẹt giữa phòng đầy khói, bốn phía đều có **vách**, mỗi vách cách một khoảng khác nhau. Lối thoát nằm ở phía có vách **xa nhất**. Mỗi lần bấm Chạy, các vách đổi chỗ.\n\nHãy cho robot quay nhìn đủ **bốn phía**, nhớ xem phía nào xa nhất, quay về phía đó rồi đi tới ô xanh trước vách.\n\nKhông có con số ngưỡng nào dùng chung được: có phòng phía xa nhất chỉ **64 cm**, có phòng phía gần nhất đã **66 cm**. Robot phải **so sánh** các số đo với nhau.",
-  "nguyenLi": "Đây là thuật toán **tìm giá trị lớn nhất**. Robot chỉ có một mắt siêu âm nên đọc lần lượt bốn số, mỗi lúc chỉ thấy một số. Nó cần hai ô nhớ: **xaNhat** là số lớn nhất tính tới lúc này, và **huong** là góc quay lúc đọc được số đó. Gặp số lớn hơn thì ghi đè cả hai. Sau n lần đọc, ô nhớ chắc chắn chứa số lớn nhất, dù các số đến theo thứ tự nào.\n\nSiêu âm đo khoảng cách bằng thời gian tiếng vọng: d = v·t/2, với v khoảng 343 m/s. Vách cách 60 cm cho tiếng vọng sau khoảng 3,5 mili giây. Con quay cộng dồn góc đã quay, nên góc lúc đọc là 0°, 90°, 180°, 270°, và \"quay phải **huong** độ\" đưa robot về đúng phía đó sau khi đã quay đủ một vòng.\n\nNói với học sinh: bạn đi dọc hàng bạn học để tìm người cao nhất. Bạn chỉ cần nhớ một người: gặp ai cao hơn thì đổi sang nhớ người đó. Đi hết hàng, người bạn đang nhớ là người cao nhất.",
+  "deBai": "Robot kẹt giữa phòng đầy khói, bốn phía đều có **vách**, mỗi vách cách một khoảng khác nhau. Lối thoát nằm ở phía có vách **xa nhất**. Mỗi lần bấm Chạy, các vách đổi chỗ.\n\nHãy cho robot quay nhìn đủ **bốn phía**, nhớ xem phía nào xa nhất, quay về phía đó rồi đi tới ô xanh trước vách.\n\nĐừng chọn sẵn một con số rồi coi \"lớn hơn số đó là xa\": có phòng phía xa nhất chỉ **64 cm**, có phòng phía gần nhất đã **66 cm**. Robot phải **so sánh** các số đo với nhau. Chương trình luôn đi một hướng sẽ có lượt đúng, có lượt sai.",
+  "nguyenLi": "Đây là thuật toán **tìm giá trị lớn nhất**. Robot chỉ có một mắt siêu âm nên đọc lần lượt bốn số, mỗi lúc chỉ thấy một số. Không ghi lại thì quay sang phía khác là mất số cũ. Vì vậy robot cần **ô nhớ** (biến). Không cần nhớ cả bốn số: chỉ cần luôn giữ số lớn nhất tính tới lúc này, thì đọc hết là biết số lớn nhất, dù các số đến theo thứ tự nào. Nhưng một con số chỉ cho biết xa bao nhiêu, không cho biết ở phía nào.\n\nSiêu âm đo khoảng cách bằng thời gian tiếng vọng: d = v·t/2, với v khoảng 343 m/s. Vách cách 60 cm cho tiếng vọng sau khoảng 3,5 mili giây. Con quay cộng dồn góc đã quay, nên mỗi phía ứng với một góc riêng.\n\nNói với học sinh: bạn đi dọc hàng bạn học để tìm người cao nhất. Bạn chỉ cần nhớ một người: gặp ai cao hơn thì đổi sang nhớ người đó. Đi hết hàng, người bạn đang nhớ là người cao nhất.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -415,14 +415,14 @@
     }
   ],
   "goiY": [
-    "Nếu bạn bịt mắt và chỉ được nghe đọc bốn số, mỗi lần một số, bạn cần nhớ gì để biết số nào lớn nhất?",
+    "Bạn bịt mắt và nghe đọc bốn số, mỗi lần một số. Bạn cần nhớ gì để cuối cùng nói được số nào lớn nhất?",
     {
-      "noiDung": "Tạo hai biến **xaNhat** = 0 và **huong** = 0. Lặp 4 lần: nếu khoảng cách > **xaNhat** thì đặt **xaNhat** = khoảng cách và **huong** = góc quay; sau đó quay phải 90 độ.",
-      "moSauLanThu": 1
+      "noiDung": "Robot nhìn từng phía một. Mỗi lần nhìn thêm một phía, nó phải quyết định: giữ điều đang nhớ, hay thay bằng điều vừa thấy? Ngoài con số, robot phải nhớ thêm điều gì nữa để cuối cùng quay về đúng phía đó?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Sau vòng lặp robot lại nhìn về hướng ban đầu. Kết thúc bằng: **quay phải huong độ**, rồi **đi tới (xaNhat − 10) cm**.",
-      "moSauLanThu": 2
+      "noiDung": "Robot đi nhầm phía? Ghi bốn số đo ra giấy rồi tự đóng vai robot: sau mỗi lần nhìn, ô nhớ đang giữ số nào? Nếu cuối cùng còn lại số **bé nhất** thì xem lại dấu so sánh. Đúng phía mà húc vách? Số đo tính tới tận vách, còn robot phải dừng **trước** vách một đoạn.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60
