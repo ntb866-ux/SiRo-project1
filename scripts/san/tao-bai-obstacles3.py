@@ -178,11 +178,11 @@ bai = {
         {'noiDung': 'Vòng qua hộp theo hình chữ U vuông: quay 90°, đi ngang 25 cm, quay lại hướng cũ, đi thẳng qua hộp, quay về phía đường, chạy tới khi mắt giữa thấy vạch, đi thêm 12 cm (mắt dưới mũi nằm trước trục bánh 12 cm) rồi quay lại hướng cũ. '
                     'Lúc đi thẳng qua hộp, hãy **đi từng đoạn 2 cm** và sau mỗi đoạn xem mắt dò: mắt nào tối là xe đang ở mép sàn. '
                     'Đi đoạn dài hơn thì bi tự do ở đầu xe có thể đã ra khỏi sàn trước khi xe kịp thấy.', 'moSauLanThu': 1},
-        {'noiDung': 'Lời giải: **lặp cho đến khi** cả ba mắt > 65 { **nếu** khoảng cách < 15 **thì** [vòng qua hộp] **không thì** [bám vạch] }; **dừng lại**. '
+        {'noiDung': 'Lời giải: **lặp cho đến khi** cả ba mắt > 65 { **nếu** khoảng cách < 15 **thì** [vòng qua hộp] **không thì** [bám vạch] }; đi tới 6 cm; **dừng lại**. '
                     'Vòng qua hộp: dùng biến **bên** (1 = phải, -1 = trái) và biến **xong**. Lặp đến khi xong = 1: quay về phía **bên** 90°, đi 25 cm, quay ngược 90°; đặt **d** = 0; '
                     'lặp đến khi d ≥ 60 hoặc có mắt < 65 { đi 2 cm; d tăng 2 }; nếu d ≥ 60 thì xong = 1, không thì lùi d cm, quay về phía đường, đi 25 cm, quay lại hướng cũ, đổi **bên** = -**bên**. '
                     'Xong thì quay về phía đường, chạy tới khi mắt giữa < 65, đi 12 cm, quay lại hướng cũ. '
-                    'Cả ba mắt cùng sáng thì chưa chắc đã hết đường: quay phải 15° xem lại, rồi quay trái 30° xem lại; vẫn sáng hết mới dừng.', 'moSauLanThu': 2},
+                    'Cả ba mắt cùng sáng thì chưa chắc đã hết đường: quay phải 15° xem lại, rồi quay trái 30° xem lại; vẫn sáng hết mới là hết đường, đi thêm 6 cm vào sâu trong ô vàng rồi dừng.', 'moSauLanThu': 2},
     ],
     'thoiGianToiDa': 480,
 }
@@ -260,6 +260,7 @@ chuong_trinh = [
         ['neu', ['<', ['kc'], 15], vong_qua,
          [['neu', sang_het, tim_vach, [bam_vach]]]],
     ]],
+    ['di', 6],                   # hết vạch thì xe mới chớm vào ô đích, đi thêm cho chắc
     ['dung'],
 ]
 
@@ -281,7 +282,7 @@ luu_json(os.path.join(PUBLIC, 'code-mau', MA + '.json'), {
                      'Siêu âm đo dưới 15 cm thì vòng qua hộp hình chữ U, thử bên phải trước: đi ngang 25 cm, rồi đi thẳng từng đoạn 2 cm tới 60 cm. '
                      'Đang đi mà có mắt thấy tối thì đó là mép sàn (chỗ này không có vạch): lùi về, sang bên kia (biến **bên** đổi dấu) rồi thử lại. '
                      'Qua hộp rồi thì quay về phía đường, chạy tới khi mắt giữa thấy vạch, đi thêm 12 cm cho trục bánh nằm trên vạch và quay lại hướng cũ. '
-                     'Cả ba mắt cùng sáng thì xe ngoái phải 15°, trái 30° tìm vạch; không thấy mới là hết đường và dừng.',
+                     'Cả ba mắt cùng sáng thì xe ngoái phải 15°, trái 30° tìm vạch; không thấy mới là hết đường, đi thêm 6 cm vào sâu trong ô vàng rồi dừng.',
     'sao': 3,
 })
 print('Đã sinh sân', SAN, 'và bài', MA)
