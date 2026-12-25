@@ -654,7 +654,7 @@
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Xe lao qua vạch? Xe đang chạy thì robot phải vừa chạy vừa hỏi sàn liên tục; đi xong một đoạn dài mới hỏi thì đã qua vạch rồi. Nhận nhầm vạch? Sàn, vạch đen và vạch bạc cho **ba** số đo khác nhau. Ghi ba số đó ra giấy, rồi xem con số bạn đem so sánh đã nằm giữa hai mức cần phân biệt chưa. Lùi về mà húc tường thì đo lại từ vạch tới giữa phòng, nhớ mắt dò line ở trước trục bánh 12 cm.",
+      "noiDung": "Xe lao qua vạch? Vạch chỉ rộng vài xentimét. Đi xong một bước dài rồi mới hỏi sàn thì đã nhảy qua vạch. Robot có thể **đang chạy mà vẫn hỏi** không? Nhận nhầm vạch? Đặt xe lên sàn, lên vạch đen, lên vạch bạc rồi ghi ba số đo được. Muốn phân biệt hai thứ thì so với một số nằm **ở giữa** hai số đó. Ba thứ thì cần mấy số ở giữa? Lùi về mà húc tường thì đo lại từ vạch tới giữa phòng, nhớ mắt dò line ở trước trục bánh 12 cm.",
       "moSauLanThu": 4
     }
   ],

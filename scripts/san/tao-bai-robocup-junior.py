@@ -84,7 +84,7 @@ def hai_dau_xanh():
             {'moTa': 'Không lạc sang dải đỏ sai, xong trong 60 giây', 'dieuKien': [{'loai': 'khongVaoVung', 'vung': 'nham'}, {'loai': 'thoiGianDuoi', 'giay': 60}]},
             {'moTa': 'Dùng mắt dò line và cảm biến màu, tối đa 20 khối', 'dieuKien': [CAN_SANG, CAN_MAU, khoi_toi_da(20)]},
         ],
-        'goiY': ['Chơi trò này với bạn: bạn giơ tay trái, tay phải, cả hai tay hoặc không giơ tay nào. Người kia chỉ được hỏi từng câu "có" hoặc "không". Hỏi câu nào trước để khỏi nhầm lúc bạn giơ cả hai tay?',
+        'goiY': ['Chơi trò này với bạn: bạn cầm cờ xanh ở tay trái, tay phải, cả hai tay, hoặc không cầm. Người kia chỉ được hỏi từng câu trả lời "có" hoặc "không". Hỏi câu nào trước để khỏi nhầm lúc bạn cầm cờ ở cả hai tay?',
                  {'noiDung': 'Trước hết cho xe **chỉ bám vạch**, chưa nghĩ tới dấu xanh. Mắt bên nào thấy đen thì xe phải lái về bên nào? Robot hỏi câu đó một lần, hay phải hỏi liên tục suốt đường? Xe bám được vạch rồi mới tới ngã tư: hai mắt cho dấu hiệu gì khác lúc đi trên đường thẳng? Lúc đó xe nên dừng hẳn rồi mới đọc dấu.',
                   'moSauLanThu': 2},
                  {'noiDung': 'Gặp hai dấu mà xe vẫn rẽ? Nhìn xem câu hỏi nào được trả lời "có" trước tiên. Rẽ rồi mà mất vạch? Hai mắt nằm trước trục bánh, nên lúc mắt thấy ngã tư thì trục bánh chưa tới. Xe cần làm gì trước khi rẽ?',
@@ -155,7 +155,7 @@ def tim_loi_ra():
         'goiY': ['Tắt đèn, đứng giữa phòng, cầm một cây gậy dài. Bạn tìm cửa mở bằng cách nào mà không phải đi tới từng bức tường? Tới cửa rồi, bạn sờ gì dưới sàn để biết đúng lối ra?',
                  {'noiDung': 'Robot làm hai việc nối nhau: **tìm hướng có cửa mở**, rồi **tới tận cửa xem vạch**. Mỗi việc dùng cảm biến nào? Nếu vạch cho biết đây là lối vào thì robot phải trở lại đâu để việc tìm kiếm còn đúng?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Xe lao qua vạch? Xe đang chạy thì robot phải vừa chạy vừa hỏi sàn liên tục; đi xong một đoạn dài mới hỏi thì đã qua vạch rồi. Nhận nhầm vạch? Sàn, vạch đen và vạch bạc cho **ba** số đo khác nhau. Ghi ba số đó ra giấy, rồi xem con số bạn đem so sánh đã nằm giữa hai mức cần phân biệt chưa. Lùi về mà húc tường thì đo lại từ vạch tới giữa phòng, nhớ mắt dò line ở trước trục bánh 12 cm.',
+                 {'noiDung': 'Xe lao qua vạch? Vạch chỉ rộng vài xentimét. Đi xong một bước dài rồi mới hỏi sàn thì đã nhảy qua vạch. Robot có thể **đang chạy mà vẫn hỏi** không? Nhận nhầm vạch? Đặt xe lên sàn, lên vạch đen, lên vạch bạc rồi ghi ba số đo được. Muốn phân biệt hai thứ thì so với một số nằm **ở giữa** hai số đó. Ba thứ thì cần mấy số ở giữa? Lùi về mà húc tường thì đo lại từ vạch tới giữa phòng, nhớ mắt dò line ở trước trục bánh 12 cm.',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 90,
     }, {
@@ -204,11 +204,10 @@ def bia_nam_vong():
                  '**Cộng cả năm vòng** lại, kể cả khi hai vòng cạnh nhau cùng màu. Tổng cho biết tình trạng nạn nhân, cũng là số **hộp cứu thương** cần lấy:\n\n'
                  '- **0**: không bị thương. **1**: ổn định. **2**: bị thương nặng.\n\n'
                  'Hãy đọc bia rồi tới đỗ ở **trạm mang đúng số đó**. Mỗi lần bấm Chạy là một tấm bia khác.\n\n'
-                 '**Số đo**: mỗi vòng rộng **6 cm**. Từ chỗ xuất phát, mỗi lần đi tới 6 cm thì **cảm biến màu** ở mũi nằm giữa vòng kế tiếp. '
-                 'Đọc xong vòng thứ năm, quay phải 90: trạm **0** cách xe **50 cm**, các trạm cách nhau **35 cm**.',
+                 '**Số đo**: mỗi vòng rộng **6 cm**. Từ chỗ xuất phát, mỗi lần đi tới 6 cm thì **cảm biến màu** ở mũi nằm giữa vòng kế tiếp. Các trạm xếp thành một hàng ở **bên phải** vòng thứ năm: trạm **0** cách xe **50 cm**, trạm sau cách trạm trước **35 cm**.',
         'nguyenLi': '**Cộng số nguyên âm và dương.** Mỗi vòng làm tổng **tăng** hoặc **giảm**. Ví dụ đen, xanh dương, xanh lá, vàng, xanh lá: (−2) + 2 + 1 + 0 + 1 = **2**. Hai số đối nhau như −2 và +2 triệt tiêu nhau.\n\n'
                     '**Biến cộng dồn.** Robot không nhớ năm màu. Nó chỉ giữ **một con số** là tổng tới lúc này, gặp vòng mới thì sửa con số đó. Máy tính tiền ở siêu thị cũng làm vậy. Phải đặt tổng về 0 trước khi bắt đầu.\n\n'
-                    '**Từ tổng ra quãng đường.** Các trạm cách đều nhau, nên quãng đường là một **hàm bậc nhất** của tổng: một phần cố định để tới trạm 0, cộng một phần tăng đều theo số trạm. Một phép tính dùng cho mọi tấm bia.\n\n'
+                    '**Từ tổng ra quãng đường.** Các trạm cách đều nhau, nên tổng tăng thêm 1 thì quãng đường cũng tăng thêm một đoạn không đổi. Quãng đường và tổng liên hệ với nhau bằng một **hàm bậc nhất**.\n\n'
                     '**Vì sao phải cộng, không dùng luôn một màu?** Một màu đọc sai là sai ngay. Tấm bia buộc robot đọc đúng **cả năm** chỗ, và nhiều tấm bia khác nhau có thể cho cùng một tổng, nên không thể đoán mò.\n\n'
                     'Nói với học sinh: chơi cờ cá ngựa trên trục số. Thẻ xanh thì tiến, thẻ đỏ thì lùi. Hết năm thẻ, bạn đang đứng ở số mấy?',
         'mucTieu': [{'loai': 'dungTrongVung', 'vung': 'dung', 'moTa': 'Đỗ ở trạm mang đúng số của tấm bia'}],
