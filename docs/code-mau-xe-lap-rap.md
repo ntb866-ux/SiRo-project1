@@ -3730,6 +3730,51 @@ Dừng giữa ô của bạn A thả 1 hộp. Tới mép ô của bạn B thì l
 
 ## Chặng 11 · Luyện đề WRO
 
+### Đưa chậu cây ra nắng
+
+`13-luyen-de-wro/00-tap-1-dua-chau-cay-ra-nang` · sân `wro-tap-chau-cay` · code mẫu đạt **3 sao** · 6 khối
+
+**Xe: Xe mang lồng.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi tới 70 cm
+    quay động cơ C tới 0 độ, tốc độ 50 %
+    đi lùi 40 cm
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi lùi 30 cm
+```
+
+Giơ lồng rồi đi 70 cm thì lồng ở ngay trên chậu. Chụp xong thì lùi 40 cm là chậu vào ô nắng. Thả rồi lùi thêm 70 − 40 = 30 cm là về chỗ cũ.
+
+### Bưu kiện đi đường nào?
+
+`13-luyen-de-wro/00-tap-2-buu-kien-di-duong-nao` · sân `wro-tap-buu-kien` · code mẫu đạt **3 sao** · 11 khối
+
+**Xe: Xe mang lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa thấy vật trước khi lồng trùm lên.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi tới 70 cm
+    quay động cơ C tới 0 độ, tốc độ 50 %
+    nếu mắt giữa thấy RED thì
+        đi tới 40 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 110 cm
+    không thì
+        đi lùi 40 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 30 cm
+```
+
+Phần đầu giống bài trước: giơ lồng, đi 70 cm, chụp. Bưu kiện đã nằm ở chỗ lồng nên cảm biến đọc đúng màu. Đỏ thì đi tiếp 40 cm, xanh dương thì lùi 40 cm, rồi thả và về chỗ xuất phát.
+
 ### Chọn quả chín cho siêu thị
 
 `13-luyen-de-wro/2018-e1-chon-qua-chin` · sân `wro-2018-sieu-thi` · code mẫu đạt **3 sao** · 18 khối
