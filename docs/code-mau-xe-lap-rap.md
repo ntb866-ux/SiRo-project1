@@ -1555,7 +1555,7 @@ Mỗi vật cản: bám vạch tới khi siêu âm đo dưới 12 cm thì dừng
 
 ### Vật cản và mép sàn
 
-`09-do-line-nang-cao/obstacles3-vat-can-va-mep-san` · sân `gears-obstacles3` · code mẫu đạt **3 sao** · 121 khối
+`09-do-line-nang-cao/obstacles3-vat-can-va-mep-san` · sân `gears-obstacles3` · code mẫu đạt **3 sao** · 122 khối
 
 **Xe: Xe ba mắt dưới mũi và siêu âm.** siêu âm trên giá mũi; mắt dò line dưới mũi (x = -2 cm); mắt dò line dưới mũi (x = 0 cm); mắt dò line dưới mũi (x = 2 cm); con quay trên nắp.
 
@@ -1630,10 +1630,11 @@ khi bắt đầu
                         chạy bánh trái 25 % bánh phải -12 %
                     không thì
                         chạy bánh trái 20 % bánh phải 20 %
+    đi tới 6 cm
     dừng lại
 ```
 
-Vòng lặp chính bám vạch bằng ba mắt cho tới khi cả ba mắt cùng thấy sáng (hết đường). Siêu âm đo dưới 15 cm thì vòng qua hộp hình chữ U, thử bên phải trước: đi ngang 25 cm, rồi đi thẳng từng đoạn 2 cm tới 60 cm. Đang đi mà có mắt thấy tối thì đó là mép sàn (chỗ này không có vạch): lùi về, sang bên kia (biến **bên** đổi dấu) rồi thử lại. Qua hộp rồi thì quay về phía đường, chạy tới khi mắt giữa thấy vạch, đi thêm 12 cm cho trục bánh nằm trên vạch và quay lại hướng cũ. Cả ba mắt cùng sáng thì xe ngoái phải 15°, trái 30° tìm vạch; không thấy mới là hết đường và dừng.
+Vòng lặp chính bám vạch bằng ba mắt cho tới khi cả ba mắt cùng thấy sáng (hết đường). Siêu âm đo dưới 15 cm thì vòng qua hộp hình chữ U, thử bên phải trước: đi ngang 25 cm, rồi đi thẳng từng đoạn 2 cm tới 60 cm. Đang đi mà có mắt thấy tối thì đó là mép sàn (chỗ này không có vạch): lùi về, sang bên kia (biến **bên** đổi dấu) rồi thử lại. Qua hộp rồi thì quay về phía đường, chạy tới khi mắt giữa thấy vạch, đi thêm 12 cm cho trục bánh nằm trên vạch và quay lại hướng cũ. Cả ba mắt cùng sáng thì xe ngoái phải 15°, trái 30° tìm vạch; không thấy mới là hết đường, đi thêm 6 cm vào sâu trong ô vàng rồi dừng.
 
 ### Obstacles 4: dò line vượt vật cản
 
