@@ -168,6 +168,7 @@ SRA.world = new function() {
     // Hết giờ
     let toiDa = SRA.bai.thoiGianToiDa || SRA.THOI_GIAN_TOI_DA;
     if (luot.t > toiDa) {
+      luot.conChay = !!skulpt.running;   // chương trình chưa kết thúc (ví dụ vòng lặp mãi)
       skulpt.hardInterrupt = true;
       simPanel.setRunIcon('run');
       self.ketThuc(true);
@@ -193,6 +194,7 @@ SRA.world = new function() {
       cuoi: self.viTriRobot(),
       soLanCham: luot.soLanCham,
       thoiGian: Math.max(0, luot.t - luot.tDung / 1000),
+      conChay: !!luot.conChay,
       soKhoi: SRA.demKhoi(),
       loaiKhoi: SRA.demLoaiKhoi()
     };
@@ -267,6 +269,7 @@ SRA.chamDiem = function(ctx, hetGio) {
   let kq = {
     hoanThanh: hoanThanh,
     hetGio: hetGio,
+    conChay: !!(hetGio && ctx.conChay),   // chỉ để báo cho học sinh, không ảnh hưởng số sao
     sao: soSao,
     saoDat: saoDat,
     thoiGian: Math.round(ctx.thoiGian * 10) / 10,
