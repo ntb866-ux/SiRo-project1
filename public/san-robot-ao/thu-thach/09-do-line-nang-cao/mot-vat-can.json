@@ -1,0 +1,173 @@
+{
+  "tieuDe": "Vòng qua một khối",
+  "tieuDeEn": "Around one block",
+  "thuTu": 25,
+  "san": "mot-vat-can",
+  "robot": "do-line",
+  "cheDo": "co-ban",
+  "viTriBatDau": {
+    "x": 0,
+    "y": -80,
+    "goc": 0
+  },
+  "vung": {
+    "sau": {
+      "ten": "đoạn đường sau khối",
+      "tenEn": "the line behind the block",
+      "an": true,
+      "x": 0,
+      "y": 43.0,
+      "rong": 12,
+      "dai": 94.0
+    }
+  },
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            -20,
+            10.0
+          ],
+          "size": [
+            20,
+            20,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "sau": {
+          "x": 0,
+          "y": 43.0,
+          "rong": 12,
+          "dai": 94.0
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            0,
+            10.0
+          ],
+          "size": [
+            20,
+            20,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "sau": {
+          "x": 0,
+          "y": 53.0,
+          "rong": 12,
+          "dai": 74.0
+        }
+      }
+    },
+    {
+      "vatThe": [
+        {
+          "type": "box",
+          "position": [
+            0,
+            15,
+            10.0
+          ],
+          "size": [
+            20,
+            20,
+            20
+          ],
+          "color": "#CC1ACC",
+          "physicsOptions": "fixed",
+          "castShadows": false,
+          "receiveShadows": false
+        }
+      ],
+      "vung": {
+        "sau": {
+          "x": 0,
+          "y": 60.5,
+          "rong": 12,
+          "dai": 59.0
+        }
+      }
+    }
+  ],
+  "soDo": [
+    "doSangGiua",
+    "khoangCach"
+  ],
+  "nguong": 65,
+  "hienTiaDo": true,
+  "deBai": "Đường đen chạy thẳng giữa sân. Một **khối 20 × 20 cm** (màu tím) chắn ngay trên đường, gắn chặt xuống sân. Mỗi lần bấm Chạy, khối có thể đứng **gần hơn hoặc xa hơn**.\n\nRobot phải vòng qua khối, trở lại đường ở **phía bên kia** rồi dừng trên đường. Dừng ở đoạn nào sau khối cũng được.\n\nĐường thẳng nên bài này **chưa cần bám vạch**. Xe có hai cảm biến: **siêu âm** ở mũi đo khoảng cách tới vật phía trước, **mắt dò line** dưới gầm đo sáng tối (nền trắng số lớn, vạch đen số nhỏ).",
+  "nguyenLi": "Siêu âm phát một xung âm rồi đo thời gian tiếng vọng quay về: khoảng cách = vận tốc âm × thời gian / 2. Chia 2 vì âm đi tới vật rồi còn quay lại. Nhờ vậy robot biết khối ở đâu dù khối đổi chỗ.\n\nLúc đã rời đường, robot chỉ còn biết mình ở đâu bằng cách **đếm vòng quay bánh xe và góc đã quay**. Mỗi lần dừng hay quay, bánh trượt một chút, sai số cộng dồn nên càng đi xa càng lệch. Mắt dò line giúp xóa sai số đó: vạch đen hấp thụ gần hết ánh sáng, số đo tụt hẳn xuống, robot biết chắc mình đang ở ngay trên đường.\n\nKhi quay tại chỗ, xe quay quanh **điểm giữa hai bánh**. Mắt dò line nằm **phía trước điểm đó 4 cm**, nên chỗ mắt thấy vạch và chỗ xe quay không trùng nhau.\n\nNói với học sinh: giống đi vòng qua vũng nước trong đêm. Lúc vòng thì đếm bước, nhưng muốn chắc đã về lại lối đi thì phải nhìn thấy lối đi.",
+  "mucTieu": [
+    {
+      "loai": "dungTrongVung",
+      "vung": "sau",
+      "moTa": "Robot dừng trên đường, phía sau khối"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Vòng qua khối và dừng trên đường ở phía bên kia"
+    },
+    {
+      "moTa": "Không chạm khối và tường",
+      "dieuKien": [
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng siêu âm để thấy khối, mắt dò line để tìm lại đường. Lúc dừng, mũi xe chĩa dọc theo đường, ra xa khối",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_khoang_cach",
+          "tenKhoi": "đo khoảng cách",
+          "tenKhoiEn": "distance"
+        },
+        {
+          "loai": "dungCamBien",
+          "toiThieu": 1
+        },
+        {
+          "loai": "huongCuoi",
+          "goc": 0,
+          "saiSo": 10
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Đặt một quyển sách lên đường kẻ gạch, đứng trước nó rồi bước vòng qua để về lại đường kẻ. Bạn quay người mấy lần, mỗi lần sang bên nào? Vẽ đường vừa đi ra giấy.",
+    {
+      "noiDung": "Khối đổi chỗ, nên trước lần rẽ đầu tiên robot phải canh **một con số đo được**, không đếm sẵn số cm. Con số của cảm biến nào? Rẽ rồi thì chạy ra xa đường bao nhiêu để **cả thân xe** không quệt khối? Chạy dọc theo cạnh khối bao xa để đuôi xe cũng vượt qua khối? Đặt thước lên hình vẽ, nhớ khối rộng 20 cm. Lúc quay vào tìm đường, robot canh con số nào để biết đã tới?",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Làm từng khúc: chạy thử tới lần rẽ đầu, đúng rồi mới ghép khúc sau. **Quệt góc khối:** khúc nào quệt thì nới khúc ngay trước đó. **Vừa quay vào đã đứng, chưa tới đường:** cảm biến không hỏng. Đọc to câu so sánh bạn đã ráp, rồi thay vào số đo lúc mắt còn ở trên nền trắng: câu đó đúng hay sai? **Chạy mãi không gặp đường:** nhìn xe từ trên xuống, đường đang ở bên nào của xe, mũi xe đã chĩa về phía đó chưa? **Chạy băng qua đường, không dừng:** nhìn biểu đồ độ sáng lúc xe cắt ngang vạch, số tụt tới bao nhiêu? **Quay xong mà xe nằm lệch đường:** xe quay quanh điểm giữa hai bánh, mà mắt lại nằm phía trước điểm đó. Lúc mắt vừa thấy vạch, hai bánh đã tới đường chưa?",
+      "moSauLanThu": 4
+    }
+  ],
+  "thoiGianToiDa": 60
+}

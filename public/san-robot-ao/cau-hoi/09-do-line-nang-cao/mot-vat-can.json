@@ -1,0 +1,44 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Vì sao lần rẽ đầu tiên không nên tính sẵn bằng số cm?",
+      "dung": "Vì mỗi lần chạy khối đứng ở chỗ khác",
+      "sai": [
+        "Vì xe không đo được số cm",
+        "Vì đường đen làm bánh xe trượt",
+        "Vì siêu âm chỉ dùng được khi xe rẽ"
+      ],
+      "viSao": "Số cm chỉ đúng khi khối đứng yên một chỗ. Siêu âm đo khoảng cách tới khối ngay lúc đang chạy, nên khối đổi chỗ xe vẫn rẽ đúng lúc."
+    },
+    {
+      "hoi": "Siêu âm đo thời gian âm đi tới khối rồi quay về. Vì sao phải chia đôi?",
+      "dung": "Vì âm đi quãng đường đó hai lần",
+      "sai": [
+        "Vì xe có hai bánh",
+        "Vì âm chạy chậm đi một nửa khi dội lại",
+        "Vì cảm biến có hai con mắt"
+      ],
+      "viSao": "Âm đi từ xe tới khối, rồi từ khối về xe. Khoảng cách tới khối chỉ là một nửa quãng đường âm đã đi."
+    },
+    {
+      "hoi": "Lúc quay vào tìm đường, dùng mắt dò line có lợi gì so với chỉ đi đủ số cm?",
+      "dung": "Sai số của các đoạn trước không làm xe lệch đường",
+      "sai": [
+        "Xe chạy nhanh hơn",
+        "Xe không cần quay nữa",
+        "Mắt dò line nhìn thấy khối từ xa"
+      ],
+      "viSao": "Mỗi lần dừng và quay, bánh trượt một chút nên số cm lệch dần. Mắt thấy vạch thì xe biết chắc mình đang ở ngay trên đường."
+    },
+    {
+      "hoi": "Mắt dò line vừa thấy vạch thì trục bánh xe đang ở đâu?",
+      "dung": "Còn cách vạch khoảng 4 cm",
+      "sai": [
+        "Nằm đúng trên vạch",
+        "Đã vượt qua vạch 4 cm",
+        "Cách vạch khoảng 20 cm"
+      ],
+      "viSao": "Mắt nằm trước trục bánh 4 cm. Xe quay quanh trục bánh, nên quay ngay lúc đó thì xe đứng song song với đường mà lệch ra ngoài."
+    }
+  ]
+}
