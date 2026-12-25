@@ -446,7 +446,7 @@
     "mauGiua"
   ],
   "deBai": "Trong mê cung **chín ô** có **ba nạn nhân**. Chưa ai biết họ nằm ở đâu, nên robot phải **đi khắp mê cung**, báo tin từng người, rồi **về lại ô xuất phát** (ô vàng).\n\n- Ô **đỏ**: nạn nhân bị nặng. Đứng yên, sáng đèn báo **5 giây**.\n- Ô **xanh lá**: nạn nhân bị nhẹ. Đứng yên, sáng đèn báo **2 giây**.\n\nMỗi lần bấm Chạy là một mê cung khác. Không có vạch nào cho biết đã đi hết mê cung. Làm sao robot **biết chắc** mình không bỏ sót ai?\n\n**Số đo**: mỗi ô **40 cm**. Đứng giữa ô, siêu âm đo tường ngay trước mặt khoảng **6 cm**, lối mở thì hơn **40 cm**. **Cảm biến màu** ở mũi, trước trục bánh 12 cm.",
-  "nguyenLi": "**Tay phải lần theo tường.** Ở mỗi ô: thử rẽ phải, không được thì thẳng, rồi trái, cuối cùng mới quay lại. Bốn bức tường ngoài và mọi vách trong đều **dính liền nhau**, nên tay phải sẽ lướt qua **toàn bộ** mặt tường rồi trở lại đúng chỗ bắt đầu.\n\n**Mê cung là một cái cây.** Coi mỗi ô là một điểm, mỗi lối đi là một đoạn nối. Mê cung không có vòng kín gọi là **cây**: 9 điểm thì có đúng 8 đoạn. Đi hết cây và về gốc thì mỗi đoạn đi **hai lần**: 2 × 8 = **16** ô. Tin học gọi cách đi này là **duyệt theo chiều sâu**.\n\n**Vì sao gặp lại ô vàng là xong?** Ô xuất phát chỉ có **một** lối. Muốn về tới đó thì phải đi hết mọi nhánh phía trong. Nếu ô xuất phát có hai lối, robot có thể về nhà khi mới đi một nửa.\n\n**Bước đầu tiên phải tách riêng.** Lúc bắt đầu, cảm biến đã thấy màu vàng. Nếu vào vòng lặp ngay, robot tưởng đã về nhà và đứng im.\n\nNói với học sinh: vào viện bảo tàng, bạn đặt tay phải lên tường và không nhấc ra. Đi mãi sẽ qua hết các phòng rồi về lại cửa chính.",
+  "nguyenLi": "**Tay phải lần theo tường.** Bốn bức tường ngoài và mọi vách trong đều **dính liền nhau**, nên bàn tay phải không rời tường sẽ lướt qua **toàn bộ** mặt tường rồi trở lại đúng chỗ bắt đầu.\n\n**Mê cung là một cái cây.** Coi mỗi ô là một điểm, mỗi lối đi là một đoạn nối. Mê cung không có vòng kín gọi là **cây**: 9 điểm thì có đúng 8 đoạn. Đi hết cây và về gốc thì mỗi đoạn đi **hai lần**: 2 × 8 = **16** ô. Tin học gọi cách đi này là **duyệt theo chiều sâu**.\n\n**Vì sao gặp lại ô vàng là xong?** Ô xuất phát chỉ có **một** lối. Muốn về tới đó thì phải đi hết mọi nhánh phía trong. Nếu ô xuất phát có hai lối, robot có thể về nhà khi mới đi một nửa.\n\n**Lúc đi và lúc về trông giống nhau.** Ô vàng là nơi xuất phát, cũng là nơi kết thúc. Cảm biến màu chỉ thấy màu vàng, nó không biết robot sắp đi hay đã về.\n\nNói với học sinh: vào viện bảo tàng, bạn đặt tay phải lên tường và không nhấc ra. Đi mãi sẽ qua hết các phòng rồi về lại cửa chính.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -528,18 +528,14 @@
     }
   ],
   "goiY": [
-    "Vẽ một mê cung nhỏ ra giấy, đặt bút ở ô xuất phát và luôn đi sát tường bên phải. Bút đi qua mấy ô thì về nhà?",
+    "Vẽ một mê cung nhỏ ra giấy, đặt bút ở ô xuất phát và luôn đi sát tường bên phải. Bút đi qua mấy ô thì về nhà? Có ô nào bị bỏ sót không?",
     {
-      "noiDung": "Tạo khối **đi một ô**: quay phải 90; **lặp lại cho đến khi** khoảng cách > 25 { quay trái 90 }; đi tới 40.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Cuối khối đó, xem màu: thấy đỏ thì sáng đèn báo 5 giây, thấy xanh lá thì sáng 2 giây.",
+      "noiDung": "Ở mỗi ô, robot làm cùng một chuỗi việc: tìm hướng đi kế tiếp, sang ô mới, xem ô đó có nạn nhân không. Siêu âm chỉ nhìn phía trước, vậy robot phải làm gì để biết lối bên phải có mở không?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Chương trình chính: **đi một ô**, rồi **lặp lại cho đến khi** thấy vàng { **đi một ô** }.",
-      "moSauLanThu": 3
+      "noiDung": "Robot đứng im ngay từ đầu? Lúc xuất phát, cảm biến màu đang nhìn thấy màu gì, và màu đó có nghĩa gì với chương trình của bạn? Robot chạy hoài mà bỏ sót nhánh? Tay phải luôn chạm tường thì vừa vào một ô mới, phải thử **hướng nào trước tiên**, bị chặn thì thử hướng nào kế tiếp? Gặp nạn nhân rồi mà không về? Cứ giữ đúng cách đi đó thì có tới nhà không, và robot phải nhớ điều gì để biết lúc nào được dừng?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 260

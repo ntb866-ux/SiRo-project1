@@ -480,8 +480,8 @@
     "mauGiua",
     "thoiGian"
   ],
-  "deBai": "Bài hát có bốn nốt nhạc màu, nhưng chúng bị xáo trộn! Hãy đưa **mỗi nốt** từ hàng trên xuống **ô cùng màu** trên khuông nhạc ở hàng dưới. Mỗi nốt đúng ô được **20 điểm**.\n\nMỗi lần bấm Chạy, bốn nốt lại **đổi chỗ**. Bốn ô trên khuông thì không đổi. Từ trái sang phải: **đỏ** (cột 0), **vàng** (cột 1), **xanh lá** (cột 2), **xanh dương** (cột 3).\n\n**Số đo**: các cột cách nhau **40 cm**. Xe đứng ở lối giữa, ngay cột 0. Hàng nốt nhạc cách lối giữa **50 cm** về phía trước, khuông nhạc cách **50 cm** về phía sau.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay nhìn chúc xuống: đi tới **24 cm** thì nó thấy rõ màu nốt nhạc, đi thêm **9 cm** thì nốt nằm gọn trong lồng.",
-  "nguyenLi": "**Vị trí là một con số.** Đánh số bốn cột 0, 1, 2, 3 như trên trục số. Đi từ cột *ô* tới cột *n* thì độ dời là **n − ô** cột, mỗi cột 40 cm. Kết quả **dương** là sang phải, **âm** là sang trái, bằng **0** là đứng yên. Khối \"đi tới\" nhận số âm thì xe lùi, nên một công thức 40 × (n − ô) dùng cho mọi trường hợp.\n\n**Cảm biến màu làm việc thế nào?** Nó chiếu ánh sáng trắng rồi đo phần đỏ, lục, lam dội về. Vật đỏ hấp thụ lục và lam, chỉ phản xạ đỏ. Vật vàng phản xạ cả đỏ lẫn lục.\n\n**Đổi màu thành số.** Bốn khối \"nếu\" biến màu đọc được thành số cột đích. Từ đó về sau chương trình chỉ làm toán với con số, không cần nhớ màu nữa. Nhờ vậy 24 cách xáo trộn đều dùng chung một chương trình.\n\nNói với học sinh: bạn đang ở tầng 3 và muốn xuống tầng 1. Lấy 1 − 3 = −2: đi 2 tầng, dấu trừ nghĩa là đi xuống.",
+  "deBai": "Bài hát có bốn nốt nhạc màu, nhưng chúng bị xáo trộn! Hãy đưa **mỗi nốt** từ hàng trên xuống **ô cùng màu** trên khuông nhạc ở hàng dưới. Mỗi nốt đúng ô được **20 điểm**.\n\nMỗi lần bấm Chạy, bốn nốt lại **đổi chỗ**. Bốn ô trên khuông thì không đổi. Từ trái sang phải: **đỏ** (cột 0), **vàng** (cột 1), **xanh lá** (cột 2), **xanh dương** (cột 3).\n\n**Số đo**: các cột cách nhau **40 cm**. Xe đứng ở lối giữa, ngay cột 0. Hàng nốt nhạc cách lối giữa **50 cm** về phía trước, khuông nhạc cách **50 cm** về phía sau.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. **Cảm biến màu** ở đầu tay nhìn chúc xuống: đi tới **24 cm** thì nó thấy rõ màu nốt nhạc, đi thêm **9 cm** thì nốt nằm gọn trong lồng. **Trục bánh** là đường nối hai bánh xe; khối \"đi tới\" đưa trục bánh đi đúng quãng bạn ghi. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.",
+  "nguyenLi": "**Vị trí là một con số.** Đánh số bốn cột 0, 1, 2, 3 như trên trục số. Độ dời là số cột đích **trừ** số cột đang đứng. Kết quả **dương** là sang phải, **âm** là sang trái, bằng **0** là đứng yên. Một phép trừ dùng cho mọi trường hợp.\n\n**Cảm biến màu làm việc thế nào?** Nó chiếu ánh sáng trắng rồi đo phần đỏ, lục, lam dội về. Vật đỏ hấp thụ lục và lam, chỉ phản xạ đỏ. Vật vàng phản xạ cả đỏ lẫn lục.\n\n**Đổi màu thành số.** Mỗi màu ứng với đúng một cột. Đổi được màu thành số cột rồi thì chương trình chỉ còn làm toán, không cần nhớ màu nữa. Nhờ vậy 24 cách xáo trộn đều dùng chung một chương trình.\n\nNói với học sinh: bạn đang ở tầng 3 và muốn xuống tầng 1. Lấy 1 − 3 = −2: đi 2 tầng, dấu trừ nghĩa là đi xuống.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -535,18 +535,14 @@
     }
   ],
   "goiY": [
-    "Làm một nốt trước: tới gần, đọc màu, lấy vào lồng, lùi về lối giữa. Giờ xe cần biết điều gì để đi tiếp?",
+    "Bạn đang ở tầng 3, thang máy hỏi bạn muốn tới tầng mấy. Nó tính số tầng phải đi và đi lên hay đi xuống bằng cách nào? Robot đi giữa các cột nhạc có giống vậy không?",
     {
-      "noiDung": "Lấy nốt: giơ lồng, đi 24, đọc màu, đi 9, hạ lồng, lùi 33. Đặt nốt: quay phải 180, đi 36, giơ lồng, lùi 36, quay phải 180.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Dùng bốn khối nếu để đặt biến **đích**: đỏ là 0, vàng là 1, xanh lá là 2, xanh dương là 3. Dùng biến **ô** nhớ xe đang ở cột nào.",
+      "noiDung": "Đưa đúng **một nốt** trước đã, rồi mới nghĩ tới bốn nốt. Lấy nốt xong, robot cần biết hai con số: nốt này phải tới cột nào, và xe đang ở cột nào. Con số thứ nhất lấy từ đâu? Con số thứ hai thay đổi lúc nào?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Khối **tới cột (n)**: quay phải 90, đi **40 × (n − ô)**, quay trái 90, đặt ô = n. Vòng lặp 4 lần: tới cột (cột), lấy nốt, tới cột (đích), đặt nốt, tăng cột thêm 1.",
-      "moSauLanThu": 3
+      "noiDung": "Thả đúng ô rồi mà nốt vẫn chạy khỏi ô? Nốt vừa thả nằm ngay **trước mũi xe**. Xe đi tới thì chuyện gì xảy ra? Vậy lúc thả, mũi xe nên chỉ về phía nào để còn rời đi được? Nốt đầu đúng mà các nốt sau lệch cột? Mỗi lần xe sang cột khác, robot có sửa lại điều nó nhớ về chỗ đang đứng không? Cột kế tiếp có khi nằm bên trái.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 260

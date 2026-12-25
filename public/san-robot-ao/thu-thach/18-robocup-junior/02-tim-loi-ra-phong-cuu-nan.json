@@ -597,7 +597,7 @@
   ],
   "hienTiaDo": true,
   "deBai": "Robot vừa cứu xong nạn nhân và đang đứng **giữa phòng**. Khói mù mịt, robot không còn nhớ mình vào từ cửa nào.\n\nBốn bức tường đều có ô cửa. Hai cửa đã bị **bịt kín**, hai cửa còn **mở**:\n\n- **Lối vào**: trên sàn có vạch **bạc** sáng loáng. Đừng ra lối này!\n- **Lối ra**: trên sàn có vạch **đen**. Hãy đi qua vạch này ra ngoài.\n\nMỗi lần bấm Chạy, các cửa và hướng của robot lại đổi.\n\n**Số đo**: tường cách giữa phòng **60 cm**, vạch ở cửa cách giữa phòng **55 cm**. Qua cửa mở, siêu âm đo được xa hơn **90 cm**. Xe có **siêu âm** ở mũi và **mắt dò line** dưới mũi, trước trục bánh 12 cm. Sàn phòng màu **xám**, độ sáng khoảng **47**.",
-  "nguyenLi": "**Hai câu hỏi, hai cảm biến.** Siêu âm trả lời \"cửa này có mở không?\" từ xa, khỏi phải đi tới từng cửa. Nhưng nó không biết vạch trên sàn màu gì. Mắt dò line trả lời câu đó, chỉ khi đã tới sát vạch.\n\n**Ba mức sáng, hai ngưỡng.** Vạch đen hấp thụ gần hết ánh sáng: khoảng **10**. Sàn xám dội một nửa: khoảng **47**. Vạch bạc dội gần hết: khoảng **85**. Muốn tách ba mức cần **hai** ngưỡng, đặt vào giữa các mức: 25 và 75.\n\n**Vì sao kim loại sáng?** Trong kim loại có rất nhiều **êlectron tự do**. Ánh sáng tới làm chúng dao động và phát lại ánh sáng gần như nguyên vẹn. Bề mặt nhẵn thì ánh sáng dội theo một hướng, đó là **phản xạ gương**. Giấy trắng cũng dội nhiều nhưng tỏa ra mọi hướng, gọi là **phản xạ khuếch tán**.\n\n**Thử sai có hệ thống.** Gặp vạch bạc thì về đúng giữa phòng rồi thử cửa kế tiếp. Nhờ luôn quay về cùng một chỗ, phép đo ở cửa sau vẫn đúng.\n\nNói với học sinh: lạc trong trung tâm thương mại, bạn đứng ở sảnh giữa, nhìn quanh xem lối nào thông, tới nơi đọc biển. Sai thì quay về sảnh, đừng đi lang thang.",
+  "nguyenLi": "**Hai câu hỏi, hai cảm biến.** Siêu âm trả lời \"cửa này có mở không?\" từ xa, khỏi phải đi tới từng cửa. Nhưng nó không biết vạch trên sàn màu gì. Mắt dò line trả lời câu đó, chỉ khi đã tới sát vạch.\n\n**Ba mức sáng, hai ngưỡng.** Vạch đen hấp thụ gần hết ánh sáng: khoảng **10**. Sàn xám dội một nửa: khoảng **47**. Vạch bạc dội gần hết: khoảng **85**. Muốn tách ba mức thì một ngưỡng không đủ, cần **hai**, mỗi ngưỡng nằm giữa hai mức cạnh nhau.\n\n**Vì sao kim loại sáng?** Trong kim loại có rất nhiều **êlectron tự do**. Ánh sáng tới làm chúng dao động và phát lại ánh sáng gần như nguyên vẹn. Bề mặt nhẵn thì ánh sáng dội theo một hướng, đó là **phản xạ gương**. Giấy trắng cũng dội nhiều nhưng tỏa ra mọi hướng, gọi là **phản xạ khuếch tán**.\n\n**Thử sai có hệ thống.** Phép đo từ giữa phòng chỉ đúng khi robot thật sự ở giữa phòng. Vì vậy lần thử sai nào cũng phải kết thúc ở cùng một chỗ.\n\nNói với học sinh: lạc trong trung tâm thương mại, bạn đứng ở sảnh giữa, nhìn quanh xem lối nào thông, tới nơi đọc biển. Sai thì quay về sảnh, đừng đi lang thang.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -648,14 +648,14 @@
     }
   ],
   "goiY": [
-    "Quay từng góc 90° và xem số đo siêu âm. Cửa bịt đo được bao nhiêu, cửa mở đo được bao nhiêu?",
+    "Tắt đèn, đứng giữa phòng, cầm một cây gậy dài. Bạn tìm cửa mở bằng cách nào mà không phải đi tới từng bức tường? Tới cửa rồi, bạn sờ gì dưới sàn để biết đúng lối ra?",
     {
-      "noiDung": "**Lặp lại cho đến khi** khoảng cách > 70: quay phải 90. Vậy là xe đang nhìn ra một cửa mở. Chạy tới, **chờ đến khi** độ sáng < 25 **hoặc** > 75 rồi dừng.",
-      "moSauLanThu": 1
+      "noiDung": "Robot làm hai việc nối nhau: **tìm hướng có cửa mở**, rồi **tới tận cửa xem vạch**. Mỗi việc dùng cảm biến nào? Nếu vạch cho biết đây là lối vào thì robot phải trở lại đâu để việc tìm kiếm còn đúng?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Nếu độ sáng > 75 là vạch bạc: lùi 43 về giữa phòng, quay phải 90, tìm tiếp. Đặt tất cả vào **lặp lại cho đến khi** độ sáng < 25. Ra khỏi vòng lặp thì đi tới 42.",
-      "moSauLanThu": 2
+      "noiDung": "Xe lao qua vạch? Vạch chỉ rộng vài xentimét. Đi xong một bước dài rồi mới hỏi sàn thì đã nhảy qua vạch. Robot có thể **đang chạy mà vẫn hỏi** không? Nhận nhầm vạch? Đặt xe lên sàn, lên vạch đen, lên vạch bạc rồi ghi ba số đo được. Muốn phân biệt hai thứ thì so với một số nằm **ở giữa** hai số đó. Ba thứ thì cần mấy số ở giữa? Lùi về mà húc tường thì đo lại từ vạch tới giữa phòng, nhớ mắt dò line ở trước trục bánh 12 cm.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

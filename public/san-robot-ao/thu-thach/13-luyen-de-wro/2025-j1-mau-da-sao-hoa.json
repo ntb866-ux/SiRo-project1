@@ -465,8 +465,8 @@
     "mauGiua",
     "thoiGian"
   ],
-  "deBai": "Các nhà khoa học trên Sao Hỏa cần **bốn mẫu đá**. Hãy đưa mỗi mẫu về **phòng thí nghiệm cùng màu**. Mỗi mẫu đúng phòng được **15 điểm**.\n\nCó **sáu chỗ lấy mẫu**, ba ở trên và ba ở dưới lối đi, nhưng chỉ bốn chỗ có đá. Mỗi lần bấm Chạy, đá lại nằm **chỗ khác**.\n\nBốn phòng ở bốn góc: **đỏ** trên trái, **vàng** trên phải, **xanh lá** dưới trái, **xanh dương** dưới phải. Đừng xô lệch bốn **tảng đá nâu**.\n\n**Số đo**: gốc tọa độ ở giữa sân, xe đứng ở x = **−30**, nhìn lên trên. Các chỗ lấy mẫu ở x = **−30, 0, 30**, các phòng ở x = **−75** và **75**. Tất cả đều cách lối đi **40 cm** về phía trên hoặc phía dưới.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Từ lối đi, tới **14 cm** thì **cảm biến màu** thấy rõ mẫu đá, đi thêm **9 cm** thì mẫu nằm trong lồng.",
-  "nguyenLi": "**Hai dấu chỉ bốn góc.** Mỗi phòng ứng với một cặp số: *ngang* là −1 (trái) hoặc 1 (phải), *dọc* là 1 (trên) hoặc −1 (dưới). Hai lựa chọn nhân hai lựa chọn là **4 góc**. Đó cũng là bốn góc phần tư của mặt phẳng tọa độ.\n\n**Dấu làm thay câu \"nếu\".** Xe đang ở hoành độ x, phòng ở 75 × ngang, nên độ dời là **75 × ngang − x**. Kết quả âm thì khối \"đi tới\" tự chạy lùi. Góc quay **90 × dọc** cũng vậy: quay trái 90° để nhìn lên, hoặc quay trái −90° để nhìn xuống. Một đoạn chương trình giao được cho cả bốn phòng.\n\n**Đường về là đường đi viết ngược.** Muốn về chỗ cũ, làm các bước theo thứ tự ngược lại và đổi chiều từng bước: tới thành lùi, trái thành phải.\n\n**Vì sao phải lấy mẫu đá?** Đất Sao Hỏa có màu đỏ gạch vì chứa **sắt oxit**, giống gỉ sắt. Màu của đá cho biết nó phản xạ ánh sáng nào, từ đó đoán được khoáng chất bên trong. Có loại khoáng chỉ hình thành khi có nước, nên mẫu đá kể lại quá khứ của hành tinh.\n\nNói với học sinh: để chỉ một góc lớp học, bạn chỉ cần trả lời hai câu: trái hay phải, trên hay dưới.",
+  "deBai": "Các nhà khoa học trên Sao Hỏa cần **bốn mẫu đá**. Hãy đưa mỗi mẫu về **phòng thí nghiệm cùng màu**. Mỗi mẫu đúng phòng được **15 điểm**.\n\nCó **sáu chỗ lấy mẫu**, ba ở trên và ba ở dưới lối đi, nhưng chỉ bốn chỗ có đá. Mỗi lần bấm Chạy, đá lại nằm **chỗ khác**.\n\nBốn phòng ở bốn góc: **đỏ** trên trái, **vàng** trên phải, **xanh lá** dưới trái, **xanh dương** dưới phải. Đừng xô lệch bốn **tảng đá nâu**.\n\n**Số đo**: gốc tọa độ ở giữa sân, xe đứng ở x = **−30**, nhìn lên trên. Các chỗ lấy mẫu ở x = **−30, 0, 30**, các phòng ở x = **−75** và **75**. Tất cả đều cách lối đi **40 cm** về phía trên hoặc phía dưới.\n\nXe có **cánh tay mang lồng** (cổng **C**: 80 là giơ, 0 là hạ), tâm lồng trước trục bánh **17 cm**. Từ lối đi, tới **14 cm** thì **cảm biến màu** thấy rõ mẫu đá, đi thêm **9 cm** thì mẫu nằm trong lồng. **Trục bánh** là đường nối hai bánh xe; khối \"đi tới\" đưa trục bánh đi đúng quãng bạn ghi. Lúc xuất phát lồng đang hạ. Cách dùng lồng: tới gần vật thì lồng phải đang **giơ**, vật nằm ngay dưới lồng thì **hạ** xuống để kéo vật đi, tới nơi thì **giơ** lên để thả.",
+  "nguyenLi": "**Hai dấu chỉ bốn góc.** Mỗi phòng ứng với một cặp số: *ngang* là −1 (trái) hoặc 1 (phải), *dọc* là 1 (trên) hoặc −1 (dưới). Hai lựa chọn nhân hai lựa chọn là **4 góc**. Đó cũng là bốn góc phần tư của mặt phẳng tọa độ.\n\n**Dấu cho biết chiều.** Độ dời bằng hoành độ đích trừ hoành độ đang đứng. Kết quả dương là sang phải, âm là sang trái. Góc quay cũng có dấu: quay trái một góc âm chính là quay phải. Nhờ dấu, bốn phòng không cần bốn đoạn chương trình riêng.\n\n**Đường về là đường đi viết ngược.** Muốn về chỗ cũ, làm các bước theo thứ tự ngược lại và đổi chiều từng bước: tới thành lùi, trái thành phải.\n\n**Vì sao phải lấy mẫu đá?** Đất Sao Hỏa có màu đỏ gạch vì chứa **sắt oxit**, giống gỉ sắt. Màu của đá cho biết nó phản xạ ánh sáng nào, từ đó đoán được khoáng chất bên trong. Có loại khoáng chỉ hình thành khi có nước, nên mẫu đá kể lại quá khứ của hành tinh.\n\nNói với học sinh: để chỉ một góc lớp học, bạn chỉ cần trả lời hai câu: trái hay phải, trên hay dưới.",
   "mucTieu": [
     {
       "loai": "diemToiThieu",
@@ -529,18 +529,14 @@
     }
   ],
   "goiY": [
-    "Làm một chỗ lấy mẫu trước: tới gần, đọc màu, lấy, lùi về lối đi. Nếu chỗ đó trống thì xe phải làm gì?",
+    "Chỉ một góc lớp học mà chỉ được trả lời hai câu có hai lựa chọn. Bạn hỏi hai câu nào? Bốn phòng thí nghiệm có chỉ được bằng cách đó không?",
     {
-      "noiDung": "Dùng hai biến **ngang** và **dọc**. Đỏ: −1 và 1. Vàng: 1 và 1. Xanh lá: −1 và −1. Xanh dương: 1 và −1. Đặt ngang = 0 trước khi đọc để biết chỗ trống.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Khối **giao mẫu**: quay cho xe nhìn sang phải, đi **75 × ngang − x**, quay trái **90 × dọc**, đi 23, giơ lồng, rồi làm ngược lại để về. Biến **bên** là 1 khi xe đang nhìn lên, −1 khi nhìn xuống, nên bước quay đầu tiên là phải **90 × bên**.",
+      "noiDung": "Làm trọn **một mẫu đá** trước đã. Nhìn màu xong, robot cần biết hai điều: phòng ở **bên nào** và ở **phía nào**. Quãng đường tới phòng còn tùy xe đang đứng ở cột nào. Muốn tính quãng đó thì lấy số nào trừ số nào?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Vòng ngoài **lặp 3** cột, vòng trong **lặp 2** bên. Cuối vòng trong: quay phải 180, bên = −1 × bên. Cuối vòng ngoài: phải 90, đi 30, trái 90, tăng x thêm 30.",
-      "moSauLanThu": 3
+      "noiDung": "Mẫu đá không theo xe? Xem lồng đang cao hay thấp lúc tới gần mẫu, và lúc chở đi. Xe đi lạc sau khi giao mẫu đầu tiên? Đường về là đường đi viết ngược: bước cuối làm trước, mọi chiều đều đổi. Lấy mẫu ở hàng dưới mới lạc? Lúc đó mũi xe chỉ xuống dưới, nên bên phải của xe là bên nào của sân?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 330
