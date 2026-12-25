@@ -1,5 +1,5 @@
-// Sân Robot Ảo – người nạp túi: đặt từng túi vào vùng nạp trong lúc chương trình đang chạy (chặng "Thi túi đậu").
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – người nạp túi: đặt từng túi vào vùng nạp trong lúc chương trình đang chạy (chặng "Thi túi đậu").
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Trường thêm trong tệp bài (mỗi phiên bản sân bienThe ghi đè được):
 //

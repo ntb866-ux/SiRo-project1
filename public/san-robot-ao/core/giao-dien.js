@@ -1,5 +1,5 @@
-// Sân Robot Ảo – khung đề bài bên cạnh sân và hộp thông báo kết quả.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – khung đề bài bên cạnh sân và hộp thông báo kết quả.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 
 var SRA = window.SRA || {};
 window.SRA = SRA;
@@ -64,7 +64,7 @@ SRA.giaoDien = new function() {
   this.dung = function(bai, san, danhSach) {
     document.body.classList.add('sra-che-do');
     let tieuDe = sraT(bai.tieuDe, bai.tieuDeEn || bai.tieuDe);
-    document.title = tieuDe + ' · Sân Robot Ảo';
+    document.title = tieuDe + ' · Blocksbot';
 
     let chang = changCuaBai();
     let sao = bai.sao || [{}, {}, {}];

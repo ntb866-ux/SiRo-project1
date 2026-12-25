@@ -1,4 +1,4 @@
-// Sân Robot Ảo – chia vùng làm việc trong bài: thu gọn bảng thông tin bài,
+// Blocksbot – chia vùng làm việc trong bài: thu gọn bảng thông tin bài,
 // kéo thanh chia giữa vùng lập trình (khối / Python) và sân mô phỏng (có bảng lắp ráp xe).
 // Kích thước được nhớ trong localStorage. GPL v3.
 (function() {

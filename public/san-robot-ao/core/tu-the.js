@@ -1,5 +1,5 @@
-// Sân Robot Ảo – chấm tư thế của xe: tập theo huấn luyện viên (hướng xe và góc tay), quay mặt về từng vật.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – chấm tư thế của xe: tập theo huấn luyện viên (hướng xe và góc tay), quay mặt về từng vật.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Điều kiện chấm thêm:
 //   { "loai": "chuoiTuThe", "tuThe": [[45, 60], [45, 0]], "saiSo": 10, "giay": 0.3 }

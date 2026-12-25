@@ -1,4 +1,4 @@
-/* Sân Robot Ảo – trang nộp kết quả và trang tổng hợp lớp (dùng thêm màu của chon-bai.css). GPL v3. */
+/* Blocksbot – trang nộp kết quả và trang tổng hợp lớp (dùng thêm màu của chon-bai.css). GPL v3. */
 @media (prefers-color-scheme: dark) { :root { --nguy: #f87171; } }
 [hidden] { display: none !important; }
 main.hep { max-width: 720px; }

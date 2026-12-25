@@ -1,5 +1,5 @@
-// Sân Robot Ảo – điều kiện "hai xe gặp nhau": lúc robot dừng thì vật chuyển động đang ở ngang robot.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – điều kiện "hai xe gặp nhau": lúc robot dừng thì vật chuyển động đang ở ngang robot.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Dùng trong tệp bài có "chuyenDong" (core/vat-chuyen-dong.js), vật chạy dọc theo trục y ở làn bên cạnh:
 //   { "loai": "gapNhau", "vatThe": 0, "saiSo": 10 }

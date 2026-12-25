@@ -1,5 +1,5 @@
-// Sân Robot Ảo – mê cung ngẫu nhiên có mã số (map "Maze: Perfect" của GEARS).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – mê cung ngẫu nhiên có mã số (map "Maze: Perfect" của GEARS).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Trường thêm trong tệp bài:
 //   "meCung": { "cot": 5, "hang": 5, "o": 40, "soBan": 100, "dayTuong": 3, "caoTuong": 10, "mauTuong": "#7A8A9A" }

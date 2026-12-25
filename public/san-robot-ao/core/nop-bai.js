@@ -1,5 +1,5 @@
-// Sân Robot Ảo – trang nộp kết quả: học sinh ghi tên, lớp rồi tải tệp hoặc chép mã để gửi giáo viên.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – trang nộp kết quả: học sinh ghi tên, lớp rồi tải tệp hoặc chép mã để gửi giáo viên.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 // Trang không gửi gì lên mạng. Tên và lớp được nhớ trên máy để lần sau khỏi gõ lại.
 (function() {
   const KHOA = 'sanRobotAo.hocSinh.v1';

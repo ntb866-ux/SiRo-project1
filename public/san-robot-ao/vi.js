@@ -1,6 +1,6 @@
 /*
- * Sân Robot Ảo – bản dịch tiếng Việt cho GEARS.
- * Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. Phát hành theo GPL v3.
+ * Blocksbot – bản dịch tiếng Việt cho GEARS.
+ * Copyright (C) 2026 những người đóng góp cho Blocksbot. Phát hành theo GPL v3.
  *
  * Tệp này nạp ngay sau js/msg.js. Nó không sửa msg.js mà thêm khóa `vi`
  * vào từng mục của MSGS, nên khi cập nhật GEARS bản mới không bị xung đột.
@@ -426,7 +426,7 @@ var SRA_VI = {
     applyVi(Object.keys(msgs));
   };
 
-  // Cho phép mã của Sân Robot Ảo thêm khóa mới chỉ bằng tiếng Việt.
+  // Cho phép mã của Blocksbot thêm khóa mới chỉ bằng tiếng Việt.
   i18n.appendVi = function(msgs) {
     Object.assign(SRA_VI, msgs);
     applyVi(Object.keys(msgs));

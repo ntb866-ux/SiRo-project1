@@ -4,7 +4,7 @@
 # Các bài dựng theo TINH THẦN thể lệ của những cuộc thi robot phổ biến cho học sinh (dò line cứu hộ có dấu
 # xanh ở ngã rẽ, mê cung cứu hộ ô vuông có ô hố và ô màu, võ đài sumo, thảm nhiệm vụ phân loại theo màu).
 # Không chép bản vẽ sân, hình ảnh, tên gọi hay nhãn hiệu của cuộc thi nào: bố cục, kích thước, màu và luật chấm
-# là thiết kế riêng của Sân Robot Ảo, chỉ giữ những quy tắc hình học chung (vạch đen trên nền trắng, dấu màu
+# là thiết kế riêng của Blocksbot, chỉ giữ những quy tắc hình học chung (vạch đen trên nền trắng, dấu màu
 # vuông nhỏ, lưới ô vuông, vòng tròn có viền trắng). Nguồn tham khảo: docs/bai-san-thi-robot.md.
 #
 # Tọa độ cm, gốc ở tâm sân, y lên trên, góc 0 = mũi xe chỉ lên, góc 90 = sang phải. Vị trí xe = điểm giữa

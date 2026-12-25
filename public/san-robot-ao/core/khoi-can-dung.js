@@ -1,7 +1,7 @@
-// Sân Robot Ảo – mục "Khối cần dùng" trên khung đề bài: các khối di chuyển, cảm biến, thiết bị, điều
+// Blocksbot – mục "Khối cần dùng" trên khung đề bài: các khối di chuyển, cảm biến, thiết bị, điều
 // khiển và biến mà bài cần, để rời từng khối với số mặc định (không phải lời giải). Học sinh kéo khối sang vùng lập trình,
 // hoặc bấm vào khối để thêm.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Danh sách lấy tự động từ chương trình mẫu của bài (code-mau/<mã-bài>.json) nên bài mới không phải khai báo
 // gì thêm. Phép toán, so sánh và danh sách không nêu ra: học sinh tự nghĩ cách ghép.

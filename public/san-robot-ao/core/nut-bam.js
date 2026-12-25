@@ -1,5 +1,5 @@
-// Sân Robot Ảo – nút trên xe bấm được lúc chương trình đang chạy, người giúp dời vật cản, la bàn.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – nút trên xe bấm được lúc chương trình đang chạy, người giúp dời vật cản, la bàn.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Nút trên xe: khối "nút trên xe đang được bấm?" đọc nút giữa của bộ điều khiển. Trong lúc chạy, học sinh
 // bấm nút tròn hiện trên sân (hoặc bấm thẳng vào chiếc xe). Mỗi lần bấm giữ ít nhất 0,3 giây mô phỏng để

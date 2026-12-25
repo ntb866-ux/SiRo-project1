@@ -1,5 +1,5 @@
-// Sân Robot Ảo – đóng gói kết quả của một học sinh để nộp, đọc lại và gộp ở trang tổng hợp cả lớp.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – đóng gói kết quả của một học sinh để nộp, đọc lại và gộp ở trang tổng hợp cả lớp.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Học sinh không vào lớp trên máy chủ thì tải tệp .json hoặc chép mã rồi tự nộp cho giáo viên.
 // Mã nộp là chính nội dung tệp đó, nén rồi viết bằng chữ cái và số (SRA1z.… nén, SRA1u.… không nén),

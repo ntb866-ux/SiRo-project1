@@ -4,7 +4,7 @@
 # Ba bài có cốt truyện, dựng theo tinh thần các challenge của giáo trình lập trình robot giáo dục
 # của CMU Robotics Academy (Search for Ice / Ice Sample Collection, Detour Detection / Washed Out
 # Roadway, Subterranean Challenge). Đề gốc không công khai: sân, số đo và luật chấm là thiết kế
-# riêng của Sân Robot Ảo.
+# riêng của Blocksbot.
 #
 # Tọa độ cm, gốc ở tâm sân, y lên trên, góc 0 = mũi xe chỉ lên. Vị trí xe = điểm giữa hai bánh.
 # Mắt dò line TCRT5000 đọc độ sáng hồng ngoại ≈ 4 + 86·max(R,G,B)/255 (%), nên mọi hình vẽ trên

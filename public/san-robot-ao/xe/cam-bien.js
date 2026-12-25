@@ -1,5 +1,5 @@
-// Sân Robot Ảo – xe lắp mô-đun: mô phỏng cảm biến theo nguyên lí của linh kiện thật.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – xe lắp mô-đun: mô phỏng cảm biến theo nguyên lí của linh kiện thật.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Không dùng mã đo của GEARS. Mỗi cảm biến chỉ giữ TÊN HÀM mà thư viện Python và các khối
 // lệnh có sẵn gọi (getDistance, getRGB, isPressed, getYawAngle, getPosition…), còn cách đo viết lại:

@@ -213,7 +213,7 @@ var simPanel = new function() {
   this.setupJoystickKeyControls = function() {
     let left, right, up, down, shift = false;
 
-    // Xe 4 bánh của Sân Robot Ảo (omni, mecanum): bánh trước C, D (robot.sraBanhPhu) mặc định quay theo
+    // Xe 4 bánh của Blocksbot (omni, mecanum): bánh trước C, D (robot.sraBanhPhu) mặc định quay theo
     // bánh sau cùng bên; mecanum đi ngang thì đặt riêng.
     function chayBanh(w, v) {
       w.speed_sp = v;

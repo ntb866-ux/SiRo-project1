@@ -1,5 +1,5 @@
-// Sân Robot Ảo – khung thử thách chạy trên GEARS (GearsBot).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – khung thử thách chạy trên GEARS (GearsBot).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Tệp này được nạp khi trang GEARS mở với tham số ?baiTap=<mã-bài>.
 // Nó đọc tệp bài (thu-thach/<mã-bài>.json) và tệp sân (san/<sân>/world.json),
@@ -27,8 +27,8 @@ SRA.world = new function() {
   let self = this;
 
   this.name = 'sanRobotAo_thuThach';
-  this.shortDescription = 'Thử thách Sân Robot Ảo';
-  this.longDescription = '<p>Thế giới dùng cho các bài thử thách của Sân Robot Ảo.</p>';
+  this.shortDescription = 'Thử thách Blocksbot';
+  this.longDescription = '<p>Thế giới dùng cho các bài thử thách của Blocksbot.</p>';
   this.thumbnail = 'san-robot-ao/san/luoi-toa-do/thumb.png';
   this.optionsConfigurations = [];
 
@@ -406,7 +406,7 @@ SRA.napRobot = function(ten) {
     })
     .catch(function(e) {
       // Chưa có robot chuẩn (gói G2): dùng robot mặc định của GEARS
-      console.warn('[Sân Robot Ảo] Không có robot "' + ten + '", dùng robot mặc định.', e);
+      console.warn('[Blocksbot] Không có robot "' + ten + '", dùng robot mặc định.', e);
       robot.options = {};
       Object.assign(robot.options, robotTemplates[0]);
     });
@@ -417,7 +417,7 @@ SRA.napBai = async function(id) {
   bai.id = id;
   let san = await SRA.docJSON(SRA.GOC + 'san/' + bai.san + '/world.json');
   let danhSach = null;
-  try { danhSach = await SRADanhSach.doc(SRA.GOC + 'thu-thach/'); } catch (e) { console.warn('[Sân Robot Ảo]', e); }
+  try { danhSach = await SRADanhSach.doc(SRA.GOC + 'thu-thach/'); } catch (e) { console.warn('[Blocksbot]', e); }
   SRA.bai = bai;
   SRA.san = san;
   SRA.danhSach = danhSach;

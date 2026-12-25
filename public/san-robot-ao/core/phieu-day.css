@@ -1,4 +1,4 @@
-/* Sân Robot Ảo – phiếu dạy A4 cho giáo viên. GPL v3. */
+/* Blocksbot – phiếu dạy A4 cho giáo viên. GPL v3. */
 @page { size: A4 portrait; margin: 0; }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }

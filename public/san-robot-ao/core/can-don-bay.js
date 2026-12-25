@@ -1,5 +1,5 @@
-// Sân Robot Ảo – điều kiện cho cân đòn (bài đòn bẩy).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – điều kiện cho cân đòn (bài đòn bẩy).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Dùng trong tệp bài:
 //   { "loai": "canThangBang", "vatThe": [0, 1], "saiSo": 1.5 }

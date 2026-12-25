@@ -1,5 +1,5 @@
-// Sân Robot Ảo – ngọn lửa trên sân, thổi tắt lửa, thả hộp cứu thương đúng chỗ.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – ngọn lửa trên sân, thổi tắt lửa, thả hộp cứu thương đúng chỗ.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Trường thêm trong tệp bài (mỗi phiên bản sân bienThe ghi đè được):
 //

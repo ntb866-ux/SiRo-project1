@@ -1,6 +1,6 @@
 # Bốn bài Chặng 9: nút bấm, nhờ người giúp, dọn đường, la bàn
 
-Tài liệu cho giáo viên. Bốn bài trong `thu-thach/11-nhiem-vu-tham-hiem`, lấy ý tưởng từ các challenge của CMU Robotics Academy (Touch to Move, CoBot Assist, Clearing the Road, Turn Around the Craters). Đề, sân, số đo và luật chấm là thiết kế riêng của Sân Robot Ảo.
+Tài liệu cho giáo viên. Bốn bài trong `thu-thach/11-nhiem-vu-tham-hiem`, lấy ý tưởng từ các challenge của CMU Robotics Academy (Touch to Move, CoBot Assist, Clearing the Road, Turn Around the Craters). Đề, sân, số đo và luật chấm là thiết kế riêng của Blocksbot.
 
 Sinh bằng `python3 scripts/san/tao-4-bai-cmu.py`. Kiểm tra: `node scripts/code-mau/kiem-tra-code-mau.js 11-nhiem-vu-tham-hiem/07` (đổi số bài), lời giải đúng và sai: `node scripts/thu-thach/kiem-tra-bai.js <mã bài>`.
 

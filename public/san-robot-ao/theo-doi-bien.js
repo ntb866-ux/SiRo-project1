@@ -1,6 +1,6 @@
 /*
- * Sân Robot Ảo – bảng theo dõi biến: hiện giá trị từng biến trên sân trong lúc chương trình chạy.
- * Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. Phát hành theo GPL v3.
+ * Blocksbot – bảng theo dõi biến: hiện giá trị từng biến trên sân trong lúc chương trình chạy.
+ * Copyright (C) 2026 những người đóng góp cho Blocksbot. Phát hành theo GPL v3.
  *
  * Nạp sau san-robot-ao/khoi-nang-cao.js (nơi ghi sanRobotAo.bienPython: tên biến → tên trong Python).
  * Bảng tự hiện khi chương trình khối có biến; chạy xong thì giữ giá trị cuối. Bấm tiêu đề để thu gọn.

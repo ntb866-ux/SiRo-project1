@@ -1,5 +1,5 @@
-// Sân Robot Ảo – tính điểm theo vật nằm trong vùng (bài sân thi robot: đẩy bóng sang sân bạn, bàn gom hàng).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – tính điểm theo vật nằm trong vùng (bài sân thi robot: đẩy bóng sang sân bạn, bàn gom hàng).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Trường thêm trong tệp bài (mỗi phiên bản sân bienThe ghi đè được):
 //   "diemSo": [ { "vatThe": [0, 1], "vung": "kho", "diem": 2 }, { "vatThe": 2, "vung": "kho", "diem": 5 } ]

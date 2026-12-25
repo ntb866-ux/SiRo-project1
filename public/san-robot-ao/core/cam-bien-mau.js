@@ -1,5 +1,5 @@
-// Sân Robot Ảo – số đo cảm biến màu theo thời gian thực và luật chấm cho bài dò đường (gói G7).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – số đo cảm biến màu theo thời gian thực và luật chấm cho bài dò đường (gói G7).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // 1. Dòng số đo cho bảng số đo chung (so-do.js): độ sáng phản xạ và màu của từng cảm biến.
 //    Bài bật bằng "soDo": ["doSangGiua", "mauGiua", ...]. Các mã dòng:

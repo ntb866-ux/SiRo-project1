@@ -1,5 +1,5 @@
-// Sân Robot Ảo – đo cú phanh: tốc độ lúc bắt đầu phanh, quãng đường phanh, giảm tốc mạnh nhất.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – đo cú phanh: tốc độ lúc bắt đầu phanh, quãng đường phanh, giảm tốc mạnh nhất.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Bắt đầu phanh = lúc cả hai bánh nhận lệnh dừng trong khi xe còn chạy. Quãng đường phanh = đoạn xe còn
 // đi thêm từ lúc đó tới khi đứng hẳn. Có nhiều cú phanh trong một lượt thì giữ số đo của cú cuối.

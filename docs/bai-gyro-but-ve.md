@@ -92,7 +92,7 @@ dừng lại
 Ở tốc độ mặc định 50% robot trôi quá đà, dừng ở khoảng **135°**: gyro đo đúng nhưng robot không phanh kịp trên băng (quán tính). Hai cách sửa, cũng là hai bậc sao:
 
 - **Sao 1–2 (lệch ≤ 5° / ≤ 2°):** quay chậm lại (đặt tốc độ 10%, robot dừng ở khoảng 93°), hoặc ra lệnh dừng sớm hơn (chờ đến khi góc > 80) rồi chỉnh dần theo số đo. Cả hai đều là **bù sai số bằng thực nghiệm**.
-- **Sao 3 (lệch ≤ 2° trong tối đa 1,8 giây):** tốc độ 10% thì chính xác nhưng chậm (khoảng 2 giây). Phải **quay nhanh rồi chậm dần**: tốc độ 40% đến 45°, rồi 10% đến 87° (khoảng 1,5 giây). Đây đúng là cách các bộ điều khiển thật làm (khối "quay … độ" của Sân Robot Ảo cũng giảm tốc khi gần tới góc đích).
+- **Sao 3 (lệch ≤ 2° trong tối đa 1,8 giây):** tốc độ 10% thì chính xác nhưng chậm (khoảng 2 giây). Phải **quay nhanh rồi chậm dần**: tốc độ 40% đến 45°, rồi 10% đến 87° (khoảng 1,5 giây). Đây đúng là cách các bộ điều khiển thật làm (khối "quay … độ" của Blocksbot cũng giảm tốc khi gần tới góc đích).
 
 Câu hỏi thảo luận: vì sao sân càng trơn robot càng trôi xa sau khi dừng? (Lực ma sát là lực hãm; ma sát nhỏ thì lực hãm nhỏ, động năng quay mất lâu hơn mới hết.)
 

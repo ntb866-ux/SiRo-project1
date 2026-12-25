@@ -1,5 +1,5 @@
-// Sân Robot Ảo – điều kiện "dừng lại trong từng vùng đủ N giây" (bài Sleep, Maze của GEARS).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – điều kiện "dừng lại trong từng vùng đủ N giây" (bài Sleep, Maze của GEARS).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Dùng trong tệp bài:
 //   { "loai": "dungLaiTrongCacVung", "vung": ["o1", "o2"], "giay": 1, "theoThuTu": false }

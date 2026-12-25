@@ -1,5 +1,5 @@
-// Sân Robot Ảo – nhãn của bài để lọc: lớp, thời lượng, kĩ năng.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – nhãn của bài để lọc: lớp, thời lượng, kĩ năng.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Mỗi bài một tệp nhan/<chặng>/<bài>.json: { "lop": 7, "phut": 30, "kiNang": ["lap", "doLine"] }.
 // Tệp riêng (không nằm trong tệp bài) vì tệp bài thường do scripts/san/*.py sinh lại.

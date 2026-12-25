@@ -1,6 +1,6 @@
 /*
- * Sân Robot Ảo – bảng khối Nâng cao, tên thiết bị trên khối động cơ, khối nam châm, khối tự tạo.
- * Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. Phát hành theo GPL v3.
+ * Blocksbot – bảng khối Nâng cao, tên thiết bị trên khối động cơ, khối nam châm, khối tự tạo.
+ * Copyright (C) 2026 những người đóng góp cho Blocksbot. Phát hành theo GPL v3.
  *
  * Nạp ngay sau san-robot-ao/khoi-kep.js, trước blockly.init(). Tệp này chỉ bọc các hàm của giao-dien.js
  * và blockly.js, không sửa chúng.

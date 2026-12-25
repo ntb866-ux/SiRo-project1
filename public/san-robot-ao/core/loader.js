@@ -1,5 +1,5 @@
-// Sân Robot Ảo – nạp khung thử thách khi trang GEARS mở với ?baiTap=<mã-bài>.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – nạp khung thử thách khi trang GEARS mở với ?baiTap=<mã-bài>.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 // Không có ?baiTap thì tệp này không làm gì, GEARS chạy như bản gốc.
 (function() {
   let id = new URLSearchParams(location.search).get('baiTap');
@@ -7,7 +7,7 @@
 
   // Chỉ cho phép mã bài dạng thu-muc/ten-bai (chữ thường, số, gạch nối)
   if (!/^[a-z0-9-]+(\/[a-z0-9-]+)*$/.test(id)) {
-    console.error('[Sân Robot Ảo] Mã bài không hợp lệ:', id);
+    console.error('[Blocksbot] Mã bài không hợp lệ:', id);
     return;
   }
 
@@ -100,7 +100,7 @@
     .then(choSanSang)
     .then(() => SRA.xemBaiLam ? SRA.xemBaiLam.mo(id) : SRA.napBai(id))
     .catch(function(e) {
-      console.error('[Sân Robot Ảo]', e);
+      console.error('[Blocksbot]', e);
       let p = document.createElement('div');
       p.className = 'sra-loi';
       p.textContent = sraT('Không mở được bài "' + id + '". ', 'Could not open lesson "' + id + '". ') + (e && e.message ? e.message : '');

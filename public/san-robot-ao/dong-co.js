@@ -1,5 +1,5 @@
-// Sân Robot Ảo – động cơ: motor yếu, gia tốc bánh (gói G5) và giữ xe đi thẳng.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – động cơ: motor yếu, gia tốc bánh (gói G5) và giữ xe đi thẳng.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Nạp từ giao-dien.js, chạy cả ở chế độ tự do lẫn chế độ thử thách.
 //

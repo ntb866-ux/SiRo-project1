@@ -1,5 +1,5 @@
-// Sân Robot Ảo – ô nút mở cổng và vật phẩm nhặt được (map Dungeon 4 và Loops 5 của GEARS).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – ô nút mở cổng và vật phẩm nhặt được (map Dungeon 4 và Loops 5 của GEARS).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Trường thêm trong tệp bài ("vatThe" là số thứ tự trong mảng "vatThe" của bài, đếm từ 0):
 //

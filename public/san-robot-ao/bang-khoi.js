@@ -1,7 +1,7 @@
 /*
- * Sân Robot Ảo – giao diện khối lệnh dễ nhìn: màu riêng cho từng nhóm, dải nút tròn chọn nhóm,
+ * Blocksbot – giao diện khối lệnh dễ nhìn: màu riêng cho từng nhóm, dải nút tròn chọn nhóm,
  * bảng khối luôn mở và cuộn liền một mạch, viền vàng quanh khối đang chạy.
- * Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. Phát hành theo GPL v3.
+ * Copyright (C) 2026 những người đóng góp cho Blocksbot. Phát hành theo GPL v3.
  *
  * Nạp sau san-robot-ao/khoi-nang-cao.js, trước blockly.init(). Bảng khối (toolbox) vẫn là bảng của
  * giao-dien.js / khoi-nang-cao.js; tệp này chỉ đổi thứ tự nhóm lúc hiện và cách hiện.

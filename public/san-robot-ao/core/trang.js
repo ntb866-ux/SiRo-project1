@@ -1,12 +1,12 @@
-// Sân Robot Ảo – phần dùng chung của trang nộp kết quả và trang tổng hợp lớp: chữ hai thứ tiếng,
-// nút đổi ngôn ngữ, tải tệp. Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – phần dùng chung của trang nộp kết quả và trang tổng hợp lớp: chữ hai thứ tiếng,
+// nút đổi ngôn ngữ, tải tệp. Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 window.SRATrang = (function() {
   const en = !sraLaTiengViet();
 
   // chu: { khoá: ['tiếng Việt', 'English'] } cho các thẻ có data-chu="khoá"; tieuDe là tên trang
   function dich(chu) {
     document.documentElement.lang = en ? 'en' : 'vi';
-    document.title = sraT(chu.tieuDe[0], chu.tieuDe[1]) + ' · Sân Robot Ảo';
+    document.title = sraT(chu.tieuDe[0], chu.tieuDe[1]) + ' · Blocksbot';
     document.querySelectorAll('[data-chu]').forEach(function(e) {
       let c = chu[e.getAttribute('data-chu')];
       e.textContent = sraT(c[0], c[1]);

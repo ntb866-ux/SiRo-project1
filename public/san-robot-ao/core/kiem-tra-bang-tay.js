@@ -1,5 +1,5 @@
-// Sân Robot Ảo – điều kiện cho xe có cánh tay ở mũi: hạ tay kiểm tra từng điểm, không kéo lê tay.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – điều kiện cho xe có cánh tay ở mũi: hạ tay kiểm tra từng điểm, không kéo lê tay.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Dùng trong tệp bài (vatThe là số thứ tự trong mảng "vatThe" của bài, vật của phiên bản sân nối tiếp sau):
 //   { "loai": "kiemTraBangTay", "vatThe": [0, 1, 2], "banKinh": 5, "goc": 10, "giay": 0.8 }

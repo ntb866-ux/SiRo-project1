@@ -1,8 +1,8 @@
 /*
- * Sân Robot Ảo – chọn chữ theo ngôn ngữ cho phần giao diện của Sân Robot Ảo.
- * Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. Phát hành theo GPL v3.
+ * Blocksbot – chọn chữ theo ngôn ngữ cho phần giao diện của Blocksbot.
+ * Copyright (C) 2026 những người đóng góp cho Blocksbot. Phát hành theo GPL v3.
  *
- * Chữ của GEARS đi qua i18n (js/msg.js + vi.js). Chữ do Sân Robot Ảo tự viết
+ * Chữ của GEARS đi qua i18n (js/msg.js + vi.js). Chữ do Blocksbot tự viết
  * (khung đề bài, bảng lắp ráp xe, bảng số đo, trang chọn bài…) dùng sraT:
  *   sraT('Đặt lại', 'Reset')
  * Tiếng Việt khi LANG là 'vi', các ngôn ngữ khác dùng tiếng Anh.

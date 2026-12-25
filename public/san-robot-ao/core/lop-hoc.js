@@ -1,5 +1,5 @@
-// Sân Robot Ảo – trang giáo viên: đọc tệp và mã học sinh nộp, hiện bảng cả lớp, xuất Excel.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – trang giáo viên: đọc tệp và mã học sinh nộp, hiện bảng cả lớp, xuất Excel.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Bảng nằm trong trình duyệt của giáo viên (localStorage). Kết quả đến từ tệp, từ mã, hoặc từ lớp trên máy chủ
 // (lop-may-chu.js); em lấy từ máy chủ có thêm mayChu: { id, lop, coMa: [bài có chương trình] }.
@@ -45,7 +45,7 @@
 
   const LOI = {
     'khong-doc-duoc': ['tệp hỏng hoặc không phải tệp kết quả', 'file is damaged or not a results file'],
-    'khong-phai-ket-qua': ['không phải tệp kết quả của Sân Robot Ảo', 'not a Sân Robot Ảo results file'],
+    'khong-phai-ket-qua': ['không phải tệp kết quả của Blocksbot', 'not a Blocksbot results file'],
     'thieu-ten': ['không có tên học sinh', 'no student name'],
     'ma-thieu': ['mã bị thiếu một đoạn, nhờ em chép lại cả mã', 'code is incomplete; ask the student to copy all of it'],
     'qua-lon': ['tệp quá lớn', 'file is too large'],
@@ -113,8 +113,8 @@
 
   async function napDanhMuc() {
     let ds = null, lt = null;
-    try { ds = await SRADanhSach.doc('thu-thach/'); } catch (e) { console.warn('[Sân Robot Ảo]', e); }
-    try { lt = await SRALoTrinh.doc(''); } catch (e) { console.warn('[Sân Robot Ảo]', e); }
+    try { ds = await SRADanhSach.doc('thu-thach/'); } catch (e) { console.warn('[Blocksbot]', e); }
+    try { lt = await SRALoTrinh.doc(''); } catch (e) { console.warn('[Blocksbot]', e); }
     let html = '<option value="daLam">' + sraT('Mọi bài đã có em làm', 'Every lesson someone has done') + '</option>';
     if (lt) {
       let so = 0;

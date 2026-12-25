@@ -1,5 +1,5 @@
-// Sân Robot Ảo – tác động vật lí riêng của từng bài (gói G8): mặt sân trơn, cú đẩy.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – tác động vật lí riêng của từng bài (gói G8): mặt sân trơn, cú đẩy.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Trường thêm trong tệp bài:
 //

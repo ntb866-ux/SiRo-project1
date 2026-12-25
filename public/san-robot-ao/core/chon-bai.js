@@ -1,6 +1,6 @@
-// Sân Robot Ảo – trang chọn bài: đọc mục lục (core/danh-sach.js) và từng tệp bài,
+// Blocksbot – trang chọn bài: đọc mục lục (core/danh-sach.js) và từng tệp bài,
 // hiện các chặng, số sao đã đạt và khóa bài nếu chặng yêu cầu làm theo thứ tự.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Giáo viên mở mọi bài bị khóa bằng cách thêm ?moKhoa=1 vào địa chỉ trang.
 // Hai cách xem: theo chặng (mục lục) và theo buổi học (lo-trinh/chinh.json). Gửi học sinh liên kết
@@ -40,14 +40,14 @@
     xoa: ['Xóa tiến độ trên máy này', 'Clear progress on this device'],
     tuDo: ['Lập trình tự do', 'Free programming'],
     chuThich: ['Tiến độ chỉ lưu trong trình duyệt này. Đổi máy, dùng chế độ ẩn danh hoặc xóa dữ liệu trình duyệt thì tiến độ sẽ mất. ' +
-      'Sân Robot Ảo dựa trên <a href="https://github.com/QuirkyCort/gears" target="_blank" rel="noopener">GEARS</a> (GPL v3), không liên kết với VEX Robotics hay LEGO.',
+      'Blocksbot dựa trên <a href="https://github.com/QuirkyCort/gears" target="_blank" rel="noopener">GEARS</a> (GPL v3), không liên kết với VEX Robotics hay LEGO.',
       'Progress is saved only in this browser. Switching devices, using a private window or clearing browser data will lose it. ' +
-      'Sân Robot Ảo is based on <a href="https://github.com/QuirkyCort/gears" target="_blank" rel="noopener">GEARS</a> (GPL v3) and is not affiliated with VEX Robotics or LEGO.'],
+      'Blocksbot is based on <a href="https://github.com/QuirkyCort/gears" target="_blank" rel="noopener">GEARS</a> (GPL v3) and is not affiliated with VEX Robotics or LEGO.'],
   };
   const chu = (k) => sraT(CHU[k][0], CHU[k][1]);
   const en = !sraLaTiengViet();
   document.documentElement.lang = en ? 'en' : 'vi';
-  document.title = chu('tieuDe') + ' · Sân Robot Ảo';
+  document.title = chu('tieuDe') + ' · Blocksbot';
   document.querySelectorAll('[data-chu]').forEach(function(e) {
     if (e.getAttribute('data-chu') == 'chuThich') e.innerHTML = chu('chuThich');
     else e.textContent = chu(e.getAttribute('data-chu'));
@@ -233,7 +233,7 @@
     document.getElementById('nutXoa').hidden = !!em;
     if (em) {
       document.querySelector('[data-chu="gioiThieu"]').textContent = sraT('Chọn một bài để bắt đầu. Mỗi bài có 3 sao, bài làm được lưu ở lớp của bạn.', 'Choose a lesson to start. Each lesson has 3 stars, and your work is saved to your class.');
-      document.querySelector('[data-chu="chuThich"]').firstChild.textContent = sraT('Bài làm được lưu ở lớp và trên trình duyệt này. Sân Robot Ảo dựa trên ', 'Your work is saved to your class and in this browser. Sân Robot Ảo is based on ');
+      document.querySelector('[data-chu="chuThich"]').firstChild.textContent = sraT('Bài làm được lưu ở lớp và trên trình duyệt này. Blocksbot dựa trên ', 'Your work is saved to your class and in this browser. Blocksbot is based on ');
     }
   }
   if (SRAMayChu.bat) {

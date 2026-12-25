@@ -1,4 +1,4 @@
-// Sân Robot Ảo – phần xử lí của máy chủ. Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – phần xử lí của máy chủ. Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Tệp này không biết mình chạy ở đâu: chỉ dùng Request, Response và Web Crypto (có cả ở Cloudflare
 // Workers lẫn Node), còn cơ sở dữ liệu đi qua csdl-d1.js hoặc csdl-sqlite.js. Nhờ vậy chuyển máy chủ

@@ -1,6 +1,6 @@
-// Sân Robot Ảo – khung bàn thi đấu dùng chung cho mọi sân: thành xanh mực, nẹp trắng, bốn góc cam,
+// Blocksbot – khung bàn thi đấu dùng chung cho mọi sân: thành xanh mực, nẹp trắng, bốn góc cam,
 // biển tên bài ở cạnh trước và nền ngoài sáng.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Khung chỉ để nhìn: vẽ thêm sau khi sân và xe đã nạp xong, nên tệp sân không phải sửa.
 //  - Không có vật lí: xe vẫn chạm vào tường thật của sân (được ốp một lớp mỏng), hoặc rơi khỏi sân treo như cũ.
@@ -236,7 +236,7 @@ SRA.khungSan = new function() {
   let napGoc = babylon.loadMeshes;
   babylon.loadMeshes = function() {
     return napGoc.apply(this, arguments).then(function(kq) {
-      try { self.dung(babylon.scene); } catch (e) { console.warn('[Sân Robot Ảo] Không vẽ được khung sân', e); }
+      try { self.dung(babylon.scene); } catch (e) { console.warn('[Blocksbot] Không vẽ được khung sân', e); }
       return kq;
     });
   };

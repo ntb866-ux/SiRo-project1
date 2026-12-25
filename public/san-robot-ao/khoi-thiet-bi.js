@@ -1,6 +1,6 @@
 /*
- * Sân Robot Ảo – khối cho cảm biến lửa, quạt thổi, con lăn hút vật, máng thả hộp cứu thương.
- * Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. Phát hành theo GPL v3.
+ * Blocksbot – khối cho cảm biến lửa, quạt thổi, con lăn hút vật, máng thả hộp cứu thương.
+ * Copyright (C) 2026 những người đóng góp cho Blocksbot. Phát hành theo GPL v3.
  *
  * Nạp ngay sau san-robot-ao/khoi-tin-hieu.js, trước blockly.init(). Khối chỉ hiện trong bảng khối Cơ bản khi xe
  * đang gắn thiết bị tương ứng (bảng khối Nâng cao thì luôn có).

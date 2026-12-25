@@ -1,5 +1,5 @@
-// Sân Robot Ảo – phần "Lớp trên máy chủ" của trang giáo viên: đăng nhập, tạo lớp, lấy kết quả vào bảng.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3. Nạp trước lop-hoc.js.
+// Blocksbot – phần "Lớp trên máy chủ" của trang giáo viên: đăng nhập, tạo lớp, lấy kết quả vào bảng.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3. Nạp trước lop-hoc.js.
 window.SRALopMayChu = (function() {
   const KHOA = 'sanRobotAo.gv.v1';
   const $k = document.getElementById('mayChu');

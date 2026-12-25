@@ -1,5 +1,5 @@
-// Sân Robot Ảo – xe lắp mô-đun: danh mục linh kiện và cách lắp thành xe.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – xe lắp mô-đun: danh mục linh kiện và cách lắp thành xe.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Xe 2 bánh kiểu xe kit bán lẻ (khung nhôm chữ U, motor TT, mạch chủ có nắp, mô-đun
 // cắm dây RJ25). Hình dáng tự thiết kế, không sao chép sản phẩm thương mại nào.

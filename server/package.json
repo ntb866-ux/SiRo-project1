@@ -2,7 +2,7 @@
   "name": "san-robot-ao-may-chu",
   "private": true,
   "type": "module",
-  "description": "Máy chủ của Sân Robot Ảo: lớp học, tiến độ và bài làm. Chạy được trên Cloudflare Workers + D1 hoặc Node + SQLite.",
+  "description": "Máy chủ của Blocksbot: lớp học, tiến độ và bài làm. Chạy được trên Cloudflare Workers + D1 hoặc Node + SQLite.",
   "license": "GPL-3.0-only",
   "engines": { "node": ">=22.13" },
   "scripts": {

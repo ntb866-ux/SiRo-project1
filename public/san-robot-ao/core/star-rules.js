@@ -1,5 +1,5 @@
-// Sân Robot Ảo – luật kiểm tra điều kiện (dùng cho mục tiêu và cho sao).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – luật kiểm tra điều kiện (dùng cho mục tiêu và cho sao).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Mỗi luật nhận một điều kiện `dk` (lấy nguyên từ tệp bài) và bản ghi lượt chạy
 // `ctx`, trả về { dat: true/false, lyDo: 'câu giải thích cho học sinh' }.
