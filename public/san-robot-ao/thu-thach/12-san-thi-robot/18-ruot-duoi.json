@@ -3263,7 +3263,7 @@
   "hienKhe": true,
   "hienTiaDo": false,
   "thoiGianToiDa": 120,
-  "deBai": "Hai xe chạy cùng chiều trên một đường khép kín dài khoảng **5,2 m**, lúc đầu cách nhau **nửa vòng**. Xe trước kéo theo một **thùng tròn**. Hãy bám vạch thật nhanh để **đuổi kịp** cái thùng, rồi dừng lại, đừng đâm vào.\n\nMỗi lần bấm Chạy, xe trước chạy với một tốc độ khác: 10, 12 hoặc 14 cm mỗi giây.\n\nXe có một **mắt dò line** nằm đúng trên **mép phải** của vạch và **siêu âm** ở mũi để thấy xe trước.\n\nTrước khi chạy, thử tính: nếu xe bạn chạy 30 cm/s thì bao lâu đuổi kịp?",
+  "deBai": "Hai xe chạy cùng chiều trên một đường khép kín dài khoảng **5,2 m**, lúc đầu cách nhau **nửa vòng**. Xe trước kéo theo một **thùng tròn**. Hãy bám vạch thật nhanh để **đuổi kịp** cái thùng, rồi dừng lại khi mũi xe cách thùng chừng một gang tay trở lại, đừng đâm vào. Phải chạy theo vạch: trên vạch có các **mốc** ẩn để kiểm tra, cắt ngang sân cho nhanh thì thiếu mốc và không được sao.\n\nMỗi lần bấm Chạy, xe trước chạy với một tốc độ khác: 10, 12 hoặc 14 cm mỗi giây.\n\nXe có một **mắt dò line** nằm đúng trên **mép phải** của vạch và **siêu âm** ở mũi để thấy xe trước. Nền trắng cho số đo trên 85, vạch đen dưới 20.\n\nTrước khi chạy, thử tính: nếu xe bạn chạy 30 cm/s thì bao lâu đuổi kịp?",
   "nguyenLi": "**Chuyển động đuổi nhau.** Trong mỗi giây, khoảng cách giữa hai xe ngắn lại một đoạn bằng **hiệu hai tốc độ**. Vậy:\n\nthời gian đuổi kịp = khoảng cách lúc đầu ÷ (tốc độ xe sau − tốc độ xe trước)\n\nVí dụ cách nhau 260 cm, xe bạn 30 cm/s, xe trước 10 cm/s: 260 ÷ 20 = 13 giây. Hai xe nhanh bằng nhau thì hiệu bằng 0, không bao giờ đuổi kịp.\n\n**Tốc độ tương đối.** Ngồi trên xe trước nhìn lại, bạn thấy xe sau tiến tới với tốc độ 20 cm/s chứ không phải 30 cm/s. Chuyển động nhanh hay chậm phụ thuộc vào chỗ đứng quan sát.\n\n**Vì sao có thùng tròn?** Siêu âm chỉ thấy vật khi sóng dội về đúng cảm biến. Ở khúc cua, đuôi xe trước nằm xiên nên sóng dội sang bên, giống ánh sáng gặp gương đặt nghiêng. Mặt tròn thì luôn có một chỗ quay thẳng về phía xe bạn.\n\n**Lái tỉ lệ.** Độ sáng 50 là đúng mép vạch. Lệch bao nhiêu thì bẻ lái bấy nhiêu, nên xe chạy nhanh mà không lắc.\n\nNói với học sinh: hai bạn chạy quanh sân trường. Bạn nhanh hơn chỉ gần thêm được phần mình chạy hơn mỗi giây.",
   "mucTieu": [
     {
@@ -3320,14 +3320,14 @@
     }
   ],
   "goiY": [
-    "Mắt thấy trắng nghĩa là xe lệch sang phải, phải lái sang trái. Mắt thấy đen thì ngược lại. Làm cho xe chạy hết một vòng trước đã.",
+    "Hai bạn chạy quanh sân trường, bạn sau nhanh hơn. Mỗi giây bạn sau gần thêm được bao nhiêu? Tính thử thời gian đuổi kịp theo số trong đề, rồi xem xe bạn cần chạy nhanh cỡ nào để kịp giờ.",
     {
-      "noiDung": "**Lặp lại cho đến khi** khoảng cách < 12: đặt lệch = độ sáng giữa − 50, rồi chạy bánh trái = 50 − 0,6 × lệch, bánh phải = 50 + 0,6 × lệch. Ra khỏi vòng lặp thì **dừng**.",
-      "moSauLanThu": 1
+      "noiDung": "Xe phải lo hai việc cùng lúc: giữ mắt ở **mép phải** của vạch, và canh xem thùng còn xa không. Việc nào làm liên tục, việc nào quyết định lúc thôi? Đúng mép vạch thì số đo khoảng bao nhiêu? Lệch khỏi số đó nhiều hay ít thì tay lái nên khác nhau thế nào?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Đuổi mãi không kịp thì so tốc độ: xe bạn phải nhanh hơn 14 cm/s. Lái bật/tắt ở 20 % thường chậm hơn mức đó.",
-      "moSauLanThu": 2
+      "noiDung": "Xe lạc ở cua thì nhìn đoạn thẳng trước cua: nó đã lắc sẵn chưa? Giảm độ nhạy tay lái hoặc tốc độ, mỗi lần **một** thứ. Xe chạy đúng vạch mà không đuổi kịp thì đo xem một giây nó đi được bao nhiêu cm. Đâm vào thùng thì xe đã thôi chạy quá muộn.",
+      "moSauLanThu": 4
     }
   ]
 }

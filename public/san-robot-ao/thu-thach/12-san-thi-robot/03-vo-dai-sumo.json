@@ -155,8 +155,8 @@
   ],
   "hienTiaDo": true,
   "thoiGianToiDa": 60,
-  "deBai": "**Sumo robot** là môn thi lâu đời và đơn giản nhất: hai robot trên một võ đài tròn, robot nào **đẩy được đối thủ ra khỏi vòng** trước thì thắng.\n\nTrên võ đài có một **robot đối thủ màu đỏ** đứng yên (nó chưa được lập trình). Mỗi lần bấm Chạy, đối thủ đứng ở một chỗ khác, có khi ở sau lưng xe. Hãy cho xe **tự tìm** đối thủ, **lao tới đẩy nó ra khỏi võ đài**, nhưng **xe của bạn không được ra khỏi vòng**.\n\nVõ đài đường kính 120 cm, mặt đen, viền trắng rộng 5 cm. Xe có **siêu âm ở mũi** và một **mắt dò line dưới mũi**.",
-  "nguyenLi": "**Lực đẩy và ma sát.** Muốn đẩy đối thủ trượt đi, lực đẩy của xe phải lớn hơn **lực ma sát** giữa đối thủ và mặt sàn. Ma sát trượt tỉ lệ với trọng lượng: F = μ·m·g. Đối thủ ở đây nặng 300 g, μ ≈ 0,6, nên cần đẩy khoảng 1,8 N. Xe đẩy được vì bánh cao su của xe bám sàn tốt hơn (μ ≈ 1) và xe nặng hơn đối thủ. Vì vậy trong luật thi sumo, khối lượng và kích thước robot bị giới hạn: robot nặng hơn có lợi thế.\n\n**Hai cảm biến, hai câu hỏi.** Siêu âm trả lời \"đối thủ ở đâu?\" (quay tại chỗ tới khi đo được vật gần). Mắt dò line nhìn xuống trả lời \"mình sắp ra khỏi võ đài chưa?\": mặt võ đài đen hắt rất ít hồng ngoại (số đo khoảng 10), viền trắng hắt nhiều (khoảng 90). Gặp trắng là phải lùi ngay.\n\n**Chọn ngưỡng siêu âm.** Xe đứng gần tâm, đối thủ trong vòng cách cảm biến khoảng dưới 50 cm; tường sân cách từ 75 cm trở lên. Ngưỡng 50 cm vừa thấy đối thủ, vừa không nhầm với tường.\n\n**Đẩy trượt thì làm lại.** Mũi xe chạm lệch tâm thì đối thủ xoay và trượt sang bên. Không ai đẩy trúng mọi lần, nên chương trình tốt **lặp lại**: tìm, đẩy, lùi, rồi tìm lần nữa.\n\nNói với học sinh: bạn đẩy một cái thùng nặng trên sàn, thùng càng nặng càng khó đẩy. Đi giày đế cao su (bám) đẩy dễ hơn đi tất (trơn). Robot sumo cũng vậy.",
+  "deBai": "**Sumo robot** là môn thi lâu đời và đơn giản nhất: hai robot trên một võ đài tròn, robot nào **đẩy được đối thủ ra khỏi vòng** trước thì thắng.\n\nTrên võ đài có một **robot đối thủ màu đỏ** đứng yên (nó chưa được lập trình). Mỗi lần bấm Chạy, đối thủ đứng ở một chỗ khác, có khi ở sau lưng xe. Hãy cho xe **tự tìm** đối thủ, **lao tới đẩy nó ra khỏi võ đài**, nhưng **xe của bạn không được ra khỏi vòng**. Đẩy xong thì xe phải **dừng và chương trình phải kết thúc**: chạy mãi tới hết giờ thì không được sao.\n\nVõ đài đường kính 120 cm, mặt đen, viền trắng rộng 5 cm. Xe có **siêu âm ở mũi** (đo từ mũi xe ra trước) và một **mắt dò line dưới mũi**. Mặt đen cho số đo khoảng 10, viền trắng khoảng 90.",
+  "nguyenLi": "**Lực đẩy và ma sát.** Muốn đẩy đối thủ trượt đi, lực đẩy của xe phải lớn hơn **lực ma sát** giữa đối thủ và mặt sàn. Ma sát trượt tỉ lệ với trọng lượng: F = μ·m·g. Đối thủ ở đây nặng 300 g, μ ≈ 0,6, nên cần đẩy khoảng 1,8 N. Xe đẩy được vì bánh cao su của xe bám sàn tốt hơn (μ ≈ 1) và xe nặng hơn đối thủ. Vì vậy trong luật thi sumo, khối lượng và kích thước robot bị giới hạn: robot nặng hơn có lợi thế.\n\n**Hai cảm biến, hai câu hỏi.** Siêu âm trả lời \"đối thủ ở đâu?\". Mắt dò line nhìn xuống trả lời \"mình sắp ra khỏi võ đài chưa?\": mặt võ đài đen hắt rất ít hồng ngoại (số đo khoảng 10), viền trắng hắt nhiều (khoảng 90).\n\n**Chọn ngưỡng siêu âm.** Xe đứng gần tâm, đối thủ trong vòng cách mũi xe không tới 50 cm, còn tường sân cách từ 75 cm trở lên. Ngưỡng tốt là số nằm giữa hai loại đó, để vừa thấy đối thủ, vừa không nhầm với tường.\n\n**Đẩy trượt thì làm lại.** Mũi xe chạm lệch tâm thì đối thủ xoay và trượt sang bên. Không ai đẩy trúng mọi lần, nên chương trình tốt phải biết thử lại.\n\nNói với học sinh: bạn đẩy một cái thùng nặng trên sàn, thùng càng nặng càng khó đẩy. Đi giày đế cao su (bám) đẩy dễ hơn đi tất (trơn). Robot sumo cũng vậy.",
   "mucTieu": [
     {
       "loai": "vatTheRaKhoiVong",
@@ -218,14 +218,14 @@
     }
   ],
   "goiY": [
-    "Bật \"Hiện tia đo của cảm biến\". Cho xe **quay mãi** sang phải và xem số đo siêu âm thay đổi thế nào khi tia quét qua đối thủ.",
+    "Bạn bị bịt mắt, đứng giữa vòng tròn và cầm một cây gậy dài. Làm sao tìm ra người đang đứng yên trong vòng? Bật \"Hiện tia đo của cảm biến\": tia ở mũi xe chính là cây gậy của xe. Nó chỉ tới phía trước, vậy xe phải làm gì để dò hết xung quanh?",
     {
-      "noiDung": "Tìm đối thủ: **quay mãi** sang phải, **đợi đến khi** khoảng cách < 50, rồi **chạy tới mãi**. Không để xe lao ra ngoài: **đợi đến khi** độ sáng phản xạ > 60 (mắt dưới mũi chạm viền trắng) rồi đẩy thêm vài cm và **lùi**.",
-      "moSauLanThu": 1
+      "noiDung": "Chia trận đấu thành hai lúc. Lúc tìm: xe đang làm gì, và số đo thay đổi thế nào thì biết là thấy đối thủ? Lúc đẩy: xe nhìn vào đâu để biết mình sắp ra khỏi vòng? Mỗi lúc cần một cảm biến khác nhau.",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 8 khối: đặt tốc độ 30 %; **lặp lại 2 lần** { quay mãi sang phải; đợi đến khi khoảng cách < 50; chạy tới mãi; đợi đến khi độ sáng > 60; đi thêm 6 cm cho đối thủ qua hẳn mép; lùi 25 cm }.",
-      "moSauLanThu": 2
+      "noiDung": "Xe đã tới viền trắng mà đối thủ vẫn còn trong vòng? Mắt nằm ở mũi xe, đối thủ thì ở ngay trước mũi: so xem cái nào ra khỏi vòng trước. Còn nếu xe húc sượt, đối thủ trượt sang bên, thì trận đấu nên kết thúc luôn hay xe quay lại làm gì?",
+      "moSauLanThu": 4
     }
   ]
 }

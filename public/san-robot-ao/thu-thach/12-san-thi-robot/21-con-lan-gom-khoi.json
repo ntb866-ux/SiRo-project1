@@ -76,7 +76,7 @@
     }
   },
   "thoiGianToiDa": 90,
-  "deBai": "Đầu xe gắn hai **con lăn** quay ngược chiều nhau. Con lăn quay vào thì nuốt khối hàng, đứng yên thì **giữ** khối, quay ra thì nhả khối.\n\nĐưa **khối gần** vào **kho 1** và **khối xa** vào **kho 2**.\n\nSố đo: khối gần cách xe **50 cm**, khối xa cách khối gần **36 cm**. Từ đường giữa sân sang tâm kho là **66 cm**. Khi đang giữ, khối nằm trước trục bánh khoảng 17 cm.",
+  "deBai": "Đầu xe gắn hai **con lăn** quay ngược chiều nhau. Con lăn quay vào thì nuốt khối hàng, đứng yên thì **giữ** khối, quay ra thì nhả khối.\n\nĐưa **khối gần** vào **kho 1** và **khối xa** vào **kho 2**.\n\nSố đo, tính từ **điểm giữa hai bánh xe**: khối gần cách xe **50 cm** về phía trước, khối xa cách khối gần **36 cm** nữa. Hai kho nằm bên phải đường xe chạy, tâm kho cách đường đó **66 cm**. Kho 1 ngang với chỗ cách vạch xuất phát 36 cm, kho 2 xa hơn kho 1 thêm 36 cm. Khi con lăn đang giữ, khối nằm ở đầu xe, trước điểm giữa hai bánh khoảng **17 cm**: khối tới nơi trước xe.",
   "nguyenLi": "**Con lăn kéo vật bằng ma sát.** Lò xo ép hai con lăn vào hai bên khối với lực F. Mặt cao su bám vào khối với lực ma sát tối đa **μ·F** mỗi bên và kéo khối theo chiều quay. Hai con lăn phải quay **ngược chiều** thì hai mặt trong mới cùng chạy về một phía. Nếu quay cùng chiều, một bên kéo vào, một bên đẩy ra, khối chỉ xoay tại chỗ.\n\n**Vì sao đứng yên mà vẫn giữ được?** Lò xo vẫn ép nên vẫn còn ma sát nghỉ. Chừng nào lực kéo khối ra còn nhỏ hơn 2·μ·F thì khối không trượt.\n\n**So với kẹp gắp:** kẹp phải dừng đúng chỗ rồi mới khép. Con lăn vừa chạy vừa nuốt, lệch một chút khối vẫn tự vào giữa, nên robot thi gom bóng, gom khối hay dùng con lăn.\n\nNói với học sinh: máy in kéo tờ giấy vào cũng nhờ hai trục cao su ép vào nhau như vậy.",
   "mucTieu": [
     {
@@ -130,14 +130,14 @@
     }
   ],
   "goiY": [
-    "Bật con lăn hút vào trước khi xe chạy tới khối. Xe phải đi bao nhiêu để khối vừa lọt vào giữa hai con lăn?",
+    "Máy in kéo tờ giấy vào, giữ lại, rồi đẩy ra nhờ hai trục cao su. Trong chuyến chở một khối hàng, lúc nào con lăn cần kéo vào, lúc nào giữ, lúc nào nhả?",
     {
-      "noiDung": "Khối cách 50 cm, khi giữ thì khối nằm trước trục bánh 17 cm, vậy xe đi khoảng 36 cm (dư một chút cho chắc). Hai khối cách nhau đúng 36 cm, nên việc lấy khối thứ hai giống hệt khối thứ nhất.",
-      "moSauLanThu": 1
+      "noiDung": "Lấy thước và số đo trong đề, vẽ đường đi cho **khối gần** trước. Nhớ khối nằm trước trục bánh một đoạn khi đang bị giữ, nên xe không cần chạy tới tận nơi. Thả xong khối thứ nhất, xe phải đứng ở đâu, quay hướng nào để chuyến thứ hai giống hệt chuyến đầu?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "**Lặp lại 2 lần** { con lăn hút vào; đi 36; con lăn đứng yên; quay phải 90; đi 46; con lăn đẩy ra; nghỉ 1 giây; lùi 46; quay trái 90 }.",
-      "moSauLanThu": 2
+      "noiDung": "Khối tuột ra dọc đường hoặc bị kéo ngược ra khỏi kho? Nhìn con lăn đúng lúc đó: nó đang quay vào, đứng yên hay quay ra? Khi nhả hàng, con lăn cần thời gian để đẩy khối ra hẳn, xe đã lùi sớm quá chưa?",
+      "moSauLanThu": 4
     }
   ]
 }

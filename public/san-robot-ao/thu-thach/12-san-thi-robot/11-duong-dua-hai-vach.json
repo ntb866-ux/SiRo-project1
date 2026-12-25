@@ -99,7 +99,7 @@
   ],
   "hienTiaDo": false,
   "thoiGianToiDa": 120,
-  "deBai": "Lái xe chạy **giữa hai vạch đen** từ vạch xuất phát màu xanh tới cuối đường, rồi dừng trước **hộp trắng**, không chạm hộp.\n\nLần này không bám theo vạch mà phải **tránh vạch**: vạch là mép đường. Có một chỗ đường tự cắt nhau, ở đó không có vạch, xe cứ đi thẳng qua.\n\nSố đo: đường rộng 20 cm. Xe có hai **mắt dò line** ở mũi, mỗi mắt lệch 3 cm sang một bên, và **siêu âm** nhìn về trước.",
+  "deBai": "Lái xe chạy **giữa hai vạch đen** từ vạch xuất phát màu xanh tới cuối đường, rồi dừng trước **hộp trắng**, không chạm hộp.\n\nLần này không bám theo vạch mà phải **tránh vạch**: vạch là mép đường. Có một chỗ đường tự cắt nhau, ở đó không có vạch, xe cứ đi thẳng qua.\n\nSố đo: đường rộng 20 cm. Nơi dừng: mũi xe cách hộp khoảng 10 cm. Xe có hai **mắt dò line** ở mũi, mỗi mắt lệch 3 cm sang một bên (chọn **trái** hay **phải** trong ô nhỏ của khối đo độ sáng), và **siêu âm** nhìn về trước. Nền trắng cho số đo trên 85, vạch đen dưới 20.",
   "nguyenLi": "**Phản hồi khi chạm giới hạn.** Ở giữa đường cả hai mắt thấy trắng, xe không cần sửa gì. Mắt trái thấy đen nghĩa là xe lệch sang trái, phải lái sang phải, và ngược lại. Đường không cho biết xe lệch bao nhiêu, chỉ cho biết đã lệch **quá mức**. Vì vậy xe đi hơi lượn qua lại giữa hai vạch.\n\n**Vì sao phải lái gắt?** Khi mắt thấy vạch, mũi xe chỉ còn cách mép đường một chút. Bánh phía trong phải quay chậm hẳn, thậm chí quay lùi, để xe đổi hướng kịp.\n\n**Chỗ đường cắt nhau.** Không có vạch thì cả hai mắt thấy trắng, chương trình tự hiểu là \"đi thẳng\". Không cần viết thêm gì.\n\nNói với học sinh: đi xe đạp trên làn đường của mình. Thấy sắp cán vạch bên nào thì lái về phía kia. Đang ở giữa làn thì cứ đi thẳng.",
   "mucTieu": [
     {
@@ -159,14 +159,14 @@
     }
   ],
   "goiY": [
-    "Có ba trường hợp: mắt trái thấy đen, mắt phải thấy đen, cả hai thấy trắng. Mỗi trường hợp cho hai bánh chạy thế nào?",
+    "Đi xe đạp trong làn đường, thấy bánh sắp cán vạch bên trái thì bạn lái về phía nào? Không thấy vạch nào sát mình thì có cần bẻ lái không?",
     {
-      "noiDung": "**Lặp lại cho đến khi** khoảng cách < 12: **nếu** sáng trái < 50 thì lái sang phải (bánh trái nhanh, bánh phải quay lùi); **không thì nếu** sáng phải < 50 thì lái sang trái; **không thì** hai bánh chạy bằng nhau.",
-      "moSauLanThu": 1
+      "noiDung": "Ở mỗi khoảnh khắc chỉ có ba tình huống: mắt trái gặp vạch, mắt phải gặp vạch, hoặc không mắt nào gặp. Mỗi tình huống hai bánh nên chạy thế nào? Xe phải xem lại ba tình huống đó một lần, hay liên tục cho tới khi thấy hộp?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Số đã thử: chạy thẳng 45, 45; lái sang phải 40, -15; lái sang trái -15, 40. Sau vòng lặp nhớ **dừng**.",
-      "moSauLanThu": 2
+      "noiDung": "Xe đã bẻ lái mà vẫn cán qua vạch ở cua? Bánh phía trong cua có đang kéo xe đi tới không? Thử cho bánh đó chậm đi nhiều hơn nữa. Còn nếu xe lái đúng vào vạch thì bạn đã ghép nhầm mắt với bên cần lái: xem lại từng mắt một.",
+      "moSauLanThu": 4
     }
   ]
 }
