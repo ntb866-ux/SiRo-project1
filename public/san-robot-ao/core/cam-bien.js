@@ -1,5 +1,5 @@
-// Sân Robot Ảo – cảm biến chạm và khoảng cách trong khung thử thách (gói G6).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – cảm biến chạm và khoảng cách trong khung thử thách (gói G6).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Tệp này thêm vào khung thử thách (nạp sau challenge-engine.js):
 //

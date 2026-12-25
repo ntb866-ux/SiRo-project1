@@ -1,5 +1,5 @@
-// Sân Robot Ảo – xe lắp mô-đun: toán hình khối dùng chung cho hình vẽ, hitbox và khối lượng.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – xe lắp mô-đun: toán hình khối dùng chung cho hình vẽ, hitbox và khối lượng.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Mỗi chi tiết của xe được mô tả bằng các KHỐI ĐẶC (hộp, trụ, cầu, lăng trụ đáy lồi).
 // Cùng một bản mô tả này sinh ra ba thứ, nên chúng luôn khớp nhau:

@@ -1,6 +1,6 @@
-// Sân Robot Ảo – phiếu dạy cho giáo viên: đọc lo-trinh/chinh.json và lo-trinh/phieu-day.json,
+// Blocksbot – phiếu dạy cho giáo viên: đọc lo-trinh/chinh.json và lo-trinh/phieu-day.json,
 // dựng mỗi buổi thành một trang A4 để xem trên màn hình hoặc in.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // phieu-day.html?buoi=5 mở phiếu buổi 5, ?buoi=tat-ca xếp cả 26 phiếu để in một lượt.
 // Buổi và phiếu khớp nhau qua trường "ma", nên đổi thứ tự buổi không làm lệch phiếu.
@@ -86,7 +86,7 @@
 
     $phieu.innerHTML = hien.map((b) => vePhieu(b, phieu[b.buoi.ma], ten)).join('');
     if (xem != TAT_CA) {
-      document.title = 'Phiếu dạy buổi ' + xem + ' · Sân Robot Ảo';
+      document.title = 'Phiếu dạy buổi ' + xem + ' · Blocksbot';
       document.getElementById('ve').href = 'index.html?xem=buoi&giaoVien=1#buoi-' + xem;
     }
     document.documentElement.setAttribute('data-san-sang', '1');

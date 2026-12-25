@@ -1,5 +1,5 @@
-// Sân Robot Ảo – vào bài thì hỏi học sinh dùng robot mẫu hay tự lắp robot, và nhớ xe của từng bài.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – vào bài thì hỏi học sinh dùng robot mẫu hay tự lắp robot, và nhớ xe của từng bài.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 //   Robot mẫu     xe lắp sẵn theo tệp code-mau/<mã-bài>.json. Bảng Lắp ráp xe sửa được mọi thứ trên xe này.
 //   Tự lắp robot  xe trống (khung, hai bánh, mạch chủ), mở luôn bảng Lắp ráp xe.
@@ -113,7 +113,7 @@
       c.putImageData(anh, 0, 0);
       return v.toDataURL('image/jpeg', 0.88);
     } catch (e) {
-      console.warn('[Sân Robot Ảo] Không chụp được ảnh xe:', e);
+      console.warn('[Blocksbot] Không chụp được ảnh xe:', e);
       return null;
     } finally {
       if (rtt) rtt.dispose();

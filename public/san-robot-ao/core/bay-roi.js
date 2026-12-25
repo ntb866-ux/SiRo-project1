@@ -1,5 +1,5 @@
-// Sân Robot Ảo – sàn treo và ô sàn sập (bẫy rơi), dùng cho các sân "hầm ngục" lấy từ GEARS.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – sàn treo và ô sàn sập (bẫy rơi), dùng cho các sân "hầm ngục" lấy từ GEARS.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Sân treo (như các sân hầm ngục của GEARS): mặt sân chỉ là ô xuất phát (ảnh nền nhỏ, ví dụ
 // 300 px = ô 30 cm), các ô sàn khác là vật thể hộp. Robot đi ra ngoài các ô thì rơi thật

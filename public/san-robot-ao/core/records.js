@@ -1,5 +1,5 @@
-// Sân Robot Ảo – lưu tiến độ và chương trình của học sinh trong trình duyệt.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – lưu tiến độ và chương trình của học sinh trong trình duyệt.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Dữ liệu nằm trên máy đang dùng (localStorage). Học sinh đã vào lớp thì dong-bo.js gửi thêm một bản
 // lên máy chủ; chưa vào lớp mà đổi máy hoặc xóa dữ liệu trình duyệt thì mất. Mọi thao tác đều bọc try/catch để trang vẫn chạy

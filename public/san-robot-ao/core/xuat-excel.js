@@ -1,5 +1,5 @@
-// Sân Robot Ảo – ghi tệp .xlsx tối giản (nhiều trang tính, chữ và số) bằng JSZip có sẵn của GEARS.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – ghi tệp .xlsx tối giản (nhiều trang tính, chữ và số) bằng JSZip có sẵn của GEARS.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 // Dùng .xlsx thay vì .csv vì Excel bản tiếng Việt đọc .csv hay hỏng dấu và nhập các cột vào một ô.
 //
 //   SRAExcel.tao([{ ten: 'Tổng hợp', rong: [28, 8], hang: [['Họ và tên', 'Lớp'], ['An', '6A1']] }]) → Promise<Blob>

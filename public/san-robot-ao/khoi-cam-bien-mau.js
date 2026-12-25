@@ -1,6 +1,6 @@
 /*
- * Sân Robot Ảo – khối cảm biến màu nhiều cổng (gói G7).
- * Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. Phát hành theo GPL v3.
+ * Blocksbot – khối cảm biến màu nhiều cổng (gói G7).
+ * Copyright (C) 2026 những người đóng góp cho Blocksbot. Phát hành theo GPL v3.
  *
  * Nạp ngay sau san-robot-ao/giao-dien.js, trước blockly.init(). Tệp này chỉ bọc
  * các hàm của giao-dien.js (định nghĩa khối, bảng khối Cơ bản, sinh mã), không sửa chúng.

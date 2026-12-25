@@ -1,6 +1,6 @@
 /*
- * Sân Robot Ảo – giao diện tiếng Việt, khối kiểu Scratch và chế độ Cơ bản / Nâng cao.
- * Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. Phát hành theo GPL v3.
+ * Blocksbot – giao diện tiếng Việt, khối kiểu Scratch và chế độ Cơ bản / Nâng cao.
+ * Copyright (C) 2026 những người đóng góp cho Blocksbot. Phát hành theo GPL v3.
  *
  * Tệp này nạp sau js/main.js và trước lệnh blockly.init() trong index.html.
  * Nó chỉ "bọc" các hàm có sẵn của GEARS chứ không sửa mã gốc, để sau này
@@ -12,7 +12,7 @@
 var sanRobotAo = new function() {
   var self = this;
 
-  self.TEN_SAN_PHAM = 'Sân Robot Ảo';
+  self.TEN_SAN_PHAM = 'Blocksbot';
   self.KHOA_CHE_DO = 'sraCheDo';
   self.CO_BAN = 'co-ban';
   self.NANG_CAO = 'nang-cao';
@@ -1359,7 +1359,7 @@ var sanRobotAo = new function() {
   // 6. Chữ tiếng Anh viết cứng trong mã GEARS (menu, hộp thoại, sân)
   // ==========================================================================
   self.CHU_CUNG = {
-    'GearsBot': 'Sân Robot Ảo',
+    'GearsBot': 'Blocksbot',
     'Project Name': 'Tên chương trình',
     'Blocks': 'Khối lệnh',
     'Simulator': 'Sân mô phỏng',
@@ -1638,9 +1638,9 @@ var sanRobotAo = new function() {
         '<div class="about">' +
           '<h3>' + self.TEN_SAN_PHAM + '</h3>' +
           sraT('<p>Giả lập robot lập trình bằng khối lệnh và Python, chạy trên trình duyệt, dành cho học sinh THCS.</p>' +
-          '<p>Tên "Sân Robot Ảo" là tên tạm. Dự án không liên kết với VEX Robotics, Innovation First hay LEGO.</p>' +
+          '<p>Dự án không liên kết với VEX Robotics, Innovation First hay LEGO.</p>' +
           '<h3>Dựa trên GEARS (GearsBot)</h3>' +
-          '<p>Sân Robot Ảo là bản phái sinh của <a href="https://github.com/QuirkyCort/gears" target="_blank">GEARS</a>, ' +
+          '<p>Blocksbot là bản phái sinh của <a href="https://github.com/QuirkyCort/gears" target="_blank">GEARS</a>, ' +
           'do Cort Wee @ <a href="https://aposteriori.com.sg" target="_blank">A Posteriori</a> tạo ra.</p>' +
           '<p>Người đóng góp cho GEARS: Steven Murray, humbug99, Yuvix25 và nhiều người khác.</p>' +
           '<p>GEARS được xây trên <a href="https://www.babylonjs.com/" target="_blank">Babylon.js</a>, ' +
@@ -1651,11 +1651,11 @@ var sanRobotAo = new function() {
           '<h3>Giấy phép</h3>' +
           '<p>GNU General Public License phiên bản 3 (GPL v3). Phần mềm tự do, mã nguồn mở: ' +
           'bạn được dùng, sửa và chia sẻ lại, miễn là giữ cùng giấy phép và công khai mã nguồn.</p>' +
-          '<p>Copyright (C) 2020 Cort Wee. Phần chỉnh sửa: Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo.</p>',
+          '<p>Copyright (C) 2020 Cort Wee. Phần chỉnh sửa: Copyright (C) 2026 những người đóng góp cho Blocksbot.</p>',
           '<p>A robot simulator programmed with blocks and Python, running in the browser, made for lower secondary students.</p>' +
-          '<p>"Sân Robot Ảo" (Virtual Robot Field) is a working name. The project is not affiliated with VEX Robotics, Innovation First or LEGO.</p>' +
+          '<p>The project is not affiliated with VEX Robotics, Innovation First or LEGO.</p>' +
           '<h3>Based on GEARS (GearsBot)</h3>' +
-          '<p>Sân Robot Ảo is a derivative of <a href="https://github.com/QuirkyCort/gears" target="_blank">GEARS</a>, ' +
+          '<p>Blocksbot is a derivative of <a href="https://github.com/QuirkyCort/gears" target="_blank">GEARS</a>, ' +
           'created by Cort Wee @ <a href="https://aposteriori.com.sg" target="_blank">A Posteriori</a>.</p>' +
           '<p>GEARS contributors: Steven Murray, humbug99, Yuvix25 and many others.</p>' +
           '<p>GEARS is built on <a href="https://www.babylonjs.com/" target="_blank">Babylon.js</a>, ' +
@@ -1666,7 +1666,7 @@ var sanRobotAo = new function() {
           '<h3>License</h3>' +
           '<p>GNU General Public License version 3 (GPL v3). Free and open-source software: ' +
           'you may use, modify and share it, as long as you keep the same license and publish the source code.</p>' +
-          '<p>Copyright (C) 2020 Cort Wee. Modifications: Copyright (C) 2026 Sân Robot Ảo contributors.</p>') +
+          '<p>Copyright (C) 2020 Cort Wee. Modifications: Copyright (C) 2026 Blocksbot contributors.</p>') +
         '</div>'
       );
       let $buttons = $('<button type="button" class="confirm btn-success">' + sraT('Đồng ý', 'OK') + '</button>');

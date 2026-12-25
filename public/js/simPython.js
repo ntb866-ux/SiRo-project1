@@ -756,7 +756,7 @@ var $builtinmodule = function(name) {
 
   }, 'Plotter', []);
 
-  // Sân Robot Ảo: số đo do trang tính sẵn (độ sáng phòng, camera, vòng bánh) và đèn báo, xem san-robot-ao/core/tin-hieu.js;
+  // Blocksbot: số đo do trang tính sẵn (độ sáng phòng, camera, vòng bánh) và đèn báo, xem san-robot-ao/core/tin-hieu.js;
   // cảm biến lửa, quạt, con lăn, máng thả hộp, xem san-robot-ao/xe/thiet-bi-them.js (dùng được cả khi không mở bài nào)
   mod.sraDoc = new Sk.builtin.func(function(ten, thamSo) {
     let t = Sk.ffi.remapToJs(ten), ts = Sk.ffi.remapToJs(thamSo);

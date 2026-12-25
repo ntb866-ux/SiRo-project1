@@ -1,5 +1,5 @@
-// Sân Robot Ảo – mục lục bài (chặng và thứ tự bài), dựng từ chính các thư mục bài.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – mục lục bài (chặng và thứ tự bài), dựng từ chính các thư mục bài.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Không có tệp mục lục chung để sửa tay. Mỗi chặng là một thư mục trong thu-thach/ có tệp
 // chang.json (tên, mô tả, "thuTu" của chặng); mỗi bài là một tệp JSON trong thư mục đó, tự ghi
@@ -15,7 +15,7 @@
   if (typeof module == 'object' && module.exports) module.exports = tao();
   else goc.SRADanhSach = tao();
 })(typeof self != 'undefined' ? self : this, function() {
-  const TIEU_DE = 'Sân Robot Ảo';
+  const TIEU_DE = 'Blocksbot';
   const TEP_CHANG = 'chang.json';
   const TEP_SINH = 'danh-sach.json';
   const VO_CUC = 1e9;
@@ -110,7 +110,7 @@
       return { id: id, meta: meta, bai: bai };
     }));
     let ds = lap(cacChang);
-    if (ds.canhBao.length) console.warn('[Sân Robot Ảo] Mục lục bài:\n  ' + ds.canhBao.join('\n  '));
+    if (ds.canhBao.length) console.warn('[Blocksbot] Mục lục bài:\n  ' + ds.canhBao.join('\n  '));
     return ds;
   }
 

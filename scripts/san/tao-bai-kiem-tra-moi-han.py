@@ -2,7 +2,7 @@
 # Chạy: python3 scripts/san/tao-bai-kiem-tra-moi-han.py
 #
 # Ý tưởng từ thử thách Sensabot trong giáo trình của CMU Robotics Academy (dừng ở ba vạch, hạ rồi nâng tay, lùi về).
-# Chỉ giữ tinh thần: sân, số đo, luật chấm, cốt truyện và lời đề là thiết kế riêng của Sân Robot Ảo.
+# Chỉ giữ tinh thần: sân, số đo, luật chấm, cốt truyện và lời đề là thiết kế riêng của Blocksbot.
 #
 # Tọa độ cm, gốc ở tâm sân, y lên trên, góc 0 = mũi xe chỉ lên. Vị trí xe = điểm giữa hai bánh.
 import json, os

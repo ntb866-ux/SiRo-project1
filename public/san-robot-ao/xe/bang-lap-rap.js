@@ -1,5 +1,5 @@
-// Sân Robot Ảo – xe lắp mô-đun: bảng lắp ráp (kéo thả cảm biến lên xe, kiểu Tinkercad).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – xe lắp mô-đun: bảng lắp ráp (kéo thả cảm biến lên xe, kiểu Tinkercad).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Bảng gồm khay linh kiện và sơ đồ xe nhìn từ trên xuống. Kéo một cảm biến từ khay thả vào một vùng gắn
 // (hoặc bấm cảm biến rồi bấm vào vùng gắn) thì cấu hình lắp đổi theo, xe 3D bên cạnh được dựng lại ngay:

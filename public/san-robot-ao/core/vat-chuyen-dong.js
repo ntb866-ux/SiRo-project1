@@ -1,5 +1,5 @@
-// Sân Robot Ảo – vật thể tự di chuyển (quái vật tuần tra, xe đi trước) và ô đèn giao thông.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – vật thể tự di chuyển (quái vật tuần tra, xe đi trước) và ô đèn giao thông.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Trường thêm trong tệp bài. Mỗi phiên bản sân (bienThe) có thể ghi đè từng trường. "vatThe" là số thứ
 // tự trong mảng "vatThe" của bài, đếm từ 0.

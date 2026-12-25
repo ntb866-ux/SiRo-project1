@@ -1,6 +1,6 @@
 /*
- * Sân Robot Ảo – khối điều khiển kẹp gắp và thanh trượt nâng theo cm.
- * Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. Phát hành theo GPL v3.
+ * Blocksbot – khối điều khiển kẹp gắp và thanh trượt nâng theo cm.
+ * Copyright (C) 2026 những người đóng góp cho Blocksbot. Phát hành theo GPL v3.
  *
  * Nạp ngay sau san-robot-ao/khoi-tin-hieu.js, trước blockly.init(). Tệp này chỉ bọc các hàm của
  * giao-dien.js (định nghĩa khối, bảng khối Cơ bản, sinh mã), không sửa chúng.

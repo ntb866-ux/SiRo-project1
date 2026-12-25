@@ -1,4 +1,4 @@
-# Bảng thuật ngữ Sân Robot Ảo
+# Bảng thuật ngữ Blocksbot
 
 Bảng này giữ cho chữ trên khối, giao diện, phiếu học tập và lời giáo viên dùng cùng một từ. Khi thêm khối, sân hay thử thách mới, tra bảng trước; nếu cần từ mới thì thêm vào đây trong cùng PR.
 
@@ -41,7 +41,7 @@ Nguyên tắc chung:
 | Tạo biến mới, đặt … bằng …, tăng … thêm … | biến của Blockly | | |
 | tạo khối … | `procedures_defnoreturn` | Khối tự tạo (hàm) | "Gói nhiều khối thành một khối mới có tên." |
 
-Khối có tiền tố `sra_` là khối mới của Sân Robot Ảo. Khối không có tiền tố là khối gốc của GEARS hoặc Blockly, giữ nguyên tên để chương trình GEARS cũ vẫn mở được.
+Khối có tiền tố `sra_` là khối mới của Blocksbot. Khối không có tiền tố là khối gốc của GEARS hoặc Blockly, giữ nguyên tên để chương trình GEARS cũ vẫn mở được.
 
 ## Nhóm khối và màu
 

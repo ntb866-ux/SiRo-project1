@@ -1,5 +1,5 @@
-// Sân Robot Ảo – lộ trình theo buổi học: đọc lo-trinh/chinh.json, tìm buổi và bài kế tiếp.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – lộ trình theo buổi học: đọc lo-trinh/chinh.json, tìm buổi và bài kế tiếp.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Lộ trình chỉ trỏ tới mã bài có sẵn trong thu-thach/, không chép nội dung bài. Đổi thứ tự hay
 // thêm buổi thì sửa lo-trinh/chinh.json; số buổi được đánh tự động theo thứ tự trong tệp.

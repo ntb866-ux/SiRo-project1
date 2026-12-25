@@ -1,6 +1,6 @@
 # Xe lắp mô-đun
 
-Xe 2 bánh kiểu xe kit bán lẻ (khung nhôm, motor giảm tốc TT, mạch chủ có nắp, cảm biến dạng mô-đun nối bằng dây RJ25). Toàn bộ hình 3D, hitbox, khối lượng và mô phỏng cảm biến trong thư mục này là mã viết riêng cho Sân Robot Ảo, không dùng thân hộp, bánh và cảm biến có sẵn của GEARS.
+Xe 2 bánh kiểu xe kit bán lẻ (khung nhôm, motor giảm tốc TT, mạch chủ có nắp, cảm biến dạng mô-đun nối bằng dây RJ25). Toàn bộ hình 3D, hitbox, khối lượng và mô phỏng cảm biến trong thư mục này là mã viết riêng cho Blocksbot, không dùng thân hộp, bánh và cảm biến có sẵn của GEARS.
 
 Đã có: khung, bánh thường, cảm biến (dò line, màu, siêu âm, chạm, gyro, GPS), servo, bút vẽ, nam châm điện, laze, lidar, camera, cảm biến màu nhìn xa, cơ cấu công tác ở mũi (giá cố định, cánh tay 1 hoặc 2 đoạn, thanh trượt; đầu nam châm, kẹp gắp hoặc súng bắn bi) bảng lắp ráp kéo thả, bánh omni và bánh mecanum (xe 4 bánh, 4 motor), bánh to và bánh nhỏ, cảm biến lửa, quạt, con lăn hút vật, máng thả hộp.
 

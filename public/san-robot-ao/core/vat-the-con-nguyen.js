@@ -1,6 +1,6 @@
-// Sân Robot Ảo – điều kiện cho bài kiểu thảm nhiệm vụ (chặng "Luyện đề WRO"): vật không được làm xê dịch
+// Blocksbot – điều kiện cho bài kiểu thảm nhiệm vụ (chặng "Luyện đề WRO"): vật không được làm xê dịch
 // và tháp xếp chồng.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Dùng trong tệp bài (vatThe là số thứ tự trong mảng "vatThe" của bài, vật của phiên bản sân nối tiếp sau):
 //   { "loai": "vatTheConNguyen", "vatThe": [4, 5], "saiSo": 1.5 }

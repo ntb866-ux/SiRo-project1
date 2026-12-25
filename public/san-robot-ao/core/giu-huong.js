@@ -1,5 +1,5 @@
-// Sân Robot Ảo – điều kiện "giữ hướng thân xe suốt lượt chạy" (bài xe mecanum).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – điều kiện "giữ hướng thân xe suốt lượt chạy" (bài xe mecanum).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Dùng trong tệp bài:
 //   { "loai": "giuHuong", "saiSo": 10 }            hướng thân xe lệch khỏi hướng lúc xuất phát tối đa 10°

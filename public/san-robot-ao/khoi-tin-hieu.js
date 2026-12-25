@@ -1,6 +1,6 @@
 /*
- * Sân Robot Ảo – khối đọc vòng bánh, ánh sáng phòng, camera và khối đèn báo.
- * Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. Phát hành theo GPL v3.
+ * Blocksbot – khối đọc vòng bánh, ánh sáng phòng, camera và khối đèn báo.
+ * Copyright (C) 2026 những người đóng góp cho Blocksbot. Phát hành theo GPL v3.
  *
  * Nạp ngay sau san-robot-ao/khoi-cam-bien-mau.js, trước blockly.init(). Tệp này chỉ bọc các hàm của
  * giao-dien.js (định nghĩa khối, bảng khối Cơ bản, sinh mã), không sửa chúng.

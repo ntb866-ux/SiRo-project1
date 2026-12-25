@@ -1,6 +1,6 @@
 # Mười hai bài lấy ý từ các giáo trình robot của CMU
 
-Tài liệu cho giáo viên. Ý tưởng lấy từ các challenge trong giáo trình EV3, V5, SPIKE, LEGO CS & AI, Arduino và Jetson của CMU Robotics Academy. Đề, sân, số đo, cốt truyện và luật chấm là thiết kế riêng của Sân Robot Ảo.
+Tài liệu cho giáo viên. Ý tưởng lấy từ các challenge trong giáo trình EV3, V5, SPIKE, LEGO CS & AI, Arduino và Jetson của CMU Robotics Academy. Đề, sân, số đo, cốt truyện và luật chấm là thiết kế riêng của Blocksbot.
 
 Sinh bằng `python3 scripts/san/tao-12-bai-cmu.py`. Kiểm tra code mẫu: `node scripts/code-mau/kiem-tra-code-mau.js <phần mã bài>`. Lời giải sai thường gặp: `SIRO_ROBOT='co-ban&xe=mau' node scripts/thu-thach/kiem-tra-bai.js <mã bài đầy đủ>`.
 

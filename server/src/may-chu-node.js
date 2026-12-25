@@ -53,6 +53,6 @@ if (process.argv[1] && import.meta.url == pathToFileURL(process.argv[1]).href) {
   chaySaoLuu();
   setInterval(chaySaoLuu, 3600000);
   const mayChu = taoMayChu(db, { matKhauGiaoVien: moi.MAT_KHAU_GIAO_VIEN, khoaBiMat: moi.KHOA_BI_MAT, nguon: docNguon(moi.NGUON_CHO_PHEP) }, moi.SAU_CLOUDFLARE == '1');
-  mayChu.listen(cong, () => console.log('Máy chủ Sân Robot Ảo chạy ở cổng ' + cong));
+  mayChu.listen(cong, () => console.log('Máy chủ Blocksbot chạy ở cổng ' + cong));
   for (let tinHieu of ['SIGINT', 'SIGTERM']) process.on(tinHieu, () => mayChu.close(() => { db.dong(); process.exit(0); }) && mayChu.closeIdleConnections());
 }

@@ -1,6 +1,6 @@
 # Nhiệm vụ thám hiểm và cứu hộ (Chặng 9)
 
-Tài liệu cho giáo viên. Sáu bài có cốt truyện trong thư mục `thu-thach/11-nhiem-vu-tham-hiem`, chế độ khối **Cơ bản**. Ý tưởng lấy từ các challenge trong giáo trình lập trình robot của CMU Robotics Academy (Vacuum, Investigate the Collapsed Building, Search for Ice / Ice Sample Collection, Detour Detection / Washed Out Roadway, Line Track Lap, Subterranean Challenge). Đề gốc nằm trên CS2N và phải đăng nhập mới xem được, nên sân, số đo và luật chấm ở đây là thiết kế riêng của Sân Robot Ảo, chỉ giữ tinh thần của từng bài.
+Tài liệu cho giáo viên. Sáu bài có cốt truyện trong thư mục `thu-thach/11-nhiem-vu-tham-hiem`, chế độ khối **Cơ bản**. Ý tưởng lấy từ các challenge trong giáo trình lập trình robot của CMU Robotics Academy (Vacuum, Investigate the Collapsed Building, Search for Ice / Ice Sample Collection, Detour Detection / Washed Out Roadway, Line Track Lap, Subterranean Challenge). Đề gốc nằm trên CS2N và phải đăng nhập mới xem được, nên sân, số đo và luật chấm ở đây là thiết kế riêng của Blocksbot, chỉ giữ tinh thần của từng bài.
 
 Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-nhiem-vu.py`. Kiểm tra code mẫu trên mọi phiên bản sân: `node scripts/code-mau/kiem-tra-code-mau.js 11-nhiem-vu-tham-hiem` (cần `python3 -m http.server 1337` trong `public/`).
 

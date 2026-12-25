@@ -1,5 +1,5 @@
-// Sân Robot Ảo – số đo chuyển động và chọn robot trong bài (gói G5: hiệu chỉnh động cơ).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – số đo chuyển động và chọn robot trong bài (gói G5: hiệu chỉnh động cơ).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Tệp này nạp sau challenge-engine.js. Nó:
 //   1. Theo dõi robot trong mỗi lượt chạy: số vòng từng bánh, quãng đường, tốc độ,

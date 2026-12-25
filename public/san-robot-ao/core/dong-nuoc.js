@@ -1,5 +1,5 @@
-// Sân Robot Ảo – dòng nước chảy đẩy xe đi (bài thuyền qua sông).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – dòng nước chảy đẩy xe đi (bài thuyền qua sông).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Trường thêm trong tệp bài (mỗi phiên bản sân trong bienThe ghi đè được):
 //   "dongNuoc": [ { "vung": "song", "vx": 9, "vy": 0 } ]

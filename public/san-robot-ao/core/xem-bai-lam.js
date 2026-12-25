@@ -1,5 +1,5 @@
-// Sân Robot Ảo – giáo viên mở bài làm của một học sinh: ?baiTap=<mã bài>&baiLam=<mã số của em>.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – giáo viên mở bài làm của một học sinh: ?baiTap=<mã bài>&baiLam=<mã số của em>.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 // Chương trình và xe lấy từ máy chủ, chạy thử và sửa thoải mái: không ghi vào máy này, không gửi lên máy chủ.
 (function() {
   const em = new URLSearchParams(location.search).get('baiLam');

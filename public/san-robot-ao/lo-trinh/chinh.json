@@ -4,7 +4,7 @@
   "moTa": "Mỗi buổi một tiết 45 phút: 5 phút mở đầu, 30 phút làm bài trên sân, 10 phút trả lời câu hỏi củng cố. Bài \"làm thêm\" dành cho bạn xong sớm.",
   "moTaEn": "One 45-minute lesson per session: 5 minutes to start, 30 minutes on the field, 10 minutes for the review questions. \"Extra\" lessons are for students who finish early.",
   "nguon": {
-    "ten": "Thứ tự 9 chương phỏng theo khóa Coding and Computational Thinking của Carnegie Mellon Robotics Academy. Đề bài, sân và câu hỏi do Sân Robot Ảo tự soạn; dự án không liên kết với Carnegie Mellon.",
+    "ten": "Thứ tự 9 chương phỏng theo khóa Coding and Computational Thinking của Carnegie Mellon Robotics Academy. Đề bài, sân và câu hỏi do Blocksbot tự soạn; dự án không liên kết với Carnegie Mellon.",
     "tenEn": "The 9-unit order follows Coding and Computational Thinking by Carnegie Mellon Robotics Academy. Lessons, fields and questions are our own; this project is not affiliated with Carnegie Mellon.",
     "link": "https://www.cmu.edu/roboticsacademy/roboticscurriculum/"
   },

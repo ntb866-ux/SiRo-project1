@@ -1,5 +1,5 @@
-// Sân Robot Ảo – vòng bánh, ánh sáng phòng, camera tìm màu, đèn báo (mã Morse), công tắc ở đầu cánh tay.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – vòng bánh, ánh sáng phòng, camera tìm màu, đèn báo (mã Morse), công tắc ở đầu cánh tay.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // SRA.docAo(tên, tham số): số đo mà các khối của khoi-tin-hieu.js đọc lúc chạy.
 //

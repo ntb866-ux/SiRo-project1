@@ -1,5 +1,5 @@
-// Sân Robot Ảo – xe lắp mô-đun: cảm biến lửa, quạt thổi, con lăn hút vật, máng thả hộp cứu thương.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – xe lắp mô-đun: cảm biến lửa, quạt thổi, con lăn hút vật, máng thả hộp cứu thương.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Phần 1 là hình dạng của bốn thiết bị, linh-kien.js gọi khi lắp xe (chạy được cả trong node). Phần 2 là cách
 // chúng hoạt động trong giả lập, chỉ dùng trong trình duyệt. Nguyên lí và số liệu:

@@ -1,5 +1,5 @@
-// Sân Robot Ảo – khóa mật khẩu cho code mẫu trong bài. Không có mật khẩu thì trang không hiện code mẫu.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – khóa mật khẩu cho code mẫu trong bài. Không có mật khẩu thì trang không hiện code mẫu.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Ở đây chỉ có mã băm PBKDF2-SHA256 của mật khẩu. ĐỪNG ghi mật khẩu vào mã nguồn, commit hay tài liệu.
 // Đổi mật khẩu: node scripts/code-mau/doi-mat-khau.js (nhập mật khẩu khi được hỏi).

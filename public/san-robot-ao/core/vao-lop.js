@@ -1,5 +1,5 @@
-// Sân Robot Ảo – trang vào lớp: mã lớp, biệt danh, mã PIN. Giáo viên gửi liên kết vao-lop.html?lop=<mã lớp>.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – trang vào lớp: mã lớp, biệt danh, mã PIN. Giáo viên gửi liên kết vao-lop.html?lop=<mã lớp>.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 (function() {
   const $ = function(id) { return document.getElementById(id); };
 

@@ -1,5 +1,5 @@
-// Sân Robot Ảo – học sinh đã vào lớp thì gửi tiến độ, chương trình và xe của từng bài lên máy chủ,
-// và lấy về khi mở web ở máy khác. Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – học sinh đã vào lớp thì gửi tiến độ, chương trình và xe của từng bài lên máy chủ,
+// và lấy về khi mở web ở máy khác. Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Bài làm luôn ghi vào trình duyệt trước (records.js), rồi mã bài nằm trong hàng chờ tới khi máy chủ
 // nhận xong. Mất mạng hay máy chủ hết lượt thì hàng chờ còn nguyên, lần sau mở web gửi tiếp.

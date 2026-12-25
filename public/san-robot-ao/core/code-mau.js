@@ -1,5 +1,5 @@
-// Sân Robot Ảo – kho code mẫu cho xe lắp mô-đun (xe kéo thả cảm biến).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – kho code mẫu cho xe lắp mô-đun (xe kéo thả cảm biến).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Mỗi bài có thể có một tệp code-mau/<mã-bài>.json: một cấu hình xe (trường sraXe, xem
 // xe/README.md) và một chương trình mẫu viết gọn (xem SRACodeMau.xml bên dưới).
@@ -304,7 +304,7 @@
       let khoi = SRA.khoiCanDung.ve(xml);
       $('#sraKhung .sra-khoi-can-dung').remove();
       if (khoi) $('#sraKhung .sra-de').after(khoi);
-    } catch (e) { console.error('[Sân Robot Ảo] Khối cần dùng:', e); }
+    } catch (e) { console.error('[Blocksbot] Khối cần dùng:', e); }
   };
 
   function veMuc() {

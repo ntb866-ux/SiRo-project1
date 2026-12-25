@@ -1,6 +1,6 @@
-// Sân Robot Ảo – điều kiện cho vật thể đẩy được và vòng tròn thi đấu (bài sân thi robot: võ đài sumo,
+// Blocksbot – điều kiện cho vật thể đẩy được và vòng tròn thi đấu (bài sân thi robot: võ đài sumo,
 // thảm nhiệm vụ).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Vật thể đẩy được: trong "vatThe" của bài (hoặc của phiên bản sân), ghi physicsOptions là một đối tượng có
 // khối lượng, ví dụ { "mass": 400, "friction": 0.5 } (khối lượng theo đơn vị của bộ giải GEARS, xe lắp mô-đun

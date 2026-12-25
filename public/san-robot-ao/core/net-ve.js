@@ -1,6 +1,6 @@
-// Sân Robot Ảo – bút vẽ: ghi lại nét vẽ của robot, vẽ hình mẫu lên sân và chấm
+// Blocksbot – bút vẽ: ghi lại nét vẽ của robot, vẽ hình mẫu lên sân và chấm
 // "vẽ giống hình mẫu" (gói G8).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Tệp bài khai báo hình mẫu trong trường `hinhMau`:
 //

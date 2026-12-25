@@ -1,4 +1,4 @@
-// Sân Robot Ảo – địa chỉ máy chủ và cách gọi. Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – địa chỉ máy chủ và cách gọi. Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // DIA_CHI trống thì web chạy như khi chưa có máy chủ: mọi thứ lưu trên máy, không hiện phần vào lớp.
 // Chuyển máy chủ sang chỗ khác thì chỉ sửa dòng này. Mã máy chủ: server/, hướng dẫn: docs/may-chu.md.

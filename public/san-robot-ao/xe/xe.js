@@ -1,5 +1,5 @@
-// Sân Robot Ảo – xe lắp mô-đun: nối xe mới vào GEARS (nạp robot, bánh, cảm biến, Python).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – xe lắp mô-đun: nối xe mới vào GEARS (nạp robot, bánh, cảm biến, Python).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Tệp robot nào có trường "sraXe" (cấu hình lắp ráp, xem linh-kien.js) thì được dựng bằng
 // bộ mô hình và vật lí riêng trong thư mục này, không dùng thân hộp, bánh và cảm biến của GEARS.

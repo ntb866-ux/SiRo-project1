@@ -1,5 +1,5 @@
-// Sân Robot Ảo – xe lắp mô-đun: vật lí (Bullet/Ammo qua Babylon).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – xe lắp mô-đun: vật lí (Bullet/Ammo qua Babylon).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Khác với robot gốc của GEARS, xe này dùng số đo thật:
 //   - Đơn vị cm, gam, giây; trọng lực 981 cm/s² (GEARS đặt 98,1 cho cả sân, nên ở đây

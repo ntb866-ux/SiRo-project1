@@ -1,5 +1,5 @@
-// Sân Robot Ảo – xúc xắc: ghi lại các số ngẫu nhiên mà chương trình gieo ra và chấm biểu đồ tần suất.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – xúc xắc: ghi lại các số ngẫu nhiên mà chương trình gieo ra và chấm biểu đồ tần suất.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Kết quả gieo mỗi lượt một khác, nên không có hình mẫu vẽ sẵn để so. Tệp này nghe hàm random.randint của
 // Skulpt (khối "số nguyên ngẫu nhiên từ … đến …" sinh ra hàm này), nhờ vậy biết chính xác chương trình đã
@@ -33,7 +33,7 @@
     ngheDuoc = moi != ma;
     Sk.builtinFiles.files[TEP] = moi;
   }
-  if (!ngheDuoc) console.warn('[Sân Robot Ảo] Không nghe được random.randint của Skulpt.');
+  if (!ngheDuoc) console.warn('[Blocksbot] Không nghe được random.randint của Skulpt.');
 
   // Chương trình bắt đầu chạy trước world.startSim, nên xóa kết quả cũ ngay trước khi chạy
   let chayGoc = skulpt.runPython;

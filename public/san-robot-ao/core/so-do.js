@@ -1,5 +1,5 @@
-// Sân Robot Ảo – bảng số đo nổi trên sân (dùng chung cho mọi gói bài).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – bảng số đo nổi trên sân (dùng chung cho mọi gói bài).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Mỗi gói tự đăng kí dòng số đo của mình:
 //   SRA.soDo.them({ id: 'quangDuong', ten: 'Quãng đường', doc: () => 12.3, donVi: 'cm', soLe: 1, nhom: 'Chuyển động' });

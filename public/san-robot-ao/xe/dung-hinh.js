@@ -1,5 +1,5 @@
-// Sân Robot Ảo – xe lắp mô-đun: dựng lưới 3D từ các khối đặc của linh kiện.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – xe lắp mô-đun: dựng lưới 3D từ các khối đặc của linh kiện.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Lưới được sinh từ CÙNG bản mô tả khối dùng cho hitbox (linh-kien.js), nên hình nhìn
 // thấy và hình va chạm trùng nhau. Phần làm đẹp (vát cạnh, nhãn, lưới, gai lốp, nan vành)
@@ -259,7 +259,7 @@ var SRAXeDungHinh = (function() {
       chuGiua('TT 1:48', S * 0.24, '#222', S * 0.36); chuGiua('6 V DC', S * 0.2, '#444', S * 0.68);
     } else if (tt.ve == 'nhan_mach') {
       ctx.fillStyle = 'rgba(240,156,13,0.95)'; ctx.fillRect(0, 0, S, S);
-      chuGiua('SÂN ROBOT ẢO', S * 0.13, '#1b1d22', S * 0.38); chuGiua('MẠCH CHỦ · 8 CỔNG RJ25', S * 0.07, '#1b1d22', S * 0.66);
+      chuGiua('BLOCKSBOT', S * 0.13, '#1b1d22', S * 0.38); chuGiua('MẠCH CHỦ · 8 CỔNG RJ25', S * 0.07, '#1b1d22', S * 0.66);
     } else if (tt.ve == 'luoi_sieu_am') {
       ctx.fillStyle = '#9aa0a6'; ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.5, 0, 2 * PI); ctx.fill();
       ctx.fillStyle = '#23262b'; ctx.beginPath(); ctx.arc(S / 2, S / 2, S * 0.43, 0, 2 * PI); ctx.fill();

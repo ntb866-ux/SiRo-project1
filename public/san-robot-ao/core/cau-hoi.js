@@ -1,5 +1,5 @@
-// Sân Robot Ảo – câu hỏi củng cố trong mỗi bài, và thanh dẫn đường khi học theo buổi.
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – câu hỏi củng cố trong mỗi bài, và thanh dẫn đường khi học theo buổi.
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Câu hỏi nằm ở cau-hoi/<mã-bài>.json, tách khỏi tệp bài để thêm câu hỏi không phải sửa bài:
 //   { "cauHoi": [ { "hoi": "…", "dung": "…", "sai": ["…", "…"], "viSao": "…" } ] }
@@ -150,7 +150,7 @@
         let ds = SRALoTrinh.phang(lt);
         let i = ds.findIndex(function(b) { return b.id == id; });
         if (i >= 0) { viTri = ds[i]; ke = ds[i + 1] || null; }
-      }).catch(function(e) { console.warn('[Sân Robot Ảo]', e); }));
+      }).catch(function(e) { console.warn('[Blocksbot]', e); }));
     }
     await Promise.all(viec);
     return napBaiGoc.apply(this, arguments);

@@ -1,4 +1,4 @@
-# Bộ điều khiển "đi thẳng X cm" và "quay X độ" cho robot chuẩn Sân Robot Ảo (G2).
+# Bộ điều khiển "đi thẳng X cm" và "quay X độ" cho robot chuẩn Blocksbot (G2).
 #
 # Vì sao cần: lệnh motor trần (on_for_degrees) chỉ đếm góc quay của bánh. Khi bánh
 # tăng tốc hay phanh gấp, bánh trượt trên sân nên robot đi thiếu/thừa vài cm và

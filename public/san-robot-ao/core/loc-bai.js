@@ -1,5 +1,5 @@
-// Sân Robot Ảo – bộ lọc trên trang chọn bài: lớp, thời lượng, kĩ năng (nhãn ở core/nhan-bai.js).
-// Copyright (C) 2026 những người đóng góp cho Sân Robot Ảo. GPL v3.
+// Blocksbot – bộ lọc trên trang chọn bài: lớp, thời lượng, kĩ năng (nhãn ở core/nhan-bai.js).
+// Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
 //
 // Chọn nhiều lớp hoặc nhiều thời lượng: bài khớp một trong số đó. Chọn nhiều kĩ năng: bài phải có đủ.
 // Bộ lọc ghi vào địa chỉ trang (?lop=6,7&phut=15&kiNang=doLine) để gửi liên kết cho học sinh, và nhớ
