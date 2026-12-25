@@ -89,7 +89,7 @@ def thu_hoach():
         'goiY': ['Bạn nhặt từng quả bóng rồi bỏ vào hai rổ, rổ gần cho bóng đỏ, rổ xa cho bóng vàng. Mang quả đỏ và mang quả vàng khác nhau ở đúng một chỗ, đó là chỗ nào?',
                  {'noiDung': 'Làm trọn **một quả** trước đã. Lúc nhìn màu thì quả ở trước mặt, lúc cần biết phải đi bao xa thì xe đã rời hàng quả. Robot phải làm gì với điều nó vừa thấy? Xong quả đầu, xe phải đứng ở đâu và mũi xe chỉ về phía nào để làm quả thứ hai y hệt?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Quả không đi theo xe? Xem lồng đang cao hay thấp lúc tới gần quả, và lúc chở quả đi. Quả dừng quá dải chợ hoặc quá hố ủ? Xe dừng lại thì quả đang ở trước trục bánh bao xa? Quãng xe đi có cần bằng đúng khoảng cách ghi trong đề không? Từ cột thứ hai mới sai thì xem xe đã về lại đúng lối đi chưa.',
+                 {'noiDung': 'Quả không đi theo xe? Xem lồng đang cao hay thấp lúc tới gần quả, và lúc chở quả đi. Quả dừng quá dải chợ hoặc quá hố ủ? Xe dừng lại thì quả đang ở trước trục bánh bao xa? Quãng xe đi có cần bằng đúng khoảng cách ghi trong đề không? Từ cột thứ hai mới sai thì xem xe đã về lại đúng lối đi chưa. Thả xong, vật đứng ngay trước mũi xe: lúc đó xe đi tới thì chuyện gì xảy ra với vật?',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 240,
     }, {
@@ -234,7 +234,7 @@ def cong_vien():
         'goiY': ['Thử xếp bằng tay sáu tờ giấy màu. Gặp tờ xanh lá thứ ba, bạn đặt vào ô nào? Bạn đã phải nhớ điều gì?',
                  {'noiDung': 'Làm trọn **một bộ phận** trước đã, rồi mới nghĩ tới cả sáu. Để biết ô nào còn trống, robot cần hai thứ: một **bảng ghi** những ô dành cho từng loại, và cách biết loại đó đã dùng tới dòng nào của bảng. Hồ và cây dùng chung một bảng, một số đếm được không?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Vật không đi theo xe? Lúc tới gần vật thì lồng phải ở trên cao, trùm xuống rồi xe mới lùi. Vật dừng trước khi tới ô? Lúc xe lùi, vật nằm ở phía trước trục bánh 17 cm. Vậy trục bánh phải lùi nhiều hơn hay ít hơn 42 cm? Hai cây rơi vào một ô? Xem số đếm của loại đó có đổi sau mỗi lần đặt không. Đặt lệch cột? Lấy cột cần tới so với cột xe đang đứng, rồi mới đổi ra xentimét.',
+                 {'noiDung': 'Vật không đi theo xe? Lúc tới gần vật thì lồng phải ở trên cao, trùm xuống rồi xe mới lùi. Thả đúng ô rồi mà vật vẫn chạy khỏi ô? Vật vừa thả nằm ngay **trước mũi xe**: xe đi tới thì chuyện gì xảy ra? Hai cây rơi vào một ô? Xem số đếm của loại đó có đổi sau mỗi lần đặt không. Đặt lệch cột? Lấy cột cần tới so với cột xe đang đứng, rồi mới đổi ra xentimét.',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 300,
     }, {

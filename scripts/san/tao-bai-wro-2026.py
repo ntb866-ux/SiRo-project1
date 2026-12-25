@@ -133,7 +133,7 @@ def xep_not_nhac():
         'goiY': ['Bạn đang ở tầng 3, thang máy hỏi bạn muốn tới tầng mấy. Nó tính số tầng phải đi và đi lên hay đi xuống bằng cách nào? Robot đi giữa các cột nhạc có giống vậy không?',
                  {'noiDung': 'Đưa đúng **một nốt** trước đã, rồi mới nghĩ tới bốn nốt. Lấy nốt xong, robot cần biết hai con số: nốt này phải tới cột nào, và xe đang ở cột nào. Con số thứ nhất lấy từ đâu? Con số thứ hai thay đổi lúc nào?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Nốt rơi trước hoặc quá ô trên khuông? Lúc xe lùi, nốt nằm trong lồng, **phía trước** trục bánh 17 cm. Muốn nốt tới hàng khuông thì trục bánh phải lùi qua lối giữa bao xa? Nốt đầu đúng mà các nốt sau lệch cột? Mỗi lần xe sang cột khác, robot có sửa lại điều nó nhớ về chỗ đang đứng không? Cột kế tiếp không phải lúc nào cũng nằm bên phải.',
+                 {'noiDung': 'Thả đúng ô rồi mà nốt vẫn chạy khỏi ô? Nốt vừa thả nằm ngay **trước mũi xe**. Xe đi tới thì chuyện gì xảy ra? Vậy lúc thả, mũi xe nên chỉ về phía nào để còn rời đi được? Nốt đầu đúng mà các nốt sau lệch cột? Mỗi lần xe sang cột khác, robot có sửa lại điều nó nhớ về chỗ đang đứng không? Cột kế tiếp có khi nằm bên trái.',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 260,
     }, {

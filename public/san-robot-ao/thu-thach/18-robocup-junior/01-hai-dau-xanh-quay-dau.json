@@ -389,7 +389,7 @@
   "goiY": [
     "Chơi trò này với bạn: bạn giơ tay trái, tay phải, cả hai tay hoặc không giơ tay nào. Người kia chỉ được hỏi từng câu \"có\" hoặc \"không\". Hỏi câu nào trước để khỏi nhầm lúc bạn giơ cả hai tay?",
     {
-      "noiDung": "Phần dò vạch giống bài \"Dò line cứu hộ\" ở Chặng 10. Bài này thêm một tình huống ở ngã tư. Robot biết mình **đang ở ngã tư** nhờ dấu hiệu nào của hai mắt dò line? Lúc đó xe đã đứng yên để đọc dấu chưa?",
+      "noiDung": "Trước hết cho xe **chỉ bám vạch**, chưa nghĩ tới dấu xanh. Mắt bên nào thấy đen thì xe phải lái về bên nào? Robot hỏi câu đó một lần, hay phải hỏi liên tục suốt đường? Xe bám được vạch rồi mới tới ngã tư: hai mắt cho dấu hiệu gì khác lúc đi trên đường thẳng? Lúc đó xe nên dừng hẳn rồi mới đọc dấu.",
       "moSauLanThu": 2
     },
     {

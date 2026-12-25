@@ -85,7 +85,7 @@ def hai_dau_xanh():
             {'moTa': 'Dùng mắt dò line và cảm biến màu, tối đa 20 khối', 'dieuKien': [CAN_SANG, CAN_MAU, khoi_toi_da(20)]},
         ],
         'goiY': ['Chơi trò này với bạn: bạn giơ tay trái, tay phải, cả hai tay hoặc không giơ tay nào. Người kia chỉ được hỏi từng câu "có" hoặc "không". Hỏi câu nào trước để khỏi nhầm lúc bạn giơ cả hai tay?',
-                 {'noiDung': 'Phần dò vạch giống bài "Dò line cứu hộ" ở Chặng 10. Bài này thêm một tình huống ở ngã tư. Robot biết mình **đang ở ngã tư** nhờ dấu hiệu nào của hai mắt dò line? Lúc đó xe đã đứng yên để đọc dấu chưa?',
+                 {'noiDung': 'Trước hết cho xe **chỉ bám vạch**, chưa nghĩ tới dấu xanh. Mắt bên nào thấy đen thì xe phải lái về bên nào? Robot hỏi câu đó một lần, hay phải hỏi liên tục suốt đường? Xe bám được vạch rồi mới tới ngã tư: hai mắt cho dấu hiệu gì khác lúc đi trên đường thẳng? Lúc đó xe nên dừng hẳn rồi mới đọc dấu.',
                   'moSauLanThu': 2},
                  {'noiDung': 'Gặp hai dấu mà xe vẫn rẽ? Nhìn xem câu hỏi nào được trả lời "có" trước tiên. Rẽ rồi mà mất vạch? Hai mắt nằm trước trục bánh, nên lúc mắt thấy ngã tư thì trục bánh chưa tới. Xe cần làm gì trước khi rẽ?',
                   'moSauLanThu': 4}],
@@ -155,7 +155,7 @@ def tim_loi_ra():
         'goiY': ['Tắt đèn, đứng giữa phòng, cầm một cây gậy dài. Bạn tìm cửa mở bằng cách nào mà không phải đi tới từng bức tường? Tới cửa rồi, bạn sờ gì dưới sàn để biết đúng lối ra?',
                  {'noiDung': 'Robot làm hai việc nối nhau: **tìm hướng có cửa mở**, rồi **tới tận cửa xem vạch**. Mỗi việc dùng cảm biến nào? Nếu vạch cho biết đây là lối vào thì robot phải trở lại đâu để việc tìm kiếm còn đúng?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Xe lao qua vạch bạc hoặc không nhận ra vạch? Sàn, vạch đen và vạch bạc cho ba số đo khác nhau. Ghi ba số đó ra giấy. Con số bạn đem so sánh đã nằm **giữa** hai mức cần phân biệt chưa? Lùi về mà húc tường thì đo lại từ vạch tới giữa phòng, nhớ mắt dò line ở trước trục bánh 12 cm.',
+                 {'noiDung': 'Xe lao qua vạch? Xe đang chạy thì robot phải vừa chạy vừa hỏi sàn liên tục; đi xong một đoạn dài mới hỏi thì đã qua vạch rồi. Nhận nhầm vạch? Sàn, vạch đen và vạch bạc cho **ba** số đo khác nhau. Ghi ba số đó ra giấy, rồi xem con số bạn đem so sánh đã nằm giữa hai mức cần phân biệt chưa. Lùi về mà húc tường thì đo lại từ vạch tới giữa phòng, nhớ mắt dò line ở trước trục bánh 12 cm.',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 90,
     }, {
@@ -291,7 +291,7 @@ def kham_pha():
         'goiY': ['Vẽ một mê cung nhỏ ra giấy, đặt bút ở ô xuất phát và luôn đi sát tường bên phải. Bút đi qua mấy ô thì về nhà? Có ô nào bị bỏ sót không?',
                  {'noiDung': 'Ở mỗi ô, robot làm cùng một chuỗi việc: tìm hướng đi kế tiếp, sang ô mới, xem ô đó có nạn nhân không. Siêu âm chỉ nhìn phía trước, vậy robot phải làm gì để biết lối bên phải có mở không?',
                   'moSauLanThu': 2},
-                 {'noiDung': 'Robot đứng im ngay từ đầu? Lúc xuất phát, cảm biến màu đang nhìn thấy màu gì, và màu đó có nghĩa gì với chương trình của bạn? Robot bỏ sót nhánh? Vừa vào một ô, nó thử hướng nào trước tiên?',
+                 {'noiDung': 'Robot đứng im ngay từ đầu? Lúc xuất phát, cảm biến màu đang nhìn thấy màu gì, và màu đó có nghĩa gì với chương trình của bạn? Robot chạy hoài mà bỏ sót nhánh? Tay phải luôn chạm tường thì vừa vào một ô mới, phải thử **hướng nào trước tiên**, bị chặn thì thử hướng nào kế tiếp? Gặp nạn nhân rồi mà không về? Cứ giữ đúng cách đi đó thì có tới nhà không, và robot phải nhớ điều gì để biết lúc nào được dừng?',
                   'moSauLanThu': 4}],
         'thoiGianToiDa': 260,
     }, {

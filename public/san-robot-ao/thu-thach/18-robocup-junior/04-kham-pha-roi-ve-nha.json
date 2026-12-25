@@ -534,7 +534,7 @@
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Robot đứng im ngay từ đầu? Lúc xuất phát, cảm biến màu đang nhìn thấy màu gì, và màu đó có nghĩa gì với chương trình của bạn? Robot bỏ sót nhánh? Vừa vào một ô, nó thử hướng nào trước tiên?",
+      "noiDung": "Robot đứng im ngay từ đầu? Lúc xuất phát, cảm biến màu đang nhìn thấy màu gì, và màu đó có nghĩa gì với chương trình của bạn? Robot chạy hoài mà bỏ sót nhánh? Tay phải luôn chạm tường thì vừa vào một ô mới, phải thử **hướng nào trước tiên**, bị chặn thì thử hướng nào kế tiếp? Gặp nạn nhân rồi mà không về? Cứ giữ đúng cách đi đó thì có tới nhà không, và robot phải nhớ điều gì để biết lúc nào được dừng?",
       "moSauLanThu": 4
     }
   ],
