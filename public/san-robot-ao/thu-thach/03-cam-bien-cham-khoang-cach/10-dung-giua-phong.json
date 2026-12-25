@@ -333,8 +333,8 @@
       "an": true
     }
   },
-  "deBai": "Người thợ cần treo một chiếc đèn ở **chính giữa** căn phòng hình chữ nhật, và nhờ robot đánh dấu chỗ đó. Mỗi lần bấm Chạy, phòng có **kích thước khác** và robot đứng ở **một chỗ khác** trong phòng. Tâm phòng không được đánh dấu.\n\nRobot chỉ có một mắt **siêu âm** ở mũi. Hãy cho nó đo tới các vách, tính toán, rồi tự đi tới **tâm phòng**.\n\nThử làm với một chiều trước: đo vách phía trước, quay lưng đo vách phía sau. Robot phải đi bao nhiêu để cách đều hai vách?",
-  "nguyenLi": "Gọi khoảng cách tới vách trước là **a**, tới vách sau là **b**. Ở chính giữa, hai khoảng cách bằng nhau và bằng **trung bình cộng** (a + b) : 2. Robot đang cách vách sau b, nên phải đi về phía vách sau một đoạn b − (a + b) : 2 = **(b − a) : 2**. Kết quả âm nghĩa là đi ngược lại, robot sẽ tự lùi.\n\nLàm một lần cho chiều dài, một lần cho chiều rộng là tới tâm. Hai chiều vuông góc nhau nên **độc lập**: đi dọc không làm đổi khoảng cách tới hai vách bên. Trong vật lí, ta cũng tách chuyển động ném ngang thành hai phương để tính riêng.\n\nPhép trừ còn có một cái lợi. Mắt siêu âm nằm ở mũi chứ không ở tâm xe, nên cả a và b đều thiếu đi cùng một đoạn. Khi lấy b − a, hai phần thiếu đó **triệt tiêu**. Các nhà đo lường gọi đây là phép đo **vi sai**, dùng để khử sai số chung.\n\nNói với học sinh: hai bạn chia kẹo, bạn này 10 viên, bạn kia 4 viên. Chênh nhau 6 viên, nên chỉ cần đưa sang **một nửa phần chênh**, 3 viên, là bằng nhau.",
+  "deBai": "Người thợ cần treo một chiếc đèn ở **chính giữa** căn phòng hình chữ nhật, và nhờ robot đánh dấu chỗ đó. Mỗi lần bấm Chạy, phòng có **kích thước khác** và robot đứng ở **một chỗ khác** trong phòng. Tâm phòng không được đánh dấu.\n\nRobot chỉ có một mắt **siêu âm** ở mũi. Hãy cho nó đo tới các vách, tính toán, rồi tự đi tới **tâm phòng**.\n\nThử làm với một chiều trước: robot cách vách phía trước bao nhiêu, cách vách phía sau bao nhiêu, và phải đi thêm bao nhiêu để cách đều hai vách?\n\nMột quãng đường gõ sẵn chỉ đúng cho một căn phòng. Hãy để robot **tự tính** quãng đường từ các số nó đo được.",
+  "nguyenLi": "Mỗi bước robot đi về phía vách xa thì khoảng cách tới vách xa giảm một bước, đồng thời khoảng cách tới vách gần tăng một bước. Hai khoảng cách tiến lại gần nhau từ hai phía. Quãng đường là số âm thì robot tự lùi.\n\nLàm một lần cho chiều dài, một lần cho chiều rộng là tới tâm. Hai chiều vuông góc nhau nên **độc lập**: đi dọc không làm đổi khoảng cách tới hai vách bên. Trong vật lí, ta cũng tách chuyển động ném ngang thành hai phương để tính riêng.\n\nPhép trừ còn có một cái lợi. Mắt siêu âm nằm ở mũi chứ không ở tâm xe, nên cả hai số đo đều thiếu đi cùng một đoạn. Khi lấy số này trừ số kia, hai phần thiếu đó **triệt tiêu**. Các nhà đo lường gọi đây là phép đo **vi sai**, dùng để khử sai số chung.\n\nNói với học sinh: hai bạn chia kẹo, bạn này 10 viên, bạn kia 4 viên. Đưa sang cả 6 viên chênh nhau thì bạn kia lại nhiều hơn. Đưa sang mấy viên thì hai bạn bằng nhau?",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -369,14 +369,14 @@
     }
   ],
   "goiY": [
-    "Vách trước cách 80, vách sau cách 40. Robot phải đi về phía nào và đi bao nhiêu để cách đều hai vách?",
+    "Vách trước cách 80 cm, vách sau cách 40 cm. Robot phải đi về phía nào và đi bao nhiêu để cách đều hai vách? Vẽ ra giấy rồi thử với một cặp số khác.",
     {
-      "noiDung": "Đặt **a** = khoảng cách, quay phải 180 độ, lúc này khoảng cách đo được là b. Đi tới (khoảng cách − a) : 2.",
-      "moSauLanThu": 1
+      "noiDung": "Làm một chiều trước. Robot chỉ có một mắt nên phải nhìn hai lần, mỗi lần một vách. Nhìn vách thứ hai xong thì số đo thứ nhất còn ở đâu? Robot cần **ghi nhớ** điều gì trước khi quay lưng lại?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 5 khối: **lặp lại 2 lần** { đặt **a** = khoảng cách; quay phải 180; đi tới **((khoảng cách − a) : 2)**; quay phải 90 }.",
-      "moSauLanThu": 2
+      "noiDung": "Lượt nào robot cũng dừng xa giữa phòng? Phòng đổi cỡ mỗi lượt, nên một quãng đường gõ sẵn không đúng mãi được. Robot đã tự tính mà vẫn lệch? Xem **lúc tính xong robot đang quay mặt về vách nào**, và kết quả dương thì nó đi về phía vách gần hay vách xa. Đúng một chiều rồi thì chiều còn lại có cần nghĩ mới không?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

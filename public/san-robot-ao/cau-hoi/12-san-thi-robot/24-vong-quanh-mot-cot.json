@@ -1,0 +1,34 @@
+{
+  "cauHoi": [
+    {
+      "hoi": "Xe vòng sang trái quanh cột. Bánh nào phải quay nhanh hơn?",
+      "dung": "Bánh phải",
+      "sai": [
+        "Bánh trái",
+        "Hai bánh bằng nhau",
+        "Bánh nhỏ phía trước"
+      ],
+      "viSao": "Bánh phải ở phía ngoài vòng tròn nên phải lăn quãng dài hơn."
+    },
+    {
+      "hoi": "Muốn vòng tròn to hơn thì đổi hai tốc độ thế nào?",
+      "dung": "Cho hai tốc độ gần nhau hơn",
+      "sai": [
+        "Cho hai tốc độ xa nhau hơn",
+        "Tăng cả hai cùng một tỉ lệ",
+        "Giảm cả hai cùng một tỉ lệ"
+      ],
+      "viSao": "Tỉ số hai tốc độ quyết định bán kính. Tỉ số càng gần 1 thì vòng càng to."
+    },
+    {
+      "hoi": "Xe đi hết nửa vòng tròn thì thân xe đã quay bao nhiêu độ?",
+      "dung": "180 độ",
+      "sai": [
+        "90 độ",
+        "270 độ",
+        "360 độ"
+      ],
+      "viSao": "Cả vòng tròn là 360 độ, nửa vòng là 180 độ."
+    }
+  ]
+}

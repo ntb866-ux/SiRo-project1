@@ -1,0 +1,6 @@
+[
+  {"bai": "12-san-thi-robot/23-bam-mep-vach", "nhin": [-20, -4]},
+  {"bai": "12-san-thi-robot/24-vong-quanh-mot-cot", "nhin": [2, 10]},
+  {"bai": "12-san-thi-robot/25-ne-mot-cot-mau", "ban": 0, "nhin": [0, -14]},
+  {"bai": "12-san-thi-robot/26-day-mot-lon", "ban": 0, "xe": {"x": -14, "y": -62, "goc": 0}, "nhin": [-12, 0]}
+]

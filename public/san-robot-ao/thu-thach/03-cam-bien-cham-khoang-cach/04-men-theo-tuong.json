@@ -366,7 +366,7 @@
     }
   ],
   "deBai": "Robot hút bụi lau nhà thường chạy một vòng **sát chân tường** trước. Robot của bạn đang ở góc dưới bên trái một căn phòng, hướng lên trên, tường ở bên tay trái.\n\nHãy cho robot đi **một vòng quanh phòng theo chiều kim đồng hồ**, luôn đi sát tường: qua góc trên trái, góc trên phải, góc dưới phải rồi **về lại góc xuất phát**. Không được đi vào vùng đỏ giữa phòng.\n\nMỗi lượt, căn phòng có kích thước khác nhau, nên bạn không biết trước mỗi cạnh dài bao nhiêu.",
-  "nguyenLi": "Robot không có bản đồ phòng. Nó chỉ cần một quy tắc lặp lại: **đi thẳng cho đến khi cảm biến thấy tường phía trước còn gần, rồi rẽ phải**. Phòng có 4 góc nên lặp 4 lần. Quy tắc này đúng với phòng to hay nhỏ, vuông hay dài, vì robot quyết định dựa trên số đo lúc đang chạy chứ không dựa trên số cm tính sẵn.\n\nRobot dừng cách tường phía trước bao nhiêu thì sau khi rẽ, nó cũng cách tường bên trái bấy nhiêu. Vì vậy chọn ngưỡng dừng cũng là chọn khoảng cách men tường. Robot còn trôi thêm vài cm sau lệnh dừng (quán tính), nên ngưỡng phải chừa chỗ cho đoạn trôi và cho thân xe khi quay.\n\nNói với học sinh: bạn bịt mắt, một tay chạm tường, đi tới khi gậy chạm tường trước mặt thì quay phải. Lặp lại 4 lần là về chỗ cũ.",
+  "nguyenLi": "Robot không có bản đồ phòng. Mỗi lượt phòng một cỡ, nên số cm tính sẵn không dùng được: robot phải quyết định dựa trên **số đo lúc đang chạy**. Bốn cạnh dài ngắn khác nhau, nhưng việc phải làm ở mỗi cạnh thì giống hệt nhau. Nhờ vậy một quy tắc ngắn dùng được cho phòng to hay nhỏ, vuông hay dài.\n\nRobot dừng cách tường phía trước bao nhiêu thì sau khi rẽ, nó cũng cách tường bên trái bấy nhiêu. Vì vậy chọn ngưỡng dừng cũng là chọn khoảng cách men tường. Robot còn trôi thêm vài cm sau lệnh dừng (quán tính), nên ngưỡng phải chừa chỗ cho đoạn trôi và cho thân xe khi quay.\n\nNói với học sinh: bạn bịt mắt đi quanh phòng, tay cầm gậy đưa ra phía trước. Gậy cho bạn biết tường trước mặt còn xa hay gần. Bạn không cần biết phòng dài mấy mét.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -421,14 +421,14 @@
     }
   ],
   "goiY": [
-    "Làm trước một cạnh: robot chạy lên, dừng trước tường trên rồi rẽ phải. Giống bài \"Dừng cách tường 20 cm\".",
+    "Dẫn một cục tẩy đi vòng quanh mép quyển vở. Ở mỗi cạnh, tay bạn làm những việc gì? Có cạnh nào phải làm khác các cạnh kia không?",
     {
-      "noiDung": "Một cạnh gồm: **chạy tới** → **chờ đến khi** ⟨khoảng cách < 20⟩ → **dừng** → **quay phải 90 độ**. Phòng có mấy góc thì làm mấy lần?",
-      "moSauLanThu": 1
+      "noiDung": "Cho robot đi đúng **một cạnh** trước: nó chạy dọc tường, tự nhận ra sắp tới góc, rồi đổi hướng để men theo tường kế tiếp. Nó nhận ra sắp tới góc nhờ đâu? Một cạnh chạy tốt rồi thì ba cạnh kia có cần nghĩ thêm điều gì mới không?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **lặp lại 4 lần** { **chạy tới**, **chờ đến khi** ⟨khoảng cách (cm) đo bởi cảm biến siêu âm < 20⟩, **dừng**, **quay phải 90 độ** }. Robot quẹt tường lúc quay? Đuôi xe cần chỗ để xoay: tăng ngưỡng hoặc giảm tốc độ.",
-      "moSauLanThu": 2
+      "noiDung": "Robot lấn vào vùng đỏ, hoặc đuôi xe quẹt tường lúc quay? Xem nó đứng cách tường **trước mặt** bao nhiêu ngay trước khi quay. Quay xong, nó cách tường **bên trái** đúng bấy nhiêu. Vậy bạn cần đổi con số nào, tăng hay giảm?",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

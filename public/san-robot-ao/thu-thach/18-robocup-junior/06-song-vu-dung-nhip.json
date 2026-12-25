@@ -157,7 +157,7 @@
     "thoiGian"
   ],
   "deBai": "Đêm diễn bắt đầu! Robot và **gấu trúc** múa đôi trên hai làn song song. Điệu múa có **3 câu nhạc**, mỗi câu ba động tác, mỗi động tác đúng **5 giây**:\n\n- **Tiến** 40 cm.\n- **Xoay phải** một vòng tại chỗ.\n- **Lùi** 40 cm về chỗ cũ.\n\nMở màn, robot sáng đèn báo **ba nháy ngắn** để đếm 3, 2, 1. Gấu trúc nhìn robot: robot lăn bánh thì gấu trúc bắt đầu múa. Hai bạn phải luôn **ngang hàng** nhau. Đừng ra khỏi viền đen, đừng sang làn của bạn diễn.\n\n**Số đo**: tốc độ **1 %** ứng với khoảng **0,58 cm/s**. Khối **đồng hồ** đếm giây từ lúc đặt lại.",
-  "nguyenLi": "**Từ nhịp ra tốc độ.** Tiến 40 cm trong 5 giây là v = s ÷ t = 40 ÷ 5 = **8 cm/s**, khoảng 14 %. Nhưng khối \"đi tới\" tăng tốc lúc đầu và chậm dần khi gần đích, nên phải đặt nhỉnh hơn: khoảng **18 %**.\n\n**Sai số cộng dồn.** Mỗi động tác lệch 0,5 giây thì sau 9 động tác đã lệch **4,5 giây**, khán giả thấy rõ. Nhạc công không đếm riêng từng nốt mà nghe **nhịp chung**. Robot cũng vậy: xong động tác thì **chờ đồng hồ** tới đúng mốc rồi mới làm tiếp. Sai số bị xoá ở mỗi mốc.\n\nCác mốc là giây 5, 10, 15, … Cất mốc vào biến **nhịp**, mỗi động tác tăng thêm **5**. Nhờ vậy robot phải làm nhanh hơn nhịp một chút rồi chờ. Làm chậm hơn nhịp thì không có gì để chờ.\n\n**Đồng bộ ở khắp nơi.** Vệ tinh định vị, mạng điện thoại và nhà ga đều phải khớp đồng hồ. Vệ tinh lệch một phần triệu giây thì vị trí trên bản đồ lệch khoảng 300 m, vì ánh sáng đi 300 m trong thời gian đó.\n\nNói với học sinh: xếp hàng tập thể dục, bạn không nhìn chân người bên cạnh mà nghe tiếng hô. Lỡ chậm một nhịp thì tiếng hô sau kéo bạn về đúng hàng.",
+  "nguyenLi": "**Từ nhịp ra tốc độ.** Vận tốc trung bình là v = s ÷ t. Nhưng xe tăng tốc lúc đầu và chậm dần khi gần đích, nên muốn kịp nhịp thì phải đặt tốc độ nhỉnh hơn con số vừa tính.\n\n**Sai số cộng dồn.** Mỗi động tác lệch 0,5 giây thì sau 9 động tác đã lệch **4,5 giây**, khán giả thấy rõ. Nhạc công không đếm riêng từng nốt mà nghe **nhịp chung**. Robot cũng vậy: xong động tác thì **chờ đồng hồ** tới đúng mốc rồi mới làm tiếp. Sai số bị xoá ở mỗi mốc.\n\nVì vậy robot phải làm nhanh hơn nhịp một chút rồi chờ. Làm chậm hơn nhịp thì không có gì để chờ.\n\n**Đồng bộ ở khắp nơi.** Vệ tinh định vị, mạng điện thoại và nhà ga đều phải khớp đồng hồ. Vệ tinh lệch một phần triệu giây thì vị trí trên bản đồ lệch khoảng 300 m, vì ánh sáng đi 300 m trong thời gian đó.\n\nNói với học sinh: xếp hàng tập thể dục, bạn không nhìn chân người bên cạnh mà nghe tiếng hô. Lỡ chậm một nhịp thì tiếng hô sau kéo bạn về đúng hàng.",
   "mucTieu": [
     {
       "loai": "baoSatVat",
@@ -228,18 +228,14 @@
     }
   ],
   "goiY": [
-    "Múa một câu trước: đi tới 40, quay phải 360, lùi 40. Robot nhanh hay chậm hơn gấu trúc ở động tác nào?",
+    "Cả lớp vỗ tay theo nhịp trống. Bạn lỡ vỗ sớm một cái thì cái sau bạn làm gì để khớp lại? Robot nghe \"tiếng trống\" bằng gì?",
     {
-      "noiDung": "Đặt lại đồng hồ ngay trước khi múa. Tiến xong, **chờ đến khi** đồng hồ > 5. Xoay xong, chờ đến khi đồng hồ > 10. Lùi xong, chờ đến khi đồng hồ > 15.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Câu sau có mốc 20, 25, 30. Tạo khối **chờ nhịp**: tăng biến **nhịp** thêm 5, rồi chờ đến khi đồng hồ > **nhịp**. Gọi khối này sau mỗi động tác.",
+      "noiDung": "Mỗi động tác có đúng 5 giây. Robot làm xong **sớm** thì phải đợi tới đâu? Làm xong **muộn** thì có đợi được không? Vậy nên chọn tốc độ nhanh hơn hay chậm hơn nhịp một chút?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Mở màn: lặp 3 lần { sáng đèn báo 0,4 giây; nghỉ 0,4 giây }. Tốc độ tiến và lùi khoảng 18, tốc độ xoay khoảng 50. Điệu múa: lặp 3 lần.",
-      "moSauLanThu": 3
+      "noiDung": "Câu đầu khớp mà câu sau lệch dần? Các mốc nhịp phải tính từ lúc bắt đầu múa, không phải từ lúc xong động tác trước. Lệch ngay từ đầu? Xem đồng hồ bắt đầu đếm lúc nào: trước hay sau ba nháy đèn mở màn.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 90

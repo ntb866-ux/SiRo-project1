@@ -1,0 +1,86 @@
+{
+  "bai": "13-luyen-de-wro/00-tap-2-buu-kien-di-duong-nao",
+  "tenXe": "Xe mang lồng và cảm biến màu",
+  "giaiThichXe": "Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa thấy vật trước khi lồng trùm lên.",
+  "xe": {
+    "sa": [],
+    "duoi": [],
+    "gam": [],
+    "tren": [
+      {
+        "loai": "gyro",
+        "x": -3,
+        "z": 3.95
+      }
+    ],
+    "co": {
+      "loai": "tay",
+      "doan": 1,
+      "dau": "long",
+      "mau": true
+    },
+    "son": {
+      "khung": "#b45309"
+    }
+  },
+  "chuongTrinh": [
+    [
+      "dongCoToi",
+      "C",
+      50,
+      80
+    ],
+    [
+      "di",
+      70
+    ],
+    [
+      "dongCoToi",
+      "C",
+      50,
+      0
+    ],
+    [
+      "neu",
+      [
+        "mau",
+        "GIUA",
+        "RED"
+      ],
+      [
+        [
+          "di",
+          40
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          110
+        ]
+      ],
+      [
+        [
+          "lui",
+          40
+        ],
+        [
+          "dongCoToi",
+          "C",
+          50,
+          80
+        ],
+        [
+          "lui",
+          30
+        ]
+      ]
+    ]
+  ],
+  "giaiThichCode": "Phần đầu giống bài trước: giơ lồng, đi 70 cm, chụp. Bưu kiện đã nằm ở chỗ lồng nên cảm biến đọc đúng màu. Đỏ thì đi tiếp 40 cm, xanh dương thì lùi 40 cm, rồi thả và về chỗ xuất phát.",
+  "sao": 3
+}

@@ -897,8 +897,8 @@
       "an": true
     }
   },
-  "deBai": "Trước mặt robot, quả nặng (khối vàng) của một **con lắc** khổng lồ đung đưa qua lại không ngừng. **Chu kì** là thời gian để nó đi hết một lượt: qua giữa, sang một bên, về qua giữa, sang bên kia rồi **trở lại như cũ**. Mỗi lần bấm Chạy, chu kì lại khác.\n\nHãy đo chu kì bằng cảm biến **siêu âm** và **đồng hồ**, rồi báo kết quả bằng cách **quay phải và đi tới đúng số giây đó** trên cây thước vàng. Trên thước, **1 giây** dài **20 cm**.\n\nTrong nhóm **Cảm biến** có hai khối: **đặt lại đồng hồ về 0** và **đồng hồ (giây)**. Hãy đếm kĩ: trong một chu kì, quả nặng đi ngang qua mắt robot **mấy lần**?",
-  "nguyenLi": "Dao động **tuần hoàn** lặp lại y hệt sau mỗi khoảng thời gian T, gọi là **chu kì**. Số lần dao động trong một giây là **tần số** f = 1 : T.\n\nQuả nặng đi qua vị trí giữa **hai lần** mỗi chu kì: một lần từ trái sang phải, một lần từ phải sang trái. Hai lần đi qua liên tiếp chỉ cách nhau **nửa chu kì**. Muốn đo đủ một chu kì phải đợi tới lần đi qua **thứ ba**, khi nó lại đi cùng chiều như lần đầu. Đây là lỗi hay gặp nhất khi đo con lắc trong phòng thí nghiệm.\n\nVới con lắc đơn, chu kì là T = 2π√(l/g), phụ thuộc chiều dài dây chứ không phụ thuộc khối lượng quả nặng. Con lắc có chu kì 3 giây dài khoảng 2,2 m.\n\nMuốn đo chính xác hơn, người ta đo 10 chu kì rồi chia 10: sai số khi bấm đồng hồ cũng được chia cho 10.\n\nNói với học sinh: bạn đẩy em bé trên xích đu. Bạn chỉ đẩy khi xích đu trở lại **đúng chỗ tay bạn**. Giữa hai lần đẩy, xích đu đã đi qua điểm thấp nhất hai lần, và khoảng thời gian đó là một chu kì.",
+  "deBai": "Trước mặt robot, quả nặng (khối vàng) của một **con lắc** khổng lồ đung đưa qua lại không ngừng. **Chu kì** là thời gian để nó đi hết một lượt: qua giữa, sang một bên, về qua giữa, sang bên kia rồi **trở lại như cũ**. Mỗi lần bấm Chạy, chu kì lại khác.\n\nHãy đo chu kì bằng cảm biến **siêu âm** và **đồng hồ**, rồi báo kết quả bằng cách **quay phải và đi tới đúng số giây đó** trên cây thước vàng. Trên thước, **1 giây** dài **20 cm**.\n\nTrong nhóm **Cảm biến** có hai khối: **đặt lại đồng hồ về 0** và **đồng hồ (giây)**. Hãy đếm kĩ: trong một chu kì, quả nặng đi qua ngay trước mũi robot **mấy lần**? Khi nó ở ngay trước mũi thì khoảng cách đo được ngắn hẳn lại.\n\nTrước khi viết chương trình, bạn thử tự đo một chu kì bằng đồng hồ của mình.",
+  "nguyenLi": "Dao động **tuần hoàn** lặp lại y hệt sau mỗi khoảng thời gian T, gọi là **chu kì**. Số lần dao động trong một giây là **tần số** f = 1 : T.\n\nQuả nặng trở lại **đúng chỗ cũ** chưa chắc đã hết một chu kì: nó còn phải đi **cùng chiều** như lúc đầu. Khi qua vị trí giữa, có lần nó đi từ trái sang phải, có lần đi từ phải sang trái. Quên điều này là lỗi hay gặp nhất khi đo con lắc trong phòng thí nghiệm.\n\nVới con lắc đơn, chu kì là T = 2π√(l/g), phụ thuộc chiều dài dây chứ không phụ thuộc khối lượng quả nặng. Con lắc có chu kì 3 giây dài khoảng 2,2 m.\n\nMuốn đo chính xác hơn, người ta đo 10 chu kì rồi chia 10: sai số khi bấm đồng hồ cũng được chia cho 10.\n\nNói với học sinh: bạn đẩy em bé trên xích đu. Bạn chỉ đẩy khi xích đu trở lại **đúng chỗ tay bạn**. Khoảng thời gian giữa hai lần đẩy là một chu kì. Trong lúc đó xích đu đã đi qua điểm thấp nhất mấy lần?",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -935,14 +935,14 @@
     }
   ],
   "goiY": [
-    "Quan sát quả nặng và vỗ tay mỗi khi nó đi qua giữa. Từ tiếng vỗ thứ nhất, tới tiếng vỗ thứ mấy thì đủ một chu kì?",
+    "Nhìn quả nặng và vỗ tay mỗi khi nó đi qua trước mũi robot. Từ tiếng vỗ thứ nhất, tới tiếng vỗ thứ mấy thì quả nặng trở lại đúng chỗ cũ **và đi cùng chiều** như lúc đầu?",
     {
-      "noiDung": "Khi quả nặng ở trước mặt, khoảng cách nhỏ hơn 60. **Chờ đến khi** ⟨khoảng cách < 60⟩ rồi đặt lại đồng hồ. Sau đó cần thấy nó đi khỏi rồi quay lại, **hai lần**.",
-      "moSauLanThu": 1
+      "noiDung": "Robot không vỗ tay được, nó chỉ thấy khoảng cách **ngắn lại** khi quả nặng ở trước mặt và **dài ra** khi quả nặng đi khỏi. Đồng hồ nên bắt đầu tính ở lúc nào, và đọc ở lúc nào thì vừa đủ một chu kì?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải 8 khối: chờ ⟨khoảng cách < 60⟩; đặt lại đồng hồ; **lặp lại 2 lần** { chờ ⟨khoảng cách > 60⟩, chờ ⟨khoảng cách < 60⟩ }; đặt **T** = đồng hồ; quay phải 90; đi tới **T × 20** cm.",
-      "moSauLanThu": 2
+      "noiDung": "Robot báo số nhỏ bằng khoảng **một nửa** chu kì thật, hoặc gần bằng 0? Quả nặng ở trước mắt một lúc rồi mới đi khỏi, nên robot có thể đếm **một lần đi qua thành hai**. Robot phải thấy gì xen giữa hai lần thì mới chắc đó là lần đi qua mới? Vẽ đường khoảng cách theo thời gian ra giấy rồi đánh dấu chỗ robot bắt đầu và chỗ robot đọc đồng hồ.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 60

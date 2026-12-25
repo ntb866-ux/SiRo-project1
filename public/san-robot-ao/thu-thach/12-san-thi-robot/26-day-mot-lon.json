@@ -1,0 +1,230 @@
+{
+  "robot": "co-ban",
+  "cheDo": "co-ban",
+  "tieuDe": "Đẩy một lon vào gôn",
+  "tieuDeEn": "Push one can into the goal",
+  "thuTu": 95,
+  "san": "day-mot-lon",
+  "viTriBatDau": {
+    "x": -62,
+    "y": -65,
+    "goc": 90
+  },
+  "vatThe": [],
+  "bienThe": [
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            -15,
+            -20,
+            6.0
+          ],
+          "size": [
+            12,
+            7
+          ],
+          "color": "#EA7317",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.5
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "lon",
+          "tenEn": "can"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            20,
+            -15,
+            6.0
+          ],
+          "size": [
+            12,
+            7
+          ],
+          "color": "#EA7317",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.5
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "lon",
+          "tenEn": "can"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            0,
+            -25,
+            6.0
+          ],
+          "size": [
+            12,
+            7
+          ],
+          "color": "#EA7317",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.5
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "lon",
+          "tenEn": "can"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            35,
+            -20,
+            6.0
+          ],
+          "size": [
+            12,
+            7
+          ],
+          "color": "#EA7317",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.5
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "lon",
+          "tenEn": "can"
+        }
+      ]
+    },
+    {
+      "vatThe": [
+        {
+          "type": "cylinder",
+          "position": [
+            8,
+            -18,
+            6.0
+          ],
+          "size": [
+            12,
+            7
+          ],
+          "color": "#EA7317",
+          "physicsOptions": {
+            "mass": 40,
+            "friction": 0.4,
+            "restitution": 0,
+            "dampLinear": 0.3,
+            "dampAngular": 0.5
+          },
+          "castShadows": false,
+          "receiveShadows": false,
+          "ten": "lon",
+          "tenEn": "can"
+        }
+      ]
+    }
+  ],
+  "vung": {
+    "gon": {
+      "x": 0,
+      "y": 72.5,
+      "rong": 160,
+      "dai": 55,
+      "ten": "vùng gôn",
+      "tenEn": "goal area",
+      "an": true
+    }
+  },
+  "soDo": [
+    "quangDuong",
+    "doSangGiua",
+    "thoiGian"
+  ],
+  "thoiGianToiDa": 60,
+  "deBai": "Bài tập trước khi vào **Gom lon vào gôn**. Ở đây chỉ có **một lon**. Hãy tìm lon và đẩy nó qua **vạch gôn** màu đen, vào vùng xanh nhạt.\n\nMỗi lần bấm Chạy, lon đứng ở chỗ khác, nên không đo sẵn quãng đường được.\n\nSố đo:\n\n- Đi thẳng tới thì xe chạy dọc mép dưới sân. Lon và vạch gôn đều nằm bên **tay trái** của xe.\n- **Siêu âm** gắn bên trái, nhìn ngang về phía vạch gôn, đặt trước trục bánh 6 cm. Chưa có lon thì nó thấy tường bên kia sân, cách hơn 140 cm. Lon cách đường xe chạy từ 40 đến 50 cm.\n- Siêu âm bắt đầu thấy lon khi lon **chưa ngang** với trục bánh: lúc đó xe còn phải đi thêm khoảng 11 cm.\n- **Mắt dò line** ở mũi nhìn xuống sàn: nền trắng cho số đo khoảng 90, vạch đen khoảng 10. Từ đường xe chạy tới vạch gôn là khoảng 110 cm, lon nằm ở quãng giữa.",
+  "nguyenLi": "**Vì sao thấy lon sớm?** Siêu âm không phát một tia mảnh mà một chùm loe ra, nên mép chùm chạm vào lon trước khi lon nằm ngay giữa. Thêm nữa, đầu siêu âm nằm trước trục bánh. Xe quay quanh điểm giữa hai bánh, nên phải đưa điểm đó tới ngang lon rồi mới quay.\n\n**Đẩy cho thẳng.** Lon chỉ đi thẳng khi mũi xe tì vào đúng giữa lon. Tì lệch một bên thì lon vừa trượt vừa xoay rồi tuột khỏi mũi xe.\n\n**Biết lúc nào đủ xa.** Lon nằm trước mũi xe, nên khi mắt ở mũi thấy vạch gôn thì lon đã qua vạch.\n\nNói với học sinh: bạn dùng một ngón tay đẩy cái cốc trên bàn. Đẩy lệch tâm thì cốc xoay đi, đẩy đúng giữa thì cốc trượt thẳng.",
+  "mucTieu": [
+    {
+      "loai": "vatTheTrongVung",
+      "vatThe": 0,
+      "vung": "gon",
+      "moTa": "Lon nằm trong gôn"
+    }
+  ],
+  "sao": [
+    {
+      "moTa": "Đẩy lon vào gôn"
+    },
+    {
+      "moTa": "Tìm lon bằng siêu âm, không chạm tường",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": [
+            "sra_khoang_cach"
+          ],
+          "tenKhoi": "khoảng cách (siêu âm)",
+          "tenKhoiEn": "distance (ultrasonic)"
+        },
+        {
+          "loai": "khongChamTuong"
+        }
+      ]
+    },
+    {
+      "moTa": "Dùng mắt dò line để thấy vạch gôn, xong trong 25 giây",
+      "dieuKien": [
+        {
+          "loai": "dungKhoi",
+          "khoi": "sra_do_sang",
+          "tenKhoi": "độ sáng phản xạ (mắt dò line)",
+          "tenKhoiEn": "reflected light (line sensor)"
+        },
+        {
+          "loai": "thoiGianDuoi",
+          "giay": 25
+        }
+      ]
+    }
+  ],
+  "goiY": [
+    "Bạn đi dọc hành lang và chỉ được nhìn sang trái. Làm sao bạn biết mình vừa đi ngang một cái chai? Lúc vừa thấy chai, chân bạn đã ngang chai chưa?",
+    {
+      "noiDung": "Chia việc làm hai phần: **tìm** lon và **đẩy** lon. Lúc tìm, con số siêu âm đổi thế nào khi lon hiện ra? Chọn mốc nào để không nhầm lon với tường bên kia? Tìm xong rồi mới lo phần đẩy.",
+      "moSauLanThu": 2
+    },
+    {
+      "noiDung": "Thử riêng phần tìm: bỏ phần đẩy ra, cho xe dừng sau khi quay về phía gôn rồi nhìn từ trên xuống. Mũi xe chỉ đúng giữa lon chưa, còn lệch về bên nào? Con số có sẵn trong khối lúc lấy ra chưa chắc hợp với sân này, so lại với phần Số đo. Xe đẩy được một đoạn thì tuột lon cũng là do lệch. Còn xe dừng trước vạch hoặc đẩy tới tường thì xem lại cách xe biết đã tới vạch gôn.",
+      "moSauLanThu": 4
+    }
+  ]
+}

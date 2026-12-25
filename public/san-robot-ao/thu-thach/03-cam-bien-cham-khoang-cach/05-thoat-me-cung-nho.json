@@ -344,8 +344,8 @@
       ]
     }
   ],
-  "deBai": "Sân là một mê cung 4 × 4 ô, mỗi ô rộng 50 cm. Robot ở ô dưới cùng bên trái, **lối ra** (ô xanh) ở góc trên bên phải. Có hai mê cung khác nhau, mỗi lượt gặp ngẫu nhiên một cái, nên bạn không thể học thuộc đường đi.\n\nHãy viết **một** chương trình giúp robot tự tìm đường ra ở cả hai mê cung. Robot chạm vào ô lối ra là xong.",
-  "nguyenLi": "Mẹo cổ điển để thoát mê cung là **quy tắc bàn tay phải**: luôn giữ tay phải chạm tường mà đi. Với mê cung không có \"đảo\" tường đứng riêng, đi theo quy tắc này chắc chắn tới được lối ra.\n\nRobot chỉ có một cảm biến nhìn thẳng phía trước, nên mỗi khi tới giữa một ô, nó **thử rẽ phải trước**. Nếu phía trước trống (khoảng cách lớn hơn nửa ô) thì đi tới một ô; nếu bị chắn thì quay trái để thử hướng tiếp theo, cứ thế cho đến khi thấy đường trống. Chương trình chỉ gồm vài khối, nhưng lặp lại thì giải được mê cung bất kì cỡ này.\n\nNói với học sinh: vào nhà gương ở hội chợ, bạn đặt tay phải lên tường và không bao giờ nhấc tay ra. Có thể đi vòng hơi xa, nhưng chắc chắn ra được.",
+  "deBai": "Sân là một mê cung 4 × 4 ô, mỗi ô rộng 50 cm (bằng hai vạch chia có chữ và số in trên mặt sân). Robot ở ô dưới cùng bên trái, **lối ra** (ô xanh) ở góc trên bên phải. Có hai mê cung khác nhau, mỗi lượt gặp ngẫu nhiên một cái, nên bạn không thể học thuộc đường đi.\n\nHãy viết **một** chương trình giúp robot tự tìm đường ra ở cả hai mê cung. Robot chạm vào ô lối ra là xong.",
+  "nguyenLi": "Mẹo cổ điển để thoát mê cung là **quy tắc bàn tay phải**: luôn giữ tay phải chạm tường mà đi. Với mê cung không có \"đảo\" tường đứng riêng, đi theo quy tắc này chắc chắn tới được lối ra.\n\nRobot không có tay, nó chỉ có một cảm biến nhìn thẳng phía trước. Muốn biết bên phải có tường không, nó phải **quay sang bên phải mà nhìn**. Đứng giữa ô mà hướng đang nhìn bị chắn thì tường cách chưa tới nửa ô; hướng trống thì số đo lớn hơn nhiều. Mỗi ô có bốn hướng, và ít nhất một hướng luôn trống: hướng robot vừa đi vào. Vì vậy cứ kiên nhẫn nhìn thì luôn tìm được đường.\n\nNói với học sinh: vào nhà gương ở hội chợ, bạn đặt tay phải lên tường và không bao giờ nhấc tay ra. Có thể đi vòng hơi xa, nhưng chắc chắn ra được.",
   "mucTieu": [
     {
       "loai": "dungTrongVung",
@@ -379,14 +379,14 @@
     }
   ],
   "goiY": [
-    "Đứng ở giữa một ô, robot có thể đi theo 4 hướng. Nó nên thử hướng nào trước? Thử chơi trên giấy: giữ \"tay phải\" chạm tường.",
+    "Vẽ mê cung lên giấy, đặt ngón tay ở ô xuất phát rồi đi sao cho \"tay phải\" luôn chạm tường. Mỗi khi tới một ô mới, bạn ngó sang phía nào trước tiên?",
     {
-      "noiDung": "Mỗi bước: **quay phải 90 độ**. Rồi, chừng nào phía trước còn bị chắn (khoảng cách < 30), **quay trái 90 độ**. Khi thấy đường trống, **đi tới 50 cm** (một ô). Lặp mãi; robot tới lối ra thì bài tự kết thúc.",
-      "moSauLanThu": 1
+      "noiDung": "Ở mỗi ô, robot cần trả lời một câu: **hướng mình đang nhìn có đi được không?** Chưa đi được thì nó nhìn hướng khác, rồi phải hỏi lại đúng câu đó. Ở ngõ cụt robot phải hỏi mấy lần? Ở chỗ trống thì mấy lần? Bạn có biết trước số lần này không?",
+      "moSauLanThu": 2
     },
     {
-      "noiDung": "Lời giải: **lặp mãi** { **quay phải 90 độ**; **lặp cho đến khi** ⟨khoảng cách (cm) đo bởi cảm biến siêu âm > 30⟩ { **quay trái 90 độ** }; **đi tới 50 cm** }.",
-      "moSauLanThu": 2
+      "noiDung": "Robot cứ xoay sang phải rồi xoay về, mãi một chỗ? Đặt cục tẩy vào một ngõ cụt trên giấy và làm đúng từng lệnh của bạn. Sau khi xoay về, nó đang nhìn hướng nào? Nó đã kịp ngó bên trái và phía sau chưa, hay đã quay lại thử bên phải từ đầu? Robot húc tường thì xem có lúc nào nó bước đi mà **chưa nhìn** không.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 240

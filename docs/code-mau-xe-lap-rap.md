@@ -1363,6 +1363,35 @@ khi bắt đầu
 
 Biến huong là hướng chuẩn (bội của 90°). Mỗi vòng lặp đọc ba cảm biến đúng một lần vào biến: độ sáng trái, độ sáng phải và lech = góc quay − huong. Mắt bên nào dưới 50 là đang nằm trên thanh ngang của góc vuông: xe đi 4 cm, quay 90° về bên đó, đổi huong ±90° và đếm góc. Ngoài góc vuông, xe lái tỉ lệ: s = lech + 0,2 × (phai − trai), bánh trái 10 − s, bánh phải 10 + s. Phần gyro giữ đúng hướng chuẩn, phần hai mắt bên kéo xe về giữa vạch; ở khoảng trống hai mắt cùng trắng nên xe chỉ giữ hướng và đi thẳng tới mảnh sau. Rẽ đủ 12 góc thì đi thêm 2 cm vào ô đích và dừng.
 
+### Vòng qua một khối
+
+`09-do-line-nang-cao/mot-vat-can` · sân `mot-vat-can` · code mẫu đạt **3 sao** · 19 khối
+
+**Xe: Xe ba mắt gầm và siêu âm.** siêu âm trên giá mũi; mắt dò line dưới gầm (x = -3, z = 4 cm); mắt dò line dưới gầm (x = 0, z = 4 cm); mắt dò line dưới gầm (x = 3, z = 4 cm); con quay trên nắp.
+
+Cùng chiếc xe của bài Dò line qua vật cản 1: siêu âm trên giá trước để thấy khối, mắt dò line dưới gầm (trước trục bánh 4 cm) để tìm lại đường, con quay để quay đúng 90°.
+
+```
+khi bắt đầu
+    đặt tốc độ 40 %
+    đi tới mãi
+    chờ đến khi (khoảng cách < 10)
+    dừng lại
+    quay phải 90 độ
+    đi tới 25 cm
+    quay trái 90 độ
+    đi tới 50 cm
+    quay trái 90 độ
+    đặt tốc độ 25 %
+    đi tới mãi
+    chờ đến khi (độ sáng giữa < 65)
+    dừng lại
+    đi tới 4 cm
+    quay phải 90 độ
+```
+
+Xe chạy tới khi siêu âm đo dưới 10 cm thì dừng, vòng theo ba cạnh hình chữ nhật (ra 25 cm, dọc 50 cm, rồi quay vào). Cạnh cuối không đo bằng cm mà chạy chậm tới khi mắt giữa thấy đen. Đi thêm 4 cm cho trục bánh nằm trên đường rồi mới quay phải 90°.
+
 ### Dò line qua vật cản 1
 
 `09-do-line-nang-cao/obstacles1-vong-qua-vat-can` · sân `gears-obstacles1` · code mẫu đạt **3 sao** · 40 khối
@@ -3152,6 +3181,24 @@ khi bắt đầu
 
 Đi tới đọc màu. Đỏ: vòng sang phải kiện hàng, quay mặt sang trái, đẩy vào vùng đỏ. Xanh lá: đẩy thẳng lên. Còn lại (xanh dương): vòng sang trái, đẩy sang phải.
 
+### Bám mép vạch
+
+`12-san-thi-robot/23-bam-mep-vach` · sân `bam-mep-vach` · code mẫu đạt **3 sao** · 17 khối
+
+**Xe: Xe tập bám mép vạch: 2 mắt dò line.** mắt dò line dưới mũi (x = 0 cm); mắt dò line dưới mũi (x = 3 cm); con quay trên nắp.
+
+Giống xe của bài Đường đua dò line: mắt giữa nằm trên mép phải của vạch, mắt phải nằm trên nền trắng để nhận ra vạch đích.
+
+```
+khi bắt đầu
+    lặp đến khi (độ sáng phải < 50) và (độ sáng giữa < 50)
+        đặt lệch = (độ sáng giữa - 50)
+        chạy bánh trái (45 - (0,4 * lệch)) % bánh phải (45 + (0,4 * lệch)) %
+    dừng lại
+```
+
+Mỗi vòng lặp đo độ lệch khỏi mép vạch, rồi cho hai bánh chênh nhau theo độ lệch đó. Cả hai mắt cùng thấy đen thì dừng.
+
 ### Đường đua dò line
 
 `12-san-thi-robot/05-duong-dua-do-line` · sân `duong-dua-toc-do` · code mẫu đạt **3 sao** · 17 khối
@@ -3171,6 +3218,28 @@ khi bắt đầu
 Mỗi vòng lặp đo xe lệch khỏi mép vạch bao nhiêu (độ sáng − 50), rồi chia tốc độ cho hai bánh theo số đo đó: lệch ít lái ít, lệch nhiều lái nhiều. Khi cả hai mắt cùng thấy đen là tới vạch đích thì dừng.
 
 > Máy yếu đọc cảm biến thưa hơn nên xe dễ lạc ở cua. Khi đó giảm tốc độ xuống 40 và k xuống 0,4.
+
+### Vòng quanh một cột
+
+`12-san-thi-robot/24-vong-quanh-mot-cot` · sân `vong-quanh-mot-cot` · code mẫu đạt **3 sao** · 12 khối
+
+**Xe: Xe gọn chỉ có con quay.** con quay trên nắp.
+
+Giống xe của bài Vòng quanh ba cột: chỉ cần con quay để đo góc thân xe.
+
+```
+khi bắt đầu
+    đi tới 55 cm
+    đặt lại góc quay
+    chạy bánh trái 24 % bánh phải 40 %
+    chờ đến khi (góc quay < -264)
+    dừng lại
+    quay trái (270 + góc quay) độ
+    đi tới 55 cm
+    dừng lại
+```
+
+Đi tới ngang cột, đặt góc về 0, cho hai bánh chạy khác tốc độ, đợi gần đủ góc thì dừng, quay bù phần còn thiếu rồi chạy thẳng vào ô đích.
 
 ### Vòng quanh ba cột
 
@@ -3230,6 +3299,42 @@ khi bắt đầu
 ```
 
 Ở mỗi nút: quay trái, chưa thấy vạch thì quay phải dần cho tới khi thấy, rồi đi sang nút kế tiếp. Thấy đỏ thì dừng.
+
+### Né một cột màu
+
+`12-san-thi-robot/25-ne-mot-cot-mau` · sân `ne-mot-cot-mau` · code mẫu đạt **3 sao** · 26 khối
+
+**Xe: Xe tự lái: siêu âm ở mũi, cảm biến màu nhìn xa trên trụ.** siêu âm trên giá mũi; con quay trên nắp; servo trên nắp.
+
+Giống xe của bài Xe tự lái né cột màu. Siêu âm ở giá mũi đo khoảng cách, cảm biến màu nhìn xa đặt trên trụ cao để nhìn qua đầu siêu âm.
+
+```
+khi bắt đầu
+    đi tới mãi
+    chờ đến khi (khoảng cách < 10)
+    dừng lại
+    nếu mắt giữa thấy RED thì
+        quay phải 90 độ
+        đi tới 24 cm
+        quay trái 90 độ
+        đi tới 48 cm
+        quay trái 90 độ
+        đi tới 24 cm
+        quay phải 90 độ
+    không thì
+        quay trái 90 độ
+        đi tới 24 cm
+        quay phải 90 độ
+        đi tới 48 cm
+        quay phải 90 độ
+        đi tới 24 cm
+        quay trái 90 độ
+    đi tới mãi
+    chờ đến khi (khoảng cách < 38)
+    dừng lại
+```
+
+Chạy tới gần cột, đọc màu, né sang bên đúng rồi về giữa đường, chạy tới khi cách tường đủ gần thì dừng.
 
 ### Xe tự lái né cột màu
 
@@ -3292,6 +3397,28 @@ khi bắt đầu
 ```
 
 Đẩy lon đi chậm tới khi mắt ở mũi không còn thấy mặt bàn thì dừng. Lùi vào trong, quay đầu, chạy về tới khi thấy màu đỏ, đi thêm 10 cm cho cả xe vào hẳn khu nhà.
+
+### Đẩy một lon vào gôn
+
+`12-san-thi-robot/26-day-mot-lon` · sân `day-mot-lon` · code mẫu đạt **3 sao** · 12 khối
+
+**Xe: Xe gom lon: siêu âm nhìn sang trái, mắt dò line ở mũi.** siêu âm trên giá trái; mắt dò line dưới mũi (x = 0 cm); con quay trên nắp.
+
+Giống xe của bài Gom lon vào gôn. Siêu âm ở giá bên trái tìm lon trong lúc xe chạy, mắt dò line ở mũi nhận ra vạch gôn.
+
+```
+khi bắt đầu
+    đi tới mãi
+    chờ đến khi (khoảng cách < 60)
+    dừng lại
+    đi tới 11 cm
+    quay trái 90 độ
+    đi tới mãi
+    chờ đến khi (độ sáng giữa < 50)
+    dừng lại
+```
+
+Chạy ngang tới khi siêu âm thấy lon, đi thêm cho trục bánh ngang lon, quay trái rồi đẩy tới khi mắt ở mũi thấy vạch gôn.
 
 ### Gom lon vào gôn
 
@@ -3631,6 +3758,51 @@ khi bắt đầu
 Dừng giữa ô của bạn A thả 1 hộp. Tới mép ô của bạn B thì lặp 3 lần: nhích 4 cm rồi thả 1 hộp, để ba hộp nằm cạnh nhau.
 
 ## Chặng 11 · Luyện đề WRO
+
+### Đưa chậu cây ra nắng
+
+`13-luyen-de-wro/00-tap-1-dua-chau-cay-ra-nang` · sân `wro-tap-chau-cay` · code mẫu đạt **3 sao** · 6 khối
+
+**Xe: Xe mang lồng.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi tới 70 cm
+    quay động cơ C tới 0 độ, tốc độ 50 %
+    đi lùi 40 cm
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi lùi 30 cm
+```
+
+Giơ lồng rồi đi 70 cm thì lồng ở ngay trên chậu. Chụp xong thì lùi 40 cm là chậu vào ô nắng. Thả rồi lùi thêm 70 − 40 = 30 cm là về chỗ cũ.
+
+### Bưu kiện đi đường nào?
+
+`13-luyen-de-wro/00-tap-2-buu-kien-di-duong-nao` · sân `wro-tap-buu-kien` · code mẫu đạt **3 sao** · 11 khối
+
+**Xe: Xe mang lồng và cảm biến màu.** con quay trên nắp.
+
+Cánh tay ở mũi mang lồng hình chữ U, động cơ cổng C. Cảm biến màu nhìn xa thấy vật trước khi lồng trùm lên.
+
+```
+khi bắt đầu
+    quay động cơ C tới 80 độ, tốc độ 50 %
+    đi tới 70 cm
+    quay động cơ C tới 0 độ, tốc độ 50 %
+    nếu mắt giữa thấy RED thì
+        đi tới 40 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 110 cm
+    không thì
+        đi lùi 40 cm
+        quay động cơ C tới 80 độ, tốc độ 50 %
+        đi lùi 30 cm
+```
+
+Phần đầu giống bài trước: giơ lồng, đi 70 cm, chụp. Bưu kiện đã nằm ở chỗ lồng nên cảm biến đọc đúng màu. Đỏ thì đi tiếp 40 cm, xanh dương thì lùi 40 cm, rồi thả và về chỗ xuất phát.
 
 ### Chọn quả chín cho siêu thị
 

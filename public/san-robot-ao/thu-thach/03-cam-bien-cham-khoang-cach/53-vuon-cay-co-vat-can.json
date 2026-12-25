@@ -529,8 +529,8 @@
       ]
     }
   ],
-  "deBai": "Bạn đã biết đường đi quanh hai hàng cây: lối dọc dài **140 cm**, lối vòng đầu hàng **50 cm**, giữa hai hàng quay trái **150°**. Hôm nay có người để quên **thùng hàng** trên lối đi, **mỗi lượt ở một chỗ khác**, có lối bị chặn, có lối không.\n\nHãy đi hết bốn lối, tới ba **ô vàng** ở cuối các lối 1, 2, 3 theo thứ tự rồi dừng ở **nhà kho** (ô xanh). Gặp thùng thì **vòng tránh**: phía ngoài, xa hàng cây, lúc nào cũng trống. Mỗi lối có nhiều nhất một thùng.\n\nGợi ý cách nghĩ: đừng đi một mạch 140 cm. Chia mỗi lối thành **7 bước, mỗi bước 20 cm**, và trước mỗi bước thì nhìn trước.",
-  "nguyenLi": "Khối \"đi tới 140\" là lệnh **vòng hở**: robot nhắm mắt đi cho hết quãng, không nhìn gì. Chia thành bảy bước 20 cm và đo khoảng cách trước mỗi bước thì robot có **phản hồi** từ môi trường, gọi là điều khiển **vòng kín**. Bước càng ngắn, robot phản ứng càng kịp, nhưng đi càng chậm.\n\nChọn ngưỡng phải tính tới bước đi. Mỗi bước dài 20 cm mà chỉ thấy vật ở 15 cm thì đã muộn: bước trước đó còn chưa thấy, bước này đã đâm vào. Ngưỡng phải **lớn hơn một bước**, nên chọn 25 cm.\n\nĐường vòng tránh là ba cạnh hình chữ nhật: ra ngoài 20, đi song song 60, trở vào 20. Hai đoạn 20 ngược hướng nhau nên **triệt tiêu**, độ dời còn lại đúng 60 cm dọc lối đi, bằng **3 bước**. Nhờ cộng 3 vào biến đếm, robot vẫn biết mình đang ở đâu.\n\nNói với học sinh: bạn đi trên vỉa hè, đếm 7 ô gạch thì tới cổng trường. Giữa đường có xe đậu, bạn bước xuống lòng đường, đi qua 3 ô rồi bước lên. Bạn vẫn đếm tiếp từ ô đó, không đếm lại từ đầu.",
+  "deBai": "Đường đi quanh hai hàng cây giống bài \"Đi dọc hàng cây xiên\": đi hết một lối dọc **140 cm**, quay phải, qua đầu hàng **50 cm**, quay phải lần nữa rồi đi lối bên kia cũng **140 cm**. Hết hàng cây thứ nhất, quay trái **150°** là nhìn thẳng vào lối đầu của hàng thứ hai. Hôm nay có người để quên **thùng hàng** trên lối đi, **mỗi lượt ở một chỗ khác**, có lối bị chặn, có lối không.\n\nHãy đi hết bốn lối, tới ba **ô vàng** ở cuối các lối 1, 2, 3 theo thứ tự rồi dừng ở **nhà kho** (ô xanh). Gặp thùng thì **vòng tránh**: phía ngoài, xa hàng cây, lúc nào cũng trống. Mỗi lối có nhiều nhất một thùng.\n\nĐi một mạch 140 cm thì robot không nhìn thấy thùng. Bạn thử chia mỗi lối thành nhiều bước ngắn, ví dụ 7 bước 20 cm. Thử với **một lối** trước, chạy tốt rồi mới ghép bốn lối.",
+  "nguyenLi": "Bảo robot đi một mạch 140 cm là lệnh **vòng hở**: nó nhắm mắt đi cho hết quãng, không nhìn gì. Chia thành nhiều bước và nhìn trước mỗi bước thì robot có **phản hồi** từ môi trường, gọi là điều khiển **vòng kín**. Bước càng ngắn, robot phản ứng càng kịp, nhưng đi càng chậm.\n\nChọn ngưỡng phải tính tới bước đi. Mỗi bước dài 20 cm mà chỉ thấy vật ở 15 cm thì đã muộn: bước trước đó còn chưa thấy, bước này đã đâm vào. Khoảng cách bắt đầu tránh phải **lớn hơn một bước**, nhưng đừng lớn quá kẻo robot tưởng hàng rào cuối lối là thùng.\n\nĐi ra ngoài rồi trở vào một đoạn bằng thế là hai độ dời ngược hướng nên **triệt tiêu**. Độ dời còn lại chỉ là phần robot đi song song với lối. Phần này vẫn là quãng đường đã đi dọc lối, robot bỏ quên nó thì không còn biết mình đang ở đâu.\n\nNói với học sinh: bạn đi trên vỉa hè, đếm 7 ô gạch thì tới cổng trường. Giữa đường có xe đậu, bạn bước xuống lòng đường, đi qua mấy ô rồi bước lên. Cổng trường vẫn ở chỗ cũ, dù bạn đi thẳng hay đi vòng.",
   "mucTieu": [
     {
       "loai": "quaCacVung",
@@ -580,18 +580,14 @@
     }
   ],
   "goiY": [
-    "Làm cho một lối trước. Robot cần nhớ con số nào để biết đã tới cuối lối, kể cả khi vừa vòng tránh?",
+    "Bạn đếm ô gạch trên vỉa hè để biết đã tới cổng trường. Giữa đường phải bước xuống lòng đường tránh một chiếc xe. Bước lên lại vỉa hè rồi, bạn đếm tiếp từ số mấy?",
     {
-      "noiDung": "Biến **bước** bắt đầu từ 0. **Lặp lại đến khi** bước > 6 { **nếu** khoảng cách < 25 thì vòng tránh, **không thì** đi tới 20 và tăng bước thêm 1 }.",
-      "moSauLanThu": 1
-    },
-    {
-      "noiDung": "Vòng tránh: trái 90, đi 20, phải 90, đi 60, phải 90, đi 20, trái 90. Đoạn 60 cm bằng mấy bước? Tăng biến **bước** thêm chừng đó.",
+      "noiDung": "Làm cho chạy tốt **một lối** trước. Trước mỗi bước, robot phải trả lời: phía trước có trống không? Nó cũng phải luôn biết mình đã đi được bao nhiêu phần của lối, kể cả khi vừa vòng tránh xong. Đường vòng tránh nên có hình gì để robot trở lại đúng lối, đúng hướng?",
       "moSauLanThu": 2
     },
     {
-      "noiDung": "Gom phần trên thành khối **đi dọc lối**. Chương trình chính: **lặp lại 2 lần** { đi dọc lối, phải 90, đi 50, phải 90, đi dọc lối, trái 150 }.",
-      "moSauLanThu": 3
+      "noiDung": "Robot đi quá cuối lối, hoặc rẽ sớm, **chỉ ở những lượt có thùng**? Nhìn trên sân: lúc trở vào lối, nó đã tiến thêm được bao nhiêu so với lúc bắt đầu tránh, và nó có ghi phần đó lại không? Robot vẫn đụng thùng? So số đo lúc nó quyết định tránh với độ dài một bước: thấy thùng ở gần hơn một bước thì đã muộn.",
+      "moSauLanThu": 4
     }
   ],
   "thoiGianToiDa": 240

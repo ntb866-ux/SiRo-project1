@@ -1,6 +1,6 @@
 # Sân thi robot (Chặng 10)
 
-Tài liệu cho giáo viên. Hai mươi hai bài trong thư mục `thu-thach/12-san-thi-robot`, chế độ khối **Cơ bản** (riêng bài 13 và 19 để **Nâng cao**), dành cho học sinh khá giỏi muốn luyện thi. Mỗi bài dựng theo **tinh thần thể lệ** của một loại cuộc thi robot phổ biến cho học sinh. Bản vẽ sân, hình ảnh, tên gọi và nhãn hiệu của các cuộc thi đều có bản quyền và không có giấy phép mở, nên ở đây **không chép** sân nào: bố cục, kích thước, màu và luật chấm là thiết kế riêng của Blocksbot. Chỉ giữ những quy tắc hình học chung, ai cũng dùng được (vạch đen trên nền trắng, dấu màu vuông nhỏ, lưới ô vuông, vòng tròn có viền trắng).
+Tài liệu cho giáo viên. Hai mươi sáu bài trong thư mục `thu-thach/12-san-thi-robot`, chế độ khối **Cơ bản** (riêng bài 13 và 19 để **Nâng cao**), dành cho học sinh khá giỏi muốn luyện thi. Mỗi bài dựng theo **tinh thần thể lệ** của một loại cuộc thi robot phổ biến cho học sinh. Bản vẽ sân, hình ảnh, tên gọi và nhãn hiệu của các cuộc thi đều có bản quyền và không có giấy phép mở, nên ở đây **không chép** sân nào: bố cục, kích thước, màu và luật chấm là thiết kế riêng của Blocksbot. Chỉ giữ những quy tắc hình học chung, ai cũng dùng được (vạch đen trên nền trắng, dấu màu vuông nhỏ, lưới ô vuông, vòng tròn có viền trắng).
 
 Sân, vùng chấm và code mẫu sinh bằng `python3 scripts/san/tao-bai-san-thi.py` (bài 1–5), `python3 scripts/san/tao-bai-san-thi-2.py` (bài 6–10), `python3 scripts/san/tao-bai-san-thi-3.py` (bài 11–15) và `python3 scripts/san/tao-bai-san-thi-4.py` (bài 16–19; lệnh này sinh lại cả 19 bài đầu), `python3 scripts/san/tao-bai-thiet-bi.py` (bài 20–22). Kiểm tra code mẫu trên mọi phiên bản sân: `node scripts/code-mau/kiem-tra-code-mau.js 12-san-thi-robot` (cần `python3 -m http.server 1337` trong `public/`).
 
@@ -755,6 +755,19 @@ lặp 2 lần
 > Nói với học sinh: hộp rời xe đang chạy giống như bạn bước xuống xe buýt chưa dừng hẳn, người vẫn lao về trước.
 
 **Mở rộng.** Thả một hộp khi xe chạy 20 % rồi 60 %, đo khoảng lệch và so sánh.
+
+## Bài đệm 23–26: làm trước bốn bài khó
+
+Khi cho học sinh ảo làm thử, bốn bài 5, 6, 8, 10 là nơi các em kẹt lâu nhất. Mỗi bài có một bài đệm đặt ngay trước nó trong danh sách, dùng đúng loại xe và cảm biến của bài khó nhưng chỉ giữ lại một kĩ năng.
+
+| Bài đệm | Đặt trước | Kĩ năng tách riêng | Lớp |
+|---|---|---|---|
+| 23. Bám mép vạch | 5. Đường đua dò line | hỏi mắt dò line lặp lại, nắn hai bánh, nhận vạch đích bằng hai mắt | 7 |
+| 24. Vòng quanh một cột | 6. Vòng quanh ba cột | cung tròn bằng hai tốc độ bánh, đo góc bằng con quay | 7 |
+| 25. Né một cột màu | 8. Xe tự lái né cột màu | tới đủ gần rồi mới hỏi màu, né và trở lại giữa đường | 7 |
+| 26. Đẩy một lon vào gôn | 10. Gom lon vào gôn | tìm vật bằng siêu âm, đi thêm cho trục bánh ngang vật rồi mới quay | 6 |
+
+Sân, đề, gợi ý và code mẫu sinh bằng `python3 scripts/san/tao-bai-dem-san-thi.py`. Tệp này đứng riêng, chạy lại không ghi đè 22 bài kia. Bài 24 chỉ luyện vòng sang trái; cột 2 và cột 3 của bài 6 vòng sang phải, nên nhắc học sinh đổi bánh ngoài và chiều đếm góc.
 
 ## Gợi ý xếp buổi học
 
