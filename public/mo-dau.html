@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blocksbot · Tự lắp robot và lập trình</title>
+<meta name="description" content="Blocksbot là sân robot ảo miễn phí cho học sinh từ lớp 6: gắn cảm biến, kéo khối lệnh, bấm Chạy ngay trên trình duyệt.">
+<link rel="icon" href="favicon-32.png" sizes="32x32">
+<link rel="icon" href="favicon-192.png" sizes="192x192">
+<link rel="preload" as="image" href="hinh-anh/mo-dau/san.webp">
+<link rel="preload" as="image" href="hinh-anh/mo-dau/xe-do-line.webp">
+<link rel="stylesheet" href="css/mau-chung.css?v=2">
+<link rel="stylesheet" href="css/mo-dau.css?v=1">
+</head>
+<body>
+<!--
+  Blocksbot – trang mở đầu.
+  Copyright (C) 2026 những người đóng góp cho Blocksbot. GPL v3.
+  Hình robot và cảm biến chụp từ mô hình 3D của chính Blocksbot: scripts/robot/chup-anh-mo-dau.js
+  Chữ tiếng Anh nằm ở thuộc tính data-en và trong js/mo-dau.js.
+-->
+<header class="thanh">
+  <a class="logo" href="mo-dau.html"><picture><source media="(max-width: 480px)" srcset="hinh-anh/thuong-hieu/icon.svg"><img src="hinh-anh/thuong-hieu/logo-ngang.svg" alt="Blocksbot" height="38"></picture></a>
+  <nav aria-label="Blocksbot">
+    <a href="san-robot-ao/index.html" data-en="Lessons">Bài học</a>
+    <a href="index.html" data-en="Free programming">Lập trình tự do</a>
+    <a href="san-robot-ao/lop-hoc.html" data-en="Teachers">Giáo viên</a>
+  </nav>
+  <div class="ngon-ngu" role="group" aria-label="Ngôn ngữ / Language">
+    <button type="button" data-lang="vi" title="Tiếng Việt">VI</button><button type="button" data-lang="en" title="English">EN</button>
+  </div>
+</header>
+
+<main>
+  <section class="dau">
+    <div class="cot">
+      <div class="loi">
+        <h1 data-en="Build a robot and program it to run">Tự lắp robot rồi lập trình cho nó chạy</h1>
+        <p data-en="Blocksbot is a free virtual robot field for students from grade 6. Attach sensors, snap blocks together and press Run, right in your browser.">Blocksbot là sân robot ảo miễn phí cho học sinh từ lớp 6. Bạn gắn cảm biến, kéo khối lệnh rồi bấm Chạy, ngay trên trình duyệt.</p>
+        <div class="hang-nut">
+          <a class="nut vang" href="san-robot-ao/index.html" data-en="Start learning">Bắt đầu học</a>
+          <a class="nut vien" href="index.html" data-en="Free programming">Lập trình tự do</a>
+        </div>
+      </div>
+
+      <div class="chieu chieu-xe" id="chieuXe" role="group" aria-roledescription="carousel" data-ten="Các mẫu robot" data-ten-en="Robot models">
+        <div class="san">
+          <img class="nen" src="hinh-anh/mo-dau/san.webp" alt="" width="1600" height="1000">
+          <img class="hinh hien" src="hinh-anh/mo-dau/xe-do-line.webp" alt="" width="1600" height="1000">
+        </div>
+        <div class="chu-thich"><h2></h2><p></p></div>
+        <div class="chon"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cam-bien">
+    <div class="cot">
+      <h2 class="dau-muc" data-en="Sensors tell the robot what is around it">Cảm biến giúp robot biết xung quanh có gì</h2>
+      <div class="chieu chieu-cb" id="chieuCamBien" role="group" aria-roledescription="carousel" data-ten="Các cảm biến" data-ten-en="Sensors">
+        <div class="san"></div>
+        <div class="chu-thich"><h3></h3><p></p></div>
+        <div class="chon"></div>
+      </div>
+      <p class="xem-them"><a href="san-robot-ao/gioi-thieu/index.html#cam-bien" data-en="How each sensor works (in Vietnamese)">Xem nguyên lí từng cảm biến</a></p>
+    </div>
+  </section>
+
+  <section class="moi">
+    <div class="cot">
+      <h2 data-en="More than 200 lessons, from driving forward to robot contests">Hơn 200 bài, từ tiến lùi đến sân thi robot</h2>
+      <a class="nut vang" href="san-robot-ao/index.html" data-en="Choose a lesson">Chọn bài</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="cot">
+    <p data-en-html="chanTrang">Blocksbot dựa trên <a href="https://github.com/QuirkyCort/gears">GEARS</a> (GPL v3), không liên kết với VEX Robotics hay LEGO. <a href="https://github.com/ntb866-ux/SiRo-project1">Mã nguồn</a></p>
+  </div>
+</footer>
+
+<script src="san-robot-ao/ngon-ngu.js"></script>
+<script src="js/mo-dau.js?v=1"></script>
+</body>
+</html>

@@ -37,6 +37,7 @@ Danh sách này cập nhật dần theo từng gói việc:
 - [x] Giao diện và khối lệnh tiếng Việt (xem [docs/thuat-ngu.md](docs/thuat-ngu.md))
 - [x] Khối lệnh bo tròn (Zelos), màu theo nhóm, chế độ Cơ bản / Nâng cao cho học sinh mới học
 - [x] Robot chuẩn cho lớp 6 (`public/san-robot-ao/robots/`)
+- [x] Trang mở đầu giới thiệu robot và cảm biến (`public/mo-dau.html`, hiện khi vào địa chỉ gốc của web; hình chụp bằng `scripts/robot/chup-anh-mo-dau.js`)
 - [x] Khung thử thách có chấm sao: trang chọn bài `san-robot-ao/`, hướng dẫn thêm bài ở [docs/huong-dan-them-bai.md](docs/huong-dan-them-bai.md)
 - [ ] Các sân học tập: di chuyển (đã có 6 bài, xem [docs/bai-di-chuyen.md](docs/bai-di-chuyen.md)), hiệu chỉnh motor (5 bài và bảng số đo, xem [docs/bai-hieu-chinh-dong-co.md](docs/bai-hieu-chinh-dong-co.md)), cảm biến chạm, khoảng cách, màu, gyro, bút vẽ
 - [x] Kho code mẫu cho xe lắp mô-đun: mỗi bài một cách lắp cảm biến và một chương trình mẫu; học sinh chỉ thấy các khối cần dùng, giáo viên nhập mật khẩu để mở code mẫu (xem [docs/code-mau-xe-lap-rap.md](docs/code-mau-xe-lap-rap.md))
