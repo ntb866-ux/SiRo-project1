@@ -36,7 +36,7 @@
   let themeGoc = sra.taoGiaoDienMau;
   sra.taoGiaoDienMau = function() {
     let theme = themeGoc.apply(sra, arguments);
-    theme.fontStyle = { family: '"Be Vietnam Pro", "Helvetica Neue", Helvetica, Arial, sans-serif', weight: '600', size: 12 };
+    theme.fontStyle = { family: '"Be Vietnam Pro", "Helvetica Neue", Helvetica, Arial, sans-serif', weight: '700', size: 12 };
     theme.setComponentStyle('workspaceBackgroundColour', '#FFFFFF');
     theme.setComponentStyle('flyoutBackgroundColour', '#F1F4F9');
     theme.setComponentStyle('scrollbarColour', '#A9B4C5');

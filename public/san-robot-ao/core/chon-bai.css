@@ -8,7 +8,7 @@
 }
 * { box-sizing: border-box; }
 html { scroll-padding-top: 76px; }
-body { margin: 0; background: var(--nen); color: var(--chu); font: 16px/1.5 var(--bb-phong); }
+body { margin: 0; background: var(--nen); color: var(--chu); font: 16px/calc(1.5 * var(--bb-gian)) var(--bb-phong); }
 :focus-visible { outline: 3px solid var(--bb-cam); outline-offset: 2px; }
 .an-chu { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 
@@ -17,7 +17,7 @@ header { position: sticky; top: 0; z-index: 5; min-height: 60px; background: var
 .logo { flex: none; }
 .logo img { display: block; height: 38px; width: auto; }
 header .dau-trang { flex: 1; min-width: 240px; padding-left: 20px; border-left: solid 1px var(--vien); }
-header h1 { margin: 0; font-size: 19px; line-height: 1.3; }
+header h1 { margin: 0; font-size: 19px; line-height: calc(1.3 * var(--bb-gian)); }
 header p { margin: 0; color: var(--phu); font-size: 14px; }
 .muc-chinh { display: flex; gap: 4px; }
 .muc-chinh a { padding: 8px 12px; border-radius: 10px; color: inherit; text-decoration: none; font-weight: 600; font-size: 15px; white-space: nowrap; }
@@ -35,7 +35,7 @@ header p { margin: 0; color: var(--phu); font-size: 14px; }
 .muc-luc { position: sticky; top: 61px; height: calc(100vh - 61px); overflow-y: auto; padding: 18px 12px 24px; background: var(--nen2); border-right: solid 1px var(--vien); scrollbar-width: thin; }
 .muc-luc h2 { margin: 18px 10px 4px; font-size: 14px; color: var(--phu); }
 .muc-luc h2:first-child { margin-top: 0; }
-.muc-luc a { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 6px 10px; border-radius: 10px; color: inherit; text-decoration: none; font-size: 15px; line-height: 1.35; }
+.muc-luc a { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 6px 10px; border-radius: 10px; color: inherit; text-decoration: none; font-size: 15px; line-height: calc(1.35 * var(--bb-gian)); }
 .muc-luc a:hover { background: var(--chon); }
 .muc-luc a.dang-o { background: var(--nut); color: #fff; font-weight: 600; }
 .muc-luc a span { flex: none; font-size: 13px; color: var(--phu); font-variant-numeric: tabular-nums; }
@@ -50,7 +50,7 @@ header p { margin: 0; color: var(--phu); font-size: 14px; }
 .lam-tiep img { display: block; width: 100%; height: 100%; max-height: 260px; object-fit: cover; }
 .lam-tiep .noi { padding: 24px 32px; align-self: center; }
 .lam-tiep .nho { margin: 0; font-size: 14px; color: var(--phu); }
-.lam-tiep h2 { margin: 2px 0 6px; font-size: 26px; line-height: 1.25; text-wrap: balance; }
+.lam-tiep h2 { margin: 2px 0 6px; font-size: 26px; line-height: calc(1.25 * var(--bb-gian)); text-wrap: balance; }
 .lam-tiep .nut-vang { display: inline-block; margin-top: 14px; padding: 11px 24px; border-radius: 12px; background: var(--bb-vang); color: var(--bb-muc); font-weight: 700; text-decoration: none; }
 .lam-tiep .nut-vang:hover { background: var(--bb-vang-dam); }
 

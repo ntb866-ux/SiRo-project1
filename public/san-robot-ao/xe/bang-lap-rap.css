@@ -8,7 +8,7 @@
   background: var(--lr-nen); color: var(--lr-chu);
   border: solid 1px var(--lr-vien); border-radius: 14px;
   box-shadow: 0 6px 24px rgba(15, 23, 42, 0.22);
-  font-size: 14.5px; line-height: 1.4; overflow: hidden;
+  font-size: 14.5px; line-height: calc(1.4 * var(--bb-gian)); overflow: hidden;
   -webkit-user-select: none; user-select: none;
 }
 .sra-lr-bang header { display: flex; align-items: center; gap: 8px; background: none; color: inherit; height: auto; padding: 0; margin: 0; flex: 0 0 auto; }
@@ -66,8 +66,8 @@
 .sra-lr-the svg { flex: 0 0 auto; max-width: 100%; height: auto; pointer-events: none; }
 .sra-lr-the .sra-lr-ten { font-weight: 700; font-size: 16px; }
 .sra-lr-the .sra-lr-con { color: var(--lr-chinh); font-size: 12.5px; font-weight: 600; }
-.sra-lr-the .sra-lr-mo-ta-the { color: var(--lr-chu); font-size: 12.5px; line-height: 1.35; }
-.sra-lr-the .sra-lr-gan-o { color: var(--lr-phu); font-size: 11.5px; line-height: 1.3; }
+.sra-lr-the .sra-lr-mo-ta-the { color: var(--lr-chu); font-size: 12.5px; line-height: calc(1.35 * var(--bb-gian)); }
+.sra-lr-the .sra-lr-gan-o { color: var(--lr-phu); font-size: 11.5px; line-height: calc(1.3 * var(--bb-gian)); }
 .sra-lr-the:hover:not(:disabled) { border-color: var(--lr-chinh); }
 .sra-lr-the:disabled { cursor: default; background: transparent; border-style: dashed; }
 .sra-lr-the:disabled svg { opacity: 0.25; }
