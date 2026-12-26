@@ -36,17 +36,66 @@
   let themeGoc = sra.taoGiaoDienMau;
   sra.taoGiaoDienMau = function() {
     let theme = themeGoc.apply(sra, arguments);
-    theme.fontStyle = { family: '"Be Vietnam Pro", "Helvetica Neue", Helvetica, Arial, sans-serif', weight: '700', size: 12 };
+    theme.fontStyle = { family: 'Quicksand, "Helvetica Neue", Helvetica, Arial, sans-serif', weight: '500', size: 12 };
     theme.setComponentStyle('workspaceBackgroundColour', '#FFFFFF');
     theme.setComponentStyle('flyoutBackgroundColour', '#F1F4F9');
     theme.setComponentStyle('scrollbarColour', '#A9B4C5');
+    toMauKhoi(theme.blockStyles);
     return theme;
   };
+
+  // Hình khối Shin chọn: góc bo 2, khối thấp, khấc nối lượn tròn của Zelos.
+  // Đổi độ cao thì sửa bốn số đầu, Blockly tự tính lại chỗ nối.
+  class HinhKhoi extends Blockly.zelos.ConstantProvider {
+    constructor() {
+      super();
+      this.MIN_BLOCK_HEIGHT = 40;
+      this.FIELD_BORDER_RECT_Y_PADDING = 4;
+      this.MEDIUM_PADDING = 6;
+      this.DUMMY_INPUT_MIN_HEIGHT = this.EMPTY_INLINE_INPUT_HEIGHT = 24;
+      this.CORNER_RADIUS = this.FIELD_BORDER_RECT_RADIUS = 2;
+      this.TOP_ROW_MIN_HEIGHT = this.BOTTOM_ROW_MIN_HEIGHT = 2;
+    }
+  }
+  sra.boVeKhoi = 'blocksbot';
+  Blockly.blockRendering.register(sra.boVeKhoi, class extends Blockly.zelos.Renderer {
+    makeConstants_() { return new HinhKhoi(); }
+  });
+
+  // Nền chuyển màu, mép dưới nổi, ô số nhạt cùng màu khối, ô chọn đậm. Tô bằng CSS theo lớp tên kiểu mà Blockly
+  // gắn cho từng khối, nên khối vẽ trong thẻ đề bài cũng có. Chỉ tô phần Blockly đang để màu chính của nhóm hoặc
+  // màu trắng (ô nhập); khối bị tắt, ô chọn màu giữ màu Blockly đặt.
+  const MUC = '#17233F';
+  function tron(mau, voi, phan) {
+    const so = (m) => [1, 3, 5].map((i) => parseInt(m.substr(i, 2), 16)), b = so(voi);
+    return '#' + so(mau).map((x, i) => Math.round(x + (b[i] - x) * phan).toString(16).padStart(2, '0')).join('');
+  }
+  function toMauKhoi(kieu) {
+    let css = '', dai = '';
+    const NEN = '> .blocklyPath:not(.blocklyPathSelected)', BAT = ':not(.blocklyDisabledPattern)';
+    for (let ten in kieu) {
+      let mau = (kieu[ten].colourPrimary || '').toLowerCase();
+      if (!/^#[0-9a-f]{6}$/.test(mau)) continue;
+      let day = tron(mau, '#000000', 0.24), k = '.' + ten;
+      dai += `<linearGradient id="sra-nen-${ten}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${tron(mau, '#FFFFFF', 0.16)}"/><stop offset="1" stop-color="${tron(mau, '#000000', 0.05)}"/></linearGradient>`;
+      css += `
+        ${k}${BAT} ${NEN}[fill="${mau}" i] { fill: url(#sra-nen-${ten}); stroke: ${day}; filter: drop-shadow(0 3px 0 ${day}); }
+        ${k}${BAT} ${NEN}[fill="#fff" i], ${k} > .blocklyBlock${BAT} ${NEN}[fill="#fff" i] { fill: ${tron(mau, '#FFFFFF', 0.82)}; stroke: ${day}; }
+        ${k}${BAT} > .blocklyField > .blocklyDropdownRect { fill: ${tron(mau, '#000000', 0.22)}; stroke: none; }`;
+    }
+    css += `
+      .blocklyBlock ${NEN}[fill="#fff" i] ~ .blocklyField > .blocklyText { fill: ${MUC} !important; }
+      .blocklyDisabledPattern > g > .blocklyText { fill: #4A5670 !important; }`;
+    document.head.appendChild(document.createElement('style')).textContent = css;
+    let giu = document.createElement('div');
+    giu.innerHTML = '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>' + dai + '</defs></svg>';
+    document.body.appendChild(giu.firstChild);
+  }
 
   // Blockly đo bề rộng chữ lúc vẽ khối, nên phông chữ phải có sẵn trước đó
   let napBang = blockly.loadToolBox;
   blockly.loadToolBox = function() {
-    let phong = document.fonts ? Promise.all(['600', '700'].map((d) => document.fonts.load(d + ' 16px "Be Vietnam Pro"', 'Chạy động cơ'))) : Promise.resolve();
+    let phong = document.fonts ? Promise.all(['500 16px Quicksand', '600 16px "Be Vietnam Pro"', '700 16px "Be Vietnam Pro"'].map((p) => document.fonts.load(p, 'Chạy động cơ'))) : Promise.resolve();
     return Promise.race([phong.catch(() => {}), new Promise((r) => setTimeout(r, 3000))]).then(() => napBang.apply(blockly, arguments));
   };
 
@@ -345,10 +394,11 @@
   // ==========================================================================
   // 4. Kiểu dáng
   // ==========================================================================
-  const phong = (dam, bo, vung) => `@font-face { font-family: "Be Vietnam Pro"; font-weight: ${dam}; font-display: swap; src: url(san-robot-ao/phong-chu/be-vietnam-pro-${dam}-${bo}.woff2) format("woff2"); unicode-range: ${vung}; }`;
+  const phong = (ho, dam, tep, vung) => `@font-face { font-family: "${ho}"; font-weight: ${dam}; font-display: swap; src: url(san-robot-ao/phong-chu/${tep}.woff2) format("woff2"); unicode-range: ${vung}; }`;
   const VIET = 'U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB';
   const LATIN = 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD';
-  const css = ['600', '700'].map((d) => phong(d, 'vietnamese', VIET) + phong(d, 'latin', LATIN)).join('\n') + `
+  const css = [['Quicksand', '300 700', 'quicksand'], ['Be Vietnam Pro', 600, 'be-vietnam-pro-600'], ['Be Vietnam Pro', 700, 'be-vietnam-pro-700']]
+    .map(([ho, dam, tep]) => phong(ho, dam, tep + '-vietnamese', VIET) + phong(ho, dam, tep + '-latin', LATIN)).join('\n') + `
     #blocklyDiv .blocklyToolbox { width: ${LANG == 'vi' ? 76 : 96}px; padding: 4px 0; background: #fff; border-right: 1px solid #d9dfe9; box-shadow: none; overflow-x: hidden; scrollbar-width: none; font-family: "Be Vietnam Pro", Helvetica, Arial, sans-serif; }
     #blocklyDiv .blocklyToolbox::-webkit-scrollbar { display: none; }
     #blocklyDiv .blocklyToolboxCategoryContainer.sra-gop { display: none !important; }
@@ -368,7 +418,7 @@
     #blocklyDiv .blocklyFlyoutButtonBackground { fill: #fff !important; stroke: #1f6fe0; stroke-width: 2; }
     #blocklyDiv .blocklyFlyoutButton .blocklyText { fill: #0d4da8 !important; }
     #blocklyDiv .blocklyFlyoutButtonShadow { display: none; }
-    .when_started > .blocklyText, .when_started > g > .blocklyText { fill: #3a2b00 !important; }
+    .when_started > .blocklyText, .when_started > g > .blocklyText { fill: #17233F !important; }
     .sra-dang-chay > .blocklyPath { stroke: #ffcf00 !important; stroke-width: 6px !important; }`;
   document.head.appendChild(document.createElement('style')).textContent = css;
 })();
