@@ -85,7 +85,7 @@
     }
     css += `
       .blocklyBlock ${NEN}[fill="#fff" i] ~ .blocklyField > .blocklyText { fill: ${MUC} !important; }
-      .blocklyDisabledPattern > g > .blocklyText { fill: #4A5670 !important; }`;
+      #blocklyDiv .blocklyDisabledPattern > g > .blocklyText { fill: #4A5670 !important; }`;
     document.head.appendChild(document.createElement('style')).textContent = css;
     let giu = document.createElement('div');
     giu.innerHTML = '<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>' + dai + '</defs></svg>';
