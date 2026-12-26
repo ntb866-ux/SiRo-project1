@@ -1224,7 +1224,7 @@ var sanRobotAo = new function() {
     let theme = null;
     Blockly.inject = function(container, options) {
       theme = theme || self.taoGiaoDienMau();
-      options = Object.assign({}, options, { renderer: 'zelos', theme: theme });
+      options = Object.assign({}, options, { renderer: self.boVeKhoi || 'zelos', theme: theme });
       options.zoom = Object.assign({ startScale: 0.75, controls: true, wheel: false }, options.zoom);
       let laVungHien = container == 'blocklyDiv' || (container && container.id == 'blocklyDiv');
       if (laVungHien && blockly.toolboxXml) {
