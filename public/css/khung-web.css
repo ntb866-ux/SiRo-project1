@@ -83,7 +83,7 @@ ul.menuDropDown .tick { color: #15803d; }
 /* ---------- Hộp thoại ---------- */
 .dialogScreen { background: rgba(23, 35, 63, .5); }
 .dialogScreen > .dialogWindow { top: 8%; max-height: 84%; background: #fff; color: var(--bb-muc); border: 0; border-radius: 18px; font-size: 16px; box-shadow: 0 24px 60px rgba(23, 35, 63, .35); }
-.dialogScreen > .dialogWindow > .dialogTitle { padding: 16px 22px 12px; font-size: 20px; border-bottom: solid 1px var(--bb-vien); }
+.dialogScreen > .dialogWindow > .dialogTitle { font-family: var(--bb-phong-tieu-de); padding: 16px 22px 12px; font-size: 20px; border-bottom: solid 1px var(--bb-vien); }
 .dialogScreen > .dialogWindow > .dialogBody { padding: 14px 22px; }
 .dialogScreen > .dialogWindow > .dialogButtonsRow { padding: 12px 22px 18px; border-top: solid 1px var(--bb-vien); }
 .dialogScreen > .dialogWindow > .dialogButtonsRow > button { margin-left: 8px; padding: 9px 20px; font-weight: 600; border: solid 1px var(--bb-vien); border-radius: 11px; background: #fff; color: var(--bb-muc); cursor: pointer; }

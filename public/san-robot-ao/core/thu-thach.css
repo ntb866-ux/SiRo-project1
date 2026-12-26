@@ -45,7 +45,7 @@ body.sra-che-do nav .panelControlsArea + .sra-chay-hang { margin-left: 0; }
   display: flex; flex-direction: column;
   background: var(--sra-nen); color: var(--sra-chu);
   border-radius: 16px; box-shadow: 0 6px 22px rgba(23, 35, 63, .16);
-  font-size: 15px; line-height: 1.5;
+  font-size: 15px; line-height: calc(1.5 * var(--bb-gian));
   z-index: 2;
 }
 #sraKhung .sra-dau { padding: 12px 16px 8px; border-bottom: solid 1px var(--sra-vien); }
@@ -206,7 +206,7 @@ body.sra-xe-mau #sraKhung .sra-chon-robot { display: none; }
 .sra-nut-tren-xe.nhan .mat { background: var(--sra-dat); transform: scale(0.85); }
 
 /* Câu hỏi củng cố (core/cau-hoi.js) */
-.sra-hop-cau-hoi { width: min(560px, calc(100vw - 32px)); font-size: 16px; line-height: 1.5; }
+.sra-hop-cau-hoi { width: min(560px, calc(100vw - 32px)); font-size: 16px; line-height: calc(1.5 * var(--bb-gian)); }
 .sra-ch-dau { display: flex; justify-content: space-between; align-items: center; color: var(--bb-phu); font-size: 14px; }
 .sra-ch-dong { border: 0; background: none; font: inherit; font-size: 18px; color: var(--bb-phu); padding: 6px 10px; margin-right: -10px; cursor: pointer; }
 .sra-ch-hoi { font-size: 18px; font-weight: bold; margin: 6px 0 14px; }
@@ -229,7 +229,7 @@ body.sra-xe-mau #sraKhung .sra-chon-robot { display: none; }
 .sra-ch-ve button { border: 0; background: none; font: inherit; font-size: 14px; color: var(--sra-chinh); text-decoration: underline; cursor: pointer; padding: 6px; }
 
 /* Hộp chọn robot lúc vào bài và mục "Xe của bạn" (core/chon-xe.js) */
-.sra-hop-chon-xe { width: min(720px, calc(100vw - 32px)); max-height: 92vh; box-sizing: border-box; font-size: 16px; line-height: 1.45; }
+.sra-hop-chon-xe { width: min(720px, calc(100vw - 32px)); max-height: 92vh; box-sizing: border-box; font-size: 16px; line-height: calc(1.45 * var(--bb-gian)); }
 .sra-cx-hang { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 14px; }
 .sra-cx-the { display: flex; flex-direction: column; }
 .sra-cx-the img { width: 100%; aspect-ratio: 8 / 5; object-fit: cover; border-radius: 8px; background: #eef1f5; }
