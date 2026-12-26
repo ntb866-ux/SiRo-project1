@@ -25,7 +25,7 @@
   }
 
   // cacChang: [{ id, meta: <chang.json>, bai: [{ id, thuTu }] }]
-  // → { tieuDe, chang: [{ id, ten, tenEn, moTa, moTaEn, moKhoaTuanTu, bai: [mã bài] }], canhBao: [...] }
+  // → { tieuDe, chang: [{ id, nhom, ten, tenEn, moTa, moTaEn, moKhoaTuanTu, bai: [mã bài] }], canhBao: [...] }
   // Sắp theo thuTu, trùng hoặc thiếu thuTu thì theo tên thư mục/tệp (không bao giờ lỗi).
   function lap(cacChang) {
     let canhBao = [];
@@ -45,7 +45,7 @@
           canhBao.push(bai[i - 1].id + ' và ' + bai[i].id + ' cùng "thuTu": ' + bai[i].thuTu + ' (xếp theo tên tệp).');
       }
       let ra = { id: c.id };
-      ['ten', 'tenEn', 'moTa', 'moTaEn'].forEach(function(k) { if (m[k] != null) ra[k] = m[k]; });
+      ['nhom', 'ten', 'tenEn', 'moTa', 'moTaEn'].forEach(function(k) { if (m[k] != null) ra[k] = m[k]; });
       if (!ra.ten) ra.ten = c.id;
       ra.moKhoaTuanTu = !!m.moKhoaTuanTu;
       ra.bai = bai.map(function(b) { return b.id; });

@@ -12,7 +12,7 @@
   }
 
   const GOC = 'san-robot-ao/core/';
-  const PB = '?v=10';
+  const PB = '?v=11';
 
   let css = document.createElement('link');
   css.rel = 'stylesheet';

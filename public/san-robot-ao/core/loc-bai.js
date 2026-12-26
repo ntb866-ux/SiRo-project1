@@ -103,8 +103,8 @@ window.SRALocBai = (function() {
       ghiBoLoc();
       loc();
     });
-    // Máy tính mở sẵn; điện thoại thu gọn để không che danh sách
-    moKhung(window.matchMedia('(min-width: 760px)').matches);
+    // Thu gọn để thấy ngay danh sách; đang có bộ lọc (từ liên kết hoặc lần trước) thì mở sẵn trên máy tính
+    moKhung(dangLoc() && window.matchMedia('(min-width: 760px)').matches);
   }
 
   function moKhung(mo) {

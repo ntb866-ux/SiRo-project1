@@ -1,5 +1,6 @@
 {
   "thuTu": 60,
+  "nhom": "camBien",
   "ten": "Chặng 4 · Cảm biến màu",
   "tenEn": "Stage 4 · Color sensor",
   "moTa": "Robot nhìn xuống sân: dừng ở vạch, đếm vạch, nhận màu để rẽ, dò theo đường đen và qua các ngã rẽ.",

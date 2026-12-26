@@ -1,5 +1,6 @@
 {
   "thuTu": 50,
+  "nhom": "camBien",
   "ten": "Chặng 3 · Cảm biến chạm và khoảng cách",
   "tenEn": "Stage 3 · Touch and distance sensors",
   "moTa": "Robot tự cảm nhận đường đi: dừng khi chạm tường, đo khoảng cách bằng siêu âm, đỗ xe, men theo tường và thoát mê cung.",
