@@ -48,6 +48,11 @@
       else ghi({ kieu: kieu, xe: c, dung: true, nho: nho });
     },
     kieu: () => kieu,
+    // Nhớ xe đã lưu có đang được dùng không; gọi hàm trả về để đặt lại như lúc này
+    nhoXeLuu: function() {
+      let b = docLuu(), dung = !!(b && b.dung);
+      return function() { let nay = docLuu(); if (dung && nay) ghi(Object.assign(nay, { dung: true })); };
+    },
     // Bảng lắp ráp đổi giữa "lắp thêm vào robot mẫu" và "lắp robot từ đầu": cất xe đang lắp, trả về xe của kiểu mới
     doiKieu: function(k, xeDangLap) {
       nho[kieu] = xeDangLap;
@@ -71,7 +76,7 @@
     if (SRA.chonXe.trangThai() == 'mau') { kieu = 'mau'; return Promise.resolve(); }
     return dungXe('mau', CM.xeMau());
   }
-  // Nút "Về robot mẫu" và nút "Mở code mẫu" của giáo viên cũng đi qua đây
+  // Nút "Về robot mẫu" và nút "Mở code mẫu" cũng đi qua đây
   let napLaiGoc = CM.napLaiXe;
   CM.napLaiXe = function() {
     if (dangChay()) return Promise.resolve();

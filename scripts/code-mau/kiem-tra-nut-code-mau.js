@@ -1,11 +1,11 @@
 // Kiểm tra nút "Mở code mẫu": học sinh đã sửa xe (gắn thêm, dời cảm biến) thì bấm nút phải lắp lại đúng xe
 // của mẫu (cùng cấu hình, cùng cổng) rồi mới nạp chương trình; khối cảm biến ghi cổng theo xe của mẫu.
+// Bấm "Về bài làm của bạn" thì bài làm trước đó phải còn nguyên.
 // Chạy: node scripts/code-mau/kiem-tra-nut-code-mau.js [mã bài …]   (cần máy chủ ở cổng 1337)
 const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 const URL = process.env.SIRO_URL || 'http://localhost:1337/index.html';
-const BAM = fs.readFileSync(path.join(__dirname, '../../public/san-robot-ao/core/khoa-code-mau.js'), 'utf8').match(/BAM = '(\w+)'/)[1];
 const BAI = process.argv.slice(2).length ? process.argv.slice(2)
   : ['03-cam-bien-mau/05-do-line-3-cam-bien', '03-cam-bien-cham-khoang-cach/02-dung-cach-tuong-20cm', '03-cam-bien-cham-khoang-cach/01-cham-tuong-thi-dung', '06-gyro/01-quay-90-do-tren-san-bang'];
 
@@ -17,8 +17,6 @@ const BAI = process.argv.slice(2).length ? process.argv.slice(2)
     if (!fs.existsSync(tep)) { console.log(id + ': không có code mẫu, bỏ qua'); continue; }
     const page = await browser.newPage({ viewport: { width: 1280, height: 800 } });
     page.on('pageerror', (e) => console.log('  Lỗi trang:', e.message));
-    // Mở khóa thẳng, không qua ô mật khẩu (mật khẩu không ghi trong kho mã)
-    await page.addInitScript((b) => sessionStorage.setItem('sanRobotAo.moCodeMau', b), BAM);
     await page.goto(URL + '?baiTap=' + id + '&chonXe=0');
     await page.waitForFunction(() => window.SRA && SRA.daSanSang, null, { timeout: 90000 });
     await page.evaluate(() => { $('.dialogScreen').remove(); });
@@ -32,9 +30,14 @@ const BAI = process.argv.slice(2).length ? process.argv.slice(2)
     });
     await page.waitForTimeout(3000);
     const truoc = await page.evaluate(() => robot.sraBanLap.camBien.map((c) => c.cong + ':' + c.loai).join(' '));
-    await page.click('.sra-giao-vien summary');
+    // bài học sinh đang làm: một khối "dừng lại" dưới khối bắt đầu
+    await page.evaluate(() => { blockly.loadXmlText(SRACodeMau.xml([['dung']])); });
+    await page.waitForTimeout(1200);
+    const khoi = () => page.evaluate(() => blockly.workspace.getAllBlocks(false).filter((b) => !b.isShadow()).map((b) => b.type).join());
+    const baiLam = await khoi();
+    await page.click('.sra-xem-mau summary');
     await page.click('.sra-nap-code-mau');
-    await page.waitForFunction(() => blockly.workspace.getAllBlocks().length > 1, null, { timeout: 30000 });
+    await page.waitForFunction(() => blockly.workspace.getAllBlocks().length > 2, null, { timeout: 30000 });
     await page.waitForTimeout(1500);
     const kq = await page.evaluate(() => {
       const mau = SRA.codeMau.mau;
@@ -51,6 +54,14 @@ const BAI = process.argv.slice(2).length ? process.argv.slice(2)
     if (!ok) loi++;
     console.log(id + '\n  xe học sinh sửa: ' + truoc + '\n  ' + (ok ? 'ĐẠT ' : 'SAI ') + 'sau khi bấm: ' + kq.sau + ' | xe mẫu: ' + kq.xeMau +
       (kq.khoiSai.length ? ' | khối sai cổng: ' + kq.khoiSai.join(', ') : '') + '\n  ' + kq.nhan.slice(0, 4).join(' / '));
+    const xeLuu = () => page.evaluate((id) => { const b = (JSON.parse(localStorage.getItem('sanRobotAo.xeBai.v1')) || {})[id]; return !b || b.dung; }, id);
+    await page.waitForTimeout(2500);                    // chờ GEARS tự lưu
+    await Promise.all([page.waitForNavigation(), page.click('.sra-ve-bai-lam')]);
+    await page.waitForFunction(() => window.SRA && SRA.daSanSang && document.querySelector('.sra-xem-mau'), null, { timeout: 90000 });
+    await page.waitForTimeout(800);
+    const veLai = await khoi();
+    if (baiLam != 'when_started,sra_dung' || veLai != baiLam || !await xeLuu()) { loi++; console.log('  SAI về bài làm: trước ' + baiLam + ', sau ' + veLai + ', xe lưu ' + await xeLuu()); }
+    else console.log('  ĐẠT về bài làm: chương trình và xe đã lưu còn nguyên');
     await page.close();
   }
   await browser.close();
