@@ -1,4 +1,4 @@
-// Kiểm tra mục "Khối cần dùng": bài nào cũng có khối di chuyển hoặc cảm biến, học sinh không thấy code mẫu,
+// Kiểm tra mục "Khối cần dùng": bài nào cũng có khối di chuyển hoặc cảm biến, mục Code mẫu gập sẵn,
 // vẽ mục không đụng tới chương trình đang có; bấm và kéo thì khối sang vùng lập trình.
 // Chạy: node scripts/code-mau/kiem-tra-khoi-can-dung.js [phần mã bài …]   (cần máy chủ ở cổng 1337)
 //       Không ghi mã bài: mở thật vài bài tiêu biểu, và tính danh sách khối cho mọi bài trong cùng một trang.
@@ -34,8 +34,8 @@ const chon = process.argv.slice(2).length ? process.argv.slice(2)
     const nhom = await page.evaluate(() => $('.sra-khoi-can-dung h3').get().map((h) => h.textContent + ': ' +
       $(h).next().find('button').get().map((b) => b.getAttribute('aria-label').replace(/^[^:]*: /, '')).join(' | ')));
     if (!nhom.some((n) => /^(Di chuyển|Cảm biến)/.test(n))) sai.push('không có khối di chuyển hay cảm biến');
-    if (await page.locator('.sra-nap-code-mau').count()) sai.push('học sinh vẫn thấy code mẫu');
-    if (/code mẫu|chương trình mẫu/i.test(await page.evaluate(() => $('#sraKhung').text()))) sai.push('khung đề bài còn nhắc code mẫu');
+    if (await page.locator('.sra-nap-code-mau').count() != 1) sai.push('thiếu nút Mở code mẫu');
+    if (await page.locator('.sra-nap-code-mau').isVisible()) sai.push('mục Code mẫu phải gập sẵn');
     const [a0, h0] = await demKhoi();
     if (a0 != h0) sai.push('vùng ẩn và vùng hiện lệch nhau: ' + a0 + ' / ' + h0);
     const nut = page.locator('.sra-khoi-hang button').first();
